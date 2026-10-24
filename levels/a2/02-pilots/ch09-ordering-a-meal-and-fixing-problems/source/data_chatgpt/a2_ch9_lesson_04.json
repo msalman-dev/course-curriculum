@@ -1,0 +1,492 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C09-L04",
+  "chapter_id": "A2-C09",
+  "position": 4,
+  "kind": "lesson",
+  "title": "A Busy Restaurant",
+  "learner_promise": "Understand a restaurant order change and ask about the available alternative.",
+  "micro_objective": "Understand a restaurant order change and ask about the available alternative.",
+  "estimated_minutes": 10,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "recommend",
+      "not available",
+      "bill"
+    ],
+    "exposure": [
+      "instead",
+      "reservation"
+    ],
+    "recycled_language": [
+      "A1-C12: ordering food at a café",
+      "A1-C22: making simple plans",
+      "A2-C07: food preferences and quantities",
+      "C09-L01–L03: menu sections, polite orders and restaurant repairs"
+    ]
+  },
+  "recycled_language": [
+    "A1-C12: ordering food at a café",
+    "A1-C22: making simple plans",
+    "A2-C07: food preferences and quantities",
+    "C09-L01–L03: menu sections, polite orders and restaurant repairs"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Understand a restaurant order change and ask about the available alternative.",
+    "recap": [
+      "recommend",
+      "not available",
+      "bill"
+    ],
+    "next_preview": "Sorting Out Dinner",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C09-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 9 · Lesson 4",
+      "title": "A Busy Restaurant",
+      "subtitle": "Listen for the change before you agree to a different dish.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c09-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "A busy but calm bistro dining room at a birthday dinner. Maya and Alex sit at a small table while Leo checks a list at the service counter. Their table has two water glasses and a small paper menu with no legible writing. No text in the image.",
+        "characters": [
+          "maya",
+          "alex",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C09-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "An unexpected change",
+      "instruction": "Listen to find out which dish is no longer available and what Leo suggests.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "I'm sorry, the baked fish isn't available tonight.",
+          "audio": {
+            "text": "I'm sorry, the baked fish isn't available tonight.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Oh. What do you recommend instead?",
+          "audio": {
+            "text": "Oh. What do you recommend instead?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I recommend the mushroom pasta. We can make it without cheese.",
+          "audio": {
+            "text": "I recommend the mushroom pasta. We can make it without cheese.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "That sounds good. I'd like the pasta, please.",
+          "audio": {
+            "text": "That sounds good. I'd like the pasta, please.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Could we have the bill when we finish?",
+          "audio": {
+            "text": "Could we have the bill when we finish?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Of course.",
+          "audio": {
+            "text": "Of course.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C09-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which main course is NOT available?",
+      "options": [
+        {
+          "text": "The baked fish.",
+          "correct": true,
+          "feedback": "Correct. The server says it is unavailable tonight."
+        },
+        {
+          "text": "The mushroom pasta.",
+          "correct": false,
+          "feedback": "Leo actually recommends it."
+        },
+        {
+          "text": "The tomato soup.",
+          "correct": false,
+          "feedback": "There is no change to the soup."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L04-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for a suggestion",
+      "target": {
+        "text": "What do you recommend?",
+        "audio": {
+          "text": "What do you recommend?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Recommend means say which option you think would be good.",
+      "example": {
+        "text": "What do you recommend instead of the fish?",
+        "audio": {
+          "text": "What do you recommend instead of the fish?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C09-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo says the fish is not available. What helps you choose?",
+      "options": [
+        {
+          "text": "What do you recommend instead?",
+          "correct": true,
+          "feedback": "Yes — this asks for a real alternative."
+        },
+        {
+          "text": "Bring the fish now.",
+          "correct": false,
+          "feedback": "Leo said it is not available."
+        },
+        {
+          "text": "Did you cook it yesterday?",
+          "correct": false,
+          "feedback": "That does not solve the order."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L04-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Not available / an alternative",
+      "left": {
+        "label": "Problem",
+        "text": "The fish is not available.",
+        "audio": {
+          "text": "The fish is not available.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Possible solution",
+        "text": "I recommend the mushroom pasta.",
+        "audio": {
+          "text": "I recommend the mushroom pasta.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "A busy restaurant may run out of a dish. Ask about another option before ordering."
+    },
+    {
+      "id": "A2-C09-L04-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask to pay",
+      "target": {
+        "text": "Could we have the bill, please?",
+        "audio": {
+          "text": "Could we have the bill, please?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "The bill shows what you need to pay for the meal.",
+      "example": {
+        "text": "Could we have the bill when we finish, please?",
+        "audio": {
+          "text": "Could we have the bill when we finish, please?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C09-L04-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check the final plan",
+      "explanation": "When an item is unavailable, **ask for a recommendation**, then **confirm what you want**. A **reservation** is a table you booked before you arrived.",
+      "examples": [
+        {
+          "text": "What do you recommend instead?",
+          "audio": {
+            "text": "What do you recommend instead?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "recommend",
+            "instead"
+          ]
+        },
+        {
+          "text": "I'd like the mushroom pasta, please.",
+          "audio": {
+            "text": "I'd like the mushroom pasta, please.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "I'd like"
+          ]
+        },
+        {
+          "text": "Could we have the bill, please?",
+          "audio": {
+            "text": "Could we have the bill, please?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "bill"
+          ]
+        },
+        {
+          "text": "We have a reservation for two.",
+          "audio": {
+            "text": "We have a reservation for two.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "reservation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C09-L04-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Rebuild the polite request for a recommendation.",
+      "mode": "words",
+      "items": [
+        "instead?",
+        "you",
+        "What",
+        "recommend",
+        "do"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "do",
+          "you",
+          "recommend",
+          "instead?"
+        ]
+      ],
+      "feedback_correct": "Right: **What do you recommend instead?**",
+      "feedback_incorrect": "The useful order is **What do you recommend instead?**"
+    },
+    {
+      "id": "A2-C09-L04-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for the bill politely",
+      "instruction": "Listen for the polite rhythm, then say it naturally.",
+      "model": {
+        "text": "Could we have the bill, please?",
+        "audio": {
+          "text": "Could we have the bill, please?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Could we have the **BILL**, please?"
+      },
+      "tip": "Stress bill and finish with a soft downward tone.",
+      "record": false,
+      "accepted": [
+        "Could we have the bill, please?"
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — the request sounds clear and polite.",
+      "feedback_no_match": "Listen again: **Could we have the bill, please?**"
+    },
+    {
+      "id": "A2-C09-L04-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Choose the alternative",
+      "prompt": "Leo says the baked fish is not available, but mushroom pasta is. Order the available dish.",
+      "secondary_text": null,
+      "accepted": [
+        "I'd like the mushroom pasta instead, please.",
+        "Could I have the mushroom pasta, please?",
+        "The mushroom pasta, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Bring the fish anyway.",
+          "feedback": "The fish is unavailable: **Could I have the mushroom pasta, please?**"
+        },
+        {
+          "pattern": "Can I have a cold soup?",
+          "feedback": "Choose the suggested main course: **The mushroom pasta, please.**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **I'd like the mushroom pasta instead, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "mushroom pasta · instead · please"
+      },
+      "situation": "Leo says the baked fish is not available, but mushroom pasta is. Order the available dish.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "The baked fish is not available. We have mushroom pasta.",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C09-L04-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Finish the restaurant message",
+      "prompt": "Write a polite request for the bill at the end of the meal.",
+      "secondary_text": null,
+      "accepted": [
+        "Could we have the bill, please?",
+        "Can we have the bill, please?",
+        "We'd like the bill, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We order the bill.",
+          "feedback": "Use a request: **Could we have the bill, please?**"
+        },
+        {
+          "pattern": "Bill now!",
+          "feedback": "Make it polite: **Can we have the bill, please?**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **Could we have the bill, please?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "bill · could we · please"
+      }
+    },
+    {
+      "id": "A2-C09-L04-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A server asks: “Do you have a reservation?” What does this mean?",
+      "options": [
+        {
+          "text": "Have you booked a table before arriving?",
+          "correct": true,
+          "feedback": "Right — a reservation is a table booked in advance."
+        },
+        {
+          "text": "Do you want dessert now?",
+          "correct": false,
+          "feedback": "That is a different question."
+        },
+        {
+          "text": "Can you cook this meal yourself?",
+          "correct": false,
+          "feedback": "A reservation is about a table, not cooking."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

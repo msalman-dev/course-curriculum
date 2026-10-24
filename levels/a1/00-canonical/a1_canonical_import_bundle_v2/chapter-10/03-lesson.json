@@ -1,0 +1,362 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C10-L03",
+  "chapter_id": "A1-C10",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Telling Simple Times",
+  "learner_promise": "Ask and tell simple clock times.",
+  "micro_objective": "Use What time is it?, It's ... o'clock, and at + exact hour.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What time is it?",
+      "It's eight o'clock.",
+      "It's nine o'clock.",
+      "at eight o'clock",
+      "at nine o'clock"
+    ],
+    "exposure": [
+      "early",
+      "late"
+    ]
+  },
+  "recycled_language": [
+    "numbers"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask and tell a simple exact clock time.",
+    "recap": [
+      "What time is it?",
+      "It's eight o'clock.",
+      "The class is at nine o'clock."
+    ],
+    "next_preview": "Next: combine a day and time to make a simple plan.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C10-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 10 · Lesson 3",
+      "title": "Telling Simple Times",
+      "subtitle": "Ask the time and answer with an exact hour.",
+      "image": {
+        "id": "a1-c10-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo checking a large simple analogue clock while Maya waits nearby; the clock clearly shows eight o'clock with no written numerals or text elsewhere. Use approved character references. No text in the image.",
+        "characters": [
+          "leo",
+          "maya"
+        ]
+      },
+      "features": [
+        "Ask What time is it?",
+        "Say an exact hour",
+        "Use at + time for an event"
+      ]
+    },
+    {
+      "id": "A1-C10-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "What time is it?",
+      "instruction": "Listen to Leo and Maya.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "What time is it?",
+          "audio": {
+            "text": "What time is it?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "What time is it?"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "It's eight o'clock.",
+          "audio": {
+            "text": "It's eight o'clock.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "eight o'clock"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "What time is the class?",
+          "audio": {
+            "text": "What time is the class?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "It's at nine o'clock.",
+          "audio": {
+            "text": "It's at nine o'clock.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "at nine o'clock"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C10-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "The time or an event time?",
+      "items": [
+        {
+          "label": "clock time now",
+          "text": "It's eight o'clock.",
+          "audio": {
+            "text": "It's eight o'clock.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "time of an event",
+          "text": "The class is at nine o'clock.",
+          "audio": {
+            "text": "The class is at nine o'clock.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **at** before the time of an event."
+    },
+    {
+      "id": "A1-C10-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What time do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "It's nine o'clock.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "9:00",
+          "correct": true,
+          "feedback": "Correct. Mia says **nine o'clock**."
+        },
+        {
+          "text": "8:00",
+          "correct": false,
+          "feedback": "Mia says **nine o'clock**."
+        },
+        {
+          "text": "10:00",
+          "correct": false,
+          "feedback": "Mia says **nine o'clock**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The lesson starts at 8:00. Which sentence fits?",
+      "options": [
+        {
+          "text": "The lesson is at eight o'clock.",
+          "correct": true,
+          "feedback": "Yes. Use **at** with the event time."
+        },
+        {
+          "text": "The lesson is on eight o'clock.",
+          "correct": false,
+          "feedback": "Use **at** with a clock time."
+        },
+        {
+          "text": "The lesson is in eight o'clock.",
+          "correct": false,
+          "feedback": "Use **at eight o'clock**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say o'clock smoothly",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "eight o'clock · nine o'clock",
+        "audio": {
+          "text": "eight o'clock, nine o'clock",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "**EIGHT** o'clock · **NINE** o'clock"
+      },
+      "tip": "The number is the important part.",
+      "record": true,
+      "accepted": [
+        "eight o'clock nine o'clock"
+      ],
+      "feedback_clear": "Good. The times were clear.",
+      "near_misses": [
+        {
+          "pattern": "eight nine",
+          "feedback": "Include **o'clock**: **eight o'clock, nine o'clock**."
+        }
+      ],
+      "feedback_no_match": "Say: **eight o'clock, nine o'clock**."
+    },
+    {
+      "id": "A1-C10-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell the time",
+      "situation": "The practice clock shows 8:00.",
+      "partner": {
+        "audio": {
+          "text": "What time is it?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Answer with the exact hour.",
+      "support": {
+        "kind": "frame",
+        "text": "It's ___ o'clock."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "It's eight o'clock.",
+        "It is eight o'clock."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Eight.",
+          "feedback": "Use the full answer: **It's eight o'clock.**"
+        }
+      ],
+      "feedback_success": "Good. You told the time clearly.",
+      "feedback_no_match": "Say: **It's eight o'clock.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C10-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and answer about time",
+      "situation": "You and Alex check two simple times.",
+      "goal": "Answer the current time, then ask the time of a class.",
+      "phrase_bank": [
+        "It's eight o'clock.",
+        "What time is the class?",
+        "It's at nine o'clock."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "What time is it?",
+          "audio": {
+            "text": "What time is it?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say eight o'clock",
+            "required": true,
+            "accepted": [
+              "It's eight o'clock.",
+              "It is eight o'clock."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Eight o'clock.",
+                "feedback": "Use the full answer: **It's eight o'clock.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's eight o'clock.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask class time",
+            "required": true,
+            "accepted": [
+              "What time is the class?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What time the class?",
+                "feedback": "Add **is**: **What time is the class?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What time is the class?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's at nine o'clock.",
+          "audio": {
+            "text": "It's at nine o'clock.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about simple times.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

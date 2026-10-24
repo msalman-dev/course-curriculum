@@ -1,0 +1,610 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C24-L05",
+  "chapter_id": "A2-C24",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Making a Request That Works",
+  "learner_promise": "Ask, clarify and respond in a new setting",
+  "micro_objective": "Ask, clarify and respond in a new setting",
+  "estimated_minutes": 13,
+  "support_range": [
+    "S1",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "No new core language"
+    ]
+  },
+  "recycled_language": [
+    "A1-C04: asking for help",
+    "A1-C18: can for ability and simple requests",
+    "A2-C19: responsibility at work",
+    "A2-C23: polite responses and alternatives"
+  ],
+  "completion": {
+    "title": "Chapter checkpoint complete",
+    "ability": "Ask, clarify and respond in a new setting",
+    "recap": [
+      "borrow/lend",
+      "ask permission",
+      "accept refusal",
+      "allowed alternative"
+    ],
+    "next_preview": "Chapter 25 — Talking About Hobbies and Entertainment",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different place, two new people",
+      "subtitle": "Ask to borrow something, ask staff permission and respond to a refusal.",
+      "body": "This is a new community event, not the group-project script. Some short answers and your Conversation Practice are scored. Listen for both a restriction and its reason.",
+      "id": "A2-C24-L05-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "New public setting · listen",
+      "title": "A rule about display stands",
+      "context": "You are helping at a neighbourhood art afternoon. A staff member sends a voice message explaining where a display stand can be used. Listen first: identify the allowed place and why the hallway is not allowed.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "You may use a display stand inside the art corner. Sorry, not in the hallway, because people need room to walk. Please bring it back before five.",
+          "audio": {
+            "text": "You may use a display stand inside the art corner. Sorry, not in the hallway, because people need room to walk. Please bring it back before five.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c24-l05-s02-transfer",
+        "aspect": "3:2",
+        "brief": "New transfer artwork: community art corner with easels and posters carrying no legible text; clear hallway and a display stand in the proper corner. Staff member Leo gestures helpfully. No readable words.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "id": "A2-C24-L05-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen. Which answer gives BOTH the permitted location and the reason for saying no?",
+      "options": [
+        {
+          "text": "The stand can go in the hallway, because it is quiet there.",
+          "correct": false,
+          "feedback": "The hallway is **not allowed**; people need room to walk."
+        },
+        {
+          "text": "The stand can be used in the art corner; the hallway needs to stay clear for people.",
+          "correct": true,
+          "feedback": "Correct — art corner allowed, hallway kept clear."
+        },
+        {
+          "text": "No stand can be used today because the art corner is closed.",
+          "correct": false,
+          "feedback": "Staff said the art corner is allowed."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C24-L05-S03"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask a peer to lend you an item",
+      "prompt": "Maya has a black marker. Ask her politely to lend it to you for one minute.",
+      "secondary_text": null,
+      "accepted": [
+        "Maya, could you lend me your black marker for a minute, please?",
+        "Could I borrow your black marker for one minute, Maya?",
+        "Can I borrow your black marker for a moment, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Can I lend you my black marker?",
+          "feedback": "Maya has the item. You need to **borrow** it or ask her to **lend** it."
+        },
+        {
+          "pattern": "Give me your pen now.",
+          "feedback": "Ask politely for a **black marker**, not an unspecified pen."
+        }
+      ],
+      "feedback_success": "Clear, friendly and suitable for the situation.",
+      "feedback_no_match": "One possible answer is: **Maya, could you lend me your black marker for a minute, please?**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "Maya · borrow / lend me · black marker · one minute"
+      },
+      "id": "A2-C24-L05-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose polite words to ask the staff if you may use a stand.",
+      "mode": "words",
+      "items": [
+        "a",
+        "please?",
+        "I",
+        "display",
+        "Could",
+        "stand,",
+        "use"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "I",
+          "use",
+          "a",
+          "display",
+          "stand,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Exactly — **Could I use a display stand, please?**",
+      "feedback_incorrect": "Check the word order and question mark: **Could I use a display stand, please?**",
+      "id": "A2-C24-L05-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read the centre notice: “All borrowed markers must be returned to the welcome table by 4 p.m.” You finish with a borrowed marker at 3:30. What should you do?",
+      "options": [
+        {
+          "text": "Give it back to the welcome table before four.",
+          "correct": true,
+          "feedback": "Yes — you respect the time and return location."
+        },
+        {
+          "text": "Take the marker home for the weekend.",
+          "correct": false,
+          "feedback": "The notice requires its return before four."
+        },
+        {
+          "text": "Leave it in the hallway after five.",
+          "correct": false,
+          "feedback": "That breaks the return time and place rules."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C24-L05-S06"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ready to put your skills together?",
+      "explanation": "Remember: **Could you ...?** asks someone to act. **Could I ...?** asks if you may do it. If the answer is no, accept it and choose something allowed.",
+      "examples": [
+        {
+          "text": "Could I borrow your blue marker?",
+          "audio": {
+            "text": "Could I borrow your blue marker?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Could I",
+            "borrow"
+          ]
+        },
+        {
+          "text": "That’s fine. I can use it here instead.",
+          "audio": {
+            "text": "That’s fine. I can use it here instead.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "here instead"
+          ]
+        }
+      ],
+      "id": "A2-C24-L05-S07"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Making a Request That Works",
+      "scenario_id": "A2-C24-AI-02",
+      "useful_language": [],
+      "id": "A2-C24-L05-S08"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C24-AI-02",
+      "id": "A2-C24-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C24-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "An art afternoon with two requests",
+      "situation": "Fresh transfer at a neighbourhood art afternoon. Peer Maya is using the black marker and can lend a blue marker. Staff member Leo allows a display stand only inside the art corner because the hallway must remain clear, and it must be returned before five. The learner must address a peer then staff and handle two limits.",
+      "learner_role": "Volunteer preparing a poster at a community art afternoon",
+      "goal": "Make a suitable request to a peer, respond to a refusal, request permission from staff, and propose a permitted plan including a return time.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "Volunteer peer; cannot lend the black marker and offers a blue marker."
+        },
+        {
+          "id": "leo",
+          "role": "Art-corner staff; permits display stand in art corner only and requires return before five."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Can you ...?",
+        "Could you ...?",
+        "Could I ...?",
+        "Can I ...?",
+        "Could I borrow ...?",
+        "Could you lend me ...?",
+        "Is it OK if ...?",
+        "Sorry, I can’t ...",
+        "You can ... instead.",
+        "That’s OK, thanks."
+      ],
+      "forbidden_topics": [
+        "unrestricted generative chat",
+        "advanced formal negotiations",
+        "new grammar not taught at A2"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Hi! I’m making a sign for the neighbourhood art afternoon. Do you need something for your poster?",
+          "audio": {
+            "text": "Hi! I’m making a sign for the neighbourhood art afternoon. Do you need something for your poster?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask peer politely to lend a black marker",
+            "required": true,
+            "accepted": [
+              "Maya, could you lend me your black marker for a minute, please?",
+              "Could I borrow your black marker to finish my poster?",
+              "Can I borrow your black marker for a moment, Maya?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Give me that marker now.",
+                "feedback": "Ask politely; a favour is not a command."
+              },
+              {
+                "pattern": "Can I lend you my black marker?",
+                "feedback": "Maya has the marker. **You** want to borrow it."
+              }
+            ],
+            "feedback_no_match": "Try the missing step. One possible response is: **Maya, could you lend me your black marker for a minute, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Sorry, I can’t lend you the black marker. I need it to finish my sign. But I have a blue marker you can use.",
+          "audio": {
+            "text": "Sorry, I can’t lend you the black marker. I need it to finish my sign. But I have a blue marker you can use.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept peer refusal and request suitable alternative",
+            "required": true,
+            "accepted": [
+              "No problem. Could I borrow the blue marker instead?",
+              "That’s fine, thanks. Can you lend me the blue marker?",
+              "I understand. The blue marker is fine. Could I use it?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I’ll take the black marker.",
+                "feedback": "Maya needs the black marker. Accept the refusal."
+              },
+              {
+                "pattern": "Then give me your sign.",
+                "feedback": "Ask for the available **blue marker**, not Maya’s sign."
+              }
+            ],
+            "feedback_no_match": "Try the missing step. One possible response is: **No problem. Could I borrow the blue marker instead?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Hello! I work at the art corner. Do you want to use one of our display stands?",
+          "audio": {
+            "text": "Hello! I work at the art corner. Do you want to use one of our display stands?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask staff permission to use a display stand",
+            "required": true,
+            "accepted": [
+              "Could I use a display stand for my poster, please?",
+              "Is it OK if I use one of your display stands?",
+              "Can I use the display stand for this poster, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Give me the stand now.",
+                "feedback": "Ask the staff member for permission politely."
+              },
+              {
+                "pattern": "Could I lend you the stand?",
+                "feedback": "You want permission to **use** the centre’s stand."
+              }
+            ],
+            "feedback_no_match": "Try the missing step. One possible response is: **Could I use a display stand for my poster, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, but only inside the art corner. I’m sorry, you can’t put it in the hallway because people need room to walk. Please bring it back before five.",
+          "audio": {
+            "text": "Yes, but only inside the art corner. I’m sorry, you can’t put it in the hallway because people need room to walk. Please bring it back before five.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "respect restriction and suggest permitted option",
+            "required": true,
+            "accepted": [
+              "That’s fine. Could I use it here in the art corner and return it before five?",
+              "No problem. I’ll keep it in the art corner and bring it back before five.",
+              "I understand. Is it OK if I put my poster on the stand here and return it before five?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I will put it in the hallway.",
+                "feedback": "The hallway must stay clear; use the **art corner**."
+              },
+              {
+                "pattern": "I’ll keep the stand until tomorrow.",
+                "feedback": "Staff said to return it **before five**."
+              }
+            ],
+            "feedback_no_match": "Try the missing step. One possible response is: **That’s fine. Could I use it here in the art corner and return it before five?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Great. Thank you for checking. The art corner is all yours.",
+          "audio": {
+            "text": "Great. Thank you for checking. The art corner is all yours.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "a natural alternative communicates the same request, rule or alternative",
+          "response": "Credit the required meaning, context, and details; accept contractions, politeness variants and meaning-equivalent wording."
+        },
+        {
+          "when": "learner has a near miss",
+          "response": "Give one clear correction about the missing action, permission condition or object, then retry only that move; no unrelated lecture."
+        }
+      ],
+      "success_criteria": [
+        "politely ask peer to borrow the black marker",
+        "accept refusal without insistence and ask for blue marker",
+        "ask staff permission rather than command",
+        "respect hallway restriction and state art-corner use and return before five"
+      ],
+      "not_required": [
+        "perfect accent",
+        "advanced vocabulary",
+        "long speeches"
+      ],
+      "can_do_rubric": {
+        "3": "Makes context-appropriate requests, handles restrictions/refusals and provides a usable alternative independently.",
+        "2": "Completes the essential moves with limited support or successful repair; respects restrictions.",
+        "1": "Needs repeated help or leaves a required permission/request/alternative unclear.",
+        "0": "Cannot perform the key requests or cannot respond to refusal safely."
+      },
+      "feedback_examples": {
+        "strength": [
+          "Your request was clear, and you changed your plan when the answer was no."
+        ],
+        "improvement": [
+          {
+            "when": "peer request missing",
+            "text": "Say Could I borrow or Could you lend me to name the borrowed marker."
+          },
+          {
+            "when": "did not respond to peer refusal",
+            "text": "Acknowledge the refusal and ask about the available blue marker."
+          },
+          {
+            "when": "permission phrasing unsuitable",
+            "text": "Staff permission is requested with Could I ...? or Is it OK if I ...?"
+          },
+          {
+            "when": "rule violated",
+            "text": "Keep the display stand in the art corner; the hallway must be clear."
+          },
+          {
+            "when": "return condition missing",
+            "text": "Promise to bring the stand back before five."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "listening_comprehension",
+        "screens": [
+          "A2-C24-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "peer_request",
+        "screens": [
+          "A2-C24-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "permission_form",
+        "screens": [
+          "A2-C24-L05-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "notice_action",
+        "screens": [
+          "A2-C24-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C24-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C24-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can make a request that works",
+      "body": "You asked clearly, understood a restriction and found a permitted alternative."
+    },
+    "passed": {
+      "title": "You can ask for help and permission",
+      "can_do_list": [
+        "Ask for a small favour politely",
+        "Borrow or lend an item clearly",
+        "Ask staff for permission",
+        "Respond to a refusal and choose an allowed option"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 24"
+    },
+    "not_yet": {
+      "title": "Practise the step that was unclear",
+      "retry_targets": [
+        {
+          "when": "scored_screen A2-C24-L05-S03 incorrect",
+          "focus_card": "Listen for the permitted art corner and why the hallway must stay clear.",
+          "retry": "micro",
+          "cta": "Listen again for the condition and reason"
+        },
+        {
+          "when": "scored_screen A2-C24-L05-S04 incorrect",
+          "focus_card": "Maya has the black marker. Ask to borrow it or ask her to lend it to you.",
+          "retry": "micro",
+          "cta": "Retry the peer request"
+        },
+        {
+          "when": "scored_screen A2-C24-L05-S05 incorrect",
+          "focus_card": "Could I use a display stand, please?",
+          "retry": "micro",
+          "cta": "Retry polite permission language"
+        },
+        {
+          "when": "scored_screen A2-C24-L05-S06 incorrect",
+          "focus_card": "Borrowed markers go back to the welcome table before four.",
+          "retry": "micro",
+          "cta": "Retry the notice action"
+        },
+        {
+          "when": "learner_move ask peer politely to lend a black marker did not match",
+          "focus_card": "Maya, could you lend me your black marker for a minute, please?",
+          "retry": "part",
+          "cta": "Practise: ask peer politely to lend a black marker"
+        },
+        {
+          "when": "learner_move accept peer refusal and request suitable alternative did not match",
+          "focus_card": "No problem. Could I borrow the blue marker instead?",
+          "retry": "part",
+          "cta": "Practise: accept peer refusal and request suitable alternative"
+        },
+        {
+          "when": "learner_move ask staff permission to use a display stand did not match",
+          "focus_card": "Could I use a display stand for my poster, please?",
+          "retry": "part",
+          "cta": "Practise: ask staff permission to use a display stand"
+        },
+        {
+          "when": "learner_move respect restriction and suggest permitted option did not match",
+          "focus_card": "That’s fine. Could I use it here in the art corner and return it before five?",
+          "retry": "part",
+          "cta": "Practise: respect restriction and suggest permitted option"
+        }
+      ]
+    }
+  }
+}

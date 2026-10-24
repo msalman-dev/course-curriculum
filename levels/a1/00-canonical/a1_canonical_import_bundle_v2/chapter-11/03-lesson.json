@@ -1,0 +1,321 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C11-L03",
+  "chapter_id": "A1-C11",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Talking About Food with Someone",
+  "learner_promise": "Use food preferences and meal language in one short conversation.",
+  "micro_objective": "Integrate Do you like...? and What do you have for...? in supported everyday conversation.",
+  "estimated_minutes": 6,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "bread",
+    "rice",
+    "chicken",
+    "cheese",
+    "apple",
+    "banana",
+    "water",
+    "coffee",
+    "tea",
+    "juice",
+    "sandwich",
+    "breakfast",
+    "lunch",
+    "dinner",
+    "I like...",
+    "I don't like...",
+    "Do you like...?",
+    "What do you have for...?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can have a short conversation about food preferences and meals.",
+    "recap": [
+      "Do you like rice?",
+      "What do you have for breakfast?",
+      "I have bread and coffee for breakfast.",
+      "What do you have for lunch?"
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 11 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C11-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 11 · Lesson 3",
+      "title": "Talking About Food with Someone",
+      "subtitle": "Ask, answer, and compare simple food and meal habits.",
+      "image": {
+        "id": "a1-c11-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and a classmate chatting at a casual shared table with breakfast and lunch foods visible: bread, coffee, tea, a sandwich, juice, rice, and chicken. No menu or ordering context. Use the approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Answer about a food you like",
+        "Talk about breakfast",
+        "Ask about lunch"
+      ]
+    },
+    {
+      "id": "A1-C11-L03-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Leo have for breakfast?",
+      "stimulus": {
+        "audio": {
+          "text": "I have bread and tea for breakfast.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "bread and tea",
+          "correct": true,
+          "feedback": "Correct. Leo has **bread and tea**."
+        },
+        {
+          "text": "rice and chicken",
+          "correct": false,
+          "feedback": "Leo says **bread and tea**."
+        },
+        {
+          "text": "sandwich and juice",
+          "correct": false,
+          "feedback": "Leo says **bread and tea**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C11-L03-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C11-AI-01",
+      "useful_language": [
+        "Yes, I do. / No, I don't.",
+        "I have bread and coffee for breakfast.",
+        "What do you have for lunch?"
+      ]
+    },
+    {
+      "id": "A1-C11-L03-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C11-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C11-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Talking about food and meals",
+      "situation": "You and Maya compare simple food preferences and meals. You can use real or imaginary answers.",
+      "learner_role": "Talk about one food preference, one breakfast, and ask Maya about lunch.",
+      "goal": "Answer a food-preference question, talk about breakfast, and ask about lunch.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friendly classmate talking about everyday food and meals."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I like rice.",
+        "I don't like rice.",
+        "I have bread for breakfast.",
+        "I have bread and tea for breakfast.",
+        "I have cheese for breakfast.",
+        "I have an apple for breakfast.",
+        "I have a banana for breakfast.",
+        "I have tea for breakfast.",
+        "I have juice for breakfast.",
+        "What do you have for lunch?"
+      ],
+      "forbidden_topics": [
+        "ordering food",
+        "prices",
+        "restaurant language",
+        "complex recipes"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask preference",
+          "text": "Do you like rice?",
+          "audio": {
+            "text": "Do you like rice?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer rice preference",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "No, I don't.",
+              "Yes, I do. I like rice.",
+              "No, I don't. I don't like rice."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask breakfast",
+          "text": "What do you have for breakfast?",
+          "audio": {
+            "text": "What do you have for breakfast?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give breakfast",
+            "required": true,
+            "accepted": [
+              "I have bread for breakfast.",
+              "I have cheese for breakfast.",
+              "I have an apple for breakfast.",
+              "I have a banana for breakfast.",
+              "I have tea for breakfast.",
+              "I have juice for breakfast.",
+              "I have bread and tea for breakfast.",
+              "I have bread and cheese for breakfast."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Bread and tea.",
+                "feedback": "Use a full sentence: **I have bread and tea for breakfast.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I have bread and tea for breakfast.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about Maya's lunch",
+            "required": true,
+            "accepted": [
+              "What do you have for lunch?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you have for lunch?",
+                "feedback": "Add **do**: **What do you have for lunch?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you have for lunch?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer lunch",
+          "text": "I have a sandwich and juice for lunch.",
+          "audio": {
+            "text": "I have a sandwich and juice for lunch.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "add breakfast detail",
+          "text": "And I have tea with breakfast.",
+          "audio": {
+            "text": "And I have tea with breakfast.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "Nice. Our meals are a little different.",
+          "audio": {
+            "text": "Nice. Our meals are a little different.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct answer using taught Chapter 11 food",
+          "response": "accept it when it matches the requested communicative move and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner answered a food-preference question",
+        "learner described a breakfast",
+        "learner asked what Maya has for lunch"
+      ],
+      "not_required": [
+        "real dietary information",
+        "ordering language",
+        "prices",
+        "countable/uncountable grammar explanations"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You talked about both food preferences and meals."
+        ],
+        "improvement": [
+          {
+            "when": "meal question form failed",
+            "text": "Use **What do you have for lunch?**"
+          }
+        ]
+      }
+    }
+  ]
+}

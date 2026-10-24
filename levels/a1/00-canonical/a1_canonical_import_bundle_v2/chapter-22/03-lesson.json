@@ -1,0 +1,368 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L03",
+  "chapter_id": "A1-C22",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Choosing a Time and Place",
+  "learner_promise": "Agree on when and where to meet.",
+  "micro_objective": "Use What time?, Where?, at + time, on + day, and at + familiar place.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What time?",
+      "Where?",
+      "at six",
+      "at seven",
+      "on Saturday",
+      "at the park",
+      "at the café",
+      "at the station",
+      "Let's meet at six.",
+      "Let's meet at the park."
+    ],
+    "exposure": [
+      "See you then."
+    ]
+  },
+  "recycled_language": [
+    "Saturday",
+    "six",
+    "seven",
+    "park",
+    "café",
+    "station",
+    "Let's meet..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can agree on a simple meeting time and place.",
+    "recap": [
+      "What time?",
+      "At six.",
+      "Where?",
+      "At the park."
+    ],
+    "next_preview": "Next: accept, decline, or suggest another time.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 22 · Lesson 3",
+      "title": "Choosing a Time and Place",
+      "subtitle": "Turn a suggestion into a clear arrangement.",
+      "image": {
+        "id": "a1-c22-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Maya agreeing on a meeting plan, with a simple clock visual showing an exact hour and familiar landmarks such as a park and café in the background. Use approved character references. No readable labels or text. No text in the image.",
+        "characters": [
+          "leo",
+          "maya"
+        ]
+      },
+      "features": [
+        "Ask What time?",
+        "Ask Where?",
+        "Use at for a time and meeting place"
+      ]
+    },
+    {
+      "id": "A1-C22-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "When and where?",
+      "instruction": "Listen to Leo and Maya finish a simple plan.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Let's meet on Saturday.",
+          "audio": {
+            "text": "Let's meet on Saturday.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Good idea. What time?",
+          "audio": {
+            "text": "Good idea. What time?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "What time?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "At six.",
+          "audio": {
+            "text": "At six.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "At six"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Where?",
+          "audio": {
+            "text": "Where?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Where?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "At the park.",
+          "audio": {
+            "text": "At the park.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "At the park"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C22-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Time or place?",
+      "items": [
+        {
+          "label": "time",
+          "text": "At six.",
+          "audio": {
+            "text": "At six.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "place",
+          "text": "At the park.",
+          "audio": {
+            "text": "At the park.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **at** with an exact time and with a simple meeting place."
+    },
+    {
+      "id": "A1-C22-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know the meeting time. What do you ask?",
+      "options": [
+        {
+          "text": "What time?",
+          "correct": true,
+          "feedback": "Yes. **What time?** asks for the meeting time."
+        },
+        {
+          "text": "Where?",
+          "correct": false,
+          "feedback": "That asks for the place."
+        },
+        {
+          "text": "How much?",
+          "correct": false,
+          "feedback": "That asks for a price."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where do they plan to meet?",
+      "stimulus": {
+        "audio": {
+          "text": "Let's meet at the station.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "at the station",
+          "correct": true,
+          "feedback": "Correct. The meeting place is **the station**."
+        },
+        {
+          "text": "at six",
+          "correct": false,
+          "feedback": "That is a time, not a place."
+        },
+        {
+          "text": "on Saturday",
+          "correct": false,
+          "feedback": "That is a day, not a place."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the short answers natural",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "At six. At the park.",
+        "audio": {
+          "text": "At six. At the park.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "chunking",
+        "marked_text": "At six. | At the park."
+      },
+      "tip": "Short answers are natural when the question already gives the context.",
+      "record": true,
+      "accepted": [
+        "At six. At the park."
+      ],
+      "feedback_clear": "Good. The short answers sounded clear.",
+      "near_misses": [
+        {
+          "pattern": "Six. Park.",
+          "feedback": "Include **at**: **At six. At the park.**"
+        }
+      ],
+      "feedback_no_match": "Say: **At six. At the park.**"
+    },
+    {
+      "id": "A1-C22-L03-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Agree on the details",
+      "situation": "You and Leo are planning to meet on Saturday.",
+      "goal": "Ask for the time and place, then confirm the plan.",
+      "phrase_bank": [
+        "What time?",
+        "At six.",
+        "Where?",
+        "At the park.",
+        "See you then."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask time",
+            "required": true,
+            "accepted": [
+              "What time?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What time is?",
+                "feedback": "Here, use the short question: **What time?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What time?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "At six.",
+          "audio": {
+            "text": "At six.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask place",
+            "required": true,
+            "accepted": [
+              "Where?",
+              "Where do we meet?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What place?",
+                "feedback": "Use the simple question: **Where?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "At the park.",
+          "audio": {
+            "text": "At the park.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm",
+            "required": true,
+            "accepted": [
+              "See you then.",
+              "Good idea.",
+              "Great."
+            ],
+            "near_misses": [
+              {
+                "pattern": "See you.",
+                "feedback": "Good. For this lesson, practise **See you then.**"
+              }
+            ],
+            "feedback_no_match": "Say: **See you then.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You agreed on the time and place.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

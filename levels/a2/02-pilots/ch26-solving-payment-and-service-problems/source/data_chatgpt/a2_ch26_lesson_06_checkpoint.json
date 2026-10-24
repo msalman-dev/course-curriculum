@@ -1,0 +1,646 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C26-L06",
+  "chapter_id": "A2-C26",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Sorting Out a Payment",
+  "learner_promise": "Resolve a new receipt-and-account mistake on your own",
+  "micro_objective": "Solve unseen charge/receipt problem and confirm the outcome",
+  "estimated_minutes": 14,
+  "support_range": "S5",
+  "target_language": {
+    "core": [
+      "I paid by card.",
+      "I was charged ...",
+      "Could you check ...?",
+      "I’d like a refund.",
+      "When will ...?"
+    ],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C19: paying for purchases",
+      "A1-C27: explaining everyday problems",
+      "A2-C10: requesting returns or replacements",
+      "A2-C24: polite requests and permission",
+      "A2-C22: clear service follow-up messages"
+    ]
+  },
+  "recycled_language": [
+    "A1-C19: paying for purchases",
+    "A1-C27: explaining everyday problems",
+    "A2-C10: requesting returns or replacements",
+    "A2-C24: polite requests and permission",
+    "A2-C22: clear service follow-up messages"
+  ],
+  "completion": {
+    "title": "Chapter checkpoint complete",
+    "ability": "Solve unseen charge/receipt problem and confirm the outcome",
+    "recap": [
+      "read new figures",
+      "ask for correction",
+      "confirm next action"
+    ],
+    "next_preview": "Chapter 27 — Your A2 Mission",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different payment, a new mistake",
+      "subtitle": "Read the sports-centre receipt and card-account notice. Then solve the problem.",
+      "body": "This is a new situation. Use the new figures: four short scored tasks and one Conversation Practice. Explain the charge, check a fact, ask for a fair correction and confirm what will happen.",
+      "id": "A2-C26-L06-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Sports-centre receipt and account notice",
+      "eyebrow": "New documents · read",
+      "context": "TOWN SPORTS CENTRE — RECEIPT: Locker rental, quantity 1, price $6.50, TOTAL $6.50, PAID: CARD, Friday. ACCOUNT / ATM NOTICE: Friday — card payment to Town Sports Centre $9.50. One rental, but the card record shows $9.50 rather than $6.50.",
+      "lines": [],
+      "image": {
+        "id": "a2-c26-reading-sports-centre-receipt-and-account-notice",
+        "aspect": "3:2",
+        "brief": "Simple illustration of the relevant receipt, account message or payment desk, with the accessible document text kept in the context field. No legible lettering, signs, prices or text baked into the artwork.",
+        "characters": []
+      },
+      "id": "A2-C26-L06-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S5",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which payment detail is correct according to BOTH documents?",
+      "options": [
+        {
+          "text": "Paid in CASH; the account shows $6.50.",
+          "correct": false,
+          "feedback": "The receipt clearly says CARD and the account lists $9.50."
+        },
+        {
+          "text": "Paid by CARD; the account shows $9.50, which is $3 too high.",
+          "correct": true,
+          "feedback": "Yes — CARD was used. $6.50 is correct, $9.50 was charged, so $3 is extra."
+        },
+        {
+          "text": "Paid by CARD; the correct locker price is $9.50.",
+          "correct": false,
+          "feedback": "The receipt total was $6.50; $9.50 is the incorrect card charge."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C26-L06-S03"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How much money should be returned for the mistake?",
+      "options": [
+        {
+          "text": "$6.50.",
+          "correct": false,
+          "feedback": "$6.50 is the price of the service used."
+        },
+        {
+          "text": "$3.00.",
+          "correct": true,
+          "feedback": "Right — the difference between $9.50 and $6.50 is $3."
+        },
+        {
+          "text": "$9.50.",
+          "correct": false,
+          "feedback": "The whole card charge is not the extra amount."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C26-L06-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put a polite checking question in order.",
+      "mode": "words",
+      "items": [
+        "this",
+        "please?",
+        "Could",
+        "card",
+        "you",
+        "charge,",
+        "check"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "check",
+          "this",
+          "card",
+          "charge,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Yes — **Could you check this card charge, please?**",
+      "feedback_incorrect": "Put the words in this order: **Could you check this card charge, please?**",
+      "id": "A2-C26-L06-S05"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write to the sports-centre desk",
+      "prompt": "Write a short message: give the correct price and charged amount, then ask politely for the difference back to the same card.",
+      "secondary_text": null,
+      "accepted": [
+        "I paid by card for one locker. The receipt is $6.50, but I was charged $9.50. Could you refund the extra $3 to my card, please?",
+        "My receipt shows $6.50 for one locker, but my account says $9.50. I’d like the extra $3 back on my card, please.",
+        "I paid $6.50 for a locker by card, but the card charge was $9.50. Could you correct the charge and return $3?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I was charged six fifty instead of nine fifty.",
+          "feedback": "The numbers are reversed: the receipt is $6.50, the charge is $9.50."
+        },
+        {
+          "pattern": "Please refund nine fifty.",
+          "feedback": "Ask to return the extra three dollars, not the whole payment."
+        },
+        {
+          "pattern": "My payment is wrong.",
+          "feedback": "Give both amounts and a polite request for the extra $3."
+        }
+      ],
+      "feedback_success": "Clear, polite message with the key details.",
+      "feedback_no_match": "One possible answer: **I paid by card for one locker. The receipt is $6.50, but I was charged $9.50. Could you refund the extra $3 to my card, please?**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "one locker · receipt $6.50 · card $9.50 · extra $3"
+      },
+      "id": "A2-C26-L06-S06"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Use the documents when you speak",
+      "explanation": "Your conversation is a new customer-service problem. You may check the receipt and account notice above. The service worker will ask new questions; answer in your own words.",
+      "examples": [
+        {
+          "text": "I paid by card for one locker.",
+          "audio": {
+            "text": "I paid by card for one locker.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "paid by card",
+            "one locker"
+          ]
+        },
+        {
+          "text": "Could you check the charge, please?",
+          "audio": {
+            "text": "Could you check the charge, please?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Could you",
+            "check"
+          ]
+        }
+      ],
+      "id": "A2-C26-L06-S07"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Sort out the locker payment",
+      "scenario_id": "A2-C26-AI-02",
+      "useful_language": [],
+      "id": "A2-C26-L06-S08"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C26-AI-02",
+      "id": "A2-C26-L06-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C26-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "Town Sports Centre: one locker, wrong card charge",
+      "situation": "Independent transfer, distinct from the notebook and café instructional cases. New receipt: one locker rental $6.50, paid CARD. New account/ATM notice: a card charge $9.50 for the same rental. The incorrect charge is $9.50, the extra money is $3.00. The desk can refund the extra $3 to the same card by Monday; no return visit needed. Learner must ask one verification question.",
+      "learner_role": "Sports-centre customer reporting incorrect charge",
+      "goal": "Explain the receipt/account difference, verify the payment method and quantity, ask a useful checking question, politely request only $3 back, and confirm the next step.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "Sports-centre service worker who checks one locker rental and the card charge"
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I paid by card for one locker.",
+        "My receipt says $6.50.",
+        "I was charged $9.50.",
+        "Could you check ...?",
+        "I’d like a refund of the extra $3, please.",
+        "When will it be returned?",
+        "Do I need to come back?"
+      ],
+      "forbidden_topics": [
+        "new banking vocabulary or dispute procedures",
+        "advanced financial legal claims",
+        "café sandwich and notebook purchase details",
+        "unrestricted conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Welcome to the Town Sports Centre desk. What can I help you with?",
+          "audio": {
+            "text": "Welcome to the Town Sports Centre desk. What can I help you with?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain new overcharge with expected total and card method",
+            "required": true,
+            "accepted": [
+              "I paid by card for one locker. My receipt says six fifty, but my account shows nine fifty.",
+              "I rented one locker for $6.50, but I was charged $9.50 on my card.",
+              "The price was six dollars fifty, but the card payment is nine dollars fifty."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I was charged six fifty, which is wrong.",
+                "feedback": "Six fifty is the correct receipt total; the account shows nine fifty."
+              },
+              {
+                "pattern": "My cash payment is wrong.",
+                "feedback": "The new receipt says CARD, not CASH."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **I paid by card for one locker. My receipt says six fifty, but my account shows nine fifty.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Thank you. Was the payment by cash or by card? And did you rent one locker or two?",
+          "audio": {
+            "text": "Thank you. Was the payment by cash or by card? And did you rent one locker or two?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "verify correct payment method and quantity",
+            "required": true,
+            "accepted": [
+              "I paid by card for one locker, not two.",
+              "It was one locker, and I paid by card.",
+              "By card. I only rented one locker."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I paid cash for two lockers.",
+                "feedback": "The receipt shows one locker paid by card."
+              },
+              {
+                "pattern": "Yes.",
+                "feedback": "Give both the payment method and number of lockers."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **I paid by card for one locker, not two.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I can see the receipt. What question would help us check the wrong amount?",
+          "audio": {
+            "text": "I can see the receipt. What question would help us check the wrong amount?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask one verification question linked to account mistake",
+            "required": true,
+            "accepted": [
+              "Could you check why my card shows $9.50 instead of $6.50?",
+              "Could you check the $9.50 card charge, please?",
+              "Can you check the receipt against the card payment, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Why did you steal my money?",
+                "feedback": "Use a calm verification question about the incorrect amount."
+              },
+              {
+                "pattern": "Is it sunny today?",
+                "feedback": "Ask to check the payment or amount."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Could you check why my card shows $9.50 instead of $6.50?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "The receipt is right. The card charge was three dollars too high. How would you like us to correct it?",
+          "audio": {
+            "text": "The receipt is right. The card charge was three dollars too high. How would you like us to correct it?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "politely request reasonable three-dollar refund",
+            "required": true,
+            "accepted": [
+              "I’d like a refund of the extra $3 to my card, please.",
+              "Could you refund the extra three dollars, please?",
+              "Could you correct the card payment and return $3?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Please return all $9.50.",
+                "feedback": "You used the locker, so request only the extra $3."
+              },
+              {
+                "pattern": "Give me another locker.",
+                "feedback": "A second locker does not fix the incorrect charge."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **I’d like a refund of the extra $3 to my card, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Yes. We will return the extra three dollars to your card by Monday. You do not have to come back.",
+          "audio": {
+            "text": "Yes. We will return the extra three dollars to your card by Monday. You do not have to come back.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the correction amount timing and necessary action",
+            "required": true,
+            "accepted": [
+              "Thank you. So three dollars will return to my card by Monday, and I do not need to come back?",
+              "Thanks. Will the extra $3 be back on my card by Monday? Do I need to do anything?",
+              "Okay, the extra three dollars will go back to my card by Monday. Thank you."
+            ],
+            "near_misses": [
+              {
+                "pattern": "So all nine fifty comes back by Monday?",
+                "feedback": "The desk is returning only the extra $3."
+              },
+              {
+                "pattern": "Goodbye.",
+                "feedback": "First confirm the amount and when it will return."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Thank you. So three dollars will return to my card by Monday, and I do not need to come back?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Exactly. Please keep the receipt and check your card on Monday. Thank you for telling us.",
+          "audio": {
+            "text": "Exactly. Please keep the receipt and check your card on Monday. Thank you for telling us.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "different natural A2 response communicates the same figures, card method, verifying question or correction",
+          "response": "Accept all appropriate clear meaning-equivalent responses, contractions, dollar/cents spoken variants and mild mistakes that do not change payment facts."
+        },
+        {
+          "when": "partial answer or near miss",
+          "response": "Give one concise targeted hint and retry only that learner turn."
+        }
+      ],
+      "success_criteria": [
+        "distinguish $6.50 correct total from $9.50 card charge and mention card method",
+        "clarify exactly one locker rental",
+        "ask a verification question about the charge",
+        "request only the extra $3 politely",
+        "confirm return to same card by Monday, including whether another visit is necessary"
+      ],
+      "not_required": [
+        "any specialist banking term",
+        "perfect pronunciation or accent",
+        "long compound sentences",
+        "previous practice-script wording"
+      ],
+      "can_do_rubric": {
+        "3": "Independently explains correct total and charged amount, answers verification, requests $3 refund politely and confirms timing and action.",
+        "2": "Explains the two figures and card method, asks verification question, makes feasible request, and confirms the outcome with small repairs.",
+        "1": "Partly identifies a mismatch but omits payment method, key amounts, verification, or feasible correction after support.",
+        "0": "Cannot identify charge error or request a workable solution."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You distinguished the receipt total from the card charge and requested only the extra amount."
+        ],
+        "improvement": [
+          {
+            "when": "wrong method or amount",
+            "text": "The receipt says CARD $6.50; the account says $9.50."
+          },
+          {
+            "when": "quantity wrong",
+            "text": "The new receipt is for only one locker."
+          },
+          {
+            "when": "verification missing",
+            "text": "Ask the worker to check the $9.50 card charge against the $6.50 receipt."
+          },
+          {
+            "when": "refund too large",
+            "text": "Ask for the extra $3, not for all $9.50."
+          },
+          {
+            "when": "next step missing",
+            "text": "Confirm the $3 will return to the same card by Monday and no new visit is needed."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "payment_record_reading",
+        "screens": [
+          "A2-C26-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "difference_calculation",
+        "screens": [
+          "A2-C26-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "verification_request_form",
+        "screens": [
+          "A2-C26-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "polite_customer_message",
+        "screens": [
+          "A2-C26-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C26-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C26-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can solve a payment mistake",
+      "body": "You read the new receipt and account notice, explained the correct and charged amounts, asked for a fair correction, and confirmed the next step."
+    },
+    "passed": {
+      "title": "You can ask customer service for a fair correction",
+      "can_do_list": [
+        "Read the payment method and total on a receipt",
+        "Explain what was charged incorrectly",
+        "Ask politely for the extra amount to be returned",
+        "Confirm when and how the correction will happen"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 26"
+    },
+    "not_yet": {
+      "title": "Practise only the missing part",
+      "retry_targets": [
+        {
+          "when": "scored_screen A2-C26-L06-S03 incorrect",
+          "focus_card": "The receipt shows one locker, CARD and $6.50. The account notice lists a $9.50 card charge.",
+          "retry": "micro",
+          "cta": "Read both records again"
+        },
+        {
+          "when": "scored_screen A2-C26-L06-S04 incorrect",
+          "focus_card": "The service cost $6.50, but the charge is $9.50. Only the $3 difference is extra.",
+          "retry": "micro",
+          "cta": "Check the difference again"
+        },
+        {
+          "when": "scored_screen A2-C26-L06-S05 incorrect",
+          "focus_card": "A polite checking request begins Could you check ...? and ends with please.",
+          "retry": "micro",
+          "cta": "Build the question again"
+        },
+        {
+          "when": "scored_screen A2-C26-L06-S06 incorrect",
+          "focus_card": "Your message needs one locker, both amounts, the CARD method and a polite request to return the extra $3.",
+          "retry": "micro",
+          "cta": "Rewrite the service request"
+        },
+        {
+          "when": "learner_move explain new overcharge with expected total and card method did not match",
+          "focus_card": "I paid by card for one locker. My receipt says six fifty, but my account shows nine fifty.",
+          "retry": "part",
+          "cta": "Practise: explain new overcharge with expected total and card method"
+        },
+        {
+          "when": "learner_move verify correct payment method and quantity did not match",
+          "focus_card": "I paid by card for one locker, not two.",
+          "retry": "part",
+          "cta": "Practise: verify correct payment method and quantity"
+        },
+        {
+          "when": "learner_move ask one verification question linked to account mistake did not match",
+          "focus_card": "Could you check why my card shows $9.50 instead of $6.50?",
+          "retry": "part",
+          "cta": "Practise: ask one verification question linked to account mistake"
+        },
+        {
+          "when": "learner_move politely request reasonable three-dollar refund did not match",
+          "focus_card": "I’d like a refund of the extra $3 to my card, please.",
+          "retry": "part",
+          "cta": "Practise: politely request reasonable three-dollar refund"
+        },
+        {
+          "when": "learner_move confirm the correction amount timing and necessary action did not match",
+          "focus_card": "Thank you. So three dollars will return to my card by Monday, and I do not need to come back?",
+          "retry": "part",
+          "cta": "Practise: confirm the correction amount timing and necessary action"
+        }
+      ]
+    }
+  }
+}

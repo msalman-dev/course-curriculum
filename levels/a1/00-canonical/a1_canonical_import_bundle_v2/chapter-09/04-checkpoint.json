@@ -1,0 +1,466 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C09-L04",
+  "chapter_id": "A1-C09",
+  "position": 4,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About Your Day",
+  "learner_promise": "Show that you can describe a simple daily routine and ask about someone else's day.",
+  "micro_objective": "Demonstrate the Chapter 9 can-do through routine vocabulary, part-of-day phrases, listening, and a short routine conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "wake up",
+    "get up",
+    "work",
+    "study",
+    "go home",
+    "sleep",
+    "in the morning",
+    "in the afternoon",
+    "in the evening",
+    "at night",
+    "What do you do...?"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 9 checkpoint.",
+    "recap": [
+      "describe a morning routine",
+      "describe an afternoon or evening routine",
+      "ask What do you do...?",
+      "talk about a normal day"
+    ],
+    "next_preview": "Next: Chapter 10 — Talking About Time and Dates",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C09-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 9 checkpoint",
+      "subtitle": "Talking About Your Day",
+      "body": "Check a few routine actions and questions, then have a short conversation about a normal day."
+    },
+    {
+      "id": "A1-C09-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which three parts of Maya's day do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "I wake up in the morning. I study in the afternoon. I go home in the evening.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "wake up → study → go home",
+          "correct": true,
+          "feedback": "Correct. Maya says she **wakes up**, **studies**, then **goes home**."
+        },
+        {
+          "text": "study → sleep → work",
+          "correct": false,
+          "feedback": "The correct sequence is **wake up → study → go home**."
+        },
+        {
+          "text": "go home → wake up → study",
+          "correct": false,
+          "feedback": "The correct sequence is **wake up → study → go home**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C09-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask about Leo's morning routine. What do you say?",
+      "options": [
+        {
+          "text": "What do you do in the morning?",
+          "correct": true,
+          "feedback": "Correct. This asks about his morning routine."
+        },
+        {
+          "text": "How are you?",
+          "correct": false,
+          "feedback": "That asks how someone feels."
+        },
+        {
+          "text": "What do you do in the evening?",
+          "correct": false,
+          "feedback": "That asks about the evening."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C09-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You stop sleeping. Which action is it?",
+      "options": [
+        {
+          "text": "wake up",
+          "correct": true,
+          "feedback": "Correct. **Wake up** means stop sleeping."
+        },
+        {
+          "text": "get up",
+          "correct": false,
+          "feedback": "**Get up** means leave the bed."
+        },
+        {
+          "text": "go home",
+          "correct": false,
+          "feedback": "That means return home."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C09-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "When does Leo work?",
+      "stimulus": {
+        "audio": {
+          "text": "I work in the afternoon.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "in the afternoon",
+          "correct": true,
+          "feedback": "Correct. Leo works **in the afternoon**."
+        },
+        {
+          "text": "in the morning",
+          "correct": false,
+          "feedback": "Leo says **in the afternoon**."
+        },
+        {
+          "text": "at night",
+          "correct": false,
+          "feedback": "Leo says **in the afternoon**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C09-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C09-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C09-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C09-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C09-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Talk about a normal day",
+      "situation": "You and Alex compare a normal day. You can use an imaginary routine.",
+      "learner_role": "Describe two parts of your day and ask Alex about one part of his day.",
+      "goal": "Say a morning routine, say an evening routine, and ask one What do you do...? question.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly classmate comparing a normal day with you."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I wake up in the morning.",
+        "I work in the morning.",
+        "I study in the morning.",
+        "I go home in the evening.",
+        "I work in the evening.",
+        "I study in the evening.",
+        "I sleep at night.",
+        "What do you do in the afternoon?",
+        "What do you do in the evening?"
+      ],
+      "forbidden_topics": [
+        "exact clock times",
+        "dates",
+        "detailed work information",
+        "detailed food information"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask morning",
+          "text": "What do you do in the morning?",
+          "audio": {
+            "text": "What do you do in the morning?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe morning routine",
+            "required": true,
+            "accepted": [
+              "I wake up in the morning.",
+              "I work in the morning.",
+              "I study in the morning."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I wake up.",
+                "feedback": "Add the part of the day: **I wake up in the morning.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I wake up in the morning.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask evening",
+          "text": "What do you do in the evening?",
+          "audio": {
+            "text": "What do you do in the evening?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe evening routine",
+            "required": true,
+            "accepted": [
+              "I go home in the evening.",
+              "I work in the evening.",
+              "I study in the evening."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I go home.",
+                "feedback": "Add the part of the day: **I go home in the evening.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I go home in the evening.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Alex about afternoon",
+            "required": true,
+            "accepted": [
+              "What do you do in the afternoon?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you do in the afternoon?",
+                "feedback": "Add **do**: **What do you do in the afternoon?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you do in the afternoon?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer afternoon",
+          "text": "I work in the afternoon.",
+          "audio": {
+            "text": "I work in the afternoon.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Thanks. That's my normal day.",
+          "audio": {
+            "text": "Thanks. That's my normal day.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct Chapter 9 routine answer for the requested part of the day",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner described a morning routine",
+        "learner described an evening routine",
+        "learner asked Alex about his afternoon"
+      ],
+      "not_required": [
+        "exact times",
+        "dates",
+        "a long description",
+        "third-person routine grammar"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described your routine and asked about another person's day."
+        ],
+        "improvement": [
+          {
+            "when": "question form failed",
+            "text": "Use **What do you do in the afternoon?**"
+          },
+          {
+            "when": "part-of-day phrase missing",
+            "text": "Add **in the morning**, **in the afternoon**, or **in the evening**."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C09-L04-S03",
+          "A1-C09-L04-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C09-L04-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C09-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C09-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C09-L04-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can describe a simple normal day and ask about another person's routine."
+    },
+    "passed": {
+      "title": "You can talk about your day",
+      "can_do_list": [
+        "Describe simple routine actions",
+        "Use parts of the day",
+        "Ask What do you do...?",
+        "Compare a normal day"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 9"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not describe a morning routine",
+          "focus_card": "I wake up in the morning.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe an evening routine",
+          "focus_card": "I go home in the evening.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask about Alex's afternoon",
+          "focus_card": "What do you do in the afternoon?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "checks": [
+    "25 chapters / 156 unique lesson IDs; all counts agree",
+    "All 150 v0.3 outlines retained with a crosswalk; exactly six additions",
+    "All seven existing C01 IDs/titles/objectives preserved",
+    "All A2 prerequisites refer to actual outline IDs; B1 chapter dependencies point backwards",
+    "Integration/mission/checkpoint lessons introduce no core language",
+    "40 feature pathways use existing lesson IDs; immediate/later stages are chronologically valid",
+    "All feature source IDs and nine B2 handoff source references exist",
+    "25 lexical-family records point to valid development/retrieval anchors",
+    "423 unique source rows accounted for with explicit scope/status",
+    "All staged JSON parses"
+  ],
+  "limits": [
+    "Curriculum design integrity only",
+    "No live schema/matcher/import/audio/browser validation",
+    "No learner performance or full-content certification"
+  ],
+  "counts": {
+    "chapters": 25,
+    "outlines": 156,
+    "added_outlines": 6,
+    "source_rows": 423,
+    "feature_pathways": 40,
+    "lexical_families": 25,
+    "b2_handoff_requirements": 9
+  }
+}

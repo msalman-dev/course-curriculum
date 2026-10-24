@@ -1,0 +1,544 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C03-L06",
+  "chapter_id": "A1-C03",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Sharing Your Details",
+  "learner_promise": "Show that you can use numbers and exchange basic personal details.",
+  "micro_objective": "Demonstrate the Chapter 3 can-do by understanding key personal numbers and exchanging name, age, phone and email information.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "numbers 0–100",
+    "What's your name?",
+    "I'm...",
+    "How old are you?",
+    "What's your phone number?",
+    "What's your email address?",
+    "It's...",
+    "at",
+    "dot"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 3 checkpoint.",
+    "recap": [
+      "Understand useful personal numbers",
+      "Give your age, phone number and email address",
+      "Ask for a phone number"
+    ],
+    "next_preview": "Next: Chapter 4 — Getting Help in English",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C03-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 3 checkpoint",
+      "subtitle": "Sharing Your Details",
+      "body": "First, check a few useful numbers and questions. Then complete a short conversation."
+    },
+    {
+      "id": "A1-C03-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which phone number do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "My phone number is zero seven one, four zero five, two eight six.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "071 405 286",
+          "correct": true,
+          "feedback": "Correct. The phone number is **071 405 286**."
+        },
+        {
+          "text": "071 450 286",
+          "correct": false,
+          "feedback": "The correct number is **071 405 286**."
+        },
+        {
+          "text": "071 405 268",
+          "correct": false,
+          "feedback": "The correct number is **071 405 286**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C03-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How old is Mia?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm thirty-two.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "32",
+          "correct": true,
+          "feedback": "Correct. Mia says **I'm 32.**"
+        },
+        {
+          "text": "23",
+          "correct": false,
+          "feedback": "Mia says **32 — thirty-two**."
+        },
+        {
+          "text": "13",
+          "correct": false,
+          "feedback": "Mia says **32 — thirty-two**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C03-L06-S04",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the email question in order.",
+      "mode": "words",
+      "items": [
+        "email",
+        "address?",
+        "What's",
+        "your"
+      ],
+      "correct_orders": [
+        [
+          "What's",
+          "your",
+          "email",
+          "address?"
+        ]
+      ],
+      "feedback_correct": "Correct. **What's your email address?**",
+      "feedback_incorrect": "The correct question is **What's your email address?**"
+    },
+    {
+      "id": "A1-C03-L06-S05",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the email",
+      "prompt": "Write: mia at study dot com.",
+      "support": {
+        "kind": "keywords",
+        "text": "mia · at · study · dot · com"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "mia@study.com"
+      ],
+      "near_misses": [
+        {
+          "pattern": "mia@studycom",
+          "feedback": "The correct email is **mia@study.com**."
+        },
+        {
+          "pattern": "miastudy.com",
+          "feedback": "The correct email is **mia@study.com**."
+        }
+      ],
+      "feedback_success": "Correct. **mia@study.com**.",
+      "allow_retry": false,
+      "feedback_no_match": "The correct email is **mia@study.com**."
+    },
+    {
+      "id": "A1-C03-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C03-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C03-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C03-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C03-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Personal details checkpoint",
+      "situation": "You join a beginner study group. Alex checks your practice details and then asks you to request his phone number.",
+      "learner_role": "You are a new study-group member using practice details.",
+      "goal": "Give your name, age, practice phone number and practice email address, then ask Alex for his phone number.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly study-group organiser. Clear and brief."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Hi.",
+        "Hello.",
+        "I'm...",
+        "My name is...",
+        "How old are you?",
+        "I'm...",
+        "I'm ... years old.",
+        "What's your phone number?",
+        "It's...",
+        "What's your email address?"
+      ],
+      "forbidden_topics": [
+        "family",
+        "jobs",
+        "hobbies",
+        "street addresses",
+        "dates"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask name",
+          "text": "Hi. I'm Alex. What's your name?",
+          "audio": {
+            "text": "Hi. I'm Alex. What's your name?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello).] (I'm|I am) {name}.",
+              "[(Hi|Hello).] My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{name}.",
+                "feedback": "Use a full introduction: **I'm Noor.**"
+              }
+            ],
+            "feedback_no_match": "Say your name: **I'm Noor.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask age",
+          "text": "How old are you?",
+          "audio": {
+            "text": "How old are you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give age",
+            "required": true,
+            "accepted": [
+              "(I'm|I am) {age}.",
+              "(I'm|I am) {age} years old.",
+              "{age}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I {age}.",
+                "feedback": "Add **am**: **I'm 25.**"
+              }
+            ],
+            "feedback_no_match": "Say a practice age: **I'm 25.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask phone",
+          "text": "What's your phone number?",
+          "audio": {
+            "text": "What's your phone number?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give phone",
+            "required": true,
+            "accepted": [
+              "(It's|It is) {phone}.",
+              "My phone number is {phone}.",
+              "{phone}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My phone number {phone}.",
+                "feedback": "Add **is**: **My phone number is 071 405 286.**"
+              }
+            ],
+            "feedback_no_match": "Give a practice number: **It's 071 405 286.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask email",
+          "text": "What's your email address?",
+          "audio": {
+            "text": "What's your email address?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give email",
+            "required": true,
+            "accepted": [
+              "(It's|It is) {email}.",
+              "My email address is {email}.",
+              "{email}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My email address {email}.",
+                "feedback": "Add **is**: **My email address is maya@study.com.**"
+              }
+            ],
+            "feedback_no_match": "Give a practice email: **It's maya@study.com.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "request learner question",
+          "text": "Now ask for my phone number.",
+          "audio": {
+            "text": "Now ask for my phone number.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask phone number",
+            "required": true,
+            "accepted": [
+              "What's your phone number?",
+              "What is your phone number?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Your phone number?",
+                "feedback": "Use the full question: **What's your phone number?**"
+              },
+              {
+                "pattern": "What's phone number?",
+                "feedback": "Add **your**: **What's your phone number?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What's your phone number?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give phone number",
+          "text": "It's 071 555 240.",
+          "audio": {
+            "text": "It's zero seven one, five five five, two four zero.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives extra correct Chapters 1 to 3 information",
+          "response": "accept the extra information and continue"
+        },
+        {
+          "when": "learner uses real-looking personal details",
+          "response": "accept them without commenting on whether they are real"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave a name",
+        "learner gave an age",
+        "learner gave a phone number",
+        "learner gave an email address",
+        "learner asked Alex for his phone number"
+      ],
+      "not_required": [
+        "using real personal information",
+        "using contractions",
+        "asking Alex for his email address"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave your personal details and asked for a phone number."
+        ],
+        "improvement": [
+          {
+            "when": "age turn did not match",
+            "text": "Use **I'm...** to say an age."
+          },
+          {
+            "when": "phone turn did not match",
+            "text": "Give the digits after **It's...**"
+          },
+          {
+            "when": "email turn did not match",
+            "text": "Use **at** and **dot** when you say an email address."
+          },
+          {
+            "when": "phone question did not match",
+            "text": "Ask **What's your phone number?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C03-L06-S03",
+          "A1-C03-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C03-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C03-L06-S04"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C03-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C03-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can use numbers and exchange basic personal details in a short conversation."
+    },
+    "passed": {
+      "title": "You can share your details",
+      "can_do_list": [
+        "Understand useful personal numbers",
+        "Give your age, phone number and email address",
+        "Ask for a phone number"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 3"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not complete the age turn",
+          "focus_card": "I'm 25.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the phone-number turn",
+          "focus_card": "It's 071 405 286.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the email turn",
+          "focus_card": "It's maya@study.com.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for Alex's phone number",
+          "focus_card": "What's your phone number?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical phone-number listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "email question or written email item is wrong and the other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

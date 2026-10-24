@@ -1,0 +1,373 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C21-L03",
+  "chapter_id": "A1-C21",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Explaining What's Wrong",
+  "learner_promise": "Ask what's wrong and give a short answer about a simple health problem.",
+  "micro_objective": "Use What's wrong? with My ... hurts, I have a cold, and I don't feel well.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What's wrong?",
+      "My head hurts.",
+      "My stomach hurts.",
+      "I have a cold.",
+      "I don't feel well."
+    ],
+    "exposure": [
+      "Are you okay?"
+    ]
+  },
+  "recycled_language": [
+    "head",
+    "stomach",
+    "back",
+    "cold",
+    "My ... hurts."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask what's wrong and answer with a simple problem.",
+    "recap": [
+      "What's wrong?",
+      "My head hurts.",
+      "I have a cold.",
+      "I don't feel well."
+    ],
+    "next_preview": "Next: ask for simple help when you need it.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C21-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 21 · Lesson 3",
+      "title": "Explaining What's Wrong",
+      "subtitle": "Ask about a problem and answer in one short sentence.",
+      "image": {
+        "id": "a1-c21-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo checking on Mia in a calm everyday setting while Mia holds one hand lightly near her stomach to indicate discomfort. Keep the scene non-graphic. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask What's wrong?",
+        "Answer with My ... hurts",
+        "Answer with a general illness phrase"
+      ]
+    },
+    {
+      "id": "A1-C21-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "What's wrong?",
+      "instruction": "Listen to Leo and Mia.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Are you okay?",
+          "audio": {
+            "text": "Are you okay?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Not really.",
+          "audio": {
+            "text": "Not really.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "What's wrong?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "My stomach hurts.",
+          "audio": {
+            "text": "My stomach hurts.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "My stomach hurts."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C21-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask or answer",
+      "items": [
+        {
+          "label": "ask about the problem",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "say the problem",
+          "text": "My head hurts.",
+          "audio": {
+            "text": "My head hurts.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **What's wrong?** to ask about the problem. Answer with one short health sentence."
+    },
+    {
+      "id": "A1-C21-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What's wrong with Alex?",
+      "stimulus": {
+        "audio": {
+          "text": "I have a cold.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "a cold",
+          "correct": true,
+          "feedback": "Correct. Alex says **I have a cold.**"
+        },
+        {
+          "text": "a leg problem",
+          "correct": false,
+          "feedback": "Alex says **I have a cold.**"
+        },
+        {
+          "text": "fine",
+          "correct": false,
+          "feedback": "Alex says **I have a cold.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone says “I don't feel well.” What is a natural simple question?",
+      "options": [
+        {
+          "text": "What's wrong?",
+          "correct": true,
+          "feedback": "Yes. **What's wrong?** is a simple way to ask about the problem."
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "That is a price question."
+        },
+        {
+          "text": "Where is the station?",
+          "correct": false,
+          "feedback": "That asks for a place."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say the question as one chunk",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "What's wrong?",
+        "audio": {
+          "text": "What's wrong?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "linking",
+        "marked_text": "What's_wrong?"
+      },
+      "tip": "Keep the two words connected in natural speech.",
+      "record": true,
+      "accepted": [
+        "What's wrong?"
+      ],
+      "feedback_clear": "Good. The question sounded natural and clear.",
+      "near_misses": [
+        {
+          "pattern": "What wrong?",
+          "feedback": "Include **'s**: **What's wrong?**"
+        }
+      ],
+      "feedback_no_match": "Say: **What's wrong?**"
+    },
+    {
+      "id": "A1-C21-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about the problem",
+      "situation": "Maya says she doesn't feel well.",
+      "partner": {
+        "audio": {
+          "text": "I don't feel well.",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Ask what the problem is.",
+      "support": {
+        "kind": "frame",
+        "text": "What's ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "What's wrong?",
+        "What is wrong?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "What wrong?",
+          "feedback": "Use **What's wrong?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about the problem.",
+      "feedback_no_match": "Ask: **What's wrong?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C21-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and answer",
+      "situation": "You and Maya use imaginary health problems.",
+      "goal": "Ask Maya what's wrong, then answer the same question yourself.",
+      "phrase_bank": [
+        "What's wrong?",
+        "My head hurts.",
+        "My stomach hurts.",
+        "I have a cold.",
+        "I don't feel well."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask Maya problem",
+            "required": true,
+            "accepted": [
+              "What's wrong?",
+              "What is wrong?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What wrong?",
+                "feedback": "Use **What's wrong?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What's wrong?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "My head hurts.",
+          "audio": {
+            "text": "My head hurts.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And you? What's wrong?",
+          "audio": {
+            "text": "And you? What's wrong?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give own imaginary problem",
+            "required": true,
+            "accepted": [
+              "My head hurts.",
+              "My back hurts.",
+              "My stomach hurts.",
+              "My arm hurts.",
+              "My leg hurts.",
+              "My foot hurts.",
+              "I have a cold.",
+              "I don't feel well.",
+              "I feel sick."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Head.",
+                "feedback": "Use a full sentence: **My head hurts.**"
+              }
+            ],
+            "feedback_no_match": "Try: **My head hurts.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about a simple health problem.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

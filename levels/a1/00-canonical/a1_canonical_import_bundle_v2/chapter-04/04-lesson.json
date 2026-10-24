@@ -1,0 +1,433 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C04-L04",
+  "chapter_id": "A1-C04",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Asking for Simple Help",
+  "learner_promise": "Learn to ask for simple help politely.",
+  "micro_objective": "Use Can you help me, please? and Can I use this? and understand a few simple instructions.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Can you help me, please?",
+      "Can I use this?",
+      "Sure."
+    ],
+    "exposure": [
+      "Listen.",
+      "Repeat.",
+      "Write your name.",
+      "Open it."
+    ]
+  },
+  "recycled_language": [
+    "please",
+    "I don't understand.",
+    "Can you say that again, please?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask for simple help politely.",
+    "recap": [
+      "Can you help me, please?",
+      "Can I use this?",
+      "Sure."
+    ],
+    "next_preview": "Next: handle a complete communication problem.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C04-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 4 · Lesson 4",
+      "title": "Asking for Simple Help",
+      "subtitle": "Ask for help politely and understand simple instructions.",
+      "image": {
+        "id": "a1-c04-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo asks Mia for help with a simple blank form and a pen in a friendly study setting. Use approved character references. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask for help",
+        "Ask to use something",
+        "Understand simple instructions"
+      ]
+    },
+    {
+      "id": "A1-C04-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Can you help me?",
+      "instruction": "Listen to Leo and Mia.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Can you help me, please?",
+          "audio": {
+            "text": "Can you help me, please?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Can you help me, please?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Sure.",
+          "audio": {
+            "text": "Sure.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Sure."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Can I use this pen?",
+          "audio": {
+            "text": "Can I use this pen?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Can I use this pen?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, of course.",
+          "audio": {
+            "text": "Yes, of course.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C04-L04-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for help",
+      "target": {
+        "text": "Can you help me, please?",
+        "audio": {
+          "text": "Can you help me, please?",
+          "speaker": "leo"
+        }
+      },
+      "meaning": "Use this when you need simple help.",
+      "example": {
+        "text": "Can you help me?",
+        "audio": {
+          "text": "Can you help me?",
+          "speaker": "leo"
+        }
+      },
+      "note": "Please makes the request more polite."
+    },
+    {
+      "id": "A1-C04-L04-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask to use something",
+      "target": {
+        "text": "Can I use this?",
+        "audio": {
+          "text": "Can I use this?",
+          "speaker": "mia"
+        }
+      },
+      "meaning": "Use this to ask permission to use something.",
+      "example": {
+        "text": "Can I use this pen?",
+        "audio": {
+          "text": "Can I use this pen?",
+          "speaker": "mia"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A1-C04-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Mia ask you to do?",
+      "stimulus": {
+        "audio": {
+          "text": "Write your name.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "Write your name",
+          "correct": true,
+          "feedback": "Yes. Mia says **Write your name.**"
+        },
+        {
+          "text": "Say your age",
+          "correct": false,
+          "feedback": "Mia says **Write your name.**"
+        },
+        {
+          "text": "Give your phone number",
+          "correct": false,
+          "feedback": "Mia says **Write your name.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Alex ask you to do?",
+      "stimulus": {
+        "audio": {
+          "text": "Repeat.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Say it again",
+          "correct": true,
+          "feedback": "Yes. **Repeat** means say it again."
+        },
+        {
+          "text": "Write it",
+          "correct": false,
+          "feedback": "**Repeat** means say it again."
+        },
+        {
+          "text": "Open it",
+          "correct": false,
+          "feedback": "**Repeat** means say it again."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L04-S07",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the request in order.",
+      "mode": "words",
+      "items": [
+        "help",
+        "please?",
+        "you",
+        "me,",
+        "Can"
+      ],
+      "correct_orders": [
+        [
+          "Can",
+          "you",
+          "help",
+          "me,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Yes. **Can you help me, please?**",
+      "feedback_incorrect": "Start with **Can you...**"
+    },
+    {
+      "id": "A1-C04-L04-S08",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A polite request",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Can you help me, please?",
+        "audio": {
+          "text": "Can you help me, please?",
+          "speaker": "maya"
+        }
+      },
+      "focus": {
+        "kind": "polite_request_intonation",
+        "marked_text": "Can you **help me**, please?"
+      },
+      "tip": "Keep the request friendly, not too strong.",
+      "record": true,
+      "accepted": [
+        "Can you help me, please?",
+        "Can you help me?"
+      ],
+      "feedback_clear": "Good. The request sounded friendly.",
+      "near_misses": [
+        {
+          "pattern": "Help me.",
+          "feedback": "Use the polite question: **Can you help me, please?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Can you help me, please?**"
+    },
+    {
+      "id": "A1-C04-L04-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for help",
+      "situation": "You need help with a form.",
+      "partner": {
+        "audio": {
+          "text": "Hi. Can I help?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Ask Mia for help.",
+      "support": {
+        "kind": "keywords",
+        "text": "can · you · help · me · please"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Can you help me, please?",
+        "Can you help me?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Help me.",
+          "feedback": "Use the polite question: **Can you help me, please?**"
+        }
+      ],
+      "feedback_success": "Good. You asked for help politely.",
+      "feedback_no_match": "Ask: **Can you help me, please?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C04-L04-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Short conversation",
+      "situation": "You need a pen to complete a form.",
+      "goal": "Ask for help and ask to use the pen.",
+      "phrase_bank": [
+        "Can you help me, please?",
+        "Can I use this pen?",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Hi. Do you need help?",
+          "audio": {
+            "text": "Hi. Do you need help?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use a polite question: **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Sure.",
+          "audio": {
+            "text": "Sure.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask to use pen",
+            "required": true,
+            "accepted": [
+              "Can I use this pen?",
+              "Can I use the pen?",
+              "Can I use this?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Use this pen?",
+                "feedback": "Start with **Can I...**: **Can I use this pen?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can I use this pen?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, of course.",
+          "audio": {
+            "text": "Yes, of course.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked for help and permission politely.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

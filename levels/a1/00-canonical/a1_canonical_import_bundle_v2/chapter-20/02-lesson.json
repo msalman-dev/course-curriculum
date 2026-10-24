@@ -1,0 +1,367 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C20-L02",
+  "chapter_id": "A1-C20",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking About the Weather",
+  "learner_promise": "Ask someone about the weather and answer simple weather questions.",
+  "micro_objective": "Use What's the weather like?, Is it...?, Yes, it is., and No, it isn't.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What's the weather like?",
+      "Is it sunny?",
+      "Is it rainy?",
+      "Is it windy?",
+      "Is it hot?",
+      "Is it cold?",
+      "Yes, it is.",
+      "No, it isn't."
+    ],
+    "exposure": [
+      "How's the weather?"
+    ]
+  },
+  "recycled_language": [
+    "sunny",
+    "rainy",
+    "cloudy",
+    "windy",
+    "hot",
+    "cold",
+    "today"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask about the weather and answer a simple yes-or-no weather question.",
+    "recap": [
+      "What's the weather like?",
+      "It's cloudy today.",
+      "Is it windy?",
+      "No, it isn't."
+    ],
+    "next_preview": "Next: talk about weather in different seasons.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C20-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 20 · Lesson 2",
+      "title": "Asking About the Weather",
+      "subtitle": "Ask an open weather question or check one detail.",
+      "image": {
+        "id": "a1-c20-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Mia talking outside while looking at a cloudy sky with some wind moving nearby trees. Use approved character references. No readable signs or text. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask What's the weather like?",
+        "Ask Is it...?",
+        "Use short yes/no answers"
+      ]
+    },
+    {
+      "id": "A1-C20-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A weather question",
+      "instruction": "Listen to Leo and Mia.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "What's the weather like?",
+          "audio": {
+            "text": "What's the weather like?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "What's the weather like?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "It's cloudy today.",
+          "audio": {
+            "text": "It's cloudy today.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Is it windy?",
+          "audio": {
+            "text": "Is it windy?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Is it windy?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "No, it isn't.",
+          "audio": {
+            "text": "No, it isn't.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "No, it isn't."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C20-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Open question or yes/no question?",
+      "items": [
+        {
+          "label": "describe the weather",
+          "text": "What's the weather like?",
+          "audio": {
+            "text": "What's the weather like?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "check one detail",
+          "text": "Is it windy?",
+          "audio": {
+            "text": "Is it windy?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **What's the weather like?** for an open description. Use **Is it...?** to check one weather detail."
+    },
+    {
+      "id": "A1-C20-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want a general weather description. Which question fits?",
+      "options": [
+        {
+          "text": "What's the weather like?",
+          "correct": true,
+          "feedback": "Yes. This asks for a general description."
+        },
+        {
+          "text": "Is it windy?",
+          "correct": false,
+          "feedback": "That checks only one weather detail."
+        },
+        {
+          "text": "Where is the weather?",
+          "correct": false,
+          "feedback": "Use **What's the weather like?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Is it rainy?",
+      "stimulus": {
+        "audio": {
+          "text": "Is it rainy? Yes, it is.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. **Yes, it is.**"
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Maya says **Yes, it is.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Use a clear question voice",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Is it windy? Is it cold?",
+        "audio": {
+          "text": "Is it windy? Is it cold?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Is it windy? ↗  Is it cold? ↗"
+      },
+      "tip": "A gentle rise helps make these short yes/no questions clear.",
+      "record": true,
+      "accepted": [
+        "Is it windy? Is it cold?"
+      ],
+      "feedback_clear": "Good. The questions sounded clear.",
+      "near_misses": [
+        {
+          "pattern": "Windy? Cold?",
+          "feedback": "Use the full questions: **Is it windy? Is it cold?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Is it windy? Is it cold?**"
+    },
+    {
+      "id": "A1-C20-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about the weather",
+      "situation": "You are talking to Alex outside.",
+      "partner": {
+        "audio": {
+          "text": "Ask me about the weather.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask the open question.",
+      "support": {
+        "kind": "frame",
+        "text": "What's the ___ like?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "What's the weather like?",
+        "What is the weather like?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "What the weather like?",
+          "feedback": "Add **is**: **What's the weather like?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about the weather.",
+      "feedback_no_match": "Ask: **What's the weather like?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C20-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and check one detail",
+      "situation": "You ask Alex about an imaginary day.",
+      "goal": "Ask for the weather, then check whether it is windy.",
+      "phrase_bank": [
+        "What's the weather like?",
+        "Is it windy?",
+        "Yes, it is.",
+        "No, it isn't."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask general weather",
+            "required": true,
+            "accepted": [
+              "What's the weather like?",
+              "What is the weather like?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What weather like?",
+                "feedback": "Use **What's the weather like?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What's the weather like?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's sunny and hot.",
+          "audio": {
+            "text": "It's sunny and hot.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask windy",
+            "required": true,
+            "accepted": [
+              "Is it windy?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "It is windy?",
+                "feedback": "Use the question order: **Is it windy?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is it windy?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No, it isn't.",
+          "audio": {
+            "text": "No, it isn't.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked for a weather description and checked one detail.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

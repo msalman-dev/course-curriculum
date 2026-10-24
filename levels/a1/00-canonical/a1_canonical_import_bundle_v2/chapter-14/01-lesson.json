@@ -1,0 +1,359 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L01",
+  "chapter_id": "A1-C14",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Talking About Places in Town",
+  "learner_promise": "Name useful places you may need in a town.",
+  "micro_objective": "Recognise and use station, park, shop, bank, restaurant, and hotel in simple town descriptions.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "station",
+      "park",
+      "shop",
+      "bank",
+      "restaurant",
+      "hotel",
+      "There is a..."
+    ],
+    "exposure": [
+      "street"
+    ]
+  },
+  "recycled_language": [
+    "There is a...",
+    "near",
+    "next to"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can name several useful places in town.",
+    "recap": [
+      "There is a station.",
+      "There is a park.",
+      "There is a bank.",
+      "There is a restaurant."
+    ],
+    "next_preview": "Next: ask where a place is.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 14 · Lesson 1",
+      "title": "Talking About Places in Town",
+      "subtitle": "Meet useful places on a simple town map.",
+      "image": {
+        "id": "a1-c14-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean illustrated small-town street scene with a train station entrance, green park, small shop, bank building, restaurant, and hotel shown as visually distinct buildings or areas, without readable signs or labels. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Meet common places in context",
+        "Listen for place names",
+        "Use simple town descriptions"
+      ]
+    },
+    {
+      "id": "A1-C14-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Looking around town",
+      "instruction": "Listen to Maya and Leo notice three places.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "There is a station near here.",
+          "audio": {
+            "text": "There is a station near here.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "station"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "There is a park next to the station.",
+          "audio": {
+            "text": "There is a park next to the station.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "park"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "And there is a shop on this street.",
+          "audio": {
+            "text": "And there is a shop on this street.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "shop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C14-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which place do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "There is a station near here.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "station",
+          "correct": true,
+          "feedback": "Yes. You heard **station**."
+        },
+        {
+          "text": "park",
+          "correct": false,
+          "feedback": "Maya says **station**."
+        },
+        {
+          "text": "shop",
+          "correct": false,
+          "feedback": "Maya says **station**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A place for money",
+      "target": {
+        "text": "bank",
+        "audio": {
+          "text": "bank",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "a place where people keep or get money",
+      "example": {
+        "text": "There is a bank near the park.",
+        "audio": {
+          "text": "There is a bank near the park.",
+          "speaker": "alex"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c14-l01-bank",
+        "aspect": "1:1",
+        "brief": "A simple modern bank building with an ATM-like machine and people entering, but no readable logo, sign, or text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C14-L01-S05",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two more places",
+      "instruction": "Listen to Mia describe another street.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "There is a restaurant near the park.",
+          "audio": {
+            "text": "There is a restaurant near the park.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "restaurant"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "There is a hotel next to the restaurant.",
+          "audio": {
+            "text": "There is a hotel next to the restaurant.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "hotel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C14-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want a place to eat. Which place fits?",
+      "options": [
+        {
+          "text": "restaurant",
+          "correct": true,
+          "feedback": "Yes. A **restaurant** is a place to eat."
+        },
+        {
+          "text": "hotel",
+          "correct": false,
+          "feedback": "A hotel is a place to stay when travelling."
+        },
+        {
+          "text": "bank",
+          "correct": false,
+          "feedback": "A bank is for money."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L01-S07",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which place is next to the restaurant?",
+      "stimulus": {
+        "audio": {
+          "text": "There is a hotel next to the restaurant.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "hotel",
+          "correct": true,
+          "feedback": "Correct. The **hotel** is next to the restaurant."
+        },
+        {
+          "text": "station",
+          "correct": false,
+          "feedback": "Mia says **hotel**."
+        },
+        {
+          "text": "shop",
+          "correct": false,
+          "feedback": "Mia says **hotel**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L01-S08",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the place name",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "restaurant · hotel",
+        "audio": {
+          "text": "restaurant, hotel",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**RES**taurant · ho**TEL**"
+      },
+      "tip": "Keep the stressed part clear in each word.",
+      "record": true,
+      "accepted": [
+        "restaurant hotel"
+      ],
+      "feedback_clear": "Good. The place names were clear.",
+      "near_misses": [
+        {
+          "pattern": "restaurant",
+          "feedback": "Say both: **restaurant, hotel**."
+        }
+      ],
+      "feedback_no_match": "Say: **restaurant, hotel**."
+    },
+    {
+      "id": "A1-C14-L01-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Name a place in town",
+      "situation": "Imagine a simple town map.",
+      "partner": {
+        "audio": {
+          "text": "Tell me one place in the town.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Use one place from the lesson.",
+      "support": {
+        "kind": "frame",
+        "text": "There is a ___."
+      },
+      "secondary_text": "Use station, park, shop, bank, restaurant, or hotel.",
+      "accepted": [
+        "There is a station.",
+        "There is a park.",
+        "There is a shop.",
+        "There is a bank.",
+        "There is a restaurant.",
+        "There is a hotel."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Station.",
+          "feedback": "Use a full sentence: **There is a station.**"
+        }
+      ],
+      "feedback_success": "Good. You named a place in town.",
+      "feedback_no_match": "Try: **There is a station.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

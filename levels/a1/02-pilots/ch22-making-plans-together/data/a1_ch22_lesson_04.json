@@ -1,0 +1,346 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L04",
+  "chapter_id": "A1-C22",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Changing a Simple Plan",
+  "learner_promise": "Accept a plan, decline politely, or suggest another simple time.",
+  "micro_objective": "Use Sounds good, Sorry I can't, I'm busy, and How about...? to manage a basic plan.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Sounds good.",
+      "Good idea.",
+      "Sorry, I can't.",
+      "Sorry, I'm busy.",
+      "How about Sunday?",
+      "How about seven?",
+      "That's good for me."
+    ],
+    "exposure": [
+      "another time"
+    ]
+  },
+  "recycled_language": [
+    "Sunday",
+    "seven",
+    "busy",
+    "free"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can accept a plan or suggest another simple time when you are busy.",
+    "recap": [
+      "Sounds good.",
+      "Sorry, I'm busy.",
+      "How about Sunday?",
+      "That's good for me."
+    ],
+    "next_preview": "Next: make a whole plan in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 22 · Lesson 4",
+      "title": "Changing a Simple Plan",
+      "subtitle": "Respond naturally when the first suggestion does or doesn't work.",
+      "image": {
+        "id": "a1-c22-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex and Mia discussing plans while comparing two simple calendar-day cues and two clock cues, showing that one option does not work and another does. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "Accept a plan",
+        "Decline politely",
+        "Suggest another day or time"
+      ]
+    },
+    {
+      "id": "A1-C22-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Saturday doesn't work",
+      "instruction": "Listen to Mia and Alex find another day.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Let's meet on Saturday.",
+          "audio": {
+            "text": "Let's meet on Saturday.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Sorry, I'm busy.",
+          "audio": {
+            "text": "Sorry, I'm busy.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Sorry, I'm busy."
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "How about Sunday?",
+          "audio": {
+            "text": "How about Sunday?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "How about Sunday?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Sounds good.",
+          "audio": {
+            "text": "Sounds good.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Sounds good."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C22-L04-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Accept or change the plan",
+      "items": [
+        {
+          "label": "accept",
+          "text": "Sounds good.",
+          "audio": {
+            "text": "Sounds good.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "offer another option",
+          "text": "How about Sunday?",
+          "audio": {
+            "text": "How about Sunday?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "If the plan works, accept it. If not, you can politely offer another simple option."
+    },
+    {
+      "id": "A1-C22-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are busy on Saturday but free on Sunday. Which response helps continue the plan?",
+      "options": [
+        {
+          "text": "Sorry, I'm busy. How about Sunday?",
+          "correct": true,
+          "feedback": "Yes. You decline politely and offer another day."
+        },
+        {
+          "text": "No.",
+          "correct": false,
+          "feedback": "That stops the interaction without helping make a plan."
+        },
+        {
+          "text": "I like Sunday.",
+          "correct": false,
+          "feedback": "Use **How about Sunday?** to suggest the new day."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does seven work for Maya?",
+      "stimulus": {
+        "audio": {
+          "text": "How about seven? That's good for me.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. Maya says **That's good for me.**"
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Maya accepts seven."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L04-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the decline friendly",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Sorry, I'm busy. How about Sunday?",
+        "audio": {
+          "text": "Sorry, I'm busy. How about Sunday?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "polite_request_intonation",
+        "marked_text": "Sorry, I'm busy. | How about Sunday?"
+      },
+      "tip": "Keep **Sorry** friendly, then make the new suggestion clear.",
+      "record": true,
+      "accepted": [
+        "Sorry, I'm busy. How about Sunday?"
+      ],
+      "feedback_clear": "Good. The decline and new suggestion sounded friendly.",
+      "near_misses": [
+        {
+          "pattern": "I'm busy. Sunday?",
+          "feedback": "Use the full polite version: **Sorry, I'm busy. How about Sunday?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Sorry, I'm busy. How about Sunday?**"
+    },
+    {
+      "id": "A1-C22-L04-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Find a time that works",
+      "situation": "Mia suggests Saturday, but you are busy. Sunday works.",
+      "goal": "Decline Saturday, suggest Sunday, and accept the final time.",
+      "phrase_bank": [
+        "Sorry, I'm busy.",
+        "How about Sunday?",
+        "Sounds good.",
+        "That's good for me."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Let's meet on Saturday.",
+          "audio": {
+            "text": "Let's meet on Saturday.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "decline Saturday",
+            "required": true,
+            "accepted": [
+              "Sorry, I'm busy.",
+              "Sorry, I can't."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Use a polite decline: **Sorry, I'm busy.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Sorry, I'm busy.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest Sunday",
+            "required": true,
+            "accepted": [
+              "How about Sunday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Sunday?",
+                "feedback": "Use the full suggestion: **How about Sunday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How about Sunday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Sunday is good. How about seven?",
+          "audio": {
+            "text": "Sunday is good. How about seven?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept time",
+            "required": true,
+            "accepted": [
+              "Sounds good.",
+              "That's good for me.",
+              "Good idea.",
+              "Great."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Practise a natural acceptance: **Sounds good.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Sounds good.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You changed the plan and found an option that worked.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

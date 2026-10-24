@@ -1,0 +1,314 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L04",
+  "chapter_id": "A1-C14",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Giving Simple Directions",
+  "learner_promise": "Give a short route to a familiar place in town.",
+  "micro_objective": "Give a two-step route with go straight and turn left/right, then identify the destination with a landmark.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Go straight.",
+      "Turn left at the corner.",
+      "Turn right at the corner.",
+      "It's next to the...",
+      "It's opposite the..."
+    ],
+    "exposure": [
+      "How do I get to the...?"
+    ]
+  },
+  "recycled_language": [
+    "station",
+    "bank",
+    "park",
+    "shop",
+    "restaurant",
+    "hotel",
+    "near",
+    "next to",
+    "opposite"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can give a short two-step direction and identify the destination.",
+    "recap": [
+      "Go straight.",
+      "Turn left at the corner.",
+      "It's next to the park."
+    ],
+    "next_preview": "Next: ask for and give directions in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 14 · Lesson 4",
+      "title": "Giving Simple Directions",
+      "subtitle": "Build a short route and finish with a landmark.",
+      "image": {
+        "id": "a1-c14-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex helping Mia with directions on a simple town street, gesturing straight ahead and toward a nearby corner; a park and station are visible as landmarks without readable signs. Use approved character references. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "Give two movement steps",
+        "Use a corner",
+        "Finish with a landmark"
+      ]
+    },
+    {
+      "id": "A1-C14-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "How do I get to the station?",
+      "instruction": "Listen to Alex give a short route.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Excuse me. Where is the station?",
+          "audio": {
+            "text": "Excuse me. Where is the station?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Go straight.",
+          "audio": {
+            "text": "Go straight.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Go straight"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Turn left at the corner.",
+          "audio": {
+            "text": "Turn left at the corner.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Turn left at the corner"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "It's next to the park.",
+          "audio": {
+            "text": "It's next to the park.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "next to the park"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C14-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which is a complete short route?",
+      "options": [
+        {
+          "text": "Go straight. Turn left at the corner.",
+          "correct": true,
+          "feedback": "Yes. That gives two clear movement steps."
+        },
+        {
+          "text": "The station is nice.",
+          "correct": false,
+          "feedback": "That does not tell someone how to move."
+        },
+        {
+          "text": "There is a park.",
+          "correct": false,
+          "feedback": "That names a place but does not give the route."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is the bank at the end of the route?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn right at the corner. The bank is opposite the shop.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "opposite the shop",
+          "correct": true,
+          "feedback": "Correct. The bank is **opposite the shop**."
+        },
+        {
+          "text": "next to the park",
+          "correct": false,
+          "feedback": "Leo says **opposite the shop**."
+        },
+        {
+          "text": "near the hotel",
+          "correct": false,
+          "feedback": "Leo says **opposite the shop**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L04-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give two steps",
+      "situation": "The imaginary station is straight ahead, then left at the corner.",
+      "partner": {
+        "audio": {
+          "text": "How do I get to the station?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Give the two movement steps.",
+      "support": {
+        "kind": "frame",
+        "text": "Go ___. Turn ___ at the corner."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Go straight. Turn left at the corner."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Go straight. Left.",
+          "feedback": "Use the full second step: **Go straight. Turn left at the corner.**"
+        }
+      ],
+      "feedback_success": "Good. You gave a clear two-step route.",
+      "feedback_no_match": "Say: **Go straight. Turn left at the corner.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C14-L04-S06",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Help someone find the bank",
+      "situation": "The bank is reached by going straight, turning right at the corner, and it is opposite the shop.",
+      "goal": "Give the route and identify the bank with a landmark.",
+      "phrase_bank": [
+        "Go straight.",
+        "Turn right at the corner.",
+        "It's opposite the shop."
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Excuse me. Where is the bank?",
+          "audio": {
+            "text": "Excuse me. Where is the bank?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give first step",
+            "required": true,
+            "accepted": [
+              "Go straight."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Straight.",
+                "feedback": "Use the full direction: **Go straight.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Go straight.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "give second step",
+            "required": true,
+            "accepted": [
+              "Turn right at the corner."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Turn right.",
+                "feedback": "Add the landmark: **Turn right at the corner.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Turn right at the corner.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "identify bank",
+            "required": true,
+            "accepted": [
+              "It's opposite the shop.",
+              "It is opposite the shop.",
+              "The bank is opposite the shop."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Opposite the shop.",
+                "feedback": "Use a full sentence: **It's opposite the shop.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's opposite the shop.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You gave the route and identified the destination.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

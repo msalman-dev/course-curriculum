@@ -1,0 +1,574 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C22-L06",
+  "chapter_id": "A2-C22",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Writing a Useful Everyday Email",
+  "learner_promise": "Write a connected everyday message or email that gives details, makes a request, and confirms arrangements.",
+  "micro_objective": "Write a connected everyday message or email that gives details, makes a request, and confirms arrangements.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C25: short messages",
+    "A2-C19: commitments",
+    "A2-C20: arrangements",
+    "A2-C21: confirmation messages",
+    "C22-L01: subject, reply, confirm",
+    "C22-L02: reason, details, because",
+    "C22-L03: Could you ...?, I am writing about ..., Thanks for your help.",
+    "C22-L04: The new time is ..., The new place is ..., Please confirm ..."
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Write a connected everyday message or email that gives details, makes a request, and confirms arrangements.",
+    "recap": [
+      "A1-C25: short messages",
+      "A2-C19: commitments",
+      "A2-C20: arrangements",
+      "A2-C21: confirmation messages",
+      "C22-L01: subject, reply, confirm"
+    ],
+    "next_preview": "Chapter 23 — Arranging and Changing Social Plans",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C22-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A changed library shift",
+      "subtitle": "Read a fresh email, reply with useful details and ask a question.",
+      "body": "This checkpoint includes a real-life email-writing task. The full 60–90-word composition is not automatically graded; short factual responses and a conversation provide the scored evidence."
+    },
+    {
+      "id": "A2-C22-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Real-life message",
+      "title": "A new message from the library",
+      "context": "INBOX — Subject: Weekend volunteer shift update\nHello,\nYour Saturday shift at 10 a.m. at West Desk has moved to Sunday at 11 a.m. at East Desk. Please reply to confirm if you can attend. Let us know if you need any information.\nThank you,\nVolunteer Team\n\nYou are available on Sunday, but you need to ask what to bring.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Please read both changed details before you reply.",
+          "audio": {
+            "text": "Please read both changed details before you reply.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c22-l06-s02-context",
+        "aspect": "3:2",
+        "brief": "Mia at the information desk of a modern public library with a phone displaying generic message blocks and a small blank calendar. No legible text in the image. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      }
+    },
+    {
+      "id": "A2-C22-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What are the new shift details in the incoming email?",
+      "options": [
+        {
+          "text": "Sunday at 11 a.m. at East Desk.",
+          "correct": true,
+          "feedback": "Correct — both time and place are updated."
+        },
+        {
+          "text": "Saturday at 10 a.m. at West Desk.",
+          "correct": false,
+          "feedback": "Those are the old details."
+        },
+        {
+          "text": "Sunday at 10 a.m. at West Desk.",
+          "correct": false,
+          "feedback": "Both details are partly incorrect."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C22-L06-S04",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Relay the new details",
+      "prompt": "Write one sentence telling a friend the NEW day, time and desk.",
+      "secondary_text": null,
+      "accepted": [
+        "The shift is now on Sunday at eleven at East Desk.",
+        "The new shift is Sunday at 11 a.m. at East Desk.",
+        "It moved to Sunday at eleven at East Desk."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Saturday at ten at West Desk.",
+          "feedback": "Those are the old details: **The shift is now on Sunday at eleven at East Desk.**"
+        },
+        {
+          "pattern": "It moved to a new time.",
+          "feedback": "Give both exact details: **The new shift is Sunday at 11 a.m. at East Desk.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and useful.",
+      "feedback_no_match": "For example: **The shift is now on Sunday at eleven at East Desk.**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "Sunday 11 a.m. · East Desk"
+      }
+    },
+    {
+      "id": "A2-C22-L06-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a polite request to include in your reply.",
+      "mode": "words",
+      "items": [
+        "you",
+        "Could",
+        "please?",
+        "bring",
+        "to",
+        "what",
+        "me",
+        "tell"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "tell",
+          "me",
+          "what",
+          "to",
+          "bring",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Good: **Could you tell me what to bring please?**",
+      "feedback_incorrect": "Build the idea in this order: **Could you tell me what to bring please?**"
+    },
+    {
+      "id": "A2-C22-L06-S06",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm that you can attend",
+      "prompt": "Write a short confirmation with thanks, using the correct new time.",
+      "secondary_text": null,
+      "accepted": [
+        "Yes, I can come on Sunday at eleven. Thanks for the update.",
+        "Sunday at 11 a.m. works for me. Thank you.",
+        "I confirm that I can attend on Sunday at eleven. Thanks."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I can come on Saturday at ten.",
+          "feedback": "That is the previous shift: **Yes, I can come on Sunday at eleven. Thanks for the update.**"
+        },
+        {
+          "pattern": "I never check emails.",
+          "feedback": "Confirm attendance: **Sunday at 11 a.m. works for me. Thank you.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and useful.",
+      "feedback_no_match": "For example: **Yes, I can come on Sunday at eleven. Thanks for the update.**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "can come · Sunday eleven · thanks"
+      }
+    },
+    {
+      "id": "A2-C22-L06-S07",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the full email (60–90 words)",
+      "explanation": "AUTHENTIC WRITING — not automatically scored. In your notes, write a 60–90-word reply to the library coordinator. Say that you can come on Sunday at 11 a.m. at East Desk; explain why the new time is fine; politely ask what to bring; thank the sender. Use a greeting and closing. Check: purpose, both changed details, polite request, thanks or apology, connected sentences. The current engine cannot grade the quality or length of a free email. Your separately scored screens test only observable details.",
+      "examples": [
+        {
+          "text": "Hello, thanks for telling me about the change.",
+          "audio": {
+            "text": "Hello, thanks for telling me about the change.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "thanks"
+          ]
+        },
+        {
+          "text": "Could you tell me what to bring, please?",
+          "audio": {
+            "text": "Could you tell me what to bring, please?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Could you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C22-L06-S08",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: confirm the changed shift",
+      "scenario_id": "A2-C22-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C22-L06-S09",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C22-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C22-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "A changed volunteer shift",
+      "situation": "A new message from a library coordinator moves the weekend volunteer shift from Saturday 10 a.m. at West Desk to Sunday 11 a.m. at East Desk. The learner can attend but needs a list of items to bring. Mia asks them to pass on the new details and confirm by email.",
+      "learner_role": "A volunteer relaying and confirming a changed shift.",
+      "goal": "State the requested action, relay both new details, confirm attendance and ask politely about what to bring.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A conversation partner who responds to the practical situation."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Sunday",
+        "11 a.m.",
+        "East Desk",
+        "confirm",
+        "Could you ...?",
+        "Thanks for the update"
+      ],
+      "forbidden_topics": [
+        "advanced technical jargon",
+        "unrestricted AI chat",
+        "B1 formal argumentation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "What is the coordinator asking you to do?",
+          "audio": {
+            "text": "What is the coordinator asking you to do?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify confirmation request",
+            "required": true,
+            "accepted": [
+              "I need to confirm the new volunteer shift.",
+              "They want me to reply and confirm that I can attend.",
+              "I should send a short confirmation email."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I need to cancel all volunteering.",
+                "feedback": "The message asks for confirmation: **I need to confirm the new volunteer shift.**"
+              },
+              {
+                "pattern": "They want a food order.",
+                "feedback": "State the requested action: **They want me to reply and confirm that I can attend.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I need to confirm the new volunteer shift.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "What are the new day, time and place?",
+          "audio": {
+            "text": "What are the new day, time and place?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "pass on new shift details",
+            "required": true,
+            "accepted": [
+              "It is Sunday at eleven at East Desk.",
+              "The new shift is on Sunday at 11 a.m. at East Desk.",
+              "It moved to Sunday at eleven, at East Desk."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Saturday at ten at West Desk.",
+                "feedback": "Those are the old details: **It is Sunday at eleven at East Desk.**"
+              },
+              {
+                "pattern": "Sunday, somewhere in the library.",
+                "feedback": "Give the desk and time too: **The new shift is on Sunday at 11 a.m. at East Desk.**"
+              }
+            ],
+            "feedback_no_match": "For example: **It is Sunday at eleven at East Desk.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Can you make the new shift? How will you reply?",
+          "audio": {
+            "text": "Can you make the new shift? How will you reply?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm availability politely",
+            "required": true,
+            "accepted": [
+              "Yes, Sunday at eleven works for me. Thanks for the update.",
+              "I can come on Sunday at 11 a.m. Thank you for letting me know.",
+              "I confirm the new shift at East Desk. Thanks for your message."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I cannot attend Sunday.",
+                "feedback": "You are available: **Yes, Sunday at eleven works for me. Thanks for the update.**"
+              },
+              {
+                "pattern": "Saturday was better, goodbye.",
+                "feedback": "Confirm the new plan: **I can come on Sunday at 11 a.m. Thank you for letting me know.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, Sunday at eleven works for me. Thanks for the update.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Before you send it, could you ask what you need to bring?",
+          "audio": {
+            "text": "Before you send it, could you ask what you need to bring?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "request materials politely",
+            "required": true,
+            "accepted": [
+              "Could you tell me what to bring, please?",
+              "Could you send me the list of things to bring?",
+              "Please could you send the materials list? Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Bring everything to my house.",
+                "feedback": "Make a relevant request: **Could you tell me what to bring, please?**"
+              },
+              {
+                "pattern": "You must send it now!",
+                "feedback": "Be polite: **Could you send me the list of things to bring?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could you tell me what to bring, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Perfect. The reply includes the new details and one clear question.",
+          "audio": {
+            "text": "Perfect. The reply includes the new details and one clear question.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner offers another correct A2 expression",
+          "response": "Accept an approved meaning-preserving answer and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "Use the scripted support ladder, with an explicit near miss before model support"
+        }
+      ],
+      "success_criteria": [
+        "identify the confirmation task",
+        "relay both changed details accurately",
+        "confirm the new arrangement",
+        "ask a polite follow-up question"
+      ],
+      "not_required": [
+        "unfamiliar specialist vocabulary",
+        "multi-paragraph argumentation"
+      ],
+      "can_do_rubric": {
+        "3": "Completes all essential moves independently with accurate information and practical follow-up.",
+        "2": "Completes essential moves with some support or correction.",
+        "1": "Important information or the next action remains unclear without full prompts.",
+        "0": "Cannot communicate the essential problem or required action."
+      },
+      "feedback_examples": {
+        "strength": [
+          "Your explanation was clear and you checked the next step."
+        ],
+        "improvement": [
+          {
+            "when": "detail missing",
+            "text": "State the missing detail explicitly before asking your partner to act."
+          },
+          {
+            "when": "next action unclear",
+            "text": "Say what you want the other person to do next."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C22-L06-S04",
+          "A2-C22-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C22-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C22-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C22-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C22-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can confirm an important change",
+      "body": "You communicated both new details and a polite request. Your full email remains an independent, unscored writing task."
+    },
+    "passed": {
+      "title": "You can handle this communication task",
+      "can_do_list": [
+        "Understand an updated email",
+        "Relay the new time and place",
+        "Confirm politely",
+        "Ask a relevant question"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 22"
+    },
+    "not_yet": {
+      "title": "Practise the missing step",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C22-L06-S03 incorrect",
+          "focus_card": "Sunday at 11 a.m. at East Desk.",
+          "retry": "micro",
+          "cta": "Review the changed day, time and desk"
+        },
+        {
+          "when": "learner_move identify confirmation request did not match",
+          "focus_card": "I need to confirm the new volunteer shift.",
+          "retry": "part",
+          "cta": "Practise: identify confirmation request"
+        },
+        {
+          "when": "learner_move pass on new shift details did not match",
+          "focus_card": "It is Sunday at eleven at East Desk.",
+          "retry": "part",
+          "cta": "Practise: pass on new shift details"
+        },
+        {
+          "when": "learner_move confirm availability politely did not match",
+          "focus_card": "Yes, Sunday at eleven works for me. Thanks for the update.",
+          "retry": "part",
+          "cta": "Practise: confirm availability politely"
+        },
+        {
+          "when": "learner_move request materials politely did not match",
+          "focus_card": "Could you tell me what to bring, please?",
+          "retry": "part",
+          "cta": "Practise: request materials politely"
+        }
+      ]
+    }
+  }
+}

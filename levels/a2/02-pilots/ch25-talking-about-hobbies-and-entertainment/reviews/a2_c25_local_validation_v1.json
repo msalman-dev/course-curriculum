@@ -1,0 +1,2424 @@
+{
+  "summary": {
+    "level": "A2",
+    "chapter": "A2-C25",
+    "status": "AUTHORING DRAFT — OFFLINE STRUCTURAL QA ONLY",
+    "passed": 592,
+    "failed": 0,
+    "total": 592,
+    "lesson_count": 6,
+    "screens_per_lesson": [
+      13,
+      13,
+      12,
+      13,
+      9,
+      9
+    ],
+    "screen_count": 69,
+    "activity_types": {
+      "lesson_opening": 5,
+      "situation": 3,
+      "choice": 14,
+      "dialogue": 4,
+      "language_card": 8,
+      "comparison": 4,
+      "notice": 5,
+      "reorder": 6,
+      "pronunciation": 4,
+      "speaking": 5,
+      "text_input": 6,
+      "ai_setup": 2,
+      "ai_conversation": 2,
+      "checkpoint_intro": 1
+    },
+    "scored_screen_count": 4,
+    "scored_components": 5,
+    "critical_items": 1,
+    "critical_skill": "reading",
+    "checkpoint_can_do_weight_percent": 50,
+    "conversation_required_moves": {
+      "practice": 4,
+      "checkpoint": 4
+    },
+    "prerequisites": "A1-C17 Hobbies; A2-C01 Character impressions; A2-C23 social plans",
+    "caveats": [
+      "The JSON structures were compared to previous authoring-draft schemas; the live LanguaCinema repository validator and importer were not available.",
+      "The critical reading review must be presented as text without exposing correct answers or scoring fields.",
+      "Multiple accepted examples were authored, but semantic flexibility for spontaneous paraphrases requires live matcher validation.",
+      "No actual audio generation, voice recognition, image rendering or browser testing was performed.",
+      "Character art paths point to existing repository references rather than bundled images.",
+      "Scoring gates and targeted retry routing remain authoring specifications until tested in the engine."
+    ]
+  },
+  "checks": [
+    {
+      "check": "chapter_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_level",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_position",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_title",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_can_do",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_learner_goal",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_lessons",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_characters",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_contract",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_locked_title_goal",
+      "status": "PASS"
+    },
+    {
+      "check": "approved_number_of_lessons",
+      "status": "PASS"
+    },
+    {
+      "check": "chapter_lesson_links",
+      "status": "PASS"
+    },
+    {
+      "check": "character_references",
+      "status": "PASS"
+    },
+    {
+      "check": "distinct_character_references",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_dialogue",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_pronunciation",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_speaking",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_text_input",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_choice",
+      "status": "PASS"
+    },
+    {
+      "check": "L1_has_reorder",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S02_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S03_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S04_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S07_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S09_highlight",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S10_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S10_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S10_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S10_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S10_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_model_sound",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S11_focus",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S12_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L1S13_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_dialogue",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_pronunciation",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_speaking",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_text_input",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_choice",
+      "status": "PASS"
+    },
+    {
+      "check": "L2_has_reorder",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S02_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S03_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S04_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S07_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S09_highlight",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S10_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S10_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S10_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S10_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S10_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_model_sound",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S11_focus",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S12_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L2S13_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_dialogue",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_pronunciation",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_speaking",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_text_input",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_choice",
+      "status": "PASS"
+    },
+    {
+      "check": "L3_has_reorder",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S02_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S03_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S06_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S08_highlight",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S09_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_model_sound",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S10_focus",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S11_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L3S12_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_dialogue",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_pronunciation",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_speaking",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_text_input",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_choice",
+      "status": "PASS"
+    },
+    {
+      "check": "L4_has_reorder",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S02_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S03_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S06_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S08_highlight",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S09_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_model_sound",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S10_focus",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S11_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S12_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L4S13_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_has_one_conversation",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_conversation_mode",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_setup_pointer",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_conversation_pointer",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_turn_alternation",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_four_required_moves",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_move_variants_and_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_script_referenced_characters",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_script_flexible_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L5_no_placeholder_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S02_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S03_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S06_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S07_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S08_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L5S09_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_schema_version",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_chapter_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_position",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_title",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_learner_promise",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_micro_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_estimated_minutes",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_support_range",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_target_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_recycled_language",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_ai_scenarios",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_schema",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_id",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_approved_title_objective",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_kind",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_no_new_in_integration",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_completion",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_top_keys",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_has_one_conversation",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_conversation_mode",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_setup_pointer",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_conversation_pointer",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_turn_alternation",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_four_required_moves",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_move_variants_and_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_script_referenced_characters",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_script_flexible_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L6_no_placeholder_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S01_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S01_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S01_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S01_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S02_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S02_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S02_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S02_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S02_sound_matches",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S03_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_single_correct",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S04_option_feedback",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S05_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S05_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S05_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S05_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S05_tokens_exact",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_three_variants",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_two_nearmisses",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_support",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S06_no_learner_matcher_slots",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S07_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S07_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S07_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S07_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S07_highlight",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S08_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S08_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S08_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S08_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S09_id_unique",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S09_known_type",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S09_required_shape",
+      "status": "PASS"
+    },
+    {
+      "check": "L6S09_scored_critical_flags",
+      "status": "PASS"
+    },
+    {
+      "check": "only_checkpoint_scored",
+      "status": "PASS"
+    },
+    {
+      "check": "four_scored_screens",
+      "status": "PASS"
+    },
+    {
+      "check": "one_critical",
+      "status": "PASS"
+    },
+    {
+      "check": "critical_is_reading_not_listening",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_no_core",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_five_components",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_weight_sum",
+      "status": "PASS"
+    },
+    {
+      "check": "can_do_half",
+      "status": "PASS"
+    },
+    {
+      "check": "can_do_scenario",
+      "status": "PASS"
+    },
+    {
+      "check": "scored_screen_links",
+      "status": "PASS"
+    },
+    {
+      "check": "critical_link",
+      "status": "PASS"
+    },
+    {
+      "check": "pass_thresholds",
+      "status": "PASS"
+    },
+    {
+      "check": "all_scored_items_retries",
+      "status": "PASS"
+    },
+    {
+      "check": "all_conversation_moves_retries",
+      "status": "PASS"
+    },
+    {
+      "check": "new_transfer_film_titles",
+      "status": "PASS"
+    },
+    {
+      "check": "no_transfer_titles_in_teaching",
+      "status": "PASS"
+    },
+    {
+      "check": "distinct_dialogue_and_checkpoint",
+      "status": "PASS"
+    },
+    {
+      "check": "review_contrasting_reactions",
+      "status": "PASS"
+    },
+    {
+      "check": "checkpoint_two_unfamiliar_options",
+      "status": "PASS"
+    },
+    {
+      "check": "no_new_other_chapter_files",
+      "status": "PASS"
+    }
+  ]
+}

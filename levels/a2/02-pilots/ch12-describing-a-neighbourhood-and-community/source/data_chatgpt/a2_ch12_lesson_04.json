@@ -1,0 +1,500 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C12-L04",
+  "chapter_id": "A2-C12",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Making a Neighbourhood Better",
+  "learner_promise": "Discuss a community problem and suggest a practical improvement.",
+  "micro_objective": "Discuss a community problem and suggest a practical improvement.",
+  "estimated_minutes": 12,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C13: homes and places near home",
+      "A1-C14: town places and directions",
+      "A2-C11: comparisons and reasons",
+      "C12-L01: description and nearby facilities",
+      "C12-L02: there was/were and changes",
+      "C12-L03: traffic, noisy, safe, not enough, We could + familiar action"
+    ]
+  },
+  "recycled_language": [
+    "A1-C13: homes and places near home",
+    "A1-C14: town places and directions",
+    "A2-C11: comparisons and reasons",
+    "C12-L01: description and nearby facilities",
+    "C12-L02: there was/were and changes",
+    "C12-L03: traffic, noisy, safe, not enough, We could + familiar action"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Discuss a community problem and suggest a practical improvement.",
+    "recap": [],
+    "next_preview": "Describing a Place to Live",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C12-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 12 · Lesson 4",
+      "title": "Making a Neighbourhood Better",
+      "subtitle": "Discuss a seating problem with Alex at a local community centre.",
+      "features": [
+        "See it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c12-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Outside a modest community centre, Maya and Alex stand near a spacious but empty entrance area with no benches; a few people are standing waiting. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C12-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "People have to stand outside the centre because there are no benches. Which description fits?",
+      "options": [
+        {
+          "text": "There are not enough places to sit.",
+          "correct": true,
+          "feedback": "Right — the area needs more seating."
+        },
+        {
+          "text": "There are too many benches.",
+          "correct": false,
+          "feedback": "The scene has no benches."
+        },
+        {
+          "text": "The building was a library yesterday.",
+          "correct": false,
+          "feedback": "This does not describe the problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C12-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a helpful suggestion.",
+      "mode": "words",
+      "items": [
+        "could",
+        "We",
+        "near",
+        "the",
+        "add",
+        "entrance.",
+        "benches"
+      ],
+      "correct_orders": [
+        [
+          "We",
+          "could",
+          "add",
+          "benches",
+          "near",
+          "the",
+          "entrance."
+        ]
+      ],
+      "feedback_correct": "Exactly: **We could add benches near the entrance.**",
+      "feedback_incorrect": "The useful order is **We could add benches near the entrance.**"
+    },
+    {
+      "id": "A2-C12-L04-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: improve the community centre",
+      "scenario_id": "A2-C12-AI-01",
+      "useful_language": [
+        "There are not enough benches.",
+        "There were two benches before.",
+        "We could add benches near the entrance."
+      ]
+    },
+    {
+      "id": "A2-C12-L04-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C12-AI-01"
+    },
+    {
+      "id": "A2-C12-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What did Alex say about the entrance last year?",
+      "options": [
+        {
+          "text": "There were two benches.",
+          "correct": true,
+          "feedback": "Correct — that was the old situation."
+        },
+        {
+          "text": "There was a crowded library.",
+          "correct": false,
+          "feedback": "He did not say that."
+        },
+        {
+          "text": "There were no people in the area.",
+          "correct": false,
+          "feedback": "He talked about benches, not people."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C12-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain why the improvement matters",
+      "prompt": "Maya asks why benches would help people who wait outside. Answer in one connected sentence.",
+      "secondary_text": null,
+      "accepted": [
+        "It is helpful because people need a place to sit.",
+        "People can sit while they wait outside.",
+        "Benches are useful because people can sit while they wait."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Because the park was there before.",
+          "feedback": "Explain the people’s need: **People can sit while they wait outside.**"
+        },
+        {
+          "pattern": "There are too many benches.",
+          "feedback": "People need more seating: **Benches are useful because people can sit while they wait.**"
+        }
+      ],
+      "feedback_success": "Good — the meaning is clear and fits the situation.",
+      "feedback_no_match": "For example: **It would help because people need somewhere to sit.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "sit · wait · because"
+      },
+      "situation": "Maya asks why benches would help people who wait outside. Answer in one connected sentence.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Why is adding benches helpful?",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A2-C12-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a brief suggestion",
+      "prompt": "Write one sentence proposing benches near the entrance.",
+      "secondary_text": null,
+      "accepted": [
+        "We could add benches near the entrance.",
+        "We could put two benches near the door.",
+        "We could add more seating outside the centre."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We could close the community centre.",
+          "feedback": "The problem is seating: **We could add benches near the entrance.**"
+        },
+        {
+          "pattern": "There were benches before.",
+          "feedback": "Make a new suggestion: **We could put two benches near the door.**"
+        }
+      ],
+      "feedback_success": "Good — the meaning is clear and fits the situation.",
+      "feedback_no_match": "For example: **We could add benches near the entrance.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "We could · add benches"
+      }
+    },
+    {
+      "id": "A2-C12-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which comment combines the issue and a helpful idea?",
+      "options": [
+        {
+          "text": "There is nowhere to sit, so we could add benches.",
+          "correct": true,
+          "feedback": "Yes — a clear reason leads to a realistic suggestion."
+        },
+        {
+          "text": "There are too many benches, so let’s remove the library.",
+          "correct": false,
+          "feedback": "This does not fit the scene."
+        },
+        {
+          "text": "Before, there were two shops, and now there are three.",
+          "correct": false,
+          "feedback": "This does not solve the seating problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C12-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "New seating near the centre",
+      "situation": "Outside the community centre, residents are waiting with nowhere to sit. There were two benches last year, but now there are none. Help Alex explain and suggest a modest fix.",
+      "learner_role": "A neighbour helping Alex describe the problem.",
+      "goal": "Explain the current issue and past situation, suggest a useful action and give a short reason.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Community neighbour interested in practical local improvements."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "there are not enough",
+        "there were",
+        "benches",
+        "entrance",
+        "We could add",
+        "because"
+      ],
+      "forbidden_topics": [
+        "technical urban policy",
+        "unrestricted AI conversation",
+        "complex budget negotiations"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "I’m helping the community centre. Can you describe the problem outside?",
+          "audio": {
+            "text": "I’m helping the community centre. Can you describe the problem outside?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the current problem",
+            "required": true,
+            "accepted": [
+              "There are not enough benches near the entrance.",
+              "There are no benches near the entrance.",
+              "People have to stand because there are no benches."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There are lots of empty benches.",
+                "feedback": "The entrance has no benches: **There are not enough benches near the entrance.**"
+              },
+              {
+                "pattern": "There were too many benches now.",
+                "feedback": "Describe the situation today: **There are no benches near the entrance.**"
+              }
+            ],
+            "feedback_no_match": "For example: **There are not enough benches near the entrance.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "The residents say there were two benches here last year. What was here before?",
+          "audio": {
+            "text": "The residents say there were two benches here last year. What was here before?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe a past feature",
+            "required": true,
+            "accepted": [
+              "There were two benches here before.",
+              "Before, there were two benches near the entrance.",
+              "There were two benches outside last year."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is two benches before.",
+                "feedback": "Use there were for two in the past: **There were two benches here before.**"
+              },
+              {
+                "pattern": "There were three libraries.",
+                "feedback": "The old feature was seating: **There were two benches outside last year.**"
+              }
+            ],
+            "feedback_no_match": "For example: **There were two benches here before.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "What small change could we make?",
+          "audio": {
+            "text": "What small change could we make?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest a practical change",
+            "required": true,
+            "accepted": [
+              "We could add two benches near the door.",
+              "We could put benches beside the entrance.",
+              "We could add some seats outside."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We could take away the benches.",
+                "feedback": "The people need places to sit: **We could add two benches near the door.**"
+              },
+              {
+                "pattern": "We could buy a new town.",
+                "feedback": "Make a small practical suggestion: **We could put benches beside the entrance.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We could add two benches near the door.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Why is that helpful?",
+          "audio": {
+            "text": "Why is that helpful?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a reason",
+            "required": true,
+            "accepted": [
+              "Because people need somewhere to sit.",
+              "Because people are waiting outside.",
+              "It is useful because people can sit while they wait."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because there are too many places to sit.",
+                "feedback": "There are not enough places: **Because people need somewhere to sit.**"
+              },
+              {
+                "pattern": "Because the library closed in 2015.",
+                "feedback": "Explain the seating benefit: **Because people are waiting outside.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Because people need somewhere to sit.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Thanks. I’ll share your idea with the residents.",
+          "audio": {
+            "text": "Thanks. I’ll share your idea with the residents.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "another correct A2 response",
+          "response": "accept permitted variants and continue"
+        },
+        {
+          "when": "learner needs a model",
+          "response": "use support ladder and retry only the missing move"
+        }
+      ],
+      "success_criteria": [
+        "describe a real problem",
+        "contrast past and present",
+        "suggest a feasible change",
+        "give a supporting reason"
+      ],
+      "not_required": [
+        "future conditional grammar",
+        "formal planning reports",
+        "detailed housing-law language"
+      ],
+      "can_do_rubric": {
+        "3": "The learner gives clear, accurate neighbourhood details, explains a local issue and suggests a practical change independently.",
+        "2": "The learner completes the essential explanation and suggestion with limited support.",
+        "1": "The learner needs full models for key details or a practical suggestion.",
+        "0": "The learner cannot describe the relevant place or suggest a change."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the neighbourhood and offered a practical improvement."
+        ],
+        "improvement": [
+          {
+            "when": "past and present mixed up",
+            "text": "Say what was there before and what is there now."
+          },
+          {
+            "when": "problem unclear",
+            "text": "Explain the specific problem with too or not enough."
+          },
+          {
+            "when": "suggestion missing",
+            "text": "Try We could plus one familiar action."
+          }
+        ]
+      }
+    }
+  ]
+}

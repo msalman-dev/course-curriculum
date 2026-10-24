@@ -1,0 +1,514 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L06",
+  "chapter_id": "A1-C19",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Shopping for What You Need",
+  "learner_promise": "Show that you can choose an item, ask the price, and complete a simple purchase.",
+  "micro_objective": "Demonstrate the Chapter 19 can-do through demonstratives, price questions, payment language, listening, and a short shopping conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "this",
+    "that",
+    "these",
+    "those",
+    "notebook",
+    "pen",
+    "bag",
+    "charger",
+    "How much is...?",
+    "How much are...?",
+    "cheap",
+    "expensive",
+    "cash",
+    "card",
+    "receipt",
+    "Cash or card?",
+    "Card, please."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 19 checkpoint.",
+    "recap": [
+      "choose an item",
+      "ask a singular price",
+      "ask a plural price",
+      "choose cash or card",
+      "complete a simple purchase"
+    ],
+    "next_preview": "Next: Chapter 20 — Talking About the Weather",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 19 checkpoint",
+      "subtitle": "Shopping for What You Need",
+      "body": "Check item and price language, then complete a short purchase."
+    },
+    {
+      "id": "A1-C19-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "How much are the pens?",
+      "stimulus": {
+        "audio": {
+          "text": "How much are these pens? They're four pounds.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "four pounds",
+          "correct": true,
+          "feedback": "Correct. The pens are **four pounds**."
+        },
+        {
+          "text": "five pounds",
+          "correct": false,
+          "feedback": "Alex says **four pounds**."
+        },
+        {
+          "text": "ten pounds",
+          "correct": false,
+          "feedback": "Alex says **four pounds**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C19-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "One notebook is near you. Which phrase fits?",
+      "options": [
+        {
+          "text": "this notebook",
+          "correct": true,
+          "feedback": "Correct. Use **this** for one nearby item."
+        },
+        {
+          "text": "these notebook",
+          "correct": false,
+          "feedback": "Use **this notebook** for one item."
+        },
+        {
+          "text": "those notebook",
+          "correct": false,
+          "feedback": "Use **this notebook** for one nearby item."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Several notebooks are farther away. Which question fits?",
+      "options": [
+        {
+          "text": "How much are those notebooks?",
+          "correct": true,
+          "feedback": "Correct. Use **those** and **are** for plural items farther away."
+        },
+        {
+          "text": "How much is that notebooks?",
+          "correct": false,
+          "feedback": "Use **are those notebooks**."
+        },
+        {
+          "text": "How much are this notebooks?",
+          "correct": false,
+          "feedback": "Use **those** for plural items farther away."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Mia want to pay?",
+      "stimulus": {
+        "audio": {
+          "text": "Cash or card? Card, please.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "card",
+          "correct": true,
+          "feedback": "Correct. Mia chooses **card**."
+        },
+        {
+          "text": "cash",
+          "correct": false,
+          "feedback": "Mia says **Card, please.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C19-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C19-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C19-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C19-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C19-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Buy a simple item",
+      "situation": "You are in a small shop. A notebook is near you. You want to buy it and pay by card.",
+      "learner_role": "Choose the notebook, ask the price, confirm the purchase, and pay.",
+      "goal": "Show that you can complete a simple shopping interaction.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly shop assistant."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I'd like this notebook, please.",
+        "This notebook, please.",
+        "How much is this notebook?",
+        "I'll take it.",
+        "I want this notebook.",
+        "Card, please.",
+        "Can I pay by card?",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "discounts",
+        "returns",
+        "bargaining",
+        "sizes",
+        "online shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "offer help",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose notebook",
+            "required": true,
+            "accepted": [
+              "I'd like this notebook, please.",
+              "I would like this notebook, please.",
+              "This notebook, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Notebook.",
+                "feedback": "Use a full choice: **I'd like this notebook, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like this notebook, please.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask price",
+            "required": true,
+            "accepted": [
+              "How much is this notebook?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much this notebook?",
+                "feedback": "Add **is**: **How much is this notebook?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How much is this notebook?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give price",
+          "text": "It's ten pounds.",
+          "audio": {
+            "text": "It's ten pounds.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm purchase",
+            "required": true,
+            "accepted": [
+              "I'll take it.",
+              "I want this notebook.",
+              "I'd like this notebook, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Say clearly that you want it: **I'll take it.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'll take it.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask payment",
+          "text": "Cash or card?",
+          "audio": {
+            "text": "Cash or card?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose card",
+            "required": true,
+            "accepted": [
+              "Card, please.",
+              "Can I pay by card?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Card.",
+                "feedback": "Add **please**: **Card, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Card, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give receipt",
+          "text": "Here's your receipt.",
+          "audio": {
+            "text": "Here's your receipt.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank assistant",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught shopping phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner chose the item",
+        "learner asked its price",
+        "learner confirmed the purchase",
+        "learner selected card",
+        "learner closed politely"
+      ],
+      "not_required": [
+        "real payment information",
+        "discounts",
+        "returns",
+        "sizes",
+        "complex price discussion"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You chose an item, asked the price, paid, and completed the purchase."
+        ],
+        "improvement": [
+          {
+            "when": "choice failed",
+            "text": "Use **I'd like this notebook, please.**"
+          },
+          {
+            "when": "price question failed",
+            "text": "Use **How much is this notebook?**"
+          },
+          {
+            "when": "payment failed",
+            "text": "Use **Card, please.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C19-L06-S03",
+          "A1-C19-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C19-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C19-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C19-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C19-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can choose an item, ask its price, and complete a simple purchase."
+    },
+    "passed": {
+      "title": "You can shop for what you need",
+      "can_do_list": [
+        "Choose an item",
+        "Ask the price",
+        "Ask about plural items",
+        "Choose a payment method",
+        "Complete a purchase"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 19"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not choose the item",
+          "focus_card": "I'd like this notebook, please.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask the price",
+          "focus_card": "How much is this notebook?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not confirm the purchase",
+          "focus_card": "I'll take it.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not choose the payment method",
+          "focus_card": "Card, please.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

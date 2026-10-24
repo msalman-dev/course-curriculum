@@ -1,0 +1,540 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C16-L04",
+  "chapter_id": "A2-C16",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Getting the Room You Need",
+  "learner_promise": "Agree on a practical solution with hostel reception.",
+  "micro_objective": "Agree on a practical solution with hostel reception.",
+  "estimated_minutes": 11,
+  "support_range": "S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C23: checking in and basic hotel interaction",
+      "A2-C09: polite requests and resolving service problems",
+      "A2-C11: comparing options for a need",
+      "C16-L01: single/double room, Wi-Fi, quiet",
+      "C16-L02: booking and check-in/out details",
+      "C16-L03: too noisy, key card, towel, asking for a change"
+    ]
+  },
+  "recycled_language": [
+    "A1-C23: checking in and basic hotel interaction",
+    "A2-C09: polite requests and resolving service problems",
+    "A2-C11: comparing options for a need",
+    "C16-L01: single/double room, Wi-Fi, quiet",
+    "C16-L02: booking and check-in/out details",
+    "C16-L03: too noisy, key card, towel, asking for a change"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Agree on a practical solution with hostel reception.",
+    "recap": [],
+    "next_preview": "Resolving a Booking Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C16-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 16 · Lesson 4",
+      "title": "Getting the Room You Need",
+      "subtitle": "At Elm Hostel, something is wrong with the room. Use what you already know to sort it out.",
+      "features": [
+        "See it in context",
+        "Notice useful English",
+        "Use it in a real situation"
+      ],
+      "image": {
+        "id": "a2-c16-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Contemporary small hostel reception with colourful unmarked lockers, Mia behind the desk and Maya with a small suitcase; bright corridor leading to quiet rooms. No text in the image.",
+        "characters": [
+          "mia",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C16-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "At a hostel, your key card does not open the door. What should you say first?",
+      "options": [
+        {
+          "text": "My key card does not work.",
+          "correct": true,
+          "feedback": "Right — be specific before asking for a new card."
+        },
+        {
+          "text": "My room is too noisy.",
+          "correct": false,
+          "feedback": "Noise is not the issue this time."
+        },
+        {
+          "text": "I want to check out yesterday.",
+          "correct": false,
+          "feedback": "That does not describe the current problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the polite request together.",
+      "mode": "words",
+      "items": [
+        "with",
+        "my",
+        "key",
+        "card,",
+        "please?",
+        "Could",
+        "you",
+        "help"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "help",
+          "with",
+          "my",
+          "key",
+          "card,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could you help with my key card, please?**",
+      "feedback_incorrect": "Use this order: **Could you help with my key card, please?**"
+    },
+    {
+      "id": "A2-C16-L04-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Elm Hostel",
+      "scenario_id": "A2-C16-AI-01",
+      "useful_language": [
+        "I have a booking for two nights.",
+        "My key card does not work.",
+        "Could I have another key card?",
+        "Is breakfast included?"
+      ]
+    },
+    {
+      "id": "A2-C16-L04-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C16-AI-01"
+    },
+    {
+      "id": "A2-C16-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia offers a new key card now. What is the practical next step?",
+      "options": [
+        {
+          "text": "Try the new key card.",
+          "correct": true,
+          "feedback": "Yes — see whether it opens your door."
+        },
+        {
+          "text": "Leave the hostel immediately.",
+          "correct": false,
+          "feedback": "She has offered a simple fix."
+        },
+        {
+          "text": "Ask for a double room without a reason.",
+          "correct": false,
+          "feedback": "The agreed solution is a working key card."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check a service after the fix",
+      "prompt": "Mia has fixed the door issue. Ask whether Wi-Fi is included in your room price.",
+      "secondary_text": null,
+      "accepted": [
+        "Is Wi-Fi included in the room price?",
+        "Could you confirm if Wi-Fi is included?",
+        "Is Wi-Fi included, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I need a different room.",
+          "feedback": "Ask about the included service: **Is Wi-Fi included in the room price?**"
+        },
+        {
+          "pattern": "There are no towels.",
+          "feedback": "The current question is about Wi-Fi: **Could you confirm if Wi-Fi is included?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **Is Wi-Fi included in the room price?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Wi-Fi · included"
+      },
+      "situation": "Mia has fixed the door issue. Ask whether Wi-Fi is included in your room price.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Is there anything else I can help you with?",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C16-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send a clear update",
+      "prompt": "Write a short message to a friend: the key card did not work, but reception helped.",
+      "secondary_text": null,
+      "accepted": [
+        "My key card did not work, but reception gave me a new one.",
+        "The key card did not work, but I got a new one at reception.",
+        "Reception gave me another key card because the first one did not work."
+      ],
+      "near_misses": [
+        {
+          "pattern": "My room is too noisy now.",
+          "feedback": "The problem was the key card: **My key card did not work, but reception gave me a new one.**"
+        },
+        {
+          "pattern": "Breakfast is not included.",
+          "feedback": "Tell your friend what reception fixed: **The key card did not work, but I got a new one at reception.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **My key card did not work, but reception gave me a new one.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "key card · did not work · new one"
+      }
+    },
+    {
+      "id": "A2-C16-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your friend says their room is not clean. What advice from this chapter is useful?",
+      "options": [
+        {
+          "text": "Tell reception what is wrong and ask politely for help.",
+          "correct": true,
+          "feedback": "Exactly — explain the problem before requesting a fix."
+        },
+        {
+          "text": "Say nothing until the end of the trip.",
+          "correct": false,
+          "feedback": "It is better to report a room problem."
+        },
+        {
+          "text": "Ask for Wi-Fi even if it works.",
+          "correct": false,
+          "feedback": "That will not solve a cleanliness problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C16-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A key card problem at Elm Hostel",
+      "situation": "The learner arrives for two nights at Elm Hostel. A key card does not open the room. Ask for a replacement, acknowledge the fix and check breakfast.",
+      "learner_role": "Guest asking reception for help.",
+      "goal": "Fix an entry problem and confirm a booking service.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "The receptionist, who checks room bookings and offers practical solutions."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "two nights",
+        "key card",
+        "does not work",
+        "another key card",
+        "breakfast",
+        "included"
+      ],
+      "forbidden_topics": [
+        "legal compensation disputes",
+        "advanced hotel policy",
+        "unrestricted live AI dialogue"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Welcome to Elm Hostel. Can I help you with your booking?",
+          "audio": {
+            "text": "Welcome to Elm Hostel. Can I help you with your booking?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm a two-night booking",
+            "required": true,
+            "accepted": [
+              "I have a booking for two nights.",
+              "I booked a room for two nights.",
+              "Yes, I have a room booked for two nights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I need a table at the café.",
+                "feedback": "This is the hostel reception: **I have a booking for two nights.**"
+              },
+              {
+                "pattern": "I am checking out today.",
+                "feedback": "You are arriving for two nights: **I booked a room for two nights.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have a booking for two nights.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Here is your key card. Did it open your door?",
+          "audio": {
+            "text": "Here is your key card. Did it open your door?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "report the key card problem",
+            "required": true,
+            "accepted": [
+              "No, my key card does not work.",
+              "The key card is not working.",
+              "No, it does not open my room door."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, it works well.",
+                "feedback": "The card does not open the door: **No, my key card does not work.**"
+              },
+              {
+                "pattern": "The room is too noisy.",
+                "feedback": "Name the key card problem: **The key card is not working.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, my key card does not work.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I am sorry. What would you like me to do?",
+          "audio": {
+            "text": "I am sorry. What would you like me to do?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "request a replacement key card",
+            "required": true,
+            "accepted": [
+              "Could I have another key card, please?",
+              "Could you give me a new key card, please?",
+              "Can you change my key card, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want a double room with no reason.",
+                "feedback": "Ask for a card that opens your door: **Could I have another key card, please?**"
+              },
+              {
+                "pattern": "Please cancel my stay.",
+                "feedback": "A replacement card will solve this: **Could you give me a new key card, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I have another key card, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Of course. Here is a new key card. It should work now.",
+          "audio": {
+            "text": "Of course. Here is a new key card. It should work now.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank reception and acknowledge the solution",
+            "required": true,
+            "accepted": [
+              "Thank you. I will try this one.",
+              "Thanks for helping. I will try the new card.",
+              "Great, thank you for the new key card."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want my old card back.",
+                "feedback": "She offered a working card: **Thank you. I will try this one.**"
+              },
+              {
+                "pattern": "You need to pay me.",
+                "feedback": "Close this help request politely: **Thanks for helping. I will try the new card.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Thank you. I will try this one.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "You are welcome. Is there anything else about the booking?",
+          "audio": {
+            "text": "You are welcome. Is there anything else about the booking?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "check whether breakfast is included",
+            "required": true,
+            "accepted": [
+              "Is breakfast included?",
+              "Could you confirm if breakfast is included?",
+              "Is breakfast included in the price?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want to leave right now.",
+                "feedback": "Ask about the included service: **Is breakfast included?**"
+              },
+              {
+                "pattern": "My room is on the second floor.",
+                "feedback": "Ask the breakfast question: **Could you confirm if breakfast is included?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Is breakfast included?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Breakfast is not included. Thank you for checking.",
+          "audio": {
+            "text": "Breakfast is not included. Thank you for checking.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another natural taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "use the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "confirm a two-night booking",
+        "report the key card problem",
+        "request a replacement key card",
+        "thank reception and acknowledge the solution",
+        "check whether breakfast is included"
+      ],
+      "not_required": [
+        "advanced compensation requests",
+        "new room vocabulary"
+      ],
+      "can_do_rubric": {
+        "3": "The learner identifies booking facts, states the issue and accepts a feasible polite solution independently.",
+        "2": "The learner completes the essential task with one or more helpful prompts or corrections.",
+        "1": "Several essential moves need full models or the solution remains unclear.",
+        "0": "The learner cannot state the issue or reach a practical solution."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the room details and asked for a workable solution."
+        ],
+        "improvement": [
+          {
+            "when": "booking unclear",
+            "text": "Use the confirmation to state the room and dates."
+          },
+          {
+            "when": "problem unclear",
+            "text": "Name the exact room feature that is wrong."
+          },
+          {
+            "when": "request unclear",
+            "text": "Ask politely for the room or change you need."
+          }
+        ]
+      }
+    }
+  ]
+}

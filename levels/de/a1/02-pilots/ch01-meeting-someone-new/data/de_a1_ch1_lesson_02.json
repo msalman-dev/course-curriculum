@@ -1,0 +1,591 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "DE-A1-C01-L02",
+  "chapter_id": "DE-A1-C01",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Guten Tag!",
+  "learner_promise": "Greet someone formally and swap names with Sie.",
+  "micro_objective": "Greet by time of day with Guten Tag/Morgen/Abend, give a name, ask Wie heißen Sie? and return it with Und Sie? in formal situations.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Guten Tag.",
+      "Wie heißen Sie?",
+      "Und Sie?",
+      "Guten Morgen.",
+      "Guten Abend.",
+      "Freut mich.",
+      "Mein Name ist …"
+    ],
+    "exposure": [
+      "Herr / Frau + surname"
+    ]
+  },
+  "recycled_language": [
+    "Ich heiße … (C01)",
+    "Hallo! (C01)"
+  ],
+  "completion": {
+    "title": "Sehr gut!",
+    "ability": "You can greet someone formally and swap names with Sie.",
+    "recap": [
+      "Guten Tag! · Guten Morgen! · Guten Abend!",
+      "Wie heißen Sie? · Und Sie?",
+      "du with friends · Sie in formal situations"
+    ],
+    "next_preview": "Next: ask how someone is, and say goodbye.",
+    "cta": "Continue to Lesson 3"
+  },
+  "screens": [
+    {
+      "id": "DE-A1-C01-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 2",
+      "title": "Guten Tag!",
+      "subtitle": "Greet someone formally and swap names with Sie.",
+      "image": {
+        "id": "de-a1-c01-l02-s01-office",
+        "aspect": "3:2",
+        "brief": "A tidy adult-education course office with a reception desk and a few folders. Herr Demir (47, tall, short black hair greying at the temples, trimmed moustache, olive skin, charcoal knit over a light-blue shirt, lanyard badge without readable text) stands behind the desk with a calm, professional, welcoming expression. Formal workplace setting. Modern editorial learning-app illustration, adult proportions, simple background, no logos. No text in the image.",
+        "characters": [
+          "demir"
+        ]
+      },
+      "features": [
+        "Meet Herr Demir",
+        "du or Sie?",
+        "Greet by time of day"
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the course office",
+      "instruction": "Mateo registers for the course. Listen.",
+      "image": {
+        "id": "de-a1-c01-l02-s02-registration",
+        "aspect": "3:2",
+        "brief": "At the course office desk: Herr Demir (47, tall, short black hair greying at the temples, trimmed moustache, olive skin, charcoal knit over a light-blue shirt, lanyard badge without readable text) behind the desk and Mateo (29, slim, short dark curly hair, short beard, warm medium-brown skin, glasses, mustard jumper over a white T-shirt, dark jeans) in front of it, both polite and a little formal, shaking hands across the desk. Two adults who are meeting for the first time. Modern editorial learning-app illustration, adult proportions, simple background, no logos. No text in the image.",
+        "characters": [
+          "demir",
+          "mateo"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "demir",
+          "text": "Guten Tag! Mein Name ist Demir. Wie heißen Sie?",
+          "audio": {
+            "text": "Guten Tag! Mein Name ist Demir. Wie heißen Sie?",
+            "speaker": "demir"
+          },
+          "highlight": [
+            "Wie heißen Sie?"
+          ]
+        },
+        {
+          "speaker": "mateo",
+          "text": "Guten Tag! Ich heiße Mateo Silva.",
+          "audio": {
+            "text": "Guten Tag! Ich heiße Mateo Silva.",
+            "speaker": "mateo"
+          }
+        },
+        {
+          "speaker": "demir",
+          "text": "Freut mich, Herr Silva.",
+          "audio": {
+            "text": "Freut mich, Herr Silva.",
+            "speaker": "demir"
+          },
+          "highlight": [
+            "Freut mich"
+          ]
+        },
+        {
+          "speaker": "mateo",
+          "text": "Freut mich.",
+          "audio": {
+            "text": "Freut mich.",
+            "speaker": "mateo"
+          },
+          "highlight": [
+            "Freut mich"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read the conversation again. Which question does Herr Demir ask Mateo?",
+      "options": [
+        {
+          "text": "Wie heißen Sie?",
+          "correct": true,
+          "feedback": "Yes. At the office, Herr Demir asks **Wie heißen Sie?**"
+        },
+        {
+          "text": "Wie heißt du?",
+          "correct": false,
+          "feedback": "That's the question for classmates. Herr Demir asks **Wie heißen Sie?**"
+        },
+        {
+          "text": "Und du?",
+          "correct": false,
+          "feedback": "Herr Demir asks a full question: **Wie heißen Sie?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two greetings, two situations",
+      "items": [
+        {
+          "text": "Hallo, Mateo!",
+          "audio": {
+            "text": "Hallo, Mateo!",
+            "speaker": "lena"
+          },
+          "label": "A friend greets Mateo"
+        },
+        {
+          "text": "Guten Tag, Herr Demir!",
+          "audio": {
+            "text": "Guten Tag, Herr Demir!",
+            "speaker": "mateo"
+          },
+          "label": "Mateo greets Herr Demir"
+        }
+      ],
+      "note": "Friends greet with **Hallo!** At the office, Mateo says **Guten Tag** and **Herr Demir**.",
+      "check": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "du or Sie?",
+      "explanation": "With friends and classmates: **du**. In formal situations and with adults you don't know: **Sie**. This is a simple rule for this course. Look at who people are talking to. **Sie** (you) is always written with a capital S.",
+      "examples": [
+        {
+          "text": "Wie heißt du?",
+          "audio": {
+            "text": "Wie heißt du?",
+            "speaker": "mateo"
+          },
+          "highlight": [
+            "du"
+          ]
+        },
+        {
+          "text": "Wie heißen Sie?",
+          "audio": {
+            "text": "Wie heißen Sie?",
+            "speaker": "demir"
+          },
+          "highlight": [
+            "Sie"
+          ]
+        }
+      ],
+      "check": {
+        "prompt": "You are at the course office and want Herr Demir's colleague's name. Which question fits?",
+        "options": [
+          {
+            "text": "Wie heißen Sie?",
+            "correct": true,
+            "feedback": "Yes. A formal situation: **Wie heißen Sie?**"
+          },
+          {
+            "text": "Wie heißt du?",
+            "correct": false,
+            "feedback": "That's for friends and classmates. Here: **Wie heißen Sie?**"
+          }
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S06",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the formal question.",
+      "mode": "words",
+      "items": [
+        "Sie",
+        "heißen",
+        "?",
+        "Wie"
+      ],
+      "correct_orders": [
+        [
+          "Wie",
+          "heißen",
+          "Sie",
+          "?"
+        ]
+      ],
+      "feedback_correct": "Correct: **Wie heißen Sie?** The question word comes first, then the verb.",
+      "feedback_incorrect": "Not quite. The question is **Wie heißen Sie?**"
+    },
+    {
+      "id": "DE-A1-C01-L02-S07",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Herr Demir. What time is it?",
+      "stimulus": {
+        "audio": {
+          "text": "Guten Morgen!",
+          "speaker": "demir"
+        }
+      },
+      "options": [
+        {
+          "text": "8:00 in the morning",
+          "correct": true,
+          "feedback": "Yes. **Guten Morgen!** is for the morning."
+        },
+        {
+          "text": "3:00 in the afternoon",
+          "correct": false,
+          "feedback": "In the afternoon you hear **Guten Tag!** He said **Guten Morgen!**"
+        },
+        {
+          "text": "8:00 in the evening",
+          "correct": false,
+          "feedback": "In the evening you hear **Guten Abend!** He said **Guten Morgen!**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S08",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Greetings through the day",
+      "phrases": [
+        {
+          "text": "Guten Morgen!",
+          "audio": {
+            "text": "Guten Morgen!",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Guten Tag!",
+          "audio": {
+            "text": "Guten Tag!",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Guten Abend!",
+          "audio": {
+            "text": "Guten Abend!",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Morning, day, evening. With friends, **Hallo!** works at any time.",
+      "image": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S09",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the greeting out loud.",
+      "model": {
+        "text": "Guten Tag!",
+        "audio": {
+          "text": "Guten Tag!",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "Guten **Tag**!"
+      },
+      "tip": "Put the weight on **Tag**: Guten **TAG**.",
+      "record": true,
+      "feedback_clear": "Clear and polite.",
+      "accepted": [
+        "Guten Tag!",
+        "Guten Tag, Herr Demir!"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Hallo.",
+          "feedback": "Herr Demir is formal. Say **Guten Tag!**"
+        },
+        {
+          "pattern": "Guten.",
+          "feedback": "Say both words: **Guten Tag!**"
+        }
+      ],
+      "feedback_no_match": "Repeat: **Guten Tag!**"
+    },
+    {
+      "id": "DE-A1-C01-L02-S10",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "After you give your name, Herr Demir says: Freut mich! What's a natural reply?",
+      "stimulus": {
+        "audio": {
+          "text": "Freut mich!",
+          "speaker": "demir"
+        }
+      },
+      "options": [
+        {
+          "text": "Freut mich.",
+          "correct": true,
+          "feedback": "Yes. **Freut mich.** means Nice to meet you. You can say it back."
+        },
+        {
+          "text": "Wie heißen Sie?",
+          "correct": false,
+          "feedback": "You already know his name. A natural reply is **Freut mich.**"
+        },
+        {
+          "text": "Hallo!",
+          "correct": false,
+          "feedback": "You have already greeted him. Reply with **Freut mich.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L02-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the information desk",
+      "situation": "An older woman at the information desk asks you: Wie heißen Sie? You don't know her.",
+      "partner": null,
+      "prompt": "Give your name and ask hers back.",
+      "support": {
+        "kind": "frame",
+        "text": "Ich heiße … Und Sie?"
+      },
+      "secondary_text": "Use your own name.",
+      "accepted": [
+        "Ich heiße {name}. Und Sie?",
+        "(Ich bin|Mein Name ist) {name}. Und Sie?",
+        "(Ich heiße|Ich bin|Mein Name ist) {name}. Wie heißen Sie?",
+        "{name}. Und Sie?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Ich heiße|Ich bin|Mein Name ist) {name}. (Und du|Wie heißt du)?",
+          "feedback": "She's an adult you don't know, so use **Sie**: **Ich heiße Anna. Und Sie?**"
+        },
+        {
+          "pattern": "(Ich heiße|Ich bin|Mein Name ist) {name}.",
+          "feedback": "Good. Now ask her name back: **Ich heiße Anna. Und Sie?**"
+        },
+        {
+          "pattern": "Und Sie?",
+          "feedback": "First give your name, then ask: **Ich heiße Anna. Und Sie?**"
+        }
+      ],
+      "feedback_success": "Very good. You answered and asked back politely.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Give your name and ask back: **Ich heiße Anna. Und Sie?**"
+    },
+    {
+      "id": "DE-A1-C01-L02-S12",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the reception desk",
+      "situation": "It's 3 p.m. You need to talk to a man at the reception desk. You don't know him.",
+      "partner": null,
+      "prompt": "Greet him and ask his name.",
+      "support": {
+        "kind": "keywords",
+        "text": "Guten Tag · Wie heißen Sie?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Guten Tag! Wie heißen Sie?",
+        "Guten Tag! (Ich heiße|Ich bin|Mein Name ist) {name}. Wie heißen Sie?",
+        "Guten Tag! (Ich heiße|Ich bin|Mein Name ist) {name}. Und Sie?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(Hallo|Guten Tag)!] Wie heißt du?",
+          "feedback": "He's an adult you don't know, so use **Sie**: **Guten Tag! Wie heißen Sie?**"
+        },
+        {
+          "pattern": "(Guten Morgen|Guten Abend)! Wie heißen Sie?",
+          "feedback": "It's 3 p.m.: **Guten Tag! Wie heißen Sie?**"
+        },
+        {
+          "pattern": "Hallo! Wie heißen Sie?",
+          "feedback": "In a formal situation, greet with **Guten Tag**: **Guten Tag! Wie heißen Sie?**"
+        },
+        {
+          "pattern": "Guten Tag.",
+          "feedback": "Good greeting. Now ask his name: **Guten Tag! Wie heißen Sie?**"
+        }
+      ],
+      "feedback_success": "Very good. A polite greeting and the right question.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Greet him and ask: **Guten Tag! Wie heißen Sie?**"
+    },
+    {
+      "id": "DE-A1-C01-L02-S13",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Your turn at the office",
+      "situation": "Now it's your turn at the desk. Herr Demir doesn't know your name yet.",
+      "goal": "Greet Herr Demir and give your name.",
+      "phrase_bank": [
+        "Guten Tag!",
+        "Ich heiße …",
+        "Freut mich."
+      ],
+      "register": "Sie",
+      "turns": [
+        {
+          "speaker": "demir",
+          "text": "Guten Tag! Wie heißen Sie?",
+          "audio": {
+            "text": "Guten Tag! Wie heißen Sie?",
+            "speaker": "demir"
+          }
+        },
+        {
+          "learner": {
+            "move": "greet and give name",
+            "required": true,
+            "accepted": [
+              "Guten Tag! Ich heiße {name}.",
+              "Guten Tag! (Ich bin|Mein Name ist) {name}.",
+              "Guten Tag, Herr Demir! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+              "(Ich heiße|Ich bin|Mein Name ist) {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hallo! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+                "feedback": "Herr Demir is formal, so greet with **Guten Tag**: **Guten Tag! Ich heiße Anna.**"
+              },
+              {
+                "pattern": "{name}.",
+                "feedback": "Say the whole sentence: **Guten Tag! Ich heiße Anna.**"
+              },
+              {
+                "pattern": "[Guten Tag!] Wie heißen Sie?",
+                "feedback": "He asked you first. Give your name: **Guten Tag! Ich heiße Anna.**"
+              }
+            ],
+            "feedback_no_match": "Greet him and give your name: **Guten Tag! Ich heiße Anna.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "demir",
+          "text": "Freut mich.",
+          "audio": {
+            "text": "Freut mich.",
+            "speaker": "demir"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond",
+            "required": true,
+            "accepted": [
+              "Freut mich, Herr Demir.",
+              "Freut mich.",
+              "Danke, freut mich."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hallo.",
+                "feedback": "You already greeted him. Say **Freut mich.**"
+              },
+              {
+                "pattern": "Wie heißen Sie?",
+                "feedback": "You know his name: Herr Demir. Say **Freut mich.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Freut mich.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Very good. You introduced yourself at the office.",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

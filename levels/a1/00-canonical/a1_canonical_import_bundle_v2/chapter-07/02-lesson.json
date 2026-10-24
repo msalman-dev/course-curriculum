@@ -1,0 +1,284 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C07-L02",
+  "chapter_id": "A1-C07",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Talking About Personality",
+  "learner_promise": "Use a few simple words for personality.",
+  "micro_objective": "Use friendly, quiet, funny, and kind with He/She is.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "friendly",
+      "quiet",
+      "funny",
+      "kind",
+      "He's friendly.",
+      "She's quiet.",
+      "He's funny.",
+      "She's kind."
+    ],
+    "exposure": [
+      "What's he like?",
+      "What's she like?"
+    ]
+  },
+  "recycled_language": [
+    "he",
+    "she",
+    "He's...",
+    "She's..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can use a few simple personality words.",
+    "recap": [
+      "She's friendly.",
+      "He's quiet.",
+      "She's funny.",
+      "He's kind."
+    ],
+    "next_preview": "Next: describe basic clothes and colours.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C07-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 7 · Lesson 2",
+      "title": "Talking About Personality",
+      "subtitle": "Use four simple words for personality.",
+      "image": {
+        "id": "a1-c07-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Four simple social mini-scenes showing clearly friendly, quiet, funny, and kind behaviour without caricature or labels. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Use friendly",
+        "Use quiet",
+        "Use funny and kind"
+      ]
+    },
+    {
+      "id": "A1-C07-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two personalities",
+      "instruction": "Listen to Maya and Alex.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "She's friendly and kind.",
+          "audio": {
+            "text": "She's friendly and kind.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "friendly",
+            "kind"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "He's quiet, but he's funny.",
+          "audio": {
+            "text": "He's quiet, but he's funny.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "quiet",
+            "funny"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C07-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone smiles, says hello, and likes talking to people. Which word fits?",
+      "options": [
+        {
+          "text": "friendly",
+          "correct": true,
+          "feedback": "Yes. **Friendly** fits this simple description."
+        },
+        {
+          "text": "quiet",
+          "correct": false,
+          "feedback": "Quiet means the person does not speak much."
+        },
+        {
+          "text": "short",
+          "correct": false,
+          "feedback": "Short describes height, not personality."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L02-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Appearance or personality?",
+      "items": [
+        {
+          "label": "appearance",
+          "text": "She's tall.",
+          "audio": {
+            "text": "She's tall.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "personality",
+          "text": "She's friendly.",
+          "audio": {
+            "text": "She's friendly.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Both use **is**, but they give different kinds of information."
+    },
+    {
+      "id": "A1-C07-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which personality word do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "He's quiet.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "quiet",
+          "correct": true,
+          "feedback": "Correct. Leo says **quiet**."
+        },
+        {
+          "text": "funny",
+          "correct": false,
+          "feedback": "Leo says **quiet**."
+        },
+        {
+          "text": "friendly",
+          "correct": false,
+          "feedback": "Leo says **quiet**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the personality word",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "She's FRIENDLY. He's QUIET.",
+        "audio": {
+          "text": "She's friendly. He's quiet.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "She's **FRIENDLY**. He's **QUIET**."
+      },
+      "tip": "Make the personality word clear.",
+      "record": true,
+      "accepted": [
+        "She's friendly. He's quiet."
+      ],
+      "feedback_clear": "Good. The important words were clear.",
+      "near_misses": [
+        {
+          "pattern": "She friendly. He quiet.",
+          "feedback": "Use **is**: **She's friendly. He's quiet.**"
+        }
+      ],
+      "feedback_no_match": "Say: **She's friendly. He's quiet.**"
+    },
+    {
+      "id": "A1-C07-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe a personality",
+      "situation": "Use an imaginary person.",
+      "partner": {
+        "audio": {
+          "text": "What's she like?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Choose one or two personality words.",
+      "support": {
+        "kind": "options",
+        "text": "friendly / quiet / funny / kind"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "She's friendly.",
+        "She is friendly.",
+        "She's quiet.",
+        "She is quiet.",
+        "She's funny.",
+        "She is funny.",
+        "She's kind.",
+        "She is kind.",
+        "She's friendly and kind.",
+        "She is friendly and kind."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Friendly.",
+          "feedback": "Use a full sentence: **She's friendly.**"
+        }
+      ],
+      "feedback_success": "Good. You described her personality simply.",
+      "feedback_no_match": "Try: **She's friendly.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

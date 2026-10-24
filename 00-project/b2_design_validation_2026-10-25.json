@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "date": "2026-10-25",
+  "checks": [
+    "24 distinct chapters and 152 sequential unique lesson IDs; totals agree; each lesson has outcome/language/input→practice→output",
+    "All B1 prerequisite IDs exist in v0.4; all B2 chapter dependencies point to earlier existing chapters",
+    "All integration/checkpoint and final-mission records introduce no new core language",
+    "Each chapter has pronunciation, input genres, writing product, critical comprehension and a fresh retry target",
+    "All 303 supplied source rows accounted for once; source chapter placements exist",
+    "All nine B1 handoff obligations reference real B2 outline IDs; required early narrative retrieval precedes expansion",
+    "37 progression pathways have valid chronologically ordered anchors; required delayed retrieval is attached to lesson metadata",
+    "No delayed-retrieval anchor has more than two required feature priorities",
+    "24 lexical families use valid new/extended language and later retrieval anchors",
+    "Eight exit-evidence dimensions and eight C1 handoff requirements reference existing B2/C1 source IDs",
+    "133 chapter tracker records after appending 24 B2 chapters; previous level content untouched",
+    "All staged JSON parses and principal Markdown chapter/lesson headings match the JSON inventory"
+  ],
+  "counts": {
+    "chapters": 24,
+    "outlines": 152,
+    "source_rows": 303,
+    "b1_handoff_assignments": 9,
+    "feature_pathways": 37,
+    "lexical_families": 24,
+    "exit_dimensions": 8,
+    "c1_handoff_requirements": 8
+  },
+  "limits": [
+    "Planning/reference/chronology integrity only",
+    "No new full learner content",
+    "No live schema, matcher, importer, audio, browser or extended-performance evaluation",
+    "No owner lock or CEFR certification"
+  ]
+}

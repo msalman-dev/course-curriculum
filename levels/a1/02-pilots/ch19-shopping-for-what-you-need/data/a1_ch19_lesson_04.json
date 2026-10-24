@@ -1,0 +1,328 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L04",
+  "chapter_id": "A1-C19",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Paying for Your Shopping",
+  "learner_promise": "Respond to a simple payment question and understand the end of the purchase.",
+  "micro_objective": "Use cash, card, Cash or card?, Card please / Cash please, and understand receipt.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "cash",
+      "card",
+      "receipt",
+      "Cash or card?",
+      "Card, please.",
+      "Cash, please.",
+      "Can I pay by card?",
+      "Here's your receipt."
+    ],
+    "exposure": [
+      "Here you are."
+    ]
+  },
+  "recycled_language": [
+    "please",
+    "Can I...?",
+    "Here you are."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can handle the payment step of a simple purchase.",
+    "recap": [
+      "Cash or card?",
+      "Card, please.",
+      "Can I pay by card?",
+      "Here's your receipt."
+    ],
+    "next_preview": "Next: complete the whole shopping interaction.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 19 · Lesson 4",
+      "title": "Paying for Your Shopping",
+      "subtitle": "Choose cash or card and understand the final checkout phrase.",
+      "image": {
+        "id": "a1-c19-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple checkout counter with a payment card, a few banknotes, a small receipt coming from a receipt printer, and Mia speaking to a shop assistant. Use approved Mia character reference. No readable numbers, logos, prices, or text. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Understand Cash or card?",
+        "Answer simply",
+        "Recognise receipt"
+      ]
+    },
+    {
+      "id": "A1-C19-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the checkout",
+      "instruction": "Listen to Mia pay for her item.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Cash or card?",
+          "audio": {
+            "text": "Cash or card?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Cash or card?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Card, please.",
+          "audio": {
+            "text": "Card, please.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Card"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Here you are. And here's your receipt.",
+          "audio": {
+            "text": "Here you are. And here's your receipt.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "receipt"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Thank you.",
+          "audio": {
+            "text": "Thank you.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C19-L04-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two ways to pay",
+      "items": [
+        {
+          "label": "notes or coins",
+          "text": "cash",
+          "audio": {
+            "text": "cash",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "payment card",
+          "text": "card",
+          "audio": {
+            "text": "card",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "At a simple checkout, you may hear **Cash or card?**"
+    },
+    {
+      "id": "A1-C19-L04-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "After you pay",
+      "target": {
+        "text": "receipt",
+        "audio": {
+          "text": "receipt",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "a small paper or digital record showing what you paid for",
+      "example": {
+        "text": "Here's your receipt.",
+        "audio": {
+          "text": "Here's your receipt.",
+          "speaker": "maya"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c19-l04-s04-receipt",
+        "aspect": "1:1",
+        "brief": "A simple small receipt coming from a checkout printer with blank lines only, no readable words, numbers, prices, logos, or text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C19-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Leo want to pay?",
+      "stimulus": {
+        "audio": {
+          "text": "Cash or card? Cash, please.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "cash",
+          "correct": true,
+          "feedback": "Correct. Leo says **Cash, please.**"
+        },
+        {
+          "text": "card",
+          "correct": false,
+          "feedback": "Leo says **Cash, please.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L04-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the payment answer short and clear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Card, please. Cash, please.",
+        "audio": {
+          "text": "Card, please. Cash, please.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "**CARD**, please. **CASH**, please."
+      },
+      "tip": "Stress the payment choice.",
+      "record": true,
+      "accepted": [
+        "Card, please. Cash, please."
+      ],
+      "feedback_clear": "Good. The payment choices were clear.",
+      "near_misses": [
+        {
+          "pattern": "Card. Cash.",
+          "feedback": "Add **please**: **Card, please. Cash, please.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Card, please. Cash, please.**"
+    },
+    {
+      "id": "A1-C19-L04-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Pay at the checkout",
+      "situation": "You have chosen an item and now need to pay.",
+      "goal": "Choose card and respond when you receive the receipt.",
+      "phrase_bank": [
+        "Card, please.",
+        "Can I pay by card?",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Cash or card?",
+          "audio": {
+            "text": "Cash or card?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose card",
+            "required": true,
+            "accepted": [
+              "Card, please.",
+              "Can I pay by card?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Card.",
+                "feedback": "Add **please**: **Card, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Card, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Here's your receipt.",
+          "audio": {
+            "text": "Here's your receipt.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank assistant",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You completed the payment step.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

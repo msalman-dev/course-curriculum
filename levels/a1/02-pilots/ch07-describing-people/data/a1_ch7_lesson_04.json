@@ -1,0 +1,255 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C07-L04",
+  "chapter_id": "A1-C07",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Identifying Someone from a Description",
+  "learner_promise": "Understand a short description with several details and identify the right person.",
+  "micro_objective": "Combine appearance, personality, and clothing clues without introducing new grammar.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "tall",
+    "short",
+    "long hair",
+    "short hair",
+    "curly hair",
+    "friendly",
+    "quiet",
+    "funny",
+    "kind",
+    "blue shirt",
+    "red coat",
+    "black shoes"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can understand several simple clues about one person.",
+    "recap": [
+      "She's tall.",
+      "She has curly hair.",
+      "She's wearing a blue shirt.",
+      "She's friendly."
+    ],
+    "next_preview": "Next: describe someone so another person can find them.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C07-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 7 · Lesson 4",
+      "title": "Identifying Someone from a Description",
+      "subtitle": "Listen for height, hair, clothes, and personality clues together.",
+      "image": {
+        "id": "a1-c07-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Four adults in a group with deliberately distinct combinations of height, hair, and clothing colours so one person can be identified from a short spoken description. Keep every clue large and mobile-legible. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Listen for several clues",
+        "Separate appearance from clothing",
+        "Identify one person"
+      ]
+    },
+    {
+      "id": "A1-C07-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which description do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "She's tall. She has curly hair. She's wearing a blue shirt.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "tall + curly hair + blue shirt",
+          "correct": true,
+          "feedback": "Correct. Those are the three clues."
+        },
+        {
+          "text": "short + long hair + red coat",
+          "correct": false,
+          "feedback": "The speaker says tall, curly hair, and blue shirt."
+        },
+        {
+          "text": "tall + short hair + black coat",
+          "correct": false,
+          "feedback": "The hair and clothing clues are different."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which clue tells you about personality?",
+      "options": [
+        {
+          "text": "She's friendly.",
+          "correct": true,
+          "feedback": "Correct. Friendly is a personality word."
+        },
+        {
+          "text": "She's tall.",
+          "correct": false,
+          "feedback": "Tall describes appearance."
+        },
+        {
+          "text": "She's wearing a blue shirt.",
+          "correct": false,
+          "feedback": "That describes clothing."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which person are they describing?",
+      "stimulus": {
+        "audio": {
+          "text": "He's short. He has short hair. He's wearing a black coat. He's quiet.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "Person A: short · short hair · black coat · quiet",
+          "correct": true,
+          "feedback": "Correct. All four clues match Person A."
+        },
+        {
+          "text": "Person B: tall · curly hair · blue shirt · friendly",
+          "correct": false,
+          "feedback": "Those clues do not match."
+        },
+        {
+          "text": "Person C: short · long hair · red coat · funny",
+          "correct": false,
+          "feedback": "The hair, clothing, and personality clues do not match."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C07-L04-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Build one clear description",
+      "situation": "The imaginary woman is tall, has long hair, and is wearing a white shirt.",
+      "partner": {
+        "audio": {
+          "text": "Can you describe her?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Give three details.",
+      "support": {
+        "kind": "keywords",
+        "text": "tall · long hair · white shirt"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "She's tall. She has long hair. She's wearing a white shirt.",
+        "She is tall. She has long hair. She is wearing a white shirt."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Tall. Long hair. White shirt.",
+          "feedback": "Use full sentences for each clue."
+        }
+      ],
+      "feedback_success": "Good. You combined three clear clues.",
+      "feedback_no_match": "Say: **She's tall. She has long hair. She's wearing a white shirt.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C07-L04-S06",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Add one personality clue",
+      "situation": "The same woman is friendly.",
+      "goal": "Add the personality clue to the appearance and clothing description.",
+      "phrase_bank": [
+        "She's tall.",
+        "She has long hair.",
+        "She's wearing a white shirt.",
+        "She's friendly."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "What is she like?",
+          "audio": {
+            "text": "What is she like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "add personality clue",
+            "required": true,
+            "accepted": [
+              "She's friendly.",
+              "She is friendly."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Friendly.",
+                "feedback": "Use the full sentence: **She's friendly.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's friendly.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You can now combine appearance, clothing, and personality clues.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

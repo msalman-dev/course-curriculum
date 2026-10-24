@@ -1,0 +1,536 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C19-L05",
+  "chapter_id": "A2-C19",
+  "position": 5,
+  "kind": "lesson",
+  "title": "When the Plan Changes",
+  "learner_promise": "Negotiate a change to a deadline while following the rules.",
+  "micro_objective": "Negotiate a change to a deadline while following the rules.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C16: work and study",
+    "A2-C03: routines and frequency",
+    "A2-C04: now versus usual",
+    "A2-C14: have to for obligations",
+    "C19-L01: tasks and optional items",
+    "C19-L02: rules",
+    "C19-L03: deadline request",
+    "C19-L04: weekly planning"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Negotiate a change to a deadline while following the rules.",
+    "recap": [
+      "A1-C16: work and study",
+      "A2-C03: routines and frequency",
+      "A2-C04: now versus usual",
+      "A2-C14: have to for obligations",
+      "C19-L01: tasks and optional items"
+    ],
+    "next_preview": "Managing a Busy Week",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C19-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 19 · Lesson 5",
+      "title": "When the Plan Changes",
+      "subtitle": "Negotiate a small change while respecting team rules.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c19-l05-s01-scene",
+        "aspect": "3:2",
+        "brief": "Mia and Leo sit beside an empty presentation board with a laptop and calendars. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C19-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The hall requires signing in, but printed notes are optional. What is accurate?",
+      "options": [
+        {
+          "text": "We must sign in, but we don’t have to print notes.",
+          "correct": true,
+          "feedback": "Correct: one requirement and one choice."
+        },
+        {
+          "text": "Printing notes is forbidden.",
+          "correct": false,
+          "feedback": "Printed notes are optional, not forbidden."
+        },
+        {
+          "text": "Signing in is optional.",
+          "correct": false,
+          "feedback": "Signing in is required."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask politely for a new deadline.",
+      "mode": "words",
+      "items": [
+        "Could",
+        "deadline",
+        "the",
+        "to",
+        "change",
+        "Friday?",
+        "we"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "we",
+          "change",
+          "the",
+          "deadline",
+          "to",
+          "Friday?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could we change the deadline to Friday?**",
+      "feedback_incorrect": "Use this order: **Could we change the deadline to Friday?**"
+    },
+    {
+      "id": "A2-C19-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: a changed presentation deadline",
+      "scenario_id": "A2-C19-AI-01",
+      "useful_language": [
+        "I have to ...",
+        "I don't have to ...",
+        "We mustn’t ...",
+        "Could we change ...?",
+        "The deadline is ..."
+      ]
+    },
+    {
+      "id": "A2-C19-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C19-AI-01"
+    },
+    {
+      "id": "A2-C19-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your colleague accepts a new deadline. What should you do next?",
+      "options": [
+        {
+          "text": "Repeat the new day and time to confirm.",
+          "correct": true,
+          "feedback": "Yes. Confirm the agreement."
+        },
+        {
+          "text": "Continue using the old deadline.",
+          "correct": false,
+          "feedback": "The old deadline is no longer correct."
+        },
+        {
+          "text": "Avoid answering.",
+          "correct": false,
+          "feedback": "A short confirmation is useful."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L05-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain two room rules",
+      "prompt": "Visitors may not take photos, and they can use a digital schedule instead of paper. Explain both facts.",
+      "secondary_text": null,
+      "accepted": [
+        "We mustn't take photos, but we don't have to print a schedule.",
+        "You can't take photos here. You don't need a paper schedule.",
+        "Photos aren't allowed, but a digital schedule is fine."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We don't have to take photos.",
+          "feedback": "That means only optional: **We mustn't take photos, but we don't have to print a schedule.**"
+        },
+        {
+          "pattern": "We must print a schedule.",
+          "feedback": "Printing is optional: **You can't take photos here. You don't need a paper schedule.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear.",
+      "feedback_no_match": "For example: **We mustn't take photos, but we don't have to print a schedule.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "no photos · printing optional"
+      },
+      "situation": "Visitors may not take photos, and they can use a digital schedule instead of paper. Explain both facts.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Can you explain the rules to our visitors?",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C19-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm what changed",
+      "prompt": "Leo accepts the slides on Friday at ten instead of Thursday. Write a clear confirmation.",
+      "secondary_text": null,
+      "accepted": [
+        "Thanks. The new deadline is Friday at ten.",
+        "Okay, I can submit the slides by ten on Friday.",
+        "Thank you. Friday at ten is the new deadline."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I will send them on Thursday.",
+          "feedback": "The new day is Friday: **Thanks. The new deadline is Friday at ten.**"
+        },
+        {
+          "pattern": "Friday any time works.",
+          "feedback": "Give the exact time: **Okay, I can submit the slides by ten on Friday.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear.",
+      "feedback_no_match": "For example: **Thanks. The new deadline is Friday at ten.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Friday · ten · slides"
+      }
+    },
+    {
+      "id": "A2-C19-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which closing message gives the clearest plan?",
+      "options": [
+        {
+          "text": "Thanks — we agree on Friday at ten.",
+          "correct": true,
+          "feedback": "Yes. The new agreement is clear."
+        },
+        {
+          "text": "Maybe Thursday still works.",
+          "correct": false,
+          "feedback": "The deadline has already been changed."
+        },
+        {
+          "text": "I can choose my own time later.",
+          "correct": false,
+          "feedback": "The colleague needs the confirmed time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C19-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A presentation deadline changes",
+      "situation": "At the community centre, sign-in is required, printed notes optional and photos forbidden in the study room. The slide deadline moves to Thursday at four, but you have a work shift. Ask to send slides Friday at ten.",
+      "learner_role": "A coworker helping to organise a small event.",
+      "goal": "Explain rules and agree on a new deadline.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Project teammate who can explain rules and approve a small schedule change."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "slides",
+        "shift",
+        "sign in",
+        "mustn’t",
+        "don't have to",
+        "deadline",
+        "Friday at ten"
+      ],
+      "forbidden_topics": [
+        "unrestricted AI conversation",
+        "specialist legal disputes",
+        "advanced HR policy",
+        "productive going to future forms"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "We have a community presentation on Friday. What must you finish before then?",
+          "audio": {
+            "text": "We have a community presentation on Friday. What must you finish before then?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe a required task",
+            "required": true,
+            "accepted": [
+              "I have to prepare the slides before Friday.",
+              "I need to finish the slides for Friday.",
+              "I have to submit my slides by Friday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I don't have to prepare anything.",
+                "feedback": "The slides are required: **I have to prepare the slides before Friday.**"
+              },
+              {
+                "pattern": "I have to buy lunch.",
+                "feedback": "Explain the project task: **I need to finish the slides for Friday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have to prepare the slides before Friday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "We must sign in, but we don't have to bring paper notes. Can you explain that?",
+          "audio": {
+            "text": "We must sign in, but we don't have to bring paper notes. Can you explain that?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "distinguish required and optional actions",
+            "required": true,
+            "accepted": [
+              "We must sign in, but we don't have to bring paper notes.",
+              "Signing in is required, but paper notes are optional.",
+              "I have to sign in, but I don't need printed notes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We mustn't sign in.",
+                "feedback": "Signing in is compulsory: **We must sign in, but we don't have to bring paper notes.**"
+              },
+              {
+                "pattern": "We must bring notes.",
+                "feedback": "Printed notes are optional: **Signing in is required, but paper notes are optional.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We must sign in, but we don't have to bring paper notes.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Another rule: visitors mustn't take photos in the study room.",
+          "audio": {
+            "text": "Another rule: visitors mustn't take photos in the study room.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain a forbidden action",
+            "required": true,
+            "accepted": [
+              "Visitors mustn't take photos in the study room.",
+              "They can't take photos there. It's not allowed.",
+              "Taking photos in the study room isn't allowed."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Visitors don't have to take photos.",
+                "feedback": "That only means optional: **Visitors mustn't take photos in the study room.**"
+              },
+              {
+                "pattern": "They must take photos.",
+                "feedback": "The action is forbidden: **They can't take photos there. It's not allowed.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Visitors mustn't take photos in the study room.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "The new deadline for the slides is Thursday at four. Is that okay?",
+          "audio": {
+            "text": "The new deadline for the slides is Thursday at four. Is that okay?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "request a deadline change",
+            "required": true,
+            "accepted": [
+              "I have a shift then. Could we change the deadline to Friday at ten?",
+              "Could I submit the slides on Friday at ten instead?",
+              "I work Thursday afternoon. Could I send them Friday at ten?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I can submit them next month.",
+                "feedback": "Ask for Friday at ten: **Could I submit the slides on Friday at ten instead?**"
+              },
+              {
+                "pattern": "Change the time now!",
+                "feedback": "Be polite and specific: **I have a shift then. Could we change the deadline to Friday at ten?**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have a shift then. Could we change the deadline to Friday at ten?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, Friday at ten is fine. Can you confirm that?",
+          "audio": {
+            "text": "Yes, Friday at ten is fine. Can you confirm that?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the agreed deadline",
+            "required": true,
+            "accepted": [
+              "Yes, the new deadline is Friday at ten. Thank you.",
+              "Thanks. I can send the slides by ten on Friday.",
+              "Yes, Friday at ten, not Thursday at four."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thursday at four, thanks.",
+                "feedback": "That was the old deadline: **Yes, the new deadline is Friday at ten. Thank you.**"
+              },
+              {
+                "pattern": "Friday at any time.",
+                "feedback": "Include the hour: **Thanks. I can send the slides by ten on Friday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, the new deadline is Friday at ten. Thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Great. Thanks for helping the team.",
+          "audio": {
+            "text": "Great. Thanks for helping the team.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught answer",
+          "response": "use declared accepted variants"
+        },
+        {
+          "when": "learner requests support",
+          "response": "apply scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "describe a required task",
+        "distinguish required and optional actions",
+        "explain a forbidden action",
+        "request a deadline change",
+        "confirm the agreed deadline"
+      ],
+      "not_required": [
+        "perfect accent",
+        "complex contract language"
+      ],
+      "can_do_rubric": {
+        "3": "Completes all required moves independently and accurately.",
+        "2": "Completes core negotiation with some support.",
+        "1": "Major task detail or rule distinction remains unclear.",
+        "0": "Cannot complete the core communication."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the responsibilities and reached a clear agreement."
+        ],
+        "improvement": [
+          {
+            "when": "confuses optional and forbidden",
+            "text": "Mustn’t means not allowed; don’t have to means not necessary."
+          }
+        ]
+      }
+    }
+  ]
+}

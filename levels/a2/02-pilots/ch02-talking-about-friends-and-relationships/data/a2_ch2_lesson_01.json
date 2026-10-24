@@ -1,0 +1,399 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C02-L01",
+  "chapter_id": "A2-C02",
+  "position": 1,
+  "kind": "lesson",
+  "title": "People Who Matter to Me",
+  "learner_promise": "Explain who a person is and how you know them.",
+  "micro_objective": "Use cousin, relative, neighbour, colleague and close friend to identify people, with because for one reason; mine/yours appear receptively.",
+  "estimated_minutes": 8,
+  "support_range": ["S0", "S3"],
+  "target_language": {
+    "core": [
+      "cousin",
+      "relative",
+      "neighbour",
+      "colleague",
+      "close friend",
+      "I can tell him everything. (fixed chunk; him/her systematised in L03)"
+    ],
+    "exposure": [
+      "a friend of mine"
+    ]
+  },
+  "recycled_language": [
+    "family words: mother, father, brother, sister (A1-C06)",
+    "This is my friend... (A1-C01)",
+    "because (C01)",
+    "kind, friendly, funny (A1-C07)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say who a person is and how you know them.",
+    "recap": [
+      "cousin · relative",
+      "neighbour · colleague",
+      "close friend",
+      "Nour is my neighbour. We cook together."
+    ],
+    "next_preview": "Next: say what you do together and how you get on.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C02-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 2 · Lesson 1",
+      "title": "People Who Matter to Me",
+      "subtitle": "Friends, family, neighbours — say who they are.",
+      "image": {
+        "id": "a2-c02-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A warm collage-style scene of one young man at the centre with different important people around him: an older relative, a neighbour over a garden wall, a colleague with a laptop bag, and a close friend laughing with him. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Five relationship words",
+        "Read short profiles",
+        "Describe a person who matters"
+      ]
+    },
+    {
+      "id": "A2-C02-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "A voice message",
+      "title": "Leo's oldest friend",
+      "context": "Leo sends Mia a voice message about Sami before they all meet at the weekend.",
+      "image": {
+        "id": "a2-c02-l01-s02-message",
+        "aspect": "3:2",
+        "brief": "Leo recording a voice message on his phone, smiling, with a framed photo of him and a friend on the shelf behind him. No text in the image.",
+        "characters": ["leo"]
+      },
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Mia, this is about Sami — he's a friend of mine from school. He's my close friend because I can tell him everything.",
+          "audio": { "text": "Mia, this is about Sami — he's a friend of mine from school. He's my close friend because I can tell him everything.", "speaker": "leo" }
+        },
+        {
+          "speaker": "mia",
+          "text": "He sounds great. Is he also your neighbour?",
+          "audio": { "text": "He sounds great. Is he also your neighbour?", "speaker": "mia" }
+        }
+      ]
+    },
+    {
+      "id": "A2-C02-L01-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Relationship word",
+      "target": {
+        "text": "close friend",
+        "audio": { "text": "close friend", "speaker": "narrator" }
+      },
+      "meaning": "A friend you know very well and trust.",
+      "example": {
+        "text": "Sami is my close friend because I can tell him everything.",
+        "audio": { "text": "Sami is my close friend because I can tell him everything.", "speaker": "narrator" }
+      },
+      "note": "Leo also says **a friend of mine** — another way to say one of my friends.",
+      "image": {
+        "id": "a2-c02-l01-s03-close-friend",
+        "aspect": "1:1",
+        "brief": "Two friends sitting on a bench deep in a comfortable conversation, one listening closely to the other. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A2-C02-L01-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Neighbour or colleague?",
+      "items": [
+        {
+          "label": "neighbour",
+          "text": "My neighbour lives next to me.",
+          "audio": { "text": "My neighbour lives next to me.", "speaker": "narrator" }
+        },
+        {
+          "label": "colleague",
+          "text": "My colleague works with me.",
+          "audio": { "text": "My colleague works with me.", "speaker": "narrator" }
+        }
+      ],
+      "note": "Both can become close friends!"
+    },
+    {
+      "id": "A2-C02-L01-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Cousin and relative",
+      "explanation": "A cousin is the child of your aunt or uncle. A relative is any person in your family.",
+      "examples": [
+        {
+          "text": "My cousin Rana is like a sister to me.",
+          "audio": { "text": "My cousin Rana is like a sister to me.", "speaker": "narrator" },
+          "highlight": ["cousin"]
+        },
+        {
+          "text": "We have relatives in three cities.",
+          "audio": { "text": "We have relatives in three cities.", "speaker": "narrator" },
+          "highlight": ["relatives"]
+        }
+      ],
+      "check": {
+        "prompt": "Your mother's sister has a son. Who is he to you?",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "my cousin",
+            "correct": true,
+            "feedback": "Yes. The child of your aunt or uncle is your **cousin**."
+          },
+          {
+            "text": "my brother",
+            "correct": false,
+            "feedback": "A brother has the same parents as you. The child of your aunt is your **cousin**."
+          },
+          {
+            "text": "my colleague",
+            "correct": false,
+            "feedback": "A colleague works with you. The child of your aunt is your **cousin**."
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C02-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read Dana's profile. Who is Rami to her?",
+      "context_lines": [
+        "Dana: \"Rami and I work at the same café. We talk every day at lunch.\""
+      ],
+      "options": [
+        {
+          "text": "her colleague",
+          "correct": true,
+          "feedback": "Yes. They work at the same place, so Rami is her **colleague**."
+        },
+        {
+          "text": "her neighbour",
+          "correct": false,
+          "feedback": "Dana doesn't say he lives near her. They work together, so he's her **colleague**."
+        },
+        {
+          "text": "her relative",
+          "correct": false,
+          "feedback": "Dana doesn't say he's family. They work together, so he's her **colleague**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L01-S07",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Maya. Who is Nour to her?",
+      "stimulus": {
+        "audio": { "text": "Nour lives next to me, and we cook together at the weekend. She's a good friend now.", "speaker": "maya" }
+      },
+      "options": [
+        {
+          "text": "her neighbour",
+          "correct": true,
+          "feedback": "Yes. Nour lives next to Maya, so she's her **neighbour** — and a friend now too."
+        },
+        {
+          "text": "her cousin",
+          "correct": false,
+          "feedback": "Maya doesn't say Nour is family. Nour lives next to her, so she's her **neighbour**."
+        },
+        {
+          "text": "her colleague",
+          "correct": false,
+          "feedback": "Maya doesn't talk about work. Nour lives next to her, so she's her **neighbour**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L01-S08",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the first part",
+      "instruction": "These relationship words are stressed on the first part. Listen and repeat.",
+      "model": {
+        "text": "NEIGHbour. COLLeague. COUsin. RELative.",
+        "audio": { "text": "Neighbour. Colleague. Cousin. Relative.", "speaker": "narrator" }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**NEIGH**bour. **COLL**eague. **COU**sin. **REL**ative."
+      },
+      "tip": "Keep the ends of these words short and soft.",
+      "record": true,
+      "accepted": [
+        "Neighbour. Colleague. Cousin. Relative."
+      ],
+      "feedback_clear": "Good. The stressed first parts were clear.",
+      "near_misses": [
+        {
+          "pattern": "Neighbour. Colleague.",
+          "feedback": "Good. Now all four: **Neighbour. Colleague. Cousin. Relative.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Neighbour. Colleague. Cousin. Relative.**"
+    },
+    {
+      "id": "A2-C02-L01-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Who is this person?",
+      "situation": "Your practice person is Nour. She lives next to you, and you cook together at the weekend.",
+      "partner": {
+        "audio": { "text": "Tell me about Nour. Who is she?", "speaker": "mia" }
+      },
+      "prompt": "Say who Nour is and what you do together.",
+      "support": {
+        "kind": "frame",
+        "text": "Nour is my ___. We ___ together."
+      },
+      "secondary_text": "Two short sentences are perfect.",
+      "accepted": [
+        "(Nour is|She's) my neighbour. We cook together [at the weekend]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Nour is|She's) my neighbour.",
+          "feedback": "Good. Now add what you do together: **Nour is my neighbour. We cook together.**"
+        },
+        {
+          "pattern": "(Nour is|She's) my (cousin|colleague|relative). We cook together [at the weekend].",
+          "feedback": "Check who she is — she lives next to you: **Nour is my neighbour. We cook together.**"
+        }
+      ],
+      "feedback_success": "Great. Who she is, plus what you share — a clear description.",
+      "feedback_no_match": "Try: **Nour is my neighbour. We cook together.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C02-L01-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "An important person",
+      "situation": "Now your own people. Think of one important person — a cousin, neighbour, colleague or close friend.",
+      "goal": "Say who the person is and give one reason they matter.",
+      "phrase_bank": [
+        "He's my close friend.",
+        "She's my cousin.",
+        "Because I can tell him everything.",
+        "Because she's very kind."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Tell me about one important person in your life. Who is he or she?",
+          "audio": { "text": "Tell me about one important person in your life. Who is he or she?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "identify the person",
+            "required": true,
+            "accepted": [
+              "(He's|She's) my (cousin|neighbour|colleague|close friend|relative).",
+              "{name} is my (cousin|neighbour|colleague|close friend|relative)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My (cousin|neighbour|colleague|close friend|relative).",
+                "feedback": "Use a full sentence: **She's my cousin.**"
+              }
+            ],
+            "feedback_no_match": "Say who the person is: **He's my close friend.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Nice. Why is this person important to you?",
+          "audio": { "text": "Nice. Why is this person important to you?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "give a reason",
+            "required": true,
+            "accepted": [
+              "Because I can tell (him|her) everything.",
+              "Because (he's|she's) [very] (kind|funny|honest|patient|friendly).",
+              "Because we (cook|talk|study|play football|watch films) together."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(He's|She's) [very] (kind|funny|honest|patient|friendly).",
+                "feedback": "Good. Start the reason with because: **Because she's very kind.**"
+              }
+            ],
+            "feedback_no_match": "Give one reason: **Because I can tell him everything.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "That's lovely. Important people make a big difference.",
+          "audio": { "text": "That's lovely. Important people make a big difference.", "speaker": "mia" }
+        }
+      ],
+      "feedback_success": "Great. You said who the person is and why they matter to you.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

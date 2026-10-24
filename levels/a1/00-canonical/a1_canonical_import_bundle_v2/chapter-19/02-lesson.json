@@ -1,0 +1,369 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L02",
+  "chapter_id": "A1-C19",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking the Price",
+  "learner_promise": "Ask how much one item costs and understand a simple price.",
+  "micro_objective": "Use How much is this/that...? with simple whole-number prices and cheap/expensive.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "How much is this notebook?",
+      "How much is that bag?",
+      "It's five pounds.",
+      "It's ten pounds.",
+      "cheap",
+      "expensive"
+    ],
+    "exposure": [
+      "price"
+    ]
+  },
+  "recycled_language": [
+    "this",
+    "that",
+    "notebook",
+    "bag"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask the price of one item and understand a simple answer.",
+    "recap": [
+      "How much is this notebook?",
+      "It's five pounds.",
+      "That bag is expensive."
+    ],
+    "next_preview": "Next: ask about more than one item.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 19 · Lesson 2",
+      "title": "Asking the Price",
+      "subtitle": "Ask what one item costs and understand a simple price.",
+      "image": {
+        "id": "a1-c19-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple shop counter with a notebook close to Mia and a bag farther away; small price tags are present visually but contain no readable numbers or text. Use approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask How much is...?",
+        "Hear simple prices",
+        "Understand cheap and expensive"
+      ]
+    },
+    {
+      "id": "A1-C19-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "How much is it?",
+      "instruction": "Listen to Mia ask about two items.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "How much is this notebook?",
+          "audio": {
+            "text": "How much is this notebook?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "How much is"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "It's five pounds.",
+          "audio": {
+            "text": "It's five pounds.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "five pounds"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "How much is that bag?",
+          "audio": {
+            "text": "How much is that bag?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's twenty pounds.",
+          "audio": {
+            "text": "It's twenty pounds.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "twenty pounds"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "That's expensive.",
+          "audio": {
+            "text": "That's expensive.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "expensive"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C19-L02-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask the cost",
+      "target": {
+        "text": "How much is this notebook?",
+        "audio": {
+          "text": "How much is this notebook?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Ask the price of one notebook near you.",
+      "example": {
+        "text": "It's five pounds.",
+        "audio": {
+          "text": "It's five pounds.",
+          "speaker": "leo"
+        }
+      },
+      "note": "Change the item word when you need to."
+    },
+    {
+      "id": "A1-C19-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How much is the pen?",
+      "stimulus": {
+        "audio": {
+          "text": "It's ten pounds.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "ten pounds",
+          "correct": true,
+          "feedback": "Correct. The price is **ten pounds**."
+        },
+        {
+          "text": "five pounds",
+          "correct": false,
+          "feedback": "Alex says **ten pounds**."
+        },
+        {
+          "text": "twenty pounds",
+          "correct": false,
+          "feedback": "Alex says **ten pounds**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L02-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Cheap or expensive?",
+      "items": [
+        {
+          "label": "low price",
+          "text": "It's cheap.",
+          "audio": {
+            "text": "It's cheap.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "high price",
+          "text": "It's expensive.",
+          "audio": {
+            "text": "It's expensive.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **cheap** for a low price and **expensive** for a high price."
+    },
+    {
+      "id": "A1-C19-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the price question clear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "How much is this notebook?",
+        "audio": {
+          "text": "How much is this notebook?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "How much is this notebook? ↘"
+      },
+      "tip": "Keep **How much** together and let the voice fall naturally at the end.",
+      "record": true,
+      "accepted": [
+        "How much is this notebook?"
+      ],
+      "feedback_clear": "Good. The price question sounded clear.",
+      "near_misses": [
+        {
+          "pattern": "How much this notebook?",
+          "feedback": "Include **is**: **How much is this notebook?**"
+        }
+      ],
+      "feedback_no_match": "Say: **How much is this notebook?**"
+    },
+    {
+      "id": "A1-C19-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask the notebook price",
+      "situation": "A notebook is near you.",
+      "partner": {
+        "audio": {
+          "text": "Can I help you?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask how much it costs.",
+      "support": {
+        "kind": "frame",
+        "text": "How much is this ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "How much is this notebook?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "How much this notebook?",
+          "feedback": "Add **is**: **How much is this notebook?**"
+        }
+      ],
+      "feedback_success": "Good. You asked the price clearly.",
+      "feedback_no_match": "Ask: **How much is this notebook?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C19-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about two prices",
+      "situation": "The notebook is near you; the bag is farther away.",
+      "goal": "Ask the price of both items.",
+      "phrase_bank": [
+        "How much is this notebook?",
+        "How much is that bag?"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask notebook price",
+            "required": true,
+            "accepted": [
+              "How much is this notebook?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much this notebook?",
+                "feedback": "Add **is**: **How much is this notebook?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How much is this notebook?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's five pounds.",
+          "audio": {
+            "text": "It's five pounds.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask bag price",
+            "required": true,
+            "accepted": [
+              "How much is that bag?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much is this bag?",
+                "feedback": "The bag is farther away. Use **that bag**."
+              }
+            ],
+            "feedback_no_match": "Ask: **How much is that bag?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's twenty pounds.",
+          "audio": {
+            "text": "It's twenty pounds.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked the prices of two different items.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

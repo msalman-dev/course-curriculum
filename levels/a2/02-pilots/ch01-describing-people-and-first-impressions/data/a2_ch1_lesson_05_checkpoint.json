@@ -1,0 +1,513 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C01-L05",
+  "chapter_id": "A2-C01",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Describing a New Classmate",
+  "learner_promise": "Show that you can describe a new person and explain your impression with real evidence.",
+  "micro_objective": "Demonstrate the Chapter 1 can-do in a fresh transfer situation: a new person, new clues, listening and speaking.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "patient, honest, polite, confident, shy, creative, generous (C01)",
+    "seems / looks + adjective (C01)",
+    "a little (C01)",
+    "I think ... because ... (C01)",
+    "..., so ... (C01)",
+    "friendly, kind, funny, quiet (A1-C07)"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 1 checkpoint.",
+    "recap": [
+      "describe character with real examples",
+      "give a careful impression with seems or looks",
+      "soften with a little",
+      "give a reason with because or so",
+      "correct a guess with evidence"
+    ],
+    "next_preview": "Next: Chapter 2 — Talking About Friends and Relationships",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C01-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 1 checkpoint",
+      "subtitle": "Describing a New Classmate",
+      "body": "A new person joins Mia's study group — not the garden. Listen to a short profile, find the traits with real evidence, then describe him to Alex."
+    },
+    {
+      "id": "A2-C01-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to Mia's voice message about Omar. Which trait has real evidence in the message?",
+      "stimulus": {
+        "audio": {
+          "text": "Omar is new in our study group. He asks a lot of questions, and when someone doesn't understand, he explains the answer two times. He helps new students find the room, he wears a green jacket, and he's new in town.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "patient — he explains the answer two times",
+          "correct": true,
+          "feedback": "Correct. Explaining two times is real evidence that he's patient."
+        },
+        {
+          "text": "shy — he's new in town",
+          "correct": false,
+          "feedback": "Being new in town isn't evidence of character. The evidence in the message shows he's **patient** — he explains the answer two times."
+        },
+        {
+          "text": "creative — he wears a green jacket",
+          "correct": false,
+          "feedback": "A jacket colour isn't evidence of character. The evidence in the message shows he's **patient** — he explains the answer two times."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A2-C01-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You meet someone for the first time. Which sentence gives a careful impression?",
+      "options": [
+        {
+          "text": "He seems a little quiet.",
+          "correct": true,
+          "feedback": "Correct. **Seems** plus **a little** keeps a first impression careful."
+        },
+        {
+          "text": "He is a quiet person. I know it.",
+          "correct": false,
+          "feedback": "After one meeting you can't know it. A careful impression is **He seems a little quiet.**"
+        },
+        {
+          "text": "He has a blue bag.",
+          "correct": false,
+          "feedback": "That describes a thing, not character. A careful impression is **He seems a little quiet.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the right word for the gap.",
+      "context_lines": [
+        "I think Rana is polite ___ she says please and thank you to everyone."
+      ],
+      "options": [
+        {
+          "text": "because",
+          "correct": true,
+          "feedback": "Correct. The reason comes after **because**."
+        },
+        {
+          "text": "so",
+          "correct": false,
+          "feedback": "The reason follows the opinion here, so the answer is **because**."
+        },
+        {
+          "text": "and",
+          "correct": false,
+          "feedback": "The second part is the reason for the first, so the answer is **because**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which character word fits Lena?",
+      "stimulus": {
+        "audio": {
+          "text": "Lena always brings extra pens and paper, and she gives them to anyone who needs them.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "generous",
+          "correct": true,
+          "feedback": "Correct. Giving her things to others shows she's generous."
+        },
+        {
+          "text": "honest",
+          "correct": false,
+          "feedback": "There's nothing about saying the truth. Giving her things to others shows she's **generous**."
+        },
+        {
+          "text": "confident",
+          "correct": false,
+          "feedback": "There's nothing about talking to people. Giving her things to others shows she's **generous**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A2-C01-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A2-C01-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C01-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A2-C01-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C01-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "Tell Alex about Omar",
+      "situation": "Alex joins Mia's study group next week and wants to know about Omar. You know Omar from the voice message: he asks a lot of questions, he explains the answer two times when someone doesn't understand, and he helps new students find the room.",
+      "learner_role": "Describe Omar to Alex using the evidence you have.",
+      "goal": "Give two traits, keep your impression careful, support it with evidence, and correct a wrong guess.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friend who hasn't met Omar yet. Curious, asks short questions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "He's kind.",
+        "He seems confident.",
+        "Because he helps new students find the room.",
+        "No, he asks a lot of questions."
+      ],
+      "forbidden_topics": [
+        "appearance judgements",
+        "age guesses",
+        "private information about Omar"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask about Omar",
+          "text": "You know Omar from the study group, right? What's he like?",
+          "audio": {
+            "text": "You know Omar from the study group, right? What's he like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the first trait",
+            "required": true,
+            "accepted": [
+              "(He's|He seems) [(very|a little)] kind.",
+              "I think he's [very] kind."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Kind.",
+                "feedback": "Use a full sentence: **He's kind.**"
+              }
+            ],
+            "feedback_no_match": "Give a character word: **He's kind.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask why",
+          "text": "Kind? How do you know?",
+          "audio": {
+            "text": "Kind? How do you know?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "support with evidence",
+            "required": true,
+            "accepted": [
+              "[Because] he helps new students [find the room].",
+              "[Because] he helps the new students [find the room]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because he's nice.",
+                "feedback": "Nice is another opinion, not evidence. Give the evidence: **Because he helps new students find the room.**"
+              }
+            ],
+            "feedback_no_match": "Use the evidence from the message: **Because he helps new students find the room.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask for a second trait",
+          "text": "Good. Anything else about him?",
+          "audio": {
+            "text": "Good. Anything else about him?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a careful second trait",
+            "required": true,
+            "accepted": [
+              "(He seems|He looks|I think he's) [(very|a little)] confident.",
+              "(He seems|He looks|I think he's) [a little] confident because he asks a lot of questions.",
+              "He asks a lot of questions, so (I think he's|he seems) [very] confident."
+            ],
+            "near_misses": [
+              {
+                "pattern": "He's confident. I know it.",
+                "feedback": "You met him once, so keep it careful: **He seems confident.**"
+              }
+            ],
+            "feedback_no_match": "Give a careful second impression: **He seems confident.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "make a wrong guess",
+          "text": "Hmm, a new guy in town... he's probably shy, no?",
+          "audio": {
+            "text": "Hmm, a new guy in town... he's probably shy, no?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct the guess with evidence",
+            "required": true,
+            "accepted": [
+              "No, he asks a lot of questions.",
+              "No, I don't think so. He asks a lot of questions [in the group].",
+              "I don't think he's shy because he asks a lot of questions."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Yes|Yes, I think so).",
+                "feedback": "Look at the evidence — he asks a lot of questions. Say: **No, he asks a lot of questions.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Good — now add your evidence: **No, he asks a lot of questions.**"
+              }
+            ],
+            "feedback_no_match": "Correct the guess with evidence: **No, he asks a lot of questions.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Great, thanks. I can't wait to meet him.",
+          "audio": {
+            "text": "Great, thanks. I can't wait to meet him.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another in-scope trait that the evidence really supports",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner gave a first trait",
+        "learner supported a trait with observed evidence",
+        "learner gave a careful second impression",
+        "learner corrected a guess using evidence"
+      ],
+      "not_required": [
+        "a greeting",
+        "appearance details"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used was a keyword hint or less",
+        "1": "all required turns matched only after a frame or model answer",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described a new person with evidence, not guesses."
+        ],
+        "improvement": [
+          {
+            "when": "evidence missing after a trait",
+            "text": "After a character word, add the evidence: **Because he helps new students find the room.**"
+          },
+          {
+            "when": "guess accepted without checking evidence",
+            "text": "Check a guess against what you really know: **No, he asks a lot of questions.**"
+          }
+        ]
+      },
+      "retry_variation": {
+        "characters": {
+          "alex": "leo"
+        },
+        "details": "A different new member, Hana, who shares her notes with everyone (generous) and talks to the whole group (confident); the wrong guess is that she's quiet."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C01-L05-S03",
+          "A2-C01-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C01-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C01-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C01-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C01-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can describe a new person carefully and support every impression with real evidence."
+    },
+    "passed": {
+      "title": "You can describe people and first impressions",
+      "can_do_list": [
+        "Describe character with useful words",
+        "Give a careful impression with seems or looks",
+        "Support an impression with a reason",
+        "Correct a guess with evidence"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 1"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not give a first trait",
+          "trigger": {
+            "learner_move": "give the first trait"
+          },
+          "focus_card": "He's kind.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not support a trait with evidence",
+          "trigger": {
+            "learner_move": "support with evidence"
+          },
+          "focus_card": "Because he helps new students find the room.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give a careful second impression",
+          "trigger": {
+            "learner_move": "give a careful second trait"
+          },
+          "focus_card": "He seems confident.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not correct the wrong guess",
+          "trigger": {
+            "learner_move": "correct the guess with evidence"
+          },
+          "focus_card": "No, he asks a lot of questions.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong: trait chosen without evidence",
+          "trigger": {
+            "critical_screen": "A2-C01-L05-S02"
+          },
+          "focus_card": "Real evidence: he explains the answer two times.",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C15-L02",
+  "chapter_id": "A1-C15",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking How Someone Gets There",
+  "learner_promise": "Ask how another person travels to a place and answer the same question.",
+  "micro_objective": "Use How do you get to...? with simple transport answers.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "How do you get to the station?",
+      "I go by bus.",
+      "I go by train.",
+      "I go by car.",
+      "I go by bike.",
+      "I take a taxi."
+    ],
+    "exposure": [
+      "How do you get there?"
+    ]
+  },
+  "recycled_language": [
+    "station",
+    "park",
+    "bus",
+    "train",
+    "taxi",
+    "car",
+    "bike"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask how someone gets to a place and answer with a transport choice.",
+    "recap": [
+      "How do you get to the station?",
+      "I go by bus.",
+      "I take a taxi."
+    ],
+    "next_preview": "Next: use tickets, stops, and stations in a simple travel situation.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C15-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 15 · Lesson 2",
+      "title": "Asking How Someone Gets There",
+      "subtitle": "Ask about a journey and answer with a simple transport choice.",
+      "image": {
+        "id": "a1-c15-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Mia talking near a city station entrance, with a bus, taxi, and bicycle visible as possible ways to arrive. Use approved character references. No readable signs or text. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask How do you get to...?",
+        "Listen for transport",
+        "Answer with your own or an imaginary choice"
+      ]
+    },
+    {
+      "id": "A1-C15-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "How do you get to the station?",
+      "instruction": "Listen to Leo and Mia compare journeys.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "How do you get to the station?",
+          "audio": {
+            "text": "How do you get to the station?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "How do you get to"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "I go by bus.",
+          "audio": {
+            "text": "I go by bus.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "How do you get to the station?",
+          "audio": {
+            "text": "How do you get to the station?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I take a taxi.",
+          "audio": {
+            "text": "I take a taxi.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C15-L02-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask about the journey",
+      "target": {
+        "text": "How do you get to the station?",
+        "audio": {
+          "text": "How do you get to the station?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Ask which way of travelling someone uses to reach the station.",
+      "example": {
+        "text": "I go by bus.",
+        "audio": {
+          "text": "I go by bus.",
+          "speaker": "maya"
+        }
+      },
+      "note": "Change **the station** to another familiar place when useful."
+    },
+    {
+      "id": "A1-C15-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know someone's transport to the station. Which question fits?",
+      "options": [
+        {
+          "text": "How do you get to the station?",
+          "correct": true,
+          "feedback": "Yes. This asks about the journey."
+        },
+        {
+          "text": "Where is the station?",
+          "correct": false,
+          "feedback": "That asks for the station's location, not the transport used."
+        },
+        {
+          "text": "What time is the station?",
+          "correct": false,
+          "feedback": "That does not ask how someone travels."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Maya get there?",
+      "stimulus": {
+        "audio": {
+          "text": "I go by bike.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "by bike",
+          "correct": true,
+          "feedback": "Correct. Maya goes **by bike**."
+        },
+        {
+          "text": "by train",
+          "correct": false,
+          "feedback": "Maya says **bike**."
+        },
+        {
+          "text": "by taxi",
+          "correct": false,
+          "feedback": "Maya says **bike**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L02-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about the journey",
+      "situation": "You want to know how Alex gets to the station.",
+      "partner": {
+        "audio": {
+          "text": "Ask me how I get there.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask the question.",
+      "support": {
+        "kind": "frame",
+        "text": "How do you get to the ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "How do you get to the station?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "How you get to the station?",
+          "feedback": "Add **do**: **How do you get to the station?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about the journey.",
+      "feedback_no_match": "Ask: **How do you get to the station?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C15-L02-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Compare two journeys",
+      "situation": "You and Alex compare how you get to the station.",
+      "goal": "Answer once, then ask Alex the same question.",
+      "phrase_bank": [
+        "I go by bus.",
+        "I go by train.",
+        "I take a taxi.",
+        "How do you get to the station?"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "How do you get to the station?",
+          "audio": {
+            "text": "How do you get to the station?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give transport",
+            "required": true,
+            "accepted": [
+              "I go by bus.",
+              "I go by train.",
+              "I go by car.",
+              "I go by bike.",
+              "I take a taxi."
+            ],
+            "near_misses": [
+              {
+                "pattern": "By bus.",
+                "feedback": "Use a full sentence: **I go by bus.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I go by bus.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Alex journey",
+            "required": true,
+            "accepted": [
+              "How do you get to the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How you get to the station?",
+                "feedback": "Add **do**: **How do you get to the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How do you get to the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I go by train.",
+          "audio": {
+            "text": "I go by train.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about a simple journey.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

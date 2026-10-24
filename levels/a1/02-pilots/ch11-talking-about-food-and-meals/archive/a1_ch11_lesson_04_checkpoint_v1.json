@@ -1,0 +1,497 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C11-L04",
+  "chapter_id": "A1-C11",
+  "position": 4,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About Food and Meals",
+  "learner_promise": "Show that you can talk simply about food you like and what you have for meals.",
+  "micro_objective": "Demonstrate the Chapter 11 can-do through food recognition, preference language, meal language, listening, and a short conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "bread",
+    "rice",
+    "chicken",
+    "cheese",
+    "apple",
+    "banana",
+    "water",
+    "coffee",
+    "tea",
+    "juice",
+    "sandwich",
+    "breakfast",
+    "lunch",
+    "dinner",
+    "I like...",
+    "I don't like...",
+    "Do you like...?",
+    "What do you have for...?"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 11 checkpoint.",
+    "recap": [
+      "name common foods",
+      "say what you like or do not like",
+      "talk about breakfast or lunch",
+      "ask what someone has for a meal"
+    ],
+    "next_preview": "Next: Chapter 12 — Ordering at a Café",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C11-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 11 checkpoint",
+      "subtitle": "Talking About Food and Meals",
+      "body": "Check a few food and meal phrases, then complete a short conversation."
+    },
+    {
+      "id": "A1-C11-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What does Maya have for lunch?",
+      "stimulus": {
+        "audio": {
+          "text": "I have a sandwich and juice for lunch.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "a sandwich and juice",
+          "correct": true,
+          "feedback": "Correct. Maya has **a sandwich and juice**."
+        },
+        {
+          "text": "bread and tea",
+          "correct": false,
+          "feedback": "Maya says **a sandwich and juice**."
+        },
+        {
+          "text": "rice and chicken",
+          "correct": false,
+          "feedback": "Maya says **a sandwich and juice**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C11-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence says you do not enjoy cheese?",
+      "options": [
+        {
+          "text": "I don't like cheese.",
+          "correct": true,
+          "feedback": "Correct. **I don't like cheese.**"
+        },
+        {
+          "text": "I like cheese.",
+          "correct": false,
+          "feedback": "That says you enjoy cheese."
+        },
+        {
+          "text": "I have cheese.",
+          "correct": false,
+          "feedback": "That says you have cheese, not whether you like it."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C11-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which question asks about breakfast food?",
+      "options": [
+        {
+          "text": "What do you have for breakfast?",
+          "correct": true,
+          "feedback": "Correct. This asks what someone has for breakfast."
+        },
+        {
+          "text": "Do you like breakfast?",
+          "correct": false,
+          "feedback": "That asks about a preference, not what someone eats or drinks."
+        },
+        {
+          "text": "What time is breakfast?",
+          "correct": false,
+          "feedback": "That asks about time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C11-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which meal does Leo mention?",
+      "stimulus": {
+        "audio": {
+          "text": "I have rice and chicken for dinner.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "dinner",
+          "correct": true,
+          "feedback": "Correct. Leo says **dinner**."
+        },
+        {
+          "text": "breakfast",
+          "correct": false,
+          "feedback": "Leo says **dinner**."
+        },
+        {
+          "text": "lunch",
+          "correct": false,
+          "feedback": "Leo says **dinner**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C11-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C11-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C11-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C11-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C11-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Food and meals checkpoint",
+      "situation": "You and Alex talk about simple food preferences and meals. You can use imaginary answers.",
+      "learner_role": "Answer about one food, describe a breakfast, and ask Alex about lunch.",
+      "goal": "Show that you can talk simply about food you like and what you have for meals.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly classmate talking about everyday food and meals."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I like rice.",
+        "I don't like rice.",
+        "I have bread for breakfast.",
+        "I have bread and tea for breakfast.",
+        "I have cheese for breakfast.",
+        "I have an apple for breakfast.",
+        "I have a banana for breakfast.",
+        "I have tea for breakfast.",
+        "I have juice for breakfast.",
+        "What do you have for lunch?"
+      ],
+      "forbidden_topics": [
+        "ordering food",
+        "restaurant prices",
+        "complex recipes"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask preference",
+          "text": "Do you like rice?",
+          "audio": {
+            "text": "Do you like rice?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer preference",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "No, I don't.",
+              "Yes, I do. I like rice.",
+              "No, I don't. I don't like rice."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask breakfast",
+          "text": "What do you have for breakfast?",
+          "audio": {
+            "text": "What do you have for breakfast?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe breakfast",
+            "required": true,
+            "accepted": [
+              "I have bread for breakfast.",
+              "I have cheese for breakfast.",
+              "I have an apple for breakfast.",
+              "I have a banana for breakfast.",
+              "I have tea for breakfast.",
+              "I have juice for breakfast.",
+              "I have bread and tea for breakfast.",
+              "I have bread and cheese for breakfast."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Bread and tea.",
+                "feedback": "Use a full sentence: **I have bread and tea for breakfast.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I have bread and tea for breakfast.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask lunch question",
+            "required": true,
+            "accepted": [
+              "What do you have for lunch?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you have for lunch?",
+                "feedback": "Add **do**: **What do you have for lunch?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you have for lunch?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer lunch",
+          "text": "I have rice and chicken for lunch.",
+          "audio": {
+            "text": "I have rice and chicken for lunch.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct Chapter 11 answer matching the requested move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner answered a like/dislike question",
+        "learner described a breakfast",
+        "learner asked what Alex has for lunch"
+      ],
+      "not_required": [
+        "real dietary information",
+        "ordering food",
+        "prices",
+        "formal countable/uncountable explanations"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You talked about a food preference and a meal, then asked about another person's meal."
+        ],
+        "improvement": [
+          {
+            "when": "preference answer failed",
+            "text": "Use **Yes, I do.** or **No, I don't.**"
+          },
+          {
+            "when": "meal question failed",
+            "text": "Use **What do you have for lunch?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C11-L04-S03",
+          "A1-C11-L04-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C11-L04-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C11-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C11-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C11-L04-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can talk simply about food preferences and meals."
+    },
+    "passed": {
+      "title": "You can talk about food and meals",
+      "can_do_list": [
+        "Name common foods and drinks",
+        "Say what you like or do not like",
+        "Talk about a simple meal",
+        "Ask what someone has for a meal"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 11"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not answer the food-preference question",
+          "focus_card": "Yes, I do. / No, I don't.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer preference"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe a breakfast",
+          "focus_card": "I have bread and tea for breakfast.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe breakfast"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask about Alex's lunch",
+          "focus_card": "What do you have for lunch?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask lunch question"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C11-L04-S02"
+          }
+        },
+        {
+          "when": "other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

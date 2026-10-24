@@ -1,0 +1,484 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C16-L02",
+  "chapter_id": "A2-C16",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Confirming the Booking",
+  "learner_promise": "Check the dates, room type and included services in a booking.",
+  "micro_objective": "Check the dates, room type and included services in a booking.",
+  "estimated_minutes": 9,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "booking confirmation",
+      "check in",
+      "check out",
+      "included",
+      "for two nights",
+      "Could you confirm ...?"
+    ],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C23: checking in and basic hotel interaction",
+      "A2-C09: polite requests and resolving service problems",
+      "A2-C11: comparing options for a need",
+      "C16-L01: single/double room, room with Wi-Fi, quiet, per night"
+    ]
+  },
+  "recycled_language": [
+    "A1-C23: checking in and basic hotel interaction",
+    "A2-C09: polite requests and resolving service problems",
+    "A2-C11: comparing options for a need",
+    "C16-L01: single/double room, room with Wi-Fi, quiet, per night"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Check the dates, room type and included services in a booking.",
+    "recap": [
+      "booking confirmation",
+      "check in",
+      "check out"
+    ],
+    "next_preview": "Explaining a Room Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C16-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 16 · Lesson 2",
+      "title": "Confirming the Booking",
+      "subtitle": "A confirmation message has arrived. Make sure the room and dates are correct.",
+      "features": [
+        "See it in context",
+        "Notice useful English",
+        "Use it in a real situation"
+      ],
+      "image": {
+        "id": "a2-c16-l02-s01-opening",
+        "aspect": "3:2",
+        "brief": "Maya seated at a hotel lounge table checking a phone confirmation with travel bag, Leo behind reception counter in background. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C16-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "The confirmation is here",
+      "instruction": "Listen for the room type, dates and check-out time.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Hello. I have a booking confirmation for a single room from 14 April to 16 April.",
+          "audio": {
+            "text": "Hello. I have a booking confirmation for a single room from 14 April to 16 April.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "That is two nights, with Wi-Fi. You can check in after three in the afternoon.",
+          "audio": {
+            "text": "That is two nights, with Wi-Fi. You can check in after three in the afternoon.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What time do I check out?",
+          "audio": {
+            "text": "What time do I check out?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Before eleven in the morning.",
+          "audio": {
+            "text": "Before eleven in the morning.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Is breakfast included?",
+          "audio": {
+            "text": "Is breakfast included?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "No, breakfast is not included.",
+          "audio": {
+            "text": "No, breakfast is not included.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thank you. That is clear.",
+          "audio": {
+            "text": "Thank you. That is clear.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C16-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What time does Maya need to check out?",
+      "options": [
+        {
+          "text": "Before 11 a.m.",
+          "correct": true,
+          "feedback": "Right — the receptionist says before eleven."
+        },
+        {
+          "text": "After 3 p.m.",
+          "correct": false,
+          "feedback": "That is the check-in time."
+        },
+        {
+          "text": "At 2 p.m.",
+          "correct": false,
+          "feedback": "Nobody says two in the afternoon."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Check the reservation details",
+      "target": {
+        "text": "booking confirmation",
+        "audio": {
+          "text": "booking confirmation",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A booking confirmation lists what you reserved and when.",
+      "example": {
+        "text": "My booking confirmation says single room, two nights.",
+        "audio": {
+          "text": "My booking confirmation says single room, two nights.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C16-L02-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Arrival and departure",
+      "left": {
+        "label": "Arrive",
+        "text": "I can check in after 3 p.m.",
+        "audio": {
+          "text": "I can check in after 3 p.m.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Leave",
+        "text": "I need to check out before 11 a.m.",
+        "audio": {
+          "text": "I need to check out before 11 a.m.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Check in means arrive and receive your room; check out means leave and finish the stay."
+    },
+    {
+      "id": "A2-C16-L02-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The confirmation says “Breakfast: not included.” Which statement is true?",
+      "options": [
+        {
+          "text": "Breakfast is not part of the room price.",
+          "correct": true,
+          "feedback": "Correct — it is not included."
+        },
+        {
+          "text": "Breakfast is free with the room.",
+          "correct": false,
+          "feedback": "Not included means it is not part of the price."
+        },
+        {
+          "text": "You must check out at breakfast.",
+          "correct": false,
+          "feedback": "Breakfast and check-out are separate details."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L02-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Check a service in the price",
+      "target": {
+        "text": "Is breakfast included?",
+        "audio": {
+          "text": "Is breakfast included?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Included means you get it as part of the room price.",
+      "example": {
+        "text": "Is Wi-Fi included in the price?",
+        "audio": {
+          "text": "Is Wi-Fi included in the price?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C16-L02-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm one detail at a time",
+      "explanation": "Use **from ... to ...** for dates. Ask **Could you confirm ...?** when you need to check a booking detail.",
+      "examples": [
+        {
+          "text": "I booked a room from 14 April to 16 April.",
+          "audio": {
+            "text": "I booked a room from 14 April to 16 April.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "from",
+            "to"
+          ]
+        },
+        {
+          "text": "Could you confirm the check-in time, please?",
+          "audio": {
+            "text": "Could you confirm the check-in time, please?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "confirm",
+            "check-in time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C16-L02-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask reception to confirm the arrival time.",
+      "mode": "words",
+      "items": [
+        "the",
+        "check-in",
+        "time,",
+        "please?",
+        "Could",
+        "you",
+        "confirm"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "confirm",
+          "the",
+          "check-in",
+          "time,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could you confirm the check-in time, please?**",
+      "feedback_incorrect": "Use this order: **Could you confirm the check-in time, please?**"
+    },
+    {
+      "id": "A2-C16-L02-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Put stress on the corrected date",
+      "instruction": "Listen and repeat the useful phrase with natural stress.",
+      "model": {
+        "text": "I booked from the fourteenth to the sixteenth.",
+        "audio": {
+          "text": "I booked from the fourteenth to the sixteenth.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I booked from the **FOURTEENTH** to the **SIXTEENTH**."
+      },
+      "tip": "Make the two dates clear when you confirm a reservation.",
+      "record": false,
+      "accepted": [
+        "I booked from the fourteenth to the sixteenth."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — the important information is clear.",
+      "feedback_no_match": "Listen again: **I booked from the fourteenth to the sixteenth.**"
+    },
+    {
+      "id": "A2-C16-L02-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check breakfast",
+      "prompt": "You have the room details but do not know if breakfast is part of the price. Ask reception.",
+      "secondary_text": null,
+      "accepted": [
+        "Is breakfast included?",
+        "Could you confirm if breakfast is included?",
+        "Is breakfast included in the room price?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I need a new towel.",
+          "feedback": "Ask about what the price includes: **Is breakfast included?**"
+        },
+        {
+          "pattern": "Breakfast is not included.",
+          "feedback": "You need to ask, not assume: **Could you confirm if breakfast is included?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **Is breakfast included?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "breakfast · included"
+      },
+      "situation": "You have the room details but do not know if breakfast is part of the price. Ask reception.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "What would you like to check about your booking?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C16-L02-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm your booking",
+      "prompt": "Write a one-sentence confirmation: a single room from 14 April to 16 April.",
+      "secondary_text": null,
+      "accepted": [
+        "I booked a single room from 14 April to 16 April.",
+        "My booking is for a single room from 14 April to 16 April.",
+        "Could you confirm my single room from 14 April to 16 April?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I booked a double room for one night.",
+          "feedback": "Check the room type and two-night dates: **I booked a single room from 14 April to 16 April.**"
+        },
+        {
+          "pattern": "My room is too noisy.",
+          "feedback": "That is a room problem, not a confirmation: **My booking is for a single room from 14 April to 16 April.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **I booked a single room from 14 April to 16 April.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "single room · 14 April · 16 April"
+      }
+    },
+    {
+      "id": "A2-C16-L02-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You arrive at 4 p.m. The confirmation says “Check-in after 3 p.m.” What should you do?",
+      "options": [
+        {
+          "text": "You can check in now.",
+          "correct": true,
+          "feedback": "Yes — four is after three."
+        },
+        {
+          "text": "You must wait until 11 a.m. tomorrow.",
+          "correct": false,
+          "feedback": "Eleven is the check-out time."
+        },
+        {
+          "text": "You are a day early.",
+          "correct": false,
+          "feedback": "The arrival date is already agreed."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

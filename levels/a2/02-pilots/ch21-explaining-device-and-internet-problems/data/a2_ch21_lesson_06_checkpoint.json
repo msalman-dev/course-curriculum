@@ -1,0 +1,574 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C21-L06",
+  "chapter_id": "A2-C21",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Sorting Out a Digital Problem",
+  "learner_promise": "Solve a new device problem with clear information and a simple fix.",
+  "micro_objective": "Describe a new fault, follow helpful steps, and report the outcome.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C27: explaining an everyday problem",
+    "A2-C04: current actions versus usual actions",
+    "A2-C17: simple practical advice",
+    "C21-L01–L05: problem, repeated failure, instructions, result and checking"
+  ],
+  "completion": {
+    "title": "Chapter checkpoint complete",
+    "ability": "Describe a new fault, follow helpful steps, and report the outcome.",
+    "recap": [
+      "explain the issue",
+      "try a fix",
+      "report the result"
+    ],
+    "next_preview": "Chapter 22 — Writing Clear Messages and Emails",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different device problem",
+      "subtitle": "Help solve a photo upload failure at the community club.",
+      "body": "You are using a club tablet to upload a photo. Read the status panel, listen to the update about a step already tried, and talk to Mia. This is a new situation, not the ticket-app conversation.",
+      "id": "A2-C21-L06-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "A new problem",
+      "title": "The photo is not uploading",
+      "context": "STATUS PANEL — Community page: Upload failed. Wi-Fi: disconnected. Battery: 90%. You want to upload one photo from the tablet. The panel does not say whether restarting the app was tried.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "The photo is not uploading, and the battery looks fine.",
+          "audio": {
+            "text": "The photo is not uploading, and the battery looks fine.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c21-l06-s02-situation",
+        "aspect": "3:2",
+        "brief": "A community club table. An adult volunteer holds a tablet showing a generic image icon and unfilled progress bar, Mia stands nearby, and a router is visible on the shelf; no readable labels. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "id": "A2-C21-L06-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to Mia’s spoken update. What happened when the app was restarted?",
+      "options": [
+        {
+          "text": "The restart did not fix the upload.",
+          "correct": true,
+          "feedback": "Correct. Mia says the app opened, but the upload still failed."
+        },
+        {
+          "text": "The upload worked after restarting.",
+          "correct": false,
+          "feedback": "The speaker says it still failed."
+        },
+        {
+          "text": "The battery was completely empty.",
+          "correct": false,
+          "feedback": "The battery is almost full."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "I restarted the photo app twice. It opens, but the photo still will not upload. The battery is almost full.",
+          "speaker": "mia"
+        }
+      },
+      "id": "A2-C21-L06-S03"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The tablet shows Wi-Fi disconnected and battery 90%. What is the most useful next step?",
+      "options": [
+        {
+          "text": "Turn on Wi-Fi and try uploading again.",
+          "correct": true,
+          "feedback": "Yes — check the disconnected connection rather than the battery."
+        },
+        {
+          "text": "Charge the battery for six hours.",
+          "correct": false,
+          "feedback": "The battery is already at ninety percent."
+        },
+        {
+          "text": "Send your password to the helper.",
+          "correct": false,
+          "feedback": "Passwords are private, and that is not needed."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L06-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the short troubleshooting step in order.",
+      "mode": "words",
+      "items": [
+        "Check",
+        "connection,",
+        "try",
+        "the",
+        "then",
+        "again."
+      ],
+      "correct_orders": [
+        [
+          "Check",
+          "the",
+          "connection,",
+          "then",
+          "try",
+          "again."
+        ]
+      ],
+      "feedback_correct": "Correct: **Check the connection, then try again.**",
+      "feedback_incorrect": "The clear order is **Check the connection, then try again.**",
+      "id": "A2-C21-L06-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "After connecting to Wi-Fi, the photo begins moving to the page. What is an accurate report?",
+      "options": [
+        {
+          "text": "The photo is uploading now.",
+          "correct": true,
+          "feedback": "Correct — the photo is uploading now."
+        },
+        {
+          "text": "The app keeps failing and never opens.",
+          "correct": false,
+          "feedback": "The upload is now moving."
+        },
+        {
+          "text": "I cannot find my winter coat.",
+          "correct": false,
+          "feedback": "That is unrelated to this result."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L06-S06"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: solve the tablet photo problem",
+      "scenario_id": "A2-C21-AI-02",
+      "useful_language": [],
+      "id": "A2-C21-L06-S07"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C21-AI-02",
+      "id": "A2-C21-L06-S08"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C21-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "A photo that will not upload",
+      "situation": "At the community club, your tablet cannot upload a photo. A status panel reads: Photo upload failed; Wi-Fi disconnected; battery 90%. Mia is helping you. The critical audio tells you that restarting the app did not solve it.",
+      "learner_role": "Club volunteer reporting a tablet upload fault and following Mia’s advice.",
+      "goal": "Explain the new fault, rule out a battery issue, report the failed restart, follow a connection step, and confirm that uploading resumes.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly person helping with an everyday technical problem."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "photo",
+        "upload",
+        "battery 90%",
+        "Wi-Fi disconnected",
+        "app restart did not fix it",
+        "turn on Wi-Fi",
+        "works now"
+      ],
+      "forbidden_topics": [
+        "advanced technical diagnostics",
+        "security bypasses",
+        "sharing passwords",
+        "live LLM conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Hi. I am trying to put a photo on our community page. What is happening?",
+          "audio": {
+            "text": "Hi. I am trying to put a photo on our community page. What is happening?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the upload problem",
+            "required": true,
+            "accepted": [
+              "The photo keeps failing to upload.",
+              "The photo is not uploading. I see an error message.",
+              "My tablet cannot upload the photo to the page."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The tablet battery is empty.",
+                "feedback": "It is almost full; name the upload fault: **The photo keeps failing to upload.**"
+              },
+              {
+                "pattern": "I downloaded a photo yesterday.",
+                "feedback": "Explain the current upload issue: **The photo is not uploading. I see an error message.**"
+              }
+            ],
+            "feedback_no_match": "For example: **The photo keeps failing to upload.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Is the battery low, or is something else wrong?",
+          "audio": {
+            "text": "Is the battery low, or is something else wrong?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "rule out the battery and identify the connection",
+            "required": true,
+            "accepted": [
+              "The battery is at ninety percent, but the Wi-Fi is off.",
+              "The battery is almost full. The internet connection is off.",
+              "It is not the battery. The tablet is not online."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The battery is at five percent.",
+                "feedback": "The display says ninety percent: **The battery is at ninety percent, but the Wi-Fi is off.**"
+              },
+              {
+                "pattern": "The photo is online already.",
+                "feedback": "The internet connection is off: **The battery is almost full. The internet connection is off.**"
+              }
+            ],
+            "feedback_no_match": "For example: **The battery is at ninety percent, but the Wi-Fi is off.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Have you tried restarting the app?",
+          "audio": {
+            "text": "Have you tried restarting the app?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "report the failed restart",
+            "required": true,
+            "accepted": [
+              "Yes, I restarted it, but it still does not upload.",
+              "I tried restarting the app. The photo still will not upload.",
+              "Yes. I restarted the app, but it keeps showing an error."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, the restart worked perfectly.",
+                "feedback": "The audio said it failed: **Yes, I restarted it, but it still does not upload.**"
+              },
+              {
+                "pattern": "I shared my password.",
+                "feedback": "Give the actual attempted step: **I tried restarting the app. The photo still will not upload.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, I restarted it, but it still does not upload.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "The Wi-Fi is off. Please turn it on, then try uploading the photo again.",
+          "audio": {
+            "text": "The Wi-Fi is off. Please turn it on, then try uploading the photo again.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm and follow the new connection step",
+            "required": true,
+            "accepted": [
+              "Okay, I will turn on Wi-Fi and try again.",
+              "I will check the connection and upload the photo again.",
+              "Okay. I will go online and try to upload it again."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I will turn off Wi-Fi again.",
+                "feedback": "Wi-Fi needs to be on: **Okay, I will turn on Wi-Fi and try again.**"
+              },
+              {
+                "pattern": "I will tell you my password.",
+                "feedback": "You do not need to share a password: **I will check the connection and upload the photo again.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Okay, I will turn on Wi-Fi and try again.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Great. The connection is on now. What happened to the photo?",
+          "audio": {
+            "text": "Great. The connection is on now. What happened to the photo?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "report the successful upload",
+            "required": true,
+            "accepted": [
+              "It is uploading now. Thank you.",
+              "The photo is uploading now. It works!",
+              "It works now. The photo is uploading. Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "It still cannot connect.",
+                "feedback": "The new connection is on and the photo is uploading: **It is uploading now. Thank you.**"
+              },
+              {
+                "pattern": "It keeps failing after the new connection.",
+                "feedback": "Report the success: **The photo is uploading now. It works!**"
+              }
+            ],
+            "feedback_no_match": "For example: **It is uploading now. Thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close exchange",
+          "text": "Good. The photo is on the page now. Thanks!",
+          "audio": {
+            "text": "Good. The photo is on the page now. Thanks!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "describe the upload problem",
+        "rule out the battery and identify the connection",
+        "report the failed restart",
+        "confirm and follow the new connection step",
+        "report the successful upload"
+      ],
+      "not_required": [
+        "advanced network configuration",
+        "password sharing",
+        "real technical customer support"
+      ],
+      "can_do_rubric": {
+        "3": "Communicates the fault, confirms what was tried, follows or gives workable steps, and reports a result independently.",
+        "2": "Completes the troubleshooting goal with one or more hints or successful self-correction.",
+        "1": "Important information or steps are missing even with substantial support.",
+        "0": "Cannot explain the problem or carry out the repair exchange."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described the problem clearly and checked whether the fix worked."
+        ],
+        "improvement": [
+          {
+            "when": "problem vague",
+            "text": "Name exactly what is not working."
+          },
+          {
+            "when": "step missing",
+            "text": "Say what you tried and whether it helped."
+          },
+          {
+            "when": "result missing",
+            "text": "Report whether the problem continues or is solved."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C21-L06-S04",
+          "A2-C21-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C21-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C21-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C21-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C21-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can sort out a simple digital problem",
+      "body": "You described the tablet fault, used the spoken update, followed a practical fix and reported the result."
+    },
+    "passed": {
+      "title": "You handled a digital problem",
+      "can_do_list": [
+        "Name the device or app fault",
+        "Explain a repeated problem",
+        "Follow a safe troubleshooting step",
+        "Say what changed after the fix"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 21"
+    },
+    "not_yet": {
+      "title": "Practise the step you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C21-L06-S03 incorrect",
+          "focus_card": "The restart did not fix the upload.",
+          "retry": "micro",
+          "cta": "Listen for the failed step"
+        },
+        {
+          "when": "learner_move describe the upload problem did not match",
+          "focus_card": "The photo keeps failing to upload.",
+          "retry": "part",
+          "cta": "Describe the upload problem"
+        },
+        {
+          "when": "learner_move rule out the battery and identify the connection did not match",
+          "focus_card": "The battery is at ninety percent, but the Wi-Fi is off.",
+          "retry": "part",
+          "cta": "Check the connection, not the battery"
+        },
+        {
+          "when": "learner_move report the failed restart did not match",
+          "focus_card": "Yes, I restarted it, but it still does not upload.",
+          "retry": "part",
+          "cta": "Report the failed restart"
+        },
+        {
+          "when": "learner_move confirm and follow the new connection step did not match",
+          "focus_card": "Okay, I will turn on Wi-Fi and try again.",
+          "retry": "part",
+          "cta": "Follow the new connection step"
+        },
+        {
+          "when": "learner_move report the successful upload did not match",
+          "focus_card": "It is uploading now. Thank you.",
+          "retry": "part",
+          "cta": "Confirm the successful upload"
+        }
+      ]
+    }
+  }
+}

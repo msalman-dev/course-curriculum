@@ -1,0 +1,540 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C08-L05",
+  "chapter_id": "A2-C08",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Teaching a Simple Recipe",
+  "learner_promise": "Guide someone through a different recipe and correct one step.",
+  "micro_objective": "Guide someone through a different recipe and correct one step.",
+  "estimated_minutes": 9,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "C08-L01: preparation actions",
+      "C08-L02: four-step recipe instructions",
+      "C08-L03: quantities, timing and substitutions"
+    ]
+  },
+  "recycled_language": [
+    "C08-L01: preparation actions",
+    "C08-L02: four-step recipe instructions",
+    "C08-L03: quantities, timing and substitutions"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Guide someone through a different recipe and correct one step.",
+    "recap": [],
+    "next_preview": "Chapter 9 — Ordering a Meal and Fixing Problems",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C08-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different dish, a new cooking update",
+      "subtitle": "Teaching a Simple Recipe",
+      "body": "Alex is preparing warm vegetable rice for two people. Read the short recipe card, listen to a new timing correction and help him finish the meal. The recipe is different from the cooking-call practice."
+    },
+    {
+      "id": "A2-C08-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "In the kitchen",
+      "title": "New recipe card",
+      "context": "The printed recipe is for two people. Ingredients: one cup of quick-cook rice, some vegetables and two tomatoes. Steps: 1. Cut the vegetables. 2. Boil rice for TEN minutes. 3. Add vegetables and tomatoes. 4. Mix and serve. Listen to Mia’s update before cooking.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Warm vegetable rice for two: one cup of quick-cook rice, some vegetables and two tomatoes. Cut the vegetables, boil the rice, add them with the tomatoes, then mix and serve.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c08-l05-s02-scene",
+        "aspect": "3:2",
+        "brief": "A bowl of uncooked rice beside colourful vegetables, a pot of water and a wooden spoon on a kitchen counter; an unopened jar of red tomato sauce is also visible. The layout is clear but does not contain a written recipe. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      }
+    },
+    {
+      "id": "A2-C08-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to Mia’s update. How long should Alex boil the rice NOW?",
+      "options": [
+        {
+          "text": "Ten minutes.",
+          "correct": false,
+          "feedback": "That is the OLD time on the card. Mia changes it."
+        },
+        {
+          "text": "Twelve minutes.",
+          "correct": true,
+          "feedback": "Yes. Mia corrects the cooking time to twelve minutes."
+        },
+        {
+          "text": "Twenty minutes.",
+          "correct": false,
+          "feedback": "That is not the corrected time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "One change to the recipe: boil the quick-cook rice for twelve minutes, not ten. We cannot find the tomatoes, but we have a little tomato sauce. Use the sauce instead.",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C08-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What can Alex use instead of the missing tomatoes?",
+      "options": [
+        {
+          "text": "A little tomato sauce.",
+          "correct": true,
+          "feedback": "Yes. Mia says that sauce is available."
+        },
+        {
+          "text": "More tomatoes from the empty bowl.",
+          "correct": false,
+          "feedback": "Mia says the tomatoes are missing."
+        },
+        {
+          "text": "A baking tray instead of food.",
+          "correct": false,
+          "feedback": "A tray is equipment, not a replacement ingredient."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C08-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the final mixing instruction in order.",
+      "mode": "words",
+      "items": [
+        "sauce.",
+        "the",
+        "mix",
+        "and",
+        "Then",
+        "rice"
+      ],
+      "correct_orders": [
+        [
+          "Then",
+          "mix",
+          "the",
+          "rice",
+          "and",
+          "sauce."
+        ]
+      ],
+      "feedback_correct": "Right: **Then mix the rice and sauce.**",
+      "feedback_incorrect": "The useful order is **Then mix the rice and sauce.**"
+    },
+    {
+      "id": "A2-C08-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What needs to happen BEFORE Alex serves the rice?",
+      "options": [
+        {
+          "text": "Mix the rice with the sauce and vegetables.",
+          "correct": true,
+          "feedback": "Right. Mix the ingredients before serving."
+        },
+        {
+          "text": "Serve the uncooked rice.",
+          "correct": false,
+          "feedback": "Cook and mix before serving."
+        },
+        {
+          "text": "Throw away the rice and start again.",
+          "correct": false,
+          "feedback": "The ingredients can make a complete dish."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C08-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: explain a different recipe",
+      "scenario_id": "A2-C08-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C08-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C08-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C08-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "Guide a warm vegetable rice recipe",
+      "situation": "You are helping Alex make warm vegetable rice for two. His recipe card mentions quick-cook rice, vegetables and tomatoes. Mia’s audio update changed the time to twelve minutes. There are no tomatoes, but a little tomato sauce is available instead.",
+      "learner_role": "You are helping a friend prepare a simple meal.",
+      "goal": "Give the first step, use the corrected cooking time, suggest a substitute and finish the dish in order.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friend preparing a meal and asking questions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "cut",
+        "mix",
+        "add",
+        "pan",
+        "boil",
+        "fry",
+        "bake",
+        "serve",
+        "recipe",
+        "sauce",
+        "cook for ... minutes",
+        "use ... instead",
+        "first",
+        "then",
+        "finally",
+        "a little",
+        "some",
+        "twelve minutes"
+      ],
+      "forbidden_topics": [
+        "technical cooking science",
+        "new advanced tenses",
+        "unrestricted AI conversation",
+        "complex conditional sentences"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I have the rice and vegetables ready. Which step comes first?",
+          "audio": {
+            "text": "I have the rice and vegetables ready. Which step comes first?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose the first preparation step",
+            "required": true,
+            "accepted": [
+              "Please cut the vegetables first.",
+              "Cut the vegetables first.",
+              "First, cut the vegetables."
+            ],
+            "near_misses": [
+              {
+                "pattern": "First, serve the rice.",
+                "feedback": "Prepare the ingredients first: **First, cut the vegetables.**"
+              },
+              {
+                "pattern": "First, boil the rice for twelve minutes.",
+                "feedback": "The first step is preparation: **Cut the vegetables first.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Please cut the vegetables first.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I have cut them. I heard Mia’s new cooking time. How long do I boil the rice?",
+          "audio": {
+            "text": "I have cut them. I heard Mia’s new cooking time. How long do I boil the rice?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a cooking duration",
+            "required": true,
+            "accepted": [
+              "Boil the rice for twelve minutes.",
+              "Cook the rice for twelve minutes.",
+              "For twelve minutes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Boil the rice for ten minutes.",
+                "feedback": "The audio changed the duration: **Boil the rice for twelve minutes.**"
+              },
+              {
+                "pattern": "Boil the rice for two minutes.",
+                "feedback": "That is too short here: **Cook the rice for twelve minutes.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Boil the rice for twelve minutes.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "The rice is cooking, but I have no tomatoes. I have a little tomato sauce. What should I use?",
+          "audio": {
+            "text": "The rice is cooking, but I have no tomatoes. I have a little tomato sauce. What should I use?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest an ingredient change",
+            "required": true,
+            "accepted": [
+              "Use a little tomato sauce instead of tomatoes.",
+              "You can use tomato sauce instead.",
+              "Use the sauce instead."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Stop cooking now.",
+                "feedback": "There is a useful alternative: **Use a little tomato sauce instead of tomatoes.**"
+              },
+              {
+                "pattern": "Use salt instead of vegetables.",
+                "feedback": "Replace the missing tomatoes: **You can use tomato sauce instead.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Use a little tomato sauce instead of tomatoes.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "The rice is ready. Tell me how to finish and serve it.",
+          "audio": {
+            "text": "The rice is ready. Tell me how to finish and serve it.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "finish the final steps",
+            "required": true,
+            "accepted": [
+              "Then add the sauce to the rice. Mix it and serve it.",
+              "Add the sauce and vegetables to the rice. Mix, then serve.",
+              "Mix the rice and sauce. Finally, serve the food."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Finally, boil the rice.",
+                "feedback": "The rice has already cooked: **Then add the sauce to the rice. Mix it and serve it.**"
+              },
+              {
+                "pattern": "Serve first and mix the rice later.",
+                "feedback": "Mix before serving: **Add the sauce and vegetables to the rice. Mix, then serve.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Then add the sauce to the rice. Mix it and serve it.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close exchange",
+          "text": "Great — the recipe makes sense now. Thank you!",
+          "audio": {
+            "text": "Great — the recipe makes sense now. Thank you!",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different clear taught answer",
+          "response": "use declared accepted variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted conversation support ladder"
+        }
+      ],
+      "success_criteria": [
+        "choose the first preparation step",
+        "give a cooking duration",
+        "suggest an ingredient change",
+        "finish the final steps"
+      ],
+      "not_required": [
+        "complex recipe terminology",
+        "perfect accent",
+        "unrestricted conversation"
+      ],
+      "can_do_rubric": {
+        "3": "All required instructions are clear and correctly sequenced without assistance.",
+        "2": "The learner completes required moves with light support.",
+        "1": "Several moves require a strong model or are unclear.",
+        "0": "Cannot communicate one or more essential recipe steps."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave steps in order and adapted when an ingredient was missing."
+        ],
+        "improvement": [
+          {
+            "when": "step order unclear",
+            "text": "Use First, Then and Finally to make the order easy to follow."
+          },
+          {
+            "when": "amount or time incorrect",
+            "text": "Check the quantity or number of minutes before you answer."
+          },
+          {
+            "when": "substitution not given",
+            "text": "Say what ingredient you can use instead."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C08-L05-S04",
+          "A2-C08-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C08-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C08-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C08-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C08-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can explain a simple recipe",
+      "body": "You gave the steps in order, used the corrected cooking time, and suggested a suitable alternative."
+    },
+    "passed": {
+      "title": "You can guide someone through a recipe",
+      "can_do_list": [
+        "Explain preparation actions",
+        "Give clear step order",
+        "Say how long to cook",
+        "Adapt one ingredient"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 8"
+    },
+    "not_yet": {
+      "title": "Practise the missing recipe step",
+      "retry_targets": [
+        {
+          "when": "the critical audio timing question was wrong",
+          "focus_card": "Boil the rice for twelve minutes.",
+          "retry": "micro",
+          "cta": "Listen to the new cooking time again"
+        },
+        {
+          "when": "learner_move choose the first preparation step did not match",
+          "focus_card": "First, cut the tomatoes.",
+          "retry": "part",
+          "cta": "Practise the first step"
+        },
+        {
+          "when": "learner_move give a cooking duration did not match",
+          "focus_card": "Boil the rice for twelve minutes.",
+          "retry": "part",
+          "cta": "Practise the corrected time"
+        },
+        {
+          "when": "learner_move suggest an ingredient change did not match",
+          "focus_card": "Use fresh tomatoes instead of sauce.",
+          "retry": "part",
+          "cta": "Practise the alternative"
+        },
+        {
+          "when": "learner_move finish the final steps did not match",
+          "focus_card": "Then mix the tomatoes with the rice. Finally, serve it.",
+          "retry": "part",
+          "cta": "Practise the last two steps"
+        }
+      ]
+    }
+  }
+}

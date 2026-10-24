@@ -1,0 +1,337 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L02",
+  "chapter_id": "A1-C14",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking Where a Place Is",
+  "learner_promise": "Ask where a place is and understand a simple location answer.",
+  "micro_objective": "Use Excuse me, Where is...?, Is there... near here?, near, next to, and opposite.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Excuse me.",
+      "Where is the...?",
+      "Is there a... near here?",
+      "It's near the...",
+      "It's next to the...",
+      "It's opposite the..."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "station",
+    "park",
+    "shop",
+    "bank",
+    "restaurant",
+    "hotel",
+    "Is there...?",
+    "next to"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask where a place is and understand a simple landmark answer.",
+    "recap": [
+      "Excuse me. Where is the station?",
+      "It's near the park.",
+      "Is there a bank near here?",
+      "It's opposite the shop."
+    ],
+    "next_preview": "Next: understand simple movement directions.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 14 · Lesson 2",
+      "title": "Asking Where a Place Is",
+      "subtitle": "Ask for a place and understand where it is near a landmark.",
+      "image": {
+        "id": "a1-c14-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia politely asking Alex for help on a town street, with a park, bank, shop, and station visible as distinct landmarks in the background, without readable signs. Use approved character references. No text in the image.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask Where is...?",
+        "Ask Is there... near here?",
+        "Understand near, next to, and opposite"
+      ]
+    },
+    {
+      "id": "A1-C14-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Where is the station?",
+      "instruction": "Listen to Mia ask Alex for help.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Excuse me. Where is the station?",
+          "audio": {
+            "text": "Excuse me. Where is the station?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Where is the station?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "It's near the park.",
+          "audio": {
+            "text": "It's near the park.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "near"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Is there a bank near here?",
+          "audio": {
+            "text": "Is there a bank near here?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "near here"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes. It's opposite the shop.",
+          "audio": {
+            "text": "Yes. It's opposite the shop.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "opposite"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C14-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Near or opposite?",
+      "items": [
+        {
+          "label": "close to",
+          "text": "The station is near the park.",
+          "audio": {
+            "text": "The station is near the park.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "across from",
+          "text": "The bank is opposite the shop.",
+          "audio": {
+            "text": "The bank is opposite the shop.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "**Near** means close. **Opposite** means on the other side, facing it."
+    },
+    {
+      "id": "A1-C14-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The bank is across from the shop. Which phrase fits?",
+      "options": [
+        {
+          "text": "opposite the shop",
+          "correct": true,
+          "feedback": "Yes. **Opposite** means across from."
+        },
+        {
+          "text": "near the shop",
+          "correct": false,
+          "feedback": "Near only means close."
+        },
+        {
+          "text": "in the shop",
+          "correct": false,
+          "feedback": "Use **opposite the shop** for across from."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is the restaurant?",
+      "stimulus": {
+        "audio": {
+          "text": "It's next to the hotel.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "next to the hotel",
+          "correct": true,
+          "feedback": "Correct. It's **next to the hotel**."
+        },
+        {
+          "text": "opposite the hotel",
+          "correct": false,
+          "feedback": "Leo says **next to**."
+        },
+        {
+          "text": "near the station",
+          "correct": false,
+          "feedback": "Leo says **next to the hotel**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L02-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for the station",
+      "situation": "You are new in town and need the station.",
+      "partner": {
+        "audio": {
+          "text": "Hello.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask politely where the station is.",
+      "support": {
+        "kind": "frame",
+        "text": "Excuse me. Where is the ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Excuse me. Where is the station?",
+        "Where is the station?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Where the station?",
+          "feedback": "Add **is**: **Where is the station?**"
+        }
+      ],
+      "feedback_success": "Good. You asked where the station is.",
+      "feedback_no_match": "Ask: **Excuse me. Where is the station?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C14-L02-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Find two places",
+      "situation": "You ask Alex about two places in an imaginary town.",
+      "goal": "Ask for the station, then ask if there is a bank nearby.",
+      "phrase_bank": [
+        "Where is the station?",
+        "Is there a bank near here?",
+        "It's near the park.",
+        "It's opposite the shop."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask for station",
+            "required": true,
+            "accepted": [
+              "Excuse me. Where is the station?",
+              "Where is the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where the station?",
+                "feedback": "Add **is**: **Where is the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where is the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's near the park.",
+          "audio": {
+            "text": "It's near the park.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask if bank is nearby",
+            "required": true,
+            "accepted": [
+              "Is there a bank near here?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is a bank near here?",
+                "feedback": "Use the question order: **Is there a bank near here?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is there a bank near here?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes. It's opposite the shop.",
+          "audio": {
+            "text": "Yes. It's opposite the shop.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked about two places and understood simple location answers.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

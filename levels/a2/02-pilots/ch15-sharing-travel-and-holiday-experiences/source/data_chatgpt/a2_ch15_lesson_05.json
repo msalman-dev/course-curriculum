@@ -1,0 +1,537 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C15-L05",
+  "chapter_id": "A2-C15",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Telling My Holiday Story",
+  "learner_promise": "Recount a trip and deal with one unexpected follow-up.",
+  "micro_objective": "Recount a trip and deal with one unexpected follow-up.",
+  "estimated_minutes": 11,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A2-C05: past simple events and did questions",
+      "A2-C06: story sequencing",
+      "A2-C14: delayed and missed transport connections",
+      "C15-L01–L04: all chapter language"
+    ]
+  },
+  "recycled_language": [
+    "A2-C05: past simple events and did questions",
+    "A2-C06: story sequencing",
+    "A2-C14: delayed and missed transport connections",
+    "C15-L01–L04: all chapter language"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Recount a trip and deal with one unexpected follow-up.",
+    "recap": [],
+    "next_preview": "Sharing a Trip with a Friend",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C15-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 15 · Lesson 5",
+      "title": "Telling My Holiday Story",
+      "subtitle": "Tell a connected holiday story and handle an unexpected question.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c15-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "A café table showing three unlabelled photos: a train, a museum doorway and a small art gallery. Mia and Maya look at the photos. No text in the image.",
+        "characters": [
+          "mia",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C15-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Your travel photos",
+      "title": "Your Stonebridge notes",
+      "context": "You and Maya visited Stonebridge for one day. You travelled by train. The train arrived 35 minutes late because it was crowded and stopped for longer than usual. You missed the morning museum tour. Then you visited a free art gallery. In the end you enjoyed the pictures and had a good afternoon.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "We went to Stonebridge for the day. The train was late, but the art gallery was great.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c15-l05-s02-scene",
+        "aspect": "3:2",
+        "brief": "Inside a small station café, a train outside a window and three unmarked travel pictures spread on a table. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C15-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Why did you miss the museum tour?",
+      "options": [
+        {
+          "text": "The train arrived late.",
+          "correct": true,
+          "feedback": "Yes. The late train caused the missed tour."
+        },
+        {
+          "text": "The museum was in another country.",
+          "correct": false,
+          "feedback": "The museum location was not a problem."
+        },
+        {
+          "text": "You had no passport.",
+          "correct": false,
+          "feedback": "You did not need a passport for this trip."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C15-L05-S04",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the next event in a clear order.",
+      "mode": "words",
+      "items": [
+        "gallery.",
+        "art",
+        "free",
+        "a",
+        "visited",
+        "we",
+        "Then"
+      ],
+      "correct_orders": [
+        [
+          "Then",
+          "we",
+          "visited",
+          "a",
+          "free",
+          "art",
+          "gallery."
+        ]
+      ],
+      "feedback_correct": "Exactly: **Then we visited a free art gallery.**",
+      "feedback_incorrect": "The natural order is **Then we visited a free art gallery.**"
+    },
+    {
+      "id": "A2-C15-L05-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: tell the Stonebridge story",
+      "scenario_id": "A2-C15-AI-01",
+      "useful_language": [
+        "We travelled by train.",
+        "We missed ... because ...",
+        "Then ...",
+        "In the end ...",
+        "How was your trip?"
+      ]
+    },
+    {
+      "id": "A2-C15-L05-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C15-AI-01"
+    },
+    {
+      "id": "A2-C15-L05-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "In your Stonebridge story, which phrase clearly signals the final result?",
+      "options": [
+        {
+          "text": "In the end, ...",
+          "correct": true,
+          "feedback": "Exactly — in the end leads into the outcome."
+        },
+        {
+          "text": "At first, ...",
+          "correct": false,
+          "feedback": "At first introduces a beginning."
+        },
+        {
+          "text": "Because ...,",
+          "correct": false,
+          "feedback": "Because introduces a reason."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C15-L05-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Summarise the changed plan",
+      "prompt": "Tell Maya in one or two sentences how your plans changed and what you did instead.",
+      "secondary_text": null,
+      "accepted": [
+        "Our train was late, so we missed the museum tour. Then we visited an art gallery.",
+        "We missed the tour because our train was delayed. In the end we enjoyed the art gallery.",
+        "The train arrived late, but we found a free gallery and had a good afternoon."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The museum tour started late, so we went on it.",
+          "feedback": "The notes say you missed the tour: **Our train was late, so we missed the museum tour. Then we visited an art gallery.**"
+        },
+        {
+          "pattern": "We go gallery tomorrow because train.",
+          "feedback": "Use the past and explain the result: **We missed the tour because our train was delayed. In the end we enjoyed the art gallery.**"
+        }
+      ],
+      "feedback_success": "Good — your meaning is clear and natural.",
+      "feedback_no_match": "For example: **Our train was late, so we missed the museum tour. Then we visited an art gallery.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "late train · missed · gallery"
+      },
+      "situation": "Tell Maya in one or two sentences how your plans changed and what you did instead.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "maya",
+          "speaker": "How did your Stonebridge plans change?"
+        }
+      }
+    },
+    {
+      "id": "A2-C15-L05-S09",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A short travel message",
+      "prompt": "Write a two-sentence message to a friend explaining the delay and the good ending.",
+      "secondary_text": null,
+      "accepted": [
+        "The train was late, so we missed the tour. In the end we enjoyed the art gallery.",
+        "We missed the museum tour because the train was delayed. Then we found a nice art gallery.",
+        "Our train arrived late, but we visited a gallery instead. In the end it was a good day."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The train was early so we took the tour.",
+          "feedback": "This was a delay: **The train was late, so we missed the tour. In the end we enjoyed the art gallery.**"
+        },
+        {
+          "pattern": "I missing museum. Nice gallery.",
+          "feedback": "Use connected past sentences: **We missed the museum tour because the train was delayed. Then we found a nice art gallery.**"
+        }
+      ],
+      "feedback_success": "Good — your meaning is clear and natural.",
+      "feedback_no_match": "For example: **The train was late, so we missed the tour. In the end we enjoyed the art gallery.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "train late · missed · in the end"
+      }
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C15-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A late train to Stonebridge",
+      "situation": "You and Maya visited Stonebridge for one day. You travelled by train. The train arrived 35 minutes late because it was crowded and stopped for longer than usual. You missed the morning museum tour. Then you visited a free art gallery. In the end you enjoyed the pictures and had a good afternoon.",
+      "learner_role": "A traveller catching up with Mia.",
+      "goal": "Give a connected account of the Stonebridge trip and ask Mia a follow-up.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A curious friend who asks about the weekend and listens."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "travelled by train",
+        "arrived late",
+        "because",
+        "missed the tour",
+        "then",
+        "in the end",
+        "How was ...?"
+      ],
+      "forbidden_topics": [
+        "unrestricted travel advice",
+        "complex travel insurance claims",
+        "advanced conditional narratives",
+        "unrestricted live LLM dialogue"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Hi! I heard you went to Stonebridge. How did you get there?",
+          "audio": {
+            "text": "Hi! I heard you went to Stonebridge. How did you get there?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the journey",
+            "required": true,
+            "accepted": [
+              "I went to Stonebridge by train with Maya.",
+              "Maya and I travelled to Stonebridge by train.",
+              "We travelled by train and went to Stonebridge."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We flew to Seabrook.",
+                "feedback": "Use this trip’s destination and transport: **I went to Stonebridge by train with Maya.**"
+              },
+              {
+                "pattern": "I go Stonebridge yesterday.",
+                "feedback": "Use the past: **Maya and I travelled to Stonebridge by train.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I went to Stonebridge by train with Maya.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "That sounds nice. Did everything go as planned?",
+          "audio": {
+            "text": "That sounds nice. Did everything go as planned?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the delay and missed tour",
+            "required": true,
+            "accepted": [
+              "No, our train was late, so we missed the museum tour.",
+              "The train arrived late because it was crowded, so we missed the tour.",
+              "We missed the museum tour because our train was delayed."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We arrived early and enjoyed the tour.",
+                "feedback": "The note says the opposite: **No, our train was late, so we missed the museum tour.**"
+              },
+              {
+                "pattern": "We miss the tour tomorrow.",
+                "feedback": "Use the past for the problem: **We missed the museum tour because our train was delayed.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, our train was late, so we missed the museum tour.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Oh no! What did you do after that?",
+          "audio": {
+            "text": "Oh no! What did you do after that?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "sequence the replacement activity",
+            "required": true,
+            "accepted": [
+              "Then we visited a free art gallery.",
+              "After that we went to an art gallery.",
+              "We could not visit the museum, but we visited an art gallery instead."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Then we went to the airport.",
+                "feedback": "Choose the new activity: **Then we visited a free art gallery.**"
+              },
+              {
+                "pattern": "We are going to museum tomorrow.",
+                "feedback": "Tell what happened next on this trip: **After that we went to an art gallery.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Then we visited a free art gallery.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "And how did the day end?",
+          "audio": {
+            "text": "And how did the day end?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a positive ending",
+            "required": true,
+            "accepted": [
+              "In the end we enjoyed the pictures and had a good afternoon.",
+              "In the end we had a great afternoon at the gallery.",
+              "We missed the tour, but in the end we enjoyed the art gallery."
+            ],
+            "near_misses": [
+              {
+                "pattern": "In the end we caught the museum tour.",
+                "feedback": "You missed that tour: **In the end we had a great afternoon at the gallery.**"
+              },
+              {
+                "pattern": "The day ends badly yesterday.",
+                "feedback": "Give the actual final outcome: **In the end we enjoyed the pictures and had a good afternoon.**"
+              }
+            ],
+            "feedback_no_match": "For example: **In the end we enjoyed the pictures and had a good afternoon.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Thanks for telling me. You can ask me one question about my last trip.",
+          "audio": {
+            "text": "Thanks for telling me. You can ask me one question about my last trip.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask a past follow-up",
+            "required": true,
+            "accepted": [
+              "How was your last trip?",
+              "Where did you go on your last trip?",
+              "Did you enjoy your last trip?",
+              "What did you do on your last trip?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where you went last trip?",
+                "feedback": "Use did and the base verb: **Where did you go on your last trip?**"
+              },
+              {
+                "pattern": "Where are you going tomorrow?",
+                "feedback": "Ask about her last trip: **How was your last trip?**"
+              }
+            ],
+            "feedback_no_match": "For example: **How was your last trip?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I went to the coast and had a lovely time. Thanks for asking!",
+          "audio": {
+            "text": "I went to the coast and had a lovely time. Thanks for asking!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a clear taught variant",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "apply the scripted support ladder and record help used"
+        }
+      ],
+      "success_criteria": [
+        "tell the transport and destination",
+        "explain a problem with its cause",
+        "describe what happened instead",
+        "give a final result",
+        "ask one relevant past question"
+      ],
+      "not_required": [
+        "detailed grammar analysis",
+        "present perfect tense",
+        "formal written travel complaints"
+      ],
+      "can_do_rubric": {
+        "3": "The learner recounts events in order, explains the difficulty and its cause, describes the outcome, and handles a follow-up independently.",
+        "2": "The learner communicates the main trip, problem and outcome with some clarification or support.",
+        "1": "Important parts of the story are missing or require full models.",
+        "0": "The learner cannot communicate the trip events coherently."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You made the journey, difficulty and ending clear."
+        ],
+        "improvement": [
+          {
+            "when": "sequence unclear",
+            "text": "Use at first, then and in the end to show the order."
+          },
+          {
+            "when": "cause missing",
+            "text": "Explain why the problem happened with because or so."
+          },
+          {
+            "when": "past-question missing",
+            "text": "Use did with the base form to ask about past events."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C27-L05",
+  "chapter_id": "A1-C27",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: When Something Goes Wrong",
+  "learner_promise": "Show that you can explain a simple problem and ask for help.",
+  "micro_objective": "Demonstrate the Chapter 27 can-do through problem recognition, help language, response comprehension, and a short problem-solving conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "There's a problem.",
+    "This isn't my bag.",
+    "I can't find my passport.",
+    "My phone doesn't work.",
+    "Can you help me, please?",
+    "I need help.",
+    "One moment, please.",
+    "Please wait here.",
+    "Here it is."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 27 checkpoint.",
+    "recap": [
+      "say there is a problem",
+      "explain what is wrong",
+      "ask for help",
+      "understand a simple response",
+      "close politely"
+    ],
+    "next_preview": "Next: Chapter 28 — Your A1 Mission",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C27-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 27 checkpoint",
+      "subtitle": "When Something Goes Wrong",
+      "body": "Check a few problem phrases, then handle one short help interaction."
+    },
+    {
+      "id": "A1-C27-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What is the problem?",
+      "stimulus": {
+        "audio": {
+          "text": "Excuse me. My phone doesn't work.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "the phone is not working",
+          "correct": true,
+          "feedback": "Correct. Leo says **My phone doesn't work.**"
+        },
+        {
+          "text": "the passport is missing",
+          "correct": false,
+          "feedback": "The problem is the phone."
+        },
+        {
+          "text": "the bag is not his",
+          "correct": false,
+          "feedback": "The problem is the phone."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C27-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You cannot find your passport. Which sentence fits?",
+      "options": [
+        {
+          "text": "I can't find my passport.",
+          "correct": true,
+          "feedback": "Correct. This clearly explains the missing item."
+        },
+        {
+          "text": "My passport doesn't work.",
+          "correct": false,
+          "feedback": "Use **can't find** for a missing item."
+        },
+        {
+          "text": "This isn't my passport.",
+          "correct": false,
+          "feedback": "That means you have a passport, but it belongs to someone else."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "After explaining the problem, which request is most useful?",
+      "options": [
+        {
+          "text": "Can you help me, please?",
+          "correct": true,
+          "feedback": "Correct. This is a clear polite help request."
+        },
+        {
+          "text": "What about you?",
+          "correct": false,
+          "feedback": "That belongs to social conversation."
+        },
+        {
+          "text": "Would you like a film?",
+          "correct": false,
+          "feedback": "That is an invitation, not a help request."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What should you do?",
+      "stimulus": {
+        "audio": {
+          "text": "One moment, please. Please wait here.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "wait here",
+          "correct": true,
+          "feedback": "Correct. The instruction is to wait here."
+        },
+        {
+          "text": "leave immediately",
+          "correct": false,
+          "feedback": "The person asks you to wait."
+        },
+        {
+          "text": "ask the price",
+          "correct": false,
+          "feedback": "This is not a shopping instruction."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C27-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C27-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C27-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C27-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C27-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Ask for help with a missing passport",
+      "situation": "You are at a reception desk and cannot find your passport. Use an imaginary situation.",
+      "learner_role": "Say there is a problem, explain what is missing, ask for help, respond to a simple instruction, and thank the person.",
+      "goal": "Show that you can handle a simple everyday problem.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A calm receptionist helping with a simple problem."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Excuse me. There's a problem.",
+        "Excuse me, there's a problem.",
+        "There's a problem.",
+        "I can't find my passport.",
+        "I cannot find my passport.",
+        "Can you help me, please?",
+        "Can you help me?",
+        "I need help.",
+        "Okay.",
+        "Okay, thank you.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "real passport details",
+        "police reports",
+        "insurance",
+        "complex explanations",
+        "formal complaints"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "greet",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "announce problem",
+            "required": true,
+            "accepted": [
+              "Excuse me. There's a problem.",
+              "Excuse me, there's a problem.",
+              "There's a problem."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Problem.",
+                "feedback": "Use a full phrase: **There's a problem.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Excuse me. There's a problem.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask problem",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain missing passport",
+            "required": true,
+            "accepted": [
+              "I can't find my passport.",
+              "I cannot find my passport."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Passport.",
+                "feedback": "Use a full sentence: **I can't find my passport.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I can't find my passport.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?",
+              "I need help."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use the polite request: **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give instruction",
+          "text": "I can help. One moment, please. Please wait here.",
+          "audio": {
+            "text": "I can help. One moment, please. Please wait here.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "agree to wait",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait.",
+                "feedback": "Respond to the instruction with **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "return passport",
+          "text": "Here it is.",
+          "audio": {
+            "text": "Here it is.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank helper",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught phrase that performs the same problem-solving move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner said there was a problem",
+        "learner explained that the passport was missing",
+        "learner asked for help",
+        "learner understood the wait instruction",
+        "learner closed politely"
+      ],
+      "not_required": [
+        "real identity information",
+        "long explanation",
+        "formal complaint language",
+        "emergency procedure"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the problem, asked for help, understood the response, and finished politely."
+        ],
+        "improvement": [
+          {
+            "when": "problem announcement failed",
+            "text": "Use **Excuse me. There's a problem.**"
+          },
+          {
+            "when": "problem explanation failed",
+            "text": "Use **I can't find my passport.**"
+          },
+          {
+            "when": "help request failed",
+            "text": "Use **Can you help me, please?**"
+          },
+          {
+            "when": "response failed",
+            "text": "When you hear **Please wait here**, answer **Okay.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C27-L05-S03",
+          "A1-C27-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C27-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C27-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C27-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C27-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can explain a simple problem, ask for help, and understand a short response."
+    },
+    "passed": {
+      "title": "You can handle a simple problem",
+      "can_do_list": [
+        "Say there is a problem",
+        "Explain what is wrong",
+        "Ask for help",
+        "Understand a simple response",
+        "Close politely"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 27"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not announce the problem",
+          "focus_card": "Excuse me. There's a problem.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "announce problem"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not explain the missing item",
+          "focus_card": "I can't find my passport.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "explain missing passport"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for help",
+          "focus_card": "Can you help me, please?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask for help"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not respond to the wait instruction",
+          "focus_card": "Okay.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "agree to wait"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C27-L05-S02"
+          }
+        }
+      ]
+    }
+  }
+}

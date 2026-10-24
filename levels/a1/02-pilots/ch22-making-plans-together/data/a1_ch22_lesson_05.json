@@ -1,0 +1,350 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L05",
+  "chapter_id": "A1-C22",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Making a Plan with Someone",
+  "learner_promise": "Put availability, suggestions, time, place, and a small change together in one conversation.",
+  "micro_objective": "Integrate the chapter language in a supported social plan.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Are you free...?",
+    "Let's...",
+    "Would you like to...?",
+    "What time?",
+    "Where?",
+    "How about...?",
+    "Sounds good.",
+    "at + time",
+    "at + place"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can make a simple plan with another person from start to finish.",
+    "recap": [
+      "Are you free on Saturday?",
+      "Let's go for a walk.",
+      "At six.",
+      "Sounds good.",
+      "At the park."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 22 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 22 · Lesson 5",
+      "title": "Making a Plan with Someone",
+      "subtitle": "Build one complete plan and handle one small change.",
+      "image": {
+        "id": "a1-c22-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and a friend making a weekend plan with simple visual cues for a walk, a clock, and a park meeting point. Use approved Maya character reference. No readable dates, labels, or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Check availability",
+        "Choose an activity and time",
+        "Agree on a place after one small change"
+      ]
+    },
+    {
+      "id": "A1-C22-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What part of the plan changes?",
+      "stimulus": {
+        "audio": {
+          "text": "Sorry, I'm busy at six. How about seven?",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "the time",
+          "correct": true,
+          "feedback": "Correct. Maya suggests a different **time**."
+        },
+        {
+          "text": "the activity",
+          "correct": false,
+          "feedback": "The activity does not change."
+        },
+        {
+          "text": "the place",
+          "correct": false,
+          "feedback": "Maya changes the time."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C22-AI-01",
+      "useful_language": [
+        "Are you free on Saturday?",
+        "Let's go for a walk.",
+        "At six.",
+        "Sounds good.",
+        "At the park."
+      ]
+    },
+    {
+      "id": "A1-C22-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C22-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C22-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Making a weekend plan",
+      "situation": "You want to make a simple plan with Maya for Saturday. You decide to go for a walk. Six does not work for Maya, so you agree on seven at the park.",
+      "learner_role": "Start the plan, suggest the activity, choose a time, respond to a change, and choose the meeting place.",
+      "goal": "Make one complete simple plan together.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friend making a weekend plan with you."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Are you free on Saturday?",
+        "Let's go for a walk.",
+        "Would you like to go for a walk?",
+        "At six.",
+        "How about six?",
+        "Sounds good.",
+        "That's good for me.",
+        "At the park.",
+        "Let's meet at the park.",
+        "See you then."
+      ],
+      "forbidden_topics": [
+        "complex future grammar",
+        "long explanations",
+        "booking tickets",
+        "changing or cancelling established arrangements"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "check Saturday",
+            "required": true,
+            "accepted": [
+              "Are you free on Saturday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You free Saturday?",
+                "feedback": "Use **Are you free on Saturday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you free on Saturday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "confirm availability",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest walk",
+            "required": true,
+            "accepted": [
+              "Let's go for a walk.",
+              "Would you like to go for a walk?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Go for a walk.",
+                "feedback": "Use **Let's go for a walk.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Let's go for a walk.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "accept and ask time",
+          "text": "Good idea. What time?",
+          "audio": {
+            "text": "Good idea. What time?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest six",
+            "required": true,
+            "accepted": [
+              "At six.",
+              "How about six?",
+              "Let's meet at six."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Six.",
+                "feedback": "Use **At six.**"
+              }
+            ],
+            "feedback_no_match": "Say: **At six.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "change time",
+          "text": "Sorry, I'm busy at six. How about seven?",
+          "audio": {
+            "text": "Sorry, I'm busy at six. How about seven?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept seven",
+            "required": true,
+            "accepted": [
+              "Sounds good.",
+              "That's good for me.",
+              "Good idea.",
+              "Great."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use a natural plan response: **Sounds good.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Sounds good.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask place",
+          "text": "Where?",
+          "audio": {
+            "text": "Where?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose park",
+            "required": true,
+            "accepted": [
+              "At the park.",
+              "Let's meet at the park."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The park.",
+                "feedback": "Use **At the park.**"
+              }
+            ],
+            "feedback_no_match": "Say: **At the park.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "Great. See you then.",
+          "audio": {
+            "text": "Great. See you then.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught planning phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner checked availability",
+        "learner suggested an activity",
+        "learner gave a time",
+        "learner accepted a changed time",
+        "learner gave a meeting place"
+      ],
+      "not_required": [
+        "real personal plans",
+        "reasons for being busy",
+        "future tense explanations",
+        "complex rescheduling"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You made the plan from availability to time and place."
+        ],
+        "improvement": [
+          {
+            "when": "availability question failed",
+            "text": "Use **Are you free on Saturday?**"
+          },
+          {
+            "when": "suggestion failed",
+            "text": "Use **Let's go for a walk.**"
+          },
+          {
+            "when": "time/place failed",
+            "text": "Use short answers such as **At six.** and **At the park.**"
+          }
+        ]
+      }
+    }
+  ]
+}

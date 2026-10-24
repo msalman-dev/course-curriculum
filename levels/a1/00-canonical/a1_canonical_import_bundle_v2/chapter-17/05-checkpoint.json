@@ -1,0 +1,512 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C17-L05",
+  "chapter_id": "A1-C17",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About Free Time",
+  "learner_promise": "Show that you can talk simply about free-time activities and interests.",
+  "micro_objective": "Demonstrate the Chapter 17 can-do through activity chunks, free-time questions, like + -ing, listening, and a short conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "listen to music",
+    "read books",
+    "watch films",
+    "play games",
+    "go for a walk",
+    "play football",
+    "What do you do in your free time?",
+    "Do you like...?",
+    "I like...ing"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 17 checkpoint.",
+    "recap": [
+      "say what you do in your free time",
+      "ask another person about free time",
+      "say what you like doing",
+      "ask about an activity preference"
+    ],
+    "next_preview": "Next: Chapter 18 — Talking About What You Can Do",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C17-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 17 checkpoint",
+      "subtitle": "Talking About Free Time",
+      "body": "Check a few activity and preference phrases, then complete a short free-time conversation."
+    },
+    {
+      "id": "A1-C17-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What does Leo do in his free time?",
+      "stimulus": {
+        "audio": {
+          "text": "In my free time, I read books and play football.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "read books + play football",
+          "correct": true,
+          "feedback": "Correct. Leo says **read books** and **play football**."
+        },
+        {
+          "text": "watch films + play games",
+          "correct": false,
+          "feedback": "Leo says **read books** and **play football**."
+        },
+        {
+          "text": "listen to music + go for a walk",
+          "correct": false,
+          "feedback": "Leo says **read books** and **play football**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C17-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which question asks generally about someone's hobbies?",
+      "options": [
+        {
+          "text": "What do you do in your free time?",
+          "correct": true,
+          "feedback": "Correct. This is the open free-time question."
+        },
+        {
+          "text": "Do you watch films?",
+          "correct": false,
+          "feedback": "That checks one activity only."
+        },
+        {
+          "text": "Where is your free time?",
+          "correct": false,
+          "feedback": "Use **What do you do in your free time?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence clearly expresses an activity you enjoy?",
+      "options": [
+        {
+          "text": "I like reading.",
+          "correct": true,
+          "feedback": "Correct. **I like reading** expresses enjoyment."
+        },
+        {
+          "text": "I read books.",
+          "correct": false,
+          "feedback": "That says what you do, not necessarily what you like."
+        },
+        {
+          "text": "I don't like reading.",
+          "correct": false,
+          "feedback": "That expresses a negative preference."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Mia like doing?",
+      "stimulus": {
+        "audio": {
+          "text": "I like listening to music.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "listening to music",
+          "correct": true,
+          "feedback": "Correct. Mia likes **listening to music**."
+        },
+        {
+          "text": "watching films",
+          "correct": false,
+          "feedback": "Mia says **listening to music**."
+        },
+        {
+          "text": "playing games",
+          "correct": false,
+          "feedback": "Mia says **listening to music**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C17-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C17-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C17-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C17-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C17-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A free-time conversation",
+      "situation": "You and Maya are getting to know each other. You talk about what you do in your free time and what you like doing.",
+      "learner_role": "Answer one free-time question, ask Maya about her free time, ask one preference question, and state one preference.",
+      "goal": "Show that you can talk simply about free-time activities and interests.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friendly classmate talking about hobbies."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I listen to music.",
+        "I read books.",
+        "I watch films.",
+        "I play games.",
+        "I go for a walk.",
+        "I play football.",
+        "What do you do in your free time?",
+        "Do you like reading?",
+        "Do you like watching films?",
+        "Do you like listening to music?",
+        "Do you like playing games?",
+        "Do you like walking?",
+        "Do you like playing football?",
+        "I like reading.",
+        "I like watching films.",
+        "I like listening to music.",
+        "I like playing games.",
+        "I like walking.",
+        "I like playing football."
+      ],
+      "forbidden_topics": [
+        "future plans",
+        "can/can't",
+        "frequency adverbs",
+        "advanced hobbies"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask activity",
+          "text": "What do you do in your free time?",
+          "audio": {
+            "text": "What do you do in your free time?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give one activity",
+            "required": true,
+            "accepted": [
+              "I listen to music.",
+              "I read books.",
+              "I watch films.",
+              "I play games.",
+              "I go for a walk.",
+              "I play football."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Music.",
+                "feedback": "Use a full activity phrase: **I listen to music.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I listen to music.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Maya open question",
+            "required": true,
+            "accepted": [
+              "What do you do in your free time?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you do in your free time?",
+                "feedback": "Add **do**: **What do you do in your free time?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you do in your free time?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "give activities",
+          "text": "I read books and watch films.",
+          "audio": {
+            "text": "I read books and watch films.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask preference",
+            "required": true,
+            "accepted": [
+              "Do you like reading?",
+              "Do you like watching films?",
+              "Do you like listening to music?",
+              "Do you like playing games?",
+              "Do you like walking?",
+              "Do you like playing football?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You like reading?",
+                "feedback": "Add **Do**: **Do you like reading?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Do you like reading?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer preference",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask learner preference",
+          "text": "What do you like doing?",
+          "audio": {
+            "text": "What do you like doing?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give preference",
+            "required": true,
+            "accepted": [
+              "I like reading.",
+              "I like watching films.",
+              "I like listening to music.",
+              "I like playing games.",
+              "I like walking.",
+              "I like playing football."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I like read.",
+                "feedback": "Use **reading**: **I like reading.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I like reading.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct taught free-time answer matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner stated one free-time activity",
+        "learner asked the open free-time question",
+        "learner asked one preference question",
+        "learner stated one activity preference"
+      ],
+      "not_required": [
+        "real hobbies",
+        "plans",
+        "ability language",
+        "frequency language"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You talked about an activity, asked about another person's free time, and shared a preference."
+        ],
+        "improvement": [
+          {
+            "when": "activity answer failed",
+            "text": "Use a full activity phrase such as **I listen to music.**"
+          },
+          {
+            "when": "open question failed",
+            "text": "Use **What do you do in your free time?**"
+          },
+          {
+            "when": "preference question failed",
+            "text": "Use **Do you like reading?**"
+          },
+          {
+            "when": "preference statement failed",
+            "text": "Use **I like reading.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C17-L05-S03",
+          "A1-C17-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C17-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C17-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C17-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C17-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can have a simple conversation about free-time activities and interests."
+    },
+    "passed": {
+      "title": "You can talk about free time",
+      "can_do_list": [
+        "Say what you do in your free time",
+        "Ask another person about free time",
+        "Say what you like doing",
+        "Ask about an activity preference"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 17"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not give a free-time activity",
+          "focus_card": "I listen to music.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask the open free-time question",
+          "focus_card": "What do you do in your free time?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask a preference question",
+          "focus_card": "Do you like reading?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not state a preference",
+          "focus_card": "I like reading.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

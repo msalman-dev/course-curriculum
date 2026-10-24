@@ -1,0 +1,630 @@
+{
+  "A2-C03-L01-S11": [
+    {
+      "text": "I usually take a bus but I rarely cycle",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually catch the bus, but I rarely cycle.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually take the bus but rarely cycle",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually take the bus.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I usually take the bus and I cycle",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like my bike.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L01-S12": [
+    {
+      "text": "I usually walk to work and I go to the gym twice a week",
+      "expect": "accepted"
+    },
+    {
+      "text": "I exercise twice a week, on Monday and Thursday, and I usually walk.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually walk most days, but I exercise twice a week on Mondays and Thursdays.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually walk and exercise twice a week",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually walk every day and I do exercise twice a week",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually walk to work.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I exercise two times a week and I usually walk",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I usually walk and I exercise once a week",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I exercise twice a week on Monday and Thursday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like football.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L01-S13": [
+    {
+      "text": "Hi Alex, I usually read a book in the evening and I only cook once a week.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I read every evening. I cook once a week.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I cook once a week but I usually read at night",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually read in the evenings and cook once a week",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually read every evening.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I cook one time a week and I usually read in the evening",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I usually read every evening and I cook twice a week",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I watch TV every day.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L02-S11": [
+    {
+      "text": "I often watch videos but rarely study",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often watch videos and I rarely study",
+      "expect": "accepted"
+    },
+    {
+      "text": "i often watch videos but i rarely study",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often watch videos.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I watch videos but I don't study",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like videos.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L02-S12": [
+    {
+      "text": "I often look at my phone after dinner, so I'm tired in the morning because I go to bed late.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I'm often tired in the morning because I check my phone after dinner and go to bed late",
+      "expect": "accepted"
+    },
+    {
+      "text": "I'm tired because I often go to bed late.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often use the phone after dinner and go to bed late, so I'm tired in the morning",
+      "expect": "accepted"
+    },
+    {
+      "text": "I'm tired.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I'm often tired because I sleep late",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I use my phone after dinner and I go to bed late",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I'm tired because I go to bed late",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Mornings are good.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L02-S13": [
+    {
+      "text": "I rarely make my lunch at home, so I often buy snacks at work.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Hi Maya, I often buy snacks because I rarely cook lunch.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I rarely prepare my lunch. Because of that I often buy snacks",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often make lunch.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I rarely make lunch and I often buy snacks",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I buy snacks because I don't make lunch",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I often buy snacks.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like pizza.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L03-S11": [
+    {
+      "text": "I want to use my phone less often and I want to study more often",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to check my phone less often and study more often",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to use my phone less often. I want to study more often.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to use my phone less often.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to study more often",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I study every day.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L03-S12": [
+    {
+      "text": "I want to go for a walk more often. I can walk on Tuesdays and Saturdays.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to watch videos less often and walk more often, so I can walk twice a week on Tuesday and Saturday",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to walk more often on Tuesday and Saturday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to walk twice a week and watch videos less often",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to walk more often and watch videos less often. On Tuesday and Saturday I can walk.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to watch videos more often.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to walk more often",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to walk more and watch videos less",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I can walk on Tuesday and Saturday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like walking.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L03-S13": [
+    {
+      "text": "I want to cook lunch at home more often to save money. I can do it on Mondays and Wednesdays.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often buy lunch, so I want to make lunch at home twice a week, on Monday and Wednesday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to buy lunch less often and make it at home on Monday and Wednesday to save money",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to make lunch at home on Monday and Wednesday because I want to save money.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Hi Maya, I want to buy lunch less often. I can make lunch on Monday and Wednesday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to buy lunch more often.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to make lunch at home more often",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I often buy lunch",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to make lunch two times a week",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I eat lunch at work.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-L04-S08": [
+    {
+      "text": "Hi Maya, I want to study on Tuesdays and Thursdays and use my phone less often. Thanks!",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to check my phone less often and study on Tuesday and Thursday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study more often, twice a week on Tuesday and Thursday. I want to use my phone less often too.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study every evening.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to study on Tuesday and Thursday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to use my phone less often",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to study",
+      "expect": "near_miss"
+    },
+    {
+      "text": "See you tomorrow.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-01#1": [
+    {
+      "text": "After dinner, I usually look at my phone.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often use my phone for an hour after dinner",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually spend an hour on the phone",
+      "expect": "accepted"
+    },
+    {
+      "text": "I never use my phone.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I check my phone after dinner",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Phone.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I cook dinner.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-01#3": [
+    {
+      "text": "I rarely study in the evening.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I don't study very often after dinner",
+      "expect": "accepted"
+    },
+    {
+      "text": "I rarely open my course notebook at night",
+      "expect": "accepted"
+    },
+    {
+      "text": "I don't study often in the evenings",
+      "expect": "accepted"
+    },
+    {
+      "text": "I study every evening.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Rarely.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I study rarely after dinner",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I go to the gym.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-01#5": [
+    {
+      "text": "I'm often tired in the morning because I go to bed late.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I often go to bed late so I'm tired",
+      "expect": "accepted"
+    },
+    {
+      "text": "I'm tired because I often check my phone and go to bed late",
+      "expect": "accepted"
+    },
+    {
+      "text": "I'm often tired.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Because I go to bed late.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I'm tired because I sleep late",
+      "expect": "near_miss"
+    },
+    {
+      "text": "My job is fun.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-01#7": [
+    {
+      "text": "I want to check my phone less often and study on Tuesdays and Thursdays.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study more often, so I can study on Tuesday and Thursday because I finish work early then.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study twice a week and use my phone less often",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study more often on Tuesday and Thursday",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to study every night.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to study more often.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to use my phone less often",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I can study on Tuesday and Thursday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I am fine, thanks.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-02#1": [
+    {
+      "text": "She usually studies twice a week.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Eva usually studies on Tuesday and Thursday evenings",
+      "expect": "accepted"
+    },
+    {
+      "text": "She studies twice a week on Tuesdays and Thursdays",
+      "expect": "accepted"
+    },
+    {
+      "text": "Eva usually studies every Tuesday and Thursday",
+      "expect": "accepted"
+    },
+    {
+      "text": "She studies every day.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She usually study on Tuesday and Thursday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Twice a week, on Tuesday and Thursday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She rarely studies",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She likes music.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-02#3": [
+    {
+      "text": "Because she works until 9 on Thursdays.",
+      "expect": "accepted"
+    },
+    {
+      "text": "She now works late on Thursday evenings, so she can't study then.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Eva can't study on Thursday because she works until nine pm.",
+      "expect": "accepted"
+    },
+    {
+      "text": "On Thursdays, she works until nine o'clock",
+      "expect": "accepted"
+    },
+    {
+      "text": "She works on Thursdays.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She work until nine on Thursday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She can't study on Thursdays",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She works late on Tuesdays",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She likes Thursdays.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-02#5": [
+    {
+      "text": "She wants to study on Mondays instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Eva wants to move her study time to Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "She wants to study on Monday and Tuesday",
+      "expect": "accepted"
+    },
+    {
+      "text": "She wants to study on Monday evenings and go for a walk once a week",
+      "expect": "accepted"
+    },
+    {
+      "text": "She wants to study on Thursday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She want to study on Monday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She wants to walk once a week",
+      "expect": "near_miss"
+    },
+    {
+      "text": "On Monday instead of Thursday",
+      "expect": "near_miss"
+    },
+    {
+      "text": "She is busy.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C03-AI-02#7": [
+    {
+      "text": "I want to use my phone less often because I want to sleep better.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I usually watch TV every evening, but I want to read twice a week to get more sleep.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to read more often and watch videos less often because I need more sleep",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to read twice a week to sleep better and watch videos less often",
+      "expect": "accepted"
+    },
+    {
+      "text": "I want to watch videos more often.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to read.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to watch videos less often and read twice a week",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I want to watch videos less because I need more sleep",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like videos.",
+      "expect": "no_match"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C14-L04",
+  "chapter_id": "A2-C14",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Changing My Journey",
+  "learner_promise": "Ask for an alternative journey and pass an accurate change to someone else.",
+  "micro_objective": "Ask for an alternative journey and pass an accurate change to someone else.",
+  "estimated_minutes": 11,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "alternative",
+      "Can I take the bus?",
+      "The bus leaves at ...",
+      "We need to ...",
+      "confirm"
+    ],
+    "exposure": [
+      "replacement service"
+    ],
+    "recycled_language": [
+      "A2-C14-L01–L03: platform, route, changed service",
+      "A2-C13: clarification and route repair",
+      "A2-C09: polite service requests"
+    ]
+  },
+  "recycled_language": [
+    "A2-C14-L01–L03: platform, route, changed service",
+    "A2-C13: clarification and route repair",
+    "A2-C09: polite service requests"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask for an alternative journey and pass an accurate change to someone else.",
+    "recap": [
+      "alternative",
+      "Can I take the bus?",
+      "The bus leaves at ..."
+    ],
+    "next_preview": "Finding a New Way There",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C14-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 14 · Lesson 4",
+      "title": "Changing My Journey",
+      "subtitle": "The delayed train has now been cancelled. Leo needs another way to reach Harbour Town.",
+      "features": [
+        "Hear or read useful information",
+        "Notice the key English",
+        "Use it in a travel decision"
+      ],
+      "image": {
+        "id": "a2-c14-l04-s01-scene",
+        "aspect": "3:2",
+        "brief": "A small station help desk. Leo talks to Alex while Mia studies a route on her phone. Keep all written travel times in accompanying UI text, not artwork. No text in the image.",
+        "characters": [
+          "leo",
+          "mia",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C14-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Is there another service?",
+      "instruction": "Listen for the new bus departure and stop.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Excuse me. My train is cancelled. Can I take the bus instead?",
+          "audio": {
+            "text": "Excuse me. My train is cancelled. Can I take the bus instead?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes. The direct bus leaves at six ten from stop B.",
+          "audio": {
+            "text": "Yes. The direct bus leaves at six ten from stop B.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Do I have to change buses?",
+          "audio": {
+            "text": "Do I have to change buses?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No. You can stay on this bus until Harbour Town.",
+          "audio": {
+            "text": "No. You can stay on this bus until Harbour Town.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "We need to tell our friend about the new plan.",
+          "audio": {
+            "text": "We need to tell our friend about the new plan.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "The bus leaves at six ten from stop B. I can send that now.",
+          "audio": {
+            "text": "The bus leaves at six ten from stop B. I can send that now.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C14-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which replacement does Alex suggest?",
+      "options": [
+        {
+          "text": "The direct bus at 18:10 from stop B.",
+          "correct": true,
+          "feedback": "Yes — it is the available alternative."
+        },
+        {
+          "text": "The cancelled 18:00 train.",
+          "correct": false,
+          "feedback": "It no longer runs."
+        },
+        {
+          "text": "A 17:40 bus from platform 5.",
+          "correct": false,
+          "feedback": "The bus leaves at 18:10 from stop B."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L04-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for an alternative",
+      "target": {
+        "text": "Can I take the bus instead?",
+        "audio": {
+          "text": "Can I take the bus instead?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "An alternative is another way to get to the same place. Instead shows that you are changing from one plan to another.",
+      "example": {
+        "text": "Is there another bus to Harbour Town?",
+        "audio": {
+          "text": "Is there another bus to Harbour Town?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C14-L04-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Old plan versus new plan",
+      "left": {
+        "label": "Train cancelled",
+        "text": "The 18:00 train is cancelled.",
+        "audio": {
+          "text": "The 18:00 train is cancelled.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Bus available",
+        "text": "The direct bus leaves at 18:10 from stop B.",
+        "audio": {
+          "text": "The direct bus leaves at 18:10 from stop B.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "The bus is the available choice; do not keep following an earlier train time."
+    },
+    {
+      "id": "A2-C14-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "READ THE UPDATED NOTICE\nWestfield → Harbour Town\n18:00 TRAIN: CANCELLED\n18:10 DIRECT BUS: stop B, arrives 19:10\n\nYou want to avoid changing services. What is the best option?",
+      "options": [
+        {
+          "text": "Take the 18:10 direct bus.",
+          "correct": true,
+          "feedback": "Yes. It reaches Harbour Town without a connection."
+        },
+        {
+          "text": "Wait on platform 5 for the 18:00 train.",
+          "correct": false,
+          "feedback": "That train is cancelled."
+        },
+        {
+          "text": "Take the 18:15 connection at Central Junction.",
+          "correct": false,
+          "feedback": "That was part of the unavailable train route."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L04-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Pass on the actual change",
+      "target": {
+        "text": "The bus leaves at 18:10 from stop B.",
+        "audio": {
+          "text": "The bus leaves at 18:10 from stop B.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "When plans change, tell the other person the NEW time and place, not only that something went wrong.",
+      "example": {
+        "text": "We need to take the direct bus at 18:10.",
+        "audio": {
+          "text": "We need to take the direct bus at 18:10.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C14-L04-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the replacement before you send it",
+      "explanation": "A useful travel update says what changed and what you will do. Ask again if you missed a number or place.",
+      "examples": [
+        {
+          "text": "The train is cancelled, so we have to take the bus.",
+          "audio": {
+            "text": "The train is cancelled, so we have to take the bus.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "cancelled",
+            "have to"
+          ]
+        },
+        {
+          "text": "Does the bus leave from stop B?",
+          "audio": {
+            "text": "Does the bus leave from stop B?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "stop B"
+          ]
+        },
+        {
+          "text": "The bus leaves at 18:10 from stop B.",
+          "audio": {
+            "text": "The bus leaves at 18:10 from stop B.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "18:10",
+            "stop B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C14-L04-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a clear question for station staff.",
+      "mode": "words",
+      "items": [
+        "bus",
+        "Can",
+        "the",
+        "instead?",
+        "take",
+        "I"
+      ],
+      "correct_orders": [
+        [
+          "Can",
+          "I",
+          "take",
+          "the",
+          "bus",
+          "instead?"
+        ]
+      ],
+      "feedback_correct": "Yes: **Can I take the bus instead?**",
+      "feedback_incorrect": "The useful order is **Can I take the bus instead?**"
+    },
+    {
+      "id": "A2-C14-L04-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Highlight what changed",
+      "instruction": "Listen to the model and notice which words carry the information.",
+      "model": {
+        "text": "The bus leaves at six ten from stop B.",
+        "audio": {
+          "text": "The bus leaves at six ten from stop B.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "The **BUS** leaves at **SIX TEN** from stop **B**."
+      },
+      "tip": "Stress the replacement service, its time and its stop.",
+      "record": false,
+      "accepted": [
+        "The bus leaves at six ten from stop B."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Clear — your message is easy to follow.",
+      "feedback_no_match": "Listen again: **The bus leaves at six ten from stop B.**"
+    },
+    {
+      "id": "A2-C14-L04-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for the bus option",
+      "prompt": "The train to Harbour Town is cancelled. Ask Alex whether you can take a bus instead.",
+      "secondary_text": null,
+      "accepted": [
+        "Can I take the bus instead?",
+        "Is there a bus to Harbour Town instead?",
+        "Can I go to Harbour Town by bus?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Is the train late?",
+          "feedback": "You need an alternative: **Can I take the bus instead?**"
+        },
+        {
+          "pattern": "I have to buy a return ticket.",
+          "feedback": "Ask about the replacement service: **Is there a bus to Harbour Town instead?**"
+        }
+      ],
+      "feedback_success": "Good — the detail and the message are clear.",
+      "feedback_no_match": "For example: **Can I take the bus instead?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "train cancelled · bus · instead"
+      },
+      "situation": "The train to Harbour Town is cancelled. Ask Alex whether you can take a bus instead.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "alex",
+          "speaker": "The train is cancelled. What would you like to know?"
+        }
+      }
+    },
+    {
+      "id": "A2-C14-L04-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Relay the useful update",
+      "prompt": "Your friend is waiting at Harbour Town. Write 1–2 sentences saying the train was cancelled and giving the NEW bus time and stop.",
+      "secondary_text": null,
+      "accepted": [
+        "The train is cancelled, so I am taking the 18:10 bus from stop B.",
+        "My train is cancelled. The direct bus leaves at 18:10 from stop B.",
+        "I have to take the bus instead. It leaves at 18:10 from stop B."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The train is delayed until 18:00.",
+          "feedback": "The new notice says cancelled: **My train is cancelled. The direct bus leaves at 18:10 from stop B.**"
+        },
+        {
+          "pattern": "The bus leaves at 18:10 from platform 5.",
+          "feedback": "Buses leave from stops: **I have to take the bus instead. It leaves at 18:10 from stop B.**"
+        }
+      ],
+      "feedback_success": "Good — the detail and the message are clear.",
+      "feedback_no_match": "For example: **The train is cancelled, so I am taking the 18:10 bus from stop B.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "cancelled · 18:10 · stop B"
+      }
+    },
+    {
+      "id": "A2-C14-L04-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "Your friend writes: “Do you have to change buses?” What is the correct answer?",
+      "options": [
+        {
+          "text": "No, the bus is direct.",
+          "correct": true,
+          "feedback": "Correct. There is no connection."
+        },
+        {
+          "text": "Yes, at Central Junction.",
+          "correct": false,
+          "feedback": "That was the old train route."
+        },
+        {
+          "text": "Yes, on platform 5.",
+          "correct": false,
+          "feedback": "The new bus does not use the train platform."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

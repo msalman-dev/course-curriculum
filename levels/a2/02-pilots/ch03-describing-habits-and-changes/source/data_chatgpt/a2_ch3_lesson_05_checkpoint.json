@@ -1,0 +1,533 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C03-L05",
+  "chapter_id": "A2-C03",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Explaining My New Routine",
+  "learner_promise": "Read an unfamiliar weekly schedule, explain a routine problem, and propose a realistic change.",
+  "micro_objective": "Read an unfamiliar weekly schedule, explain a routine problem, and propose a realistic change.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "usually, rarely, once/twice a week (C03-L01)",
+      "often, because, habit (C03-L02)",
+      "more often, less often, want to (C03-L03)",
+      "A1-C09 routines",
+      "A1-C10 days and times"
+    ]
+  },
+  "recycled_language": [
+    "usually, rarely, once/twice a week (C03-L01)",
+    "often, because, habit (C03-L02)",
+    "more often, less often, want to (C03-L03)",
+    "A1-C09 routines",
+    "A1-C10 days and times"
+  ],
+  "completion": {
+    "title": "Chapter checkpoint complete",
+    "ability": "Explain how often things happen, what routine has become difficult, and a manageable change with a reason.",
+    "recap": [
+      "frequency words (C03)",
+      "a problem and cause (C03)",
+      "a realistic small change (C03)"
+    ],
+    "next_preview": "Chapter 4 — Saying What’s Happening Now",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C03-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new week, a new plan",
+      "subtitle": "Explaining My New Routine",
+      "body": "Read a new message about Eva’s weekly schedule. Identify the time conflict, then explain the routine and propose one small change when Alex asks. This is a new situation, not the practice dialogue."
+    },
+    {
+      "id": "A2-C03-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read a new note",
+      "title": "Eva’s timetable",
+      "context": "Maya shows you a message about a classmate. Read carefully: Eva studies on Tuesday and Thursday, but her work schedule has changed.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Eva usually studies on Tuesday and Thursday evenings. She now works until nine on Thursdays, so she cannot study then. She wants to move that study time to Monday. She rarely goes for a walk after work and wants to walk once a week.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c03-l05-s02-weekly-note",
+        "aspect": "3:2",
+        "brief": "A person holding a phone with a blurred timetable display while a second person looks at an empty paper week planner at a cafe table. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C03-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What is the new problem in Eva’s timetable?",
+      "options": [
+        {
+          "text": "She wants to study every evening.",
+          "correct": false,
+          "feedback": "Her change moves one study session, not all evenings."
+        },
+        {
+          "text": "She works late on Thursday and cannot study that evening.",
+          "correct": true,
+          "feedback": "Correct. Thursday work is the new conflict."
+        },
+        {
+          "text": "She can no longer study on Tuesday.",
+          "correct": false,
+          "feedback": "Tuesday is still free."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C03-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence matches Eva’s usual study routine?",
+      "options": [
+        {
+          "text": "She usually studies twice a week.",
+          "correct": true,
+          "feedback": "Yes, Tuesday and Thursday are two study evenings."
+        },
+        {
+          "text": "She rarely studies once a month.",
+          "correct": false,
+          "feedback": "Her original plan had two evenings each week."
+        },
+        {
+          "text": "She studies every day.",
+          "correct": false,
+          "feedback": "The note lists only Tuesday and Thursday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C03-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Say the frequency clearly.",
+      "mode": "words",
+      "items": [
+        "walk",
+        "wants",
+        "She",
+        "to",
+        "more",
+        "often."
+      ],
+      "correct_orders": [
+        [
+          "She",
+          "wants",
+          "to",
+          "walk",
+          "more",
+          "often."
+        ]
+      ],
+      "feedback_correct": "Yes: **She wants to walk more often.**",
+      "feedback_incorrect": "Try this word order: **She wants to walk more often.**"
+    },
+    {
+      "id": "A2-C03-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which new study plan fits Eva’s timetable?",
+      "options": [
+        {
+          "text": "Study every evening until midnight.",
+          "correct": false,
+          "feedback": "That is not the small realistic change she described."
+        },
+        {
+          "text": "Study on Monday and Tuesday.",
+          "correct": true,
+          "feedback": "Yes. Monday replaces the busy Thursday evening."
+        },
+        {
+          "text": "Study on Thursday evening after work.",
+          "correct": false,
+          "feedback": "She works until nine on Thursday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C03-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your speaking checkpoint",
+      "scenario_id": "A2-C03-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C03-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C03-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C03-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "An unfamiliar schedule",
+      "situation": "You have read a note about Eva: she usually studies Tuesday and Thursday evenings, but she now works until nine on Thursdays. She wants to study on Mondays instead and go for a walk once a week. Your own example habit is watching videos every evening; you would like to read twice a week to get more sleep. Alex asks for a short explanation and a possible personal adjustment.",
+      "learner_role": "You know Eva’s timetable and have one small possible change for your own evenings. Explain the relevant information clearly.",
+      "goal": "Tell Alex Eva’s usual frequency, the Thursday conflict, the revised plan and one simple personal habit change with a reason.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A familiar learner who asks clear, natural follow-up questions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "usually",
+        "twice a week",
+        "because",
+        "work late",
+        "on Monday instead",
+        "less often",
+        "more often",
+        "want to"
+      ],
+      "forbidden_topics": [
+        "advanced grammar beyond A2",
+        "unrelated private details",
+        "language not taught in C03 as required output"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I saw a note about Eva’s week. How often does she usually study?",
+          "audio": {
+            "text": "I saw a note about Eva’s week. How often does she usually study?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "report usual frequency",
+            "required": true,
+            "accepted": [
+              "Eva usually studies twice a week, on Tuesday and Thursday.",
+              "She usually studies on Tuesdays and Thursdays.",
+              "Eva studies twice a week, on Tuesday and Thursday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She studies every day.",
+                "feedback": "The note lists two days: **Eva usually studies twice a week, on Tuesday and Thursday.**"
+              },
+              {
+                "pattern": "She studies rarely.",
+                "feedback": "The note gives two regular evenings: **She usually studies on Tuesdays and Thursdays.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Eva usually studies twice a week, on Tuesday and Thursday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Why is Thursday difficult for her now?",
+          "audio": {
+            "text": "Why is Thursday difficult for her now?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain timetable conflict",
+            "required": true,
+            "accepted": [
+              "She works until nine on Thursdays, so she cannot study then.",
+              "She cannot study on Thursdays because she works until nine.",
+              "On Thursdays she works late, so she cannot study."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She is tired because she walks.",
+                "feedback": "The problem is work: **She cannot study on Thursdays because she works until nine.**"
+              },
+              {
+                "pattern": "She works on Thursdays.",
+                "feedback": "Add the time conflict: **She works until nine on Thursdays, so she cannot study then.**"
+              }
+            ],
+            "feedback_no_match": "For example: **She works until nine on Thursdays, so she cannot study then.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "What small change does she want to make?",
+          "audio": {
+            "text": "What small change does she want to make?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give realistic revised plan",
+            "required": true,
+            "accepted": [
+              "She wants to study on Monday instead of Thursday.",
+              "She wants to study on Mondays because she works late on Thursday.",
+              "She wants to study on Monday and walk once a week."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She wants to study on Thursday.",
+                "feedback": "Thursday is no longer possible: **She wants to study on Monday instead of Thursday.**"
+              },
+              {
+                "pattern": "She wants to study every evening.",
+                "feedback": "Keep the adjustment small: **She wants to study on Monday instead of Thursday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **She wants to study on Monday instead of Thursday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "And you? You watch videos most evenings. What small change could help you sleep better?",
+          "audio": {
+            "text": "And you? You watch videos most evenings. What small change could help you sleep better?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "personalise a small adjustment",
+            "required": true,
+            "accepted": [
+              "I want to watch videos less often and read twice a week because I need more sleep.",
+              "I usually watch videos in the evening, but I want to read more often to sleep better.",
+              "I want to read twice a week and use my phone less often because I want more sleep."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want to watch videos more often.",
+                "feedback": "For better sleep, reduce videos: **I want to read twice a week and use my phone less often because I want more sleep.**"
+              },
+              {
+                "pattern": "I want to read.",
+                "feedback": "Include a realistic frequency and reason: **I want to watch videos less often and read twice a week because I need more sleep.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I want to watch videos less often and read twice a week because I need more sleep.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Those both sound like small changes that can work.",
+          "audio": {
+            "text": "Those both sound like small changes that can work.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught answer",
+          "response": "accept natural matched alternatives without changing the communicative goal"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use existing support ladder and target one missing move"
+        }
+      ],
+      "success_criteria": [
+        "report usual frequency",
+        "explain timetable conflict",
+        "give realistic revised plan",
+        "personalise a small adjustment"
+      ],
+      "not_required": [
+        "unrestricted personal-history narrative",
+        "complex modal structures",
+        "advanced conditionals"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves completed independently with correct habit frequency and realistic plan.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only after frames or models.",
+        "0": "One or more required moves missing."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You connected your routine, reason and change clearly."
+        ],
+        "improvement": [
+          {
+            "when": "frequency incorrect",
+            "text": "Use the exact two study days in the new note."
+          },
+          {
+            "when": "missing reason",
+            "text": "Connect the time conflict to Thursday with because or so."
+          },
+          {
+            "when": "plan too broad",
+            "text": "Choose one achievable day or small habit change."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C03-L05-S04",
+          "A2-C03-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "reading",
+        "screens": [
+          "A2-C03-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C03-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C03-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C03-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can explain habits and changes",
+      "body": "You identified a routine, explained a problem and described a realistic change independently."
+    },
+    "passed": {
+      "title": "You can talk about improving routines",
+      "can_do_list": [
+        "Explain how often an activity happens",
+        "Identify a problem and give a reason",
+        "Suggest a realistic change",
+        "Connect a current habit to a small personal goal"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 3"
+    },
+    "not_yet": {
+      "title": "Practise the missing part",
+      "retry_targets": [
+        {
+          "when": "the critical reading screen A2-C03-L05-S03 was wrong",
+          "focus_card": "Eva works until nine on Thursday. She cannot study that evening.",
+          "retry": "micro",
+          "cta": "Try the timetable again"
+        },
+        {
+          "when": "learner_move report usual frequency did not match",
+          "focus_card": "Eva usually studies twice a week, on Tuesday and Thursday.",
+          "retry": "part",
+          "cta": "Practise the frequency"
+        },
+        {
+          "when": "learner_move explain timetable conflict did not match",
+          "focus_card": "She cannot study on Thursdays because she works until nine.",
+          "retry": "part",
+          "cta": "Practise the reason"
+        },
+        {
+          "when": "learner_move give realistic revised plan did not match",
+          "focus_card": "She wants to study on Monday instead of Thursday.",
+          "retry": "part",
+          "cta": "Practise the changed plan"
+        },
+        {
+          "when": "learner_move personalise a small adjustment did not match",
+          "focus_card": "I want to read twice a week and use my phone less often because I want more sleep.",
+          "retry": "part",
+          "cta": "Practise your new habit"
+        }
+      ]
+    }
+  }
+}

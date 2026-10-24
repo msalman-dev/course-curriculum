@@ -1,0 +1,510 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C17-L05",
+  "chapter_id": "A2-C17",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Helping a Friend Feel Better",
+  "learner_promise": "Listen to a friend's difficulty and help them choose a manageable change.",
+  "micro_objective": "Listen to a friend's difficulty and help them choose a manageable change.",
+  "estimated_minutes": 12,
+  "support_range": "S2-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A2-C17-L01-L04: chapter language (C17)",
+      "A2-C03: habits and frequency (C03)",
+      "A1-C21: stating basic needs (A1-C21)"
+    ]
+  },
+  "recycled_language": [
+    "A2-C17-L01-L04: chapter language (C17)",
+    "A2-C03: habits and frequency (C03)",
+    "A1-C21: stating basic needs (A1-C21)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Listen to a friend's difficulty and help them choose a manageable change.",
+    "recap": [
+      "Listen to the problem",
+      "Give a practical idea",
+      "Say why it fits"
+    ],
+    "next_preview": "Finding a Practical Solution",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C17-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 17 · Lesson 5",
+      "title": "Helping a Friend Feel Better",
+      "subtitle": "Help Leo choose a plan that still fits his work schedule.",
+      "features": [
+        "See it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c17-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Leo and Alex chatting at a quiet daytime community-centre table with a closed planner and water, friendly listening expressions. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C17-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo works after class on Wednesday. Which suggestion respects his schedule?",
+      "options": [
+        {
+          "text": "Maybe try a short break at lunch instead.",
+          "correct": true,
+          "feedback": "Yes — that fits the information."
+        },
+        {
+          "text": "Why don't you rest after class on Wednesday?",
+          "correct": false,
+          "feedback": "He works then."
+        },
+        {
+          "text": "You should stop going to work.",
+          "correct": false,
+          "feedback": "That is not a reasonable solution."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C17-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a kind, realistic alternative.",
+      "mode": "words",
+      "items": [
+        "try",
+        "short",
+        "at",
+        "instead.",
+        "Maybe",
+        "a",
+        "break",
+        "lunch"
+      ],
+      "correct_orders": [
+        [
+          "Maybe",
+          "try",
+          "a",
+          "short",
+          "break",
+          "at",
+          "lunch",
+          "instead."
+        ]
+      ],
+      "feedback_correct": "Exactly: **Maybe try a short break at lunch instead.**",
+      "feedback_incorrect": "The natural order is **Maybe try a short break at lunch instead.**"
+    },
+    {
+      "id": "A2-C17-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: help Leo find a manageable change",
+      "scenario_id": "A2-C17-AI-01",
+      "useful_language": [
+        "You should ... because ...",
+        "Maybe try ... instead.",
+        "Why don't you ...?",
+        "You need to ..."
+      ]
+    },
+    {
+      "id": "A2-C17-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C17-AI-01"
+    },
+    {
+      "id": "A2-C17-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which answer shows that you have listened to the constraint?",
+      "options": [
+        {
+          "text": "You can take a short break at lunch.",
+          "correct": true,
+          "feedback": "Yes — that fits the information."
+        },
+        {
+          "text": "You can rest after class on Wednesday.",
+          "correct": false,
+          "feedback": "That time is not free."
+        },
+        {
+          "text": "You need to change your whole schedule.",
+          "correct": false,
+          "feedback": "One small change is enough."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C17-L05-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give Leo a final reminder",
+      "prompt": "Leo is about to start his new lunch-break plan. Remind him of one small helpful step.",
+      "secondary_text": null,
+      "accepted": [
+        "You should take a short break at lunch.",
+        "You need to make time for rest each day.",
+        "Maybe try ten minutes at lunch first."
+      ],
+      "near_misses": [
+        {
+          "pattern": "You should work during every break.",
+          "feedback": "He needs a break: **You should take a short break at lunch.**"
+        },
+        {
+          "pattern": "You should do ten new things today.",
+          "feedback": "Keep the step small: **Maybe try ten minutes at lunch first.**"
+        }
+      ],
+      "feedback_success": "Clear, useful English — the idea fits the situation.",
+      "feedback_no_match": "For example: **You should take a short break at lunch.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "rest · lunch · small step"
+      },
+      "situation": "Leo is about to start his new lunch-break plan. Remind him of one small helpful step.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "What is one thing I should remember tomorrow?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C17-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send a supportive note",
+      "prompt": "Write a short follow-up message to Leo that includes advice and one reason.",
+      "secondary_text": null,
+      "accepted": [
+        "You should take a break at lunch because you feel tired.",
+        "Maybe try resting at lunch because Wednesday is busy.",
+        "You need to get more rest because you study late."
+      ],
+      "near_misses": [
+        {
+          "pattern": "You should study late every night.",
+          "feedback": "Link the plan to a useful change: **You should take a break at lunch because you feel tired.**"
+        },
+        {
+          "pattern": "You have a busy week.",
+          "feedback": "Add help and a reason: **You need to get more rest because you study late.**"
+        }
+      ],
+      "feedback_success": "Clear, useful English — the idea fits the situation.",
+      "feedback_no_match": "For example: **You should take a break at lunch because you feel tired.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "should · because · lunch"
+      }
+    },
+    {
+      "id": "A2-C17-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "What makes this advice useful?",
+      "options": [
+        {
+          "text": "It respects Leo’s work schedule and suggests a small change.",
+          "correct": true,
+          "feedback": "Yes — that fits the information."
+        },
+        {
+          "text": "It tells him to leave his job.",
+          "correct": false,
+          "feedback": "The goal is to help without big demands."
+        },
+        {
+          "text": "It adds five new tasks.",
+          "correct": false,
+          "feedback": "That would not be manageable."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C17-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A manageable change for Leo",
+      "situation": "Leo has a demanding study week and works after class on Wednesday. The learner helps him choose one realistic step.",
+      "learner_role": "A supportive friend",
+      "goal": "Identify Leo’s difficulty, offer advice and adapt when his Wednesday plan is impossible.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend trying to manage a busy week."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "tired",
+        "stressed",
+        "study late",
+        "should",
+        "shouldn’t",
+        "because",
+        "Maybe try ...",
+        "Why don’t you ...?",
+        "need to",
+        "lunch break"
+      ],
+      "forbidden_topics": [
+        "diagnosis",
+        "medical treatment",
+        "unrestricted AI conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I feel stressed this week. I study late and I feel tired the next day.",
+          "audio": {
+            "text": "I feel stressed this week. I study late and I feel tired the next day.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "recognise the habit causing tiredness",
+            "required": true,
+            "accepted": [
+              "You feel tired because you study late.",
+              "You do not get enough rest because you study late.",
+              "You are stressed because your week is busy."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You feel great because you sleep all day.",
+                "feedback": "Name the real problem: **You feel tired because you study late.**"
+              },
+              {
+                "pattern": "You study every day.",
+                "feedback": "Link it to a feeling: **You do not get enough rest because you study late.**"
+              }
+            ],
+            "feedback_no_match": "For example: **You feel tired because you study late.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "What should I change first?",
+          "audio": {
+            "text": "What should I change first?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a supportive first suggestion and reason",
+            "required": true,
+            "accepted": [
+              "You should take a short break because you feel tired.",
+              "You should get more rest because you have little energy.",
+              "You shouldn't study all evening without a break."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You should work later every night.",
+                "feedback": "He needs more rest: **You should take a short break because you feel tired.**"
+              },
+              {
+                "pattern": "Take a break now!",
+                "feedback": "Use a gentle suggestion: **You should get more rest because you have little energy.**"
+              }
+            ],
+            "feedback_no_match": "For example: **You should take a short break because you feel tired.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I cannot rest after class on Wednesday. I work at the café then.",
+          "audio": {
+            "text": "I cannot rest after class on Wednesday. I work at the café then.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "offer an alternative that avoids Wednesday after class",
+            "required": true,
+            "accepted": [
+              "Maybe try a short break at lunch instead.",
+              "Why don't you rest for ten minutes before class?",
+              "Maybe take a short walk on Thursday instead."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Why don't you rest after class on Wednesday?",
+                "feedback": "Wednesday after class is busy: **Maybe try a short break at lunch instead.**"
+              },
+              {
+                "pattern": "You should forget your café job.",
+                "feedback": "Offer a smaller change: **Why don't you rest for ten minutes before class?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Maybe try a short break at lunch instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "A lunch break sounds possible. What do I need to do to start?",
+          "audio": {
+            "text": "A lunch break sounds possible. What do I need to do to start?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "name one concrete manageable next step",
+            "required": true,
+            "accepted": [
+              "You need to make time for a short break at lunch.",
+              "You should take ten minutes at lunch because you feel tired.",
+              "Why don't you start with one break tomorrow?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You need to change your whole life.",
+                "feedback": "Suggest one small action: **You need to make time for a short break at lunch.**"
+              },
+              {
+                "pattern": "Study longer at lunch.",
+                "feedback": "Use lunch as a break: **Why don't you start with one break tomorrow?**"
+              }
+            ],
+            "feedback_no_match": "For example: **You need to make time for a short break at lunch.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thanks. I can start with lunch tomorrow!",
+          "audio": {
+            "text": "Thanks. I can start with lunch tomorrow!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "recognise the habit causing tiredness",
+        "give a supportive first suggestion and reason",
+        "offer an alternative that avoids Wednesday after class",
+        "name one concrete manageable next step"
+      ],
+      "not_required": [
+        "medical diagnosis",
+        "complex health claims",
+        "long explanations"
+      ],
+      "can_do_rubric": {
+        "3": "The learner explains Leo’s difficulty, suggests a sensible change with a reason, adapts to Wednesday’s work shift and chooses one manageable action.",
+        "2": "The learner chooses a workable option with small hints or self-correction.",
+        "1": "Several key moves require models, or the advice ignores a stated constraint.",
+        "0": "The learner cannot identify the problem or give any relevant advice."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You listened, gave a practical suggestion and explained why it could help."
+        ],
+        "improvement": [
+          {
+            "when": "advice is too general",
+            "text": "Connect your advice to the specific habit or schedule."
+          },
+          {
+            "when": "reason missing",
+            "text": "Add a short reason using because."
+          },
+          {
+            "when": "constraint ignored",
+            "text": "Choose a time or action the person can really manage."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L03",
+  "chapter_id": "A1-C19",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Asking About More Than One Item",
+  "learner_promise": "Point to more than one item and ask how much they cost.",
+  "micro_objective": "Use these/those and How much are these/those...? with simple plural shop items.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "these",
+      "those",
+      "these pens",
+      "those notebooks",
+      "How much are these pens?",
+      "How much are those notebooks?",
+      "They're four pounds.",
+      "They're ten pounds."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "pen",
+    "notebook",
+    "How much...?",
+    "this",
+    "that"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask about the price of more than one item.",
+    "recap": [
+      "these pens",
+      "those notebooks",
+      "How much are these pens?",
+      "They're four pounds."
+    ],
+    "next_preview": "Next: handle the payment step.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 19 · Lesson 3",
+      "title": "Asking About More Than One Item",
+      "subtitle": "Use these and those for groups of items.",
+      "image": {
+        "id": "a1-c19-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple shop display with two pens close to Leo and several notebooks farther away on a shelf. Use approved Leo character reference. No readable prices, labels, brands, or text. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "features": [
+        "Use these for nearby items",
+        "Use those for farther items",
+        "Ask a plural price question"
+      ]
+    },
+    {
+      "id": "A1-C19-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "These or those?",
+      "instruction": "Listen to Leo ask about two groups of items.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "How much are these pens?",
+          "audio": {
+            "text": "How much are these pens?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "these pens"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "They're four pounds.",
+          "audio": {
+            "text": "They're four pounds.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "And how much are those notebooks?",
+          "audio": {
+            "text": "And how much are those notebooks?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "those notebooks"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "They're ten pounds.",
+          "audio": {
+            "text": "They're ten pounds.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C19-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One or more than one",
+      "items": [
+        {
+          "label": "one nearby item",
+          "text": "this pen",
+          "audio": {
+            "text": "this pen",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "nearby items",
+          "text": "these pens",
+          "audio": {
+            "text": "these pens",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **this** for one nearby item and **these** for more than one nearby item."
+    },
+    {
+      "id": "A1-C19-L03-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Farther away",
+      "items": [
+        {
+          "label": "one item",
+          "text": "that notebook",
+          "audio": {
+            "text": "that notebook",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "more than one",
+          "text": "those notebooks",
+          "audio": {
+            "text": "those notebooks",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **that** for one farther item and **those** for more than one farther item."
+    },
+    {
+      "id": "A1-C19-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Two pens are near you. Which phrase fits?",
+      "options": [
+        {
+          "text": "these pens",
+          "correct": true,
+          "feedback": "Yes. Use **these** for nearby plural items."
+        },
+        {
+          "text": "this pens",
+          "correct": false,
+          "feedback": "Use **these pens** for more than one."
+        },
+        {
+          "text": "those pens",
+          "correct": false,
+          "feedback": "Those is for items farther away."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L03-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How much are the pens?",
+      "stimulus": {
+        "audio": {
+          "text": "They're four pounds.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "four pounds",
+          "correct": true,
+          "feedback": "Correct. They're **four pounds**."
+        },
+        {
+          "text": "ten pounds",
+          "correct": false,
+          "feedback": "Mia says **four pounds**."
+        },
+        {
+          "text": "twenty pounds",
+          "correct": false,
+          "feedback": "Mia says **four pounds**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about the pens",
+      "situation": "Two pens are close to you.",
+      "partner": {
+        "audio": {
+          "text": "Can I help you?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Ask their price.",
+      "support": {
+        "kind": "frame",
+        "text": "How much are these ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "How much are these pens?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "How much is these pens?",
+          "feedback": "Use **are** with these pens: **How much are these pens?**"
+        }
+      ],
+      "feedback_success": "Good. You asked a plural price question.",
+      "feedback_no_match": "Ask: **How much are these pens?**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C14-L02",
+  "chapter_id": "A2-C14",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Explaining the Route",
+  "learner_promise": "Explain where you change transport and which stops you use.",
+  "micro_objective": "Explain where you change transport and which stops you use.",
+  "estimated_minutes": 11,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "change trains",
+      "get on",
+      "get off",
+      "connection",
+      "have to",
+      "don't have to"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C15: places, tickets and simple transport",
+    "A2-C13: clear multi-step directions",
+    "A2-C14-L01: departure and platform"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Explain where you change transport and which stops you use.",
+    "recap": [
+      "change trains",
+      "get on",
+      "get off"
+    ],
+    "next_preview": "When the Service Is Late",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C14-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 14 · Lesson 2",
+      "title": "Explaining the Route",
+      "subtitle": "Follow Leo’s journey: one train to Central Junction, then another to Harbour Town.",
+      "features": [
+        "Hear or read useful information",
+        "Notice the key English",
+        "Use it in a travel decision"
+      ],
+      "image": {
+        "id": "a2-c14-l02-s01-scene",
+        "aspect": "3:2",
+        "brief": "An overhead view of a station concourse with Leo checking a simple two-leg route on his phone and a platform entrance in the distance. No logos, printed labels or text. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C14-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One journey, two trains",
+      "instruction": "Listen and work out where Leo changes trains.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "I leave Westfield at five forty.",
+          "audio": {
+            "text": "I leave Westfield at five forty.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "You have to change trains at Central Junction.",
+          "audio": {
+            "text": "You have to change trains at Central Junction.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Where do I get off the first train?",
+          "audio": {
+            "text": "Where do I get off the first train?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "At Central Junction. Then get on the Harbour Town train from platform four.",
+          "audio": {
+            "text": "At Central Junction. Then get on the Harbour Town train from platform four.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Do I have to buy another ticket?",
+          "audio": {
+            "text": "Do I have to buy another ticket?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No, you do not have to. Your ticket is for the whole journey.",
+          "audio": {
+            "text": "No, you do not have to. Your ticket is for the whole journey.",
+            "speaker": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C14-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where does Leo change trains?",
+      "options": [
+        {
+          "text": "At Central Junction.",
+          "correct": true,
+          "feedback": "Yes — that is his connection."
+        },
+        {
+          "text": "At Westfield.",
+          "correct": false,
+          "feedback": "Westfield is where his journey begins."
+        },
+        {
+          "text": "At Harbour Town.",
+          "correct": false,
+          "feedback": "Harbour Town is his final destination."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Explain a change",
+      "target": {
+        "text": "I have to change trains at Central Junction.",
+        "audio": {
+          "text": "I have to change trains at Central Junction.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Change trains means leave one train and get on a different train to continue your journey.",
+      "example": {
+        "text": "We have to change at Central Junction.",
+        "audio": {
+          "text": "We have to change at Central Junction.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C14-L02-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Leaving or boarding?",
+      "note": "The order matters: get off the first train, then get on the second.",
+      "items": [
+        {
+          "label": "Get off",
+          "text": "Get off the train at Central Junction.",
+          "audio": {
+            "text": "Get off the train at Central Junction.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Get on",
+          "text": "Get on the next train from platform four.",
+          "audio": {
+            "text": "Get on the next train from platform four.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C14-L02-S06",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "READ THE JOURNEY\nWestfield 17:40 → Central Junction 18:05\nCentral Junction 18:15 (platform 4) → Harbour Town 18:40\n\nAt 18:05, what should Leo do?",
+      "options": [
+        {
+          "text": "Get off at Central Junction and go to platform 4.",
+          "correct": true,
+          "feedback": "Right — his second train leaves at 18:15."
+        },
+        {
+          "text": "Stay on until Harbour Town.",
+          "correct": false,
+          "feedback": "He needs to change trains at Central Junction."
+        },
+        {
+          "text": "Return to Westfield.",
+          "correct": false,
+          "feedback": "That would take him away from Harbour Town."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L02-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say what is necessary",
+      "target": {
+        "text": "You have to change trains.",
+        "audio": {
+          "text": "You have to change trains.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Have to describes something necessary for this journey.",
+      "example": {
+        "text": "I have to get off at Central Junction.",
+        "audio": {
+          "text": "I have to get off at Central Junction.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C14-L02-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Have to, don’t have to, can and can’t",
+      "explanation": "Have to means necessary. Don’t have to means not necessary. Can and can’t tell you what is allowed or possible in this travel situation.",
+      "examples": [
+        {
+          "text": "I have to change trains.",
+          "audio": {
+            "text": "I have to change trains.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "have to"
+          ]
+        },
+        {
+          "text": "I don’t have to buy a second ticket.",
+          "audio": {
+            "text": "I don’t have to buy a second ticket.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "don’t have to"
+          ]
+        },
+        {
+          "text": "I can get on at platform four, but I can’t get on at platform two.",
+          "audio": {
+            "text": "I can get on at platform four, but I can’t get on at platform two.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "can",
+            "can’t"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C14-L02-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the sentence for the required change.",
+      "mode": "words",
+      "items": [
+        "Central",
+        "to",
+        "I",
+        "Junction.",
+        "at",
+        "change",
+        "have",
+        "trains"
+      ],
+      "correct_orders": [
+        [
+          "I",
+          "have",
+          "to",
+          "change",
+          "trains",
+          "at",
+          "Central",
+          "Junction."
+        ]
+      ],
+      "feedback_correct": "Yes: **I have to change trains at Central Junction.**",
+      "feedback_incorrect": "The useful order is **I have to change trains at Central Junction.**"
+    },
+    {
+      "id": "A2-C14-L02-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the important route words clear",
+      "instruction": "Listen to the model and notice which words carry the information.",
+      "model": {
+        "text": "I have to change at Central Junction.",
+        "audio": {
+          "text": "I have to change at Central Junction.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I have to **CHANGE** at **CENTRAL JUNCTION**."
+      },
+      "tip": "The words “have to” are usually lighter; stress the action and place.",
+      "record": false,
+      "accepted": [
+        "I have to change at Central Junction."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Clear — your message is easy to follow.",
+      "feedback_no_match": "Listen again: **I have to change at Central Junction.**"
+    },
+    {
+      "id": "A2-C14-L02-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell someone the whole route",
+      "prompt": "A friend asks how to reach Harbour Town. Explain the train change at Central Junction.",
+      "secondary_text": null,
+      "accepted": [
+        "I have to change trains at Central Junction.",
+        "I change trains at Central Junction.",
+        "I have to get off at Central Junction and get on the next train."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I can stay on the first train.",
+          "feedback": "The route has a change: **I have to change trains at Central Junction.**"
+        },
+        {
+          "pattern": "I change trains at Harbour Town.",
+          "feedback": "Harbour Town is the destination: **I change trains at Central Junction.**"
+        }
+      ],
+      "feedback_success": "Good — the detail and the message are clear.",
+      "feedback_no_match": "For example: **I have to change trains at Central Junction.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "have to · change · Central Junction"
+      },
+      "situation": "A friend asks how to reach Harbour Town. Explain the train change at Central Junction.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "How do you get to Harbour Town?",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C14-L02-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Share the connection",
+      "prompt": "Write one sentence explaining where to get off and where to get on the next train.",
+      "secondary_text": null,
+      "accepted": [
+        "Get off at Central Junction and get on the train from platform 4.",
+        "I get off at Central Junction and get on at platform 4.",
+        "Change trains at Central Junction and use platform 4."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Get off at Harbour Town and get on at Westfield.",
+          "feedback": "Check the connection: **Get off at Central Junction and get on the train from platform 4.**"
+        },
+        {
+          "pattern": "Get on at Central Junction and get off at Westfield.",
+          "feedback": "The direction is reversed: **Change trains at Central Junction and use platform 4.**"
+        }
+      ],
+      "feedback_success": "Good — the detail and the message are clear.",
+      "feedback_no_match": "For example: **Get off at Central Junction and get on the train from platform 4.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "get off · Central Junction · get on · platform 4"
+      }
+    },
+    {
+      "id": "A2-C14-L02-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "Your ticket covers both trains. Which sentence is correct?",
+      "options": [
+        {
+          "text": "I don’t have to buy another ticket.",
+          "correct": true,
+          "feedback": "Yes. One ticket is enough for both parts."
+        },
+        {
+          "text": "I have to buy another ticket.",
+          "correct": false,
+          "feedback": "The route note says your first ticket covers the second train."
+        },
+        {
+          "text": "I can’t take the second train.",
+          "correct": false,
+          "feedback": "The second train is included on the ticket."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

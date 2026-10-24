@@ -1,0 +1,345 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L05",
+  "chapter_id": "A1-C14",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Finding a Place in Town",
+  "learner_promise": "Ask for directions and help someone else find a place.",
+  "micro_objective": "Integrate place questions, landmarks, and two-step directions in a supported town conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Where is the...?",
+    "go straight",
+    "turn left",
+    "turn right",
+    "at the corner",
+    "near",
+    "next to",
+    "opposite",
+    "station",
+    "bank",
+    "park",
+    "shop"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask for a place and give someone a short route.",
+    "recap": [
+      "Where is the station?",
+      "Go straight.",
+      "Turn left at the corner.",
+      "It's opposite the shop."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 14 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 14 · Lesson 5",
+      "title": "Finding a Place in Town",
+      "subtitle": "Ask for one place, then help someone else find another.",
+      "image": {
+        "id": "a1-c14-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and a visitor talking beside a simple town map, with a station, park, bank, and shop visible as landmarks and a simple route through one street corner. No readable labels or signs. Use approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask where a place is",
+        "Check a landmark",
+        "Give a short route"
+      ]
+    },
+    {
+      "id": "A1-C14-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is the station at the end of the directions?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn right at the corner. The station is next to the park.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "next to the park",
+          "correct": true,
+          "feedback": "Correct. The station is **next to the park**."
+        },
+        {
+          "text": "opposite the shop",
+          "correct": false,
+          "feedback": "The station is **next to the park**."
+        },
+        {
+          "text": "near the hotel",
+          "correct": false,
+          "feedback": "Leo says **next to the park**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C14-AI-01",
+      "useful_language": [
+        "Where is the station?",
+        "Is it next to the park?",
+        "Go straight.",
+        "Turn left at the corner.",
+        "It's opposite the shop."
+      ]
+    },
+    {
+      "id": "A1-C14-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C14-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C14-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Finding two places in town",
+      "situation": "You are new in an imaginary town. First, ask Mia where the station is. Then help Mia find the bank.",
+      "learner_role": "Ask for one place and give simple directions to another.",
+      "goal": "Ask where the station is, understand its landmark, then give a two-step route to the bank.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly person in town who first gives directions and then asks you for help."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Excuse me. Where is the station?",
+        "Where is the station?",
+        "Is it next to the park?",
+        "Go straight.",
+        "Turn left at the corner.",
+        "It's opposite the shop.",
+        "It is opposite the shop."
+      ],
+      "forbidden_topics": [
+        "transport tickets",
+        "complex street names",
+        "distances",
+        "addresses"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "greet",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for station",
+            "required": true,
+            "accepted": [
+              "Excuse me. Where is the station?",
+              "Where is the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where the station?",
+                "feedback": "Add **is**: **Where is the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where is the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give station route",
+          "text": "Go straight. Turn right at the corner. It's next to the park.",
+          "audio": {
+            "text": "Go straight. Turn right at the corner. It's next to the park.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "check landmark",
+            "required": true,
+            "accepted": [
+              "Is it next to the park?",
+              "Next to the park?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "It next to the park?",
+                "feedback": "Use: **Is it next to the park?**"
+              }
+            ],
+            "feedback_no_match": "Check: **Is it next to the park?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "confirm",
+          "text": "Yes, it is.",
+          "audio": {
+            "text": "Yes, it is.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask for bank",
+          "text": "And where is the bank?",
+          "audio": {
+            "text": "And where is the bank?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give first step",
+            "required": true,
+            "accepted": [
+              "Go straight."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Straight.",
+                "feedback": "Use the full direction: **Go straight.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Go straight.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "give second step",
+            "required": true,
+            "accepted": [
+              "Turn left at the corner."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Turn left.",
+                "feedback": "Add the landmark: **Turn left at the corner.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Turn left at the corner.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "identify bank",
+            "required": true,
+            "accepted": [
+              "It's opposite the shop.",
+              "It is opposite the shop.",
+              "The bank is opposite the shop."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Opposite the shop.",
+                "feedback": "Use a full sentence: **It's opposite the shop.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's opposite the shop.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Thank you.",
+          "audio": {
+            "text": "Thank you.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught direction or location phrase for the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner asked where the station is",
+        "learner checked the station landmark",
+        "learner gave two movement steps to the bank",
+        "learner identified the bank using a landmark"
+      ],
+      "not_required": [
+        "real town information",
+        "street names",
+        "distances",
+        "transport language"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You asked for one place and gave clear directions to another."
+        ],
+        "improvement": [
+          {
+            "when": "station question failed",
+            "text": "Use **Where is the station?**"
+          },
+          {
+            "when": "route step failed",
+            "text": "Use short chunks such as **Go straight. Turn left at the corner.**"
+          },
+          {
+            "when": "landmark failed",
+            "text": "Use **It's opposite the shop.**"
+          }
+        ]
+      }
+    }
+  ]
+}

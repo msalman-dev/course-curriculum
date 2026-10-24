@@ -1,0 +1,254 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C25-L04",
+  "chapter_id": "A1-C25",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Writing Back in a Message Chat",
+  "learner_promise": "Use short written replies in a simple message exchange.",
+  "micro_objective": "Integrate a polite decline, an alternative time, and a clear closing in a short scripted chat.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Sorry, I can't.",
+    "How about seven?",
+    "Sounds good.",
+    "See you there."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can keep a simple plan clear across two short written replies.",
+    "recap": [
+      "Sorry, I can't.",
+      "How about seven?",
+      "Sounds good.",
+      "See you there."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 25 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C25-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 25 · Lesson 4",
+      "title": "Writing Back in a Message Chat",
+      "subtitle": "Read a short plan, reply, and handle one small change.",
+      "image": {
+        "id": "a1-c25-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and a friend using phones in a simple two-person message exchange, represented by blank alternating chat bubbles. Use approved Maya character reference. No readable text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Read the plan",
+        "Write a clear reply",
+        "Close the exchange"
+      ]
+    },
+    {
+      "id": "A1-C25-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What makes a useful short reply?",
+      "options": [
+        {
+          "text": "It clearly says yes, no, or another option.",
+          "correct": true,
+          "feedback": "Correct. The reader should know what happens next."
+        },
+        {
+          "text": "It uses many long sentences.",
+          "correct": false,
+          "feedback": "A1 messages can be short and clear."
+        },
+        {
+          "text": "It repeats every word from the first message.",
+          "correct": false,
+          "feedback": "A reply only needs the information that moves the exchange forward."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L04-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start message practice",
+      "title": "Message practice",
+      "scenario_id": "A1-C25-AI-01",
+      "useful_language": [
+        "Sorry, I can't.",
+        "How about seven?",
+        "Sounds good.",
+        "See you there."
+      ]
+    },
+    {
+      "id": "A1-C25-L04-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C25-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C25-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "A short message exchange",
+      "situation": "Maya sends you a message about meeting tomorrow. You reply in short written messages.",
+      "learner_role": "Reply clearly, handle one change of time, and close the message exchange.",
+      "goal": "Write short replies that keep a simple plan clear.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friend sending short messages about a plan."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Hi Maya.",
+        "Hello Maya.",
+        "Sounds good.",
+        "Yes, that's good.",
+        "Sorry, I can't.",
+        "Sorry, I'm busy.",
+        "How about seven?",
+        "How about Sunday?",
+        "See you there.",
+        "See you tomorrow.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "long explanations",
+        "complex future grammar",
+        "detailed scheduling",
+        "formal email language"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "send plan",
+          "text": "Hi. Are you free tomorrow? Let's meet at the café at six.",
+          "audio": {
+            "text": "Hi. Are you free tomorrow? Let's meet at the café at six.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "decline six and suggest seven",
+            "required": true,
+            "accepted": [
+              "Sorry, I can't. How about seven?",
+              "Sorry, I cannot. How about seven?",
+              "Sorry, I'm busy. How about seven?",
+              "Sorry, I am busy. How about seven?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How about seven?",
+                "feedback": "First make the reply complete: **Sorry, I can't. How about seven?**"
+              }
+            ],
+            "feedback_no_match": "Write: **Sorry, I can't. How about seven?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "accept new time",
+          "text": "Seven is good. See you at the café.",
+          "audio": {
+            "text": "Seven is good. See you at the café.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "close positively",
+            "required": true,
+            "accepted": [
+              "Sounds good. See you there.",
+              "Yes, that's good. See you there.",
+              "See you there.",
+              "Great. See you there."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Sounds good.",
+                "feedback": "Add a clear ending: **See you there.**"
+              }
+            ],
+            "feedback_no_match": "Write: **Sounds good. See you there.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught message reply matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner declined the first time politely",
+        "learner suggested seven",
+        "learner closed the plan clearly"
+      ],
+      "not_required": [
+        "real personal plans",
+        "long message",
+        "new vocabulary",
+        "formal sign-off"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "Your replies were short, clear, and moved the plan forward."
+        ],
+        "improvement": [
+          {
+            "when": "alternative time missing",
+            "text": "Add **How about seven?**"
+          },
+          {
+            "when": "closing missing",
+            "text": "Finish with **See you there.**"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C13-L01",
+  "chapter_id": "A1-C13",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Describing the Rooms in Your Home",
+  "learner_promise": "Say whether you live in a house or flat and describe the main rooms.",
+  "micro_objective": "Use house, flat, kitchen, bathroom, bedroom, living room with there is / there are.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "house",
+      "flat",
+      "kitchen",
+      "bathroom",
+      "bedroom",
+      "living room",
+      "I live in a...",
+      "There is a...",
+      "There are two..."
+    ],
+    "exposure": [
+      "home",
+      "room"
+    ]
+  },
+  "recycled_language": [
+    "I live in...",
+    "one",
+    "two"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can give a simple description of the rooms in a home.",
+    "recap": [
+      "I live in a flat.",
+      "There is a kitchen.",
+      "There are two bedrooms."
+    ],
+    "next_preview": "Next: ask another person about their home.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C13-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 13 · Lesson 1",
+      "title": "Describing the Rooms in Your Home",
+      "subtitle": "Use a few room words to describe a simple home.",
+      "image": {
+        "id": "a1-c13-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple cutaway illustration of a small flat showing a kitchen, bathroom, bedroom, and living room, with Maya standing near the entrance. No labels or text. Use approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Say house or flat",
+        "Name the main rooms",
+        "Use there is and there are"
+      ]
+    },
+    {
+      "id": "A1-C13-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Maya's flat",
+      "instruction": "Listen to Maya describe her home.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I live in a flat.",
+          "audio": {
+            "text": "I live in a flat.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "flat"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "There is a kitchen and a bathroom.",
+          "audio": {
+            "text": "There is a kitchen and a bathroom.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "kitchen",
+            "bathroom"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "There is a living room.",
+          "audio": {
+            "text": "There is a living room.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "living room"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "There are two bedrooms.",
+          "audio": {
+            "text": "There are two bedrooms.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "two bedrooms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C13-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which room is for sleeping?",
+      "options": [
+        {
+          "text": "bedroom",
+          "correct": true,
+          "feedback": "Yes. A **bedroom** is for sleeping."
+        },
+        {
+          "text": "kitchen",
+          "correct": false,
+          "feedback": "A kitchen is for cooking."
+        },
+        {
+          "text": "bathroom",
+          "correct": false,
+          "feedback": "A bathroom is for washing."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How many bedrooms are there?",
+      "stimulus": {
+        "audio": {
+          "text": "There are two bedrooms.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "two",
+          "correct": true,
+          "feedback": "Correct. There are **two bedrooms**."
+        },
+        {
+          "text": "one",
+          "correct": false,
+          "feedback": "Maya says **two bedrooms**."
+        },
+        {
+          "text": "three",
+          "correct": false,
+          "feedback": "Maya says **two bedrooms**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L01-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One or more than one?",
+      "items": [
+        {
+          "label": "one",
+          "text": "There is a kitchen.",
+          "audio": {
+            "text": "There is a kitchen.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "more than one",
+          "text": "There are two bedrooms.",
+          "audio": {
+            "text": "There are two bedrooms.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **there is** for one thing and **there are** for more than one."
+    },
+    {
+      "id": "A1-C13-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Link the words smoothly",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "There is a kitchen. There are two bedrooms.",
+        "audio": {
+          "text": "There is a kitchen. There are two bedrooms.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "linking",
+        "marked_text": "There_is a kitchen. There_are two bedrooms."
+      },
+      "tip": "Keep **there is** and **there are** connected and smooth.",
+      "record": true,
+      "accepted": [
+        "There is a kitchen. There are two bedrooms."
+      ],
+      "feedback_clear": "Good. The phrases sounded connected and clear.",
+      "near_misses": [
+        {
+          "pattern": "There kitchen.",
+          "feedback": "Include **there is**: **There is a kitchen. There are two bedrooms.**"
+        }
+      ],
+      "feedback_no_match": "Say: **There is a kitchen. There are two bedrooms.**"
+    },
+    {
+      "id": "A1-C13-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Describe one room",
+      "situation": "Use a real or imaginary home.",
+      "partner": {
+        "audio": {
+          "text": "Tell me one room in your home.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Say one room.",
+      "support": {
+        "kind": "frame",
+        "text": "There is a ___."
+      },
+      "secondary_text": "Use kitchen, bathroom, bedroom, or living room.",
+      "accepted": [
+        "There is a kitchen.",
+        "There is a bathroom.",
+        "There is a bedroom.",
+        "There is a living room."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Kitchen.",
+          "feedback": "Use a full sentence: **There is a kitchen.**"
+        }
+      ],
+      "feedback_success": "Good. You described one room.",
+      "feedback_no_match": "Try: **There is a kitchen.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C13-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe a simple home",
+      "situation": "Use this imaginary flat: one kitchen and two bedrooms.",
+      "goal": "Say what kind of home it is, then describe two parts of it.",
+      "phrase_bank": [
+        "I live in a flat.",
+        "There is a kitchen.",
+        "There are two bedrooms."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "say flat",
+            "required": true,
+            "accepted": [
+              "I live in a flat.",
+              "It's a flat.",
+              "It is a flat."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Flat.",
+                "feedback": "Use a full sentence: **I live in a flat.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I live in a flat.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "say one kitchen",
+            "required": true,
+            "accepted": [
+              "There is a kitchen.",
+              "There's a kitchen."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There are a kitchen.",
+                "feedback": "Use **there is** for one: **There is a kitchen.**"
+              }
+            ],
+            "feedback_no_match": "Say: **There is a kitchen.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "say two bedrooms",
+            "required": true,
+            "accepted": [
+              "There are two bedrooms."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is two bedrooms.",
+                "feedback": "Use **there are** for more than one: **There are two bedrooms.**"
+              }
+            ],
+            "feedback_no_match": "Say: **There are two bedrooms.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You gave a simple description of a home.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C21-L04",
+  "chapter_id": "A1-C21",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Asking for Simple Help",
+  "learner_promise": "Ask for help and say when you need a doctor.",
+  "micro_objective": "Use Can you help me?, I need a doctor, Do you need a doctor?, and Yes, please.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Can you help me?",
+      "I need a doctor.",
+      "Do you need a doctor?",
+      "Yes, please.",
+      "No, thank you."
+    ],
+    "exposure": [
+      "Of course."
+    ]
+  },
+  "recycled_language": [
+    "please",
+    "thank you",
+    "doctor",
+    "Do you need...?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask for simple help and say that you need a doctor.",
+    "recap": [
+      "Can you help me?",
+      "I need a doctor.",
+      "Do you need a doctor?",
+      "Yes, please."
+    ],
+    "next_preview": "Next: put the whole interaction together in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C21-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 21 · Lesson 4",
+      "title": "Asking for Simple Help",
+      "subtitle": "Use short, clear phrases when you need another person's help.",
+      "image": {
+        "id": "a1-c21-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya asking Alex for help at a calm reception desk in a generic public building, with a simple medical cross symbol visible only as a neutral wayfinding cue and no readable text. Keep the scene non-graphic. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask Can you help me?",
+        "Say I need a doctor",
+        "Respond to Do you need a doctor?"
+      ]
+    },
+    {
+      "id": "A1-C21-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "I need some help",
+      "instruction": "Listen to Maya ask Alex for help.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Can you help me?",
+          "audio": {
+            "text": "Can you help me?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Can you help me?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Of course. What's wrong?",
+          "audio": {
+            "text": "Of course. What's wrong?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I don't feel well. I need a doctor.",
+          "audio": {
+            "text": "I don't feel well. I need a doctor.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "I need a doctor."
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Okay.",
+          "audio": {
+            "text": "Okay.",
+            "speaker": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C21-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You need another person's help. Which phrase fits?",
+      "options": [
+        {
+          "text": "Can you help me?",
+          "correct": true,
+          "feedback": "Yes. **Can you help me?** is a simple request for help."
+        },
+        {
+          "text": "Can you swim?",
+          "correct": false,
+          "feedback": "That asks about ability."
+        },
+        {
+          "text": "Where is the bank?",
+          "correct": false,
+          "feedback": "That asks for a place."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does Leo need a doctor?",
+      "stimulus": {
+        "audio": {
+          "text": "Do you need a doctor? Yes, please.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. Leo says **Yes, please.**"
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Leo says **Yes, please.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L04-S05",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the help request polite",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Can you help me?",
+        "audio": {
+          "text": "Can you help me?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Can you help me? ↗"
+      },
+      "tip": "Use a clear, polite question voice.",
+      "record": true,
+      "accepted": [
+        "Can you help me?"
+      ],
+      "feedback_clear": "Good. The request sounded clear and polite.",
+      "near_misses": [
+        {
+          "pattern": "Help me.",
+          "feedback": "Practise the polite request: **Can you help me?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Can you help me?**"
+    },
+    {
+      "id": "A1-C21-L04-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for help",
+      "situation": "Use an imaginary situation where you need assistance.",
+      "partner": {
+        "audio": {
+          "text": "Hello. Are you okay?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask for help.",
+      "support": {
+        "kind": "frame",
+        "text": "Can you ___ me?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Can you help me?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Help me.",
+          "feedback": "Use the polite question: **Can you help me?**"
+        }
+      ],
+      "feedback_success": "Good. You asked for help clearly.",
+      "feedback_no_match": "Ask: **Can you help me?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C21-L04-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Say what help you need",
+      "situation": "You do not feel well and want help finding a doctor.",
+      "goal": "Ask for help, then say what you need.",
+      "phrase_bank": [
+        "Can you help me?",
+        "I need a doctor.",
+        "Yes, please."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use **Can you help me?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can you help me?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Of course. What's wrong?",
+          "audio": {
+            "text": "Of course. What's wrong?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say doctor needed",
+            "required": true,
+            "accepted": [
+              "I need a doctor."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Doctor.",
+                "feedback": "Use a full sentence: **I need a doctor.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I need a doctor.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Do you need a doctor?",
+          "audio": {
+            "text": "Do you need a doctor?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm help",
+            "required": true,
+            "accepted": [
+              "Yes, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the polite answer: **Yes, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, please.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked for help and explained what you needed.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

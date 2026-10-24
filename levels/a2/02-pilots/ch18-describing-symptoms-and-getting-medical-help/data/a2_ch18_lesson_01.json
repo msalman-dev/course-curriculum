@@ -1,0 +1,474 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C18-L01",
+  "chapter_id": "A2-C18",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Describing How I Feel",
+  "learner_promise": "Give more detail about everyday symptoms without naming a diagnosis.",
+  "micro_objective": "Give more detail about everyday symptoms without naming a diagnosis.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "headache",
+      "cough",
+      "fever",
+      "stomachache",
+      "dizzy",
+      "pain",
+      "symptom",
+      "I've got a ..."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C21: basic body parts and asking for help",
+    "A2-C17: simple advice"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Give more detail about everyday symptoms without naming a diagnosis.",
+    "recap": [
+      "headache",
+      "cough",
+      "fever"
+    ],
+    "next_preview": "Explaining How Long",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 18 · Lesson 1",
+      "title": "Describing How I Feel",
+      "subtitle": "Alex has been feeling unwell. Help him explain what is happening.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c18-l01-s01-opening",
+        "aspect": "3:2",
+        "brief": "A friendly community-centre lounge. Alex is sitting by a table with a glass of water; Maya is listening with concern. Bright natural daylight, everyday clothing, realistic setting. No text in the image.",
+        "characters": [
+          "alex",
+          "maya"
+        ]
+      },
+      "id": "A2-C18-L01-S01"
+    },
+    {
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Not feeling well",
+      "instruction": "Listen for the symptoms Alex mentions.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "You look tired today. Are you okay?",
+          "audio": {
+            "text": "You look tired today. Are you okay?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Not really. I have a headache, and I feel dizzy.",
+          "audio": {
+            "text": "Not really. I have a headache, and I feel dizzy.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Do you have a fever or a cough?",
+          "audio": {
+            "text": "Do you have a fever or a cough?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No fever, and no cough. I want to call the clinic.",
+          "audio": {
+            "text": "No fever, and no cough. I want to call the clinic.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "A2-C18-L01-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which two problems does Alex describe?",
+      "options": [
+        {
+          "text": "A headache and feeling dizzy.",
+          "correct": true,
+          "feedback": "Right: both are in Alex’s reply."
+        },
+        {
+          "text": "A fever and a cough.",
+          "correct": false,
+          "feedback": "Maya asks about these, but Alex says no fever and no cough."
+        },
+        {
+          "text": "A stomachache and back pain.",
+          "correct": false,
+          "feedback": "Alex does not describe either of these."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L01-S03"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Name one common problem",
+      "target": {
+        "text": "I have a headache.",
+        "audio": {
+          "text": "I have a headache.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A headache means pain in your head.",
+      "example": {
+        "text": "I have a headache this afternoon.",
+        "audio": {
+          "text": "I have a headache this afternoon.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "A symptom is a problem you feel or notice when you are unwell.",
+      "id": "A2-C18-L01-S04"
+    },
+    {
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Have a symptom / feel a certain way",
+      "note": "Use I have with a symptom, or I feel with an adjective such as dizzy.",
+      "id": "A2-C18-L01-S05",
+      "items": [
+        {
+          "label": "Name a symptom",
+          "text": "I have a cough.",
+          "audio": {
+            "text": "I have a cough.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Describe a feeling",
+          "text": "I feel dizzy.",
+          "audio": {
+            "text": "I feel dizzy.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your friend says the room seems to move and they feel unsteady. Which phrase reports that feeling?",
+      "options": [
+        {
+          "text": "I feel dizzy.",
+          "correct": true,
+          "feedback": "Correct — dizzy describes the feeling."
+        },
+        {
+          "text": "I have an appointment.",
+          "correct": false,
+          "feedback": "That is a meeting time, not a symptom."
+        },
+        {
+          "text": "I have a fever.",
+          "correct": false,
+          "feedback": "A fever is a high temperature. When the room seems to move, say **I feel dizzy.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L01-S06"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Different symptoms",
+      "target": {
+        "text": "I have a stomachache.",
+        "audio": {
+          "text": "I have a stomachache.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A stomachache is pain in your stomach. Other common symptoms here are a cough and a fever.",
+      "example": {
+        "text": "I have a stomachache, but I do not have a fever.",
+        "audio": {
+          "text": "I have a stomachache, but I do not have a fever.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "id": "A2-C18-L01-S07"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two useful ways to explain",
+      "explanation": "Use **I have** (or **I've got**) with a named symptom, and **I feel** with an adjective. Use words the listener understands; you do not need to name a diagnosis.",
+      "examples": [
+        {
+          "text": "I have a cough.",
+          "audio": {
+            "text": "I have a cough.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "have a cough"
+          ]
+        },
+        {
+          "text": "I've got a cough.",
+          "audio": {
+            "text": "I've got a cough.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "I've got"
+          ]
+        },
+        {
+          "text": "I feel dizzy.",
+          "audio": {
+            "text": "I feel dizzy.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "feel dizzy"
+          ]
+        }
+      ],
+      "id": "A2-C18-L01-S08"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex has a headache, but his temperature is normal. Maya asks: “Do you have a fever?” Which answer is accurate?",
+      "options": [
+        {
+          "text": "No, I don't have a fever.",
+          "correct": true,
+          "feedback": "Right — his temperature is normal, so there is no fever."
+        },
+        {
+          "text": "Yes, I have a fever.",
+          "correct": false,
+          "feedback": "His temperature is normal, so the answer is no."
+        },
+        {
+          "text": "No, I am not have a fever.",
+          "correct": false,
+          "feedback": "Use do not with have: **No, I don't have a fever.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L01-S09"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the symptom clear",
+      "instruction": "Listen and notice the important words. Repeat clearly.",
+      "model": {
+        "text": "I have a headache.",
+        "audio": {
+          "text": "I have a headache.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I have a **HEADACHE**."
+      },
+      "tip": "Make the key symptom easy to hear.",
+      "record": false,
+      "accepted": [
+        "I have a headache."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[I have] headache.",
+          "feedback": "Say the whole sentence with a: **I have a headache.**"
+        }
+      ],
+      "feedback_clear": "Good — HEADACHE was strong and easy to hear.",
+      "feedback_no_match": "Listen again: **I have a headache.**",
+      "id": "A2-C18-L01-S10"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell a friend what is wrong",
+      "prompt": "You have a cough today but no fever. Tell Maya about it.",
+      "secondary_text": null,
+      "accepted": [
+        "[(No|Not really)] (I have|I've got|I have got) a [bad] cough [today] [(but|and)] (I do not have a fever|I have not got a fever|I haven't got a fever|I have no fever|no fever).",
+        "[(No|Not really)] (I do not have a fever|I have no fever|No fever) (but|and) (I have|I've got|I have got) a [bad] cough [today]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(No|Not really)] (I have|I've got|I have got) a [bad] cough [today].",
+          "feedback": "Good. Now say there is no fever: **I have a cough, but I do not have a fever.**"
+        },
+        {
+          "pattern": "(I have|I've got|I have got) cough [today] [(but|and)] [(no fever|I do not have a fever|I do not have fever)].",
+          "feedback": "Say a before cough: **I have a cough, but I do not have a fever.**"
+        },
+        {
+          "pattern": "[(Yes|No)] (I have|I've got|I have got) a fever [and a cough].",
+          "feedback": "The situation says no fever: **I have a cough, but I do not have a fever.**"
+        }
+      ],
+      "feedback_success": "Good — Maya knows about the cough and that there is no fever.",
+      "feedback_no_match": "Tell Maya both things: **I have a cough, but I do not have a fever.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "cough · no fever"
+      },
+      "situation": "You have a cough today but no fever. Tell Maya about it.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Are you feeling okay today?",
+          "speaker": "maya"
+        }
+      },
+      "id": "A2-C18-L01-S11"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a clear health message",
+      "prompt": "Write a message: your stomach hurts and you feel dizzy.",
+      "secondary_text": null,
+      "accepted": [
+        "(I have|I've got|I have got) (a stomachache|a stomach ache|a stomach-ache|stomachache|stomach ache|stomach pain|a pain in my stomach|pain in my stomach) [today] [(and|but|and also)] I feel [(very|a little|a bit)] dizzy [today].",
+        "My stomach hurts [today] [(and|but|and also)] I feel [(very|a little|a bit)] dizzy.",
+        "I feel [(very|a little|a bit)] dizzy [(and|but|and also)] ((I have|I've got|I have got) (a stomachache|a stomach ache|a stomach-ache|stomachache|stomach ache|stomach pain|a pain in my stomach|pain in my stomach)|my stomach hurts)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "((I have|I've got|I have got) (a stomachache|a stomach ache|a stomach-ache|stomachache|stomach ache|stomach pain|a pain in my stomach|pain in my stomach)|My stomach hurts) [today].",
+          "feedback": "Good. Add the second problem: **I have a stomachache and I feel dizzy.**"
+        },
+        {
+          "pattern": "[((I have|I've got|I have got) (a stomachache|a stomach ache|a stomach-ache|stomachache|stomach ache|stomach pain|a pain in my stomach|pain in my stomach)|My stomach hurts) [and]] I (am|have) [a] dizzy.",
+          "feedback": "Use feel with dizzy: **I have a stomachache and I feel dizzy.**"
+        },
+        {
+          "pattern": "I feel [a] (stomachache|stomach ache|stomach pain) [and] [I feel] dizzy.",
+          "feedback": "Use have with a symptom: **I have a stomachache and I feel dizzy.**"
+        }
+      ],
+      "feedback_success": "Good — your message names both problems clearly.",
+      "feedback_no_match": "For example: **I have a stomachache and I feel dizzy.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "stomachache · dizzy"
+      },
+      "id": "A2-C18-L01-S12"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A friend says “I have a fever.” What does that mean?",
+      "options": [
+        {
+          "text": "Their body temperature is higher than normal.",
+          "correct": true,
+          "feedback": "Yes — fever means a raised body temperature."
+        },
+        {
+          "text": "They have arranged a meeting.",
+          "correct": false,
+          "feedback": "That describes an appointment."
+        },
+        {
+          "text": "Their head hurts.",
+          "correct": false,
+          "feedback": "That is a headache. A fever is a high body temperature."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L01-S13"
+    }
+  ]
+}

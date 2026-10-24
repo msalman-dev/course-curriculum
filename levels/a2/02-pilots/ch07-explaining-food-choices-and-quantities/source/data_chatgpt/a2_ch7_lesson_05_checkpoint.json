@@ -1,0 +1,542 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C07-L05",
+  "chapter_id": "A2-C07",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Choosing Food for a Group",
+  "learner_promise": "Choose and explain a suitable meal for a new group",
+  "micro_objective": "Choose and explain a suitable meal for a new group",
+  "estimated_minutes": 8,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "C07-L01: preferences and restrictions",
+      "C07-L02: availability and some/any",
+      "C07-L03: quantities and count/noncount"
+    ]
+  },
+  "recycled_language": [
+    "C07-L01: preferences and restrictions",
+    "C07-L02: availability and some/any",
+    "C07-L03: quantities and count/noncount"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Choose and explain a suitable meal for a new group",
+    "recap": [],
+    "next_preview": "Chapter 8 — Cooking and Following Instructions",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C07-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new lunch plan",
+      "subtitle": "Choosing Food for a Group",
+      "body": "You are helping Leo choose lunch for four people at a community centre. Read the new guest and pantry notes. Listen to one extra update. Then explain a suitable meal, check an amount and confirm that it works for everyone."
+    },
+    {
+      "id": "A2-C07-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the message",
+      "title": "Guest notes and the pantry",
+      "context": "These are new guests and a different kitchen. Use the facts to plan their lunch.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Lunch for FOUR people. Ayla eats vegetarian food; she does not eat meat. Ben dislikes spicy food. Pantry: plenty of rice, three tomatoes, two cucumbers, a little salt. There is NO cheese.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c07-l05-s02-message",
+        "aspect": "3:2",
+        "brief": "Four empty plates beside a bowl of uncooked rice, three red tomatoes and two cucumbers; a tidy cupboard with a clear empty space where cheese might be. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C07-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which lunch follows BOTH guest notes and uses available ingredients?",
+      "options": [
+        {
+          "text": "A chicken and chilli wrap.",
+          "correct": false,
+          "feedback": "Chicken and chilli are not suitable for both guests."
+        },
+        {
+          "text": "A mild vegetable rice bowl with tomatoes and cucumbers.",
+          "correct": true,
+          "feedback": "Correct — it is vegetarian, mild and uses food they have."
+        },
+        {
+          "text": "Cheese toasties with hot sauce.",
+          "correct": false,
+          "feedback": "There is no cheese, and the sauce is spicy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What ingredient is NOT available in the pantry?",
+      "options": [
+        {
+          "text": "Rice.",
+          "correct": false,
+          "feedback": "They have plenty of rice."
+        },
+        {
+          "text": "Cheese.",
+          "correct": true,
+          "feedback": "Yes — the note says there is no cheese."
+        },
+        {
+          "text": "Cucumbers.",
+          "correct": false,
+          "feedback": "They have two cucumbers."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L05-S05",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Report two different amounts",
+      "prompt": "Write one sentence about the vegetables and salt: there are three tomatoes and a little salt.",
+      "support": {
+        "kind": "keywords",
+        "text": "three tomatoes · a little salt"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "We have three tomatoes and a little salt.",
+        "There are three tomatoes and a little salt.",
+        "We have a few tomatoes and a little salt."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We have three salts and a little tomatoes.",
+          "feedback": "Tomatoes are countable; salt is an amount: **We have three tomatoes and a little salt.**"
+        },
+        {
+          "pattern": "There is much tomatoes and few salt.",
+          "feedback": "Choose natural quantity words: **We have a few tomatoes and a little salt.**"
+        }
+      ],
+      "feedback_success": "Yes — that communicates the important detail.",
+      "feedback_no_match": "For example: **We have three tomatoes and a little salt.**",
+      "allow_retry": false
+    },
+    {
+      "id": "A2-C07-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Leo’s new update. What should you check before choosing lunch?",
+      "options": [
+        {
+          "text": "How many cheeses there are.",
+          "correct": false,
+          "feedback": "Cheese is missing, but the audio asks about rice."
+        },
+        {
+          "text": "How much rice is needed for four people.",
+          "correct": true,
+          "feedback": "Right — the new question is about the amount of rice."
+        },
+        {
+          "text": "Whether Ben wants hot chilli.",
+          "correct": false,
+          "feedback": "Ben already said he dislikes spicy food."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "The vegetables are ready. We have a lot of rice, but I am not sure how much rice we need for four people. Can you check the amount?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C07-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your lunch-planning checkpoint",
+      "scenario_id": "A2-C07-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C07-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C07-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C07-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "Choose a suitable lunch for four",
+      "situation": "You have just read the notes: four people; Ayla is vegetarian, Ben dislikes spicy food; rice, three tomatoes, two cucumbers and a little salt are available; no cheese. A new update asks you to check the amount of rice. Your partner is Leo.",
+      "learner_role": "You are helping choose a meal that suits the group.",
+      "goal": "Choose a suitable food, explain why, check a quantity and confirm a practical plan.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend organising food for a group."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "vegetarian",
+        "spicy",
+        "not too spicy",
+        "fresh",
+        "healthy",
+        "snack",
+        "some",
+        "any",
+        "a lot of",
+        "ingredient",
+        "How much ...?",
+        "How many ...?",
+        "a few",
+        "a little",
+        "too much",
+        "sugar",
+        "salt",
+        "portion"
+      ],
+      "forbidden_topics": [
+        "untaught complex comparison clauses",
+        "unrestricted AI conversation",
+        "present perfect production requirement"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "We need lunch for four at the community centre. What meal do you suggest?",
+          "audio": {
+            "text": "We need lunch for four at the community centre. What meal do you suggest?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose a feasible lunch",
+            "required": true,
+            "accepted": [
+              "A mild vegetable rice bowl is a good choice.",
+              "We can make rice with fresh tomatoes and cucumbers.",
+              "Let’s make a vegetarian rice bowl without chilli."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Let’s make spicy chicken sandwiches.",
+                "feedback": "Check both guest notes: **A mild vegetable rice bowl is a good choice.**"
+              },
+              {
+                "pattern": "We should make cheese toasties.",
+                "feedback": "There is no cheese: **We can make rice with fresh tomatoes and cucumbers.**"
+              }
+            ],
+            "feedback_no_match": "For example: **A mild vegetable rice bowl is a good choice.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Why does that work for Ayla and Ben?",
+          "audio": {
+            "text": "Why does that work for Ayla and Ben?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "justify both food needs",
+            "required": true,
+            "accepted": [
+              "It is vegetarian and not too spicy.",
+              "There is no meat or chilli, so both guests can eat it.",
+              "Ayla does not eat meat and Ben does not like spicy food."
+            ],
+            "near_misses": [
+              {
+                "pattern": "It has chicken and hot sauce.",
+                "feedback": "Check the restrictions: **It is vegetarian and not too spicy.**"
+              },
+              {
+                "pattern": "Because we have three tomatoes.",
+                "feedback": "Explain the guest needs: **There is no meat or chilli, so both guests can eat it.**"
+              }
+            ],
+            "feedback_no_match": "For example: **It is vegetarian and not too spicy.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good. I am not sure about the rice. Ask me how much we need.",
+          "audio": {
+            "text": "Good. I am not sure about the rice. Ask me how much we need.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask rice quantity",
+            "required": true,
+            "accepted": [
+              "How much rice do we need?",
+              "How much rice is enough for four people?",
+              "How much should we use?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How many rice do we need?",
+                "feedback": "Rice is not normally counted as separate items: **How much rice do we need?**"
+              },
+              {
+                "pattern": "How many cucumbers do we have?",
+                "feedback": "Ask about rice, not cucumbers: **How much rice is enough for four people?**"
+              }
+            ],
+            "feedback_no_match": "For example: **How much rice do we need?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "We need four portions of rice, and we have plenty. What about the tomatoes? Ask how many we have.",
+          "audio": {
+            "text": "We need four portions of rice, and we have plenty. What about the tomatoes? Ask how many we have.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "check number of tomatoes",
+            "required": true,
+            "accepted": [
+              "How many tomatoes do we have?",
+              "How many tomatoes are there?",
+              "How many tomatoes should we use?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much tomatoes do we have?",
+                "feedback": "Tomatoes can be counted: **How many tomatoes do we have?**"
+              },
+              {
+                "pattern": "Is there any salt?",
+                "feedback": "Ask about tomatoes: **How many tomatoes are there?**"
+              }
+            ],
+            "feedback_no_match": "For example: **How many tomatoes do we have?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Three tomatoes, and two cucumbers. Great — that is enough for our simple lunch plan.",
+          "audio": {
+            "text": "Three tomatoes, and two cucumbers. Great — that is enough for our simple lunch plan.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses a different clear and correct taught answer",
+          "response": "match appropriate accepted variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "apply the current move support ladder"
+        }
+      ],
+      "success_criteria": [
+        "choose a feasible lunch",
+        "justify both food needs",
+        "ask rice quantity",
+        "check number of tomatoes"
+      ],
+      "not_required": [
+        "technical nutrition vocabulary",
+        "precise cooking recipes",
+        "unlimited free speaking"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves completed independently, with accurate restrictions and amounts.",
+        "2": "Required moves completed with light support.",
+        "1": "Most moves require strong prompts or models.",
+        "0": "A required communicative move cannot be completed."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You checked the needs and quantities before choosing food."
+        ],
+        "improvement": [
+          {
+            "when": "wrong dietary choice",
+            "text": "Check what each guest can eat before suggesting a meal."
+          },
+          {
+            "when": "quantity mix-up",
+            "text": "Try How many for tomatoes and How much for rice."
+          },
+          {
+            "when": "missing explanation",
+            "text": "Explain your choice with because."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C07-L05-S04",
+          "A2-C07-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C07-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C07-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C07-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C07-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can choose food for a group",
+      "body": "You understood the food needs, checked amounts and explained a suitable meal."
+    },
+    "passed": {
+      "title": "You can plan a suitable lunch",
+      "can_do_list": [
+        "Explain a food restriction",
+        "Say which ingredients are available",
+        "Ask about food quantities",
+        "Agree on a suitable meal"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 7"
+    },
+    "not_yet": {
+      "title": "Practise the missing food-planning move",
+      "retry_targets": [
+        {
+          "when": "the critical reading screen A2-C07-L05-S03 was wrong",
+          "focus_card": "A mild vegetable rice bowl suits a vegetarian guest who dislikes spicy food.",
+          "retry": "micro",
+          "cta": "Read the guest notes again"
+        },
+        {
+          "when": "learner_move choose a feasible lunch did not match",
+          "focus_card": "A mild vegetable rice bowl is a good choice.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move justify both food needs did not match",
+          "focus_card": "It is vegetarian and not too spicy.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move ask rice quantity did not match",
+          "focus_card": "How much rice do we need?",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move check number of tomatoes did not match",
+          "focus_card": "How many tomatoes do we have?",
+          "retry": "part",
+          "cta": "Practise this part"
+        }
+      ]
+    }
+  }
+}

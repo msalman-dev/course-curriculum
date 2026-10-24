@@ -1,0 +1,335 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C20-L04",
+  "chapter_id": "A1-C20",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Talking About the Weather with Someone",
+  "learner_promise": "Put today's weather and simple seasonal weather together in one short conversation.",
+  "micro_objective": "Integrate weather descriptions, Is it...? questions, and in + season descriptions.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "What's the weather like?",
+    "It's sunny today.",
+    "Is it windy?",
+    "Yes, it is.",
+    "No, it isn't.",
+    "spring",
+    "summer",
+    "autumn",
+    "winter",
+    "In summer, it's hot.",
+    "In winter, it's cold."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can have a short everyday conversation about today's weather and simple seasonal weather.",
+    "recap": [
+      "It's sunny today.",
+      "Is it windy?",
+      "In summer, it's hot.",
+      "In winter, it's cold."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 20 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C20-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 20 · Lesson 4",
+      "title": "Talking About the Weather with Someone",
+      "subtitle": "Describe today, ask one weather question, and talk about two seasons.",
+      "image": {
+        "id": "a1-c20-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya chatting with a neighbour outside on a bright day, with subtle visual panels or environmental cues suggesting summer heat and winter cold in the background. Use approved Maya character reference. No readable signs or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Describe today's weather",
+        "Ask one weather question",
+        "Talk about summer and winter"
+      ]
+    },
+    {
+      "id": "A1-C20-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What two things does Leo say about today?",
+      "stimulus": {
+        "audio": {
+          "text": "It's cloudy today, and it's cold.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "cloudy + cold",
+          "correct": true,
+          "feedback": "Correct. Leo says **cloudy** and **cold**."
+        },
+        {
+          "text": "sunny + hot",
+          "correct": false,
+          "feedback": "Leo says **cloudy** and **cold**."
+        },
+        {
+          "text": "rainy + windy",
+          "correct": false,
+          "feedback": "Leo says **cloudy** and **cold**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L04-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C20-AI-01",
+      "useful_language": [
+        "It's sunny today.",
+        "Is it windy?",
+        "No, it isn't.",
+        "In summer, it's hot.",
+        "In winter, it's cold."
+      ]
+    },
+    {
+      "id": "A1-C20-L04-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C20-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C20-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Talking about the weather outside",
+      "situation": "You and Maya meet outside. You talk about today's weather, check one weather detail, and talk about summer and winter in an imaginary place.",
+      "learner_role": "Describe today's weather, ask Maya about one weather detail, and answer simple seasonal-weather questions.",
+      "goal": "Use today's weather language and simple seasonal weather in one short conversation.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friendly neighbour talking about the weather."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "It's sunny today.",
+        "It's rainy today.",
+        "It's cloudy today.",
+        "It's windy today.",
+        "It's hot today.",
+        "It's cold today.",
+        "Is it windy?",
+        "Is it hot?",
+        "Is it cold?",
+        "What's the weather like?",
+        "Yes, it is.",
+        "No, it isn't.",
+        "In summer, it's hot.",
+        "It's hot in summer.",
+        "In winter, it's cold.",
+        "It's cold in winter."
+      ],
+      "forbidden_topics": [
+        "future plans",
+        "weather forecasts",
+        "complex temperatures",
+        "severe weather"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask today's weather",
+          "text": "What's the weather like today?",
+          "audio": {
+            "text": "What's the weather like today?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe today",
+            "required": true,
+            "accepted": [
+              "It's sunny today.",
+              "It's rainy today.",
+              "It's cloudy today.",
+              "It's windy today.",
+              "It's hot today.",
+              "It's cold today."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Sunny.",
+                "feedback": "Use a full sentence: **It's sunny today.**"
+              }
+            ],
+            "feedback_no_match": "Try: **It's sunny today.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask one weather detail",
+            "required": true,
+            "accepted": [
+              "Is it windy?",
+              "Is it hot?",
+              "Is it cold?",
+              "Is it sunny?",
+              "Is it rainy?",
+              "Is it cloudy?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "It is windy?",
+                "feedback": "Use the question order: **Is it windy?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Is it windy?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer detail",
+          "text": "No, it isn't.",
+          "audio": {
+            "text": "No, it isn't.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask summer",
+          "text": "What's the weather like in summer?",
+          "audio": {
+            "text": "What's the weather like in summer?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe summer",
+            "required": true,
+            "accepted": [
+              "In summer, it's hot.",
+              "It's hot in summer."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Summer hot.",
+                "feedback": "Use: **In summer, it's hot.**"
+              }
+            ],
+            "feedback_no_match": "Say: **In summer, it's hot.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask winter",
+          "text": "And in winter?",
+          "audio": {
+            "text": "And in winter?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe winter",
+            "required": true,
+            "accepted": [
+              "In winter, it's cold.",
+              "It's cold in winter."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Winter cold.",
+                "feedback": "Use: **In winter, it's cold.**"
+              }
+            ],
+            "feedback_no_match": "Say: **In winter, it's cold.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught weather description matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner described today's weather",
+        "learner asked one Is it...? weather question",
+        "learner described summer weather",
+        "learner described winter weather"
+      ],
+      "not_required": [
+        "real weather",
+        "future forecast language",
+        "temperature numbers",
+        "making plans"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You described today's weather, asked a weather question, and talked about two seasons."
+        ],
+        "improvement": [
+          {
+            "when": "today description failed",
+            "text": "Use **It's sunny today.** or another taught weather word."
+          },
+          {
+            "when": "weather question failed",
+            "text": "Use **Is it windy?** or another taught weather question."
+          },
+          {
+            "when": "season sentence failed",
+            "text": "Use **In summer, it's hot.** or **In winter, it's cold.**"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C16-L02",
+  "chapter_id": "A1-C16",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Talking About Your Job",
+  "learner_promise": "Say a simple job and where you work.",
+  "micro_objective": "Use teacher, doctor, engineer, shop assistant with I'm a/an... and I work at/in....",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "teacher",
+      "doctor",
+      "engineer",
+      "shop assistant",
+      "school",
+      "hospital",
+      "office",
+      "shop",
+      "I'm a teacher.",
+      "I'm a doctor.",
+      "I'm an engineer.",
+      "I'm a shop assistant.",
+      "I work at a school.",
+      "I work at a hospital.",
+      "I work in an office.",
+      "I work in a shop.",
+      "What do you do?",
+      "Where do you work?"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I work.",
+    "What do you...?",
+    "Where...?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say a simple job and workplace and ask another person about theirs.",
+    "recap": [
+      "What do you do?",
+      "I'm a teacher.",
+      "Where do you work?",
+      "I work at a school."
+    ],
+    "next_preview": "Next: talk about studies and subjects.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C16-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 16 · Lesson 2",
+      "title": "Talking About Your Job",
+      "subtitle": "Connect a few common jobs with simple workplaces.",
+      "image": {
+        "id": "a1-c16-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean four-part work scene showing a teacher in a classroom, a doctor in a hospital corridor, an engineer at an office desk with technical plans, and a shop assistant in a small shop. No uniforms with text, logos, or readable signs. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Meet four useful jobs",
+        "Say your job",
+        "Say where you work"
+      ]
+    },
+    {
+      "id": "A1-C16-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "What do you do?",
+      "instruction": "Listen to Maya and Alex talk about work.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "What do you do?",
+          "audio": {
+            "text": "What do you do?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "What do you do?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "I'm an engineer.",
+          "audio": {
+            "text": "I'm an engineer.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "engineer"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Where do you work?",
+          "audio": {
+            "text": "Where do you work?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Where do you work?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "I work in an office.",
+          "audio": {
+            "text": "I work in an office.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C16-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which job usually works at a school?",
+      "options": [
+        {
+          "text": "teacher",
+          "correct": true,
+          "feedback": "Yes. A **teacher** can work at a school."
+        },
+        {
+          "text": "doctor",
+          "correct": false,
+          "feedback": "A doctor commonly works at a hospital."
+        },
+        {
+          "text": "shop assistant",
+          "correct": false,
+          "feedback": "A shop assistant works in a shop."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "One job with an",
+      "target": {
+        "text": "an engineer",
+        "audio": {
+          "text": "an engineer",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use an before engineer.",
+      "example": {
+        "text": "I'm an engineer.",
+        "audio": {
+          "text": "I'm an engineer.",
+          "speaker": "alex"
+        }
+      },
+      "note": "Use **a** with teacher, doctor, and shop assistant. Use **an** with engineer.",
+      "image": {
+        "id": "a1-c16-l02-engineer",
+        "aspect": "1:1",
+        "brief": "An engineer working at a desk with a simple technical drawing and laptop, no readable text or logos. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C16-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where does Mia work?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm a doctor. I work at a hospital.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "at a hospital",
+          "correct": true,
+          "feedback": "Correct. Mia works **at a hospital**."
+        },
+        {
+          "text": "at a school",
+          "correct": false,
+          "feedback": "Mia says **hospital**."
+        },
+        {
+          "text": "in a shop",
+          "correct": false,
+          "feedback": "Mia says **hospital**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep a and an light",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "a teacher · an engineer",
+        "audio": {
+          "text": "a teacher, an engineer",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "weak_forms",
+        "marked_text": "a teacher · an engineer"
+      },
+      "tip": "The job word is stronger than **a/an**.",
+      "record": true,
+      "accepted": [
+        "a teacher an engineer"
+      ],
+      "feedback_clear": "Good. The job words were clear.",
+      "near_misses": [
+        {
+          "pattern": "teacher engineer",
+          "feedback": "Include the articles: **a teacher, an engineer**."
+        }
+      ],
+      "feedback_no_match": "Say: **a teacher, an engineer**."
+    },
+    {
+      "id": "A1-C16-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give an imaginary job",
+      "situation": "Use an imaginary work profile.",
+      "partner": {
+        "audio": {
+          "text": "What do you do?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Choose one job.",
+      "support": {
+        "kind": "frame",
+        "text": "I'm a/an ___."
+      },
+      "secondary_text": "Use teacher, doctor, engineer, or shop assistant.",
+      "accepted": [
+        "I'm a teacher.",
+        "I am a teacher.",
+        "I'm a doctor.",
+        "I am a doctor.",
+        "I'm an engineer.",
+        "I am an engineer.",
+        "I'm a shop assistant.",
+        "I am a shop assistant."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm a engineer.",
+          "feedback": "Use **an** before engineer: **I'm an engineer.**"
+        }
+      ],
+      "feedback_success": "Good. You gave a job clearly.",
+      "feedback_no_match": "Try: **I'm a teacher.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C16-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about a job and workplace",
+      "situation": "You and Leo use imaginary jobs.",
+      "goal": "Ask Leo his job and workplace, then give your own imaginary job.",
+      "phrase_bank": [
+        "What do you do?",
+        "Where do you work?",
+        "I'm a teacher.",
+        "I work at a school."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask job",
+            "required": true,
+            "accepted": [
+              "What do you do?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you do?",
+                "feedback": "Add **do**: **What do you do?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you do?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm a teacher.",
+          "audio": {
+            "text": "I'm a teacher.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask workplace",
+            "required": true,
+            "accepted": [
+              "Where do you work?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where you work?",
+                "feedback": "Add **do**: **Where do you work?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where do you work?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I work at a school.",
+          "audio": {
+            "text": "I work at a school.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give imaginary job",
+            "required": true,
+            "accepted": [
+              "I'm a teacher.",
+              "I'm a doctor.",
+              "I'm an engineer.",
+              "I'm a shop assistant.",
+              "I am a teacher.",
+              "I am a doctor.",
+              "I am an engineer.",
+              "I am a shop assistant."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Engineer.",
+                "feedback": "Use a full sentence: **I'm an engineer.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I'm a doctor.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked about a job and workplace and gave a job of your own.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

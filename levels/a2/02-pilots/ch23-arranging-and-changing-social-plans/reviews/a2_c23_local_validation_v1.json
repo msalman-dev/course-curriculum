@@ -1,0 +1,1301 @@
+{
+  "status": "PASS",
+  "chapter": "A2-C23",
+  "tested_with": "local offline structural invariants, comparison with uploaded C22 0.2 authoring artifacts, canonical syllabus v3",
+  "chapter_file": "data/a2_ch23_chapter.json",
+  "lesson_files": 6,
+  "screen_count": 70,
+  "screen_counts_by_lesson": [
+    13,
+    13,
+    13,
+    13,
+    9,
+    9
+  ],
+  "activity_counts": {
+    "lesson_opening": 5,
+    "dialogue": 4,
+    "choice": 16,
+    "language_card": 8,
+    "comparison": 4,
+    "notice": 5,
+    "reorder": 6,
+    "pronunciation": 4,
+    "speaking": 5,
+    "text_input": 7,
+    "ai_setup": 2,
+    "ai_conversation": 2,
+    "checkpoint_intro": 1,
+    "situation": 1
+  },
+  "core_items_by_lesson": [
+    5,
+    5,
+    5,
+    5,
+    0,
+    0
+  ],
+  "scored_standalone": 4,
+  "scored_conversation_components": 1,
+  "critical_screen": "A2-C23-L06-S03",
+  "can_do_weight_percent": 50,
+  "practice_vs_transfer_model_overlap": 0,
+  "check_count": 311,
+  "failed_count": 0,
+  "failures": [],
+  "warnings": [
+    "All dialogue/situation audio is authored as text/voice references; actual TTS, audio files and registered speaker IDs have not been tested in LanguaCinema.",
+    "The listening critical uses the reference situation/choice conventions; if the runtime exposes the situation transcript before answering, listening validity is compromised. Gate the transcript in live QA.",
+    "Open-form equivalence beyond the enumerated accepted variants needs real matcher tests; unsupported synonyms or valid time expressions may be incorrectly rejected.",
+    "Character reference_image paths are inherited from the reference-package convention but their actual assets are not bundled and must be verified in the project repo.",
+    "No live schema validation, dry-run import, audio playback, browser playthrough or mastery/retry-engine test was possible without the LanguaCinema repository and runtime."
+  ],
+  "checks": [
+    {
+      "ok": true,
+      "check": "chapter plus six lesson JSON files"
+    },
+    {
+      "ok": true,
+      "check": "chapter schema, id, position"
+    },
+    {
+      "ok": true,
+      "check": "chapter title and goal match locked syllabus"
+    },
+    {
+      "ok": true,
+      "check": "six approved lessons"
+    },
+    {
+      "ok": true,
+      "check": "chapter lesson references exactly match files in approved order"
+    },
+    {
+      "ok": true,
+      "check": "all lesson titles and order exactly match v3"
+    },
+    {
+      "ok": true,
+      "check": "all lesson objectives exactly match v3"
+    },
+    {
+      "ok": true,
+      "check": "lesson schema and chapter linkage"
+    },
+    {
+      "ok": true,
+      "check": "lesson positions contiguous"
+    },
+    {
+      "ok": true,
+      "check": "lesson kinds and checkpoint placement"
+    },
+    {
+      "ok": true,
+      "check": "screen sequences retain reference package rhythm"
+    },
+    {
+      "ok": true,
+      "check": "integration and checkpoint introduce no core language"
+    },
+    {
+      "ok": true,
+      "check": "unique screen IDs"
+    },
+    {
+      "ok": true,
+      "check": "sequential screen IDs per lesson"
+    },
+    {
+      "ok": true,
+      "check": "recycled language mirrored consistently"
+    },
+    {
+      "ok": true,
+      "check": "no unapproved early AI integration"
+    },
+    {
+      "ok": true,
+      "check": "one conversation scenario in practice and checkpoint"
+    },
+    {
+      "ok": true,
+      "check": "conversation modes follow lessons"
+    },
+    {
+      "ok": true,
+      "check": "distinct practice and checkpoint scenario IDs"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S01 [lesson_opening]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S02 [dialogue]"
+    },
+    {
+      "ok": true,
+      "check": "no empty lines: A2-C23-L01-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S03 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L01-S03"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L01-S03"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L01-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S04 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S05 [comparison]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S06 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L01-S06"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L01-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L01-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S07 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S08 [notice]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S09 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L01-S09"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L01-S09"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S09"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S10 [pronunciation]"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L01-S10"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S10"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S11 [speaking]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L01-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L01-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L01-S11"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L01-S11"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S11"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S12 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L01-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L01-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L01-S12"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L01-S12"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S12"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L01-S13 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L01-S13"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L01-S13"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L01-S13"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L01-S13"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S01 [lesson_opening]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S02 [dialogue]"
+    },
+    {
+      "ok": true,
+      "check": "no empty lines: A2-C23-L02-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S03 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L02-S03"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L02-S03"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L02-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S04 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S05 [comparison]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S06 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L02-S06"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L02-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L02-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S07 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S08 [notice]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S09 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L02-S09"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L02-S09"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S09"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S10 [pronunciation]"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L02-S10"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S10"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S11 [speaking]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L02-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L02-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L02-S11"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L02-S11"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S11"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S12 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L02-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L02-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L02-S12"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L02-S12"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S12"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L02-S13 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L02-S13"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L02-S13"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L02-S13"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L02-S13"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S01 [lesson_opening]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S02 [dialogue]"
+    },
+    {
+      "ok": true,
+      "check": "no empty lines: A2-C23-L03-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S03 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L03-S03"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L03-S03"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L03-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S04 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S05 [comparison]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S06 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L03-S06"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L03-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L03-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S07 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S08 [notice]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S09 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L03-S09"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L03-S09"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S09"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S10 [pronunciation]"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L03-S10"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S10"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S11 [speaking]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L03-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L03-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L03-S11"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L03-S11"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S11"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S12 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L03-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L03-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L03-S12"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L03-S12"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S12"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L03-S13 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L03-S13"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L03-S13"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L03-S13"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L03-S13"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S01 [lesson_opening]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S02 [dialogue]"
+    },
+    {
+      "ok": true,
+      "check": "no empty lines: A2-C23-L04-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S03 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L04-S03"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L04-S03"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L04-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S04 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S05 [comparison]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S06 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L04-S06"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L04-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L04-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S07 [language_card]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S08 [notice]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S09 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L04-S09"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L04-S09"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S09"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S10 [pronunciation]"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L04-S10"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S10"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S11 [speaking]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L04-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L04-S11"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L04-S11"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L04-S11"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S11"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S12 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L04-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L04-S12"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L04-S12"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L04-S12"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S12"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L04-S13 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L04-S13"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L04-S13"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L04-S13"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L04-S13"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S01 [lesson_opening]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S02 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L05-S02"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L05-S02"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L05-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S03 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L05-S03"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L05-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S04 [ai_setup]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S05 [ai_conversation]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S06 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L05-S06"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L05-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L05-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S07 [speaking]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L05-S07"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L05-S07"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L05-S07"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L05-S07"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S08 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L05-S08"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L05-S08"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L05-S08"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L05-S08"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L05-S09 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L05-S09"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L05-S09"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L05-S09"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L05-S09"
+    },
+    {
+      "ok": true,
+      "check": "four required conversation moves in A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "alternating turns and closing for A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation meaning variants and near-miss feedback in A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation speaker registered: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation audio-text sync: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S01 [checkpoint_intro]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S01"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S02 [situation]"
+    },
+    {
+      "ok": true,
+      "check": "no empty lines: A2-C23-L06-S02"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S02"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S03 [choice]"
+    },
+    {
+      "ok": true,
+      "check": "choice has exactly one correct option: A2-C23-L06-S03"
+    },
+    {
+      "ok": true,
+      "check": "choice options include feedback: A2-C23-L06-S03"
+    },
+    {
+      "ok": true,
+      "check": "no empty options: A2-C23-L06-S03"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S03"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S04 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L06-S04"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L06-S04"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L06-S04"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L06-S04"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S04"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S05 [reorder]"
+    },
+    {
+      "ok": true,
+      "check": "reorder answer tokens match tiles: A2-C23-L06-S05"
+    },
+    {
+      "ok": true,
+      "check": "reorder feedback included: A2-C23-L06-S05"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S05"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S06 [text_input]"
+    },
+    {
+      "ok": true,
+      "check": "productivity variants and near misses: A2-C23-L06-S06"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L06-S06"
+    },
+    {
+      "ok": true,
+      "check": "near miss not exact accepted response: A2-C23-L06-S06"
+    },
+    {
+      "ok": true,
+      "check": "no empty accepted: A2-C23-L06-S06"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S06"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S07 [notice]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S07"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S08 [ai_setup]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S08"
+    },
+    {
+      "ok": true,
+      "check": "screen fields reference-compatible: A2-C23-L06-S09 [ai_conversation]"
+    },
+    {
+      "ok": true,
+      "check": "no learner-visible template double-braces: A2-C23-L06-S09"
+    },
+    {
+      "ok": true,
+      "check": "four required conversation moves in A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "alternating turns and closing for A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation meaning variants and near-miss feedback in A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation speaker registered: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation audio-text sync: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "conversation move defined: A2-C23-AI-02"
+    },
+    {
+      "ok": true,
+      "check": "four standalone scored checkpoint screens"
+    },
+    {
+      "ok": true,
+      "check": "one scored critical listening choice"
+    },
+    {
+      "ok": true,
+      "check": "no scores outside checkpoint"
+    },
+    {
+      "ok": true,
+      "check": "all four scored screens referenced exactly once"
+    },
+    {
+      "ok": true,
+      "check": "four scoring categories"
+    },
+    {
+      "ok": true,
+      "check": "100-point scoring with 50 percent conversation Can-Do"
+    },
+    {
+      "ok": true,
+      "check": "Can-Do references checkpoint conversation"
+    },
+    {
+      "ok": true,
+      "check": "minimum Can-Do and other-evidence thresholds"
+    },
+    {
+      "ok": true,
+      "check": "one exact critical-scoring reference"
+    },
+    {
+      "ok": true,
+      "check": "targeted retries for critical, other scored responses, and four moves"
+    },
+    {
+      "ok": true,
+      "check": "targeted retry: invite with specific plan"
+    },
+    {
+      "ok": true,
+      "check": "targeted retry: respond kindly and offer feasible new time"
+    },
+    {
+      "ok": true,
+      "check": "targeted retry: accept available meeting point"
+    },
+    {
+      "ok": true,
+      "check": "targeted retry: confirm final participants and revised details"
+    },
+    {
+      "ok": true,
+      "check": "no identical full accepted conversation responses in practice vs checkpoint"
+    },
+    {
+      "ok": true,
+      "check": "fresh transfer context: neither birthday meal nor board-game script"
+    },
+    {
+      "ok": true,
+      "check": "critical reason grounded in audio text"
+    }
+  ]
+}

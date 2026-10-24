@@ -1,0 +1,509 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C04-L05",
+  "chapter_id": "A2-C04",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Finding Everyone",
+  "learner_promise": "Coordinate a changing delivery using questions and clear updates.",
+  "micro_objective": "Coordinate a changing delivery using questions and clear updates.",
+  "estimated_minutes": 11,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "C04-L01: current activities",
+    "C04-L02: current-action questions",
+    "C04-L03: usually versus now",
+    "C04-L04: unavailable because / change of plan"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Coordinate a changing delivery using questions and clear updates.",
+    "recap": [
+      "now versus usually",
+      "current locations",
+      "clear corrections"
+    ],
+    "next_preview": "Explaining the Mix-up",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C04-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 4 · Lesson 5",
+      "title": "Finding Everyone",
+      "subtitle": "Coordinate a delivery when everyone is in a different place.",
+      "features": [
+        "Hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c04-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Maya holds a phone inside the community centre, next to a stack of clean boxes. In the open doorway, Alex is talking to the delivery driver. They are both clearly busy. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C04-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya normally works inside but is with the driver now. Which sentence makes that clear?",
+      "options": [
+        {
+          "text": "Maya usually works inside, but she’s meeting the driver now.",
+          "correct": true,
+          "feedback": "Yes: routine, then a current change."
+        },
+        {
+          "text": "Maya is usually meeting the driver, but today she works inside.",
+          "correct": false,
+          "feedback": "That reverses the time meanings."
+        },
+        {
+          "text": "Maya working with driver now.",
+          "correct": false,
+          "feedback": "Use she’s meeting to describe her current activity."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C04-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask Maya about the current activity.",
+      "mode": "words",
+      "items": [
+        "Maya",
+        "doing",
+        "What",
+        "is",
+        "right",
+        "now?"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "is",
+          "Maya",
+          "doing",
+          "right",
+          "now?"
+        ]
+      ],
+      "feedback_correct": "Yes: **What is Maya doing right now?**",
+      "feedback_incorrect": "Put the words in this order: **What is Maya doing right now?**"
+    },
+    {
+      "id": "A2-C04-L05-S04",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "The second delivery is here",
+      "instruction": "Listen. Which update corrects an assumption?",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "I’m outside at the moment. I’m meeting the second driver.",
+          "audio": {
+            "text": "I’m outside at the moment. I’m meeting the second driver.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Oh, are you working in the art room?",
+          "audio": {
+            "text": "Oh, are you working in the art room?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I usually work there, but right now I’m waiting at the side door.",
+          "audio": {
+            "text": "I usually work there, but right now I’m waiting at the side door.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks. I’m busy sorting paper, so I can’t come outside yet.",
+          "audio": {
+            "text": "Thanks. I’m busy sorting paper, so I can’t come outside yet.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C04-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which fact corrects Maya’s first idea?",
+      "options": [
+        {
+          "text": "Alex is waiting at the side door now.",
+          "correct": true,
+          "feedback": "Yes. His current location is different."
+        },
+        {
+          "text": "Alex is working in the art room now.",
+          "correct": false,
+          "feedback": "That was Maya’s incorrect assumption."
+        },
+        {
+          "text": "Alex is always outside.",
+          "correct": false,
+          "feedback": "He says he usually works in the art room."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "I usually work there, but right now I’m waiting at the side door.",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A2-C04-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice — finding everyone",
+      "scenario_id": "A2-C04-AI-01",
+      "useful_language": [
+        "Where are you? / I’m waiting ...",
+        "Is Alex working? / No, he’s ...",
+        "I usually ... but today I’m ...",
+        "I’m not ... now because ..."
+      ]
+    },
+    {
+      "id": "A2-C04-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C04-AI-01"
+    },
+    {
+      "id": "A2-C04-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Post the final update",
+      "prompt": "The driver is at the side door. You are waiting there, but you usually work in the room. Tell the group in one or two sentences.",
+      "support": {
+        "kind": "keywords",
+        "text": "usually work inside · now waiting outside · side door"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I usually work in the room, but I’m waiting at the side door now.",
+        "I’m waiting at the side door at the moment. I usually help inside.",
+        "Normally I work inside, but right now I’m waiting for the driver outside."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I work at the side door every day.",
+          "feedback": "That is not the normal routine: **I usually work in the room, but I’m waiting at the side door now.**"
+        },
+        {
+          "pattern": "I am waiting every day.",
+          "feedback": "Describe the two times separately: **I’m waiting at the side door at the moment. I usually help inside.**"
+        }
+      ],
+      "feedback_success": "Good — your message fits the situation and is clear.",
+      "feedback_no_match": "Try a complete answer: **I usually work in the room, but I’m waiting at the side door now.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A2-C04-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which message helps the team act right now?",
+      "options": [
+        {
+          "text": "Alex is carrying the boxes at the front door.",
+          "correct": true,
+          "feedback": "It gives the person, current action and place."
+        },
+        {
+          "text": "Alex carries things sometimes.",
+          "correct": false,
+          "feedback": "It is too vague about where he is now."
+        },
+        {
+          "text": "Alex is busy.",
+          "correct": false,
+          "feedback": "It does not say what he is doing or where."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C04-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "The late delivery",
+      "situation": "Maya is at the community centre. You usually help inside. Today you are waiting at the side entrance, and Alex is carrying boxes near the front door. You need to coordinate where everyone is now.",
+      "learner_role": "You are a volunteer who has the most recent delivery updates.",
+      "goal": "Give the current location, check a person’s activity, contrast usual and today, and explain a delay.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A familiar colleague coordinating the delivery."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "waiting at the side entrance",
+        "carrying boxes",
+        "usually help inside",
+        "at the moment",
+        "because"
+      ],
+      "forbidden_topics": [
+        "advanced B1 grammar as a required response",
+        "unrelated personal stories",
+        "untaught forms as required learner output"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "I can’t see you in the room. Where are you and what are you doing?",
+          "audio": {
+            "text": "I can’t see you in the room. Where are you and what are you doing?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "report current location",
+            "required": true,
+            "accepted": [
+              "I’m waiting at the side entrance right now.",
+              "I am waiting by the side door.",
+              "I’m outside at the side entrance at the moment."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I wait in the art room every day.",
+                "feedback": "Tell Maya where you are now: **I’m waiting at the side entrance right now.**"
+              },
+              {
+                "pattern": "I waiting outside.",
+                "feedback": "Use I’m waiting: **I am waiting by the side door.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I’m waiting at the side entrance right now.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Is Alex working in the room now?",
+          "audio": {
+            "text": "Is Alex working in the room now?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "check another current action",
+            "required": true,
+            "accepted": [
+              "No, he’s carrying boxes near the front door.",
+              "No, Alex is carrying boxes at the front entrance.",
+              "He is not in the room. He’s moving boxes by the front door."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, he works in the room.",
+                "feedback": "Alex is outside now: **No, he’s carrying boxes near the front door.**"
+              },
+              {
+                "pattern": "He carries boxes every Monday.",
+                "feedback": "Report now, not the routine: **No, Alex is carrying boxes at the front entrance.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, he’s carrying boxes near the front door.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Is waiting outside your usual job?",
+          "audio": {
+            "text": "Is waiting outside your usual job?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "contrast routine and now",
+            "required": true,
+            "accepted": [
+              "No, I usually help inside, but today I’m waiting outside.",
+              "I normally work inside, but I’m waiting outside today.",
+              "I usually help in the room. Right now I’m waiting at the side entrance."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, I always wait outside.",
+                "feedback": "Your normal job is inside: **I usually help inside, but today I’m waiting outside.**"
+              },
+              {
+                "pattern": "I am usually waiting outside.",
+                "feedback": "Describe the normal activity with simple present: **I normally work inside, but I’m waiting outside today.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, I usually help inside, but today I’m waiting outside.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Can you carry the paper into the room now?",
+          "audio": {
+            "text": "Can you carry the paper into the room now?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain a temporary delay",
+            "required": true,
+            "accepted": [
+              "I’m not carrying paper at the moment because I’m waiting for the driver.",
+              "I can’t carry the paper now because I’m waiting at the side door.",
+              "I’m busy waiting for the driver, so I’m not available now."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I never carry paper.",
+                "feedback": "This is only a delay: **I’m not carrying paper at the moment because I’m waiting for the driver.**"
+              },
+              {
+                "pattern": "I am carrying paper now.",
+                "feedback": "You are waiting outside: **I’m busy waiting for the driver, so I’m not available now.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I’m not carrying paper at the moment because I’m waiting for the driver.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close conversation",
+          "text": "Thanks. That clears things up!",
+          "audio": {
+            "text": "Thanks. That clears things up!",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner expresses another clear accurate taught answer",
+          "response": "accept matched variants and continue the same communicative move"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use support ladder and target the current move"
+        }
+      ],
+      "success_criteria": [
+        "report current location",
+        "check another current action",
+        "contrast routine and now",
+        "explain a temporary delay"
+      ],
+      "not_required": [
+        "future perfect or narrative conditionals",
+        "advanced passive",
+        "unrestricted LLM conversation"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves independently completed and updates are accurate.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only after strong frames or models.",
+        "0": "At least one required move is incomplete."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described the current activity and corrected the mix-up."
+        ],
+        "improvement": [
+          {
+            "when": "habit used instead of action now",
+            "text": "Use am/is/are + -ing for the action happening now."
+          },
+          {
+            "when": "person or location confused",
+            "text": "Name the person and the correct place clearly."
+          },
+          {
+            "when": "reason missing",
+            "text": "Add because and the immediate reason."
+          }
+        ]
+      }
+    }
+  ]
+}

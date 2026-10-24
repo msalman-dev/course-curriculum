@@ -1,0 +1,308 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C06-L02",
+  "chapter_id": "A1-C06",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Talking About Brothers and Sisters",
+  "learner_promise": "Ask and answer simple questions about brothers and sisters.",
+  "micro_objective": "Transfer Do you have...? / I have... / I don't have... from possessions to family relationships.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Do you have a brother?",
+      "Do you have a sister?",
+      "Yes, I do.",
+      "No, I don't.",
+      "I have one brother.",
+      "I have two sisters."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Do you have...?",
+    "Yes, I do.",
+    "No, I don't.",
+    "I have...",
+    "I don't have...",
+    "one",
+    "two",
+    "brother",
+    "sister"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask and answer about brothers and sisters.",
+    "recap": [
+      "Do you have a sister?",
+      "Yes, I do. I have one sister.",
+      "No, I don't."
+    ],
+    "next_preview": "Next: identify a man or woman in a family photo.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C06-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 6 · Lesson 2",
+      "title": "Talking About Brothers and Sisters",
+      "subtitle": "Reuse a question you already know in a new situation.",
+      "image": {
+        "id": "a1-c06-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and Alex chatting casually while looking at two different family photos on a phone. Use approved character references. No text in the image.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask about a brother or sister",
+        "Give a yes or no answer",
+        "Say one or two family members"
+      ]
+    },
+    {
+      "id": "A1-C06-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Do you have a sister?",
+      "instruction": "Listen to Mia and Alex.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Do you have a sister?",
+          "audio": {
+            "text": "Do you have a sister?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Do you have"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, I do. I have one sister.",
+          "audio": {
+            "text": "Yes, I do. I have one sister.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "I have one sister."
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Do you have a brother?",
+          "audio": {
+            "text": "Do you have a brother?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, I don't.",
+          "audio": {
+            "text": "No, I don't.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C06-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask about a male sibling. What do you say?",
+      "options": [
+        {
+          "text": "Do you have a brother?",
+          "correct": true,
+          "feedback": "Yes. **Do you have a brother?**"
+        },
+        {
+          "text": "Do you have a father?",
+          "correct": false,
+          "feedback": "That asks about a parent."
+        },
+        {
+          "text": "Is this your brother?",
+          "correct": false,
+          "feedback": "That checks the identity of a specific person."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How many sisters does Maya have?",
+      "stimulus": {
+        "audio": {
+          "text": "I have two sisters.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "two",
+          "correct": true,
+          "feedback": "Correct. Maya has **two sisters**."
+        },
+        {
+          "text": "one",
+          "correct": false,
+          "feedback": "Maya says **two sisters**."
+        },
+        {
+          "text": "none",
+          "correct": false,
+          "feedback": "Maya says **I have two sisters.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L02-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask one question",
+      "situation": "You are getting to know Maya.",
+      "partner": {
+        "audio": {
+          "text": "Ask me about my family.",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Ask if she has a sister.",
+      "support": {
+        "kind": "frame",
+        "text": "Do you have a ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Do you have a sister?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "You have a sister?",
+          "feedback": "Use the full question: **Do you have a sister?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about a sister.",
+      "feedback_no_match": "Ask: **Do you have a sister?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C06-L02-S06",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and answer",
+      "situation": "You and Maya talk about brothers and sisters. You can use a real or imaginary family.",
+      "goal": "Answer one question and ask one question.",
+      "phrase_bank": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I have one...",
+        "Do you have a...?"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Do you have a brother?",
+          "audio": {
+            "text": "Do you have a brother?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer about brother",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "No, I don't.",
+              "Yes, I do. I have one brother.",
+              "I have one brother.",
+              "I have two brothers."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer with **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about sister",
+            "required": true,
+            "accepted": [
+              "Do you have a sister?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You have a sister?",
+                "feedback": "Use: **Do you have a sister?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Do you have a sister?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I do. I have one sister.",
+          "audio": {
+            "text": "Yes, I do. I have one sister.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about brothers and sisters.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

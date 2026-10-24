@@ -1,0 +1,322 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L02",
+  "chapter_id": "A1-C22",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Suggesting Something to Do",
+  "learner_promise": "Invite someone or suggest a simple activity.",
+  "micro_objective": "Use Let's... and Would you like to...? with familiar activities and places.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Let's meet tomorrow.",
+      "Let's watch a film.",
+      "Let's go for a walk.",
+      "Would you like to watch a film?",
+      "Would you like to meet tomorrow?",
+      "Good idea."
+    ],
+    "exposure": [
+      "together"
+    ]
+  },
+  "recycled_language": [
+    "watch a film",
+    "go for a walk",
+    "meet",
+    "tomorrow"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can make a simple suggestion or invitation.",
+    "recap": [
+      "Let's meet tomorrow.",
+      "Would you like to watch a film?",
+      "Good idea."
+    ],
+    "next_preview": "Next: agree on the time and place.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 22 · Lesson 2",
+      "title": "Suggesting Something to Do",
+      "subtitle": "Use one simple suggestion or invitation to start a plan.",
+      "image": {
+        "id": "a1-c22-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and Alex discussing simple social activities, with visual cues for watching a film, taking a walk, and meeting at a park. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      },
+      "features": [
+        "Use Let's...",
+        "Use Would you like to...?",
+        "Respond with Good idea"
+      ]
+    },
+    {
+      "id": "A1-C22-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Let's do something",
+      "instruction": "Listen to Mia and Alex make a suggestion.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Are you free tomorrow?",
+          "audio": {
+            "text": "Are you free tomorrow?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Let's watch a film.",
+          "audio": {
+            "text": "Let's watch a film.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Let's"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Good idea.",
+          "audio": {
+            "text": "Good idea.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Good idea"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C22-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Suggestion or invitation?",
+      "items": [
+        {
+          "label": "suggestion",
+          "text": "Let's watch a film.",
+          "audio": {
+            "text": "Let's watch a film.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "invitation",
+          "text": "Would you like to watch a film?",
+          "audio": {
+            "text": "Would you like to watch a film?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Both can start a simple plan. **Let's...** is a suggestion; **Would you like to...?** is a polite invitation."
+    },
+    {
+      "id": "A1-C22-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence suggests going for a walk together?",
+      "options": [
+        {
+          "text": "Let's go for a walk.",
+          "correct": true,
+          "feedback": "Yes. **Let's...** makes a suggestion."
+        },
+        {
+          "text": "I go for a walk.",
+          "correct": false,
+          "feedback": "That describes an activity, not a shared plan."
+        },
+        {
+          "text": "Can you walk?",
+          "correct": false,
+          "feedback": "That asks about ability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L02-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Suggest a film",
+      "situation": "You and Maya are both free tomorrow.",
+      "partner": {
+        "audio": {
+          "text": "What would you like to do?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Suggest watching a film.",
+      "support": {
+        "kind": "frame",
+        "text": "Let's ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Let's watch a film.",
+        "Let us watch a film."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Watch a film.",
+          "feedback": "Use the suggestion frame: **Let's watch a film.**"
+        }
+      ],
+      "feedback_success": "Good. You made a clear suggestion.",
+      "feedback_no_match": "Say: **Let's watch a film.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C22-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Use friendly invitation rhythm",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Would you like to watch a film?",
+        "audio": {
+          "text": "Would you like to watch a film?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "rhythm",
+        "marked_text": "Would you LIKE to WATCH a FILM?"
+      },
+      "tip": "Keep the invitation smooth and friendly.",
+      "record": true,
+      "accepted": [
+        "Would you like to watch a film?"
+      ],
+      "feedback_clear": "Good. The invitation sounded friendly and clear.",
+      "near_misses": [
+        {
+          "pattern": "You like watch a film?",
+          "feedback": "Use the full phrase: **Would you like to watch a film?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Would you like to watch a film?**"
+    },
+    {
+      "id": "A1-C22-L02-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Make two suggestions",
+      "situation": "You and Maya are choosing something to do.",
+      "goal": "Suggest one activity, then make a polite invitation.",
+      "phrase_bank": [
+        "Let's go for a walk.",
+        "Would you like to watch a film?",
+        "Good idea."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "make suggestion",
+            "required": true,
+            "accepted": [
+              "Let's go for a walk.",
+              "Let's watch a film.",
+              "Let's meet tomorrow."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Go for a walk.",
+                "feedback": "Use **Let's go for a walk.**"
+              }
+            ],
+            "feedback_no_match": "Try: **Let's go for a walk.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Good idea.",
+          "audio": {
+            "text": "Good idea.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "make invitation",
+            "required": true,
+            "accepted": [
+              "Would you like to watch a film?",
+              "Would you like to go for a walk?",
+              "Would you like to meet tomorrow?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You like to watch a film?",
+                "feedback": "Use **Would you like to watch a film?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Would you like to watch a film?**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You used two different ways to make a plan.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

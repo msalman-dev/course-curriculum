@@ -1,0 +1,369 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C26-L04",
+  "chapter_id": "A1-C26",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Keeping a Conversation Going",
+  "learner_promise": "Use reactions and simple questions together in one short conversation.",
+  "micro_objective": "Integrate reacting, returning a question, asking one familiar follow-up, and closing naturally.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Really?",
+    "That's nice.",
+    "Me too.",
+    "What about you?",
+    "And you?",
+    "Do you like...?",
+    "Can you...?",
+    "See you later."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can keep a short familiar conversation going for several turns.",
+    "recap": [
+      "What about you?",
+      "Really?",
+      "Do you like music?",
+      "See you later."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 26 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C26-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 26 · Lesson 4",
+      "title": "Keeping a Conversation Going",
+      "subtitle": "Answer, react, ask back, and ask one more question.",
+      "image": {
+        "id": "a1-c26-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya chatting with a classmate during a relaxed break, both taking turns speaking and listening with friendly expressions. Use approved Maya character reference. No readable text or speech bubbles. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Answer and ask back",
+        "React to what you hear",
+        "Ask one follow-up"
+      ]
+    },
+    {
+      "id": "A1-C26-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Leo do to keep the conversation going?",
+      "stimulus": {
+        "audio": {
+          "text": "I like music. What about you?",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "He answers and returns the question.",
+          "correct": true,
+          "feedback": "Correct. **What about you?** gives the other person a turn."
+        },
+        {
+          "text": "He ends the conversation.",
+          "correct": false,
+          "feedback": "He keeps the conversation open."
+        },
+        {
+          "text": "He asks for help.",
+          "correct": false,
+          "feedback": "This is a social conversation strategy."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C26-L04-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C26-AI-01",
+      "useful_language": [
+        "Really?",
+        "That's nice.",
+        "What about you?",
+        "Do you like music?",
+        "See you later."
+      ]
+    },
+    {
+      "id": "A1-C26-L04-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C26-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C26-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "A short conversation during a break",
+      "situation": "You and Maya talk during a short break. You use familiar topics such as free time and abilities.",
+      "learner_role": "Answer, return the turn, react, ask one follow-up, and finish the conversation naturally.",
+      "goal": "Keep a familiar conversation going for several turns.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friendly classmate having a short break-time conversation."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I listen to music. What about you?",
+        "I read books. What about you?",
+        "I watch films. What about you?",
+        "I play games. What about you?",
+        "Really?",
+        "That's nice.",
+        "Me too.",
+        "Do you like music?",
+        "Do you like films?",
+        "Yes, I can. What about you?",
+        "No, I can't. What about you?",
+        "See you later."
+      ],
+      "forbidden_topics": [
+        "long explanations",
+        "reasons",
+        "abstract topics",
+        "new grammar",
+        "complex follow-up questions"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask free time",
+          "text": "What do you do in your free time?",
+          "audio": {
+            "text": "What do you do in your free time?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer and return turn",
+            "required": true,
+            "accepted": [
+              "I listen to music. What about you?",
+              "I read books. What about you?",
+              "I watch films. What about you?",
+              "I play games. What about you?",
+              "I go for a walk. What about you?",
+              "I listen to music. And you?",
+              "I read books. And you?",
+              "I watch films. And you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I listen to music.",
+                "feedback": "Good answer. Add **What about you?** to give Maya a turn."
+              }
+            ],
+            "feedback_no_match": "Try: **I listen to music. What about you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer free time",
+          "text": "I like films.",
+          "audio": {
+            "text": "I like films.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "react and ask follow-up",
+            "required": true,
+            "accepted": [
+              "Really? Do you like music?",
+              "That's nice. Do you like music?",
+              "Really? Do you like reading?",
+              "That's nice. Do you like reading?",
+              "Really? Do you like games?",
+              "That's nice. Do you like games?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Really?",
+                "feedback": "Good reaction. Add one familiar follow-up question, for example **Do you like music?**"
+              },
+              {
+                "pattern": "Do you like music?",
+                "feedback": "Good question. Add a short reaction first: **Really?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Really? Do you like music?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer preference",
+          "text": "Yes, I do. Can you swim?",
+          "audio": {
+            "text": "Yes, I do. Can you swim?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer ability and return turn",
+            "required": true,
+            "accepted": [
+              "Yes, I can. What about you?",
+              "No, I can't. What about you?",
+              "Yes, I can. And you?",
+              "No, I can't. And you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, I can.",
+                "feedback": "Good answer. Add **What about you?**"
+              },
+              {
+                "pattern": "No, I can't.",
+                "feedback": "Good answer. Add **What about you?**"
+              }
+            ],
+            "feedback_no_match": "Answer, then return the turn: **Yes, I can. What about you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer ability",
+          "text": "No, I can't.",
+          "audio": {
+            "text": "No, I can't.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "show interest",
+            "required": true,
+            "accepted": [
+              "Really?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Okay.",
+                "feedback": "Use one of the chapter reactions, for example **Really?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Really?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "See you later.",
+          "audio": {
+            "text": "See you later.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "close naturally",
+            "required": true,
+            "accepted": [
+              "See you later.",
+              "See you.",
+              "Goodbye."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hi.",
+                "feedback": "That starts a conversation. To finish, say **See you later.**"
+              }
+            ],
+            "feedback_no_match": "Say: **See you later.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct familiar phrase that performs the same conversation move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner answered and returned a question",
+        "learner reacted and asked a follow-up",
+        "learner returned another question",
+        "learner used a short interest reaction",
+        "learner closed naturally"
+      ],
+      "not_required": [
+        "long answers",
+        "reasons",
+        "new vocabulary",
+        "perfect pronunciation"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You did more than answer: you reacted, asked back, and asked a follow-up question."
+        ],
+        "improvement": [
+          {
+            "when": "return question missing",
+            "text": "After your answer, add **What about you?**"
+          },
+          {
+            "when": "reaction missing",
+            "text": "Use **Really?** or **That's nice.** before your next question."
+          },
+          {
+            "when": "follow-up missing",
+            "text": "Ask one familiar question such as **Do you like music?**"
+          }
+        ]
+      }
+    }
+  ]
+}

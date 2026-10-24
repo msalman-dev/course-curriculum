@@ -1,0 +1,393 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C17-L03",
+  "chapter_id": "A1-C17",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Saying What You Like Doing",
+  "learner_promise": "Say which free-time activities you enjoy and ask another person about theirs.",
+  "micro_objective": "Expand known like/don't like language to activity chunks with -ing.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I like reading.",
+      "I like listening to music.",
+      "I like watching films.",
+      "I like playing games.",
+      "I like walking.",
+      "I like playing football.",
+      "I don't like...",
+      "Do you like...ing?"
+    ],
+    "exposure": [
+      "Me too."
+    ]
+  },
+  "recycled_language": [
+    "I like...",
+    "I don't like...",
+    "Do you like...?",
+    "Yes, I do.",
+    "No, I don't."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say which free-time activities you like doing and ask another person.",
+    "recap": [
+      "I like reading.",
+      "I like listening to music.",
+      "Do you like watching films?",
+      "Yes, I do. / No, I don't."
+    ],
+    "next_preview": "Next: use your free-time language in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C17-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 17 · Lesson 3",
+      "title": "Saying What You Like Doing",
+      "subtitle": "Use familiar activities to talk about what you enjoy.",
+      "image": {
+        "id": "a1-c17-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Alex enjoying different hobbies: Maya reading with headphones nearby and Alex watching a film or playing a simple game in a relaxed home setting. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      },
+      "features": [
+        "Expand I like... to activities",
+        "Say one activity you don't like",
+        "Ask Do you like...?"
+      ]
+    },
+    {
+      "id": "A1-C17-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Things we enjoy",
+      "instruction": "Listen to Maya and Alex.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I like reading.",
+          "audio": {
+            "text": "I like reading.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "like reading"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "I like listening to music too.",
+          "audio": {
+            "text": "I like listening to music too.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "like listening to music"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "I like watching films.",
+          "audio": {
+            "text": "I like watching films.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "like watching films"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "I don't like playing games.",
+          "audio": {
+            "text": "I don't like playing games.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "don't like playing games"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C17-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Do it or like doing it?",
+      "items": [
+        {
+          "label": "activity",
+          "text": "I read books.",
+          "audio": {
+            "text": "I read books.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "preference",
+          "text": "I like reading.",
+          "audio": {
+            "text": "I like reading.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "**I read books** says what you do. **I like reading** says you enjoy the activity."
+    },
+    {
+      "id": "A1-C17-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence says you enjoy films?",
+      "options": [
+        {
+          "text": "I like watching films.",
+          "correct": true,
+          "feedback": "Yes. This expresses a preference."
+        },
+        {
+          "text": "I watch films.",
+          "correct": false,
+          "feedback": "That says what you do, not necessarily what you enjoy."
+        },
+        {
+          "text": "I don't like watching films.",
+          "correct": false,
+          "feedback": "That says you do not enjoy films."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Mia like doing?",
+      "stimulus": {
+        "audio": {
+          "text": "I like playing football.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "playing football",
+          "correct": true,
+          "feedback": "Correct. Mia likes **playing football**."
+        },
+        {
+          "text": "watching films",
+          "correct": false,
+          "feedback": "Mia says **playing football**."
+        },
+        {
+          "text": "reading",
+          "correct": false,
+          "feedback": "Mia says **playing football**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Link I like smoothly",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I like reading. I like watching films.",
+        "audio": {
+          "text": "I like reading. I like watching films.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "linking",
+        "marked_text": "I_like reading. I_like watching films."
+      },
+      "tip": "Keep **I like** connected and smooth.",
+      "record": true,
+      "accepted": [
+        "I like reading. I like watching films."
+      ],
+      "feedback_clear": "Good. The preference phrases sounded smooth.",
+      "near_misses": [
+        {
+          "pattern": "Reading. Watching films.",
+          "feedback": "Use the full phrases: **I like reading. I like watching films.**"
+        }
+      ],
+      "feedback_no_match": "Say: **I like reading. I like watching films.**"
+    },
+    {
+      "id": "A1-C17-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say one thing you like doing",
+      "situation": "Use a real or imaginary preference.",
+      "partner": {
+        "audio": {
+          "text": "What do you like doing?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Choose one activity from the chapter.",
+      "support": {
+        "kind": "frame",
+        "text": "I like ___ing."
+      },
+      "secondary_text": "For example: reading, watching films, listening to music, playing games, walking, or playing football.",
+      "accepted": [
+        "I like reading.",
+        "I like watching films.",
+        "I like listening to music.",
+        "I like playing games.",
+        "I like walking.",
+        "I like playing football."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I like read.",
+          "feedback": "Use **reading**: **I like reading.**"
+        }
+      ],
+      "feedback_success": "Good. You said one activity you enjoy.",
+      "feedback_no_match": "Try: **I like reading.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C17-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Compare one interest",
+      "situation": "You and Leo compare one free-time preference.",
+      "goal": "Ask whether Leo likes an activity, then answer about yourself.",
+      "phrase_bank": [
+        "Do you like watching films?",
+        "Do you like reading?",
+        "Yes, I do.",
+        "No, I don't.",
+        "I like reading."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask preference question",
+            "required": true,
+            "accepted": [
+              "Do you like watching films?",
+              "Do you like reading?",
+              "Do you like listening to music?",
+              "Do you like playing games?",
+              "Do you like walking?",
+              "Do you like playing football?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You like watching films?",
+                "feedback": "Add **Do**: **Do you like watching films?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Do you like watching films?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "What about you?",
+          "audio": {
+            "text": "What about you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "state own preference",
+            "required": true,
+            "accepted": [
+              "I like reading.",
+              "I like watching films.",
+              "I like listening to music.",
+              "I like playing games.",
+              "I like walking.",
+              "I like playing football.",
+              "I don't like reading.",
+              "I don't like watching films.",
+              "I don't like listening to music.",
+              "I don't like playing games.",
+              "I don't like walking.",
+              "I don't like playing football."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Reading.",
+                "feedback": "Use a full sentence: **I like reading.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I like reading.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You compared a free-time interest.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

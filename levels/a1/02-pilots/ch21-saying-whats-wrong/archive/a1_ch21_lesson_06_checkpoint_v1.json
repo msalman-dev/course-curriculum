@@ -1,0 +1,536 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C21-L06",
+  "chapter_id": "A1-C21",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Saying What's Wrong",
+  "learner_promise": "Show that you can explain a simple health problem and ask for help.",
+  "micro_objective": "Demonstrate the Chapter 21 can-do through body words, simple illness phrases, What's wrong?, help language, listening, and a short conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "head",
+    "back",
+    "stomach",
+    "arm",
+    "leg",
+    "foot",
+    "My ... hurts.",
+    "I have a cold.",
+    "I don't feel well.",
+    "What's wrong?",
+    "Can you help me?",
+    "I need a doctor.",
+    "Do you need a doctor?",
+    "Yes, please."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 21 checkpoint.",
+    "recap": [
+      "say where it hurts",
+      "say you feel unwell",
+      "ask and answer What's wrong?",
+      "ask for simple help"
+    ],
+    "next_preview": "Next: Chapter 22 — Making Plans Together",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C21-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 21 checkpoint",
+      "subtitle": "Saying What's Wrong",
+      "body": "Check a few body and health phrases, then complete a short help conversation."
+    },
+    {
+      "id": "A1-C21-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What problem does Leo describe?",
+      "stimulus": {
+        "audio": {
+          "text": "I don't feel well. My head hurts.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "not well + head hurts",
+          "correct": true,
+          "feedback": "Correct. Leo says **I don't feel well. My head hurts.**"
+        },
+        {
+          "text": "leg hurts",
+          "correct": false,
+          "feedback": "Leo says **My head hurts.**"
+        },
+        {
+          "text": "fine",
+          "correct": false,
+          "feedback": "Leo says **I don't feel well.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C21-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The problem is in your back. Which sentence fits?",
+      "options": [
+        {
+          "text": "My back hurts.",
+          "correct": true,
+          "feedback": "Correct. **My back hurts.**"
+        },
+        {
+          "text": "I back hurts.",
+          "correct": false,
+          "feedback": "Use **My back hurts.**"
+        },
+        {
+          "text": "My back hurt.",
+          "correct": false,
+          "feedback": "Use **hurts** here: **My back hurts.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone says they don't feel well. Which question fits?",
+      "options": [
+        {
+          "text": "What's wrong?",
+          "correct": true,
+          "feedback": "Correct. **What's wrong?** asks about the problem."
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "That is a price question."
+        },
+        {
+          "text": "Can you swim?",
+          "correct": false,
+          "feedback": "That asks about ability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does Mia want help finding a doctor?",
+      "stimulus": {
+        "audio": {
+          "text": "Do you need a doctor? Yes, please.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. Mia says **Yes, please.**"
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Mia says **Yes, please.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C21-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C21-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C21-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C21-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C21-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Explain what's wrong and ask for help",
+      "situation": "You do not feel well. Mia checks on you.",
+      "learner_role": "Say that you feel unwell, describe one simple problem, ask for help, and respond when Mia asks whether you need a doctor.",
+      "goal": "Show that you can explain a simple health problem and ask for help.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly person checking whether you need help."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I don't feel well.",
+        "I do not feel well.",
+        "I feel sick.",
+        "I have a cold.",
+        "My head hurts.",
+        "My back hurts.",
+        "My stomach hurts.",
+        "My arm hurts.",
+        "My leg hurts.",
+        "My foot hurts.",
+        "Can you help me?",
+        "I need a doctor.",
+        "Yes, please.",
+        "No, thank you.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "diagnosis",
+        "medicine advice",
+        "dosages",
+        "treatment instructions",
+        "complex symptoms"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "check learner",
+          "text": "Are you okay?",
+          "audio": {
+            "text": "Are you okay?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say unwell",
+            "required": true,
+            "accepted": [
+              "I don't feel well.",
+              "I do not feel well.",
+              "I feel sick.",
+              "I have a cold."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Not well.",
+                "feedback": "Use a full sentence: **I don't feel well.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I don't feel well.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask problem",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe problem",
+            "required": true,
+            "accepted": [
+              "My head hurts.",
+              "My back hurts.",
+              "My stomach hurts.",
+              "My arm hurts.",
+              "My leg hurts.",
+              "My foot hurts.",
+              "I have a cold."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Stomach.",
+                "feedback": "Use a full sentence: **My stomach hurts.**"
+              }
+            ],
+            "feedback_no_match": "Try: **My stomach hurts.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use the polite question: **Can you help me?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can you help me?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask doctor",
+          "text": "Do you need a doctor?",
+          "audio": {
+            "text": "Do you need a doctor?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond to doctor question",
+            "required": true,
+            "accepted": [
+              "Yes, please.",
+              "No, thank you.",
+              "I need a doctor."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, please.** or **No, thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Okay. I can help.",
+          "audio": {
+            "text": "Okay. I can help.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank helper",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught health phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner said they felt unwell",
+        "learner described one simple problem",
+        "learner asked for help",
+        "learner responded to the doctor question",
+        "learner closed politely"
+      ],
+      "not_required": [
+        "real health information",
+        "medical advice",
+        "diagnosis",
+        "medication language"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained a simple problem and asked for help clearly."
+        ],
+        "improvement": [
+          {
+            "when": "unwell phrase failed",
+            "text": "Use **I don't feel well.**"
+          },
+          {
+            "when": "problem description failed",
+            "text": "Use **My stomach hurts.** or another taught body sentence."
+          },
+          {
+            "when": "help request failed",
+            "text": "Use **Can you help me?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C21-L06-S03",
+          "A1-C21-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C21-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C21-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C21-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C21-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can explain a simple health problem and ask for help."
+    },
+    "passed": {
+      "title": "You can say what's wrong",
+      "can_do_list": [
+        "Say where it hurts",
+        "Say you feel unwell",
+        "Ask What's wrong?",
+        "Ask for simple help"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 21"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not say they felt unwell",
+          "focus_card": "I don't feel well.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "say unwell"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe the problem",
+          "focus_card": "My stomach hurts.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe problem"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for help",
+          "focus_card": "Can you help me?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask for help"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not respond to the doctor question",
+          "focus_card": "Yes, please.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "respond to doctor question"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C21-L06-S02"
+          }
+        }
+      ]
+    }
+  }
+}

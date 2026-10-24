@@ -1,0 +1,331 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C15-L01",
+  "chapter_id": "A1-C15",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Talking About How You Travel",
+  "learner_promise": "Name common ways to travel and say which one you use.",
+  "micro_objective": "Use bus, train, taxi, car, bike with I go by... and I take a taxi.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "bus",
+      "train",
+      "taxi",
+      "car",
+      "bike",
+      "I go by bus.",
+      "I go by train.",
+      "I go by car.",
+      "I go by bike.",
+      "I take a taxi."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I go...",
+    "I take..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say how you travel using several common transport options.",
+    "recap": [
+      "I go by bus.",
+      "I go by train.",
+      "I go by car.",
+      "I go by bike.",
+      "I take a taxi."
+    ],
+    "next_preview": "Next: ask another person how they get somewhere.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C15-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 15 · Lesson 1",
+      "title": "Talking About How You Travel",
+      "subtitle": "Use simple transport words to say how you get around.",
+      "image": {
+        "id": "a1-c15-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean city travel scene showing a bus, train, taxi, car, and bicycle as clearly different transport options, with Maya looking at the options. Use approved Maya character reference. No readable signs or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Meet common transport in context",
+        "Use go by + transport",
+        "Use take a taxi"
+      ]
+    },
+    {
+      "id": "A1-C15-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Different ways to travel",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I go by bus.",
+          "audio": {
+            "text": "I go by bus.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "bus"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I go by train.",
+          "audio": {
+            "text": "I go by train.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "train"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "I take a taxi.",
+          "audio": {
+            "text": "I take a taxi.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "take a taxi"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I go by bike.",
+          "audio": {
+            "text": "I go by bike.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "bike"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C15-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Leo travel?",
+      "stimulus": {
+        "audio": {
+          "text": "I go by train.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "by train",
+          "correct": true,
+          "feedback": "Yes. Leo goes **by train**."
+        },
+        {
+          "text": "by bus",
+          "correct": false,
+          "feedback": "Leo says **train**."
+        },
+        {
+          "text": "by bike",
+          "correct": false,
+          "feedback": "Leo says **train**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence fits a taxi?",
+      "options": [
+        {
+          "text": "I take a taxi.",
+          "correct": true,
+          "feedback": "Yes. **I take a taxi.**"
+        },
+        {
+          "text": "I go by a taxi.",
+          "correct": false,
+          "feedback": "For this lesson, use **I take a taxi.**"
+        },
+        {
+          "text": "I take taxi.",
+          "correct": false,
+          "feedback": "Use **a**: **I take a taxi.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L01-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A simple way to travel yourself",
+      "target": {
+        "text": "bike",
+        "audio": {
+          "text": "bike",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "a bicycle",
+      "example": {
+        "text": "I go by bike.",
+        "audio": {
+          "text": "I go by bike.",
+          "speaker": "alex"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c15-l01-s05-bike",
+        "aspect": "1:1",
+        "brief": "A simple city bicycle parked safely beside a pavement, clearly visible with no brand or readable text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C15-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "By or take?",
+      "items": [
+        {
+          "label": "transport after by",
+          "text": "I go by bus.",
+          "audio": {
+            "text": "I go by bus.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "taxi with take",
+          "text": "I take a taxi.",
+          "audio": {
+            "text": "I take a taxi.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **by + transport** for bus, train, car, and bike. A useful taxi phrase is **take a taxi**."
+    },
+    {
+      "id": "A1-C15-L01-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the transport word",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I go by BUS. I take a TAXI.",
+        "audio": {
+          "text": "I go by bus. I take a taxi.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I go by **BUS**. I take a **TAXI**."
+      },
+      "tip": "The transport word carries the main information.",
+      "record": true,
+      "accepted": [
+        "I go by bus. I take a taxi."
+      ],
+      "feedback_clear": "Good. The transport words were clear.",
+      "near_misses": [
+        {
+          "pattern": "Bus. Taxi.",
+          "feedback": "Use the full phrases: **I go by bus. I take a taxi.**"
+        }
+      ],
+      "feedback_no_match": "Say: **I go by bus. I take a taxi.**"
+    },
+    {
+      "id": "A1-C15-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Say how you travel",
+      "situation": "Use a real or imaginary transport choice.",
+      "partner": {
+        "audio": {
+          "text": "How do you travel?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Choose one way to travel.",
+      "support": {
+        "kind": "frame",
+        "text": "I go by ___."
+      },
+      "secondary_text": "Use bus, train, car, or bike. You can also say “I take a taxi.”",
+      "accepted": [
+        "I go by bus.",
+        "I go by train.",
+        "I go by car.",
+        "I go by bike.",
+        "I take a taxi."
+      ],
+      "near_misses": [
+        {
+          "pattern": "By bus.",
+          "feedback": "Use a full sentence: **I go by bus.**"
+        }
+      ],
+      "feedback_success": "Good. You said how you travel.",
+      "feedback_no_match": "Try: **I go by bus.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

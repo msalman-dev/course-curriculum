@@ -1,0 +1,373 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C01-L03",
+  "chapter_id": "A2-C01",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Explaining Your First Impression",
+  "learner_promise": "Give a reason for your impression with because and so.",
+  "micro_objective": "Use I think ... because ... and ... , so ... to support an opinion with one observed reason.",
+  "estimated_minutes": 8,
+  "support_range": ["S0", "S3"],
+  "target_language": {
+    "core": [
+      "I think ... because ...",
+      "..., so ...",
+      "I think he's shy because he's quiet."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "seems / looks + adjective (C01)",
+    "a little (C01)",
+    "patient, honest, polite, confident, shy, creative, generous (C01)",
+    "friendly, kind, funny, quiet (A1-C07)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can give a reason for your impression.",
+    "recap": [
+      "I think he's friendly because he smiles a lot.",
+      "She asks a lot of questions, so I think she's confident.",
+      "because = the reason",
+      "so = the result"
+    ],
+    "next_preview": "Next: change your impression when you learn something new.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C01-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 3",
+      "title": "Explaining Your First Impression",
+      "subtitle": "An impression is stronger with a reason.",
+      "image": {
+        "id": "a2-c01-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Two friends talking over a garden fence, one gesturing thoughtfully towards a third person who is helping someone carry a heavy box in the background. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Reasons with because",
+        "Results with so",
+        "Opinion + evidence"
+      ]
+    },
+    {
+      "id": "A2-C01-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two impressions of Dan",
+      "instruction": "Listen. Maya and Alex give reasons for their impressions.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I think Dan is a little shy because he doesn't talk a lot.",
+          "audio": { "text": "I think Dan is a little shy because he doesn't talk a lot.", "speaker": "maya" },
+          "highlight": ["because"]
+        },
+        {
+          "speaker": "alex",
+          "text": "Hmm. But he smiles at everyone, so I think he's friendly.",
+          "audio": { "text": "Hmm. But he smiles at everyone, so I think he's friendly.", "speaker": "alex" },
+          "highlight": ["so"]
+        }
+      ]
+    },
+    {
+      "id": "A2-C01-L03-S03",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "because and so",
+      "explanation": "Because comes before the reason. So comes before the result.",
+      "examples": [
+        {
+          "text": "I think he's shy because he's quiet.",
+          "audio": { "text": "I think he's shy because he's quiet.", "speaker": "narrator" },
+          "highlight": ["because he's quiet"]
+        },
+        {
+          "text": "He's quiet, so I think he's shy.",
+          "audio": { "text": "He's quiet, so I think he's shy.", "speaker": "narrator" },
+          "highlight": ["so I think he's shy"]
+        }
+      ],
+      "check": {
+        "prompt": "Which sentence gives a reason for the opinion?",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "I think Sara is kind because she helps new people.",
+            "correct": true,
+            "feedback": "Yes. **Because she helps new people** is the reason."
+          },
+          {
+            "text": "I think Sara is kind.",
+            "correct": false,
+            "feedback": "That's only the opinion. A reason starts with **because**."
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C01-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the right word for the gap.",
+      "context_lines": [
+        "Dan helps everyone with the heavy boxes, ___ I think he's kind."
+      ],
+      "options": [
+        {
+          "text": "so",
+          "correct": true,
+          "feedback": "Yes. The result of what you see comes after **so**."
+        },
+        {
+          "text": "because",
+          "correct": false,
+          "feedback": "Here the reason comes first, and the result follows. Use **so**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the right word for the gap.",
+      "context_lines": [
+        "I think Mia is creative ___ she makes beautiful cards."
+      ],
+      "options": [
+        {
+          "text": "because",
+          "correct": true,
+          "feedback": "Yes. The reason comes after **because**."
+        },
+        {
+          "text": "so",
+          "correct": false,
+          "feedback": "The reason follows the opinion here. Use **because**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L03-S06",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the words in order.",
+      "mode": "words",
+      "items": ["because", "I", "friendly", "think", "he's", "smiles", "he", "a lot"],
+      "correct_orders": [
+        ["I", "think", "he's", "friendly", "because", "he", "smiles", "a lot"]
+      ],
+      "feedback_correct": "Yes. Opinion first, then the reason after **because**.",
+      "feedback_incorrect": "Start with the opinion: **I think he's friendly because he smiles a lot.**",
+      "stage_labels": []
+    },
+    {
+      "id": "A2-C01-L03-S07",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Leo. What is his reason?",
+      "stimulus": {
+        "audio": { "text": "I think Sara is confident because she asks questions in front of the whole group.", "speaker": "leo" }
+      },
+      "options": [
+        {
+          "text": "She asks questions in front of the group.",
+          "correct": true,
+          "feedback": "Yes. That's the evidence after **because**."
+        },
+        {
+          "text": "She smiles a lot.",
+          "correct": false,
+          "feedback": "Leo doesn't talk about smiling. His reason is that she asks questions in front of the group."
+        },
+        {
+          "text": "She makes beautiful things.",
+          "correct": false,
+          "feedback": "That would show she's creative. Leo's reason is that she asks questions in front of the group."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L03-S08",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the opinion and the reason",
+      "instruction": "The important words are the character word and the evidence. Listen and repeat.",
+      "model": {
+        "text": "I think he's SHY because he's QUIET.",
+        "audio": { "text": "I think he's shy because he's quiet.", "speaker": "narrator" }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I think he's **SHY** because he's **QUIET**."
+      },
+      "tip": "Say because quickly and quietly — stress the words around it.",
+      "record": true,
+      "accepted": [
+        "I think he's shy because he's quiet."
+      ],
+      "feedback_clear": "Good. The opinion and the reason were both clear.",
+      "near_misses": [
+        {
+          "pattern": "He's shy because he's quiet.",
+          "feedback": "Good. Start with your opinion: **I think he's shy because he's quiet.**"
+        }
+      ],
+      "feedback_no_match": "Say: **I think he's shy because he's quiet.**"
+    },
+    {
+      "id": "A2-C01-L03-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Opinion plus reason",
+      "situation": "A new student, Rana, shows her photos to everyone and asks people a lot of questions.",
+      "partner": {
+        "audio": { "text": "What do you think of Rana?", "speaker": "mia" }
+      },
+      "prompt": "Give your impression with one reason.",
+      "support": {
+        "kind": "frame",
+        "text": "I think she's ___ because she ___."
+      },
+      "secondary_text": "Use what Rana really does as your reason.",
+      "accepted": [
+        "I think she's [(very|a little)] (confident|friendly) because she (asks [people] a lot of questions|shows her photos to everyone|talks to everyone).",
+        "She (asks [people] a lot of questions|shows her photos to everyone), so I think she's [very] (confident|friendly)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I think she's [(very|a little)] (confident|friendly|creative|kind).",
+          "feedback": "Good opinion. Now add your reason: **I think she's confident because she asks a lot of questions.**"
+        },
+        {
+          "pattern": "She's (confident|friendly) because she (asks [people] a lot of questions|shows her photos to everyone).",
+          "feedback": "Good reason! Make the opinion careful with I think: **I think she's confident because she asks a lot of questions.**"
+        }
+      ],
+      "feedback_success": "Great. A careful opinion with real evidence.",
+      "feedback_no_match": "Try: **I think she's confident because she asks a lot of questions.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C01-L03-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Why do you think so?",
+      "situation": "Leo wants your impression of Sara. You know she asks questions in front of the whole group.",
+      "goal": "Give your impression, then support it when Leo asks why.",
+      "phrase_bank": [
+        "I think she's confident.",
+        "Because she asks questions in front of the group."
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "What do you think of Sara?",
+          "audio": { "text": "What do you think of Sara?", "speaker": "leo" }
+        },
+        {
+          "learner": {
+            "move": "give an impression",
+            "required": true,
+            "accepted": [
+              "I think she's [very] confident.",
+              "She seems [very] confident."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Confident.",
+                "feedback": "Use a full sentence: **I think she's confident.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I think she's confident.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Why do you think so?",
+          "audio": { "text": "Why do you think so?", "speaker": "leo" }
+        },
+        {
+          "learner": {
+            "move": "support with a reason",
+            "required": true,
+            "accepted": [
+              "[Because] she asks questions in front of the [whole] group.",
+              "[Because] she asks a lot of questions."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She asks.",
+                "feedback": "Say the full reason: **Because she asks questions in front of the group.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Because she asks questions in front of the group.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "That's a good reason.",
+          "audio": { "text": "That's a good reason.", "speaker": "leo" }
+        }
+      ],
+      "feedback_success": "Great. You gave an impression and supported it with evidence.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

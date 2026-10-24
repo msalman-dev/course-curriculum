@@ -1,0 +1,331 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C07-L05",
+  "chapter_id": "A1-C07",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Finding Someone in a Group",
+  "learner_promise": "Use several simple clues so another person can identify someone.",
+  "micro_objective": "Integrate appearance, clothing, and personality in Conversation Practice.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "tall",
+    "short hair",
+    "black coat",
+    "friendly",
+    "He's...",
+    "He has...",
+    "He's wearing..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can describe someone so another person can identify them.",
+    "recap": [
+      "He's tall.",
+      "He has short hair.",
+      "He's wearing a black coat.",
+      "He's friendly."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 7 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C07-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 7 · Lesson 5",
+      "title": "Finding Someone in a Group",
+      "subtitle": "Put appearance, clothing, and personality clues together.",
+      "image": {
+        "id": "a1-c07-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia looking across a small group of adults while another person describes someone to help her find him. Make one tall man with short hair and a black coat visually distinctive, with other people clearly different. Use approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Give an appearance clue",
+        "Give a clothing clue",
+        "Add one personality clue"
+      ]
+    },
+    {
+      "id": "A1-C07-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which four clues describe Sam?",
+      "stimulus": {
+        "audio": {
+          "text": "He's tall. He has short hair. He's wearing a black coat. He's friendly.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "tall · short hair · black coat · friendly",
+          "correct": true,
+          "feedback": "Correct. Those are all four clues."
+        },
+        {
+          "text": "short · long hair · red coat · quiet",
+          "correct": false,
+          "feedback": "Those clues do not match."
+        },
+        {
+          "text": "tall · curly hair · blue shirt · funny",
+          "correct": false,
+          "feedback": "The hair, clothing, and personality clues are different."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C07-AI-01",
+      "useful_language": [
+        "He's tall.",
+        "He has short hair.",
+        "He's wearing a black coat.",
+        "He's friendly."
+      ]
+    },
+    {
+      "id": "A1-C07-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C07-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C07-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Finding Sam in a group",
+      "situation": "Mia is looking for Sam in a group. You know what Sam looks like.",
+      "learner_role": "Describe Sam using height, hair, clothing, and one personality clue.",
+      "goal": "Give enough simple details for Mia to identify Sam.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friend trying to find Sam."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "He's tall.",
+        "He is tall.",
+        "He's short.",
+        "He is short.",
+        "He has short hair.",
+        "He has long hair.",
+        "He has curly hair.",
+        "He's wearing a black coat.",
+        "He is wearing a black coat.",
+        "He's friendly.",
+        "He is friendly.",
+        "He's quiet.",
+        "He is quiet."
+      ],
+      "forbidden_topics": [
+        "age guesses",
+        "eye colour",
+        "complex physical detail",
+        "judgements about attractiveness"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask height",
+          "text": "I'm looking for Sam. Is he tall or short?",
+          "audio": {
+            "text": "I'm looking for Sam. Is he tall or short?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe height",
+            "required": true,
+            "accepted": [
+              "He's tall.",
+              "He is tall."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tall.",
+                "feedback": "Use the full sentence: **He's tall.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's tall.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask hair",
+          "text": "What about his hair?",
+          "audio": {
+            "text": "What about his hair?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe hair",
+            "required": true,
+            "accepted": [
+              "He has short hair."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Short hair.",
+                "feedback": "Use the full sentence: **He has short hair.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He has short hair.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask clothing",
+          "text": "What is he wearing?",
+          "audio": {
+            "text": "What is he wearing?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe clothing",
+            "required": true,
+            "accepted": [
+              "He's wearing a black coat.",
+              "He is wearing a black coat."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Black coat.",
+                "feedback": "Use the full sentence: **He's wearing a black coat.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's wearing a black coat.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask personality",
+          "text": "Is he friendly or quiet?",
+          "audio": {
+            "text": "Is he friendly or quiet?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe personality",
+            "required": true,
+            "accepted": [
+              "He's friendly.",
+              "He is friendly."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Friendly.",
+                "feedback": "Use the full sentence: **He's friendly.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's friendly.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Got it. I can find him now.",
+          "audio": {
+            "text": "Got it. I can find him now.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught description that performs the same move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner gave height",
+        "learner gave hair",
+        "learner gave clothing",
+        "learner gave personality"
+      ],
+      "not_required": [
+        "eye colour",
+        "age",
+        "long description",
+        "new vocabulary"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You used four clear clues to describe Sam."
+        ],
+        "improvement": [
+          {
+            "when": "height failed",
+            "text": "Use **He's tall.**"
+          },
+          {
+            "when": "hair failed",
+            "text": "Use **He has short hair.**"
+          },
+          {
+            "when": "clothing failed",
+            "text": "Use **He's wearing a black coat.**"
+          },
+          {
+            "when": "personality failed",
+            "text": "Use **He's friendly.**"
+          }
+        ]
+      }
+    }
+  ]
+}

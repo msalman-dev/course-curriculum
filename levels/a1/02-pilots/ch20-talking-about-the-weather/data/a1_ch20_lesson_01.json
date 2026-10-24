@@ -1,0 +1,363 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C20-L01",
+  "chapter_id": "A1-C20",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Describing Today's Weather",
+  "learner_promise": "Use simple weather words to describe the day.",
+  "micro_objective": "Use sunny, rainy, cloudy, windy, hot, and cold with It's ... today.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "sunny",
+      "rainy",
+      "cloudy",
+      "windy",
+      "hot",
+      "cold",
+      "It's sunny today.",
+      "It's rainy today.",
+      "It's cloudy today.",
+      "It's windy today.",
+      "It's hot today.",
+      "It's cold today."
+    ],
+    "exposure": [
+      "weather",
+      "It's a nice day."
+    ]
+  },
+  "recycled_language": [
+    "today",
+    "It's..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can describe today's weather with a simple sentence.",
+    "recap": [
+      "It's sunny today.",
+      "It's windy today.",
+      "It's hot today.",
+      "It's cold today."
+    ],
+    "next_preview": "Next: ask someone about the weather.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C20-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 20 · Lesson 1",
+      "title": "Describing Today's Weather",
+      "subtitle": "Use a few common weather words in short sentences.",
+      "image": {
+        "id": "a1-c20-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean six-part weather illustration showing bright sun, rain, clouds, strong wind, a hot sunny scene, and a cold scene, with Maya looking outside. Use approved Maya character reference. No readable signs or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Meet common weather words",
+        "Use It's + weather word",
+        "Talk about today"
+      ]
+    },
+    {
+      "id": "A1-C20-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Outside today",
+      "instruction": "Listen to Maya and Leo describe the weather.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "It's sunny today.",
+          "audio": {
+            "text": "It's sunny today.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "sunny"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, and it's hot.",
+          "audio": {
+            "text": "Yes, and it's hot.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "hot"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "It's a nice day.",
+          "audio": {
+            "text": "It's a nice day.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C20-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What weather do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "It's windy today.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "windy",
+          "correct": true,
+          "feedback": "Correct. Leo says **windy**."
+        },
+        {
+          "text": "rainy",
+          "correct": false,
+          "feedback": "Leo says **windy**."
+        },
+        {
+          "text": "sunny",
+          "correct": false,
+          "feedback": "Leo says **windy**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L01-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Sky or temperature?",
+      "items": [
+        {
+          "label": "sky/weather condition",
+          "text": "It's cloudy.",
+          "audio": {
+            "text": "It's cloudy.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "temperature",
+          "text": "It's cold.",
+          "audio": {
+            "text": "It's cold.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Words such as **sunny, rainy, cloudy, windy** describe conditions. **Hot** and **cold** describe temperature."
+    },
+    {
+      "id": "A1-C20-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "There are many clouds in the sky. Which sentence fits?",
+      "options": [
+        {
+          "text": "It's cloudy today.",
+          "correct": true,
+          "feedback": "Yes. **Cloudy** means there are many clouds."
+        },
+        {
+          "text": "It's windy today.",
+          "correct": false,
+          "feedback": "Windy means there is strong wind."
+        },
+        {
+          "text": "It's hot today.",
+          "correct": false,
+          "feedback": "Hot describes temperature."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Hear the weather vowels",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "sunny · rainy · windy",
+        "audio": {
+          "text": "sunny, rainy, windy",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "sunny · rainy · windy"
+      },
+      "tip": "Say each weather word clearly as one chunk.",
+      "record": true,
+      "accepted": [
+        "sunny rainy windy"
+      ],
+      "feedback_clear": "Good. The weather words were clear.",
+      "near_misses": [
+        {
+          "pattern": "sun rain wind",
+          "feedback": "Use the weather adjectives: **sunny, rainy, windy**."
+        }
+      ],
+      "feedback_no_match": "Say: **sunny, rainy, windy**."
+    },
+    {
+      "id": "A1-C20-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Describe the weather",
+      "situation": "Use a real or imaginary day.",
+      "partner": {
+        "audio": {
+          "text": "How's the weather today?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Choose one weather description.",
+      "support": {
+        "kind": "frame",
+        "text": "It's ___ today."
+      },
+      "secondary_text": "Use sunny, rainy, cloudy, windy, hot, or cold.",
+      "accepted": [
+        "It's sunny today.",
+        "It's rainy today.",
+        "It's cloudy today.",
+        "It's windy today.",
+        "It's hot today.",
+        "It's cold today."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Sunny.",
+          "feedback": "Use a full sentence: **It's sunny today.**"
+        }
+      ],
+      "feedback_success": "Good. You described the weather clearly.",
+      "feedback_no_match": "Try: **It's sunny today.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C20-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe two things about the weather",
+      "situation": "Imagine a bright, warm day.",
+      "goal": "Say the sky condition and the temperature.",
+      "phrase_bank": [
+        "It's sunny today.",
+        "It's hot today."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "How's the weather?",
+          "audio": {
+            "text": "How's the weather?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say sunny",
+            "required": true,
+            "accepted": [
+              "It's sunny.",
+              "It's sunny today."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Sunny.",
+                "feedback": "Use a full sentence: **It's sunny today.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's sunny today.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "And is it hot or cold?",
+          "audio": {
+            "text": "And is it hot or cold?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say hot",
+            "required": true,
+            "accepted": [
+              "It's hot.",
+              "It's hot today."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hot.",
+                "feedback": "Use a full sentence: **It's hot today.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's hot today.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You described both the conditions and temperature.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

@@ -1,0 +1,566 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C26-L05",
+  "chapter_id": "A1-C26",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Keeping a Short Conversation Going",
+  "learner_promise": "Show that you can react, ask back, and ask one simple follow-up.",
+  "micro_objective": "Demonstrate the Chapter 26 can-do through reaction choice, return questions, familiar follow-ups, listening, and a short conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Really?",
+    "That's nice.",
+    "Me too.",
+    "What about you?",
+    "And you?",
+    "Do you like...?",
+    "Can you...?",
+    "Did you...?",
+    "See you later."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 26 checkpoint.",
+    "recap": [
+      "show interest",
+      "return a question",
+      "ask one related follow-up",
+      "keep a familiar conversation moving",
+      "finish naturally"
+    ],
+    "next_preview": "Next: Chapter 27 — When Something Goes Wrong",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C26-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 26 checkpoint",
+      "subtitle": "Keeping a Short Conversation Going",
+      "body": "Check a few conversation strategies, then keep one short conversation going."
+    },
+    {
+      "id": "A1-C26-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What does the speaker do after answering?",
+      "stimulus": {
+        "audio": {
+          "text": "I was at home yesterday. And you?",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "returns the question",
+          "correct": true,
+          "feedback": "Correct. **What about you?** gives the other person a turn."
+        },
+        {
+          "text": "ends the conversation",
+          "correct": false,
+          "feedback": "The speaker keeps the conversation going."
+        },
+        {
+          "text": "asks for directions",
+          "correct": false,
+          "feedback": "This is a return question, not a directions question."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C26-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia says: “I like coffee.” You like coffee too. Which reaction fits best?",
+      "options": [
+        {
+          "text": "Me too.",
+          "correct": true,
+          "feedback": "Correct. **Me too.** shows the same positive idea is true for you."
+        },
+        {
+          "text": "Sorry, I'm busy.",
+          "correct": false,
+          "feedback": "That belongs to plans and availability."
+        },
+        {
+          "text": "Where is the café?",
+          "correct": false,
+          "feedback": "That changes the topic to location."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C26-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex says: “I was at home yesterday.” Which question is a simple related follow-up?",
+      "options": [
+        {
+          "text": "Did you watch a film?",
+          "correct": true,
+          "feedback": "Correct. This asks one more simple question about yesterday."
+        },
+        {
+          "text": "How much is this bag?",
+          "correct": false,
+          "feedback": "That changes to shopping."
+        },
+        {
+          "text": "Can I see your passport?",
+          "correct": false,
+          "feedback": "That changes to hotel check-in."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C26-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does “What about you?” do here?",
+      "stimulus": {
+        "audio": {
+          "text": "Do you like films? Yes, I do. What about you?",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "returns the same question",
+          "correct": true,
+          "feedback": "Correct. **And you?** gives the question back to the other person."
+        },
+        {
+          "text": "changes the topic completely",
+          "correct": false,
+          "feedback": "It keeps the same topic."
+        },
+        {
+          "text": "ends the conversation",
+          "correct": false,
+          "feedback": "It invites the other person to answer."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C26-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C26-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C26-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C26-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C26-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A chat at the bus stop",
+      "situation": "You meet Alex at the bus stop in the morning. You talk about yesterday and about things you can do.",
+      "learner_role": "Answer and ask back, react and ask a follow-up, answer about an ability and ask back, show interest, and finish naturally.",
+      "goal": "Show that you can keep a short conversation going on familiar topics with a new person.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly neighbour at the bus stop."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I watched a film. What about you?",
+        "I was at home yesterday. And you?",
+        "Really?",
+        "That's nice.",
+        "Me too.",
+        "Did you watch a film?",
+        "Did you play games?",
+        "No, I can't. What about you?",
+        "Yes, I can. What about you?",
+        "See you tomorrow.",
+        "See you later."
+      ],
+      "forbidden_topics": [
+        "long explanations",
+        "reasons",
+        "abstract topics",
+        "new grammar",
+        "complex follow-up questions"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask yesterday",
+          "text": "Hi! What did you do yesterday?",
+          "audio": {
+            "text": "Hi! What did you do yesterday?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer and return question",
+            "required": true,
+            "accepted": [
+              "I (watched a film|played games|visited a friend|worked)[ yesterday]. (What about you?|And you?)",
+              "I was at (home|work)[ yesterday]. (What about you?|And you?)"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I (watched a film|played games|visited a friend|worked)[ yesterday].",
+                "feedback": "Good answer. Now ask back: **I watched a film. What about you?**"
+              },
+              {
+                "pattern": "I was at (home|work)[ yesterday].",
+                "feedback": "Good answer. Now ask back: **I was at home. What about you?**"
+              },
+              {
+                "pattern": "I (watch a film|play games|visit a friend|work). (What about you?|And you?)",
+                "feedback": "Yesterday is past: **I watched a film. What about you?**"
+              },
+              {
+                "pattern": "(What about you?|And you?)",
+                "feedback": "Answer first, then ask back: **I watched a film. What about you?**"
+              }
+            ],
+            "feedback_no_match": "Try: **I watched a film. What about you?**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer yesterday",
+          "text": "I visited a friend.",
+          "audio": {
+            "text": "I visited a friend.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "react and ask follow-up",
+            "required": true,
+            "accepted": [
+              "(Really?|That's nice.|Oh, nice.|Nice.) (Did you (watch a film|play games|visit a friend|work)?|Were you tired?|Were you at home?|Do you like (films|music|reading|games)?)"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Really?|That's nice.|Oh, nice.)",
+                "feedback": "Good reaction. Add a follow-up question: **Really? Did you watch a film?**"
+              },
+              {
+                "pattern": "(Did you (watch a film|play games|visit a friend|work)?|Were you tired?|Were you at home?)",
+                "feedback": "Good question. Add a short reaction first: **Really? Did you watch a film?**"
+              },
+              {
+                "pattern": "(Really?|That's nice.|Oh, nice.) Did you (watched|played|visited) (a film|games|a friend)?",
+                "feedback": "After **did**, use the base form: **Really? Did you watch a film?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Really? Did you watch a film?**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer and ask ability",
+          "text": "No, I didn't. Can you cook?",
+          "audio": {
+            "text": "No, I didn't. Can you cook?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer ability and return question",
+            "required": true,
+            "accepted": [
+              "Yes, I can. (What about you?|And you?)",
+              "No, I can't. (What about you?|And you?)",
+              "Yes, I can cook. (What about you?|And you?)",
+              "No, I can't cook. (What about you?|And you?)"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Yes, I can.|No, I can't.)",
+                "feedback": "Good answer. Say the whole reply: **No, I can't. What about you?**"
+              },
+              {
+                "pattern": "(Yes.|No.) (What about you?|And you?)",
+                "feedback": "Use the full short answer: **No, I can't. What about you?**"
+              },
+              {
+                "pattern": "(Yes, I do.|No, I don't.) (What about you?|And you?)",
+                "feedback": "Answer a **can** question with **can**: **No, I can't. What about you?**"
+              }
+            ],
+            "feedback_no_match": "Answer, then ask back: **No, I can't. What about you?**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer ability",
+          "text": "No, I can't. But I can drive.",
+          "audio": {
+            "text": "No, I can't. But I can drive.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "show interest",
+            "required": true,
+            "accepted": [
+              "Really?",
+              "That's nice.",
+              "Oh, nice.",
+              "Nice.",
+              "Me too."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Okay.|Yes.)",
+                "feedback": "Use one of the chapter reactions, for example **That's nice.**"
+              },
+              {
+                "pattern": "(Good.|Great.)",
+                "feedback": "Use one of the chapter reactions, for example **That's nice.**"
+              }
+            ],
+            "feedback_no_match": "Say: **That's nice.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Okay. See you tomorrow!",
+          "audio": {
+            "text": "Okay. See you tomorrow!",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "close naturally",
+            "required": true,
+            "accepted": [
+              "See you tomorrow.",
+              "See you later.",
+              "See you.",
+              "Goodbye.",
+              "Bye.",
+              "See you tomorrow. Goodbye.",
+              "Okay, see you (tomorrow|later)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hi.",
+                "feedback": "That starts a conversation. Finish with **See you tomorrow.**"
+              },
+              {
+                "pattern": "Thank you.",
+                "feedback": "Finish with a goodbye: **See you tomorrow.**"
+              }
+            ],
+            "feedback_no_match": "Say: **See you tomorrow.**"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct familiar phrase that performs the same conversation move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner answered and returned a question",
+        "learner reacted and asked one familiar follow-up",
+        "learner returned another question",
+        "learner used a short interest reaction",
+        "learner closed naturally"
+      ],
+      "not_required": [
+        "long answers",
+        "reasons",
+        "new vocabulary",
+        "advanced follow-up questions"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You kept a conversation going on new topics: you reacted, asked back, and asked a follow-up question."
+        ],
+        "improvement": [
+          {
+            "when": "return question missing",
+            "text": "After your answer, add **What about you?**"
+          },
+          {
+            "when": "reaction or follow-up missing",
+            "text": "Try **Really? Did you watch a film?**"
+          },
+          {
+            "when": "closing missing",
+            "text": "Finish with **See you tomorrow.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C26-L05-S03",
+          "A1-C26-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C26-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C26-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C26-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C26-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can keep a short familiar conversation going naturally."
+    },
+    "passed": {
+      "title": "You can keep a short conversation going",
+      "can_do_list": [
+        "React to what someone says",
+        "Return a question",
+        "Ask one familiar follow-up",
+        "Keep taking turns",
+        "Finish naturally"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 26"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not return a question",
+          "focus_card": "I watched a film. What about you?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer and return question"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not react and ask a follow-up",
+          "focus_card": "Really? Did you watch a film?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "react and ask follow-up"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not show interest",
+          "focus_card": "That's nice.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "show interest"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C26-L05-S02"
+          }
+        }
+      ]
+    }
+  }
+}

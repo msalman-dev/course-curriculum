@@ -1,0 +1,574 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C18-L04",
+  "chapter_id": "A1-C18",
+  "position": 4,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About What You Can Do",
+  "learner_promise": "Show that you can talk simply about abilities.",
+  "micro_objective": "Demonstrate the Chapter 18 can-do through can/can't, ability vocabulary, questions, listening, and a short conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "swim",
+    "cook",
+    "drive",
+    "speak English",
+    "ride a bike",
+    "play football",
+    "I can...",
+    "I can't...",
+    "Can you...?",
+    "Yes, I can.",
+    "No, I can't.",
+    "What can you do?"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 18 checkpoint.",
+    "recap": [
+      "say what you can do",
+      "say what you can't do",
+      "ask Can you...?",
+      "answer ability questions",
+      "ask What can you do?"
+    ],
+    "next_preview": "Next: Chapter 19 — Shopping for What You Need",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C18-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 18 checkpoint",
+      "subtitle": "Talking About What You Can Do",
+      "body": "Check a few ability phrases, then complete a short conversation about skills."
+    },
+    {
+      "id": "A1-C18-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What can Leo do?",
+      "stimulus": {
+        "audio": {
+          "text": "I can ride a bike, but I can't swim.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "ride a bike",
+          "correct": true,
+          "feedback": "Correct. Leo can ride a bike."
+        },
+        {
+          "text": "swim",
+          "correct": false,
+          "feedback": "Leo says he **can't** swim. The answer is **ride a bike**."
+        },
+        {
+          "text": "cook",
+          "correct": false,
+          "feedback": "Leo does not mention cooking. The answer is **ride a bike**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C18-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence says the person does not have the ability?",
+      "options": [
+        {
+          "text": "I can't swim.",
+          "correct": true,
+          "feedback": "Correct. **Can't** shows no ability."
+        },
+        {
+          "text": "I can swim.",
+          "correct": false,
+          "feedback": "That says the person has the ability."
+        },
+        {
+          "text": "I swim.",
+          "correct": false,
+          "feedback": "That describes an action, not ability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C18-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask specifically about cooking. Which question fits?",
+      "options": [
+        {
+          "text": "Can you cook?",
+          "correct": true,
+          "feedback": "Correct. This asks about ability."
+        },
+        {
+          "text": "Do you cook?",
+          "correct": false,
+          "feedback": "That asks more generally about an activity or routine."
+        },
+        {
+          "text": "What do you cook?",
+          "correct": false,
+          "feedback": "That asks about food, not ability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C18-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Can Alex cook?",
+      "stimulus": {
+        "audio": {
+          "text": "Can you cook? No, I can't.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "no",
+          "correct": true,
+          "feedback": "Correct. Alex says **No, I can't.**"
+        },
+        {
+          "text": "yes",
+          "correct": false,
+          "feedback": "Alex says **No, I can't.** He cannot cook."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C18-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C18-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C18-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C18-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C18-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A plan for Saturday",
+      "situation": "Maya has a plan for Saturday at the park. She asks what you can do, then you ask her one question.",
+      "learner_role": "Say one thing you can do, answer two questions about abilities, and ask Maya about one skill.",
+      "goal": "Show that you can talk about abilities with can and can't in a new situation.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A friend making a plan for Saturday."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I can swim.",
+        "I can cook.",
+        "I can drive.",
+        "I can speak English.",
+        "I can ride a bike.",
+        "I can play football.",
+        "I can't...",
+        "Yes, I can.",
+        "No, I can't.",
+        "Can you swim?",
+        "Can you cook?",
+        "Can you drive?",
+        "Can you ride a bike?",
+        "Can you play football?",
+        "Can you speak English?"
+      ],
+      "forbidden_topics": [
+        "advanced skills",
+        "qualifications",
+        "professional experience",
+        "complex explanations"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask open",
+          "text": "Hi! On Saturday we go to the park. What can you do?",
+          "audio": {
+            "text": "Hi! On Saturday we go to the park. What can you do?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state one ability",
+            "required": true,
+            "accepted": [
+              "I can (swim|cook|drive|speak English|ride a bike|play football).",
+              "I can (swim|cook|drive|speak English|ride a bike|play football) and (swim|cook|drive|speak English|ride a bike|play football).",
+              "I can (swim|cook|drive|speak English|ride a bike|play football), but I can't (swim|cook|drive|speak English|ride a bike|play football)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(swim|cook|drive|speak English|ride a bike|play football).",
+                "feedback": "Use a full sentence: **I can swim.**"
+              },
+              {
+                "pattern": "I (swim|cook|drive|speak English|ride a bike|play football).",
+                "feedback": "Add **can**: **I can swim.**"
+              },
+              {
+                "pattern": "I can to (swim|cook|drive|speak English|ride a bike|play football).",
+                "feedback": "No **to** after can: **I can swim.**"
+              },
+              {
+                "pattern": "I can (swimming|cooking|driving|riding a bike|playing football).",
+                "feedback": "No **-ing** after can: **I can swim.**"
+              },
+              {
+                "pattern": "I can't (swim|cook|drive|speak English|ride a bike|play football).",
+                "feedback": "Say one thing you **can** do: **I can swim.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I can swim.**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask cycling",
+          "text": "Nice! Can you ride a bike?",
+          "audio": {
+            "text": "Nice! Can you ride a bike?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer cycling",
+            "required": true,
+            "accepted": [
+              "Yes, I can.",
+              "No, I can't.",
+              "Yes, I can ride a bike.",
+              "No, I can't ride a bike."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the full short answer: **Yes, I can.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use the full short answer: **No, I can't.**"
+              },
+              {
+                "pattern": "Yes, I do.",
+                "feedback": "Answer a **can** question with **can**: **Yes, I can.**"
+              },
+              {
+                "pattern": "No, I don't.",
+                "feedback": "Answer a **can** question with **can**: **No, I can't.**"
+              },
+              {
+                "pattern": "(I can.|I can't.)",
+                "feedback": "Say the full short answer: **Yes, I can.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I can.** or **No, I can't.**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask swimming",
+          "text": "And can you swim?",
+          "audio": {
+            "text": "And can you swim?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer swimming",
+            "required": true,
+            "accepted": [
+              "Yes, I can.",
+              "No, I can't.",
+              "Yes, I can swim.",
+              "No, I can't swim."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the full short answer: **Yes, I can.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use the full short answer: **No, I can't.**"
+              },
+              {
+                "pattern": "Yes, I do.",
+                "feedback": "Answer a **can** question with **can**: **Yes, I can.**"
+              },
+              {
+                "pattern": "No, I don't.",
+                "feedback": "Answer a **can** question with **can**: **No, I can't.**"
+              },
+              {
+                "pattern": "(I can.|I can't.)",
+                "feedback": "Say the full short answer: **Yes, I can.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I can.** or **No, I can't.**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "invite question",
+          "text": "Okay. Now ask me one question.",
+          "audio": {
+            "text": "Okay. Now ask me one question.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Maya one ability",
+            "required": true,
+            "accepted": [
+              "Can you (swim|cook|drive|speak English|ride a bike|play football)?",
+              "[And you?] Can you (swim|cook|drive|speak English|ride a bike|play football)?",
+              "Maya, can you (swim|cook|drive|speak English|ride a bike|play football)?",
+              "Can you (swim|cook|drive|speak English|ride a bike|play football), Maya?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You can (swim|cook|drive|speak English|ride a bike|play football)?",
+                "feedback": "Use the question order: **Can you cook?**"
+              },
+              {
+                "pattern": "Do you (swim|cook|drive|speak English|ride a bike|play football)?",
+                "feedback": "Ask about ability with **can**: **Can you cook?**"
+              },
+              {
+                "pattern": "What can you do?",
+                "feedback": "Ask about one skill: **Can you cook?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Can you cook?**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "answer",
+          "text": "No, I can't. But I can cook!",
+          "audio": {
+            "text": "No, I can't. But I can cook!",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "Great. See you on Saturday.",
+          "audio": {
+            "text": "Great. See you on Saturday.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught ability phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner stated one ability",
+        "learner answered two Can you...? questions",
+        "learner asked Maya one ability question"
+      ],
+      "not_required": [
+        "real abilities",
+        "advanced vocabulary",
+        "reasons or explanations"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described a skill, answered ability questions, and asked about a skill in a new situation."
+        ],
+        "improvement": [
+          {
+            "when": "ability statement failed",
+            "text": "Use **I can swim.** or another taught ability."
+          },
+          {
+            "when": "short answer failed",
+            "text": "Use **Yes, I can.** or **No, I can't.**"
+          },
+          {
+            "when": "question failed",
+            "text": "Use **Can you cook?** or another taught skill."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C18-L04-S03",
+          "A1-C18-L04-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C18-L04-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C18-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C18-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C18-L04-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can talk simply about abilities and ask another person about theirs."
+    },
+    "passed": {
+      "title": "You can talk about what you can do",
+      "can_do_list": [
+        "Say what you can do",
+        "Say what you can't do",
+        "Ask Can you...?",
+        "Answer Yes, I can. or No, I can't.",
+        "Ask about another person's ability"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 18"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not answer an ability question",
+          "focus_card": "Yes, I can.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer swimming"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not state an ability",
+          "focus_card": "I can swim.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "state one ability"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask an ability question",
+          "focus_card": "Can you cook?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask Maya one ability"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C18-L04-S02"
+          }
+        }
+      ]
+    }
+  }
+}

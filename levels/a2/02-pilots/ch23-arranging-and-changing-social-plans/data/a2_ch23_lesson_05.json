@@ -1,0 +1,546 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C23-L05",
+  "chapter_id": "A2-C23",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Replanning an Event",
+  "learner_promise": "Negotiate a change and close with a clear agreement",
+  "micro_objective": "Negotiate a change and close with a clear agreement",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C22: making simple plans",
+    "A2-C20: intentions and confirmed arrangements",
+    "A2-C22: exchanging clear messages",
+    "C23-L01: inviting with would like to / let's",
+    "C23-L02: accepting or declining politely",
+    "C23-L03: alternative time with how about + -ing",
+    "C23-L04: confirming who/when/where"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Negotiate a change and close with a clear agreement",
+    "recap": [
+      "invite with a clear plan",
+      "respond kindly to a refusal",
+      "suggest another time or place",
+      "confirm who, when and where"
+    ],
+    "next_preview": "Making a Plan That Works",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 23 · Lesson 5",
+      "title": "Replanning an Event",
+      "subtitle": "Plan a board-game evening with a friend who suddenly cannot use the first time or meeting place.",
+      "features": [
+        "Meet the situation",
+        "Notice and practise useful English",
+        "Use it to complete a real task"
+      ],
+      "image": {
+        "id": "a2-c23-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Original warm, everyday scene with Maya and Mia and Leo making social plans using an unreadable calendar or phone. Cheerful, natural gestures and realistic setting; no legible text in the image. No text in the image.",
+        "characters": [
+          "maya",
+          "mia",
+          "leo"
+        ]
+      },
+      "id": "A2-C23-L05-S01"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your friend has other plans on Friday. What is a kind next move?",
+      "options": [
+        {
+          "text": "Repeat Friday at six more loudly.",
+          "correct": false,
+          "feedback": "That ignores their unavailability."
+        },
+        {
+          "text": "Ask whether Saturday works and suggest a specific time.",
+          "correct": true,
+          "feedback": "This respects the refusal and continues the plan."
+        },
+        {
+          "text": "End the conversation without checking alternatives.",
+          "correct": false,
+          "feedback": "They may still be able to meet another day."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C23-L05-S02"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Suggest a new day without a command.",
+      "mode": "words",
+      "items": [
+        "on",
+        "How",
+        "Saturday",
+        "about",
+        "four?",
+        "at",
+        "meeting"
+      ],
+      "correct_orders": [
+        [
+          "How",
+          "about",
+          "meeting",
+          "on",
+          "Saturday",
+          "at",
+          "four?"
+        ]
+      ],
+      "feedback_correct": "Good — **How about meeting on Saturday at four?**",
+      "feedback_incorrect": "Recheck the order and punctuation: **How about meeting on Saturday at four?**",
+      "id": "A2-C23-L05-S03"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Replanning an Event",
+      "scenario_id": "A2-C23-AI-01",
+      "useful_language": [
+        "Would you like to ...?",
+        "How about meeting ...?",
+        "Could we ... instead?",
+        "That works for me."
+      ],
+      "id": "A2-C23-L05-S04"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C23-AI-01",
+      "id": "A2-C23-L05-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The community room is closed Saturday. Where did you agree to meet?",
+      "options": [
+        {
+          "text": "At a café nobody mentioned.",
+          "correct": false,
+          "feedback": "Keep the confirmed location."
+        },
+        {
+          "text": "At the covered park tables.",
+          "correct": true,
+          "feedback": "That is the available place."
+        },
+        {
+          "text": "Inside the closed community room.",
+          "correct": false,
+          "feedback": "The room is not available then."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C23-L05-S06"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell another friend the final plan",
+      "prompt": "Tell Alex that the board-game meeting is now Saturday at four at the covered park tables, and Leo is coming.",
+      "secondary_text": null,
+      "accepted": [
+        "[(So|OK|Alex)] we are (meeting|playing board games|playing games|playing) [now] (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [(for board games|to play board games)] (and Leo is coming [(too|with us)]|Leo is coming [(too|with us)]|Leo will come [too]|and Leo will come [too]|with Leo|and Leo is joining us|Leo is joining us [too])",
+        "[(So|OK|Alex)] the (board-game|board game|board games|game) (evening|meeting|night) is [now] (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [now] (and Leo is coming [(too|with us)]|Leo is coming [(too|with us)]|Leo will come [too]|and Leo will come [too]|with Leo|and Leo is joining us|Leo is joining us [too])",
+        "[(So|OK|Alex)] (Leo is coming [too]|Leo will come [too]) [and] we are (meeting|playing board games) (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday))"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(So|OK)] (we are (meeting|playing board games)|the (board-game|board game|board games|game) (evening|meeting|night) is) [now] (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [(for board games|to play board games)]",
+          "feedback": "Good plan! Tell Alex who is coming too: **We’re meeting at the covered park tables on Saturday at four, and Leo is coming.**"
+        },
+        {
+          "pattern": "[(So|OK)] (we are (meeting|playing board games)|the (board-game|board game|board games|game) (evening|meeting|night) is) [now] ([on] Friday [at (six|6)] [in the community room]|in the community room [on Saturday] [at (four|4)]) [(and Leo is coming [(too|with us)]|Leo is coming [(too|with us)]|Leo will come [too]|and Leo will come [too]|with Leo|and Leo is joining us|Leo is joining us [too])]",
+          "feedback": "That’s the old plan. Use the new time and place: **We’re meeting at the covered park tables on Saturday at four, and Leo is coming.**"
+        },
+        {
+          "pattern": "Leo (might|may) come [(sometime|later)]",
+          "feedback": "Tell Alex the final day, time and place, and that Leo is coming: **We’re meeting at the covered park tables on Saturday at four, and Leo is coming.**"
+        }
+      ],
+      "feedback_success": "That communicates the plan clearly and politely.",
+      "feedback_no_match": "Tell Alex the final plan: **We’re meeting at the covered park tables on Saturday at four, and Leo is coming.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Saturday four · covered park tables · Leo"
+      },
+      "situation": "Tell Alex that the board-game meeting is now Saturday at four at the covered park tables, and Leo is coming.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "What is the final board-game plan?",
+          "speaker": "alex"
+        }
+      },
+      "id": "A2-C23-L05-S07"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Finish with an agreement",
+      "prompt": "A friend suggests Saturday at four at the covered park tables; you are free. Send a one-sentence agreement.",
+      "secondary_text": null,
+      "accepted": [
+        "[(Great|Yes|OK|Perfect)] [on] (Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|(four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] on Saturday) at [the] [covered] park tables (works for me|is fine [for me]|is good for me|is perfect|is great)",
+        "[(Great|Yes|OK|Perfect)] That (works|is fine|sounds good|sounds great) [for me] [See you] (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday))",
+        "[(Great|Yes|OK|Perfect)] [That works for me] (let's|let us|I will|I'll|we can) meet (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday))"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[Sorry] (I can't|I cannot) (make Saturday|come)",
+          "feedback": "You are free, so agree to the plan: **Saturday at four at the covered park tables works for me.**"
+        },
+        {
+          "pattern": "See you (sometime|later|soon)",
+          "feedback": "Confirm the exact time and place: **Saturday at four at the covered park tables works for me.**"
+        },
+        {
+          "pattern": "[(Great|Yes|OK)] That (works|is fine|sounds good) [for me]",
+          "feedback": "Good! Add the day, time and place: **That works for me. See you at the covered park tables on Saturday at four!**"
+        },
+        {
+          "pattern": "[(Great|Yes|OK)] [That works for me] [(See you|let's meet)] ([on] Friday|in the community room) [at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]]",
+          "feedback": "That’s the old plan. Agree to the new one: **Saturday at four at the covered park tables works for me.**"
+        }
+      ],
+      "feedback_success": "That communicates the plan clearly and politely.",
+      "feedback_no_match": "Agree and repeat the plan: **Saturday at four at the covered park tables works for me.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "works for me · Saturday four · covered park tables"
+      },
+      "id": "A2-C23-L05-S08"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Why is it useful to repeat the final details?",
+      "options": [
+        {
+          "text": "Everyone knows the agreed time and place.",
+          "correct": true,
+          "feedback": "Exactly — a final check prevents confusion."
+        },
+        {
+          "text": "It replaces the need to accept the invitation.",
+          "correct": false,
+          "feedback": "A clear acceptance is still important."
+        },
+        {
+          "text": "It makes a friendly plan sound official.",
+          "correct": false,
+          "feedback": "The goal is clarity, not formality."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C23-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C23-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A board-game evening gets a new plan",
+      "situation": "The learner is making a friendly board-game plan with Mia. Mia is away Friday evening; the indoor room is closed Saturday. They must settle Saturday at four at the covered park tables and include Leo.",
+      "learner_role": "Friend organising a small board-game meet-up.",
+      "goal": "Invite Mia, respond kindly to two realistic constraints, suggest workable changes, and confirm the final plan.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "Friend and scripted conversation partner; follows the stated availability and constraints."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Would you like to ...?",
+        "I’d love to, but ...",
+        "How about meeting ...?",
+        "Could we ... instead?",
+        "That works for me.",
+        "So we’re meeting ...?"
+      ],
+      "forbidden_topics": [
+        "unrestricted AI chat",
+        "advanced negotiation language",
+        "new grammar beyond A2"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I heard you’re planning a board-game evening. What is the plan for Friday?",
+          "audio": {
+            "text": "I heard you’re planning a board-game evening. What is the plan for Friday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "invite with activity and context",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hey|Hello)] [(Mia|Leo|Alex)] Would you like to (join|come to) (our|a|my|the) (board-game|board game|board games|game) (evening|night) (([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]) [in the community room]|in the community room ([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]))",
+              "[(Hi|Hey|Hello)] [(Mia|Leo|Alex)] Would you like to (play board games|come and play board games|come to play board games) [with (me|us)] (([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]) [in the community room]|in the community room ([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]))",
+              "[(Hi|Hey|Hello)] [(Mia|Leo|Alex)] Let's play board games [together] (([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]) [in the community room]|in the community room ([on] Friday [evening] at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)]|at (six|6|6 00|6.00|6pm|6p.m.|6 00pm|6.00pm) [(p.m.|pm|o'clock)] [on] Friday [evening]))"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Hi|Hey|Hello)] [(Mia|Leo|Alex)] (Would you like to (join|come to) (our|a|my|the) (board-game|board game|board games|game) (evening|night)|Would you like to play board games [with (me|us)]|Let's play board games) [[on] Friday [evening]] [in the community room]",
+                "feedback": "Good invitation! Add the time: **Would you like to join our board-game evening on Friday at six in the community room?**"
+              },
+              {
+                "pattern": "You (have to|must) come [on Friday] [at six]",
+                "feedback": "That sounds like an order. Make a friendly invitation: **Would you like to join our board-game evening on Friday at six in the community room?**"
+              },
+              {
+                "pattern": "(Let us|Let's) do something (sometime|some day)",
+                "feedback": "Name the game evening and a time: **Would you like to join our board-game evening on Friday at six in the community room?**"
+              }
+            ],
+            "feedback_no_match": "Invite Mia with the event and the time: **Would you like to join our board-game evening on Friday at six in the community room?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Thanks for inviting me. I’d love to, but I’m visiting my grandparents on Friday evening. I’m free on Saturday afternoon.",
+          "audio": {
+            "text": "Thanks for inviting me. I’d love to, but I’m visiting my grandparents on Friday evening. I’m free on Saturday afternoon.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "acknowledge refusal and suggest available alternative",
+            "required": true,
+            "accepted": [
+              "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] How about (meeting|playing [board games]|doing it|having it|making it) ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) [instead] [then]",
+              "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] Could we (do|meet|play [board games]|have it|make it) ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) [instead] [then]",
+              "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] Let's (meet|play [board games]|do|have it|make it) ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) [instead] [then]",
+              "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] (How about|What about) Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [instead] [then]"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] (Then come|Let's meet|How about meeting|Could we meet|Come) [on] Friday [at (six|6)]",
+                "feedback": "Mia is busy on Friday. Choose Saturday: **No problem. How about meeting on Saturday at four?**"
+              },
+              {
+                "pattern": "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] (How about (meeting|playing)|Could we (do|meet|play)|Let's (meet|play)) [on] Saturday [afternoon] [instead] [then]",
+                "feedback": "Good! Mia is free on Saturday afternoon. Give a time: **No problem. How about meeting on Saturday at four?**"
+              },
+              {
+                "pattern": "[(No problem|Of course|That's fine|That is fine|OK|Okay|I understand|Oh I see|Don't worry|Sure|Oh)] How about (meet|play) [board games] ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)",
+                "feedback": "After how about, use -ing: **No problem. How about meeting on Saturday at four?**"
+              },
+              {
+                "pattern": "I (will|won't) never invite you again",
+                "feedback": "Accept the reason kindly and offer another time: **No problem. How about meeting on Saturday at four?**"
+              }
+            ],
+            "feedback_no_match": "Accept her reason and suggest another time: **No problem. How about meeting on Saturday at four?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Saturday at four works, but the community room is closed on Saturdays. The covered park tables are free.",
+          "audio": {
+            "text": "Saturday at four works, but the community room is closed on Saturdays. The covered park tables are free.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "resolve changed meeting place",
+            "required": true,
+            "accepted": [
+              "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] How about (meeting|playing [board games]) at [the] [covered] park tables [on Saturday] [instead [of the community room]]",
+              "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] (Let's|We can|Let us) (meet|play [board games]) at [the] [covered] park tables [on Saturday] [instead [of the community room]]",
+              "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] Could we (do|meet at|play at|use) [the] [covered] park tables [on Saturday] [instead [of the community room]]",
+              "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] [the] [covered] park tables (are|is) (fine|good|great|OK|perfect) [for me] [(Let's meet there|See you there)]"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] (Let's meet|How about meeting|We can meet|Let's play) in the [closed] community room [on Saturday]",
+                "feedback": "The room is closed on Saturday. Choose the park tables: **How about meeting at the covered park tables instead?**"
+              },
+              {
+                "pattern": "[(OK|Then)] We (can|could) meet somewhere [else]",
+                "feedback": "Name the new place clearly: **How about meeting at the covered park tables instead?**"
+              },
+              {
+                "pattern": "[(OK|Oh|No problem|Great|Good idea|Sure|Oh no|Then)] How about meet at [the] [covered] park tables [instead]",
+                "feedback": "After how about, use -ing: **How about meeting at the covered park tables instead?**"
+              }
+            ],
+            "feedback_no_match": "Choose the place that is free: **How about meeting at the covered park tables instead?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Great. Leo says he can come too. Can you repeat the final plan for all of us?",
+          "audio": {
+            "text": "Great. Leo says he can come too. Can you repeat the final plan for all of us?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm who when where",
+            "required": true,
+            "accepted": [
+              "[(OK|Great|So)] [So] (we are (meeting|playing board games|playing) with Leo|Leo you and I are (meeting|playing board games)|you Leo and I are (meeting|playing board games)|the three of us are (meeting|playing board games)|you me and Leo are (meeting|playing board games)) (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [for board games] [right]",
+              "[(OK|Great|So)] [So] we are (meeting|playing board games) (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [(for board games|to play board games)] (and Leo is coming [(too|with us)]|Leo is coming [(too|with us)]|Leo will come [too]|and Leo will come [too]|with Leo|and Leo is joining us|Leo is joining us [too]) [right]",
+              "[(OK|Great|So)] (Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|(four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] on Saturday) [at] [the] [covered] park tables with Leo [That works for me]"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(OK|Great|So)] [So] we are (meeting|playing board games) (([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday) at [the] [covered] park tables|at [the] [covered] park tables ([on] Saturday at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)]|at (four|4|4 00|4.00|4pm|4p.m.|4 00pm|4.00pm) [(p.m.|pm|o'clock)] [on] Saturday)) [(for board games|to play board games)] [right]",
+                "feedback": "Good details! Add who is coming: **So we’re playing board games with Leo on Saturday at four at the covered park tables?**"
+              },
+              {
+                "pattern": "[(OK|So)] See you [on] Friday [at (six|6)] in the community room",
+                "feedback": "That’s the old time and place. Use the new plan: **So we’re playing board games with Leo on Saturday at four at the covered park tables?**"
+              },
+              {
+                "pattern": "[(OK|So)] (See you|we are meeting) at (the tables|[the] [covered] park tables) [with Leo]",
+                "feedback": "Add the day and time too: **So we’re playing board games with Leo on Saturday at four at the covered park tables?**"
+              }
+            ],
+            "feedback_no_match": "Repeat the whole plan: who, when and where: **So we’re playing board games with Leo on Saturday at four at the covered park tables?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Great, we have a clear plan now. See you there!",
+          "audio": {
+            "text": "Great, we have a clear plan now. See you there!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another natural meaning-equivalent A2 sentence",
+          "response": "Accept appropriate wording only if it preserves the required details and communicative intent; continue."
+        },
+        {
+          "when": "learner needs help",
+          "response": "Give one small cue, then a contextual near-miss correction if needed; retry only the missing move."
+        }
+      ],
+      "success_criteria": [
+        "make an invitation with event and time",
+        "respond kindly to a refusal",
+        "choose a suitable new place",
+        "confirm the complete final plan"
+      ],
+      "not_required": [
+        "perfect accent",
+        "long speeches",
+        "advanced formal writing"
+      ],
+      "can_do_rubric": {
+        "3": "Invites, responds to a change and confirms a workable plan independently with accurate details.",
+        "2": "Completes the essential social-planning moves with limited support or a successful repair.",
+        "1": "Needs substantial prompting or leaves a key detail or agreement unresolved.",
+        "0": "Cannot complete the essential invitation/replanning exchange."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You proposed a workable change and checked the final plan."
+        ],
+        "improvement": [
+          {
+            "when": "invitation unclear",
+            "text": "Name the activity and suggest a day or time when you invite someone."
+          },
+          {
+            "when": "reason missing",
+            "text": "Use a short, genuine reason when a time does not work."
+          },
+          {
+            "when": "alternative incomplete",
+            "text": "Offer an available time rather than repeating the unavailable one."
+          },
+          {
+            "when": "agreement incomplete",
+            "text": "Finish by checking the agreed day, time and meeting place."
+          }
+        ]
+      }
+    }
+  ]
+}

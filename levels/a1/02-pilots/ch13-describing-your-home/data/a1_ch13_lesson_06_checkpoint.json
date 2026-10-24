@@ -1,0 +1,629 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C13-L06",
+  "chapter_id": "A1-C13",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Describing Your Home",
+  "learner_promise": "Show that you can describe a simple home and say where common things are.",
+  "micro_objective": "Demonstrate the Chapter 13 can-do through room vocabulary, there is/are, home questions, place phrases, listening, and a short conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "house",
+    "flat",
+    "kitchen",
+    "bathroom",
+    "bedroom",
+    "living room",
+    "there is",
+    "there are",
+    "Is there...?",
+    "Are there...?",
+    "bed",
+    "sofa",
+    "table",
+    "fridge",
+    "lamp",
+    "in",
+    "on",
+    "under",
+    "next to"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 13 checkpoint.",
+    "recap": [
+      "describe rooms",
+      "ask about a home",
+      "say what is in a room",
+      "say where something is"
+    ],
+    "next_preview": "Next: Chapter 14 — Finding Your Way Around Town",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C13-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 13 checkpoint",
+      "subtitle": "Describing Your Home",
+      "body": "Check a few room and location phrases, then describe a simple home in conversation."
+    },
+    {
+      "id": "A1-C13-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What does the house have?",
+      "stimulus": {
+        "audio": {
+          "text": "There is a living room and there is one bedroom.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "a living room and one bedroom",
+          "correct": true,
+          "feedback": "Correct. One living room and one bedroom."
+        },
+        {
+          "text": "a kitchen and two bedrooms",
+          "correct": false,
+          "feedback": "Maya says **a living room** and **one bedroom**."
+        },
+        {
+          "text": "two living rooms",
+          "correct": false,
+          "feedback": "Maya says **a living room** and **one bedroom**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C13-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which question asks about one bathroom?",
+      "options": [
+        {
+          "text": "Is there a bathroom?",
+          "correct": true,
+          "feedback": "Correct. Use **Is there...?** for one."
+        },
+        {
+          "text": "Are there a bathroom?",
+          "correct": false,
+          "feedback": "The correct question is **Is there a bathroom?**"
+        },
+        {
+          "text": "There is a bathroom?",
+          "correct": false,
+          "feedback": "The correct question is **Is there a bathroom?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The bag is below the table. Which sentence fits?",
+      "options": [
+        {
+          "text": "The bag is under the table.",
+          "correct": true,
+          "feedback": "Correct. **Under** means below."
+        },
+        {
+          "text": "The bag is on the table.",
+          "correct": false,
+          "feedback": "The correct answer is **under the table**."
+        },
+        {
+          "text": "The bag is next to the table.",
+          "correct": false,
+          "feedback": "The correct answer is **under the table**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is in the bedroom?",
+      "stimulus": {
+        "audio": {
+          "text": "There is a bed and a lamp in the bedroom.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "a bed and a lamp",
+          "correct": true,
+          "feedback": "Correct. A bed and a lamp."
+        },
+        {
+          "text": "a sofa and a table",
+          "correct": false,
+          "feedback": "Leo says **a bed and a lamp**."
+        },
+        {
+          "text": "a fridge only",
+          "correct": false,
+          "feedback": "Leo says **a bed and a lamp**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C13-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C13-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C13-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C13-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C13-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Describe your house",
+      "situation": "You are describing an imaginary house to Alex. It has a kitchen, a living room, and one bedroom. There is a bed and a lamp in the bedroom. Your keys are under the table.",
+      "learner_role": "Say what kind of home it is, correct Alex about the bedrooms, say what is in the bedroom, say where your keys are, and ask one question about his home.",
+      "goal": "Show that you can describe a home, correct a wrong detail, locate something, and ask about a home.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friend asking about your home."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I live in a house.",
+        "It's a house.",
+        "No, there aren't.",
+        "There is one bedroom.",
+        "There is a bed in the bedroom.",
+        "There is a bed and a lamp in the bedroom.",
+        "They're under the table.",
+        "The keys are under the table.",
+        "Is there a bathroom?",
+        "Is there a bathroom in your home?"
+      ],
+      "forbidden_topics": [
+        "addresses",
+        "rent",
+        "housing costs",
+        "complex furniture descriptions"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask home type",
+          "text": "Do you live in a house or a flat?",
+          "audio": {
+            "text": "Do you live in a house or a flat?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say flat",
+            "required": true,
+            "accepted": [
+              "I live in a house.",
+              "(It's|It is) a house.",
+              "[It's] A house."
+            ],
+            "near_misses": [
+              {
+                "pattern": "House.",
+                "feedback": "Use a full sentence: **It's a house.**"
+              },
+              {
+                "pattern": "(I live in|It's) a flat.",
+                "feedback": "Your home is a house. Say: **I live in a house.**"
+              },
+              {
+                "pattern": "I live in house.",
+                "feedback": "Add **a**: **I live in a house.**"
+              },
+              {
+                "pattern": "In a house.",
+                "feedback": "Say the whole sentence: **I live in a house.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I live in a house.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask bedrooms",
+          "text": "Nice. Are there two bedrooms?",
+          "audio": {
+            "text": "Nice. Are there two bedrooms?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm bedrooms",
+            "required": true,
+            "accepted": [
+              "No, there aren't.",
+              "No, there aren't. There is one bedroom.",
+              "No. There is one bedroom.",
+              "There is one bedroom.",
+              "No, there isn't. There is one bedroom."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Yes, there are.|Yes.)",
+                "feedback": "Your house has one bedroom. Say: **No, there aren't.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use the short answer: **No, there aren't.**"
+              },
+              {
+                "pattern": "No, there (not|no).",
+                "feedback": "Say **aren't**: **No, there aren't.**"
+              },
+              {
+                "pattern": "There are one bedroom.",
+                "feedback": "One bedroom: say **is**: **There is one bedroom.**"
+              },
+              {
+                "pattern": "No, there isn't.",
+                "feedback": "Bedrooms is more than one: say **aren't**: **No, there aren't.**"
+              },
+              {
+                "pattern": "No, one bedroom.",
+                "feedback": "Use a full sentence: **No, there aren't. There is one bedroom.**"
+              }
+            ],
+            "feedback_no_match": "Say: **No, there aren't. There is one bedroom.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask bedroom contents",
+          "text": "Okay. What's in the bedroom?",
+          "audio": {
+            "text": "Okay. What's in the bedroom?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say sofa",
+            "required": true,
+            "accepted": [
+              "There is a (bed|lamp|sofa|table|fridge) and a (bed|lamp|sofa|table|fridge) in the bedroom.",
+              "(There is|There's) a (bed|lamp|sofa|table|fridge) in the bedroom.",
+              "(There is|There's) a (bed|lamp|sofa|table|fridge) and a (bed|lamp|sofa|table|fridge).",
+              "(There is|There's) a (bed|lamp|sofa|table|fridge)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "A (bed|lamp|sofa|table|fridge)[ and a (bed|lamp|sofa|table|fridge)].",
+                "feedback": "Use a full sentence: **There is a bed in the bedroom.**"
+              },
+              {
+                "pattern": "There are a (bed|lamp|sofa|table|fridge).",
+                "feedback": "One thing: say **is**: **There is a bed in the bedroom.**"
+              },
+              {
+                "pattern": "(bed|lamp|sofa|table|fridge).",
+                "feedback": "Use a full sentence: **There is a bed in the bedroom.**"
+              },
+              {
+                "pattern": "There is a (bed|lamp|sofa|table|fridge), a (bed|lamp|sofa|table|fridge).",
+                "feedback": "Join them with **and**: **There is a bed and a lamp in the bedroom.**"
+              },
+              {
+                "pattern": "There are a (bed|lamp|sofa|table|fridge) and a (bed|lamp|sofa|table|fridge)[ in the bedroom].",
+                "feedback": "Say **There is**: **There is a bed and a lamp in the bedroom.**"
+              }
+            ],
+            "feedback_no_match": "Say: **There is a bed in the bedroom.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask keys location",
+          "text": "And where are your keys?",
+          "audio": {
+            "text": "And where are your keys?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "locate phone",
+            "required": true,
+            "accepted": [
+              "(They're|They are) under the table.",
+              "The keys are under the table.",
+              "(It's|It is) under the table.",
+              "My keys are under the table."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Under the table.",
+                "feedback": "Use a full sentence: **They're under the table.**"
+              },
+              {
+                "pattern": "(They're|They are) (on|next to|in) the table.",
+                "feedback": "Your keys are **under** the table: **They're under the table.**"
+              },
+              {
+                "pattern": "They under the table.",
+                "feedback": "Add **are**: **They're under the table.**"
+              },
+              {
+                "pattern": "Keys under the table.",
+                "feedback": "Use a full sentence: **The keys are under the table.**"
+              }
+            ],
+            "feedback_no_match": "Say: **They're under the table.**"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Mia about kitchen",
+            "required": true,
+            "accepted": [
+              "Is there a bathroom[ in your (home|house|flat)]?",
+              "[And you?] Is there a bathroom?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is a bathroom?",
+                "feedback": "Use the question order: **Is there a bathroom?**"
+              },
+              {
+                "pattern": "Are there a bathroom?",
+                "feedback": "One room: say **Is there**: **Is there a bathroom?**"
+              },
+              {
+                "pattern": "Is there a kitchen[ in your (home|house|flat)]?",
+                "feedback": "Ask about the **bathroom**: **Is there a bathroom?**"
+              },
+              {
+                "pattern": "Do you have a bathroom?",
+                "feedback": "Ask with **Is there**: **Is there a bathroom?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is there a bathroom?**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer bathroom",
+          "text": "Yes, there is. It's next to the kitchen.",
+          "audio": {
+            "text": "Yes, there is. It's next to the kitchen.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct taught home sentence matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner identified the home as a house",
+        "learner corrected the bedroom question",
+        "learner described what is in the bedroom",
+        "learner located the keys",
+        "learner asked one Is there...? question"
+      ],
+      "not_required": [
+        "real home information",
+        "addresses",
+        "long descriptions",
+        "extra furniture vocabulary"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described a house, corrected a wrong detail, located your keys, and asked about another home."
+        ],
+        "improvement": [
+          {
+            "when": "plural room answer failed",
+            "text": "Use **No, there aren't.** for a wrong number of rooms."
+          },
+          {
+            "when": "room contents failed",
+            "text": "Use **There is a bed in the bedroom.**"
+          },
+          {
+            "when": "location failed",
+            "text": "Use **They're under the table.**"
+          },
+          {
+            "when": "question failed",
+            "text": "Use **Is there a bathroom?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C13-L06-S03",
+          "A1-C13-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C13-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C13-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C13-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C13-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can describe a simple home and say where common things are."
+    },
+    "passed": {
+      "title": "You can describe your home",
+      "can_do_list": [
+        "Describe rooms",
+        "Ask about a home",
+        "Say what is in a room",
+        "Say where something is"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 13"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not identify the home type",
+          "focus_card": "I live in a house.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "say flat"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not correct the bedroom question",
+          "focus_card": "No, there aren't.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "confirm bedrooms"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe the bedroom",
+          "focus_card": "There is a bed in the bedroom.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "say sofa"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not locate the keys",
+          "focus_card": "They're under the table.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "locate phone"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask about a bathroom",
+          "focus_card": "Is there a bathroom?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask Mia about kitchen"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C13-L06-S02"
+          }
+        }
+      ]
+    }
+  }
+}

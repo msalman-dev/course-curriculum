@@ -1,0 +1,331 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C24-L01",
+  "chapter_id": "A1-C24",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Saying Where You Were Yesterday",
+  "learner_promise": "Say where you were yesterday and answer one simple past question.",
+  "micro_objective": "Use yesterday, last night, was, were, at home, at work, and tired in short exchanges.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "yesterday",
+      "last night",
+      "I was at home yesterday.",
+      "I was at work yesterday.",
+      "Where were you yesterday?",
+      "Were you tired last night?",
+      "Yes, I was.",
+      "No, I wasn't."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "at home",
+    "at work",
+    "tired",
+    "busy"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say where you were yesterday and answer a simple was/were question.",
+    "recap": [
+      "I was at home yesterday.",
+      "Where were you yesterday?",
+      "Were you tired last night?",
+      "Yes, I was."
+    ],
+    "next_preview": "Next: say a few things you did yesterday.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C24-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 24 · Lesson 1",
+      "title": "Saying Where You Were Yesterday",
+      "subtitle": "Use was and were to talk simply about the day before today.",
+      "image": {
+        "id": "a1-c24-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple split scene showing Maya at home on one side and Leo at work on the other, with subtle visual cues that these scenes happened yesterday. Use approved character references. No readable dates, clocks, signs, or text. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Use yesterday and last night",
+        "Say I was...",
+        "Ask Where were you...?"
+      ]
+    },
+    {
+      "id": "A1-C24-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Where were you yesterday?",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Where were you yesterday?",
+          "audio": {
+            "text": "Where were you yesterday?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Where were you yesterday?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I was at work.",
+          "audio": {
+            "text": "I was at work.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "was"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Where were you?",
+          "audio": {
+            "text": "Where were you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I was at home.",
+          "audio": {
+            "text": "I was at home.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C24-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Now or yesterday?",
+      "items": [
+        {
+          "label": "now",
+          "text": "I am at home.",
+          "audio": {
+            "text": "I am at home.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "yesterday",
+          "text": "I was at home.",
+          "audio": {
+            "text": "I was at home.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **was** with I when you talk about a past time such as yesterday."
+    },
+    {
+      "id": "A1-C24-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where was Alex yesterday?",
+      "stimulus": {
+        "audio": {
+          "text": "I was at home yesterday.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "at home",
+          "correct": true,
+          "feedback": "Correct. Alex says **I was at home yesterday.**"
+        },
+        {
+          "text": "at work",
+          "correct": false,
+          "feedback": "Alex says **at home**."
+        },
+        {
+          "text": "at the station",
+          "correct": false,
+          "feedback": "Alex says **at home**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask someone about their location yesterday. Which question fits?",
+      "options": [
+        {
+          "text": "Where were you yesterday?",
+          "correct": true,
+          "feedback": "Yes. Use **were** with you in this past question."
+        },
+        {
+          "text": "Where are you yesterday?",
+          "correct": false,
+          "feedback": "Use the past form: **Where were you yesterday?**"
+        },
+        {
+          "text": "Where was you yesterday?",
+          "correct": false,
+          "feedback": "With **you**, use **were**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep was and were light",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I was at home. Where were you?",
+        "audio": {
+          "text": "I was at home. Where were you?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "weak_forms",
+        "marked_text": "I was at HOME. Where were YOU?"
+      },
+      "tip": "The place and person usually carry more stress than was and were.",
+      "record": true,
+      "accepted": [
+        "I was at home. Where were you?"
+      ],
+      "feedback_clear": "Good. The sentence sounded natural and clear.",
+      "near_misses": [
+        {
+          "pattern": "I at home. Where you?",
+          "feedback": "Include **was** and **were**: **I was at home. Where were you?**"
+        }
+      ],
+      "feedback_no_match": "Say: **I was at home. Where were you?**"
+    },
+    {
+      "id": "A1-C24-L01-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Talk about yesterday evening",
+      "situation": "Use imaginary information about yesterday.",
+      "goal": "Say where you were, then answer a question about last night.",
+      "phrase_bank": [
+        "I was at home yesterday.",
+        "I was at work yesterday.",
+        "Yes, I was.",
+        "No, I wasn't."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Where were you yesterday?",
+          "audio": {
+            "text": "Where were you yesterday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say past location",
+            "required": true,
+            "accepted": [
+              "I was at home yesterday.",
+              "I was at work yesterday.",
+              "I was at home.",
+              "I was at work."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I am at home yesterday.",
+                "feedback": "Use the past form: **I was at home yesterday.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I was at home yesterday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Were you tired last night?",
+          "audio": {
+            "text": "Were you tired last night?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer tired question",
+            "required": true,
+            "accepted": [
+              "Yes, I was.",
+              "No, I wasn't.",
+              "No, I was not."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, I am.",
+                "feedback": "Use the past answer: **Yes, I was.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I was.** or **No, I wasn't.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You talked about where you were and how you felt last night.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

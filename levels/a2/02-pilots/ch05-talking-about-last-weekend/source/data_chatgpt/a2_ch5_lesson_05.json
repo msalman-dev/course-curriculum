@@ -1,0 +1,525 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C05-L05",
+  "chapter_id": "A2-C05",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Catching Up on Monday",
+  "learner_promise": "Ask follow-ups and give two extra details",
+  "micro_objective": "Ask follow-ups and give two extra details",
+  "estimated_minutes": 13,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "weekend notes from a different person"
+    ],
+    "recycled_language": [
+      "A1-C24: first/then/finally and simple past introduction",
+      "A1-C26: conversation follow-ups",
+      "C05-L01: past events",
+      "C05-L02: order",
+      "C05-L03: past questions",
+      "C05-L04: did not/ago"
+    ]
+  },
+  "recycled_language": [
+    "A1-C24: first/then/finally and simple past introduction",
+    "A1-C26: conversation follow-ups",
+    "C05-L01: past events",
+    "C05-L02: order",
+    "C05-L03: past questions",
+    "C05-L04: did not/ago"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask follow-ups and give two extra details",
+    "recap": [],
+    "next_preview": "Sharing a Weekend Story",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C05-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 5 · Lesson 5",
+      "title": "Catching Up on Monday",
+      "subtitle": "Share your weekend story and keep a conversation going.",
+      "features": [
+        "Hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c05-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Leo and Mia meet again at a Monday lunch table; Mia has a phone with a small weekend photo collection. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C05-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the natural past question to start a chat on Monday?",
+      "options": [
+        {
+          "text": "Where did you went tomorrow?",
+          "correct": false,
+          "feedback": "After did use go, and tomorrow is future."
+        },
+        {
+          "text": "What did you do at the weekend?",
+          "correct": true,
+          "feedback": "Yes. That invites a weekend story."
+        },
+        {
+          "text": "What do you doing yesterday?",
+          "correct": false,
+          "feedback": "That is not a natural question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C05-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask what happened after the first event.",
+      "mode": "words",
+      "items": [
+        "that?",
+        "after",
+        "do",
+        "you",
+        "did",
+        "What"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "did",
+          "you",
+          "do",
+          "after",
+          "that?"
+        ]
+      ],
+      "feedback_correct": "Yes: **What did you do after that?**",
+      "feedback_incorrect": "Use this order: **What did you do after that?**"
+    },
+    {
+      "id": "A2-C05-L05-S04",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different weekend",
+      "instruction": "Listen for how Leo continues Mia’s story with a question.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "On Saturday I visited my cousin. Then I bought some bread at the market.",
+          "audio": {
+            "text": "On Saturday I visited my cousin. Then I bought some bread at the market.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Did you go to the park after that?",
+          "audio": {
+            "text": "Did you go to the park after that?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, I didn’t. I stayed at home and watched a film.",
+          "audio": {
+            "text": "No, I didn’t. I stayed at home and watched a film.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "What did you watch?",
+          "audio": {
+            "text": "What did you watch?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "A short comedy film. It was funny.",
+          "audio": {
+            "text": "A short comedy film. It was funny.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C05-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What did Mia do instead of going to the park?",
+      "options": [
+        {
+          "text": "She went to the park in the evening.",
+          "correct": false,
+          "feedback": "Mia says she did not go."
+        },
+        {
+          "text": "She stayed home and watched a film.",
+          "correct": true,
+          "feedback": "Yes. The park was not part of her Saturday."
+        },
+        {
+          "text": "She bought a park ticket.",
+          "correct": false,
+          "feedback": "No such purchase was mentioned."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "No, I didn’t. I stayed at home and watched a film.",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C05-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice — catching up",
+      "scenario_id": "A2-C05-AI-01",
+      "useful_language": [
+        "I visited ... / I bought ...",
+        "After that, I ...",
+        "No, I didn’t ...",
+        "What did you do ...?"
+      ]
+    },
+    {
+      "id": "A2-C05-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C05-AI-01"
+    },
+    {
+      "id": "A2-C05-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a short weekend recap",
+      "prompt": "Saturday: visited a cousin and bought bread. Sunday: stayed at home. Write a two-sentence recap.",
+      "support": {
+        "kind": "keywords",
+        "text": "Saturday visited cousin + bought bread · Sunday stayed home"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I visited my cousin and bought bread on Saturday. On Sunday, I stayed at home.",
+        "On Saturday I visited my cousin. Then I bought bread. On Sunday I stayed home.",
+        "I visited my cousin on Saturday and bought some bread. Finally, I stayed at home on Sunday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I visit my cousin and buy bread on Saturday.",
+          "feedback": "Use the past forms: **I visited my cousin and bought bread on Saturday. On Sunday, I stayed at home.**"
+        },
+        {
+          "pattern": "I stayed home on Saturday and bought bread on Sunday.",
+          "feedback": "Keep the dates correct: **On Saturday I visited my cousin. Then I bought bread. On Sunday I stayed home.**"
+        }
+      ],
+      "feedback_success": "Yes — that answer fits the situation.",
+      "feedback_no_match": "For example: **I visited my cousin and bought bread on Saturday. On Sunday, I stayed at home.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A2-C05-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which follow-up question asks for an extra detail about a trip to the market?",
+      "options": [
+        {
+          "text": "Did you going tomorrow?",
+          "correct": false,
+          "feedback": "This is not a correct past question."
+        },
+        {
+          "text": "Are you buy something yesterday?",
+          "correct": false,
+          "feedback": "That mixes present and past forms."
+        },
+        {
+          "text": "Who did you meet there?",
+          "correct": true,
+          "feedback": "Exactly. It requests a useful detail."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C05-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "Monday at the cafe",
+      "situation": "You saw your cousin on Saturday morning, bought bread at the market later, and watched a film at home on Sunday. You did not go to the park. Mia asks about your weekend.",
+      "learner_role": "You have a simple weekend timeline to share and can ask about a past event.",
+      "goal": "Tell two weekend events in order, correct a mistaken guess and ask a natural follow-up.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly classmate catching up on Monday."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "first/after that",
+        "visited/bought/watched",
+        "didn't go",
+        "What did you do ...?"
+      ],
+      "forbidden_topics": [
+        "present perfect as a required response",
+        "untaught B1 narrative grammar",
+        "unrestricted live LLM conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Tell me about your Saturday. What did you do first?",
+          "audio": {
+            "text": "Tell me about your Saturday. What did you do first?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe first Saturday event",
+            "required": true,
+            "accepted": [
+              "I visited my cousin on Saturday morning.",
+              "First, I visited my cousin.",
+              "I went to see my cousin on Saturday morning."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I visit my cousin every Saturday.",
+                "feedback": "This is one past weekend: **I visited my cousin on Saturday morning.**"
+              },
+              {
+                "pattern": "I bought bread first.",
+                "feedback": "The cousin came first: **First, I visited my cousin.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I visited my cousin on Saturday morning.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "And what happened after that?",
+          "audio": {
+            "text": "And what happened after that?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give next Saturday event",
+            "required": true,
+            "accepted": [
+              "After that, I bought bread at the market.",
+              "Then I bought some bread.",
+              "I bought some bread after visiting my cousin."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I buy bread next.",
+                "feedback": "Use the past form: **Then I bought some bread.**"
+              },
+              {
+                "pattern": "After that I went to the park.",
+                "feedback": "You went to the market: **After that, I bought bread at the market.**"
+              }
+            ],
+            "feedback_no_match": "For example: **After that, I bought bread at the market.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Did you go to the park on Sunday?",
+          "audio": {
+            "text": "Did you go to the park on Sunday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct Sunday assumption",
+            "required": true,
+            "accepted": [
+              "No, I didn’t go to the park. I watched a film at home.",
+              "No, I stayed at home and watched a film.",
+              "I didn't go to the park. I watched a film on Sunday.",
+              "No, I didn't go to the park. I watched a film at home."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, I went to the park.",
+                "feedback": "That was not your plan: **No, I stayed at home and watched a film.**"
+              },
+              {
+                "pattern": "No, I didn't went to the park.",
+                "feedback": "After didn’t, use go: **I didn't go to the park. I watched a film on Sunday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, I didn’t go to the park. I watched a film at home.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Can you ask me about my Sunday?",
+          "audio": {
+            "text": "Can you ask me about my Sunday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask a past follow-up",
+            "required": true,
+            "accepted": [
+              "What did you do on Sunday?",
+              "Where did you go on Sunday?",
+              "Who did you meet on Sunday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What did you did on Sunday?",
+                "feedback": "After did, use do: **What did you do on Sunday?**"
+              },
+              {
+                "pattern": "What do you do every Sunday?",
+                "feedback": "Ask about the past Sunday: **Where did you go on Sunday?**"
+              }
+            ],
+            "feedback_no_match": "For example: **What did you do on Sunday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I met my brother and watched a film. Thanks for asking!",
+          "audio": {
+            "text": "I met my brother and watched a film. Thanks for asking!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner expresses another clear accurate taught answer",
+          "response": "accept matched variants and continue the same communicative move"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use the support ladder on the current move"
+        }
+      ],
+      "success_criteria": [
+        "describe first Saturday event",
+        "give next Saturday event",
+        "correct Sunday assumption",
+        "ask a past follow-up"
+      ],
+      "not_required": [
+        "long narratives",
+        "unrestricted free-form speech",
+        "advanced tenses"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves independently completed with correct event sequence and questions.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only with strong models or hints.",
+        "0": "At least one required move is not completed."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You told events in order and asked a natural past question."
+        ],
+        "improvement": [
+          {
+            "when": "event order wrong",
+            "text": "Use first, after that and finally to keep the timeline clear."
+          },
+          {
+            "when": "did plus a past verb",
+            "text": "After did or didn’t, use the basic form of the verb."
+          },
+          {
+            "when": "missing question",
+            "text": "Ask one clear what, where or who question about the weekend."
+          }
+        ]
+      }
+    }
+  ]
+}

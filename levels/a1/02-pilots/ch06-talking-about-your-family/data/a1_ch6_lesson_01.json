@@ -1,0 +1,363 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C06-L01",
+  "chapter_id": "A1-C06",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Introducing Your Family",
+  "learner_promise": "Learn useful words for the people in a close family.",
+  "micro_objective": "Recognise and use mother, father, sister, brother, parents, and family with This is my... / These are my....",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "family",
+      "mother",
+      "father",
+      "sister",
+      "brother",
+      "parents",
+      "This is my...",
+      "These are my parents."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "my",
+    "This is my...",
+    "These are my..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can introduce close family members.",
+    "recap": [
+      "This is my mother.",
+      "This is my brother.",
+      "These are my parents."
+    ],
+    "next_preview": "Next: ask about brothers and sisters.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C06-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 6 · Lesson 1",
+      "title": "Introducing Your Family",
+      "subtitle": "Meet useful words for a close family.",
+      "image": {
+        "id": "a1-c06-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya looking at a warm, simple family photo album with four clearly different adult and young-adult relatives visible. Use the approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Learn close-family words in context",
+        "Recognise who is who",
+        "Introduce someone with This is my..."
+      ]
+    },
+    {
+      "id": "A1-C06-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Maya's family photo",
+      "instruction": "Listen as Maya points to people in the photo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "This is my mother.",
+          "audio": {
+            "text": "This is my mother.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "mother"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "This is my father.",
+          "audio": {
+            "text": "This is my father.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "father"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "This is my sister.",
+          "audio": {
+            "text": "This is my sister.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "sister"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "This is my brother.",
+          "audio": {
+            "text": "This is my brother.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "brother"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C06-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which word do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "sister",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "sister",
+          "correct": true,
+          "feedback": "Yes. You heard **sister**."
+        },
+        {
+          "text": "mother",
+          "correct": false,
+          "feedback": "You heard **sister**."
+        },
+        {
+          "text": "brother",
+          "correct": false,
+          "feedback": "You heard **sister**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Two people together",
+      "target": {
+        "text": "parents",
+        "audio": {
+          "text": "parents",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "your mother and father",
+      "example": {
+        "text": "my parents",
+        "audio": {
+          "text": "my parents",
+          "speaker": "narrator"
+        }
+      },
+      "note": "**Parents** is plural.",
+      "image": {
+        "id": "a1-c06-l01-s04-parents",
+        "aspect": "1:1",
+        "brief": "A friendly middle-aged woman and man standing together as a pair of parents, simple realistic illustration on a light background. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C06-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your mother and father are your...",
+      "options": [
+        {
+          "text": "parents",
+          "correct": true,
+          "feedback": "Yes. Your mother and father are your **parents**."
+        },
+        {
+          "text": "brother",
+          "correct": false,
+          "feedback": "A brother is one male family member."
+        },
+        {
+          "text": "sister",
+          "correct": false,
+          "feedback": "A sister is one female family member."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One person or two?",
+      "items": [
+        {
+          "label": "one person",
+          "text": "This is my mother.",
+          "audio": {
+            "text": "This is my mother.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "two people",
+          "text": "These are my parents.",
+          "audio": {
+            "text": "These are my parents.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "note": "Use **this is** for one person and **these are** for plural people."
+    },
+    {
+      "id": "A1-C06-L01-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the first part",
+      "instruction": "Listen and repeat the family words.",
+      "model": {
+        "text": "mother · father · sister · brother",
+        "audio": {
+          "text": "mother, father, sister, brother",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**mo**ther · **fa**ther · **sis**ter · **bro**ther"
+      },
+      "tip": "The first part is stronger in these words.",
+      "record": true,
+      "accepted": [
+        "mother father sister brother"
+      ],
+      "feedback_clear": "Good. The first part was clear and strong.",
+      "near_misses": [
+        {
+          "pattern": "mother father sister",
+          "feedback": "Say all four words, with a strong first part."
+        }
+      ],
+      "feedback_no_match": "Say: **mother, father, sister, brother**."
+    },
+    {
+      "id": "A1-C06-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Introduce one person",
+      "situation": "You are showing a practice family photo to Leo.",
+      "partner": {
+        "audio": {
+          "text": "Who is this?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Choose one close-family word.",
+      "support": {
+        "kind": "frame",
+        "text": "This is my ___."
+      },
+      "secondary_text": "Use mother, father, sister, or brother.",
+      "accepted": [
+        "This is my mother.",
+        "This is my father.",
+        "This is my sister.",
+        "This is my brother."
+      ],
+      "near_misses": [
+        {
+          "pattern": "My sister.",
+          "feedback": "Use the full sentence: **This is my sister.**"
+        }
+      ],
+      "feedback_success": "Good. You introduced one family member.",
+      "feedback_no_match": "Try: **This is my sister.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C06-L01-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Introduce two people",
+      "situation": "You are showing the two parents in the photo.",
+      "partner": {
+        "audio": {
+          "text": "And who are they?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Introduce them.",
+      "support": {
+        "kind": "frame",
+        "text": "These are my ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "These are my parents."
+      ],
+      "near_misses": [
+        {
+          "pattern": "This is my parents.",
+          "feedback": "For two people, say **These are my parents.**"
+        }
+      ],
+      "feedback_success": "Great. You introduced your parents.",
+      "feedback_no_match": "Say: **These are my parents.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

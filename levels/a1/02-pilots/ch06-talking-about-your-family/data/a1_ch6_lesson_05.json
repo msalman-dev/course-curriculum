@@ -1,0 +1,319 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C06-L05",
+  "chapter_id": "A1-C06",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Showing Someone Your Family",
+  "learner_promise": "Put the chapter language together in one short conversation.",
+  "micro_objective": "Integrate family vocabulary, sibling questions, he/she, his/her, and age language in a supported family-photo conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "mother",
+    "father",
+    "sister",
+    "brother",
+    "parents",
+    "grandmother",
+    "grandfather",
+    "son",
+    "daughter",
+    "Do you have...?",
+    "Who is he?",
+    "Who is she?",
+    "His name is...",
+    "Her name is...",
+    "He's...",
+    "She's..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can have a short conversation about a family photo.",
+    "recap": [
+      "Who is she? She's my sister.",
+      "Her name is Nora.",
+      "She's 20.",
+      "Do you have a brother? Yes, I do."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 6 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C06-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 6 · Lesson 5",
+      "title": "Showing Someone Your Family",
+      "subtitle": "Use the chapter language in one short conversation.",
+      "image": {
+        "id": "a1-c06-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and the learner viewpoint looking at a simple fictional family photo together on a table; the image clearly contains a young woman and young man as siblings. Use the approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Identify a family member",
+        "Give a name and age",
+        "Answer a simple family question"
+      ]
+    },
+    {
+      "id": "A1-C06-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia asks, “Who is she?” Which answer fits?",
+      "options": [
+        {
+          "text": "She's my sister.",
+          "correct": true,
+          "feedback": "Yes. **She's my sister.**"
+        },
+        {
+          "text": "His name is Adam.",
+          "correct": false,
+          "feedback": "That gives a man's name."
+        },
+        {
+          "text": "Do you have a sister?",
+          "correct": false,
+          "feedback": "That is another question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C06-AI-01",
+      "useful_language": [
+        "She's my sister.",
+        "Her name is Nora.",
+        "She's 20.",
+        "Yes, I do."
+      ]
+    },
+    {
+      "id": "A1-C06-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C06-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C06-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Showing a family photo",
+      "situation": "You are practising with an imaginary family photo. Nora is your sister and she is 20. Adam is your brother and he is 24.",
+      "learner_role": "Pretend the people in the practice photo are your family.",
+      "goal": "Identify family members, give a name and age, and answer one simple family question.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly classmate looking at the practice family photo with you."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "She's my sister.",
+        "Her name is Nora.",
+        "She's 20 years old.",
+        "Yes, I do.",
+        "No, I don't.",
+        "He's my brother.",
+        "His name is Adam.",
+        "He's 24 years old."
+      ],
+      "forbidden_topics": [
+        "appearance",
+        "work",
+        "travel",
+        "shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask female identity",
+          "text": "Who is she?",
+          "audio": {
+            "text": "Who is she?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify sister",
+            "required": true,
+            "accepted": [
+              "She's my sister.",
+              "She is my sister."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My sister.",
+                "feedback": "Use the full answer: **She's my sister.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's my sister.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask name",
+          "text": "What's her name?",
+          "audio": {
+            "text": "What's her name?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give sister name",
+            "required": true,
+            "accepted": [
+              "Her name is Nora.",
+              "Nora."
+            ],
+            "near_misses": [
+              {
+                "pattern": "His name is Nora.",
+                "feedback": "For a woman or girl, say **Her name is Nora.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Her name is Nora.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask age",
+          "text": "How old is she?",
+          "audio": {
+            "text": "How old is she?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give sister age",
+            "required": true,
+            "accepted": [
+              "She's 20 years old.",
+              "She is 20 years old.",
+              "She's 20.",
+              "She is 20."
+            ],
+            "near_misses": [
+              {
+                "pattern": "20.",
+                "feedback": "Use a full answer: **She's 20.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's 20 years old.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask sibling question",
+          "text": "Do you have a brother?",
+          "audio": {
+            "text": "Do you have a brother?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer brother question",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "Yes, I do. I have one brother.",
+              "I have one brother."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, I do.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Nice. Thanks for showing me the photo.",
+          "audio": {
+            "text": "Nice. Thanks for showing me the photo.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct Chapter 6 form with the same meaning",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner identified the sister",
+        "learner gave her name",
+        "learner gave her age",
+        "learner answered the brother question"
+      ],
+      "not_required": [
+        "real family information",
+        "describing appearance"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You identified a family member and added simple details."
+        ],
+        "improvement": [
+          {
+            "when": "his/her confusion",
+            "text": "Use **her** for a woman or girl and **his** for a man or boy."
+          }
+        ]
+      }
+    }
+  ]
+}

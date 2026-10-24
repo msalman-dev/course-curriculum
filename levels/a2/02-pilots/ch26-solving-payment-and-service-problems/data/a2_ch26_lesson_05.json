@@ -1,0 +1,554 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C26-L05",
+  "chapter_id": "A2-C26",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Talking to Customer Service",
+  "learner_promise": "Explain a different payment mistake and answer follow-up questions",
+  "micro_objective": "Explain a new mistake and answer clarification",
+  "estimated_minutes": 13,
+  "support_range": [
+    "S2",
+    "S4"
+  ],
+  "target_language": {
+    "core": [
+      "I paid ...",
+      "The receipt says ...",
+      "Could you check ...?",
+      "I’d like ...",
+      "When will ...?"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C19: paying for purchases",
+    "A1-C27: explaining everyday problems",
+    "A2-C10: requesting returns or replacements",
+    "A2-C24: polite requests and permission",
+    "A2-C22: clear service follow-up messages"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Explain a new mistake and answer clarification",
+    "recap": [
+      "state the charge",
+      "reply to a clarification",
+      "agree next action"
+    ],
+    "next_preview": "Sorting Out a Payment",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 26 · Lesson 5",
+      "title": "Talking to Customer Service",
+      "subtitle": "A café charged more than the price on its menu. Help the customer speak to the worker.",
+      "features": [
+        "Explore a real-life situation",
+        "Notice useful English",
+        "Use English in your own response"
+      ],
+      "image": {
+        "id": "a2-c26-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "A café charged more than the price on its menu. Help the customer speak to the worker. Warm community-shop or service-desk setting. No legible lettering, signs, prices or text baked into the artwork.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "id": "A2-C26-L05-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Park Café sandwich payment",
+      "eyebrow": "Menu and receipt · read",
+      "context": "PARK CAFÉ MENU: Sandwich $7.20. CUSTOMER RECEIPT: One sandwich, CARD, TOTAL $9.20. No other food or drink was ordered. The correct extra amount is $2.00.",
+      "lines": [],
+      "image": {
+        "id": "a2-c26-l05-s02-reading-park-caf-sandwich-payment",
+        "aspect": "3:2",
+        "brief": "Simple illustration of the relevant receipt, account message or payment desk, with the accessible document text kept in the context field. No legible lettering, signs, prices or text baked into the artwork.",
+        "characters": []
+      },
+      "id": "A2-C26-L05-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How much extra money did the café charge?",
+      "options": [
+        {
+          "text": "$7.20.",
+          "correct": false,
+          "feedback": "Seven twenty is the sandwich price."
+        },
+        {
+          "text": "$2.00.",
+          "correct": true,
+          "feedback": "Yes — nine twenty minus seven twenty is two dollars."
+        },
+        {
+          "text": "$9.20.",
+          "correct": false,
+          "feedback": "Nine twenty is the amount charged, not the extra money."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C26-L05-S03"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask the worker politely to check.",
+      "mode": "words",
+      "items": [
+        "my",
+        "please?",
+        "you",
+        "payment,",
+        "Could",
+        "card",
+        "check"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "check",
+          "my",
+          "card",
+          "payment,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Yes — **Could you check my card payment, please?**",
+      "feedback_incorrect": "Put the words in this order: **Could you check my card payment, please?**",
+      "id": "A2-C26-L05-S04"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: At the café counter",
+      "scenario_id": "A2-C26-AI-01",
+      "useful_language": [
+        "I paid by card.",
+        "I was charged $9.20, but it was $7.20.",
+        "I only bought one sandwich.",
+        "Could you check the receipt, please?",
+        "I’d like a refund of the extra $2.",
+        "Will it return to the same card by Friday?"
+      ],
+      "id": "A2-C26-L05-S05"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C26-AI-01",
+      "id": "A2-C26-L05-S06"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "If you have no paper receipt, what is a useful next step?",
+      "options": [
+        {
+          "text": "Say there is no way to check the payment.",
+          "correct": false,
+          "feedback": "The shop can still check a card payment."
+        },
+        {
+          "text": "Ask if the worker can check the card payment on their screen.",
+          "correct": true,
+          "feedback": "Yes — you can ask about another sensible way to check."
+        },
+        {
+          "text": "Ask the worker to give you the full $9.20 immediately.",
+          "correct": false,
+          "feedback": "Only the extra $2 is wrong; a full refund is not the first fair request."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C26-L05-S07"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain the new café mistake",
+      "prompt": "In your own words, explain what you ordered, how much it should cost, and the amount actually charged.",
+      "secondary_text": null,
+      "accepted": [
+        "I bought one sandwich for seven twenty, but my card was charged nine twenty.",
+        "I paid by card for one sandwich. The correct price was seven dollars twenty, but the receipt says nine twenty.",
+        "I only ordered a sandwich, but the café charged me two dollars too much."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I bought a sandwich for nine twenty.",
+          "feedback": "Nine twenty was the incorrect amount, not the menu price."
+        },
+        {
+          "pattern": "The food was bad.",
+          "feedback": "The problem is the wrong price, not the sandwich quality."
+        }
+      ],
+      "feedback_success": "Good — the essential information was clear and polite.",
+      "feedback_no_match": "You can say: **I bought one sandwich for seven twenty, but my card was charged nine twenty.**",
+      "allow_retry": true,
+      "situation": "In your own words, explain what you ordered, how much it should cost, and the amount actually charged.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Please tell me which part of the payment was wrong.",
+          "speaker": "leo"
+        }
+      },
+      "support": {
+        "kind": "keywords",
+        "text": "one sandwich · menu $7.20 · card charged $9.20"
+      },
+      "id": "A2-C26-L05-S08"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Follow up about the café refund",
+      "prompt": "Write a short message confirming the promised correction. Mention the extra amount and when you will check it.",
+      "secondary_text": null,
+      "accepted": [
+        "Thank you. I understand you will return the extra $2 to my card by Friday. I will check then.",
+        "Thanks for checking. I will look for the two-dollar refund on my card on Friday.",
+        "Thank you for correcting my payment. The extra $2 will go back to my card by Friday, right?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Thank you for nine dollars.",
+          "feedback": "Only the extra two dollars is being refunded."
+        },
+        {
+          "pattern": "I will come tomorrow.",
+          "feedback": "The shop promised to return the money to the same card by Friday; confirm that step."
+        }
+      ],
+      "feedback_success": "Clear, polite message with the key details.",
+      "feedback_no_match": "One possible answer: **Thank you. I understand you will return the extra $2 to my card by Friday. I will check then.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "thank you · $2 · same card · Friday"
+      },
+      "id": "A2-C26-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C26-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A sandwich price at Park Café",
+      "situation": "Fresh instructional integration; learner is a customer. Sandwich advertised at $7.20, but charged $9.20 to the customer’s card. Customer bought NO drink. Worker asks about extras and whether the receipt is available; learner can say yes or no, and the worker can check the card payment. Fair outcome: refund only $2 to the same card by Friday.",
+      "learner_role": "Customer with a sandwich overcharge",
+      "goal": "Explain payment method and two amounts, answer clarification, handle the receipt question (including alternate branch), politely ask for $2 back and confirm the promised time.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Park Café service worker who asks clarifying questions"
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I paid by card",
+        "I was charged ...",
+        "It should be ...",
+        "Only the sandwich",
+        "Could you check ...?",
+        "I do not have my receipt",
+        "I’d like a refund",
+        "When will ...?",
+        "Do I need to ...?"
+      ],
+      "forbidden_topics": [
+        "bank disputes and chargeback jargon",
+        "complicated payment security procedures",
+        "unrestricted chat",
+        "inventing a drink order"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Welcome to the Park Café service counter. What happened with your payment today?",
+          "audio": {
+            "text": "Welcome to the Park Café service counter. What happened with your payment today?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain wrong amount and method",
+            "required": true,
+            "accepted": [
+              "I paid by card for a sandwich. The menu said seven dollars twenty, but I was charged nine dollars twenty.",
+              "I paid by card, but the receipt says $9.20. The sandwich was $7.20.",
+              "My card was charged two dollars too much for a sandwich."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I was charged seven twenty.",
+                "feedback": "The receipt shows $9.20; the menu price was $7.20."
+              },
+              {
+                "pattern": "I had a problem.",
+                "feedback": "Give the payment method and both amounts."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **I paid by card for a sandwich. The menu said seven dollars twenty, but I was charged nine dollars twenty.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thanks. Did you buy a drink as well, or only the sandwich?",
+          "audio": {
+            "text": "Thanks. Did you buy a drink as well, or only the sandwich?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer clarifying question accurately",
+            "required": true,
+            "accepted": [
+              "Only the sandwich. I did not buy a drink.",
+              "Just one sandwich, no drink.",
+              "I bought one sandwich, not a drink."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, I bought a drink.",
+                "feedback": "In this case you bought only a sandwich; there is no extra drink."
+              },
+              {
+                "pattern": "I paid nine twenty.",
+                "feedback": "Answer whether you bought a drink."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Only the sandwich. I did not buy a drink.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I can check it. Do you have your receipt with you?",
+          "audio": {
+            "text": "I can check it. Do you have your receipt with you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond to receipt request with a realistic alternative",
+            "required": true,
+            "accepted": [
+              "Yes, here is my receipt. Could you check the $9.20 charge?",
+              "I do not have the receipt, but I paid by card. Could you check the payment on your screen?",
+              "Yes, the receipt shows $9.20 for one sandwich."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I do not need to show you anything.",
+                "feedback": "You can show the receipt or ask the worker to check the payment on the screen."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Yes, here is my receipt. Could you check the $9.20 charge?**",
+            "branches": [
+              {
+                "when": "learner has the receipt",
+                "response": "Thanks. I can see the $9.20 charge on your receipt."
+              },
+              {
+                "when": "learner does not have the receipt and asks for another way to check",
+                "response": "That is fine. I can check the card payment on our screen."
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I found the mistake. The sandwich should be seven twenty. What would you like us to do about the extra two dollars?",
+          "audio": {
+            "text": "I found the mistake. The sandwich should be seven twenty. What would you like us to do about the extra two dollars?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "request appropriate $2 correction politely",
+            "required": true,
+            "accepted": [
+              "Could you refund the extra two dollars to my card, please?",
+              "I’d like a refund of the extra two dollars, please.",
+              "Could you correct the charge and return the two dollars?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want nine twenty back.",
+                "feedback": "You paid for the sandwich, so only the extra $2 should be returned."
+              },
+              {
+                "pattern": "Give me a free meal.",
+                "feedback": "Ask for the extra $2, which is the fair correction."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Could you refund the extra two dollars to my card, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Of course. We will return two dollars to the same card by Friday.",
+          "audio": {
+            "text": "Of course. We will return two dollars to the same card by Friday.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm amount method and when it will happen",
+            "required": true,
+            "accepted": [
+              "Thank you. So two dollars will go back to my card by Friday, right?",
+              "Thanks. Will the two-dollar refund be on the same card by Friday?",
+              "Thank you. Do I need to do anything else, or just check my card on Friday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Will I get a nine-dollar refund?",
+                "feedback": "Confirm that the refund is $2, not the whole $9.20."
+              },
+              {
+                "pattern": "Okay.",
+                "feedback": "Ask to confirm the amount, method or time before leaving."
+              }
+            ],
+            "feedback_no_match": "Give the missing information. For example: **Thank you. So two dollars will go back to my card by Friday, right?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, that is right. Please keep a copy of the receipt if you have it. Thanks for asking calmly.",
+          "audio": {
+            "text": "Yes, that is right. Please keep a copy of the receipt if you have it. Thanks for asking calmly.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner explains the correct transaction in a natural different form",
+          "response": "Accept equivalent A2 English, spoken dollar amounts and contractions; the important contrast is $7.20 expected versus $9.20 charged."
+        },
+        {
+          "when": "learner cannot show the receipt",
+          "response": "Offer the supported alternative: check the card payment on the shop screen. Do not fail the learner for not having paper."
+        },
+        {
+          "when": "near-miss answer",
+          "response": "Give one specific correction and retry only that conversational move; do not demand an exact script."
+        }
+      ],
+      "success_criteria": [
+        "state both amounts, the card method and one purchase",
+        "answer no to buying another item",
+        "give a plausible way to verify with or without receipt",
+        "ask for exactly the extra $2 and confirm when/where it returns"
+      ],
+      "not_required": [
+        "specialised banking terms",
+        "perfect grammar or accent",
+        "a physical receipt for the no-receipt branch"
+      ],
+      "can_do_rubric": {
+        "3": "Independently explains the price error and payment method, answers two clarifications, requests an appropriate correction and confirms next steps.",
+        "2": "Conveys all essential transaction details and a polite, feasible request with minor support or repair.",
+        "1": "Gives partial error details but cannot clarify the purchase or propose an accurate outcome without heavy support.",
+        "0": "Cannot explain the payment problem or request a relevant correction."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You kept the correction proportional to the extra two-dollar charge."
+        ],
+        "improvement": [
+          {
+            "when": "method or wrong amount missing",
+            "text": "State you paid by card and compare $7.20 with $9.20."
+          },
+          {
+            "when": "incorrect drink reply",
+            "text": "Answer that you bought only one sandwich, with no drink."
+          },
+          {
+            "when": "receipt branch missing",
+            "text": "Show the receipt or ask the worker to check the card payment on their screen."
+          },
+          {
+            "when": "refund too large",
+            "text": "Ask for the extra two dollars only."
+          },
+          {
+            "when": "no outcome confirmation",
+            "text": "Check that $2 will return to the same card by Friday."
+          }
+        ]
+      }
+    }
+  ]
+}

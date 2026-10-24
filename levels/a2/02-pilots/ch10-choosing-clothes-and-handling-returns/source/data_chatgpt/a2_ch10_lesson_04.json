@@ -1,0 +1,546 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C10-L04",
+  "chapter_id": "A2-C10",
+  "position": 4,
+  "kind": "lesson",
+  "title": "At the Returns Desk",
+  "learner_promise": "Use fit, size and proof of purchase to complete a simple shop exchange.",
+  "micro_objective": "Use fit, size and proof of purchase to complete a simple shop exchange.",
+  "estimated_minutes": 9,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C19: clothing size, colours and price",
+      "A1-C27: explaining a simple problem",
+      "A2-C05: past simple bought and yesterday",
+      "A2-C09: polite Could I ...? / Could you ...? requests",
+      "C10-L01: fit, try on, too tight, too loose, comfortable, larger size",
+      "C10-L02: this/that/these/those, one",
+      "C10-L03: bought, receipt, exchange, refund, polite request"
+    ]
+  },
+  "recycled_language": [
+    "A1-C19: clothing size, colours and price",
+    "A1-C27: explaining a simple problem",
+    "A2-C05: past simple bought and yesterday",
+    "A2-C09: polite Could I ...? / Could you ...? requests",
+    "C10-L01: fit, try on, too tight, too loose, comfortable, larger size",
+    "C10-L02: this/that/these/those, one",
+    "C10-L03: bought, receipt, exchange, refund, polite request"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Use fit, size and proof of purchase to complete a simple shop exchange.",
+    "recap": [],
+    "next_preview": "Choosing and Exchanging an Item",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C10-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 10 · Lesson 4",
+      "title": "At the Returns Desk",
+      "subtitle": "Leo visits a different returns desk with trousers that do not fit.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c10-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Casual high-street fashion store return counter. Leo stands with neatly folded dark trousers and a plain receipt, Alex is behind a counter, and a pair of trousers hangs farther away on a display rack. No brands, signs or legible writing. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C10-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo’s trousers are too tight. What should he say?",
+      "options": [
+        {
+          "text": "These trousers are too tight.",
+          "correct": true,
+          "feedback": "Correct — he describes the fit precisely."
+        },
+        {
+          "text": "That jacket is very comfortable.",
+          "correct": false,
+          "feedback": "Wrong item and no problem."
+        },
+        {
+          "text": "These trousers are too loose.",
+          "correct": false,
+          "feedback": "That means too much room."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the request for a larger pair.",
+      "mode": "words",
+      "items": [
+        "a",
+        "please?",
+        "these",
+        "exchange",
+        "for",
+        "Could",
+        "larger",
+        "I",
+        "size,"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "I",
+          "exchange",
+          "these",
+          "for",
+          "a",
+          "larger",
+          "size,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could I exchange these for a larger size, please?**",
+      "feedback_incorrect": "The natural order is **Could I exchange these for a larger size, please?**"
+    },
+    {
+      "id": "A2-C10-L04-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: change the trousers",
+      "scenario_id": "A2-C10-AI-01",
+      "useful_language": [
+        "These trousers are too tight.",
+        "Could I exchange them, please?",
+        "Here is the receipt."
+      ]
+    },
+    {
+      "id": "A2-C10-L04-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C10-AI-01"
+    },
+    {
+      "id": "A2-C10-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex offers a larger pair of trousers. What is the most useful answer?",
+      "options": [
+        {
+          "text": "Yes, I would like to try them on, please.",
+          "correct": true,
+          "feedback": "Good — you check the fit before exchanging."
+        },
+        {
+          "text": "I bought a menu.",
+          "correct": false,
+          "feedback": "That is not connected to the clothing offer."
+        },
+        {
+          "text": "I do not want any clothes.",
+          "correct": false,
+          "feedback": "You came to exchange the trousers."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Point to the right pair",
+      "prompt": "Two pairs of trousers are near the counter and one pair is farther away. You want the farther pair. Tell Alex.",
+      "secondary_text": null,
+      "accepted": [
+        "I would like those trousers, please.",
+        "Can I try on those trousers, please?",
+        "Those trousers, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I would like this shirt.",
+          "feedback": "Choose the farther trousers: **I would like those trousers, please.**"
+        },
+        {
+          "pattern": "I want these one.",
+          "feedback": "Use those with plural trousers: **Those trousers, please.**"
+        }
+      ],
+      "feedback_success": "Good — you expressed the right idea clearly.",
+      "feedback_no_match": "For example: **I would like those trousers, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "those · trousers · please"
+      },
+      "situation": "Two pairs of trousers are near the counter and one pair is farther away. You want the farther pair. Tell Alex.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Which pair would you like?",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A2-C10-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain the purchase",
+      "prompt": "Write a brief sentence saying you bought these trousers yesterday and still have the receipt.",
+      "secondary_text": null,
+      "accepted": [
+        "I bought these trousers yesterday. Here is the receipt.",
+        "I bought them yesterday, and I have the receipt.",
+        "I bought these yesterday. I have the receipt."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I buy them tomorrow.",
+          "feedback": "The purchase was yesterday: **I bought them yesterday, and I have the receipt.**"
+        },
+        {
+          "pattern": "I forgot the receipt.",
+          "feedback": "You have the receipt: **I bought these yesterday. I have the receipt.**"
+        }
+      ],
+      "feedback_success": "Good — you expressed the right idea clearly.",
+      "feedback_no_match": "For example: **I bought these trousers yesterday. Here is the receipt.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "bought · yesterday · receipt"
+      }
+    },
+    {
+      "id": "A2-C10-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which response politely finishes a successful exchange?",
+      "options": [
+        {
+          "text": "This size fits. Thank you for your help!",
+          "correct": true,
+          "feedback": "Yes — you confirm the fit and thank the assistant."
+        },
+        {
+          "text": "These are too loose, so I will buy more.",
+          "correct": false,
+          "feedback": "The aim is to get a suitable pair."
+        },
+        {
+          "text": "Give me all those clothes now.",
+          "correct": false,
+          "feedback": "That is not a polite close."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C10-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A pair that is too tight",
+      "situation": "Leo bought dark trousers yesterday for a work meeting. They are too tight. You help at the shop desk with Alex. Ask for the larger size, show the receipt and point to the pair on the farther shelf.",
+      "learner_role": "A shopper asking for a practical exchange.",
+      "goal": "Explain the fit, ask for a bigger pair, provide proof, identify the right pair and confirm the exchange.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Shop assistant who helps with sizes, receipts and exchanges."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "trousers",
+        "too tight",
+        "larger size",
+        "receipt",
+        "bought yesterday",
+        "those trousers",
+        "fit"
+      ],
+      "forbidden_topics": [
+        "legal disputes",
+        "advanced consumer rights",
+        "complex refunds",
+        "unrestricted AI conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Hello. Can I help you with these trousers?",
+          "audio": {
+            "text": "Hello. Can I help you with these trousers?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the fit",
+            "required": true,
+            "accepted": [
+              "These trousers are too tight.",
+              "The trousers do not fit. They are too tight.",
+              "These are too tight for me."
+            ],
+            "near_misses": [
+              {
+                "pattern": "They are too loose.",
+                "feedback": "They have too little room: **These trousers are too tight.**"
+              },
+              {
+                "pattern": "They are comfortable.",
+                "feedback": "There is a fit problem: **These are too tight for me.**"
+              }
+            ],
+            "feedback_no_match": "For example: **These trousers are too tight.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I see. What would you like to do?",
+          "audio": {
+            "text": "I see. What would you like to do?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "request a larger size",
+            "required": true,
+            "accepted": [
+              "Could I exchange these for a larger size, please?",
+              "I'd like to exchange them for a larger size, please.",
+              "Can I try a larger size, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Could I have a smaller size?",
+                "feedback": "These are tight; ask for larger: **Could I exchange these for a larger size, please?**"
+              },
+              {
+                "pattern": "I want my money back now.",
+                "feedback": "This is a size exchange: **Can I try a larger size, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I exchange these for a larger size, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Do you have the receipt?",
+          "audio": {
+            "text": "Do you have the receipt?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "provide purchase evidence",
+            "required": true,
+            "accepted": [
+              "Yes, here is the receipt.",
+              "I bought them yesterday. Here is the receipt.",
+              "Yes, I have it here."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, I have no receipt.",
+                "feedback": "You brought it with you: **Yes, here is the receipt.**"
+              },
+              {
+                "pattern": "I want to order dinner.",
+                "feedback": "Give proof of purchase: **I bought them yesterday. Here is the receipt.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, here is the receipt.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "There is a larger pair on the shelf over there. Do you want to try that pair?",
+          "audio": {
+            "text": "There is a larger pair on the shelf over there. Do you want to try that pair?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose the distant pair",
+            "required": true,
+            "accepted": [
+              "Yes, I would like to try that pair.",
+              "Could I try on those trousers, please?",
+              "Yes, those trousers, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, this tight pair only.",
+                "feedback": "The farther pair is larger: **Yes, those trousers, please.**"
+              },
+              {
+                "pattern": "Yes, these shirt, please.",
+                "feedback": "Point to the pair over there: **Yes, I would like to try that pair.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, I would like to try that pair.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Good, the larger pair is ready. Is it comfortable?",
+          "audio": {
+            "text": "Good, the larger pair is ready. Is it comfortable?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the fit politely",
+            "required": true,
+            "accepted": [
+              "Yes, it fits well. Thank you.",
+              "Yes, these are comfortable. Thanks.",
+              "They fit much better. Thank you."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, it is too tight to wear.",
+                "feedback": "The new size fits: **Yes, it fits well. Thank you.**"
+              },
+              {
+                "pattern": "I want the soup.",
+                "feedback": "Finish the exchange: **They fit much better. Thank you.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, it fits well. Thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close exchange",
+          "text": "Great, I hope it fits well!",
+          "audio": {
+            "text": "Great, I hope it fits well!",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "describe the fit",
+        "request a larger size",
+        "provide purchase evidence",
+        "choose the distant pair",
+        "confirm the fit politely"
+      ],
+      "not_required": [
+        "full adjective comparison paradigms",
+        "formal legal language",
+        "complex written complaints"
+      ],
+      "can_do_rubric": {
+        "3": "The learner identifies the item and fit, shows proof, requests the correct replacement and completes the exchange independently.",
+        "2": "The essential exchange is completed with some hints or self-correction.",
+        "1": "Several key moves require full models or the replacement remains unclear.",
+        "0": "The learner cannot communicate the clothing problem or request a solution."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the fit and requested a suitable replacement politely."
+        ],
+        "improvement": [
+          {
+            "when": "fit unclear",
+            "text": "Say whether the item is too tight or too loose."
+          },
+          {
+            "when": "item unclear",
+            "text": "Use this/that to show exactly which item you mean."
+          },
+          {
+            "when": "proof missing",
+            "text": "Tell the assistant when you bought it and show the receipt."
+          }
+        ]
+      }
+    }
+  ]
+}

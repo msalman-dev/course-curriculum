@@ -1,0 +1,383 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C01-L04",
+  "chapter_id": "A2-C01",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Getting to Know Someone Better",
+  "learner_promise": "Change or support your impression when you learn something new.",
+  "micro_objective": "Integrate seems/looks, character words and because in a scripted conversation that revises a first impression; no new core language.",
+  "estimated_minutes": 9,
+  "support_range": ["S2", "S4"],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "At first, new people often seem quiet."
+    ]
+  },
+  "recycled_language": [
+    "seems / looks + adjective (C01)",
+    "a little (C01)",
+    "I think ... because ... (C01)",
+    "..., so ... (C01)",
+    "patient, honest, polite, confident, shy, creative, generous (C01)",
+    "first impression (C01)",
+    "friendly, kind, funny, quiet (A1-C07)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can revise a first impression with new evidence.",
+    "recap": [
+      "My first impression of her is good.",
+      "Now I think she's just quiet with new people.",
+      "I think she's friendly because she shares her tools."
+    ],
+    "next_preview": "Next: the Chapter 1 checkpoint — describe a new classmate.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C01-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 4",
+      "title": "Getting to Know Someone Better",
+      "subtitle": "First impressions can change — practise saying how.",
+      "image": {
+        "id": "a2-c01-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "The same new volunteer from earlier lessons now at the centre of a laughing group in the community garden, handing a tool to another volunteer. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Revise an impression",
+        "A real conversation",
+        "Write two linked sentences"
+      ]
+    },
+    {
+      "id": "A2-C01-L04-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "One week later",
+      "title": "Dan again",
+      "context": "It's Dan's second Saturday at the garden. Maya and Alex see a different side of him.",
+      "image": {
+        "id": "a2-c01-l04-s02-dan-week2",
+        "aspect": "3:2",
+        "brief": "Maya and Alex watching from a bench while Dan talks happily with three volunteers and shares his gardening tools with them. No text in the image.",
+        "characters": ["maya", "alex"]
+      },
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Look at Dan now. He talks a lot with the group, and he shares his tools with everyone.",
+          "audio": { "text": "Look at Dan now. He talks a lot with the group, and he shares his tools with everyone.", "speaker": "maya" }
+        },
+        {
+          "speaker": "alex",
+          "text": "So he isn't shy. He's just quiet with new people.",
+          "audio": { "text": "So he isn't shy. He's just quiet with new people.", "speaker": "alex" }
+        }
+      ]
+    },
+    {
+      "id": "A2-C01-L04-S03",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Revising an impression",
+      "explanation": "When you learn something new about a person, you can change your impression — or support it with better evidence. At first, new people often seem quiet.",
+      "examples": [
+        {
+          "text": "He seems a little shy. Now I think he's just quiet with new people.",
+          "audio": { "text": "He seems a little shy. Now I think he's just quiet with new people.", "speaker": "narrator" },
+          "highlight": ["Now I think"]
+        },
+        {
+          "text": "I think he's generous because he shares his tools with everyone.",
+          "audio": { "text": "I think he's generous because he shares his tools with everyone.", "speaker": "narrator" },
+          "highlight": ["because"]
+        }
+      ],
+      "check": {
+        "prompt": "Dan shares his tools with everyone. Which new impression fits best?",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "I think he's generous because he shares his tools.",
+            "correct": true,
+            "feedback": "Yes. New evidence, new impression — with a reason."
+          },
+          {
+            "text": "I think he's shy because he shares his tools.",
+            "correct": false,
+            "feedback": "Sharing tools isn't evidence for shy. It shows he's **generous**."
+          },
+          {
+            "text": "He's creative.",
+            "correct": false,
+            "feedback": "There's no evidence about making things, and there's no reason. Say: **I think he's generous because he shares his tools.**"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C01-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Mia. Does the new evidence change her first impression, or support it?",
+      "stimulus": {
+        "audio": { "text": "My first impression of Lena is that she's very polite. And look — she says thank you to every single volunteer. I'm right about her.", "speaker": "mia" }
+      },
+      "options": [
+        {
+          "text": "It supports her first impression.",
+          "correct": true,
+          "feedback": "Yes. The new evidence shows her first impression is right."
+        },
+        {
+          "text": "It changes her first impression.",
+          "correct": false,
+          "feedback": "Mia says she's right about Lena, so the evidence supports her first impression."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L04-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S4",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation Practice",
+      "scenario_id": "A2-C01-AI-01",
+      "useful_language": [
+        "She seems...",
+        "I think she's... because...",
+        "Now I think she's..."
+      ]
+    },
+    {
+      "id": "A2-C01-L04-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S4",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C01-AI-01"
+    },
+    {
+      "id": "A2-C01-L04-S07",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Two linked sentences",
+      "prompt": "Write your impression of Nadia and your reason, joined with because.",
+      "stimulus": null,
+      "support": {
+        "kind": "frame",
+        "text": "I think she's ___ because she ___."
+      },
+      "secondary_text": "Remember: Nadia shows her garden photos to everyone, but she sits alone at lunch.",
+      "accepted": [
+        "I think (she's|Nadia is) [a little] (confident|friendly) because she (shows her [garden] photos to everyone|talks about her [garden] photos).",
+        "I think (she's|Nadia is) [(a little|just)] (shy|quiet) [with new people] because she (sits alone at lunch|doesn't talk at lunch).",
+        "(She|Nadia) seems [a little] (shy|quiet) because she sits alone at lunch."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I think (she's|Nadia is) [a little] (confident|friendly|shy|quiet).",
+          "feedback": "Good impression. Add your reason: **I think she's confident because she shows her garden photos to everyone.**"
+        },
+        {
+          "pattern": "(She's|She is|Nadia is) (confident|friendly|shy|quiet) because she (shows her [garden] photos to everyone|sits alone at lunch).",
+          "feedback": "Good reason! Make it careful with I think: **I think she's confident because she shows her garden photos to everyone.**"
+        }
+      ],
+      "feedback_success": "Great. Impression plus reason in two linked sentences.",
+      "feedback_no_match": "Try: **I think she's confident because she shows her garden photos to everyone.**",
+      "allow_retry": true
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C01-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A new member, a new impression",
+      "situation": "Another new volunteer, Nadia, joined the garden group today. She shows her garden photos to everyone and asks people's names. Maya wants your first impression.",
+      "learner_role": "A volunteer in the group, talking with Maya.",
+      "goal": "Give a careful first impression with a reason, then revise it when Maya tells you something new.",
+      "characters": [
+        { "id": "maya", "role": "Your friend in the volunteer group. Friendly, speaks clearly, short sentences." }
+      ],
+      "support_level": "S4",
+      "allowed_language": [
+        "She seems...",
+        "She looks a little...",
+        "I think she's... because...",
+        "Now I think she's...",
+        "confident, friendly, shy, quiet, kind, creative, generous"
+      ],
+      "forbidden_topics": [
+        "age guesses",
+        "appearance judgements",
+        "private questions about Nadia"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "ask for a first impression",
+          "text": "That's Nadia — she's new too. She shows her garden photos to everyone and asks people's names. What's your first impression of her?",
+          "audio": { "text": "That's Nadia — she's new too. She shows her garden photos to everyone and asks people's names. What's your first impression of her?", "speaker": "maya" }
+        },
+        {
+          "learner": {
+            "move": "give a careful impression",
+            "required": true,
+            "accepted": [
+              "(She seems|She looks|I think she's) [(very|a little)] (confident|friendly).",
+              "(She seems|She looks|I think she's) [a little] (confident|friendly) and [very] (confident|friendly|kind)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Confident|Friendly).",
+                "feedback": "Use a full sentence: **She seems confident.**"
+              },
+              {
+                "pattern": "(She seems|She looks|I think she's) [a little] (shy|quiet).",
+                "feedback": "Look at the evidence — she talks to everyone. Try: **She seems confident.**"
+              }
+            ],
+            "feedback_no_match": "Give a careful impression: **She seems confident.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "ask for the reason",
+          "text": "Why do you think so?",
+          "audio": { "text": "Why do you think so?", "speaker": "maya" }
+        },
+        {
+          "learner": {
+            "move": "give the reason",
+            "required": true,
+            "accepted": [
+              "[Because] she shows her [garden] photos to everyone.",
+              "[Because] she asks people's names.",
+              "[Because] she (talks to everyone|shows her photos and asks people's names)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because she's nice.",
+                "feedback": "Nice is another opinion, not evidence. Say what she does: **Because she shows her photos to everyone.**"
+              }
+            ],
+            "feedback_no_match": "Use the evidence: **Because she shows her photos to everyone.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "give new evidence",
+          "text": "Interesting. But at lunch she sits alone and doesn't talk. What do you think now?",
+          "audio": { "text": "Interesting. But at lunch she sits alone and doesn't talk. What do you think now?", "speaker": "maya" }
+        },
+        {
+          "learner": {
+            "move": "revise the impression",
+            "required": true,
+            "accepted": [
+              "Now I think she's [(a little|just)] (shy|quiet) [with new people].",
+              "(She seems|I think she's) [(a little|just)] (shy|quiet) with new people.",
+              "Now I think she's [a little] shy, but [very] friendly."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She's (shy|quiet).",
+                "feedback": "Good idea — show that your impression changed: **Now I think she's a little shy.**"
+              }
+            ],
+            "feedback_no_match": "Show the change: **Now I think she's a little shy.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "I agree. First impressions can change fast!",
+          "audio": { "text": "I agree. First impressions can change fast!", "speaker": "maya" }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different in-scope character word with real evidence",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner gave a careful impression with seems/looks or I think",
+        "learner supported it with observed evidence",
+        "learner revised the impression after new evidence"
+      ],
+      "not_required": [
+        "a greeting",
+        "more than one reason"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used was a keyword hint or less",
+        "1": "all required turns matched only after a frame or model answer",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_success": "Great conversation! You gave an impression, supported it with evidence, and changed it when the evidence changed.",
+      "feedback_examples": {
+        "strength": [
+          "You used real evidence, not guesses, for your impression."
+        ],
+        "improvement": [
+          {
+            "when": "impression given as a hard fact",
+            "text": "For a first impression, start with **She seems...** instead of she is."
+          },
+          {
+            "when": "no revision after new evidence",
+            "text": "When the evidence changes, show it: **Now I think she's a little shy.**"
+          }
+        ]
+      },
+      "retry_variation": {
+        "characters": { "maya": "mia" },
+        "details": "The new member shares home-made biscuits but doesn't join the group photo; impressions shift between generous and shy."
+      }
+    }
+  ]
+}

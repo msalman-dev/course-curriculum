@@ -1,0 +1,733 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C28-L07",
+  "chapter_id": "A1-C28",
+  "position": 7,
+  "kind": "checkpoint",
+  "title": "Final Checkpoint: Your A1 Mission",
+  "learner_promise": "Show that you can understand, write, and speak across familiar A1 situations using the revised A1 skills.",
+  "micro_objective": "Demonstrate integrated A1 control through listening, reading, writing, describing another person, past sequencing, and a linked everyday mission.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "personal information",
+    "directions",
+    "transport",
+    "café and shopping",
+    "hotel check-in",
+    "plans and messages",
+    "simple past",
+    "problem solving",
+    "conversation strategies",
+    "She's a doctor.",
+    "She works at a hospital.",
+    "She's wearing a blue shirt.",
+    "first / then / finally",
+    "on Tuesday",
+    "at seven"
+  ],
+  "completion": {
+    "title": "A1 mission complete",
+    "ability": "You completed the final A1 checkpoint.",
+    "recap": [
+      "understand everyday A1 English",
+      "describe another person simply",
+      "put a few past activities in order",
+      "write a short day-and-time message",
+      "complete practical everyday tasks"
+    ],
+    "next_preview": "You're ready to begin A2, where your answers become longer and more connected.",
+    "cta": "Finish A1"
+  },
+  "screens": [
+    {
+      "id": "A1-C28-L07-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start final checkpoint",
+      "title": "Your final A1 checkpoint",
+      "subtitle": "Your A1 Mission",
+      "body": "Listen, read, write one short message, then complete a linked real-life mission."
+    },
+    {
+      "id": "A1-C28-L07-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Where is the station?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn right. The station is opposite the park.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "opposite the park",
+          "correct": true,
+          "feedback": "Correct. The station is **opposite the park**."
+        },
+        {
+          "text": "next to the café",
+          "correct": false,
+          "feedback": "Alex says **opposite the park**."
+        },
+        {
+          "text": "behind the hotel",
+          "correct": false,
+          "feedback": "Alex says **opposite the park**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C28-L07-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read the message: “Hi Maya. I'm busy on Tuesday at six. How about seven? See you there.” What does the writer do?",
+      "options": [
+        {
+          "text": "changes the Tuesday meeting time to seven",
+          "correct": true,
+          "feedback": "Correct. Six does not work, so the writer suggests seven on Tuesday."
+        },
+        {
+          "text": "cancels the plan with no new time",
+          "correct": false,
+          "feedback": "The writer suggests a new time."
+        },
+        {
+          "text": "asks for the price of something",
+          "correct": false,
+          "feedback": "This is a planning message."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L07-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which description correctly talks about another person?",
+      "options": [
+        {
+          "text": "She's a doctor. She works at a hospital. She's wearing a blue shirt.",
+          "correct": true,
+          "feedback": "Correct. The job, workplace, and clothing description are all formed correctly."
+        },
+        {
+          "text": "She's a doctor. She work at a hospital. She wearing a blue shirt.",
+          "correct": false,
+          "feedback": "Use **works** with she and **She's wearing...**"
+        },
+        {
+          "text": "She doctor. She hospital. Blue shirt.",
+          "correct": false,
+          "feedback": "Use complete A1 sentences."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L07-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What happened second?",
+      "options": [
+        {
+          "text": "visited a friend",
+          "correct": true,
+          "feedback": "Correct. **Then** introduces the second event."
+        },
+        {
+          "text": "worked",
+          "correct": false,
+          "feedback": "Working happened first."
+        },
+        {
+          "text": "watched a film",
+          "correct": false,
+          "feedback": "Watching a film happened finally."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1,
+      "stimulus": {
+        "audio": {
+          "text": "First, I worked. Then I visited a friend. Finally, I watched a film.",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A1-C28-L07-S06",
+      "type": "text_input",
+      "activity_type": "AT-32",
+      "support_level": "S2",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a short message",
+      "prompt": "You cannot meet Maya on Tuesday at six. Write a short message and suggest seven.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hi Maya · Tuesday · sorry · can't · seven"
+      },
+      "secondary_text": "Two or three short sentences are enough.",
+      "accepted": [
+        "Hi Maya. Sorry, I can't meet on Tuesday at six. How about seven?",
+        "Hello Maya. Sorry, I can't meet on Tuesday at six. How about seven?",
+        "Hi Maya. Sorry, I'm busy on Tuesday at six. How about seven?",
+        "Hello Maya. Sorry, I'm busy on Tuesday at six. How about seven?",
+        "Sorry, I can't meet on Tuesday at six. How about seven?",
+        "Sorry, I'm busy on Tuesday at six. How about seven?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "How about seven?",
+          "feedback": "Add the problem with the first time: **Sorry, I can't meet on Tuesday at six.**"
+        },
+        {
+          "pattern": "Sorry, I can't meet on Tuesday at six.",
+          "feedback": "Add the new time: **How about seven?**"
+        }
+      ],
+      "feedback_success": "Good. Your message clearly changes the time.",
+      "feedback_no_match": "Write: **Hi Maya. Sorry, I can't meet on Tuesday at six. How about seven?**",
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L07-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start final mission",
+      "title": "Final conversation checkpoint",
+      "scenario_id": "A1-C28-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C28-L07-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See A1 result",
+      "scenario_id": "A1-C28-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C28-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Your final A1 mission",
+      "situation": "You spend a day in an English-speaking town. You meet someone, ask for the station, buy a notebook, check in at a hotel, and ask for help when your passport is missing.",
+      "learner_role": "Complete the linked tasks using familiar A1 English.",
+      "goal": "Show basic control of several everyday A1 situations.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friendly person you meet."
+        },
+        {
+          "id": "alex",
+          "role": "A passer-by who gives directions."
+        },
+        {
+          "id": "maya",
+          "role": "A shop assistant."
+        },
+        {
+          "id": "mia",
+          "role": "A hotel receptionist."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I'm from {place}. What about you?",
+        "I am from {place}. What about you?",
+        "I'm from {place}. And you?",
+        "Excuse me. Where is the station?",
+        "Where is the station?",
+        "Thank you.",
+        "Thanks.",
+        "I'd like this notebook, please.",
+        "How much is this notebook?",
+        "I'll take it.",
+        "Card, please.",
+        "I'd like to check in, please.",
+        "I have a reservation.",
+        "It's under {name}.",
+        "I can't find my passport. Can you help me, please?",
+        "Can you help me, please?",
+        "Okay."
+      ],
+      "forbidden_topics": [
+        "new grammar",
+        "long explanations",
+        "complex travel",
+        "formal complaints",
+        "detailed hotel services"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "ask origin",
+          "text": "Hi. I'm Leo. Where are you from?",
+          "audio": {
+            "text": "Hi. I'm Leo. Where are you from?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give origin and ask back",
+            "required": true,
+            "accepted": [
+              "I'm from {place}. What about you?",
+              "I am from {place}. What about you?",
+              "I'm from {place}. And you?",
+              "I am from {place}. And you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm from {place}.",
+                "feedback": "Good answer. Add **What about you?**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'm from {place}. What about you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "answer origin",
+          "text": "I'm from Manchester. Nice to meet you.",
+          "audio": {
+            "text": "I'm from Manchester. Nice to meet you.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "directions scene",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask station",
+            "required": true,
+            "accepted": [
+              "Excuse me. Where is the station?",
+              "Excuse me, where is the station?",
+              "Where is the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Station?",
+                "feedback": "Use the full question: **Where is the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Excuse me. Where is the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give directions",
+          "text": "Go straight. It's next to the park.",
+          "audio": {
+            "text": "Go straight. It's next to the park.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank directions",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "shop scene",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose notebook",
+            "required": true,
+            "accepted": [
+              "I'd like this notebook, please.",
+              "I would like this notebook, please.",
+              "This notebook, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Notebook.",
+                "feedback": "Use **I'd like this notebook, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like this notebook, please.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask price",
+            "required": true,
+            "accepted": [
+              "How much is this notebook?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much this notebook?",
+                "feedback": "Add **is**: **How much is this notebook?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How much is this notebook?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "give price and payment",
+          "text": "It's five pounds. Cash or card?",
+          "audio": {
+            "text": "It's five pounds. Cash or card?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose card",
+            "required": true,
+            "accepted": [
+              "Card, please.",
+              "Can I pay by card?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Card.",
+                "feedback": "Add **please**: **Card, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Card, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "hotel scene",
+          "text": "Good evening. Can I help you?",
+          "audio": {
+            "text": "Good evening. Can I help you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "start check-in",
+            "required": true,
+            "accepted": [
+              "I'd like to check in, please.",
+              "I would like to check in, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Check in, please.",
+                "feedback": "Use **I'd like to check in, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like to check in, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask passport",
+          "text": "Can I see your passport?",
+          "audio": {
+            "text": "Can I see your passport?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain problem and ask help",
+            "required": true,
+            "accepted": [
+              "I can't find my passport. Can you help me, please?",
+              "I cannot find my passport. Can you help me, please?",
+              "There's a problem. I can't find my passport. Can you help me, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I can't find my passport.",
+                "feedback": "Good explanation. Add **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **I can't find my passport. Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond help",
+          "text": "I can help. Please wait here.",
+          "audio": {
+            "text": "I can help. Please wait here.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept wait instruction",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait.",
+                "feedback": "Respond with **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct familiar A1 phrase that performs the same move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner completed a simple social exchange",
+        "learner asked for directions",
+        "learner completed basic shopping steps",
+        "learner started a hotel check-in",
+        "learner explained a simple problem and asked for help",
+        "learner understood a simple instruction"
+      ],
+      "not_required": [
+        "real personal data",
+        "new vocabulary",
+        "long connected speech",
+        "advanced accuracy"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You used A1 English across several different everyday situations."
+        ],
+        "improvement": [
+          {
+            "when": "social move failed",
+            "text": "Use **I'm from {place}. What about you?**"
+          },
+          {
+            "when": "directions move failed",
+            "text": "Use **Where is the station?**"
+          },
+          {
+            "when": "shopping move failed",
+            "text": "Use **I'd like this notebook, please.** and **How much is this notebook?**"
+          },
+          {
+            "when": "hotel/help move failed",
+            "text": "Use **I can't find my passport. Can you help me, please?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C28-L07-S02"
+        ],
+        "weight": 15
+      },
+      {
+        "id": "reading",
+        "screens": [
+          "A1-C28-L07-S03"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C28-L07-S04",
+          "A1-C28-L07-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "writing",
+        "screens": [
+          "A1-C28-L07-S06"
+        ],
+        "weight": 15
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C28-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C28-L07-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "A1 mastered",
+      "body": "You completed the final mission independently across listening, writing, description, past sequencing, and practical conversation."
+    },
+    "passed": {
+      "title": "You completed A1",
+      "can_do_list": [
+        "Handle basic social interaction",
+        "Describe another person simply",
+        "Understand a short ordered past sequence",
+        "Find your way",
+        "Buy a simple item",
+        "Check in for a stay",
+        "Write a simple day-and-time message",
+        "Ask for help with a problem"
+      ],
+      "cta": "Finish A1",
+      "secondary_cta": "Review your A1 mission"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not return the social question",
+          "focus_card": "I'm from {place}. What about you?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for directions",
+          "focus_card": "Where is the station?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the shopping request",
+          "focus_card": "I'd like this notebook, please.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not start the hotel check-in",
+          "focus_card": "I'd like to check in, please.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not explain the problem and ask for help",
+          "focus_card": "I can't find my passport. Can you help me, please?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "writing item wrong",
+          "focus_card": "Sorry, I can't meet on Tuesday at six. How about seven?",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "people-description item wrong",
+          "focus_card": "She's a doctor. She works at a hospital. She's wearing a blue shirt.",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "past-sequencing item wrong",
+          "focus_card": "First, I worked. Then I visited a friend. Finally, I watched a film.",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C15-L05",
+  "chapter_id": "A1-C15",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Getting Around Town",
+  "learner_promise": "Show that you can talk about simple transport and handle a basic ticket interaction.",
+  "micro_objective": "Demonstrate the Chapter 15 can-do through transport vocabulary, journey questions, ticket language, listening, and a short travel conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "bus",
+    "train",
+    "taxi",
+    "car",
+    "bike",
+    "ticket",
+    "bus stop",
+    "station",
+    "I go by...",
+    "I take a taxi.",
+    "How do you get to...?",
+    "Do you have a ticket?",
+    "I'd like a bus ticket, please.",
+    "Where is the bus stop?"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 15 checkpoint.",
+    "recap": [
+      "say how you travel",
+      "ask about a journey",
+      "talk about a ticket",
+      "ask for a bus ticket",
+      "find the bus stop"
+    ],
+    "next_preview": "Next: Chapter 16 — Talking About Work and Study",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C15-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 15 checkpoint",
+      "subtitle": "Getting Around Town",
+      "body": "Check a few transport and ticket phrases, then complete a short journey conversation."
+    },
+    {
+      "id": "A1-C15-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What do you learn about Leo's journey?",
+      "stimulus": {
+        "audio": {
+          "text": "I go by train. I have a ticket.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "He goes by train and has a ticket.",
+          "correct": true,
+          "feedback": "Correct. Leo goes **by train** and **has a ticket**."
+        },
+        {
+          "text": "He goes by bus and has no ticket.",
+          "correct": false,
+          "feedback": "Leo says **train** and says he has a ticket."
+        },
+        {
+          "text": "He takes a taxi and has a ticket.",
+          "correct": false,
+          "feedback": "Leo says **I go by train.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C15-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence correctly says how you travel?",
+      "options": [
+        {
+          "text": "I go by bus.",
+          "correct": true,
+          "feedback": "Correct. **I go by bus.**"
+        },
+        {
+          "text": "I go with bus.",
+          "correct": false,
+          "feedback": "Use **by**: **I go by bus.**"
+        },
+        {
+          "text": "I go on bus.",
+          "correct": false,
+          "feedback": "For this lesson, use **I go by bus.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know someone's transport to the station. What do you ask?",
+      "options": [
+        {
+          "text": "How do you get to the station?",
+          "correct": true,
+          "feedback": "Correct. This asks how someone travels there."
+        },
+        {
+          "text": "Where is the station?",
+          "correct": false,
+          "feedback": "That asks for the station's location."
+        },
+        {
+          "text": "Do you have a station?",
+          "correct": false,
+          "feedback": "Use **How do you get to the station?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C15-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is the bus stop?",
+      "stimulus": {
+        "audio": {
+          "text": "The bus stop is near the station.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "near the station",
+          "correct": true,
+          "feedback": "Correct. The bus stop is **near the station**."
+        },
+        {
+          "text": "opposite the park",
+          "correct": false,
+          "feedback": "Mia says **near the station**."
+        },
+        {
+          "text": "next to the bank",
+          "correct": false,
+          "feedback": "Mia says **near the station**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C15-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C15-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C15-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C15-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C15-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A simple transport journey",
+      "situation": "Alex asks how you get to the station and whether you have a ticket. Then Maya is at the ticket counter.",
+      "learner_role": "Talk about your transport, answer about a ticket, ask for one bus ticket, and find the bus stop.",
+      "goal": "Show that you can manage a simple transport and ticket interaction.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friend checking your journey."
+        },
+        {
+          "id": "maya",
+          "role": "A friendly ticket worker."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I go by bus.",
+        "I go by train.",
+        "I go by car.",
+        "I go by bike.",
+        "I take a taxi.",
+        "Yes, I do.",
+        "No, I don't.",
+        "I'd like a bus ticket, please.",
+        "I would like a bus ticket, please.",
+        "One bus ticket, please.",
+        "Thank you.",
+        "Thanks.",
+        "Where is the bus stop?",
+        "Excuse me. Where is the bus stop?"
+      ],
+      "forbidden_topics": [
+        "ticket prices",
+        "payment methods",
+        "complex routes",
+        "long-distance travel"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask transport",
+          "text": "How do you get to the station?",
+          "audio": {
+            "text": "How do you get to the station?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say transport",
+            "required": true,
+            "accepted": [
+              "I go by bus.",
+              "I go by train.",
+              "I go by car.",
+              "I go by bike.",
+              "I take a taxi."
+            ],
+            "near_misses": [
+              {
+                "pattern": "By bus.",
+                "feedback": "Use a full sentence: **I go by bus.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I go by bus.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask ticket",
+          "text": "Do you have a ticket?",
+          "audio": {
+            "text": "Do you have a ticket?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say no ticket",
+            "required": true,
+            "accepted": [
+              "No, I don't."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Use the full answer: **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Say: **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "greet counter",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "buy ticket",
+            "required": true,
+            "accepted": [
+              "I'd like a bus ticket, please.",
+              "I would like a bus ticket, please.",
+              "One bus ticket, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Bus ticket.",
+                "feedback": "Use a polite request: **I'd like a bus ticket, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like a bus ticket, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "give ticket",
+          "text": "Here you are.",
+          "audio": {
+            "text": "Here you are.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for bus stop",
+            "required": true,
+            "accepted": [
+              "Where is the bus stop?",
+              "Excuse me. Where is the bus stop?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where the bus stop?",
+                "feedback": "Add **is**: **Where is the bus stop?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where is the bus stop?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "give location",
+          "text": "It's near the station.",
+          "audio": {
+            "text": "It's near the station.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct taught transport answer",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner said how they travel",
+        "learner answered the ticket question",
+        "learner asked for a bus ticket politely",
+        "learner asked where the bus stop is"
+      ],
+      "not_required": [
+        "real travel information",
+        "prices",
+        "payment method",
+        "complex route language"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You talked about transport, got a ticket, and found the bus stop."
+        ],
+        "improvement": [
+          {
+            "when": "transport answer failed",
+            "text": "Use **I go by bus.** or another taught transport phrase."
+          },
+          {
+            "when": "ticket answer failed",
+            "text": "Use **No, I don't.**"
+          },
+          {
+            "when": "ticket request failed",
+            "text": "Use **I'd like a bus ticket, please.**"
+          },
+          {
+            "when": "bus stop question failed",
+            "text": "Use **Where is the bus stop?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C15-L05-S03",
+          "A1-C15-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C15-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C15-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C15-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C15-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can talk about simple transport and handle a basic ticket interaction."
+    },
+    "passed": {
+      "title": "You can get around town",
+      "can_do_list": [
+        "Say how you travel",
+        "Ask how someone gets somewhere",
+        "Talk about a ticket",
+        "Ask for a bus ticket",
+        "Find the bus stop"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 15"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not say how they travel",
+          "focus_card": "I go by bus.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "say transport"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not answer the ticket question",
+          "focus_card": "No, I don't.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "say no ticket"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for a ticket",
+          "focus_card": "I'd like a bus ticket, please.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "buy ticket"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for the bus stop",
+          "focus_card": "Where is the bus stop?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask for bus stop"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C15-L05-S02"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C20-L05",
+  "chapter_id": "A2-C20",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Talking About My Goals",
+  "learner_promise": "Explain a future goal, name a booked event and adapt a three-step plan after a schedule change.",
+  "micro_objective": "Explain a future goal, name a booked event and adapt a three-step plan after a schedule change.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C22: making plans and appointments",
+    "A2-C04: present continuous",
+    "A2-C19: obligations and schedules",
+    "C20-L01: intention with reason",
+    "C20-L02: three-step sequencing",
+    "C20-L03: confirmed arrangements",
+    "C20-L04: adapting one flexible step"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Explain a future goal, name a booked event and adapt a three-step plan after a schedule change.",
+    "recap": [
+      "A1-C22: making plans and appointments",
+      "A2-C04: present continuous",
+      "A2-C19: obligations and schedules",
+      "C20-L01: intention with reason",
+      "C20-L02: three-step sequencing"
+    ],
+    "next_preview": "Chapter 21 — Explaining Device and Internet Problems",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C20-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different goal and an unexpected change",
+      "subtitle": "A new photo course schedule needs a realistic plan.",
+      "body": "You want to improve your photography over the next two months. Read your timetable and the new workshop message, then explain your intention, your confirmed booking and your revised steps to Mia."
+    },
+    {
+      "id": "A2-C20-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Your new learning plan",
+      "title": "Read the schedule and update",
+      "context": "Your goal is to take better photos. Personal schedule: WORK — Thursday until 7 p.m. CONFIRMED: guided photo walk with Alex on Saturday at 10 a.m. Workshop message: “The workshop has moved from Tuesday at 6 p.m. to Thursday at 6 p.m. Sorry for the change.” You can practise at home on Sunday. The workshop does not fit your work schedule.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "You have a goal and an updated calendar. Let’s find a workable plan.",
+          "audio": {
+            "text": "You have a goal and an updated calendar. Let’s find a workable plan.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c20-l05-s02-situation",
+        "aspect": "3:2",
+        "brief": "A young learner and course helper Mia checking a colourful but unreadable calendar and camera on the community centre table; a plain camera, no signs or captions. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      }
+    },
+    {
+      "id": "A2-C20-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "READ THE TIMETABLE AND UPDATE\nWhich event is already confirmed at a specific time?",
+      "options": [
+        {
+          "text": "The guided photo walk with Alex on Saturday at 10 a.m.",
+          "correct": true,
+          "feedback": "That fits the information and the speaker's meaning."
+        },
+        {
+          "text": "A photo workshop on Tuesday at 6 p.m.",
+          "correct": false,
+          "feedback": "Not here. That workshop time has changed."
+        },
+        {
+          "text": "A photo workshop on Thursday at 6 p.m.",
+          "correct": false,
+          "feedback": "Not here. The time changed, and it conflicts with your work."
+        },
+        {
+          "text": "Home practice on Sunday at 10 a.m.",
+          "correct": false,
+          "feedback": "Not here. Sunday practice is flexible and does not have a confirmed start time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C20-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence expresses your goal rather than a fixed appointment?",
+      "options": [
+        {
+          "text": "I'm going to improve my photography over the next two months.",
+          "correct": true,
+          "feedback": "That fits the information and the speaker's meaning."
+        },
+        {
+          "text": "I'm meeting Alex on Saturday at ten.",
+          "correct": false,
+          "feedback": "Not here. That names an agreed arrangement."
+        },
+        {
+          "text": "I met Alex last Saturday.",
+          "correct": false,
+          "feedback": "Not here. That describes the past."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C20-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a clear three-step intention about the new goal.",
+      "mode": "words",
+      "items": [
+        "picture.",
+        "a",
+        "share",
+        "that,",
+        "After",
+        "Sunday.",
+        "on",
+        "practise",
+        "Then",
+        "lesson.",
+        "a",
+        "watch",
+        "First,"
+      ],
+      "correct_orders": [
+        [
+          "First,",
+          "watch",
+          "a",
+          "lesson.",
+          "Then",
+          "practise",
+          "on",
+          "Sunday.",
+          "After",
+          "that,",
+          "share",
+          "a",
+          "picture."
+        ]
+      ],
+      "feedback_correct": "Exactly: **First, watch a lesson. Then practise on Sunday. After that, share a picture.**",
+      "feedback_incorrect": "The three steps are **First, watch a lesson. Then practise on Sunday. After that, share a picture.**"
+    },
+    {
+      "id": "A2-C20-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You work until 7 p.m. on Thursday. The changed workshop begins at 6 p.m. What is the best adjustment?",
+      "options": [
+        {
+          "text": "Keep the Saturday photo walk and practise on Sunday instead.",
+          "correct": true,
+          "feedback": "That fits the information and the speaker's meaning."
+        },
+        {
+          "text": "Go to the Thursday workshop and your work shift at the same time.",
+          "correct": false,
+          "feedback": "Not here. The times overlap."
+        },
+        {
+          "text": "Cancel the confirmed Saturday photo walk.",
+          "correct": false,
+          "feedback": "Not here. Saturday does not conflict with work."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C20-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: explain a new photo plan",
+      "scenario_id": "A2-C20-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C20-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C20-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C20-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "An unexpected change to a photo plan",
+      "situation": "You are speaking with Mia about your two-month photography goal. Your personal schedule shows a confirmed guided photo walk with Alex on Saturday at ten, and a workshop that has moved from Tuesday at six to Thursday at six. You work on Thursday until seven, so you cannot attend that workshop. Your goal remains to improve your photography; you can practise on Sunday instead.",
+      "learner_role": "A course participant explaining and adjusting a photography learning plan.",
+      "goal": "Explain an intention with a reason, sequence workable actions, correctly state the confirmed Saturday arrangement and revise the Thursday step around work.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "Community course helper who asks about the learner's plan"
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "goal",
+        "improve",
+        "going to",
+        "because",
+        "first/then/after that",
+        "photo walk",
+        "on Saturday at ten",
+        "Thursday evening",
+        "work until seven",
+        "on Sunday instead"
+      ],
+      "forbidden_topics": [
+        "full business planning",
+        "advanced camera vocabulary",
+        "new modal grammars",
+        "unrestricted conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I can see you have a goal for the next two months. What are you going to do, and why?",
+          "audio": {
+            "text": "I can see you have a goal for the next two months. What are you going to do, and why?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain photography intention and reason",
+            "required": true,
+            "accepted": [
+              "I'm going to improve my photography because I want to take better pictures.",
+              "My goal is to take better pictures, so I'm going to practise photography.",
+              "I'm going to practise photography because I want to improve."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I improved my photos last year.",
+                "feedback": "Talk about the new intention: **I'm going to practise photography because I want to improve.**"
+              },
+              {
+                "pattern": "I'm going to save for a new car.",
+                "feedback": "The goal here is photography: **My goal is to take better pictures, so I'm going to practise photography.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I'm going to improve my photography because I want to take better pictures.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Good. Can you tell me your three steps? You can watch a lesson, practise and share a picture.",
+          "audio": {
+            "text": "Good. Can you tell me your three steps? You can watch a lesson, practise and share a picture.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give three connected steps",
+            "required": true,
+            "accepted": [
+              "First, I'm going to watch a short lesson. Then I'm going to practise on Sunday. After that, I'm going to share a picture.",
+              "I'm going to watch a lesson first, practise on Sunday and then share one picture.",
+              "First, I'll watch a lesson. Then I'm going to practise on Sunday. After that, I'll share a photo."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm going to share a picture first, and then learn how to take one.",
+                "feedback": "Start with learning, then practise: **I'm going to watch a lesson first, practise on Sunday and then share one picture.**"
+              },
+              {
+                "pattern": "I was watching a lesson last month.",
+                "feedback": "Give a future sequence: **First, I'm going to watch a short lesson. Then I'm going to practise on Sunday. After that, I'm going to share a picture.**"
+              }
+            ],
+            "feedback_no_match": "For example: **First, I'm going to watch a short lesson. Then I'm going to practise on Sunday. After that, I'm going to share a picture.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Which event is already confirmed? Tell me the day and time.",
+          "audio": {
+            "text": "Which event is already confirmed? Tell me the day and time.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify confirmed Saturday photo walk",
+            "required": true,
+            "accepted": [
+              "I'm joining the photo walk on Saturday at ten.",
+              "I'm meeting Alex for the photo walk on Saturday at ten.",
+              "The photo walk with Alex is confirmed for Saturday at ten."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm going to join a photo walk sometime next month.",
+                "feedback": "Give the agreed booking: **I'm joining the photo walk on Saturday at ten.**"
+              },
+              {
+                "pattern": "I'm meeting Alex on Thursday at six.",
+                "feedback": "Thursday is the changed workshop, not your confirmed walk: **I'm meeting Alex for the photo walk on Saturday at ten.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I'm joining the photo walk on Saturday at ten.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "The workshop moved to Thursday at six, but you work until seven that evening. What are you going to change?",
+          "audio": {
+            "text": "The workshop moved to Thursday at six, but you work until seven that evening. What are you going to change?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "adapt the plan around Thursday conflict",
+            "required": true,
+            "accepted": [
+              "I can't go on Thursday because I'm working. I'm going to practise on Sunday instead.",
+              "I'm working on Thursday, so I'm going to practise photography on Sunday instead.",
+              "I'm going to keep the Saturday walk and practise on Sunday instead of going to the Thursday workshop."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm going to the workshop on Thursday at six.",
+                "feedback": "You are working then: **I'm working on Thursday, so I'm going to practise photography on Sunday instead.**"
+              },
+              {
+                "pattern": "I'll cancel my Saturday photo walk.",
+                "feedback": "The walk does not conflict: **I'm going to keep the Saturday walk and practise on Sunday instead of going to the Thursday workshop.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I can't go on Thursday because I'm working. I'm going to practise on Sunday instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "That works. And what would you like to share after you practise?",
+          "audio": {
+            "text": "That works. And what would you like to share after you practise?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "optional close with sharing intention",
+            "required": false,
+            "accepted": [
+              "I hope to share my best picture with a friend.",
+              "I'm going to share one picture with my sister.",
+              "I want to share a picture after I practise."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I bought a jacket yesterday.",
+                "feedback": "Stay with the photography goal: **I'm going to share one picture with my sister.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I hope to share my best picture with a friend.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Sounds like a plan. Enjoy the photo walk on Saturday!",
+          "audio": {
+            "text": "Sounds like a plan. Enjoy the photo walk on Saturday!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different correct A2 explanation",
+          "response": "accept alternatives only if they preserve the schedule and intended meaning"
+        },
+        {
+          "when": "learner needs support",
+          "response": "use scripted hints and targeted retry"
+        }
+      ],
+      "success_criteria": [
+        "state a future goal and reason",
+        "sequence three actions",
+        "name the confirmed Saturday time",
+        "revise the Thursday conflict realistically"
+      ],
+      "not_required": [
+        "accurate camera terminology",
+        "advanced future grammar",
+        "productive evidence-based predictions"
+      ],
+      "can_do_rubric": {
+        "3": "Gives a clear goal, connected steps, correct fixed appointment and practical revision independently.",
+        "2": "Completes the key tasks with limited hints or self-correction.",
+        "1": "Confuses a booking with a hope or fails to solve the changed schedule without a full model.",
+        "0": "Cannot communicate a workable intention or arrangement."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You kept the confirmed appointment and adjusted the flexible practice step."
+        ],
+        "improvement": [
+          {
+            "when": "booked event wrong",
+            "text": "Check the event marked confirmed, including its day and time."
+          },
+          {
+            "when": "plan not adapted",
+            "text": "Explain why Thursday does not work and move the practice to Sunday."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C20-L05-S04",
+          "A2-C20-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C20-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C20-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C20-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C20-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can plan ahead and adapt",
+      "body": "You explained a goal, set out your steps, identified the confirmed appointment and made a realistic change."
+    },
+    "passed": {
+      "title": "You can explain a future plan",
+      "can_do_list": [
+        "Describe an intention and reason",
+        "Sequence practical steps",
+        "Name a confirmed future arrangement",
+        "Adjust a step around a schedule change"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 20"
+    },
+    "not_yet": {
+      "title": "Practise the part you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C20-L05-S03 incorrect",
+          "focus_card": "The guided photo walk with Alex is confirmed for Saturday at 10 a.m.",
+          "retry": "micro",
+          "cta": "Read the confirmed booking again"
+        },
+        {
+          "when": "learner_move explain photography intention and reason did not match",
+          "focus_card": "I'm going to improve my photography because I want to take better pictures.",
+          "retry": "part",
+          "cta": "Practise your intention and reason"
+        },
+        {
+          "when": "learner_move give three connected steps did not match",
+          "focus_card": "First, I'm going to watch a short lesson. Then I'm going to practise on Sunday. After that, I'm going to share a picture.",
+          "retry": "part",
+          "cta": "Practise the three-step order"
+        },
+        {
+          "when": "learner_move identify confirmed Saturday photo walk did not match",
+          "focus_card": "I'm joining the photo walk on Saturday at ten.",
+          "retry": "part",
+          "cta": "Practise naming the booked walk"
+        },
+        {
+          "when": "learner_move adapt the plan around Thursday conflict did not match",
+          "focus_card": "I can't go on Thursday because I'm working. I'm going to practise on Sunday instead.",
+          "retry": "part",
+          "cta": "Practise changing the flexible step"
+        }
+      ]
+    }
+  }
+}

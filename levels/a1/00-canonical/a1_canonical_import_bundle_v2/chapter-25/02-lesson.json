@@ -1,0 +1,256 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C25-L02",
+  "chapter_id": "A1-C25",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Sending a Simple Update",
+  "learner_promise": "Write a quick update about where you are or whether you are free.",
+  "micro_objective": "Use I'm at home/work, I'm free, I'm busy, and See you later/tomorrow in short messages.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I'm at home.",
+      "I'm at work.",
+      "I'm free.",
+      "I'm busy.",
+      "See you later.",
+      "See you tomorrow.",
+      "Hi Leo. I'm busy. See you tomorrow."
+    ],
+    "exposure": [
+      "quick update"
+    ]
+  },
+  "recycled_language": [
+    "free",
+    "busy",
+    "tomorrow",
+    "at home",
+    "at work"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can send a short update about your location or availability.",
+    "recap": [
+      "I'm at work.",
+      "I'm busy.",
+      "I'm free.",
+      "See you tomorrow."
+    ],
+    "next_preview": "Next: reply to a simple plan in a message.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C25-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 25 · Lesson 2",
+      "title": "Sending a Simple Update",
+      "subtitle": "Tell someone where you are or whether you are free.",
+      "image": {
+        "id": "a1-c25-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo writing a quick phone message from a desk at work while another small visual panel shows him at home later; blank message bubbles only. Use approved Leo character reference. No readable text. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "features": [
+        "Say where you are",
+        "Say free or busy",
+        "Choose a simple ending"
+      ]
+    },
+    {
+      "id": "A1-C25-L02-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the update",
+      "title": "A message from Leo",
+      "context": "Leo cannot meet Maya today.",
+      "image": {
+        "id": "a1-c25-l02-s02-update",
+        "aspect": "3:2",
+        "brief": "Leo at a work desk sending a phone message, with a simple blank chat bubble visible and no readable text. Use approved Leo character reference. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Hi Maya. I'm at work. I'm busy. See you tomorrow.",
+          "audio": {
+            "text": "Hi Maya. I'm at work. I'm busy. See you tomorrow.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C25-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Why can't Leo meet now?",
+      "options": [
+        {
+          "text": "He's at work and busy.",
+          "correct": true,
+          "feedback": "Correct. The message says **I'm at work. I'm busy.**"
+        },
+        {
+          "text": "He's at the park and free.",
+          "correct": false,
+          "feedback": "Leo says he is at work and busy."
+        },
+        {
+          "text": "He is buying a ticket.",
+          "correct": false,
+          "feedback": "The message is about work and availability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L02-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Available or not available?",
+      "items": [
+        {
+          "label": "can meet",
+          "text": "I'm free.",
+          "audio": {
+            "text": "I'm free.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "cannot meet now",
+          "text": "I'm busy.",
+          "audio": {
+            "text": "I'm busy.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "These familiar phrases are useful in short messages too."
+    },
+    {
+      "id": "A1-C25-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are busy today but can talk tomorrow. Which ending fits best?",
+      "options": [
+        {
+          "text": "See you tomorrow.",
+          "correct": true,
+          "feedback": "Yes. This points to the next day."
+        },
+        {
+          "text": "See you yesterday.",
+          "correct": false,
+          "feedback": "Yesterday is in the past."
+        },
+        {
+          "text": "See you at work.",
+          "correct": false,
+          "feedback": "The message says tomorrow, not a meeting place."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L02-S06",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a quick availability update",
+      "prompt": "Tell Leo that you are busy.",
+      "support": {
+        "kind": "frame",
+        "text": "I'm ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I'm busy.",
+        "I am busy."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Busy.",
+          "feedback": "Use a full sentence: **I'm busy.**"
+        }
+      ],
+      "feedback_success": "Good. The update is short and clear.",
+      "feedback_no_match": "Write: **I'm busy.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C25-L02-S07",
+      "type": "text_input",
+      "activity_type": "AT-32",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Send the full update",
+      "prompt": "Write to Leo: say hello, say you're at home and free, then say See you later.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hi Leo · at home · free · See you later"
+      },
+      "secondary_text": "Use short sentences.",
+      "accepted": [
+        "Hi Leo. I'm at home. I'm free. See you later.",
+        "Hello Leo. I'm at home. I'm free. See you later.",
+        "Hi Leo. I am at home. I am free. See you later.",
+        "Hello Leo. I am at home. I am free. See you later."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm at home. I'm free.",
+          "feedback": "Good update. Add a greeting and ending."
+        },
+        {
+          "pattern": "Hi Leo. I'm at home. I'm free.",
+          "feedback": "Finish with **See you later.**"
+        }
+      ],
+      "feedback_success": "Great. You wrote a clear everyday update.",
+      "feedback_no_match": "Try: **Hi Leo. I'm at home. I'm free. See you later.**",
+      "allow_retry": true
+    }
+  ]
+}

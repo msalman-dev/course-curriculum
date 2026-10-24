@@ -1,0 +1,381 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C04-L03",
+  "chapter_id": "A1-C04",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Checking a Word or Spelling",
+  "learner_promise": "Learn to ask what a word means or how it is spelled.",
+  "micro_objective": "Use What does ... mean?, How do you spell that?, and Can you write it, please?",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What does ... mean?",
+      "How do you spell that?",
+      "Can you write it, please?"
+    ],
+    "exposure": [
+      "It means..."
+    ]
+  },
+  "recycled_language": [
+    "Sorry?",
+    "I don't understand.",
+    "Can you say that again, please?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask about a word or its spelling.",
+    "recap": [
+      "What does ... mean?",
+      "How do you spell that?",
+      "Can you write it, please?"
+    ],
+    "next_preview": "Next: ask for simple help politely.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C04-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 4 · Lesson 3",
+      "title": "Checking a Word or Spelling",
+      "subtitle": "Ask about a new word or how to write it.",
+      "image": {
+        "id": "a1-c04-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Alex looking at a simple blank registration form while Alex helps explain a word. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask what a word means",
+        "Ask how something is spelled",
+        "Ask someone to write it"
+      ]
+    },
+    {
+      "id": "A1-C04-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new word",
+      "instruction": "Listen to Maya and Alex.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Please write your surname here.",
+          "audio": {
+            "text": "Please write your surname here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What does surname mean?",
+          "audio": {
+            "text": "What does surname mean?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "What does surname mean?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "It means family name.",
+          "audio": {
+            "text": "It means family name.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "How do you spell that?",
+          "audio": {
+            "text": "How do you spell that?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "How do you spell that?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C04-L03-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask about meaning",
+      "target": {
+        "text": "What does surname mean?",
+        "audio": {
+          "text": "What does surname mean?",
+          "speaker": "maya"
+        }
+      },
+      "meaning": "Use What does ... mean? for a word you do not know.",
+      "example": {
+        "text": "What does repeat mean?",
+        "audio": {
+          "text": "What does repeat mean?",
+          "speaker": "maya"
+        }
+      },
+      "note": "Learn this as one useful question."
+    },
+    {
+      "id": "A1-C04-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask about spelling",
+      "target": {
+        "text": "How do you spell that?",
+        "audio": {
+          "text": "How do you spell that?",
+          "speaker": "alex"
+        }
+      },
+      "meaning": "Use this when you want to know the letters.",
+      "example": {
+        "text": "Can you write it, please?",
+        "audio": {
+          "text": "Can you write it, please?",
+          "speaker": "alex"
+        }
+      },
+      "note": "You do not need to know every letter yet to ask for spelling help."
+    },
+    {
+      "id": "A1-C04-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You know the word, but you do not know how to write it. What can you ask?",
+      "options": [
+        {
+          "text": "How do you spell that?",
+          "correct": true,
+          "feedback": "Yes. This asks for the letters."
+        },
+        {
+          "text": "How old are you?",
+          "correct": false,
+          "feedback": "That asks about age."
+        },
+        {
+          "text": "Where are you from?",
+          "correct": false,
+          "feedback": "That asks about origin."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L03-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which word is being spelled?",
+      "stimulus": {
+        "audio": {
+          "text": "E, M, A, I, L",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "email",
+          "correct": true,
+          "feedback": "Yes. **E-M-A-I-L** spells email."
+        },
+        {
+          "text": "name",
+          "correct": false,
+          "feedback": "**E-M-A-I-L** spells email."
+        },
+        {
+          "text": "phone",
+          "correct": false,
+          "feedback": "**E-M-A-I-L** spells email."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L03-S07",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the question in order.",
+      "mode": "words",
+      "items": [
+        "mean?",
+        "does",
+        "repeat",
+        "What"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "does",
+          "repeat",
+          "mean?"
+        ]
+      ],
+      "feedback_correct": "Yes. **What does repeat mean?**",
+      "feedback_incorrect": "Start with **What does...**"
+    },
+    {
+      "id": "A1-C04-L03-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about a word",
+      "situation": "Leo uses the word surname. You do not know it.",
+      "partner": {
+        "audio": {
+          "text": "Please write your surname.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask what surname means.",
+      "support": {
+        "kind": "frame",
+        "text": "What does ___ mean?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "What does surname mean?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "What surname mean?",
+          "feedback": "Add **does**: **What does surname mean?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about the meaning.",
+      "feedback_no_match": "Ask: **What does surname mean?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C04-L03-S09",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Short conversation",
+      "situation": "Alex uses a word you do not know.",
+      "goal": "Ask about the word, then ask for spelling.",
+      "phrase_bank": [
+        "What does ... mean?",
+        "How do you spell that?",
+        "Can you write it, please?"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Please write your surname.",
+          "audio": {
+            "text": "Please write your surname.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask meaning",
+            "required": true,
+            "accepted": [
+              "What does surname mean?",
+              "Sorry, what does surname mean?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What surname mean?",
+                "feedback": "Add **does**: **What does surname mean?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What does surname mean?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It means family name.",
+          "audio": {
+            "text": "It means family name.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask spelling",
+            "required": true,
+            "accepted": [
+              "How do you spell that?",
+              "Can you write it, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Spell that.",
+                "feedback": "Use a polite question: **How do you spell that?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How do you spell that?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "S-U-R-N-A-M-E.",
+          "audio": {
+            "text": "S, U, R, N, A, M, E.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked about meaning and spelling.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

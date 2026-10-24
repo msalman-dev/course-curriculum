@@ -1,0 +1,335 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C17-L02",
+  "chapter_id": "A1-C17",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking About Free Time",
+  "learner_promise": "Ask what another person does in their free time and keep the conversation going.",
+  "micro_objective": "Use What do you do in your free time? and simple follow-up questions with familiar activities.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What do you do in your free time?",
+      "Do you read books?",
+      "Do you watch films?",
+      "Do you play games?",
+      "Yes, I do.",
+      "No, I don't."
+    ],
+    "exposure": [
+      "And you?"
+    ]
+  },
+  "recycled_language": [
+    "Do you...?",
+    "Yes, I do.",
+    "No, I don't.",
+    "listen to music",
+    "read books",
+    "watch films",
+    "play games",
+    "go for a walk",
+    "play football"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask someone about their free time and ask a simple follow-up question.",
+    "recap": [
+      "What do you do in your free time?",
+      "Do you watch films?",
+      "Yes, I do. / No, I don't."
+    ],
+    "next_preview": "Next: say which activities you like doing.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C17-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 17 · Lesson 2",
+      "title": "Asking About Free Time",
+      "subtitle": "Ask about someone's hobbies and respond to a simple follow-up.",
+      "image": {
+        "id": "a1-c17-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Mia chatting casually in a relaxed setting, with subtle hobby cues such as headphones, a book, a football, and a film screen icon without text. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask about free time",
+        "Ask a yes/no follow-up",
+        "Use short natural answers"
+      ]
+    },
+    {
+      "id": "A1-C17-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "What do you do in your free time?",
+      "instruction": "Listen to Leo and Mia.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "What do you do in your free time?",
+          "audio": {
+            "text": "What do you do in your free time?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "What do you do in your free time?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "I listen to music and read books.",
+          "audio": {
+            "text": "I listen to music and read books.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "listen to music",
+            "read books"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Do you watch films?",
+          "audio": {
+            "text": "Do you watch films?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Do you watch films?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C17-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Open question or yes/no question?",
+      "items": [
+        {
+          "label": "many possible answers",
+          "text": "What do you do in your free time?",
+          "audio": {
+            "text": "What do you do in your free time?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "yes or no",
+          "text": "Do you watch films?",
+          "audio": {
+            "text": "Do you watch films?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **What do you do...?** for an open answer. Use **Do you...?** to check one activity."
+    },
+    {
+      "id": "A1-C17-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to hear any free-time activity. Which question fits?",
+      "options": [
+        {
+          "text": "What do you do in your free time?",
+          "correct": true,
+          "feedback": "Yes. This lets the other person choose their answer."
+        },
+        {
+          "text": "Do you watch films?",
+          "correct": false,
+          "feedback": "That checks only one activity."
+        },
+        {
+          "text": "Where is your free time?",
+          "correct": false,
+          "feedback": "Use **What do you do in your free time?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does Alex play games?",
+      "stimulus": {
+        "audio": {
+          "text": "Do you play games? No, I don't.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "no",
+          "correct": true,
+          "feedback": "Correct. Alex says **No, I don't.**"
+        },
+        {
+          "text": "yes",
+          "correct": false,
+          "feedback": "Alex says **No, I don't.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C17-L02-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about free time",
+      "situation": "You are getting to know Maya.",
+      "partner": {
+        "audio": {
+          "text": "Ask me about my free time.",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Ask the open question.",
+      "support": {
+        "kind": "frame",
+        "text": "What do you do in your ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "What do you do in your free time?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "What you do in your free time?",
+          "feedback": "Add **do**: **What do you do in your free time?**"
+        }
+      ],
+      "feedback_success": "Good. You asked an open question about free time.",
+      "feedback_no_match": "Ask: **What do you do in your free time?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C17-L02-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and follow up",
+      "situation": "You ask Maya about her free time, then ask one follow-up question.",
+      "goal": "Ask an open question and one yes/no follow-up.",
+      "phrase_bank": [
+        "What do you do in your free time?",
+        "Do you read books?",
+        "Do you watch films?",
+        "Do you play games?"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask open free-time question",
+            "required": true,
+            "accepted": [
+              "What do you do in your free time?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you do in your free time?",
+                "feedback": "Add **do**: **What do you do in your free time?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you do in your free time?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I listen to music and read books.",
+          "audio": {
+            "text": "I listen to music and read books.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask one follow-up",
+            "required": true,
+            "accepted": [
+              "Do you read books?",
+              "Do you watch films?",
+              "Do you play games?",
+              "Do you listen to music?",
+              "Do you play football?",
+              "Do you go for a walk?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You watch films?",
+                "feedback": "Add **Do**: **Do you watch films?**"
+              }
+            ],
+            "feedback_no_match": "Ask a follow-up, for example: **Do you watch films?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked about free time and kept the conversation going.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

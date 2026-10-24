@@ -1,0 +1,371 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C21-L01",
+  "chapter_id": "A1-C21",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Saying Where It Hurts",
+  "learner_promise": "Name common body areas and say where you have pain.",
+  "micro_objective": "Use head, back, stomach, arm, leg, foot with My ... hurts.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "head",
+      "back",
+      "stomach",
+      "arm",
+      "leg",
+      "foot",
+      "My head hurts.",
+      "My back hurts.",
+      "My stomach hurts.",
+      "My arm hurts.",
+      "My leg hurts.",
+      "My foot hurts."
+    ],
+    "exposure": [
+      "hurt"
+    ]
+  },
+  "recycled_language": [
+    "my"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say simply where your body hurts.",
+    "recap": [
+      "My head hurts.",
+      "My back hurts.",
+      "My stomach hurts."
+    ],
+    "next_preview": "Next: say that you feel unwell in another simple way.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C21-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 21 · Lesson 1",
+      "title": "Saying Where It Hurts",
+      "subtitle": "Use simple body words to explain where you have pain.",
+      "image": {
+        "id": "a1-c21-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clear educational illustration of a person indicating the head, back, stomach area, arm, leg, and foot in separate simple poses, with no injury detail, medical graphics, labels, or text. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Name common body areas",
+        "Use My ... hurts",
+        "Say one simple problem"
+      ]
+    },
+    {
+      "id": "A1-C21-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Where does it hurt?",
+      "instruction": "Listen to Maya and Leo describe simple problems.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "My head hurts.",
+          "audio": {
+            "text": "My head hurts.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "head"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "My back hurts.",
+          "audio": {
+            "text": "My back hurts.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "back"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "My stomach hurts.",
+          "audio": {
+            "text": "My stomach hurts.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "stomach"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C21-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where does Leo hurt?",
+      "stimulus": {
+        "audio": {
+          "text": "My leg hurts.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "leg",
+          "correct": true,
+          "feedback": "Correct. Leo says **My leg hurts.**"
+        },
+        {
+          "text": "arm",
+          "correct": false,
+          "feedback": "Leo says **leg**."
+        },
+        {
+          "text": "foot",
+          "correct": false,
+          "feedback": "Leo says **leg**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The pain is in your foot. Which sentence fits?",
+      "options": [
+        {
+          "text": "My foot hurts.",
+          "correct": true,
+          "feedback": "Yes. **My foot hurts.**"
+        },
+        {
+          "text": "My foot hurt.",
+          "correct": false,
+          "feedback": "Use **hurts** here: **My foot hurts.**"
+        },
+        {
+          "text": "I foot hurts.",
+          "correct": false,
+          "feedback": "Use **My foot hurts.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L01-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Change the body word",
+      "items": [
+        {
+          "label": "head",
+          "text": "My head hurts.",
+          "audio": {
+            "text": "My head hurts.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "stomach",
+          "text": "My stomach hurts.",
+          "audio": {
+            "text": "My stomach hurts.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Keep the frame **My ... hurts** and change the body word."
+    },
+    {
+      "id": "A1-C21-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the body word clear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "My HEAD hurts. My BACK hurts.",
+        "audio": {
+          "text": "My head hurts. My back hurts.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "My **HEAD** hurts. My **BACK** hurts."
+      },
+      "tip": "Stress the body word because it tells the listener where the problem is.",
+      "record": true,
+      "accepted": [
+        "My head hurts. My back hurts."
+      ],
+      "feedback_clear": "Good. The body words were clear.",
+      "near_misses": [
+        {
+          "pattern": "Head hurts. Back hurts.",
+          "feedback": "Use the full phrases: **My head hurts. My back hurts.**"
+        }
+      ],
+      "feedback_no_match": "Say: **My head hurts. My back hurts.**"
+    },
+    {
+      "id": "A1-C21-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say where it hurts",
+      "situation": "Use an imaginary problem.",
+      "partner": {
+        "audio": {
+          "text": "Where does it hurt?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Choose one body area.",
+      "support": {
+        "kind": "frame",
+        "text": "My ___ hurts."
+      },
+      "secondary_text": "Use head, back, stomach, arm, leg, or foot.",
+      "accepted": [
+        "My head hurts.",
+        "My back hurts.",
+        "My stomach hurts.",
+        "My arm hurts.",
+        "My leg hurts.",
+        "My foot hurts."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Head hurts.",
+          "feedback": "Add **my**: **My head hurts.**"
+        }
+      ],
+      "feedback_success": "Good. You explained where it hurts.",
+      "feedback_no_match": "Try: **My head hurts.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C21-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe two problems",
+      "situation": "Use two imaginary body problems.",
+      "goal": "Say one problem, then a different one.",
+      "phrase_bank": [
+        "My head hurts.",
+        "My back hurts.",
+        "My stomach hurts.",
+        "My leg hurts."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Where does it hurt?",
+          "audio": {
+            "text": "Where does it hurt?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give first body problem",
+            "required": true,
+            "accepted": [
+              "My head hurts.",
+              "My back hurts.",
+              "My stomach hurts.",
+              "My arm hurts.",
+              "My leg hurts.",
+              "My foot hurts."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Head.",
+                "feedback": "Use a full sentence: **My head hurts.**"
+              }
+            ],
+            "feedback_no_match": "Try: **My head hurts.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Anything else?",
+          "audio": {
+            "text": "Anything else?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give second body problem",
+            "required": true,
+            "accepted": [
+              "My head hurts.",
+              "My back hurts.",
+              "My stomach hurts.",
+              "My arm hurts.",
+              "My leg hurts.",
+              "My foot hurts."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Back.",
+                "feedback": "Use a full sentence: **My back hurts.**"
+              }
+            ],
+            "feedback_no_match": "Try: **My back hurts.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You described two simple body problems.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

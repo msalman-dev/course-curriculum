@@ -1,0 +1,384 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C26-L03",
+  "chapter_id": "A1-C26",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Asking One More Question",
+  "learner_promise": "Ask one simple related question instead of ending the conversation.",
+  "micro_objective": "Recycle familiar question patterns as follow-up questions after a short reaction.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Really? Do you like music?",
+      "Really? Can you swim?",
+      "Did you watch a film?",
+      "Are you busy?"
+    ],
+    "exposure": [
+      "one more question"
+    ]
+  },
+  "recycled_language": [
+    "Do you like...?",
+    "Can you...?",
+    "Did you...?",
+    "Are you...?",
+    "Really?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can react and ask one more familiar question.",
+    "recap": [
+      "Really? Do you like music?",
+      "Can you swim?",
+      "Did you watch a film?"
+    ],
+    "next_preview": "Next: use all three conversation strategies together.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C26-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 26 · Lesson 3",
+      "title": "Asking One More Question",
+      "subtitle": "Use questions you already know to keep the topic moving.",
+      "image": {
+        "id": "a1-c26-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex and Mia in a friendly conversation, with subtle visual cues for films, music, swimming, and yesterday activities around them to suggest familiar topics. Use approved character references. No readable labels or text. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "React first",
+        "Use a familiar question",
+        "Stay on a simple topic"
+      ]
+    },
+    {
+      "id": "A1-C26-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One more question",
+      "instruction": "Listen to Mia keep two topics going.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "I like films.",
+          "audio": {
+            "text": "I like films.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Really? Do you like music?",
+          "audio": {
+            "text": "Really? Do you like music?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Really?",
+            "Do you like music?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I was at home yesterday.",
+          "audio": {
+            "text": "I was at home yesterday.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Did you watch a film?",
+          "audio": {
+            "text": "Did you watch a film?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Did you watch a film?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, I did.",
+          "audio": {
+            "text": "Yes, I did.",
+            "speaker": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C26-L03-S03",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "You already know the question language",
+      "explanation": "You do not need a new grammar form. Choose one simple question you already know that fits the topic.",
+      "examples": [
+        {
+          "text": "I like films. → Do you like music?",
+          "audio": {
+            "text": "I like films. Do you like music?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Do you like"
+          ]
+        },
+        {
+          "text": "I was at home yesterday. → Did you watch a film?",
+          "audio": {
+            "text": "I was at home yesterday. Did you watch a film?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Did you"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C26-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo says: “I can cook.” Which question keeps the abilities topic going?",
+      "options": [
+        {
+          "text": "Can you swim?",
+          "correct": true,
+          "feedback": "Yes. This stays with simple abilities."
+        },
+        {
+          "text": "How much is this notebook?",
+          "correct": false,
+          "feedback": "That changes to shopping."
+        },
+        {
+          "text": "Where is the station?",
+          "correct": false,
+          "feedback": "That changes to directions."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C26-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya says: “I was at home yesterday.” Which follow-up fits best?",
+      "options": [
+        {
+          "text": "Did you watch a film?",
+          "correct": true,
+          "feedback": "Yes. This is a simple question about yesterday."
+        },
+        {
+          "text": "Are you free tomorrow?",
+          "correct": false,
+          "feedback": "That changes from yesterday to a future plan."
+        },
+        {
+          "text": "Can I pay by card?",
+          "correct": false,
+          "feedback": "That changes to shopping."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C26-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "React, then ask",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Really? Do you like music?",
+        "audio": {
+          "text": "Really? Do you like music?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "**REALLY?** Do you like **MUSIC**?"
+      },
+      "tip": "Use the reaction first, then make the key word in your follow-up question clear.",
+      "record": true,
+      "accepted": [
+        "Really? Do you like music?"
+      ],
+      "feedback_clear": "Good. The reaction and follow-up sounded connected.",
+      "near_misses": [
+        {
+          "pattern": "Do you like music?",
+          "feedback": "The question is good. Add the reaction first: **Really? Do you like music?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Really? Do you like music?**"
+    },
+    {
+      "id": "A1-C26-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask one more question",
+      "situation": "Alex says: “I like films.”",
+      "partner": {
+        "audio": {
+          "text": "I like films.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "React and ask about music.",
+      "support": {
+        "kind": "frame",
+        "text": "Really? Do you like ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Really? Do you like music?",
+        "That's nice. Do you like music?",
+        "That is nice. Do you like music?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Do you like music?",
+          "feedback": "Good question. Add a short reaction first: **Really? Do you like music?**"
+        }
+      ],
+      "feedback_success": "Good. You reacted and asked one more question.",
+      "feedback_no_match": "Say: **Really? Do you like music?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C26-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Keep two topics moving",
+      "situation": "Maya tells you about an ability and yesterday.",
+      "goal": "Ask one simple follow-up on each topic.",
+      "phrase_bank": [
+        "Really?",
+        "Can you swim?",
+        "Did you watch a film?"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "I can cook.",
+          "audio": {
+            "text": "I can cook.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask ability follow-up",
+            "required": true,
+            "accepted": [
+              "Really? Can you swim?",
+              "That's nice. Can you swim?",
+              "Can you swim?",
+              "Can you drive?",
+              "Can you ride a bike?",
+              "Can you play football?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Really?",
+                "feedback": "Good reaction. Add one ability question, for example **Can you swim?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Really? Can you swim?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I can. I was at home yesterday.",
+          "audio": {
+            "text": "Yes, I can. I was at home yesterday.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask yesterday follow-up",
+            "required": true,
+            "accepted": [
+              "Did you watch a film?",
+              "Did you play games?",
+              "Did you visit a friend?",
+              "Did you work yesterday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What did you do yesterday?",
+                "feedback": "That works as an open question. Here, practise one specific follow-up: **Did you watch a film?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Did you watch a film?**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You used familiar questions to keep two topics going.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

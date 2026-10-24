@@ -1,0 +1,532 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C21-L05",
+  "chapter_id": "A2-C21",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Helping with a Phone Problem",
+  "learner_promise": "Ask useful questions and help someone choose a next step.",
+  "micro_objective": "Guide someone through a small app problem and check the result.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C27: explaining an everyday problem",
+    "A2-C04: current actions versus usual actions",
+    "A2-C17: simple practical advice",
+    "C21-L01–L04: fault, repeated action, troubleshooting, result"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Guide someone through a small app problem and check the result.",
+    "recap": [
+      "explain the issue",
+      "try a fix",
+      "report the result"
+    ],
+    "next_preview": "Sorting Out a Digital Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 21 · Lesson 5",
+      "title": "Helping with a Phone Problem",
+      "subtitle": "You are helping Leo get his ticket ready before a community music event.",
+      "features": [
+        "Hear it in a real situation",
+        "Notice useful English",
+        "Try it yourself"
+      ],
+      "image": {
+        "id": "a2-c21-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Outside an arts centre entrance at dusk, Leo holds a smartphone and Alex points to a paper notebook while they troubleshoot before the event. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      },
+      "id": "A2-C21-L05-S01"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo says: “My app keeps showing an error.” Which question would help you understand the fault?",
+      "options": [
+        {
+          "text": "What happens when you open the app?",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "Where did you buy your coat?",
+          "correct": false,
+          "feedback": "That does not help with the app."
+        },
+        {
+          "text": "Did you visit the museum?",
+          "correct": false,
+          "feedback": "That asks about a past outing."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L05-S02"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a short check about the connection.",
+      "mode": "words",
+      "items": [
+        "Can",
+        "check",
+        "connection?",
+        "you",
+        "your"
+      ],
+      "correct_orders": [
+        [
+          "Can",
+          "you",
+          "check",
+          "your",
+          "connection?"
+        ]
+      ],
+      "feedback_correct": "Correct: **Can you check your connection?**",
+      "feedback_incorrect": "The clear order is **Can you check your connection?**",
+      "id": "A2-C21-L05-S03"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: help Leo with his event ticket",
+      "scenario_id": "A2-C21-AI-01",
+      "useful_language": [
+        "What happens when you open it?",
+        "Can you check your connection?",
+        "Try restarting the app.",
+        "Does it work now?"
+      ],
+      "id": "A2-C21-L05-S04"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C21-AI-01",
+      "id": "A2-C21-L05-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A volunteer wants to send a photo from a phone to the community website. Which action is correct?",
+      "options": [
+        {
+          "text": "Upload the photo to the website.",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "Download the photo from the website.",
+          "correct": false,
+          "feedback": "Download is in the other direction, to your device."
+        },
+        {
+          "text": "Send the password with the photo.",
+          "correct": false,
+          "feedback": "Keep passwords private."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L05-S06"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about an app failure",
+      "prompt": "A new friend says an app keeps closing. Ask one useful question.",
+      "secondary_text": null,
+      "accepted": [
+        "What happens when you open the app?",
+        "Does the app keep closing?",
+        "Is the screen blank when you open it?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Give me your password.",
+          "feedback": "Do not ask for private details: **What happens when you open the app?**"
+        },
+        {
+          "pattern": "Where is the train station?",
+          "feedback": "Ask about the app: **Does the app keep closing?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and helpful.",
+      "feedback_no_match": "For example: **What happens when you open the app?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "what happens · app · closing"
+      },
+      "situation": "A new friend says an app keeps closing. Ask one useful question.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "This app is not working. Can you help?",
+          "speaker": "alex"
+        }
+      },
+      "id": "A2-C21-L05-S07"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a clear result message",
+      "prompt": "You restarted a different app. It still fails. Write a short follow-up and ask for another step.",
+      "secondary_text": null,
+      "accepted": [
+        "I restarted the app, but it still does not work. What should I try next?",
+        "I tried restarting the app. It still shows an error. What can I try next?",
+        "The app still does not work after a restart. Can you help me?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "It works now.",
+          "feedback": "The app still fails: **I restarted the app, but it still does not work. What should I try next?**"
+        },
+        {
+          "pattern": "I do not use a phone.",
+          "feedback": "Report the attempted step: **I tried restarting the app. It still shows an error. What can I try next?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and helpful.",
+      "feedback_no_match": "For example: **I restarted the app, but it still does not work. What should I try next?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "restarted · still · next"
+      },
+      "id": "A2-C21-L05-S08"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "Which update shows a fix succeeded?",
+      "options": [
+        {
+          "text": "The confirmation opens now.",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "The screen still shows nothing.",
+          "correct": false,
+          "feedback": "This tells you the problem continues."
+        },
+        {
+          "text": "It keeps closing again.",
+          "correct": false,
+          "feedback": "This is another failure."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C21-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A ticket app that stays blank",
+      "situation": "Leo cannot open the event ticket in his app but has a confirmation email. As a friend, help him diagnose a blank page and choose a safe next action.",
+      "learner_role": "A friend helping Leo with an event ticket problem.",
+      "goal": "Ask two questions about the fault, suggest a safe step, check the result, and use the confirmation email as an alternative.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friendly person helping with an everyday technical problem."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "blank page",
+        "keeps showing an error",
+        "connection",
+        "restart app",
+        "still blank",
+        "download confirmation"
+      ],
+      "forbidden_topics": [
+        "advanced technical diagnostics",
+        "security bypasses",
+        "sharing passwords",
+        "live LLM conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Hi! My ticket is in the app, but it keeps showing an error.",
+          "audio": {
+            "text": "Hi! My ticket is in the app, but it keeps showing an error.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask what part is failing",
+            "required": true,
+            "accepted": [
+              "Is the ticket page blank?",
+              "What happens when you open the app?",
+              "Does the ticket app close when you open it?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I love the music.",
+                "feedback": "Ask about the app problem: **What happens when you open the app?**"
+              },
+              {
+                "pattern": "Tell me your password.",
+                "feedback": "Keep passwords private: **Is the ticket page blank?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Is the ticket page blank?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "The app opens, but the ticket page is blank.",
+          "audio": {
+            "text": "The app opens, but the ticket page is blank.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Leo to check the internet connection",
+            "required": true,
+            "accepted": [
+              "Can you check your connection, please?",
+              "First, check if your phone is online.",
+              "Please check your Wi-Fi connection."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Please tell me your password.",
+                "feedback": "Start with a safe check: **Can you check your connection, please?**"
+              },
+              {
+                "pattern": "Buy another ticket now.",
+                "feedback": "Check the current connection first: **Please check your Wi-Fi connection.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Can you check your connection, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, the Wi-Fi is on. The ticket is still blank.",
+          "audio": {
+            "text": "Yes, the Wi-Fi is on. The ticket is still blank.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest restarting the app",
+            "required": true,
+            "accepted": [
+              "Try restarting the app, please.",
+              "Next, restart the ticket app.",
+              "Have you tried restarting the app?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "It works now.",
+                "feedback": "Leo says it still fails; give a new step: **Next, restart the ticket app.**"
+              },
+              {
+                "pattern": "Turn off the whole phone forever.",
+                "feedback": "Suggest a simple app fix: **Try restarting the app, please.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Try restarting the app, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Okay, I restarted it. The ticket is still blank.",
+          "audio": {
+            "text": "Okay, I restarted it. The ticket is still blank.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for a helpful update",
+            "required": true,
+            "accepted": [
+              "What happens when you open it now?",
+              "Does the ticket open now?",
+              "Is the page still blank?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "My coat is too small.",
+                "feedback": "Ask about the ticket result: **Does the ticket open now?**"
+              },
+              {
+                "pattern": "It definitely works.",
+                "feedback": "Check before you assume: **Is the page still blank?**"
+              }
+            ],
+            "feedback_no_match": "For example: **What happens when you open it now?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "It is still blank, but I found the ticket confirmation in my email. I can download it.",
+          "audio": {
+            "text": "It is still blank, but I found the ticket confirmation in my email. I can download it.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the practical next step",
+            "required": true,
+            "accepted": [
+              "Great. Download the confirmation from your email.",
+              "You can download the confirmation message now.",
+              "Please download the ticket confirmation and check it."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Share your password with me.",
+                "feedback": "No password sharing is needed: **Please download the ticket confirmation and check it.**"
+              },
+              {
+                "pattern": "Delete the confirmation email.",
+                "feedback": "Keep the useful file: **Great. Download the confirmation from your email.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Great. Download the confirmation from your email.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close exchange",
+          "text": "I downloaded it. The confirmation opens. Thanks for your help!",
+          "audio": {
+            "text": "I downloaded it. The confirmation opens. Thanks for your help!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "ask what part is failing",
+        "ask Leo to check the internet connection",
+        "suggest restarting the app",
+        "ask for a helpful update",
+        "confirm the practical next step"
+      ],
+      "not_required": [
+        "advanced cybersecurity",
+        "changing settings outside the simple checks"
+      ],
+      "can_do_rubric": {
+        "3": "Communicates the fault, confirms what was tried, follows or gives workable steps, and reports a result independently.",
+        "2": "Completes the troubleshooting goal with one or more hints or successful self-correction.",
+        "1": "Important information or steps are missing even with substantial support.",
+        "0": "Cannot explain the problem or carry out the repair exchange."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described the problem clearly and checked whether the fix worked."
+        ],
+        "improvement": [
+          {
+            "when": "problem vague",
+            "text": "Name exactly what is not working."
+          },
+          {
+            "when": "step missing",
+            "text": "Say what you tried and whether it helped."
+          },
+          {
+            "when": "result missing",
+            "text": "Report whether the problem continues or is solved."
+          }
+        ]
+      }
+    }
+  ]
+}

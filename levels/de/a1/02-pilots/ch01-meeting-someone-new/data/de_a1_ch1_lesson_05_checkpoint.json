@@ -1,0 +1,563 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "DE-A1-C01-L05",
+  "chapter_id": "DE-A1-C01",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Meeting Someone New",
+  "learner_promise": "Show that you can meet someone new in German, with du or Sie.",
+  "micro_objective": "Demonstrate the Chapter 1 Can-Do in a new situation: greet, swap names, ask how someone is and say goodbye, choosing du or Sie.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Guten Abend! (C01)",
+    "Ich heiße … Und Sie? (C01)",
+    "Wie heißt du? (C01)",
+    "Freut mich. (C01)",
+    "Wie geht es Ihnen? (C01)",
+    "Gut, danke. Und Ihnen? (C01)",
+    "Auf Wiedersehen! (C01)"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 1 checkpoint.",
+    "recap": [
+      "Greet with du or Sie",
+      "Swap names",
+      "Ask how someone is",
+      "Say goodbye"
+    ],
+    "next_preview": "Next: Chapter 2 — Saying Where You're From",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "DE-A1-C01-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 1 checkpoint",
+      "subtitle": "Meeting Someone New",
+      "body": "First, four short questions. Then a conversation with someone new.",
+      "image": null
+    },
+    {
+      "id": "DE-A1-C01-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Frau Brandt, an older regular customer, comes into the bike shop where Lena works. They know each other. Listen. What does Lena say to Frau Brandt?",
+      "stimulus": {
+        "audio": {
+          "text": "Guten Abend!",
+          "speaker": "brandt"
+        }
+      },
+      "options": [
+        {
+          "text": "Guten Abend! Wie geht es Ihnen?",
+          "correct": true,
+          "feedback": "Correct. With an older customer Lena uses Sie: **Guten Abend! Wie geht es Ihnen?**"
+        },
+        {
+          "text": "Hallo! Wie geht's?",
+          "correct": false,
+          "feedback": "That's for friends. Lena says **Guten Abend! Wie geht es Ihnen?**"
+        },
+        {
+          "text": "Guten Abend! Wie geht's?",
+          "correct": false,
+          "feedback": "**Wie geht's**? is for friends. Lena says **Guten Abend! Wie geht es Ihnen?**"
+        },
+        {
+          "text": "Wie heißt du?",
+          "correct": false,
+          "feedback": "They know each other, and du is for friends. Lena says **Guten Abend! Wie geht es Ihnen?**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "DE-A1-C01-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "At a party you meet someone your age. They haven't said their name. What do you ask?",
+      "options": [
+        {
+          "text": "Wie heißt du?",
+          "correct": true,
+          "feedback": "Correct. Someone your age at a party: **Wie heißt du?**"
+        },
+        {
+          "text": "Wie heißen Sie?",
+          "correct": false,
+          "feedback": "That's for formal situations. At a party with someone your age: **Wie heißt du?**"
+        },
+        {
+          "text": "Wie geht's?",
+          "correct": false,
+          "feedback": "You're meeting for the first time, so ask the name: **Wie heißt du?**"
+        },
+        {
+          "text": "Auf Wiedersehen.",
+          "correct": false,
+          "feedback": "That's a goodbye. Ask the name: **Wie heißt du?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "It's 8 p.m. You arrive at the course office. Which greeting fits?",
+      "options": [
+        {
+          "text": "Guten Abend!",
+          "correct": true,
+          "feedback": "Correct. In the evening: **Guten Abend!**"
+        },
+        {
+          "text": "Guten Morgen!",
+          "correct": false,
+          "feedback": "That's for the morning. At 8 p.m.: **Guten Abend!**"
+        },
+        {
+          "text": "Tschüss!",
+          "correct": false,
+          "feedback": "That's a goodbye. At 8 p.m. you greet with **Guten Abend!**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "At the party you've said your name. Now ask theirs.",
+      "mode": "words",
+      "items": [
+        "du",
+        "Und",
+        "?",
+        "heißt",
+        "wie"
+      ],
+      "correct_orders": [
+        [
+          "Und",
+          "wie",
+          "heißt",
+          "du",
+          "?"
+        ]
+      ],
+      "feedback_correct": "Correct: **Und wie heißt du?**",
+      "feedback_incorrect": "The question is **Und wie heißt du?**"
+    },
+    {
+      "id": "DE-A1-C01-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation Practice",
+      "scenario_id": "DE-A1-C01-AI-03",
+      "useful_language": []
+    },
+    {
+      "id": "DE-A1-C01-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "DE-A1-C01-AI-03"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "DE-A1-C01-AI-03",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Conversation Practice: a new neighbour",
+      "situation": "Evening. On the stairs in your building you meet an older woman. She lives downstairs. You haven't met before.",
+      "learner_role": "You have just moved into the building.",
+      "goal": "Greet her, swap names, answer her question, and say goodbye.",
+      "characters": [
+        {
+          "id": "brandt",
+          "role": "Your downstairs neighbour. Polite, warm and formal."
+        }
+      ],
+      "support_level": "S5",
+      "register": "Sie",
+      "allowed_language": [
+        "Guten Abend!",
+        "Ich heiße … Und Sie?",
+        "Freut mich.",
+        "Gut, danke. Und Ihnen?",
+        "Auf Wiedersehen!"
+      ],
+      "forbidden_topics": [
+        "countries",
+        "jobs",
+        "numbers",
+        "spelling",
+        "the flat"
+      ],
+      "turns": [
+        {
+          "speaker": "brandt",
+          "text": "Guten Abend!",
+          "audio": {
+            "text": "Guten Abend!",
+            "speaker": "brandt"
+          },
+          "move": "greet"
+        },
+        {
+          "learner": {
+            "move": "greet",
+            "required": true,
+            "accepted": [
+              "Guten Abend!",
+              "Hallo, guten Abend!"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hallo.",
+                "feedback": "She's an older neighbour you don't know, so greet formally: **Guten Abend!**"
+              },
+              {
+                "pattern": "(Guten Tag|Guten Morgen).",
+                "feedback": "It's evening: **Guten Abend!**"
+              },
+              {
+                "pattern": "Tschüss.",
+                "feedback": "That's a goodbye. Greet her: **Guten Abend!**"
+              }
+            ],
+            "feedback_no_match": "Greet her: **Guten Abend!**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "brandt",
+          "text": "Wie heißen Sie?",
+          "audio": {
+            "text": "Wie heißen Sie?",
+            "speaker": "brandt"
+          },
+          "move": "ask the learner's name"
+        },
+        {
+          "learner": {
+            "move": "give name and ask hers",
+            "required": true,
+            "accepted": [
+              "Ich heiße {name}. Und Sie?",
+              "(Ich heiße|Ich bin|Mein Name ist) {name}. (Und Sie|Wie heißen Sie)?",
+              "{name}. Und Sie?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Ich heiße|Ich bin|Mein Name ist) {name}. (Und du|Wie heißt du)?",
+                "feedback": "She's an older neighbour you don't know, so use **Sie**: **Ich heiße Anna. Und Sie?**"
+              },
+              {
+                "pattern": "(Ich heiße|Ich bin|Mein Name ist) {name}.",
+                "feedback": "Good. Now ask her name back: **Ich heiße Anna. Und Sie?**"
+              },
+              {
+                "pattern": "(Und Sie|Wie heißen Sie)?",
+                "feedback": "She asked first. Give your name, then ask: **Ich heiße Anna. Und Sie?**"
+              }
+            ],
+            "feedback_no_match": "Give your name and ask hers: **Ich heiße Anna. Und Sie?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "brandt",
+          "text": "Brandt. Helga Brandt. Freut mich.",
+          "audio": {
+            "text": "Brandt. Helga Brandt. Freut mich.",
+            "speaker": "brandt"
+          },
+          "move": "give her name"
+        },
+        {
+          "learner": {
+            "move": "respond",
+            "required": false,
+            "accepted": [
+              "Freut mich.",
+              "Freut mich, Frau Brandt.",
+              "Danke, freut mich."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wie heißen Sie?",
+                "feedback": "She just told you: Brandt. Answer: **Freut mich.**"
+              },
+              {
+                "pattern": "Auf Wiedersehen.",
+                "feedback": "Not yet. Answer: **Freut mich.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Freut mich.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "brandt",
+          "text": "Wie geht es Ihnen?",
+          "audio": {
+            "text": "Wie geht es Ihnen?",
+            "speaker": "brandt"
+          },
+          "move": "ask how the learner is"
+        },
+        {
+          "learner": {
+            "move": "answer and return in Sie",
+            "required": true,
+            "accepted": [
+              "Danke, gut. Und Ihnen?",
+              "(Gut|Sehr gut)[, danke]. Und Ihnen?",
+              "Es geht. Und Ihnen?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Gut|Sehr gut|Danke, gut)[, danke]. Und dir?",
+                "feedback": "Use **Sie** with Frau Brandt: **Danke, gut. Und Ihnen?**"
+              },
+              {
+                "pattern": "(Gut|Sehr gut|Danke, gut)[, danke].",
+                "feedback": "Now ask her back: **Danke, gut. Und Ihnen?**"
+              },
+              {
+                "pattern": "(Gut|Sehr gut|Danke, gut)[, danke]. Und Sie?",
+                "feedback": "After **Wie geht es Ihnen**? ask back with **Und Ihnen**?: **Danke, gut. Und Ihnen?**"
+              }
+            ],
+            "feedback_no_match": "Answer and ask back: **Danke, gut. Und Ihnen?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "brandt",
+          "text": "Sehr gut, danke. Auf Wiedersehen!",
+          "audio": {
+            "text": "Sehr gut, danke. Auf Wiedersehen!",
+            "speaker": "brandt"
+          },
+          "move": "say goodbye"
+        },
+        {
+          "learner": {
+            "move": "take leave formally",
+            "required": true,
+            "accepted": [
+              "Auf Wiedersehen!",
+              "Auf Wiedersehen, Frau Brandt!",
+              "Danke! Auf Wiedersehen!"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tschüss[, Frau Brandt].",
+                "feedback": "Frau Brandt is formal. Say **Auf Wiedersehen!**"
+              },
+              {
+                "pattern": "Guten Abend.",
+                "feedback": "That's a greeting. Say goodbye: **Auf Wiedersehen!**"
+              }
+            ],
+            "feedback_no_match": "Say goodbye: **Auf Wiedersehen!**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses du forms with Frau Brandt",
+          "response": "near miss with a hint to use Sie; counts as support"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "greeted with Guten Abend",
+        "gave a name and asked hers with Sie",
+        "answered and returned the question with Und Ihnen?",
+        "said Auf Wiedersehen"
+      ],
+      "not_required": [
+        "Freut mich."
+      ],
+      "can_do_rubric": {
+        "0": "one or more required turns never matched",
+        "1": "all required turns matched only after a model answer was shown",
+        "2": "all required turns matched; some needed a retry or a hint (e.g. a du form corrected to Sie)",
+        "3": "all required turns matched first time, in the right register"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You used Sie with a new neighbour from Guten Abend to Auf Wiedersehen."
+        ],
+        "improvement": [
+          {
+            "when": "learner used du forms",
+            "text": "With an older neighbour you don't know, use **Sie**: **Danke, gut. Und Ihnen?**"
+          },
+          {
+            "when": "learner did not ask her name",
+            "text": "Give your name, then ask hers: **Ich heiße Anna. Und Sie?**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "DE-A1-C01-L05-S03",
+          "DE-A1-C01-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "DE-A1-C01-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "DE-A1-C01-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "DE-A1-C01-AI-03",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "DE-A1-C01-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can meet someone new in German and choose du or Sie, without help."
+    },
+    "passed": {
+      "title": "You can meet someone new in German",
+      "body": null,
+      "can_do_list": [
+        "Greet with du or Sie",
+        "Swap names",
+        "Ask how someone is",
+        "Say goodbye"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 1"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "body": null,
+      "secondary_cta": "Continue anyway",
+      "retry_targets": [
+        {
+          "when": "can_do below 2: the greeting needed help",
+          "focus_card": "Guten Abend!",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "greet"
+          }
+        },
+        {
+          "when": "can_do below 2: giving a name and asking hers needed help",
+          "focus_card": "Ich heiße Anna. Und Sie?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give name and ask hers"
+          }
+        },
+        {
+          "when": "can_do below 2: answering and asking back with Sie needed help",
+          "focus_card": "Danke, gut. Und Ihnen?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer and return in Sie"
+          }
+        },
+        {
+          "when": "can_do below 2: the formal goodbye needed help",
+          "focus_card": "Auf Wiedersehen!",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "take leave formally"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "focus_card": "Guten Abend! Wie geht es Ihnen?",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "DE-A1-C01-L05-S02"
+          }
+        }
+      ]
+    }
+  }
+}

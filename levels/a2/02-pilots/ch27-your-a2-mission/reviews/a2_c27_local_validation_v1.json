@@ -1,0 +1,5021 @@
+{
+  "chapter_id": "A2-C27",
+  "canonical_syllabus": "en_a2_proposed_curriculum_v3.json / chapters[26], supplied v3 subsequently locked",
+  "engine_reference": "Chapter 26 authoring ZIP / lc-lesson/0.2 and lc-chapter/0.2",
+  "date_utc": "2026-10-24",
+  "status": "offline_authoring_qa_only",
+  "summary": {
+    "lesson_count": 7,
+    "screen_count": 87,
+    "lesson_screen_counts": {
+      "A2-C27-L01": 12,
+      "A2-C27-L02": 12,
+      "A2-C27-L03": 12,
+      "A2-C27-L04": 14,
+      "A2-C27-L05": 12,
+      "A2-C27-L06": 14,
+      "A2-C27-L07": 11
+    },
+    "dialogue_screens": 7,
+    "recorded_dialogue_lines_with_audio_briefs": 38,
+    "scripted_conversation_scenarios": 3,
+    "scripted_learner_turns": 17,
+    "scored_checkpoint_components": 5,
+    "critical_items": 1,
+    "can_do_weight_percent": 50,
+    "checks_total": 996,
+    "checks_passed": 996,
+    "checks_failed": 0
+  },
+  "checks": [
+    {
+      "check": "chapter schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter title exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter can-do exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter learner goal exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter position",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "lesson IDs exact ordered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "chapter characters unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no B1 preview falsely assigned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L1 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S02 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S03 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S04 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L01-S12 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L2 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S02 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S03 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S04 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L02-S12 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L3 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S02 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S03 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S04 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L03-S12 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L4 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S02 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S03 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S04 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S13 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L04-S14 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 A2 band",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 correct mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 enough genuine turns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 practice with required moves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 finite scenario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 rubric 0-3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 success criteria",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn1 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move2 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move2 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move2 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move2 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn3 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move4 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move4 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move4 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move4 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn5 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move6 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move6 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move6 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move6 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn7 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move8 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move8 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move8 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move8 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn9 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move10 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move10 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move10 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 move10 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-01 NPC turn11 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L5 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S02 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S03 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S04 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L05-S12 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 includes speaking",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 includes writing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 includes original listening",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 zero scored tutorial items",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 no new lesson language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L6 pronunciation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S02 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S03 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S04 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S05 examples speakable",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S07 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S09 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 target audio same text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S10 pronunciation meaningful",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S11 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S12 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S13 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L06-S14 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 A2 band",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 correct mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 enough genuine turns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 practice with required moves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 finite scenario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 rubric 0-3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 success criteria",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn1 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move2 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move2 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move2 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move2 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn3 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move4 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move4 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move4 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move4 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn5 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move6 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move6 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move6 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move6 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn7 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move8 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move8 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move8 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move8 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn9 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move10 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move10 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move10 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move10 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn11 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move12 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move12 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move12 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 move12 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-02 NPC turn13 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 exact id and chapter",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 exact title",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 exact can-do",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 positive estimated time",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 no new core exposure",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 recycling explicit",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 completed next preview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 screen count non-trivial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 creative opening or checkpoint intro",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "L7 contains comprehension choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint no teaching language",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S01 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 proper listening script",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S02 each utterance has audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S03 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S04 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 accessible document text",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S05 image is not only source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 activity type",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 at least 3 options",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 exactly one correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 feedback every option",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S06 transcript hidden in choice",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 AT-08",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 same tile multiset",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 no identical ordered tiles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S07 useful feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 accepted alternatives",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 near-miss corrective feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 no matcher slot source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S08 success feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S09 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S10 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 sequential ID",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 screen baseline fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 has CTA",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 legitimate scored kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-L07-S11 critical is scored",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 A2 band",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 correct mode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 enough genuine turns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 practice with required moves",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 finite scenario",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 rubric 0-3",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 success criteria",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn1 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move2 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move2 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move2 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move2 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn3 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move4 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move4 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move4 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move4 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn5 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move6 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move6 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move6 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move6 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn7 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move8 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move8 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move8 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move8 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn9 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move10 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move10 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move10 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move10 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn11 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move12 accepted variants",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move12 near-miss",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move12 feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 move12 no blank matcher",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A2-C27-AI-03 NPC turn13 audio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all used scenarios provided",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint exact five components",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint scored screens = four",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint exactly one critical",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint critical correct",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint Can-Do 50%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint all weights 100%",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint requires minimum 2",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint requires 70 other percent",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all scored screens referenced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint scenario referenced",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all scored screen retries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "targeted turn retries",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no core language new in integration/checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "new transfer geography",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint fresh changed travel facts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint distinct ticket error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "critical preceded by listening + written source",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integration story course and accommodation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integration route fact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integration booking mismatch",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integration revised social plan",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "integration service fix",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Sunday course and exchange not simultaneous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Lesson 6 email example 1 within 60-90",
+      "passed": true,
+      "detail": "81 words"
+    },
+    {
+      "check": "Lesson 6 email example 2 within 60-90",
+      "passed": true,
+      "detail": "81 words"
+    },
+    {
+      "check": "output file parse a2_ch27_chapter.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_01.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_02.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_03.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_04.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_05.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_06.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "output file parse a2_ch27_lesson_07_checkpoint.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "data exactly eight JSON files",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "preview exists and full",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "checkpoint no old scenario fields in opening",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "critical_blockers_or_caveats": [
+    "LIVE VALIDATION NOT PERFORMED: no actual LanguaCinema engine, validator, or browser was available.",
+    "CRITICAL LISTENING SECURITY: the checkpoint audio dialogue is authored with transcript text. The live player MUST withhold it until the critical listening+reading choice is submitted, or the item is not secure. Transcript-hiding capability is not proven by JSON.",
+    "SCORING: five components, 50% conversation, rubric, pass gates and retry triggers are an authoring contract; runtime execution is untested.",
+    "Natural language matching: accepted examples and near-miss patterns need semantic matcher tests with paraphrases, spelling, speech recognition and wrong-fact rejection.",
+    "Audio and original images are briefs and text scripts; no media assets or speech synthesis files are generated.",
+    "Writing word-count and rubrics need production evaluation; 60–90 word examples have only local counting checks.",
+    "No earlier chapters were written or changed by this build."
+  ]
+}

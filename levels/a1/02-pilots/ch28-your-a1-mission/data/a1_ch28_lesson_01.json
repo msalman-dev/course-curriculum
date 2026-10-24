@@ -1,0 +1,361 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C28-L01",
+  "chapter_id": "A1-C28",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Meeting Someone and Talking About People",
+  "learner_promise": "Meet someone, keep the conversation going, and give one simple detail about another person.",
+  "micro_objective": "Integrate introductions and conversation strategies with one simple third-person work or description task.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "My name is {name}.",
+    "I'm from {place}.",
+    "I work.",
+    "I study.",
+    "I like music.",
+    "What about you?",
+    "Really?",
+    "That's nice.",
+    "See you later.",
+    "She's a doctor.",
+    "She works at a hospital.",
+    "She's wearing a blue shirt."
+  ],
+  "completion": {
+    "title": "Mission step complete",
+    "ability": "You can meet someone, ask back, and give a simple detail about another person.",
+    "recap": [
+      "I'm from... What about you?",
+      "Really?",
+      "She's a doctor. She works at a hospital.",
+      "She's wearing a blue shirt.",
+      "See you later."
+    ],
+    "next_preview": "Next: find your way and use simple transport language.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C28-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "A1 Mission · Step 1",
+      "title": "Meeting Someone and Talking About People",
+      "subtitle": "Meet someone, keep the conversation going, then talk briefly about another person.",
+      "image": {
+        "id": "a1-c28-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo meeting casually in a bright public place such as a community event or café entrance, smiling and beginning a conversation. Use approved character references. No readable signs, labels, badges, or text. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Introduce yourself",
+        "Ask back and show interest",
+        "Give one simple detail about another person"
+      ]
+    },
+    {
+      "id": "A1-C28-L01-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What keeps the conversation going?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm from Cairo. What about you?",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "answer + return question",
+          "correct": true,
+          "feedback": "Correct. Maya answers and gives the other person a turn."
+        },
+        {
+          "text": "end the conversation",
+          "correct": false,
+          "feedback": "The question keeps the conversation open."
+        },
+        {
+          "text": "ask for directions",
+          "correct": false,
+          "feedback": "This is a social return question."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L01-S03",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet someone new",
+      "situation": "Use real or imaginary information.",
+      "goal": "Give two personal details and return one question.",
+      "phrase_bank": [
+        "My name is...",
+        "I'm from...",
+        "I work.",
+        "I study.",
+        "What about you?"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Hi. I'm Leo. What's your name?",
+          "audio": {
+            "text": "Hi. I'm Leo. What's your name?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "My name is {name}.",
+              "I'm {name}.",
+              "I am {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{name}.",
+                "feedback": "Use a full introduction: **My name is Sami.** Use your own name."
+              }
+            ],
+            "feedback_no_match": "Say: **My name is Sami.** Use your own name.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice to meet you. Where are you from?",
+          "audio": {
+            "text": "Nice to meet you. Where are you from?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give place and return question",
+            "required": true,
+            "accepted": [
+              "I'm from {place}. What about you?",
+              "I am from {place}. What about you?",
+              "I'm from {place}. And you?",
+              "I am from {place}. And you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm from {place}.",
+                "feedback": "Good answer. Say the whole reply: **I'm from Egypt. What about you?** Use your own place."
+              }
+            ],
+            "feedback_no_match": "Say: **I'm from Egypt. What about you?** Use your own place.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm from London. I study English.",
+          "audio": {
+            "text": "I'm from London. I study English.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "show interest",
+            "required": true,
+            "accepted": [
+              "Really?",
+              "That's nice.",
+              "That is nice.",
+              "Oh, nice."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Okay.",
+                "feedback": "Use a chapter reaction such as **Really?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Really?**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Good. You introduced yourself, returned a question, and reacted naturally.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L01-S04",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Add one familiar detail",
+      "situation": "Continue the imaginary conversation.",
+      "partner": {
+        "audio": {
+          "text": "What do you do in your free time?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Answer and return the question.",
+      "support": {
+        "kind": "frame",
+        "text": "I ___. What about you?"
+      },
+      "secondary_text": "Use a familiar free-time activity.",
+      "accepted": [
+        "I listen to music. What about you?",
+        "I watch films. What about you?",
+        "I read books. What about you?",
+        "I play games. What about you?",
+        "I go for a walk. What about you?",
+        "I listen to music. And you?",
+        "I watch films. And you?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I listen to music.",
+          "feedback": "Good answer. Say the whole reply: **I listen to music. What about you?**"
+        }
+      ],
+      "feedback_success": "Good. You kept the conversation moving.",
+      "feedback_no_match": "Try: **I listen to music. What about you?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C28-L01-S05",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell Leo about your imaginary sister",
+      "situation": "Use an imaginary profile: your sister is a doctor, works at a hospital, and is wearing a blue shirt.",
+      "goal": "Give a simple work detail and one clothing clue.",
+      "phrase_bank": [
+        "She's a doctor.",
+        "She works at a hospital.",
+        "She's wearing a blue shirt."
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "What does your sister do?",
+          "audio": {
+            "text": "What does your sister do?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe sister's work",
+            "required": true,
+            "accepted": [
+              "She's a doctor. She works at a hospital.",
+              "She is a doctor. She works at a hospital."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She's a doctor. She work at a hospital.",
+                "feedback": "With **she**, use **works**."
+              }
+            ],
+            "feedback_no_match": "Say: **She's a doctor. She works at a hospital.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "What is she wearing?",
+          "audio": {
+            "text": "What is she wearing?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give clothing clue",
+            "required": true,
+            "accepted": [
+              "She's wearing a blue shirt.",
+              "She is wearing a blue shirt."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Blue shirt.",
+                "feedback": "Use the full sentence: **She's wearing a blue shirt.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's wearing a blue shirt.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Good. You reused family, work, and people-description language together.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "You need to leave. Which phrase finishes the conversation naturally?",
+      "options": [
+        {
+          "text": "See you later.",
+          "correct": true,
+          "feedback": "Correct. This closes the conversation naturally."
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "That starts a shopping question."
+        },
+        {
+          "text": "Can you help me?",
+          "correct": false,
+          "feedback": "That asks for help."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ]
+}

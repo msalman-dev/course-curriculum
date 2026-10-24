@@ -1,0 +1,538 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C04-L06",
+  "chapter_id": "A2-C04",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Explaining the Mix-up",
+  "learner_promise": "Correct a fresh mix-up by explaining what is happening now versus usually.",
+  "micro_objective": "Correct a fresh mix-up by explaining what is happening now versus usually.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "C04-L01: current activities",
+    "C04-L02: where/what questions",
+    "C04-L03: usual versus today",
+    "C04-L04: busy/available and reasons"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Correct a fresh mix-up by explaining what is happening now versus usually.",
+    "recap": [
+      "now versus usually",
+      "current locations",
+      "clear corrections"
+    ],
+    "next_preview": "Chapter 5 — Talking About Last Weekend",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C04-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different delivery, a new mix-up",
+      "subtitle": "Explaining the Mix-up",
+      "body": "A volunteer team is moving donated books into Riverside Library. Read Maya’s note, listen to a new update and tell Alex what is actually happening now. Do not rely on the community-centre practice script."
+    },
+    {
+      "id": "A2-C04-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "New delivery note",
+      "title": "The Riverside Library collection",
+      "context": "Your team is bringing books to Riverside Library. Read the message before you listen to the new update.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "On normal Fridays, Ben sorts books in the library. Today he is carrying them to the back entrance. I usually meet the van outside, but right now I’m working at the upstairs desk. Zoe normally works at the desk. I don’t know her location now.",
+          "audio": {
+            "text": "On normal Fridays, Ben sorts books in the library. Today he is carrying them to the back entrance. I usually meet the van outside, but right now I’m working at the upstairs desk. Zoe normally works at the desk. I don’t know her location now.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c04-l06-s02-library-note",
+        "aspect": "3:2",
+        "brief": "View from a quiet public library entrance with closed cardboard book boxes near a trolley and a staircase. No written signs, labels or letters. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C04-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to the latest update. What is Zoe doing now?",
+      "options": [
+        {
+          "text": "She is waiting for the driver downstairs.",
+          "correct": true,
+          "feedback": "Correct. Zoe is waiting downstairs now."
+        },
+        {
+          "text": "She is sorting books at the desk.",
+          "correct": false,
+          "feedback": "That is not the latest update."
+        },
+        {
+          "text": "She is carrying books to the back entrance.",
+          "correct": false,
+          "feedback": "Ben is carrying the books."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Zoe is waiting downstairs for the driver. She is not working at the desk right now.",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A2-C04-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "According to Maya’s note, who usually meets the van outside?",
+      "options": [
+        {
+          "text": "Maya.",
+          "correct": true,
+          "feedback": "Yes. That is Maya’s normal Friday job."
+        },
+        {
+          "text": "Ben.",
+          "correct": false,
+          "feedback": "Ben usually sorts books."
+        },
+        {
+          "text": "Zoe.",
+          "correct": false,
+          "feedback": "Zoe normally works at the desk."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C04-L06-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Correct the assumption about Ben’s activity today.",
+      "mode": "words",
+      "items": [
+        "usually",
+        "sorts",
+        "books,",
+        "Ben",
+        "but",
+        "today",
+        "he’s",
+        "carrying",
+        "them."
+      ],
+      "correct_orders": [
+        [
+          "Ben",
+          "usually",
+          "sorts",
+          "books,",
+          "but",
+          "today",
+          "he’s",
+          "carrying",
+          "them."
+        ]
+      ],
+      "feedback_correct": "Yes: **Ben usually sorts books, but today he’s carrying them.**",
+      "feedback_incorrect": "Put the words in this order: **Ben usually sorts books, but today he’s carrying them.**"
+    },
+    {
+      "id": "A2-C04-L06-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex thinks Maya is waiting outside. Which correction matches the note?",
+      "options": [
+        {
+          "text": "Maya is working at the upstairs desk right now.",
+          "correct": true,
+          "feedback": "Correct. She is inside at the upstairs desk."
+        },
+        {
+          "text": "Maya is meeting the driver outside right now.",
+          "correct": false,
+          "feedback": "That is her usual task, not her task now."
+        },
+        {
+          "text": "Maya usually works downstairs with Zoe.",
+          "correct": false,
+          "feedback": "The note does not say that."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C04-L06-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your speaking checkpoint",
+      "scenario_id": "A2-C04-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C04-L06-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C04-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C04-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "The library delivery",
+      "situation": "A fresh book-delivery note: Ben normally sorts books at Riverside Library but is carrying them to the back entrance today. Zoe usually works at the desk and has a new location in the voice update. Maya normally meets the van outside but is working at the upstairs desk at the moment. You must help Alex correct his understanding.",
+      "learner_role": "You have Maya’s current written update and can tell Alex what is happening.",
+      "goal": "Report live activities and locations, distinguish usual work from today’s action, and correct a practical mix-up.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A familiar colleague coordinating the delivery."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "usually sorts books",
+        "today carrying books",
+        "waiting for driver downstairs",
+        "working upstairs now",
+        "not outside at moment"
+      ],
+      "forbidden_topics": [
+        "advanced B1 grammar as a required response",
+        "unrelated personal stories",
+        "untaught forms as required learner output"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Is Ben sorting books in the library? What is he doing today?",
+          "audio": {
+            "text": "Is Ben sorting books in the library? What is he doing today?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "report Ben’s current action",
+            "required": true,
+            "accepted": [
+              "Ben is carrying books to the back entrance today.",
+              "He’s taking the books to the back entrance right now.",
+              "He usually sorts books, but today he’s carrying them to the back entrance."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Ben sorts books at the desk every Friday.",
+                "feedback": "That is the routine. Give today’s action: **Ben is carrying books to the back entrance today.**"
+              },
+              {
+                "pattern": "Ben is waiting for the driver downstairs.",
+                "feedback": "Zoe is waiting downstairs: **He’s taking the books to the back entrance right now.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Ben is carrying books to the back entrance today.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I need Zoe. Is she at her usual desk?",
+          "audio": {
+            "text": "I need Zoe. Is she at her usual desk?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "update Zoe’s place and action",
+            "required": true,
+            "accepted": [
+              "No, she’s waiting for the driver downstairs.",
+              "No. Zoe is waiting downstairs at the moment.",
+              "She is not at the desk now. She’s waiting for the driver downstairs."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, she is working at the desk.",
+                "feedback": "The update moved Zoe downstairs: **No, she’s waiting for the driver downstairs.**"
+              },
+              {
+                "pattern": "No, Zoe waits downstairs every day.",
+                "feedback": "This is about right now: **No. Zoe is waiting downstairs at the moment.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, she’s waiting for the driver downstairs.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Maya usually meets the van outside. What is different today?",
+          "audio": {
+            "text": "Maya usually meets the van outside. What is different today?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "contrast Maya’s routine and now",
+            "required": true,
+            "accepted": [
+              "She usually meets the van, but today she’s working at the upstairs desk.",
+              "Maya normally meets the driver outside, but now she is working upstairs.",
+              "She usually waits outside, but she’s working at the upstairs desk now."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She is meeting the van outside now.",
+                "feedback": "That is the usual action, not today’s: **Maya normally meets the driver outside, but now she is working upstairs.**"
+              },
+              {
+                "pattern": "She working upstairs now.",
+                "feedback": "Use she’s working: **She usually meets the van, but today she’s working at the upstairs desk.**"
+              }
+            ],
+            "feedback_no_match": "For example: **She usually meets the van, but today she’s working at the upstairs desk.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Is Maya outside? I want to find her. Is that the right place?",
+          "audio": {
+            "text": "Is Maya outside? I want to find her. Is that the right place?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "repair the location mix-up",
+            "required": true,
+            "accepted": [
+              "No, she’s not outside at the moment. She’s working upstairs.",
+              "No. Maya is working at the upstairs desk right now.",
+              "She usually goes outside, but she is inside at the upstairs desk today."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, Maya is outside.",
+                "feedback": "The note puts Maya upstairs now: **No. Maya is working at the upstairs desk right now.**"
+              },
+              {
+                "pattern": "She usually works upstairs.",
+                "feedback": "Explain the current place, not a made-up routine: **No, she’s not outside at the moment. She’s working upstairs.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, she’s not outside at the moment. She’s working upstairs.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close conversation",
+          "text": "Great. I can find everyone now.",
+          "audio": {
+            "text": "Great. I can find everyone now.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner expresses another clear accurate taught answer",
+          "response": "accept matched variants and continue the same communicative move"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use support ladder and target the current move"
+        }
+      ],
+      "success_criteria": [
+        "report Ben’s current action",
+        "update Zoe’s place and action",
+        "contrast Maya’s routine and now",
+        "repair the location mix-up"
+      ],
+      "not_required": [
+        "future perfect or narrative conditionals",
+        "advanced passive",
+        "unrestricted LLM conversation"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves independently completed and updates are accurate.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only after strong frames or models.",
+        "0": "At least one required move is incomplete."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described the current activity and corrected the mix-up."
+        ],
+        "improvement": [
+          {
+            "when": "habit used instead of action now",
+            "text": "Use am/is/are + -ing for the action happening now."
+          },
+          {
+            "when": "person or location confused",
+            "text": "Name the person and the correct place clearly."
+          },
+          {
+            "when": "reason missing",
+            "text": "Add because and the immediate reason."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C04-L06-S04",
+          "A2-C04-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C04-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C04-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C04-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C04-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can explain what is happening now",
+      "body": "You understood new updates and corrected a mix-up by comparing usual routines with current actions."
+    },
+    "passed": {
+      "title": "You can give live updates",
+      "can_do_list": [
+        "Describe what a person is doing now",
+        "Locate people from short messages",
+        "Contrast usual activity with today",
+        "Correct a current-location misunderstanding"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 4"
+    },
+    "not_yet": {
+      "title": "Practise the missing detail",
+      "retry_targets": [
+        {
+          "when": "the critical listening screen A2-C04-L06-S03 was wrong",
+          "focus_card": "Zoe is waiting downstairs for the driver right now.",
+          "retry": "micro",
+          "cta": "Listen again"
+        },
+        {
+          "when": "learner_move report Ben’s current action did not match",
+          "focus_card": "Ben is carrying books to the back entrance today.",
+          "retry": "part",
+          "cta": "Practise this update"
+        },
+        {
+          "when": "learner_move update Zoe’s place and action did not match",
+          "focus_card": "No, she’s waiting for the driver downstairs.",
+          "retry": "part",
+          "cta": "Practise this update"
+        },
+        {
+          "when": "learner_move contrast Maya’s routine and now did not match",
+          "focus_card": "She usually meets the van, but today she’s working at the upstairs desk.",
+          "retry": "part",
+          "cta": "Practise this update"
+        },
+        {
+          "when": "learner_move repair the location mix-up did not match",
+          "focus_card": "No, she’s not outside at the moment. She’s working upstairs.",
+          "retry": "part",
+          "cta": "Practise this update"
+        }
+      ]
+    }
+  }
+}

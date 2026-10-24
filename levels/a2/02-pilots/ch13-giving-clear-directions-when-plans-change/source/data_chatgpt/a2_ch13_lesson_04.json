@@ -1,0 +1,502 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C13-L04",
+  "chapter_id": "A2-C13",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Finding Another Way",
+  "learner_promise": "Adapt a route when a street is closed.",
+  "micro_objective": "Adapt a route when a street is closed.",
+  "estimated_minutes": 10,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C14: simple directions and left/right/straight on",
+      "A1-C04: checking and repairing understanding",
+      "A2-C12: places around a neighbourhood",
+      "C13-L01: opposite/across from/between and landmarks",
+      "C13-L02: ordered directions via traffic lights",
+      "C13-L03: checking and correcting wrong turns/road closure"
+    ]
+  },
+  "recycled_language": [
+    "A1-C14: simple directions and left/right/straight on",
+    "A1-C04: checking and repairing understanding",
+    "A2-C12: places around a neighbourhood",
+    "C13-L01: opposite/across from/between and landmarks",
+    "C13-L02: ordered directions via traffic lights",
+    "C13-L03: checking and correcting wrong turns/road closure"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Adapt a route when a street is closed.",
+    "recap": [],
+    "next_preview": "Guiding Someone Across Town",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C13-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 13 · Lesson 4",
+      "title": "Finding Another Way",
+      "subtitle": "Bridge Street is closed. Help Leo reach the museum using landmarks he can see.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c13-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Street corner near Market Square, cinema and traffic lights, with Leo holding a paper map and Alex calmly showing an alternative on a route sketch; a street barrier in the distance, without legible words. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C13-L04-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "The changed museum route",
+      "title": "Bridge Street is closed",
+      "context": "Map in words: Market Square → Market Lane, past the cinema → traffic lights → RIGHT onto Willow Road → crossing near the park → museum entrance opposite the park. The direct Bridge Street route is closed.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Bridge Street is closed today. Let me check another way.",
+          "audio": {
+            "text": "Bridge Street is closed today. Let me check another way.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c13-l04-s02-route-change",
+        "aspect": "3:2",
+        "brief": "Leo checks the street corner while Alex points towards the cinema, traffic lights and open road; road barrier visible farther away. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C13-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which road is OPEN for the revised museum route?",
+      "options": [
+        {
+          "text": "Willow Road.",
+          "correct": true,
+          "feedback": "Right — Willow Road is the alternative."
+        },
+        {
+          "text": "Bridge Street.",
+          "correct": false,
+          "feedback": "Bridge Street is closed."
+        },
+        {
+          "text": "A road through the museum.",
+          "correct": false,
+          "feedback": "The museum itself is the destination."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C13-L04-S04",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the instruction that gets Leo past the cinema.",
+      "mode": "words",
+      "items": [
+        "cinema.",
+        "the",
+        "past",
+        "Go"
+      ],
+      "correct_orders": [
+        [
+          "Go",
+          "past",
+          "the",
+          "cinema."
+        ]
+      ],
+      "feedback_correct": "Exactly: **Go past the cinema.**",
+      "feedback_incorrect": "The correct order is **Go past the cinema.**"
+    },
+    {
+      "id": "A2-C13-L04-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: help a visitor reach the museum",
+      "scenario_id": "A2-C13-AI-01",
+      "useful_language": [
+        "Go past the cinema.",
+        "Turn right after the traffic lights.",
+        "Cross near the park.",
+        "The entrance is opposite the park."
+      ]
+    },
+    {
+      "id": "A2-C13-L04-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C13-AI-01"
+    },
+    {
+      "id": "A2-C13-L04-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo repeats “left onto Willow Road,” but the map says RIGHT. What should you say?",
+      "options": [
+        {
+          "text": "No, turn right after the traffic lights.",
+          "correct": true,
+          "feedback": "Correct — repair the turn directly."
+        },
+        {
+          "text": "Yes, turn left.",
+          "correct": false,
+          "feedback": "That sends Leo the wrong way."
+        },
+        {
+          "text": "Go to the square again.",
+          "correct": false,
+          "feedback": "The alternative route does not start over."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C13-L04-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check that the visitor understands",
+      "prompt": "Leo has reached Willow Road but looks uncertain. Ask a useful checking question.",
+      "secondary_text": null,
+      "accepted": [
+        "Is that right?",
+        "Do you mean the crossing near the park?",
+        "Do you mean the museum entrance opposite the park?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "You must know everything.",
+          "feedback": "Ask for confirmation: **Is that right?**"
+        },
+        {
+          "pattern": "Turn left right now.",
+          "feedback": "Check first: **Do you mean the crossing near the park?**"
+        }
+      ],
+      "feedback_success": "Good — your directions are clear and useful.",
+      "feedback_no_match": "For example: **Is that right?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Is that right? · Do you mean ...?"
+      },
+      "situation": "Leo has reached Willow Road but looks uncertain. Ask a useful checking question.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "I think I understand, but where do I cross?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C13-L04-S09",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send a final direction",
+      "prompt": "Write Leo a short message reminding him where the museum entrance is.",
+      "secondary_text": null,
+      "accepted": [
+        "The museum entrance is opposite the park.",
+        "The entrance is across from the park.",
+        "You will find the entrance opposite the park."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The entrance is inside the park.",
+          "feedback": "It faces the park across the road: **The museum entrance is opposite the park.**"
+        },
+        {
+          "pattern": "The entrance is at the cinema.",
+          "feedback": "Use the final landmark: **The entrance is across from the park.**"
+        }
+      ],
+      "feedback_success": "Good — your directions are clear and useful.",
+      "feedback_no_match": "For example: **The museum entrance is opposite the park.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "entrance · opposite · park"
+      }
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C13-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "Museum route around a road closure",
+      "situation": "Leo is at Market Square. Bridge Street, the direct route, is closed. Market Lane goes past the cinema to traffic lights; from there a RIGHT turn takes him onto open Willow Road. The crossing near the park leads to the museum, whose entrance is opposite the park.",
+      "learner_role": "A local volunteer who gives a changed walking route.",
+      "goal": "Lead Leo past the cinema, onto open Willow Road, across by the park and to the museum entrance.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Visitor who follows directions but sometimes misunderstands a turn."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "go past the cinema",
+        "turn right after the traffic lights",
+        "Willow Road",
+        "cross near the park",
+        "opposite the park"
+      ],
+      "forbidden_topics": [
+        "real-time maps",
+        "unrestricted AI chat",
+        "complex road engineering",
+        "advanced legal traffic rules"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I am at Market Square. Where do I start?",
+          "audio": {
+            "text": "I am at Market Square. Where do I start?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the first landmark step",
+            "required": true,
+            "accepted": [
+              "Go past the cinema on Market Lane.",
+              "Walk past the cinema along Market Lane.",
+              "First, go past the cinema."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Go straight to the museum.",
+                "feedback": "The usual street is blocked: **Go past the cinema on Market Lane.**"
+              },
+              {
+                "pattern": "Turn at the park first.",
+                "feedback": "Start with the cinema: **First, go past the cinema.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Go past the cinema on Market Lane.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Bridge Street is closed. Which road should I use now?",
+          "audio": {
+            "text": "Bridge Street is closed. Which road should I use now?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the alternative turn",
+            "required": true,
+            "accepted": [
+              "Turn right after the traffic lights onto Willow Road.",
+              "Go past the cinema, then turn right onto Willow Road after the lights.",
+              "Use Willow Road. Turn right after the traffic lights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Turn onto Bridge Street.",
+                "feedback": "That street is closed: **Use Willow Road. Turn right after the traffic lights.**"
+              },
+              {
+                "pattern": "Turn left before the lights.",
+                "feedback": "Check the alternate route: **Turn right after the traffic lights onto Willow Road.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Turn right after the traffic lights onto Willow Road.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I have reached the park. Where should I cross?",
+          "audio": {
+            "text": "I have reached the park. Where should I cross?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the crossing step",
+            "required": true,
+            "accepted": [
+              "Cross the road at the crossing near the park.",
+              "Use the crossing beside the park.",
+              "Cross near the park at the pedestrian crossing."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Cross at the traffic lights behind you.",
+                "feedback": "You are at the park now: **Cross the road at the crossing near the park.**"
+              },
+              {
+                "pattern": "Do not cross the road.",
+                "feedback": "The museum is on the other side: **Use the crossing beside the park.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Cross the road at the crossing near the park.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Is the museum entrance opposite the park?",
+          "audio": {
+            "text": "Is the museum entrance opposite the park?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the destination landmark",
+            "required": true,
+            "accepted": [
+              "Yes, the entrance is opposite the park.",
+              "Yes, it is across from the park.",
+              "That is right. The entrance is opposite the park."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, the museum is inside the park.",
+                "feedback": "The entrance is across the road: **Yes, the entrance is opposite the park.**"
+              },
+              {
+                "pattern": "It is between two parks.",
+                "feedback": "Use the visible park: **Yes, it is across from the park.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, the entrance is opposite the park.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close exchange",
+          "text": "Thanks. I can find the museum now!",
+          "audio": {
+            "text": "Thanks. I can find the museum now!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear and correct A2-level route",
+          "response": "accept supported taught variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "give the first landmark step",
+        "give the alternative turn",
+        "explain the crossing step",
+        "confirm the destination landmark"
+      ],
+      "not_required": [
+        "precise journey times",
+        "bus maps",
+        "unrestricted navigation"
+      ],
+      "can_do_rubric": {
+        "3": "Gives the correct route and alternative clearly, follows the closure information and independently repairs a misunderstanding.",
+        "2": "Reaches the correct destination with some prompts or a corrected turn.",
+        "1": "Needs several full models or does not make the changed route clear.",
+        "0": "Cannot give a usable route or ignores the closure."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the route in order and corrected the wrong turn clearly."
+        ],
+        "improvement": [
+          {
+            "when": "direction unclear",
+            "text": "Name the landmark before telling the listener to turn."
+          },
+          {
+            "when": "closure ignored",
+            "text": "Use the open street, not the closed path."
+          },
+          {
+            "when": "misunderstanding not repaired",
+            "text": "Correct the turn directly, then repeat the useful step."
+          }
+        ]
+      }
+    }
+  ]
+}

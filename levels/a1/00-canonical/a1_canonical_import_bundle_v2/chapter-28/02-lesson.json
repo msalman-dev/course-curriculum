@@ -1,0 +1,234 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C28-L02",
+  "chapter_id": "A1-C28",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Finding Your Way and Travelling",
+  "learner_promise": "Ask where a place is, follow one simple direction, and get a basic ticket.",
+  "micro_objective": "Integrate town directions and transport-ticket language in one short journey.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Excuse me. Where is the station?",
+    "Go straight.",
+    "Turn left.",
+    "It's next to the park.",
+    "I'd like a bus ticket, please.",
+    "Where is the bus stop?",
+    "Thank you."
+  ],
+  "completion": {
+    "title": "Mission step complete",
+    "ability": "You can find a place and handle a simple transport step.",
+    "recap": [
+      "Where is the station?",
+      "Go straight.",
+      "Turn left.",
+      "I'd like a bus ticket, please."
+    ],
+    "next_preview": "Next: order food and buy a simple item.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C28-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "A1 Mission · Step 2",
+      "title": "Finding Your Way and Travelling",
+      "subtitle": "Use directions and transport language together.",
+      "image": {
+        "id": "a1-c28-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo standing in a town centre near a park and station entrance, asking a passer-by for directions, with a bus stop visible farther away. Use approved Leo character reference. No readable signs, route numbers, maps, or text. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "features": [
+        "Ask where a place is",
+        "Follow a simple direction",
+        "Get a ticket"
+      ]
+    },
+    {
+      "id": "A1-C28-L02-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is the station?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn left. The station is next to the park.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "next to the park",
+          "correct": true,
+          "feedback": "Correct. The station is next to the park."
+        },
+        {
+          "text": "opposite the hotel",
+          "correct": false,
+          "feedback": "Mia says next to the park."
+        },
+        {
+          "text": "inside the café",
+          "correct": false,
+          "feedback": "Mia says next to the park."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L02-S03",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Find the station",
+      "situation": "You need the station in an unfamiliar town.",
+      "goal": "Ask for the station and thank the person after a simple direction.",
+      "phrase_bank": [
+        "Excuse me. Where is the station?",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask station location",
+            "required": true,
+            "accepted": [
+              "Excuse me. Where is the station?",
+              "Where is the station?",
+              "Excuse me, where is the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Station?",
+                "feedback": "Use a full question: **Where is the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Excuse me. Where is the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Go straight. Turn left. It's next to the park.",
+          "audio": {
+            "text": "Go straight. Turn left. It's next to the park.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank for directions",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Good. You asked for and understood simple directions.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "At the station, you need a basic ticket. Which phrase fits?",
+      "options": [
+        {
+          "text": "I'd like a bus ticket, please.",
+          "correct": true,
+          "feedback": "Correct. This is a simple ticket request."
+        },
+        {
+          "text": "I'd like this notebook, please.",
+          "correct": false,
+          "feedback": "That belongs to shopping."
+        },
+        {
+          "text": "I'd like to check in, please.",
+          "correct": false,
+          "feedback": "That belongs to hotel reception."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L02-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Get your ticket",
+      "situation": "You are at a transport counter.",
+      "partner": {
+        "audio": {
+          "text": "Hello. Can I help you?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask for a bus ticket.",
+      "support": {
+        "kind": "frame",
+        "text": "I'd like a ___, please."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I'd like a bus ticket, please.",
+        "I would like a bus ticket, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Bus ticket.",
+          "feedback": "Use the full request: **I'd like a bus ticket, please.**"
+        }
+      ],
+      "feedback_success": "Good. You completed the transport step.",
+      "feedback_no_match": "Say: **I'd like a bus ticket, please.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,538 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C07-L04",
+  "chapter_id": "A2-C07",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Planning a Shared Lunch",
+  "learner_promise": "Negotiate a suitable menu with quantity constraints",
+  "micro_objective": "Negotiate a suitable menu with quantity constraints",
+  "estimated_minutes": 10,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "C07-L01: preferences and restrictions",
+      "C07-L02: availability and some/any",
+      "C07-L03: how much/how many/a few/a little",
+      "A1-C12: polite requests"
+    ]
+  },
+  "recycled_language": [
+    "C07-L01: preferences and restrictions",
+    "C07-L02: availability and some/any",
+    "C07-L03: how much/how many/a few/a little",
+    "A1-C12: polite requests"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Negotiate a suitable menu with quantity constraints",
+    "recap": [],
+    "next_preview": "Choosing Food for a Group",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C07-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 7 · Lesson 4",
+      "title": "Planning a Shared Lunch",
+      "subtitle": "Put a shared meal together",
+      "features": [
+        "Hear or read it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c07-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Mia and Leo set out picnic bowls with tomatoes, rice and fresh vegetables while planning a group lunch. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C07-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Amira is vegetarian, and Jo dislikes spicy food. Which meal suits both?",
+      "options": [
+        {
+          "text": "Very spicy chicken wraps.",
+          "correct": false,
+          "feedback": "Chicken and chilli do not suit the guests."
+        },
+        {
+          "text": "Rice salad with fresh vegetables and no chilli.",
+          "correct": true,
+          "feedback": "Right — vegetarian and mild."
+        },
+        {
+          "text": "Beef sandwiches with hot sauce.",
+          "correct": false,
+          "feedback": "Beef and hot sauce do not fit."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Check how many separate items you need.",
+      "mode": "words",
+      "items": [
+        "tomatoes",
+        "need?",
+        "How",
+        "do",
+        "many",
+        "we"
+      ],
+      "correct_orders": [
+        [
+          "How",
+          "many",
+          "tomatoes",
+          "do",
+          "we",
+          "need?"
+        ]
+      ],
+      "feedback_correct": "Yes: **How many tomatoes do we need?**",
+      "feedback_incorrect": "Use this order: **How many tomatoes do we need?**"
+    },
+    {
+      "id": "A2-C07-L04-S04",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One new request",
+      "instruction": "Listen for the late change that affects the menu.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Mia, Sam is bringing two friends now. That means six people, not four.",
+          "audio": {
+            "text": "Mia, Sam is bringing two friends now. That means six people, not four.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Then we need six portions. Do we have enough rice?",
+          "audio": {
+            "text": "Then we need six portions. Do we have enough rice?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, we have a lot of rice, but only three tomatoes.",
+          "audio": {
+            "text": "Yes, we have a lot of rice, but only three tomatoes.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "How many more tomatoes do we need?",
+          "audio": {
+            "text": "How many more tomatoes do we need?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Three more. And remember: Amira is vegetarian and Jo wants mild food.",
+          "audio": {
+            "text": "Three more. And remember: Amira is vegetarian and Jo wants mild food.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Okay. We can make a fresh vegetable rice salad.",
+          "audio": {
+            "text": "Okay. We can make a fresh vegetable rice salad.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C07-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What changed after Leo got the message?",
+      "options": [
+        {
+          "text": "Jo now wants spicy food.",
+          "correct": false,
+          "feedback": "No — Jo’s preference is unchanged."
+        },
+        {
+          "text": "Six people are coming instead of four.",
+          "correct": true,
+          "feedback": "Yes — they must plan for two more guests."
+        },
+        {
+          "text": "Amira can eat meat.",
+          "correct": false,
+          "feedback": "Amira is still vegetarian."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Sam is bringing two friends now. That means six people, not four.",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C07-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: a picnic change",
+      "scenario_id": "A2-C07-AI-01",
+      "useful_language": [
+        "vegetarian",
+        "not too spicy",
+        "some/any",
+        "How much/How many",
+        "a few/a little"
+      ]
+    },
+    {
+      "id": "A2-C07-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C07-AI-01"
+    },
+    {
+      "id": "A2-C07-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send the updated shopping note",
+      "prompt": "Write a short shopping note for the changed group: six portions and three more tomatoes.",
+      "support": {
+        "kind": "keywords",
+        "text": "six portions · three more tomatoes"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "We need six portions and three more tomatoes.",
+        "Please buy three more tomatoes for six portions.",
+        "We have enough rice, but we need three more tomatoes."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We need four portions and three more tomatoes.",
+          "feedback": "Two friends are coming too: **We need six portions and three more tomatoes.**"
+        },
+        {
+          "pattern": "We need six rice and many tomatoes.",
+          "feedback": "Use portions for servings: **Please buy three more tomatoes for six portions.**"
+        }
+      ],
+      "feedback_success": "Yes — that communicates the important detail.",
+      "feedback_no_match": "For example: **We need six portions and three more tomatoes.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A2-C07-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What makes a good final explanation to guests?",
+      "options": [
+        {
+          "text": "The food is very spicy and has chicken.",
+          "correct": false,
+          "feedback": "The meal would break both food requests."
+        },
+        {
+          "text": "It is vegetarian, not spicy, and we have enough rice.",
+          "correct": true,
+          "feedback": "Yes — the reason is clear and practical."
+        },
+        {
+          "text": "We chose it, but we do not know what it contains.",
+          "correct": false,
+          "feedback": "A clear choice needs suitable ingredients."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C07-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A picnic plan changes",
+      "situation": "Mia and Leo need a picnic for six people. Amira eats vegetarian food, Jo wants mild food. There is a lot of rice but only three tomatoes. Leo is the conversation partner.",
+      "learner_role": "You are helping choose a meal that suits the group.",
+      "goal": "Check a restriction, ask about amounts, agree on a suitable meal.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend organising food for a group."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "vegetarian",
+        "spicy",
+        "not too spicy",
+        "fresh",
+        "healthy",
+        "snack",
+        "some",
+        "any",
+        "a lot of",
+        "ingredient",
+        "How much ...?",
+        "How many ...?",
+        "a few",
+        "a little",
+        "too much",
+        "sugar",
+        "salt",
+        "portion"
+      ],
+      "forbidden_topics": [
+        "untaught complex comparison clauses",
+        "unrestricted AI conversation",
+        "present perfect production requirement"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Sam is bringing two friends. We have six people now. What food can everyone eat?",
+          "audio": {
+            "text": "Sam is bringing two friends. We have six people now. What food can everyone eat?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest suitable food",
+            "required": true,
+            "accepted": [
+              "We can make a vegetable rice salad.",
+              "A fresh rice salad without meat is a good choice.",
+              "Let’s make a mild vegetarian rice salad."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We can make spicy chicken.",
+                "feedback": "Remember the guests: **We can make a vegetable rice salad.**"
+              },
+              {
+                "pattern": "We can salad meat.",
+                "feedback": "Give a clear suggestion: **A fresh rice salad without meat is a good choice.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We can make a vegetable rice salad.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good. We have lots of rice, but we only have three tomatoes. Ask me how many more tomatoes we need.",
+          "audio": {
+            "text": "Good. We have lots of rice, but we only have three tomatoes. Ask me how many more tomatoes we need.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask quantity of tomatoes",
+            "required": true,
+            "accepted": [
+              "How many more tomatoes do we need?",
+              "How many tomatoes should we buy?",
+              "How many more should we get?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much tomatoes do we need?",
+                "feedback": "Count tomatoes with many: **How many more tomatoes do we need?**"
+              },
+              {
+                "pattern": "Do we need any rice?",
+                "feedback": "Ask about tomatoes: **How many tomatoes should we buy?**"
+              }
+            ],
+            "feedback_no_match": "For example: **How many more tomatoes do we need?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Three more. We have a little salt and plenty of rice. Ask if we have any cucumbers.",
+          "audio": {
+            "text": "Three more. We have a little salt and plenty of rice. Ask if we have any cucumbers.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "check availability of cucumbers",
+            "required": true,
+            "accepted": [
+              "Do we have any cucumbers?",
+              "Are there any cucumbers?",
+              "Have we got any cucumbers?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Is there any cucumbers?",
+                "feedback": "Use are with plural cucumbers: **Are there any cucumbers?**"
+              },
+              {
+                "pattern": "Do we have much salt?",
+                "feedback": "Ask about cucumbers: **Do we have any cucumbers?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Do we have any cucumbers?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, we have two cucumbers. Why is this salad good for Amira and Jo?",
+          "audio": {
+            "text": "Yes, we have two cucumbers. Why is this salad good for Amira and Jo?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain restriction",
+            "required": true,
+            "accepted": [
+              "Because it is vegetarian and not too spicy.",
+              "It has no meat and no chilli, so it suits both guests.",
+              "Amira is vegetarian, and Jo does not like spicy food."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because it has meat and chilli.",
+                "feedback": "Check the two food needs: **Because it is vegetarian and not too spicy.**"
+              },
+              {
+                "pattern": "Because it is a portion.",
+                "feedback": "Explain the preferences: **It has no meat and no chilli, so it suits both guests.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Because it is vegetarian and not too spicy.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Great. I’ll buy three tomatoes, and we can make six portions. Thanks!",
+          "audio": {
+            "text": "Great. I’ll buy three tomatoes, and we can make six portions. Thanks!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses a different clear and correct taught answer",
+          "response": "match appropriate accepted variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "apply the current move support ladder"
+        }
+      ],
+      "success_criteria": [
+        "suggest suitable food",
+        "ask quantity of tomatoes",
+        "check availability of cucumbers",
+        "explain restriction"
+      ],
+      "not_required": [
+        "technical nutrition vocabulary",
+        "precise cooking recipes",
+        "unlimited free speaking"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves completed independently, with accurate restrictions and amounts.",
+        "2": "Required moves completed with light support.",
+        "1": "Most moves require strong prompts or models.",
+        "0": "A required communicative move cannot be completed."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You checked the needs and quantities before choosing food."
+        ],
+        "improvement": [
+          {
+            "when": "wrong dietary choice",
+            "text": "Check what each guest can eat before suggesting a meal."
+          },
+          {
+            "when": "quantity mix-up",
+            "text": "Try How many for tomatoes and How much for rice."
+          },
+          {
+            "when": "missing explanation",
+            "text": "Explain your choice with because."
+          }
+        ]
+      }
+    }
+  ]
+}

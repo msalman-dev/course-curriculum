@@ -1,0 +1,541 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C02-L05",
+  "chapter_id": "A1-C02",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Where Are You From?",
+  "learner_promise": "Show that you can exchange simple information about where people are from, live, and what languages they speak.",
+  "micro_objective": "Demonstrate the Chapter 2 can-do by sharing origin, city and language, asking back, and giving one simple fact about another person.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Where are you from?",
+    "I'm from...",
+    "I am from...",
+    "Where do you live?",
+    "I live in...",
+    "What language do you speak?",
+    "I speak...",
+    "And you?",
+    "Nice!",
+    "He is from...",
+    "She is from...",
+    "He's...",
+    "She's...",
+    "Egyptian",
+    "Brazilian"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 2 checkpoint.",
+    "recap": [
+      "Share where you're from, where you live, and a language you speak",
+      "Ask another person back",
+      "Give a simple fact about another person"
+    ],
+    "next_preview": "Next: Chapter 3 — Sharing Your Details",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C02-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 2 checkpoint",
+      "subtitle": "Where Are You From?",
+      "body": "First, check a few useful phrases. Then complete a short conversation."
+    },
+    {
+      "id": "A1-C02-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which language do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "I live in Rio. I speak Portuguese.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Portuguese",
+          "correct": true,
+          "feedback": "Correct. The speaker says **I speak Portuguese.**"
+        },
+        {
+          "text": "Rio",
+          "correct": false,
+          "feedback": "The language is **Portuguese**. Rio is the city."
+        },
+        {
+          "text": "Brazil",
+          "correct": false,
+          "feedback": "The language is **Portuguese**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C02-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia is from Egypt. Which sentence is correct?",
+      "options": [
+        {
+          "text": "She's Egyptian.",
+          "correct": true,
+          "feedback": "Correct. **She's Egyptian.**"
+        },
+        {
+          "text": "He's Egyptian.",
+          "correct": false,
+          "feedback": "Use **she** for Mia: **She's Egyptian.**"
+        },
+        {
+          "text": "I'm Egyptian.",
+          "correct": false,
+          "feedback": "This talks about yourself. For Mia, say **She's Egyptian.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C02-L05-S04",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the question in order.",
+      "mode": "words",
+      "items": [
+        "speak?",
+        "language",
+        "you",
+        "What",
+        "do"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "language",
+          "do",
+          "you",
+          "speak?"
+        ]
+      ],
+      "feedback_correct": "Correct. **What language do you speak?**",
+      "feedback_incorrect": "The correct question is **What language do you speak?**"
+    },
+    {
+      "id": "A1-C02-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You: “I'm from Egypt.” What can you say next to ask the same question back?",
+      "options": [
+        {
+          "text": "And you?",
+          "correct": true,
+          "feedback": "Correct. **And you?** asks the same question back."
+        },
+        {
+          "text": "Nice!",
+          "correct": false,
+          "feedback": "**Nice!** shows interest. To ask the same question back, say **And you?**"
+        },
+        {
+          "text": "I live in Cairo.",
+          "correct": false,
+          "feedback": "This gives more information. To ask the same question back, say **And you?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C02-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C02-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C02-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C02-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C02-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Conversation checkpoint",
+      "situation": "You meet Alex. After the conversation, you give one simple fact about Mia.",
+      "learner_role": "You are meeting Alex and sharing simple personal information.",
+      "goal": "Say where you're from, where you live, and a language you speak; ask Alex back; then give one fact about Mia.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A new person. Friendly, clear, and brief."
+        },
+        {
+          "id": "mia",
+          "role": "A person in a short profile at the end of the task."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Hello.",
+        "Hi.",
+        "Where are you from?",
+        "I'm from...",
+        "I am from...",
+        "Where do you live?",
+        "I live in...",
+        "What language do you speak?",
+        "I speak...",
+        "And you?",
+        "Nice!",
+        "She is from...",
+        "She's from...",
+        "She is Egyptian.",
+        "She's Egyptian."
+      ],
+      "forbidden_topics": [
+        "age",
+        "jobs",
+        "phone numbers",
+        "spelling",
+        "family",
+        "hobbies"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask origin",
+          "text": "Hi. I'm Alex. Where are you from?",
+          "audio": {
+            "text": "Hi. I'm Alex. Where are you from?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give origin and ask back",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello).] (I'm|I am) from {place}. And you?",
+              "[(Hi|Hello).] (I'm|I am) from {place}. Where are you from?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Hi|Hello).] (I'm|I am) from {place}.",
+                "feedback": "Good answer. Ask Alex back: **I'm from Egypt. And you?**"
+              },
+              {
+                "pattern": "And you?",
+                "feedback": "First say where you're from, then ask back: **I'm from Egypt. And you?**"
+              },
+              {
+                "pattern": "{place}. And you?",
+                "feedback": "Use the full answer: **I'm from Egypt. And you?**"
+              }
+            ],
+            "feedback_no_match": "Say where you're from and ask back: **I'm from Egypt. And you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer origin and ask city",
+          "text": "I'm from Brazil. Where do you live?",
+          "audio": {
+            "text": "I'm from Brazil. Where do you live?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give city",
+            "required": true,
+            "accepted": [
+              "I live in {place}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{place}.",
+                "feedback": "Use the full sentence: **I live in Cairo.**"
+              },
+              {
+                "pattern": "I live {place}.",
+                "feedback": "Add **in**: **I live in Cairo.**"
+              }
+            ],
+            "feedback_no_match": "Say where you live: **I live in Cairo.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer city and ask language",
+          "text": "I live in Rio. What language do you speak?",
+          "audio": {
+            "text": "I live in Rio. What language do you speak?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give language",
+            "required": true,
+            "accepted": [
+              "I speak {language}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{language}.",
+                "feedback": "Use the full sentence: **I speak Arabic.**"
+              },
+              {
+                "pattern": "I {language}.",
+                "feedback": "Add **speak**: **I speak Arabic.**"
+              }
+            ],
+            "feedback_no_match": "Say a language you speak: **I speak Arabic.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "answer language and close personal exchange",
+          "text": "I speak Portuguese. Nice!",
+          "audio": {
+            "text": "I speak Portuguese. Nice!",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "move": "give Mia profile fact",
+          "text": "Mia is from Egypt.",
+          "audio": {
+            "text": "Mia is from Egypt.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a fact about Mia",
+            "required": true,
+            "accepted": [
+              "She is from Egypt.",
+              "She's from Egypt.",
+              "She is Egyptian.",
+              "She's Egyptian."
+            ],
+            "near_misses": [
+              {
+                "pattern": "He is from Egypt.",
+                "feedback": "Use **she** for Mia: **She is from Egypt.**"
+              },
+              {
+                "pattern": "She from Egypt.",
+                "feedback": "Add **is**: **She is from Egypt.**"
+              },
+              {
+                "pattern": "Egyptian.",
+                "feedback": "Use a full sentence: **She's Egyptian.**"
+              }
+            ],
+            "feedback_no_match": "Give one fact about Mia: **She is from Egypt.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses the full repeated origin question instead of And you?",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner gives extra correct Chapter 2 information",
+          "response": "accept the extra information and continue"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave origin and asked back",
+        "learner said where they live",
+        "learner said a language they speak",
+        "learner gave one correct fact about Mia"
+      ],
+      "not_required": [
+        "using And you? specifically when the full repeated origin question is correct",
+        "giving nationality rather than origin for the Mia fact"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You shared your information, asked Alex back, and gave a fact about Mia."
+        ],
+        "improvement": [
+          {
+            "when": "origin and ask-back turn did not match",
+            "text": "Say where you're from and ask back with **And you?**"
+          },
+          {
+            "when": "city turn did not match",
+            "text": "Use **I live in...** to say where you live."
+          },
+          {
+            "when": "language turn did not match",
+            "text": "Use **I speak...** to say a language you speak."
+          },
+          {
+            "when": "Mia fact did not match",
+            "text": "Use **she** to give a fact about Mia."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C02-L05-S03",
+          "A1-C02-L05-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C02-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C02-L05-S04"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C02-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C02-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can exchange simple information about where people are from, live, and what languages they speak."
+    },
+    "passed": {
+      "title": "You can talk about where people are from",
+      "can_do_list": [
+        "Share where you're from, where you live, and a language you speak",
+        "Ask another person back",
+        "Give a simple fact about another person"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 2"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not complete the origin and ask-back turn",
+          "focus_card": "I'm from... And you?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the city turn",
+          "focus_card": "I live in...",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the language turn",
+          "focus_card": "I speak...",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not complete the Mia fact",
+          "focus_card": "She is from Egypt.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "language control item wrong and the other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

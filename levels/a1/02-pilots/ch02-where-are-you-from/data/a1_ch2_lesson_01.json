@@ -1,0 +1,438 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C02-L01",
+  "chapter_id": "A1-C02",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Where Are You From?",
+  "learner_promise": "Learn to ask where someone is from and say where you are from.",
+  "micro_objective": "Ask Where are you from? and answer with I'm from + place.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Where are you from?",
+      "I'm from...",
+      "I am from..."
+    ],
+    "exposure": [
+      "Nice!"
+    ]
+  },
+  "recycled_language": [
+    "Hello.",
+    "Hi.",
+    "I'm...",
+    "My name is...",
+    "Nice to meet you."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask where someone is from and say where you are from.",
+    "recap": [
+      "Where are you from?",
+      "I'm from..."
+    ],
+    "next_preview": "Next: talk about countries and cities.",
+    "cta": "Continue to Lesson 2"
+  },
+  "screens": [
+    {
+      "id": "A1-C02-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 2 · Lesson 1",
+      "title": "Where Are You From?",
+      "subtitle": "Learn to ask where someone is from and say where you are from.",
+      "image": {
+        "id": "a1-c02-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo chatting beside a simple world map display in a bright learning space. They face each other naturally as if getting to know one another. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Ask where someone is from",
+        "Say where you're from",
+        "Try a short exchange"
+      ]
+    },
+    {
+      "id": "A1-C02-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Meet the language",
+      "title": "Getting to know someone",
+      "context": "Maya and Leo talk about where they are from.",
+      "image": {
+        "id": "a1-c02-l01-s02-first-exchange",
+        "aspect": "3:2",
+        "brief": "Maya and Leo having a friendly conversation in a modern learning space with a subtle world map in the background. Maya is asking a question and Leo is answering. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Where are you from?",
+          "audio": {
+            "text": "Where are you from?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm from Brazil.",
+          "audio": {
+            "text": "I'm from Brazil.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C02-L01-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask about a place",
+      "target": {
+        "text": "Where are you from?",
+        "audio": {
+          "text": "Where are you from?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Ask this to learn someone's country or city.",
+      "example": {
+        "text": "Where are you from, Leo?",
+        "audio": {
+          "text": "Where are you from, Leo?",
+          "speaker": "maya"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l01-s03-where-from",
+        "aspect": "1:1",
+        "brief": "Maya speaking with a curious friendly expression beside a simple globe or world-map visual, suggesting a question about origin. Use the approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A1-C02-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say where you're from",
+      "target": {
+        "text": "I'm from Brazil.",
+        "audio": {
+          "text": "I'm from Brazil.",
+          "speaker": "leo"
+        }
+      },
+      "meaning": "Use I'm from... and add your country or city.",
+      "example": {
+        "text": "I'm from Egypt.",
+        "audio": {
+          "text": "I'm from Egypt.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "You can also say: **I am from Egypt.**",
+      "image": {
+        "id": "a1-c02-l01-s04-im-from",
+        "aspect": "1:1",
+        "brief": "Leo smiling while pointing lightly toward himself, with a subtle globe or travel-inspired background element. Use the approved Leo character reference. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A1-C02-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm from Japan.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm from Japan.",
+          "correct": true,
+          "feedback": "Yes. You heard **I'm from Japan.**"
+        },
+        {
+          "text": "I'm from Brazil.",
+          "correct": false,
+          "feedback": "The speaker says **I'm from Japan.**"
+        },
+        {
+          "text": "I'm from Egypt.",
+          "correct": false,
+          "feedback": "The speaker says **I'm from Japan.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C02-L01-S06",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the question in order.",
+      "mode": "words",
+      "items": [
+        "from?",
+        "you",
+        "Where",
+        "are"
+      ],
+      "correct_orders": [
+        [
+          "Where",
+          "are",
+          "you",
+          "from?"
+        ]
+      ],
+      "feedback_correct": "Yes. **Where are you from?**",
+      "feedback_incorrect": "Start with **Where** and try again."
+    },
+    {
+      "id": "A1-C02-L01-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the question out loud.",
+      "model": {
+        "text": "Where are you from?",
+        "audio": {
+          "text": "Where are you from?",
+          "speaker": "maya"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "Where are you **FROM**?"
+      },
+      "tip": "Keep the middle words light. Stress **from**.",
+      "record": true,
+      "accepted": [
+        "Where are you from?"
+      ],
+      "feedback_clear": "Clear. Your question was easy to understand.",
+      "near_misses": [
+        {
+          "pattern": "Where you from?",
+          "feedback": "Add **are**: **Where are you from?**"
+        },
+        {
+          "pattern": "Where are from?",
+          "feedback": "Add **you**: **Where are you from?**"
+        }
+      ],
+      "feedback_no_match": "Try again: **Where are you from?**"
+    },
+    {
+      "id": "A1-C02-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your answer",
+      "situation": "Maya asks where you are from.",
+      "partner": {
+        "audio": {
+          "text": "Where are you from?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Say where you're from.",
+      "support": {
+        "kind": "frame",
+        "text": "I'm from ___."
+      },
+      "secondary_text": "Use your real country or city, or choose one.",
+      "accepted": [
+        "(I'm|I am) from {place}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "{place}.",
+          "feedback": "Use the full answer: **I'm from Egypt.**"
+        },
+        {
+          "pattern": "(I'm|I am) {place}.",
+          "feedback": "Add **from**: **I'm from Egypt.**"
+        }
+      ],
+      "feedback_success": "Great. You said where you're from.",
+      "feedback_no_match": "Use **I'm from...** and add a place: **I'm from Egypt.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C02-L01-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask the question",
+      "situation": "You want to know where Leo is from.",
+      "partner": {
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask the question.",
+      "support": {
+        "kind": "keywords",
+        "text": "where · are · you · from"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Where are you from?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Where you from?",
+          "feedback": "Add **are**: **Where are you from?**"
+        },
+        {
+          "pattern": "Where are from?",
+          "feedback": "Add **you**: **Where are you from?**"
+        }
+      ],
+      "feedback_success": "Good. You asked where Leo is from.",
+      "feedback_no_match": "Ask: **Where are you from?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C02-L01-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Short conversation",
+      "situation": "You and Leo talk about where you are from.",
+      "goal": "Answer where you are from, then ask Leo.",
+      "phrase_bank": [
+        "I'm from...",
+        "Where are you from?"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Where are you from?",
+          "audio": {
+            "text": "Where are you from?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "say where you are from",
+            "required": true,
+            "accepted": [
+              "(I'm|I am) from {place}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{place}.",
+                "feedback": "Use the full answer: **I'm from Egypt.**"
+              },
+              {
+                "pattern": "(I'm|I am) {place}.",
+                "feedback": "Add **from**: **I'm from Egypt.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'm from Egypt.** Use your own place if you want.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "{learner_place}? Nice!",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "ask where Leo is from",
+            "required": true,
+            "accepted": [
+              "Where are you from?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where you from?",
+                "feedback": "Add **are**: **Where are you from?**"
+              }
+            ],
+            "feedback_no_match": "Ask Leo: **Where are you from?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm from Brazil.",
+          "audio": {
+            "text": "I'm from Brazil.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "feedback_success": "Great. You answered and asked where someone is from.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

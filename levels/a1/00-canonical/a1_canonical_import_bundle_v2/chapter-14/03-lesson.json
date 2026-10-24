@@ -1,0 +1,332 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L03",
+  "chapter_id": "A1-C14",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Following Simple Directions",
+  "learner_promise": "Understand short directions for moving through a town.",
+  "micro_objective": "Understand go straight, turn left, turn right, and at the corner in one- and two-step directions.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "go straight",
+      "turn left",
+      "turn right",
+      "at the corner"
+    ],
+    "exposure": [
+      "Then?"
+    ]
+  },
+  "recycled_language": [
+    "station",
+    "park",
+    "shop",
+    "street",
+    "near",
+    "next to"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can follow short directions with straight, left, and right.",
+    "recap": [
+      "Go straight.",
+      "Turn left.",
+      "Turn right at the corner."
+    ],
+    "next_preview": "Next: give simple directions to another person.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 14 · Lesson 3",
+      "title": "Following Simple Directions",
+      "subtitle": "Listen for straight, left, and right in short routes.",
+      "image": {
+        "id": "a1-c14-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple overhead town map with one highlighted route going straight along a street and then turning at a corner toward a station, with a park as a landmark. No arrows with text and no readable labels. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Understand go straight",
+        "Hear left and right",
+        "Follow a two-step route"
+      ]
+    },
+    {
+      "id": "A1-C14-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A short route",
+      "instruction": "Listen to Leo explain how to reach the station.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Where is the station?",
+          "audio": {
+            "text": "Where is the station?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Go straight.",
+          "audio": {
+            "text": "Go straight.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Go straight"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Then?",
+          "audio": {
+            "text": "Then?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Turn right at the corner.",
+          "audio": {
+            "text": "Turn right at the corner.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Turn right",
+            "at the corner"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "The station is next to the park.",
+          "audio": {
+            "text": "The station is next to the park.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C14-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Left or right?",
+      "items": [
+        {
+          "label": "one direction",
+          "text": "Turn left.",
+          "audio": {
+            "text": "Turn left.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "the other direction",
+          "text": "Turn right.",
+          "audio": {
+            "text": "Turn right.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen carefully for **left** and **right**. They change the route."
+    },
+    {
+      "id": "A1-C14-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the first direction?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn left at the corner.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "go straight",
+          "correct": true,
+          "feedback": "Correct. The first direction is **go straight**."
+        },
+        {
+          "text": "turn left",
+          "correct": false,
+          "feedback": "Turn left is the second direction."
+        },
+        {
+          "text": "turn right",
+          "correct": false,
+          "feedback": "The route says **turn left**, not right."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which way do you turn?",
+      "stimulus": {
+        "audio": {
+          "text": "Turn right at the corner.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "right",
+          "correct": true,
+          "feedback": "Correct. Turn **right**."
+        },
+        {
+          "text": "left",
+          "correct": false,
+          "feedback": "Mia says **right**."
+        },
+        {
+          "text": "straight",
+          "correct": false,
+          "feedback": "Mia says **turn right**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L03-S06",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Where two streets meet",
+      "target": {
+        "text": "corner",
+        "audio": {
+          "text": "corner",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "the place where two streets meet",
+      "example": {
+        "text": "Turn left at the corner.",
+        "audio": {
+          "text": "Turn left at the corner.",
+          "speaker": "maya"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c14-l03-corner",
+        "aspect": "1:1",
+        "brief": "A simple street intersection viewed from above, clearly showing a corner where two streets meet, with no road names, signs, arrows, or readable text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C14-L03-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Hear directions in chunks",
+      "instruction": "Listen and repeat the route in two short chunks.",
+      "model": {
+        "text": "Go straight. | Turn right at the corner.",
+        "audio": {
+          "text": "Go straight. Turn right at the corner.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "chunking",
+        "marked_text": "Go straight. | Turn right at the corner."
+      },
+      "tip": "Short chunks make directions easier to understand and give.",
+      "record": true,
+      "accepted": [
+        "Go straight. Turn right at the corner."
+      ],
+      "feedback_clear": "Good. The two direction chunks were clear.",
+      "near_misses": [
+        {
+          "pattern": "Go straight turn right.",
+          "feedback": "Add the landmark phrase: **Turn right at the corner.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Go straight. Turn right at the corner.**"
+    },
+    {
+      "id": "A1-C14-L03-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Give one movement instruction",
+      "situation": "A friend needs to continue forward on the same street.",
+      "partner": {
+        "audio": {
+          "text": "Which way?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Tell your friend to continue straight.",
+      "support": {
+        "kind": "frame",
+        "text": "Go ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Go straight."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Straight.",
+          "feedback": "Use the full direction: **Go straight.**"
+        }
+      ],
+      "feedback_success": "Good. You gave one clear direction.",
+      "feedback_no_match": "Say: **Go straight.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C12-L02",
+  "chapter_id": "A1-C12",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Managing Your Café Order",
+  "learner_promise": "Ask for the menu, finish your order, and ask for the bill.",
+  "micro_objective": "Use Can I see the menu, please?, That's all, thank you., and Can I have the bill, please? in a short café interaction.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "menu",
+      "bill",
+      "Can I see the menu, please?",
+      "Anything else?",
+      "That's all, thank you.",
+      "Can I have the bill, please?"
+    ],
+    "exposure": [
+      "Here you are.",
+      "Of course."
+    ]
+  },
+  "recycled_language": [
+    "I'd like...",
+    "Can I have..., please?",
+    "coffee",
+    "tea",
+    "sandwich",
+    "please",
+    "thank you"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can manage the beginning and end of a simple café order.",
+    "recap": [
+      "Can I see the menu, please?",
+      "That's all, thank you.",
+      "Can I have the bill, please?"
+    ],
+    "next_preview": "Next: complete a full café Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C12-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 12 · Lesson 2",
+      "title": "Managing Your Café Order",
+      "subtitle": "Handle a few useful moments before and after ordering.",
+      "image": {
+        "id": "a1-c12-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia seated at a simple café table with a closed menu card beside her and a small bill folder near the edge of the table; a café worker is nearby. Use the approved Mia character reference. No readable text. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask for the menu",
+        "Say when your order is finished",
+        "Ask for the bill"
+      ]
+    },
+    {
+      "id": "A1-C12-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "From menu to bill",
+      "instruction": "Listen to Mia at the café.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Can I see the menu, please?",
+          "audio": {
+            "text": "Can I see the menu, please?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "menu"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Of course. Here you are.",
+          "audio": {
+            "text": "Of course. Here you are.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I'd like a tea and a sandwich, please.",
+          "audio": {
+            "text": "I'd like a tea and a sandwich, please.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Anything else?",
+          "audio": {
+            "text": "Anything else?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Anything else?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "That's all, thank you.",
+          "audio": {
+            "text": "That's all, thank you.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "That's all"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Can I have the bill, please?",
+          "audio": {
+            "text": "Can I have the bill, please?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "bill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C12-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to look at the food and drinks before ordering. What do you ask for?",
+      "options": [
+        {
+          "text": "the menu",
+          "correct": true,
+          "feedback": "Yes. The **menu** shows the food and drinks."
+        },
+        {
+          "text": "the bill",
+          "correct": false,
+          "feedback": "The bill is for paying after the order."
+        },
+        {
+          "text": "the table",
+          "correct": false,
+          "feedback": "You need the **menu** to see the food and drinks."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C12-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "When you are ready to pay",
+      "target": {
+        "text": "the bill",
+        "audio": {
+          "text": "the bill",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "the amount you need to pay at the end",
+      "example": {
+        "text": "Can I have the bill, please?",
+        "audio": {
+          "text": "Can I have the bill, please?",
+          "speaker": "leo"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c12-l02-bill",
+        "aspect": "1:1",
+        "brief": "A simple café bill folder with a small receipt shape inside, placed beside a cup on a table; no readable numbers, prices, or text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C12-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The café worker asks, “Anything else?” You do not want more. What do you say?",
+      "stimulus": {
+        "audio": {
+          "text": "Anything else?",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "That's all, thank you.",
+          "correct": true,
+          "feedback": "Correct. This politely says your order is finished."
+        },
+        {
+          "text": "I'd like a coffee.",
+          "correct": false,
+          "feedback": "That adds another item."
+        },
+        {
+          "text": "Can I see the menu?",
+          "correct": false,
+          "feedback": "That asks to see the menu."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C12-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the request polite",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Can I have the bill, please?",
+        "audio": {
+          "text": "Can I have the bill, please?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Can I have the bill, please?"
+      },
+      "tip": "Keep the whole request smooth and friendly.",
+      "record": true,
+      "accepted": [
+        "Can I have the bill, please?"
+      ],
+      "feedback_clear": "Good. The request sounded clear and polite.",
+      "near_misses": [
+        {
+          "pattern": "Bill please.",
+          "feedback": "Use the full request: **Can I have the bill, please?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Can I have the bill, please?**"
+    },
+    {
+      "id": "A1-C12-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for something at the café",
+      "situation": "Choose the beginning or end of the café visit.",
+      "partner": {
+        "audio": {
+          "text": "Yes?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Ask for the menu or the bill politely.",
+      "support": {
+        "kind": "frame",
+        "text": "Can I ___, please?"
+      },
+      "secondary_text": "Say either “Can I see the menu, please?” or “Can I have the bill, please?”",
+      "accepted": [
+        "Can I see the menu, please?",
+        "Can I have the bill, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Menu please.",
+          "feedback": "Use the full request: **Can I see the menu, please?**"
+        },
+        {
+          "pattern": "Bill please.",
+          "feedback": "Use the full request: **Can I have the bill, please?**"
+        }
+      ],
+      "feedback_success": "Good. You made a useful café request.",
+      "feedback_no_match": "Try: **Can I see the menu, please?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C12-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Finish the order",
+      "situation": "You order one drink, then tell the café worker you do not want anything else.",
+      "goal": "Order one drink and close the order politely.",
+      "phrase_bank": [
+        "I'd like a coffee, please.",
+        "Can I have a tea, please?",
+        "That's all, thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "What would you like?",
+          "audio": {
+            "text": "What would you like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a drink",
+            "required": true,
+            "accepted": [
+              "I'd like a coffee, please.",
+              "I would like a coffee, please.",
+              "I'd like a tea, please.",
+              "I would like a tea, please.",
+              "Can I have a coffee, please?",
+              "Can I have a tea, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I like coffee.",
+                "feedback": "For an order, say **I'd like a coffee, please.**"
+              }
+            ],
+            "feedback_no_match": "Order a drink, for example: **I'd like a coffee, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Anything else?",
+          "audio": {
+            "text": "Anything else?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "finish the order",
+            "required": true,
+            "accepted": [
+              "That's all, thank you.",
+              "That's all. Thank you.",
+              "No, that's all, thank you."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Close politely: **That's all, thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **That's all, thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You finished the order politely.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C13-L02",
+  "chapter_id": "A1-C13",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking About Someone's Home",
+  "learner_promise": "Ask simple questions about the rooms in another person's home.",
+  "micro_objective": "Use Is there...? / Are there...? with short yes/no answers.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Is there a...?",
+      "Yes, there is.",
+      "No, there isn't.",
+      "Yes, there are.",
+      "No, there aren't."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "kitchen",
+    "bathroom",
+    "bedroom",
+    "living room",
+    "there is",
+    "there are"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask and answer simple questions about rooms in a home.",
+    "recap": [
+      "Is there a kitchen?",
+      "Yes, there is.",
+      "Are there two bedrooms?",
+      "No, there aren't."
+    ],
+    "next_preview": "Next: say what is inside a room.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C13-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 13 · Lesson 2",
+      "title": "Asking About Someone's Home",
+      "subtitle": "Ask simple yes-or-no questions about rooms.",
+      "image": {
+        "id": "a1-c13-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Mia looking at a simple floor plan of a small home together, with several rooms visible but no labels. Use approved character references. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask Is there...?",
+        "Ask Are there...?",
+        "Give short yes/no answers"
+      ]
+    },
+    {
+      "id": "A1-C13-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Is there a kitchen?",
+      "instruction": "Listen to Leo ask Mia about her home.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Is there a kitchen?",
+          "audio": {
+            "text": "Is there a kitchen?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Is there"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, there is.",
+          "audio": {
+            "text": "Yes, there is.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Are there two bedrooms?",
+          "audio": {
+            "text": "Are there two bedrooms?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Are there"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "No, there aren't. There is one bedroom.",
+          "audio": {
+            "text": "No, there aren't. There is one bedroom.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C13-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about one or more",
+      "items": [
+        {
+          "label": "one",
+          "text": "Is there a bathroom?",
+          "audio": {
+            "text": "Is there a bathroom?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "more than one",
+          "text": "Are there two bedrooms?",
+          "audio": {
+            "text": "Are there two bedrooms?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **Is there...?** for one and **Are there...?** for more than one."
+    },
+    {
+      "id": "A1-C13-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask about one kitchen. Which question fits?",
+      "options": [
+        {
+          "text": "Is there a kitchen?",
+          "correct": true,
+          "feedback": "Yes. Use **Is there...?** for one."
+        },
+        {
+          "text": "Are there a kitchen?",
+          "correct": false,
+          "feedback": "Use **Is there a kitchen?**"
+        },
+        {
+          "text": "There is a kitchen?",
+          "correct": false,
+          "feedback": "The standard question is **Is there a kitchen?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does Alex have a living room?",
+      "stimulus": {
+        "audio": {
+          "text": "Is there a living room? Yes, there is.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. **Yes, there is.**"
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Alex says **Yes, there is.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L02-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about a room",
+      "situation": "You are asking Leo about his home.",
+      "partner": {
+        "audio": {
+          "text": "Ask me about my kitchen.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask the question.",
+      "support": {
+        "kind": "frame",
+        "text": "Is there a ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Is there a kitchen?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "There is a kitchen?",
+          "feedback": "Use the question order: **Is there a kitchen?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about one room.",
+      "feedback_no_match": "Ask: **Is there a kitchen?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C13-L02-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about the home",
+      "situation": "Ask Maya two questions about an imaginary home.",
+      "goal": "Ask about one kitchen and two bedrooms.",
+      "phrase_bank": [
+        "Is there a kitchen?",
+        "Are there two bedrooms?",
+        "Yes, there is.",
+        "No, there aren't."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask about kitchen",
+            "required": true,
+            "accepted": [
+              "Is there a kitchen?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is a kitchen?",
+                "feedback": "Ask: **Is there a kitchen?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is there a kitchen?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, there is.",
+          "audio": {
+            "text": "Yes, there is.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about two bedrooms",
+            "required": true,
+            "accepted": [
+              "Are there two bedrooms?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Is there two bedrooms?",
+                "feedback": "Use **are there** for more than one: **Are there two bedrooms?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are there two bedrooms?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No, there aren't. There is one bedroom.",
+          "audio": {
+            "text": "No, there aren't. There is one bedroom.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked two simple questions about a home.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

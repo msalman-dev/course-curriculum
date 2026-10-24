@@ -1,0 +1,391 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C18-L02",
+  "chapter_id": "A1-C18",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking About Someone's Skills",
+  "learner_promise": "Ask what another person can do and answer simple ability questions.",
+  "micro_objective": "Use Can you...?, Yes, I can., No, I can't., and What can you do?",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Can you swim?",
+      "Can you cook?",
+      "Can you drive?",
+      "Can you ride a bike?",
+      "Can you play football?",
+      "Yes, I can.",
+      "No, I can't.",
+      "What can you do?",
+      "I can..."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "swim",
+    "cook",
+    "drive",
+    "speak English",
+    "ride a bike",
+    "play football",
+    "I can...",
+    "I can't..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask and answer simple questions about abilities.",
+    "recap": [
+      "Can you swim?",
+      "Yes, I can.",
+      "No, I can't.",
+      "What can you do?",
+      "I can cook."
+    ],
+    "next_preview": "Next: use ability language in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C18-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 18 · Lesson 2",
+      "title": "Asking About Someone's Skills",
+      "subtitle": "Ask about one ability or ask more generally what someone can do.",
+      "image": {
+        "id": "a1-c18-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo and Mia talking at a community activity centre, with visual cues for swimming, cooking, cycling, and football in the background but no readable signs. Use approved character references. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask Can you...?",
+        "Use short answers",
+        "Ask What can you do?"
+      ]
+    },
+    {
+      "id": "A1-C18-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Can you swim?",
+      "instruction": "Listen to Leo and Mia.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Can you swim?",
+          "audio": {
+            "text": "Can you swim?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Can you swim?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, I can.",
+          "audio": {
+            "text": "Yes, I can.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Yes, I can."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Can you drive?",
+          "audio": {
+            "text": "Can you drive?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, I can't.",
+          "audio": {
+            "text": "No, I can't.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "No, I can't."
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "What can you do?",
+          "audio": {
+            "text": "What can you do?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "What can you do?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I can cook.",
+          "audio": {
+            "text": "I can cook.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C18-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about one skill or any skill",
+      "items": [
+        {
+          "label": "one skill",
+          "text": "Can you swim?",
+          "audio": {
+            "text": "Can you swim?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "any skill",
+          "text": "What can you do?",
+          "audio": {
+            "text": "What can you do?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **Can you...?** to ask about one ability. Use **What can you do?** for an open answer."
+    },
+    {
+      "id": "A1-C18-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask specifically about cooking. Which question fits?",
+      "options": [
+        {
+          "text": "Can you cook?",
+          "correct": true,
+          "feedback": "Yes. **Can you cook?** asks about one ability."
+        },
+        {
+          "text": "What can you do?",
+          "correct": false,
+          "feedback": "That asks about any ability."
+        },
+        {
+          "text": "Do you cook?",
+          "correct": false,
+          "feedback": "That asks about an activity or routine, not specifically ability."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C18-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Can Alex ride a bike?",
+      "stimulus": {
+        "audio": {
+          "text": "Can you ride a bike? No, I can't.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "no",
+          "correct": true,
+          "feedback": "Correct. Alex says **No, I can't.**"
+        },
+        {
+          "text": "yes",
+          "correct": false,
+          "feedback": "Alex says **No, I can't.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C18-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the question easy to hear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Can you swim? Can you cook?",
+        "audio": {
+          "text": "Can you swim? Can you cook?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Can you swim? ↗  Can you cook? ↗"
+      },
+      "tip": "Use a clear question voice at the end.",
+      "record": true,
+      "accepted": [
+        "Can you swim? Can you cook?"
+      ],
+      "feedback_clear": "Good. The questions sounded clear.",
+      "near_misses": [
+        {
+          "pattern": "Swim? Cook?",
+          "feedback": "Use the full questions: **Can you swim? Can you cook?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Can you swim? Can you cook?**"
+    },
+    {
+      "id": "A1-C18-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about one skill",
+      "situation": "You want to know whether Maya can cook.",
+      "partner": {
+        "audio": {
+          "text": "Ask me about cooking.",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Ask the question.",
+      "support": {
+        "kind": "frame",
+        "text": "Can you ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Can you cook?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "You can cook?",
+          "feedback": "Use the question order: **Can you cook?**"
+        }
+      ],
+      "feedback_success": "Good. You asked about one ability.",
+      "feedback_no_match": "Ask: **Can you cook?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C18-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about two skills",
+      "situation": "You and Maya compare simple abilities.",
+      "goal": "Ask one specific ability question, then one open ability question.",
+      "phrase_bank": [
+        "Can you swim?",
+        "Can you cook?",
+        "What can you do?",
+        "Yes, I can.",
+        "No, I can't."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask specific ability",
+            "required": true,
+            "accepted": [
+              "Can you swim?",
+              "Can you cook?",
+              "Can you drive?",
+              "Can you ride a bike?",
+              "Can you play football?",
+              "Can you speak English?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You can swim?",
+                "feedback": "Use the question order: **Can you swim?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Can you swim?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I can.",
+          "audio": {
+            "text": "Yes, I can.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask open ability",
+            "required": true,
+            "accepted": [
+              "What can you do?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you can do?",
+                "feedback": "Use: **What can you do?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What can you do?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I can cook.",
+          "audio": {
+            "text": "I can cook.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked about one skill and then asked an open ability question.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

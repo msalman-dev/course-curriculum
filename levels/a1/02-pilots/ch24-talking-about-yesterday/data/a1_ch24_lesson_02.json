@@ -1,0 +1,287 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C24-L02",
+  "chapter_id": "A1-C24",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Saying What You Did Yesterday",
+  "learner_promise": "Say a few simple activities you did yesterday.",
+  "micro_objective": "Use watched, played, visited, and worked in short past sentences.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "watched",
+      "played",
+      "visited",
+      "worked",
+      "I watched a film yesterday.",
+      "I played games yesterday.",
+      "I visited a friend yesterday.",
+      "I worked yesterday."
+    ],
+    "exposure": [
+      "after work"
+    ]
+  },
+  "recycled_language": [
+    "watch a film",
+    "play games",
+    "friend",
+    "work",
+    "yesterday"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say a few simple things you did yesterday.",
+    "recap": [
+      "I watched a film yesterday.",
+      "I played games yesterday.",
+      "I visited a friend yesterday.",
+      "I worked yesterday."
+    ],
+    "next_preview": "Next: ask another person what they did yesterday.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C24-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 24 · Lesson 2",
+      "title": "Saying What You Did Yesterday",
+      "subtitle": "Use familiar activities in a simple past form.",
+      "image": {
+        "id": "a1-c24-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "A simple four-part scene showing a person watching a film, playing a game, visiting a friend, and working at a desk, with subtle visual cues that the activities happened yesterday. No readable text. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Use regular past activity verbs",
+        "Connect familiar activities to yesterday",
+        "Notice -ed endings"
+      ]
+    },
+    {
+      "id": "A1-C24-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A simple yesterday",
+      "instruction": "Listen to Leo talk about yesterday.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "I worked yesterday.",
+          "audio": {
+            "text": "I worked yesterday.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "worked"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "After work, I visited a friend.",
+          "audio": {
+            "text": "After work, I visited a friend.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "visited"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I watched a film.",
+          "audio": {
+            "text": "I watched a film.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "watched"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C24-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Today or yesterday?",
+      "items": [
+        {
+          "label": "usual/current activity",
+          "text": "I watch films.",
+          "audio": {
+            "text": "I watch films.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "past activity",
+          "text": "I watched a film yesterday.",
+          "audio": {
+            "text": "I watched a film yesterday.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "For these regular verbs, the past form ends in **-ed**."
+    },
+    {
+      "id": "A1-C24-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What did Maya do yesterday?",
+      "stimulus": {
+        "audio": {
+          "text": "I played games yesterday.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "played games",
+          "correct": true,
+          "feedback": "Correct. Maya **played games**."
+        },
+        {
+          "text": "watched a film",
+          "correct": false,
+          "feedback": "Maya says **played games**."
+        },
+        {
+          "text": "worked",
+          "correct": false,
+          "feedback": "Maya says **played games**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence clearly talks about yesterday?",
+      "options": [
+        {
+          "text": "I visited a friend yesterday.",
+          "correct": true,
+          "feedback": "Yes. **Visited** is the past form here."
+        },
+        {
+          "text": "I visit a friend yesterday.",
+          "correct": false,
+          "feedback": "Use the past form: **visited**."
+        },
+        {
+          "text": "I visiting a friend yesterday.",
+          "correct": false,
+          "feedback": "Use **I visited a friend yesterday.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Hear three -ed endings",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "watched · played · visited",
+        "audio": {
+          "text": "watched, played, visited",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "ed_endings",
+        "marked_text": "watch**ed** · play**ed** · visit**ed**"
+      },
+      "tip": "The -ed ending can sound different. Learn the whole past word by listening and repeating.",
+      "record": true,
+      "accepted": [
+        "watched played visited"
+      ],
+      "feedback_clear": "Good. The three past forms were clear.",
+      "near_misses": [
+        {
+          "pattern": "watch play visit",
+          "feedback": "Use the past forms: **watched, played, visited**."
+        }
+      ],
+      "feedback_no_match": "Say: **watched, played, visited**."
+    },
+    {
+      "id": "A1-C24-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Say one thing you did",
+      "situation": "Use a real or imaginary yesterday.",
+      "partner": {
+        "audio": {
+          "text": "Tell me one thing you did yesterday.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Choose one activity from the lesson.",
+      "support": {
+        "kind": "frame",
+        "text": "I ___ yesterday."
+      },
+      "secondary_text": "Use watched a film, played games, visited a friend, or worked.",
+      "accepted": [
+        "I watched a film yesterday.",
+        "I played games yesterday.",
+        "I visited a friend yesterday.",
+        "I worked yesterday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I watch a film yesterday.",
+          "feedback": "Use the past form: **I watched a film yesterday.**"
+        }
+      ],
+      "feedback_success": "Good. You said one simple past activity.",
+      "feedback_no_match": "Try: **I watched a film yesterday.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C13-L03",
+  "chapter_id": "A2-C13",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Checking the Right Way",
+  "learner_promise": "Ask for confirmation and repair a wrong turn.",
+  "micro_objective": "Ask for confirmation and repair a wrong turn.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Is that right?",
+      "Do you mean ...?",
+      "Let me check.",
+      "The street is closed.",
+      "another way"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C14: simple directions and left/right/straight on",
+    "A1-C04: checking and repairing understanding",
+    "A2-C12: places around a neighbourhood",
+    "C13-L01: landmark positions",
+    "C13-L02: multi-step route with go past/after/turn/cross"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask for confirmation and repair a wrong turn.",
+    "recap": [
+      "Is that right?",
+      "Do you mean ...?",
+      "Let me check."
+    ],
+    "next_preview": "Finding Another Way",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C13-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 13 · Lesson 3",
+      "title": "Checking the Right Way",
+      "subtitle": "Someone has understood your directions incorrectly. Learn to check and correct the route.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c13-l03-s01-opening",
+        "aspect": "3:2",
+        "brief": "At a street corner by traffic lights, Leo consults a folded paper map while Alex points toward a bridge with a road-closed barrier in the distance. No written warning signs. No text in the image.",
+        "characters": [
+          "alex",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C13-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Is that the right street?",
+      "instruction": "Listen to how Alex corrects Leo without starting the directions again.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Do you mean I turn left after the traffic lights?",
+          "audio": {
+            "text": "Do you mean I turn left after the traffic lights?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No, turn right after the lights.",
+          "audio": {
+            "text": "No, turn right after the lights.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Is that right? The museum is opposite the park?",
+          "audio": {
+            "text": "Is that right? The museum is opposite the park?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, that is right. But Bridge Street is closed today.",
+          "audio": {
+            "text": "Yes, that is right. But Bridge Street is closed today.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Oh! Is there another way?",
+          "audio": {
+            "text": "Oh! Is there another way?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Let me check. You can go past the cinema and use Willow Road.",
+          "audio": {
+            "text": "Let me check. You can go past the cinema and use Willow Road.",
+            "speaker": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C13-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What mistake does Leo make?",
+      "options": [
+        {
+          "text": "He says left instead of right.",
+          "correct": true,
+          "feedback": "Exactly — Alex corrects the turn."
+        },
+        {
+          "text": "He says the museum is next to the cinema.",
+          "correct": false,
+          "feedback": "The museum location is not the mistaken step."
+        },
+        {
+          "text": "He forgets the name of the square.",
+          "correct": false,
+          "feedback": "That is not the problem Alex corrects."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C13-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask what the speaker means",
+      "target": {
+        "text": "Do you mean turn right?",
+        "audio": {
+          "text": "Do you mean turn right?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use Do you mean …? to check that you understood the direction.",
+      "example": {
+        "text": "Do you mean the entrance opposite the park?",
+        "audio": {
+          "text": "Do you mean the entrance opposite the park?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C13-L03-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check or correct",
+      "note": "A short question checks a step; a clear no plus the corrected step repairs it.",
+      "items": [
+        {
+          "label": "Check",
+          "text": "Is that right?",
+          "audio": {
+            "text": "Is that right?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Correct",
+          "text": "No, turn right after the lights.",
+          "audio": {
+            "text": "No, turn right after the lights.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C13-L03-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your visitor says “I turn left” but the route goes right. What do you say?",
+      "options": [
+        {
+          "text": "No, turn right after the lights.",
+          "correct": true,
+          "feedback": "Correct — repeat the key direction."
+        },
+        {
+          "text": "Yes, turn left.",
+          "correct": false,
+          "feedback": "That would send the visitor the wrong way."
+        },
+        {
+          "text": "No, the museum is closed.",
+          "correct": false,
+          "feedback": "The museum is open; the turn was wrong."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C13-L03-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Explain a blocked route",
+      "target": {
+        "text": "The street is closed. Is there another way?",
+        "audio": {
+          "text": "The street is closed. Is there another way?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Closed means people cannot use this street now. Another way means a different route.",
+      "example": {
+        "text": "Bridge Street is closed, so use Willow Road instead.",
+        "audio": {
+          "text": "Bridge Street is closed, so use Willow Road instead.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C13-L03-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Repair the route politely",
+      "explanation": "First check the problem, then give the corrected instruction. If a road is closed, offer **another way** with the same landmarks you already know.",
+      "examples": [
+        {
+          "text": "Let me check.",
+          "audio": {
+            "text": "Let me check.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Let me check"
+          ]
+        },
+        {
+          "text": "No, turn right after the lights.",
+          "audio": {
+            "text": "No, turn right after the lights.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "No",
+            "right"
+          ]
+        },
+        {
+          "text": "The street is closed. Use another way.",
+          "audio": {
+            "text": "The street is closed. Use another way.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "closed",
+            "another way"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C13-L03-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Make a natural check question.",
+      "mode": "words",
+      "items": [
+        "mean",
+        "Do",
+        "right?",
+        "turn",
+        "you"
+      ],
+      "correct_orders": [
+        [
+          "Do",
+          "you",
+          "mean",
+          "turn",
+          "right?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Do you mean turn right?**",
+      "feedback_incorrect": "The correct order is **Do you mean turn right?**"
+    },
+    {
+      "id": "A2-C13-L03-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the changed direction",
+      "instruction": "Listen to the phrase and notice where the speaker puts stress.",
+      "model": {
+        "text": "No, turn right, not left.",
+        "audio": {
+          "text": "No, turn right, not left.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "No, turn **RIGHT**, not left."
+      },
+      "tip": "Strong stress on RIGHT helps the listener notice the correction.",
+      "record": false,
+      "accepted": [
+        "No, turn right, not left."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[No] turn right.",
+          "feedback": "Good. Now add the contrast: **No, turn right, not left.**"
+        },
+        {
+          "pattern": "No, turn left, not right.",
+          "feedback": "The other way round: **No, turn right, not left.**"
+        }
+      ],
+      "feedback_clear": "Good — the key information is clear.",
+      "feedback_no_match": "Say: **No, turn right, not left.**"
+    },
+    {
+      "id": "A2-C13-L03-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct a wrong turn",
+      "prompt": "Leo says, “So I turn left after the traffic lights?” The correct turn is RIGHT. Answer clearly.",
+      "secondary_text": null,
+      "accepted": [
+        "No, [(I mean|you)] (turn|go) right [after the [traffic] lights] [not left].",
+        "[No] not left, [(I mean|you)] (turn|go) right [after the [traffic] lights]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Yes, [(you|I mean)] [(turn|go)] left [after the [traffic] lights].",
+          "feedback": "Leo has the wrong turn. Correct him: **No, turn right after the traffic lights.**"
+        },
+        {
+          "pattern": "No, [(I mean|you)] (turn|go) left [after the [traffic] lights].",
+          "feedback": "You said no, good. But the turn is right: **No, turn right after the traffic lights.**"
+        },
+        {
+          "pattern": "(Turn|Go) right [after the [traffic] lights].",
+          "feedback": "Right direction! Start with No so Leo hears the correction: **No, turn right after the traffic lights.**"
+        },
+        {
+          "pattern": "Turn (left or right|right or left).",
+          "feedback": "Give one clear correction: **No, I mean turn right after the lights.**"
+        }
+      ],
+      "feedback_success": "Good — your directions are clear and useful.",
+      "feedback_no_match": "Say no, then the right turn: **No, turn right after the traffic lights.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "no · right · after traffic lights"
+      },
+      "situation": "Leo says, “So I turn left after the traffic lights?” The correct turn is RIGHT. Answer clearly.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "So I turn left after the lights?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C13-L03-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Offer another way",
+      "prompt": "Bridge Street is closed. Write a short message telling your visitor that Willow Road is open instead.",
+      "secondary_text": null,
+      "accepted": [
+        "[(Sorry|Hi)] (Bridge Street|The street) is closed [today] [so] [you can] (use|take|go along|go down|walk along) Willow Road [instead].",
+        "[(Sorry|Hi)] (Bridge Street|The street) is closed [today] [(so|but)] Willow Road is open.",
+        "(Use|Take|Go along|Walk along) Willow Road [instead] because (Bridge Street|the street) is closed [today]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[You can] (Use|Take|Go along|Walk along) Bridge Street [today].",
+          "feedback": "Bridge Street is closed today: **Bridge Street is closed. Use Willow Road instead.**"
+        },
+        {
+          "pattern": "[You can] (Use|Take|Go along|Walk along) Willow Road [instead].",
+          "feedback": "Good. Now say why: **Bridge Street is closed. Use Willow Road instead.**"
+        },
+        {
+          "pattern": "(Bridge Street|The street) is closed [today].",
+          "feedback": "Now offer another way: **Bridge Street is closed today. You can use Willow Road.**"
+        },
+        {
+          "pattern": "(Bridge Street|The street) (close|is close|closing) [today] [so] [you can] (use|take|go along) Willow Road [instead].",
+          "feedback": "Use is closed: **Bridge Street is closed. Use Willow Road instead.**"
+        },
+        {
+          "pattern": "I (do not|can not) know.",
+          "feedback": "Offer the open road: **Bridge Street is closed today. You can use Willow Road.**"
+        }
+      ],
+      "feedback_success": "Good — your directions are clear and useful.",
+      "feedback_no_match": "Say what is closed and give another way: **Bridge Street is closed. Use Willow Road instead.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Bridge Street closed · Willow Road instead"
+      }
+    },
+    {
+      "id": "A2-C13-L03-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A visitor looks confused after your instructions. What is the best next move?",
+      "options": [
+        {
+          "text": "Ask, “Is that right?” and check the turn.",
+          "correct": true,
+          "feedback": "A quick check can prevent a wrong turn."
+        },
+        {
+          "text": "Repeat the whole story faster.",
+          "correct": false,
+          "feedback": "Speaking faster usually does not help."
+        },
+        {
+          "text": "Tell the visitor to guess.",
+          "correct": false,
+          "feedback": "Directions should not depend on guessing."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

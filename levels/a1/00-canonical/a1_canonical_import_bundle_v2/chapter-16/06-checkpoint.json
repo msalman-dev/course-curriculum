@@ -1,0 +1,573 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C16-L06",
+  "chapter_id": "A1-C16",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About Work and Study",
+  "learner_promise": "Show that you can talk about your work or studies and give one simple work description for another person.",
+  "micro_objective": "Demonstrate the Chapter 16 can-do through job/workplace language, study questions, third-person work language, listening, and a short integrated conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "work",
+    "study",
+    "student",
+    "teacher",
+    "doctor",
+    "engineer",
+    "shop assistant",
+    "school",
+    "hospital",
+    "office",
+    "shop",
+    "English",
+    "maths",
+    "science",
+    "university",
+    "What do you do?",
+    "Where do you work?",
+    "Do you work or study?",
+    "What do you study?",
+    "Where do you study?",
+    "She's a doctor.",
+    "She works at a hospital.",
+    "He's an engineer.",
+    "He works in an office."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 16 checkpoint.",
+    "recap": [
+      "say whether you work or study",
+      "give a job and workplace",
+      "say what and where you study",
+      "ask work and study questions",
+      "describe another person's job and workplace"
+    ],
+    "next_preview": "Next: Chapter 17 — Talking About Free Time",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C16-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 16 checkpoint",
+      "subtitle": "Talking About Work and Study",
+      "body": "Check a few work and study phrases, then complete a short conversation."
+    },
+    {
+      "id": "A1-C16-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What information do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm a doctor. I work at a hospital.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "doctor + hospital",
+          "correct": true,
+          "feedback": "Correct. Alex says **doctor** and **hospital**."
+        },
+        {
+          "text": "teacher + school",
+          "correct": false,
+          "feedback": "Alex says **doctor** and **hospital**."
+        },
+        {
+          "text": "engineer + office",
+          "correct": false,
+          "feedback": "Alex says **doctor** and **hospital**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C16-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which job phrase is correct?",
+      "options": [
+        {
+          "text": "I'm an engineer.",
+          "correct": true,
+          "feedback": "Correct. Use **an** before engineer."
+        },
+        {
+          "text": "I'm a engineer.",
+          "correct": false,
+          "feedback": "Use **an engineer**."
+        },
+        {
+          "text": "I'm engineer.",
+          "correct": false,
+          "feedback": "Use an article: **I'm an engineer.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know the subject. What do you ask?",
+      "options": [
+        {
+          "text": "What do you study?",
+          "correct": true,
+          "feedback": "Correct. **What** asks about the subject."
+        },
+        {
+          "text": "Where do you study?",
+          "correct": false,
+          "feedback": "That asks about the place."
+        },
+        {
+          "text": "Where do you work?",
+          "correct": false,
+          "feedback": "That asks about a workplace."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence is correct about Mia's sister?",
+      "options": [
+        {
+          "text": "She works at a hospital.",
+          "correct": true,
+          "feedback": "Correct. With **she**, use **works**."
+        },
+        {
+          "text": "She work at a hospital.",
+          "correct": false,
+          "feedback": "With **she**, use **works**."
+        },
+        {
+          "text": "She working at a hospital.",
+          "correct": false,
+          "feedback": "Use **She works at a hospital.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C16-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C16-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C16-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C16-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A work-and-study conversation",
+      "situation": "Use an imaginary profile: you are a teacher and work at a school. Mia is a student who studies English at university. You also have an imaginary sister who is a doctor at a hospital.",
+      "learner_role": "Answer Mia's work questions, ask her about study, then describe your imaginary sister's work.",
+      "goal": "Show that you can give basic work information, ask basic study questions, and describe another person's job and workplace.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly classmate talking about work and study."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I'm a teacher.",
+        "I am a teacher.",
+        "I work at a school.",
+        "Do you work or study?",
+        "What do you study?",
+        "Where do you study?",
+        "I study English.",
+        "I study at university.",
+        "She's a doctor.",
+        "She is a doctor.",
+        "She works at a hospital."
+      ],
+      "forbidden_topics": [
+        "salary",
+        "career plans",
+        "detailed job duties",
+        "grades",
+        "complex academic information"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask job",
+          "text": "What do you do?",
+          "audio": {
+            "text": "What do you do?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give imaginary job",
+            "required": true,
+            "accepted": [
+              "I'm a teacher.",
+              "I am a teacher."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Teacher.",
+                "feedback": "Use a full sentence: **I'm a teacher.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'm a teacher.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask workplace",
+          "text": "Where do you work?",
+          "audio": {
+            "text": "Where do you work?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give workplace",
+            "required": true,
+            "accepted": [
+              "I work at a school."
+            ],
+            "near_misses": [
+              {
+                "pattern": "At a school.",
+                "feedback": "Use a full sentence: **I work at a school.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I work at a school.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask work or study",
+            "required": true,
+            "accepted": [
+              "Do you work or study?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You work or study?",
+                "feedback": "Add **Do**: **Do you work or study?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Do you work or study?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "say study",
+          "text": "I study. I'm a student.",
+          "audio": {
+            "text": "I study. I'm a student.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask subject",
+            "required": true,
+            "accepted": [
+              "What do you study?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you study?",
+                "feedback": "Add **do**: **What do you study?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What do you study?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give subject",
+          "text": "I study English.",
+          "audio": {
+            "text": "I study English.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask study place",
+            "required": true,
+            "accepted": [
+              "Where do you study?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where you study?",
+                "feedback": "Add **do**: **Where do you study?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where do you study?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give study place",
+          "text": "I study at university.",
+          "audio": {
+            "text": "I study at university.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask sister job",
+          "text": "What does your sister do?",
+          "audio": {
+            "text": "What does your sister do?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe sister's work",
+            "required": true,
+            "accepted": [
+              "She's a doctor. She works at a hospital.",
+              "She is a doctor. She works at a hospital."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She's a doctor. She work at a hospital.",
+                "feedback": "With **she**, use **works**."
+              }
+            ],
+            "feedback_no_match": "Say: **She's a doctor. She works at a hospital.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave the imaginary job",
+        "learner gave the workplace",
+        "learner asked whether Mia works or studies",
+        "learner asked what Mia studies",
+        "learner asked where Mia studies",
+        "learner described the sister's job and workplace"
+      ],
+      "not_required": [
+        "real work or study information",
+        "salary",
+        "grades",
+        "long job descriptions"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave simple work information, asked clear study questions, and described another person's work."
+        ],
+        "improvement": [
+          {
+            "when": "job answer failed",
+            "text": "Use **I'm a teacher.**"
+          },
+          {
+            "when": "workplace failed",
+            "text": "Use **I work at a school.**"
+          },
+          {
+            "when": "subject question failed",
+            "text": "Use **What do you study?**"
+          },
+          {
+            "when": "study-place question failed",
+            "text": "Use **Where do you study?**"
+          },
+          {
+            "when": "third-person work description failed",
+            "text": "Use **She's a doctor. She works at a hospital.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C16-L06-S03",
+          "A1-C16-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C16-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C16-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C16-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C16-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can talk simply about work and study and describe another person's job and workplace."
+    },
+    "passed": {
+      "title": "You can talk about work and study",
+      "can_do_list": [
+        "Say whether you work or study",
+        "Give a job and workplace",
+        "Talk about a subject and study place",
+        "Ask another person basic work/study questions",
+        "Describe another person's job and workplace"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 16"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not give the job",
+          "focus_card": "I'm a teacher.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the workplace",
+          "focus_card": "I work at a school.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask work or study",
+          "focus_card": "Do you work or study?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask the subject",
+          "focus_card": "What do you study?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask the study place",
+          "focus_card": "Where do you study?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe the sister's work",
+          "focus_card": "She's a doctor. She works at a hospital.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

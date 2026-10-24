@@ -1,0 +1,587 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C27-L05",
+  "chapter_id": "A1-C27",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: When Something Goes Wrong",
+  "learner_promise": "Show that you can explain a simple problem and ask for help.",
+  "micro_objective": "Demonstrate the Chapter 27 can-do through problem recognition, help language, response comprehension, and a short problem-solving conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "There's a problem.",
+    "This isn't my bag.",
+    "I can't find my passport.",
+    "My phone doesn't work.",
+    "Can you help me, please?",
+    "I need help.",
+    "One moment, please.",
+    "Please wait here.",
+    "Here it is."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 27 checkpoint.",
+    "recap": [
+      "say there is a problem",
+      "explain what is wrong",
+      "ask for help",
+      "understand a simple response",
+      "close politely"
+    ],
+    "next_preview": "Next: Chapter 28 — Your A1 Mission",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C27-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 27 checkpoint",
+      "subtitle": "When Something Goes Wrong",
+      "body": "Check a few problem phrases, then handle one short help interaction."
+    },
+    {
+      "id": "A1-C27-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What is the problem?",
+      "stimulus": {
+        "audio": {
+          "text": "Excuse me. This isn't my bag.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "the bag is not her bag",
+          "correct": true,
+          "feedback": "Correct. Maya says **This isn't my bag.**"
+        },
+        {
+          "text": "the phone is not working",
+          "correct": false,
+          "feedback": "Maya says **This isn't my bag.** The problem is the bag."
+        },
+        {
+          "text": "the passport is missing",
+          "correct": false,
+          "feedback": "Maya says **This isn't my bag.** The problem is the bag."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C27-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You cannot find your passport. Which sentence fits?",
+      "options": [
+        {
+          "text": "I can't find my passport.",
+          "correct": true,
+          "feedback": "Correct. This clearly explains the missing item."
+        },
+        {
+          "text": "My passport doesn't work.",
+          "correct": false,
+          "feedback": "Use **can't find** for a missing item."
+        },
+        {
+          "text": "This isn't my passport.",
+          "correct": false,
+          "feedback": "That means you have a passport, but it belongs to someone else."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "After explaining the problem, which request is most useful?",
+      "options": [
+        {
+          "text": "Can you help me, please?",
+          "correct": true,
+          "feedback": "Correct. This is a clear polite help request."
+        },
+        {
+          "text": "What about you?",
+          "correct": false,
+          "feedback": "That belongs to social conversation."
+        },
+        {
+          "text": "Would you like a film?",
+          "correct": false,
+          "feedback": "That is an invitation, not a help request."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What should you say?",
+      "stimulus": {
+        "audio": {
+          "text": "I can help. Here it is.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "Thank you.",
+          "correct": true,
+          "feedback": "Correct. When someone gives it to you, say **Thank you.**"
+        },
+        {
+          "text": "Please wait here.",
+          "correct": false,
+          "feedback": "That is what a helper says. You say **Thank you.**"
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "Nobody is selling anything. You say **Thank you.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C27-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C27-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C27-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C27-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C27-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A phone that doesn't work",
+      "situation": "You are in a phone shop. Your new phone doesn't work. Leo works there.",
+      "learner_role": "Say there is a problem, explain what is wrong with the phone, ask for help, respond to the instruction, and thank Leo.",
+      "goal": "Show that you can handle a simple problem with a new person.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A shop worker. Calm and helpful."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Excuse me. There's a problem.",
+        "My phone doesn't work.",
+        "Can you help me, please?",
+        "Can you help me?",
+        "I need help.",
+        "Okay.",
+        "Okay, thank you.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "real passport details",
+        "police reports",
+        "insurance",
+        "complex explanations",
+        "formal complaints"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "greet",
+          "text": "Good morning.",
+          "audio": {
+            "text": "Good morning.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "announce problem",
+            "required": true,
+            "accepted": [
+              "[Excuse me.] (There's|There is) a problem[ with my phone].",
+              "Excuse me, (there's|there is) a problem[ with my phone].",
+              "[Good morning.] (There's|There is) a problem.",
+              "[Hello.] I have a problem[ with my phone]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Problem.",
+                "feedback": "Use a full phrase: **There's a problem.**"
+              },
+              {
+                "pattern": "Excuse me.",
+                "feedback": "Say what you need: **Excuse me. There's a problem.**"
+              },
+              {
+                "pattern": "(I have|There's) problem.",
+                "feedback": "Add **a**: **There's a problem.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Excuse me. There's a problem.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask problem",
+          "text": "Oh. What's the problem?",
+          "audio": {
+            "text": "Oh. What's the problem?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain broken phone",
+            "required": true,
+            "accepted": [
+              "My phone doesn't work.",
+              "My phone does not work.",
+              "My new phone doesn't work.",
+              "This phone doesn't work.",
+              "The phone doesn't work."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Phone.",
+                "feedback": "Use a full sentence: **My phone doesn't work.**"
+              },
+              {
+                "pattern": "My phone (don't|no|not) work.",
+                "feedback": "Say **doesn't**: **My phone doesn't work.**"
+              },
+              {
+                "pattern": "I can't find my phone.",
+                "feedback": "Your phone is here, but it doesn't work. Say: **My phone doesn't work.**"
+              },
+              {
+                "pattern": "My phone is not working.",
+                "feedback": "Say: **My phone doesn't work.**"
+              }
+            ],
+            "feedback_no_match": "Say: **My phone doesn't work.**"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?",
+              "I need help[, please].",
+              "Please help me."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use the polite request: **Can you help me, please?**"
+              },
+              {
+                "pattern": "You help me?",
+                "feedback": "Start with **Can**: **Can you help me, please?**"
+              },
+              {
+                "pattern": "Can you help[, please]?",
+                "feedback": "Add **me**: **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can you help me, please?**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "give instruction",
+          "text": "Yes, I can help. Please wait here. One moment.",
+          "audio": {
+            "text": "Yes, I can help. Please wait here. One moment.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "agree to wait",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay.",
+              "Okay. Thank you.",
+              "Sure.",
+              "Okay, sure.",
+              "Okay, I wait here."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait.",
+                "feedback": "Respond to the instruction with **Okay.**"
+              },
+              {
+                "pattern": "(Here.|Yes.)",
+                "feedback": "Say **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "return phone",
+          "text": "Here it is. It works now.",
+          "audio": {
+            "text": "Here it is. It works now.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank helper",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks.",
+              "Thank you very much.",
+              "Great. Thank you.",
+              "Thank you. Goodbye."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              },
+              {
+                "pattern": "Okay.",
+                "feedback": "Thank Leo: **Thank you.**"
+              },
+              {
+                "pattern": "(Great!|Great.|Nice!)",
+                "feedback": "Thank Leo: **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close",
+          "text": "Goodbye.",
+          "audio": {
+            "text": "Goodbye.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught phrase that performs the same problem-solving move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner said there was a problem",
+        "learner explained that the phone doesn't work",
+        "learner asked for help",
+        "learner understood the wait instruction",
+        "learner closed politely"
+      ],
+      "not_required": [
+        "real identity information",
+        "long explanation",
+        "formal complaint language",
+        "emergency procedure"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained a new problem, asked for help, understood the response, and finished politely."
+        ],
+        "improvement": [
+          {
+            "when": "problem announcement failed",
+            "text": "Use **Excuse me. There's a problem.**"
+          },
+          {
+            "when": "problem explanation failed",
+            "text": "Use **My phone doesn't work.**"
+          },
+          {
+            "when": "help request failed",
+            "text": "Use **Can you help me, please?**"
+          },
+          {
+            "when": "response failed",
+            "text": "When you hear **Please wait here**, answer **Okay.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C27-L05-S03",
+          "A1-C27-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C27-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C27-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C27-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C27-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can explain a simple problem, ask for help, and understand a short response."
+    },
+    "passed": {
+      "title": "You can handle a simple problem",
+      "can_do_list": [
+        "Say there is a problem",
+        "Explain what is wrong",
+        "Ask for help",
+        "Understand a simple response",
+        "Close politely"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 27"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not announce the problem",
+          "focus_card": "Excuse me. There's a problem.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "announce problem"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not explain the phone problem",
+          "focus_card": "My phone doesn't work.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "explain broken phone"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for help",
+          "focus_card": "Can you help me, please?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask for help"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not respond to the wait instruction",
+          "focus_card": "Okay.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "agree to wait"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C27-L05-S02"
+          }
+        }
+      ]
+    }
+  }
+}

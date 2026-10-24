@@ -1,0 +1,583 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C14-L06",
+  "chapter_id": "A2-C14",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Handling a Difficult Journey",
+  "learner_promise": "Choose a replacement journey from new information and pass on the correct update.",
+  "micro_objective": "Choose a replacement journey from new information and pass on the correct update.",
+  "estimated_minutes": 11,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A2-C14-L01–L05: all transport language (C14)",
+    "A2-C13: route clarification (C13)"
+  ],
+  "completion": {
+    "title": "You can keep a journey on track!",
+    "ability": "Choose a replacement journey from new information and pass on the correct update.",
+    "recap": [
+      "Choose an available service",
+      "Check the new time or platform",
+      "Pass on the update"
+    ],
+    "next_preview": "Chapter 15 — Sharing Travel and Holiday Experiences",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C14-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Handling a Difficult Journey",
+      "subtitle": "A new station, a new cancellation, and a change you can only hear.",
+      "body": "Use the travel information to choose an available journey. Then tell your companion the new details. This checkpoint is a new situation, not the journey from practice."
+    },
+    {
+      "id": "A2-C14-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Travel update",
+      "title": "A museum tour starts at 15:40",
+      "context": "READ THE STATION NOTICE — PINE ROAD\n14:25 train to City North: CANCELLED\nAlternative: 14:40 DIRECT BUS to Museum Square\nPosted stop: C · Arrives: 15:25\nAnother train: 15:10 · Arrives Museum Square: 16:00\n\nYour museum tour starts at 15:40. Alex is at the information desk. Maya is already at Museum Square. Listen to the next announcement: it contains one NEW detail that is not on this notice.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "The train is cancelled. I need another way to Museum Square.",
+          "audio": {
+            "text": "The train is cancelled. I need another way to Museum Square.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c14-l06-s02-scene",
+        "aspect": "3:2",
+        "brief": "A quiet station waiting area. Leo looks at an electronic information board made of blank rectangles, Alex works at the information desk and a bus shelter is visible through the window. Do not show any written times, numbers or stop labels. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C14-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "LISTEN to the new announcement. Where will the 14:40 replacement bus leave from NOW?",
+      "options": [
+        {
+          "text": "Stop D.",
+          "correct": true,
+          "feedback": "Correct. The announcement changes the stop to D."
+        },
+        {
+          "text": "Stop C.",
+          "correct": false,
+          "feedback": "Stop C was on the original notice, but the audio changed it."
+        },
+        {
+          "text": "Platform 3.",
+          "correct": false,
+          "feedback": "The cancelled train uses the station platform, not the replacement bus."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Attention, passengers for Museum Square. The 14:40 direct bus will now leave from stop D, not stop C. The bus still arrives at Museum Square at 15:25.",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A2-C14-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your tour begins at 15:40. Which available service will get you there on time?",
+      "options": [
+        {
+          "text": "The 14:40 direct bus arriving at 15:25.",
+          "correct": true,
+          "feedback": "Yes — it arrives before the tour begins."
+        },
+        {
+          "text": "The 15:10 train arriving at 16:00.",
+          "correct": false,
+          "feedback": "That arrives after the 15:40 tour starts."
+        },
+        {
+          "text": "The cancelled 14:25 train.",
+          "correct": false,
+          "feedback": "A cancelled train is not an option."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L06-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the reason and the new plan together.",
+      "mode": "words",
+      "items": [
+        "bus.",
+        "cancelled,",
+        "train",
+        "the",
+        "have",
+        "to",
+        "take",
+        "I",
+        "so",
+        "is",
+        "The"
+      ],
+      "correct_orders": [
+        [
+          "The",
+          "train",
+          "is",
+          "cancelled,",
+          "so",
+          "I",
+          "have",
+          "to",
+          "take",
+          "the",
+          "bus."
+        ]
+      ],
+      "feedback_correct": "Yes: **The train is cancelled, so I have to take the bus.**",
+      "feedback_incorrect": "The useful order is **The train is cancelled, so I have to take the bus.**"
+    },
+    {
+      "id": "A2-C14-L06-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya is already at Museum Square. Which message tells her what to expect?",
+      "options": [
+        {
+          "text": "The direct bus arrives at Museum Square at 15:25.",
+          "correct": true,
+          "feedback": "Good — she has a useful new arrival time."
+        },
+        {
+          "text": "The cancelled train should leave at 14:25.",
+          "correct": false,
+          "feedback": "That is no longer a working service."
+        },
+        {
+          "text": "I have no idea what is happening.",
+          "correct": false,
+          "feedback": "The new bus time and arrival are available."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C14-L06-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: choose a replacement and update Maya",
+      "scenario_id": "A2-C14-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C14-L06-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C14-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C14-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "Getting to the museum after a train cancellation",
+      "situation": "A different journey: from Pine Road to Museum Square for a 15:40 tour. The 14:25 train is cancelled. The posted alternative is a 14:40 direct bus, arriving at 15:25. A NEW audio announcement changes the posted stop. Another 15:10 train would arrive at 16:00 and is too late.",
+      "learner_role": "A traveller who must make a correct new plan and tell Maya.",
+      "goal": "Use both the notice and the fresh audio announcement to choose a workable bus, confirm the updated stop and give Maya a useful updated arrival.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Station staff member confirming the replacement journey."
+        },
+        {
+          "id": "maya",
+          "role": "Companion already waiting at Museum Square."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "14:25 cancelled",
+        "14:40 bus",
+        "stop D",
+        "15:25 arrival",
+        "Museum Square",
+        "have to",
+        "don’t have to",
+        "direct bus"
+      ],
+      "forbidden_topics": [
+        "complex ticket regulations",
+        "legal disputes",
+        "unrestricted AI conversation",
+        "advanced train engineering"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Hello. Where do you need to go today?",
+          "audio": {
+            "text": "Hello. Where do you need to go today?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "state the destination and time need",
+            "required": true,
+            "accepted": [
+              "I need to get to Museum Square before 15:40.",
+              "I’m going to Museum Square. My tour starts at 15:40.",
+              "I have to be at Museum Square by 15:40."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I’m going to Central Junction at 18:40.",
+                "feedback": "That is not today’s destination: **I need to get to Museum Square before 15:40.**"
+              },
+              {
+                "pattern": "I need to arrive after 16:00.",
+                "feedback": "The tour is earlier: **I have to be at Museum Square by 15:40.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I need to get to Museum Square before 15:40.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "The 14:25 train is cancelled. We have a direct bus instead. What would you like to know?",
+          "audio": {
+            "text": "The 14:25 train is cancelled. We have a direct bus instead. What would you like to know?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about the replacement departure",
+            "required": true,
+            "accepted": [
+              "What time does the direct bus leave?",
+              "When does the replacement bus leave?",
+              "Does the direct bus leave at 14:40?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What time is the cancelled train?",
+                "feedback": "Ask about the running service: **What time does the direct bus leave?**"
+              },
+              {
+                "pattern": "I want the cancelled train.",
+                "feedback": "Ask about the bus: **When does the replacement bus leave?**"
+              }
+            ],
+            "feedback_no_match": "For example: **What time does the direct bus leave?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "The bus leaves at 14:40. There has been a stop change. Which stop will you use?",
+          "audio": {
+            "text": "The bus leaves at 14:40. There has been a stop change. Which stop will you use?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the new stop from the announcement",
+            "required": true,
+            "accepted": [
+              "I have to go to stop D.",
+              "The bus leaves from stop D now.",
+              "Stop D, not stop C."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I will go to stop C.",
+                "feedback": "The audio changed the stop: **The bus leaves from stop D now.**"
+              },
+              {
+                "pattern": "I will wait on platform 3.",
+                "feedback": "The train is cancelled: **I have to go to stop D.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have to go to stop D.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Good. The direct bus arrives at Museum Square at 15:25. Does that work for your 15:40 tour?",
+          "audio": {
+            "text": "Good. The direct bus arrives at Museum Square at 15:25. Does that work for your 15:40 tour?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose the workable direct bus",
+            "required": true,
+            "accepted": [
+              "Yes. I can take the direct bus and arrive at 15:25.",
+              "Yes, the bus arrives before my tour. I don’t have to change.",
+              "Yes, I can take the 14:40 bus. It arrives at 15:25."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, I need the train at 15:10.",
+                "feedback": "That train arrives after your tour: **Yes. I can take the direct bus and arrive at 15:25.**"
+              },
+              {
+                "pattern": "I have to change buses twice.",
+                "feedback": "It is direct: **Yes, the bus arrives before my tour. I don’t have to change.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes. I can take the direct bus and arrive at 15:25.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Hi! I’m at Museum Square. What happened to your journey?",
+          "audio": {
+            "text": "Hi! I’m at Museum Square. What happened to your journey?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay the actionable travel update to Maya",
+            "required": true,
+            "accepted": [
+              "My train is cancelled, so I’m taking the 14:40 bus from stop D. It arrives at 15:25.",
+              "The train is cancelled. I can take a direct bus at 14:40 from stop D and arrive at 15:25.",
+              "There is a direct bus at 14:40 from stop D. It arrives at 15:25."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I’m waiting for the 14:25 train.",
+                "feedback": "That train is cancelled: **The train is cancelled. I can take a direct bus at 14:40 from stop D and arrive at 15:25.**"
+              },
+              {
+                "pattern": "The bus leaves at 15:25 from stop C.",
+                "feedback": "15:25 is its arrival; the stop changed: **There is a direct bus at 14:40 from stop D. It arrives at 15:25.**"
+              }
+            ],
+            "feedback_no_match": "For example: **My train is cancelled, so I’m taking the 14:40 bus from stop D. It arrives at 15:25.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Thanks! I’ll meet you at Museum Square. See you soon!",
+          "audio": {
+            "text": "Thanks! I’ll meet you at Museum Square. See you soon!",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught answer",
+          "response": "accept approved variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "state the destination and time need",
+        "ask about the replacement departure",
+        "confirm the new stop from the announcement",
+        "choose the workable direct bus",
+        "relay the actionable travel update to Maya"
+      ],
+      "not_required": [
+        "real-world railway knowledge",
+        "knowledge of ticket systems outside the supplied notice",
+        "long technical explanations"
+      ],
+      "can_do_rubric": {
+        "3": "Chooses a workable journey and independently passes the correct change in connected A2 English.",
+        "2": "Completes the main task with some prompting or self-correction.",
+        "1": "Needs substantial models or leaves a key route/time detail unclear.",
+        "0": "Cannot identify or communicate a feasible journey."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You used the changed travel information to make a workable plan."
+        ],
+        "improvement": [
+          {
+            "when": "wrong route",
+            "text": "Check which service is still available before choosing."
+          },
+          {
+            "when": "update omitted",
+            "text": "Tell your companion the new time or stop, not only that the train changed."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C14-L06-S04",
+          "A2-C14-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C14-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C14-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C14-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C14-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can handle a changed journey",
+      "body": "You selected a workable replacement service and told someone the new time and stop."
+    },
+    "passed": {
+      "title": "You can manage a simple travel disruption",
+      "can_do_list": [
+        "Read the timetable and service notice",
+        "Hear a changed stop or time",
+        "Choose a workable replacement",
+        "Pass a useful journey update to a companion"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 14"
+    },
+    "not_yet": {
+      "title": "Practise the travel detail you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C14-L06-S03 incorrect",
+          "focus_card": "Stop D.",
+          "retry": "micro",
+          "cta": "Listen for the changed bus stop"
+        },
+        {
+          "when": "learner_move state the destination and time need did not match",
+          "focus_card": "I need to get to Museum Square before 15:40.",
+          "retry": "part",
+          "cta": "Practise explaining the arrival deadline"
+        },
+        {
+          "when": "learner_move ask about the replacement departure did not match",
+          "focus_card": "What time does the direct bus leave?",
+          "retry": "part",
+          "cta": "Practise asking about the departure"
+        },
+        {
+          "when": "learner_move confirm the new stop from the announcement did not match",
+          "focus_card": "I have to go to stop D.",
+          "retry": "part",
+          "cta": "Practise confirming the changed stop"
+        },
+        {
+          "when": "learner_move choose the workable direct bus did not match",
+          "focus_card": "Yes. I can take the direct bus and arrive at 15:25.",
+          "retry": "part",
+          "cta": "Practise choosing the available bus"
+        },
+        {
+          "when": "learner_move relay the actionable travel update to Maya did not match",
+          "focus_card": "My train is cancelled, so I’m taking the 14:40 bus from stop D. It arrives at 15:25.",
+          "retry": "part",
+          "cta": "Practise passing on the updated route"
+        }
+      ]
+    }
+  }
+}

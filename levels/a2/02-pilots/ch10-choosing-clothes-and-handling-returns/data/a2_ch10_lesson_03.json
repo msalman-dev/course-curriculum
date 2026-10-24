@@ -1,0 +1,490 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C10-L03",
+  "chapter_id": "A2-C10",
+  "position": 3,
+  "kind": "lesson",
+  "title": "A Problem with My Purchase",
+  "learner_promise": "Use a receipt to explain a recent clothing purchase and request an exchange or refund.",
+  "micro_objective": "Use a receipt to explain a recent clothing purchase and request an exchange or refund.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "receipt",
+      "I bought it yesterday",
+      "exchange",
+      "return",
+      "refund",
+      "I'd like to exchange this"
+    ],
+    "exposure": [
+      "proof of purchase"
+    ]
+  },
+  "recycled_language": [
+    "A1-C19: clothing size, colours and price",
+    "A1-C27: explaining a simple problem",
+    "A2-C05: past simple bought and yesterday",
+    "A2-C09: polite Could I ...? / Could you ...? requests",
+    "C10-L01: sizes and fit",
+    "C10-L02: this/that/these/those"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Use a receipt to explain a recent clothing purchase and request an exchange or refund.",
+    "recap": [
+      "receipt",
+      "I bought it yesterday",
+      "exchange"
+    ],
+    "next_preview": "At the Returns Desk",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C10-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 10 · Lesson 3",
+      "title": "A Problem with My Purchase",
+      "subtitle": "Maya bought a coat yesterday, but it does not fit. She still has the receipt.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c10-l03-s01-opening",
+        "aspect": "3:2",
+        "brief": "Daytime at a neighbourhood clothing store counter. Maya holds a coat that is visibly wide at the shoulders, along with a small blank paper receipt, while assistant Alex listens. No writing or logos are visible. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C10-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "I bought it yesterday",
+      "instruction": "Listen for what Maya wants the shop to do.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Excuse me. I bought this coat yesterday, but it is too loose.",
+          "audio": {
+            "text": "Excuse me. I bought this coat yesterday, but it is too loose.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I see. Do you have the receipt?",
+          "audio": {
+            "text": "I see. Do you have the receipt?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, here it is. I would like to exchange this for a smaller size.",
+          "audio": {
+            "text": "Yes, here it is. I would like to exchange this for a smaller size.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Of course. We have the smaller size.",
+          "audio": {
+            "text": "Of course. We have the smaller size.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thank you. Could I try it on?",
+          "audio": {
+            "text": "Thank you. Could I try it on?",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C10-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Maya ask to do?",
+      "options": [
+        {
+          "text": "Exchange the coat for a smaller one.",
+          "correct": true,
+          "feedback": "Yes. She wants to change the size."
+        },
+        {
+          "text": "Buy a second coat without trying it on.",
+          "correct": false,
+          "feedback": "No. Her first coat is too loose."
+        },
+        {
+          "text": "Keep the coat and throw away the receipt.",
+          "correct": false,
+          "feedback": "She needs the receipt for an exchange."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Proof of a purchase",
+      "target": {
+        "text": "Here is my receipt.",
+        "audio": {
+          "text": "Here is my receipt.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A receipt is the paper or digital record showing what and when you bought something.",
+      "example": {
+        "text": "I bought it yesterday. Here is the receipt.",
+        "audio": {
+          "text": "I bought it yesterday. Here is the receipt.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C10-L03-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two different requests",
+      "note": "An exchange gives you a different item or size; a refund gives your money back.",
+      "items": [
+        {
+          "label": "Change the item",
+          "text": "I would like to exchange this.",
+          "audio": {
+            "text": "I would like to exchange this.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Get the money back",
+          "text": "Could I get a refund, please?",
+          "audio": {
+            "text": "Could I get a refund, please?",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C10-L03-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You like the jacket but need a smaller size. What should you ask for?",
+      "options": [
+        {
+          "text": "An exchange.",
+          "correct": true,
+          "feedback": "Correct — you want the same kind of item in another size."
+        },
+        {
+          "text": "A refund only.",
+          "correct": false,
+          "feedback": "You want another size, not necessarily your money back."
+        },
+        {
+          "text": "A restaurant bill.",
+          "correct": false,
+          "feedback": "That is not related to a clothing exchange."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L03-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Explain when you bought it",
+      "target": {
+        "text": "I bought it yesterday.",
+        "audio": {
+          "text": "I bought it yesterday.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use bought to talk about a completed purchase.",
+      "example": {
+        "text": "I bought this jacket yesterday.",
+        "audio": {
+          "text": "I bought this jacket yesterday.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C10-L03-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A polite exchange request",
+      "explanation": "Connect a clear problem, the purchase, and one practical request. You do not need a long complaint.",
+      "examples": [
+        {
+          "text": "I bought this yesterday.",
+          "audio": {
+            "text": "I bought this yesterday.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "bought"
+          ]
+        },
+        {
+          "text": "It is too tight.",
+          "audio": {
+            "text": "It is too tight.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "too tight"
+          ]
+        },
+        {
+          "text": "I would like to exchange it, please.",
+          "audio": {
+            "text": "I would like to exchange it, please.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "exchange"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C10-L03-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the exchange request in a useful order.",
+      "mode": "words",
+      "items": [
+        "please.",
+        "exchange",
+        "to",
+        "I'd",
+        "this,",
+        "like"
+      ],
+      "correct_orders": [
+        [
+          "I'd",
+          "like",
+          "to",
+          "exchange",
+          "this,",
+          "please."
+        ]
+      ],
+      "feedback_correct": "Exactly: **I'd like to exchange this, please.**",
+      "feedback_incorrect": "The natural order is **I'd like to exchange this, please.**"
+    },
+    {
+      "id": "A2-C10-L03-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Sound calm when asking",
+      "instruction": "Listen, notice the stress and repeat naturally.",
+      "model": {
+        "text": "I would like to exchange this, please.",
+        "audio": {
+          "text": "I would like to exchange this, please.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "I would like to ex**CHANGE** this, please."
+      },
+      "tip": "Keep a polite, even rhythm and stress exchange.",
+      "record": false,
+      "accepted": [
+        "I would like to exchange this, please."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — your meaning is easy to follow.",
+      "feedback_no_match": "Listen again: **I would like to exchange this, please.**"
+    },
+    {
+      "id": "A2-C10-L03-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for a different size",
+      "prompt": "The jacket you bought yesterday is too tight. Ask Alex to exchange it.",
+      "secondary_text": null,
+      "accepted": [
+        "I'd like to exchange this jacket for a larger size, please.",
+        "Could I exchange this jacket for a larger size, please?",
+        "This jacket is too tight. Can I exchange it, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I want a refund because I hate this shop.",
+          "feedback": "Ask for the size change politely: **Could I exchange this jacket for a larger size, please?**"
+        },
+        {
+          "pattern": "The jacket is too loose.",
+          "feedback": "It is too tight: **This jacket is too tight. Can I exchange it, please?**"
+        }
+      ],
+      "feedback_success": "Good — you expressed the right idea clearly.",
+      "feedback_no_match": "For example: **I'd like to exchange this jacket for a larger size, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "too tight · exchange · larger size"
+      },
+      "situation": "The jacket you bought yesterday is too tight. Ask Alex to exchange it.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "How can I help you?",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A2-C10-L03-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say when you bought it",
+      "prompt": "Write a sentence telling the assistant you bought this jacket yesterday.",
+      "secondary_text": null,
+      "accepted": [
+        "I bought this jacket yesterday.",
+        "I bought it yesterday.",
+        "I bought the jacket yesterday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I buy this jacket yesterday.",
+          "feedback": "Use the past form bought: **I bought this jacket yesterday.**"
+        },
+        {
+          "pattern": "I will buy it tomorrow.",
+          "feedback": "It is a past purchase: **I bought it yesterday.**"
+        }
+      ],
+      "feedback_success": "Good — you expressed the right idea clearly.",
+      "feedback_no_match": "For example: **I bought this jacket yesterday.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "bought · jacket · yesterday"
+      }
+    },
+    {
+      "id": "A2-C10-L03-S13",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for a refund politely",
+      "prompt": "You bought a coat yesterday. The shop has no size that fits, and you do not want a different coat. Ask Alex for your money back.",
+      "secondary_text": null,
+      "accepted": [
+        "Could I get a refund, please?",
+        "I'd like a refund, please.",
+        "Can I return this for a refund, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'd like to exchange it for another size.",
+          "feedback": "No suitable sizes are available: **Could I get a refund, please?**"
+        },
+        {
+          "pattern": "Give me the money now.",
+          "feedback": "Make a polite request: **Can I return this for a refund, please?**"
+        }
+      ],
+      "feedback_success": "Good — you expressed the right idea clearly.",
+      "feedback_no_match": "For example: **Could I get a refund, please?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "refund · return · please"
+      },
+      "situation": "You bought a coat yesterday. The shop has no size that fits, and you do not want a different coat. Ask Alex for your money back.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "We have no other size in stock. What would you like to do?",
+          "speaker": "alex"
+        }
+      }
+    }
+  ],
+  "ai_scenarios": []
+}

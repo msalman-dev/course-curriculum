@@ -1,0 +1,494 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C18-L03",
+  "chapter_id": "A2-C18",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Making an Appointment",
+  "learner_promise": "Arrange a clinic appointment, confirm its time and check simple written instructions.",
+  "micro_objective": "Arrange a clinic appointment, confirm its time and check simple written instructions.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "appointment",
+      "available",
+      "medicine",
+      "pharmacy",
+      "rest",
+      "take ... twice a day",
+      "Do I need to ...?",
+      "confirm an appointment time"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A2-C18-L01: symptom descriptions",
+    "A2-C18-L02: duration chunks",
+    "A1-C10: telling the time",
+    "A2-C17: asking for advice"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Arrange a clinic appointment, confirm its time and check simple written instructions.",
+    "recap": [
+      "appointment",
+      "available",
+      "medicine"
+    ],
+    "next_preview": "Understanding Simple Instructions",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 18 · Lesson 3",
+      "title": "Making an Appointment",
+      "subtitle": "Alex calls to arrange a time and checks written clinic instructions.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c18-l03-s01-opening",
+        "aspect": "3:2",
+        "brief": "A bright community clinic reception. Mia, a clinic nurse, answers a telephone behind a simple desk. Alex is visible on a small split-scene at home with a phone. No visible labels or writing. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "id": "A2-C18-L03-S01"
+    },
+    {
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "When can I come in?",
+      "instruction": "Listen for the appointment time and the instruction.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Good morning. Riverside Clinic, Mia speaking.",
+          "audio": {
+            "text": "Good morning. Riverside Clinic, Mia speaking.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Hello. I've had a headache for two days. Can I make an appointment?",
+          "audio": {
+            "text": "Hello. I've had a headache for two days. Can I make an appointment?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes. Is Wednesday at four thirty okay?",
+          "audio": {
+            "text": "Yes. Is Wednesday at four thirty okay?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Four thirty on Wednesday. Yes, thank you.",
+          "audio": {
+            "text": "Four thirty on Wednesday. Yes, thank you.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "The doctor has written some instructions for you. Please read the medicine label and rest today.",
+          "audio": {
+            "text": "The doctor has written some instructions for you. Please read the medicine label and rest today.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Do I need to check the label?",
+          "audio": {
+            "text": "Do I need to check the label?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, please. If anything is unclear, ask the pharmacist.",
+          "audio": {
+            "text": "Yes, please. If anything is unclear, ask the pharmacist.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "id": "A2-C18-L03-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What time does Alex accept?",
+      "options": [
+        {
+          "text": "Wednesday at 4:30.",
+          "correct": true,
+          "feedback": "Correct — he repeats four thirty on Wednesday."
+        },
+        {
+          "text": "Tuesday at 4:30.",
+          "correct": false,
+          "feedback": "Mia says Wednesday."
+        },
+        {
+          "text": "Wednesday at 3:30.",
+          "correct": false,
+          "feedback": "The time is four thirty."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L03-S03"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for an appointment",
+      "target": {
+        "text": "Can I make an appointment?",
+        "audio": {
+          "text": "Can I make an appointment?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "An appointment is an agreed time to meet a professional, such as a doctor. Available means a time is free.",
+      "example": {
+        "text": "Is Wednesday afternoon available?",
+        "audio": {
+          "text": "Is Wednesday afternoon available?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "id": "A2-C18-L03-S04"
+    },
+    {
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Offer a time / check it",
+      "note": "Repeat the day and time before agreeing, so you do not misunderstand.",
+      "id": "A2-C18-L03-S05",
+      "items": [
+        {
+          "label": "Offer",
+          "text": "Is Wednesday at four thirty okay?",
+          "audio": {
+            "text": "Is Wednesday at four thirty okay?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Confirm",
+          "text": "Wednesday at four thirty. Yes, thank you.",
+          "audio": {
+            "text": "Wednesday at four thirty. Yes, thank you.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The clinic offers Friday at 10:15. What is the clearest way to confirm it?",
+      "options": [
+        {
+          "text": "Friday at ten fifteen. Yes, thank you.",
+          "correct": true,
+          "feedback": "Right — the day and time are both confirmed."
+        },
+        {
+          "text": "Yes, any day at any time.",
+          "correct": false,
+          "feedback": "That does not confirm the exact appointment."
+        },
+        {
+          "text": "Thursday at ten fifteen. Yes, thank you.",
+          "correct": false,
+          "feedback": "The clinic offered Friday, not Thursday. Check the day."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L03-S06"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Check directions, do not guess",
+      "target": {
+        "text": "Do I need to take medicine?",
+        "audio": {
+          "text": "Do I need to take medicine?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Need to asks whether something is necessary. Medicine directions must come from a clinician or the label.",
+      "example": {
+        "text": "Do I need to rest today?",
+        "audio": {
+          "text": "Do I need to rest today?",
+          "speaker": "narrator"
+        }
+      },
+      "note": "A pharmacy is a place to get medicine and ask a pharmacist about a medicine label. This lesson practises checking instructions, not choosing medicines or doses.",
+      "id": "A2-C18-L03-S07"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask and check before you leave",
+      "explanation": "An **appointment** has a day and a time. Written medicine directions might include **take ... twice a day** or **rest**. Repeat them or ask a question if you are unsure.",
+      "examples": [
+        {
+          "text": "My appointment is on Wednesday at four thirty.",
+          "audio": {
+            "text": "My appointment is on Wednesday at four thirty.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Wednesday",
+            "four thirty"
+          ]
+        },
+        {
+          "text": "The label says take this medicine twice a day.",
+          "audio": {
+            "text": "The label says take this medicine twice a day.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "twice a day"
+          ]
+        }
+      ],
+      "id": "A2-C18-L03-S08"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a question to check an instruction.",
+      "mode": "words",
+      "items": [
+        "need",
+        "to",
+        "rest",
+        "today?",
+        "Do",
+        "I"
+      ],
+      "correct_orders": [
+        [
+          "Do",
+          "I",
+          "need",
+          "to",
+          "rest",
+          "today?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Do I need to rest today?**",
+      "feedback_incorrect": "The natural order is **Do I need to rest today?**",
+      "id": "A2-C18-L03-S09"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say the appointment time clearly",
+      "instruction": "Listen and notice the important words. Repeat clearly.",
+      "model": {
+        "text": "Wednesday at four thirty.",
+        "audio": {
+          "text": "Wednesday at four thirty.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "**WEDNESDAY** at **FOUR THIRTY**."
+      },
+      "tip": "Make the day and clock time clear to avoid a mix-up.",
+      "record": false,
+      "accepted": [
+        "Wednesday at (four thirty|4:30|4.30)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Wednesday|Four thirty|4:30|At four thirty).",
+          "feedback": "Say both the day and the time: **Wednesday at four thirty.**"
+        },
+        {
+          "pattern": "Wednesday at (three thirty|3:30|five thirty|5:30|four|4).",
+          "feedback": "Check the time — four thirty: **Wednesday at four thirty.**"
+        }
+      ],
+      "feedback_clear": "Good — the day and the time were both clear.",
+      "feedback_no_match": "Listen again: **Wednesday at four thirty.**",
+      "id": "A2-C18-L03-S10"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Book a suitable time",
+      "prompt": "The clinic offers Friday at 10:15. Agree and say the full time.",
+      "secondary_text": null,
+      "accepted": [
+        "[(Yes|Okay|OK)] [please] (Friday at (ten fifteen|10:15|10.15|quarter past ten|a quarter past ten)|(ten fifteen|10:15|10.15|quarter past ten|a quarter past ten) on Friday) [((is|sounds) (fine|okay|OK|good|great|perfect)|works) [for me]] [(yes|that is fine|that is okay|that is great|that works)] [(thank you|thanks)]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(Yes|Okay|OK)] [(that is|that sounds|it is)] (fine|okay|OK|good|great) [for me] [(thank you|thanks)].",
+          "feedback": "Repeat the day and time to check them: **Friday at ten fifteen is fine, thank you.**"
+        },
+        {
+          "pattern": "[(Yes|Okay|OK)] (Friday at (eleven fifteen|11:15|ten thirty|10:30|eleven|11)|(Thursday|Wednesday|Monday|Tuesday|Saturday) at (ten fifteen|10:15|10.15|quarter past ten|a quarter past ten)) [(is|sounds) (fine|okay|good)] [(thank you|thanks)].",
+          "feedback": "Check the day and time: **Friday at ten fifteen is fine, thank you.**"
+        },
+        {
+          "pattern": "[(Yes|Okay|OK)] (ten fifteen|10:15|10.15|quarter past ten|a quarter past ten) [(is|sounds) (fine|okay|OK|good)] [(thank you|thanks)].",
+          "feedback": "Add the day too: **Yes, Friday at ten fifteen is okay.**"
+        }
+      ],
+      "feedback_success": "Good — you repeated the day and time, so there is no mix-up.",
+      "feedback_no_match": "For example: **Friday at ten fifteen is fine, thank you.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Friday · ten fifteen"
+      },
+      "situation": "The clinic offers Friday at 10:15. Agree and say the full time.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "We have Friday at ten fifteen. Is that okay?",
+          "speaker": "mia"
+        }
+      },
+      "id": "A2-C18-L03-S11"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about instructions",
+      "prompt": "The clinic message tells you to rest. Write a short question to check whether you need to rest today.",
+      "secondary_text": null,
+      "accepted": [
+        "(Do I need to|Do I have to|Should I) (rest|take a rest) [at home] today?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I (need to|have to|should) (rest|take a rest) [at home] today.",
+          "feedback": "Make it a question: **Do I need to rest today?**"
+        },
+        {
+          "pattern": "(Am I need to|Am I need|I need) rest today?",
+          "feedback": "Start with Do: **Do I need to rest today?**"
+        },
+        {
+          "pattern": "Do I need to (come|go) [to the clinic] on Monday?",
+          "feedback": "Ask about resting: **Do I need to rest today?**"
+        }
+      ],
+      "feedback_success": "Good — a short, clear question to check the instruction.",
+      "feedback_no_match": "For example: **Do I need to rest today?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "need to · rest · today"
+      },
+      "id": "A2-C18-L03-S12"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A written label says “Take this medicine twice a day.” What does “twice a day” mean?",
+      "options": [
+        {
+          "text": "Two times each day, following the label.",
+          "correct": true,
+          "feedback": "Yes. Follow the actual prescribed label; do not guess a different schedule."
+        },
+        {
+          "text": "Only two times in total.",
+          "correct": false,
+          "feedback": "Twice a day means each day, not twice overall."
+        },
+        {
+          "text": "Every two days.",
+          "correct": false,
+          "feedback": "That is a different schedule."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L03-S13"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C24-L05",
+  "chapter_id": "A1-C24",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Talking About Yesterday with Someone",
+  "learner_promise": "Put past location, past activities, and simple questions together in one conversation.",
+  "micro_objective": "Integrate was/were, regular past verbs, What did you do...?, and Did you...? in supported conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I was at home yesterday.",
+    "I was at work yesterday.",
+    "I watched a film.",
+    "I played games.",
+    "I visited a friend.",
+    "I worked.",
+    "What did you do yesterday?",
+    "Did you...?",
+    "Yes, I did.",
+    "No, I didn't."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can talk about yesterday, give a short sequence, and ask another person about their day.",
+    "recap": [
+      "I was at home yesterday.",
+      "First, I worked. Then I visited a friend. Finally, I watched a film.",
+      "What did you do yesterday?",
+      "Did you watch a film?"
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 24 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C24-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 24 · Lesson 5",
+      "title": "Talking About Yesterday with Someone",
+      "subtitle": "Say where you were, give a tiny three-step story, and ask another person about yesterday.",
+      "image": {
+        "id": "a1-c24-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and another adult chatting casually the next morning, with subtle thought-bubble style visual cues of being at home, working, visiting a friend, and watching a film. Use approved Mia character reference. No readable text. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Say where you were",
+        "Say one thing you did",
+        "Ask another person about yesterday"
+      ]
+    },
+    {
+      "id": "A1-C24-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What two things do you learn about Alex?",
+      "stimulus": {
+        "audio": {
+          "text": "I was at home yesterday. I watched a film.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "at home + watched a film",
+          "correct": true,
+          "feedback": "Correct. Alex was **at home** and **watched a film**."
+        },
+        {
+          "text": "at work + played games",
+          "correct": false,
+          "feedback": "Alex says **at home** and **watched a film**."
+        },
+        {
+          "text": "at home + visited a friend",
+          "correct": false,
+          "feedback": "Alex says he watched a film."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C24-AI-01",
+      "useful_language": [
+        "I was at home yesterday.",
+        "I watched a film yesterday.",
+        "What did you do yesterday?",
+        "Did you watch a film?"
+      ]
+    },
+    {
+      "id": "A1-C24-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C24-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C24-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Talking about yesterday",
+      "situation": "You and Mia talk the morning after a normal day. Use imaginary information. Your practice day is: at work → worked → visited a friend → watched a film.",
+      "learner_role": "Say where you were, tell three simple activities in order, ask Mia what she did, and ask one follow-up question.",
+      "goal": "Use simple past language and a three-step sequence in one short conversation.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friend talking about yesterday."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I was at home yesterday.",
+        "I was at work yesterday.",
+        "I watched a film yesterday.",
+        "I played games yesterday.",
+        "I visited a friend yesterday.",
+        "I worked yesterday.",
+        "What did you do yesterday?",
+        "Did you watch a film?",
+        "Did you play games?",
+        "Did you visit a friend?",
+        "Did you work yesterday?",
+        "Yes, I did.",
+        "No, I didn't.",
+        "First, I worked.",
+        "Then I visited a friend.",
+        "Finally, I watched a film."
+      ],
+      "forbidden_topics": [
+        "detailed stories",
+        "irregular past verbs beyond was/were",
+        "complex sequencing",
+        "reasons and explanations"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask location",
+          "text": "Where were you yesterday?",
+          "audio": {
+            "text": "Where were you yesterday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say past location",
+            "required": true,
+            "accepted": [
+              "I was at home yesterday.",
+              "I was at work yesterday.",
+              "I was at home.",
+              "I was at work."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I am at home yesterday.",
+                "feedback": "Use **I was at home yesterday.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I was at home yesterday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask activity",
+          "text": "What did you do yesterday?",
+          "audio": {
+            "text": "What did you do yesterday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "tell three activities in order",
+            "required": true,
+            "accepted": [
+              "First, I worked. Then I visited a friend. Finally, I watched a film.",
+              "First I worked. Then I visited a friend. Finally I watched a film."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I worked. I visited a friend. I watched a film.",
+                "feedback": "Good activities. Add **First**, **Then**, and **Finally** to show the order."
+              },
+              {
+                "pattern": "First, I worked.",
+                "feedback": "Good start. Continue: **Then I visited a friend. Finally, I watched a film.**"
+              }
+            ],
+            "feedback_no_match": "Say: **First, I worked. Then I visited a friend. Finally, I watched a film.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Mia open question",
+            "required": true,
+            "accepted": [
+              "What did you do yesterday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you did yesterday?",
+                "feedback": "Use **What did you do yesterday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What did you do yesterday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "answer activity",
+          "text": "I visited a friend.",
+          "audio": {
+            "text": "I visited a friend.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask follow-up",
+            "required": true,
+            "accepted": [
+              "Did you watch a film?",
+              "Did you play games?",
+              "Did you work yesterday?",
+              "Did you visit a friend?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Did you watched a film?",
+                "feedback": "After **did**, use **watch**."
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Did you watch a film?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "answer follow-up",
+          "text": "Yes, I did.",
+          "audio": {
+            "text": "Yes, I did.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught past phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner gave one past location",
+        "learner gave three past activities in order",
+        "learner asked what Mia did",
+        "learner asked one Did you...? follow-up"
+      ],
+      "not_required": [
+        "real personal history",
+        "long stories",
+        "irregular past verbs",
+        "sequencing words"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You talked about yesterday and asked clear past questions."
+        ],
+        "improvement": [
+          {
+            "when": "past location failed",
+            "text": "Use **I was at work yesterday.**"
+          },
+          {
+            "when": "sequence failed",
+            "text": "Use **First, I worked. Then I visited a friend. Finally, I watched a film.**"
+          },
+          {
+            "when": "open question failed",
+            "text": "Use **What did you do yesterday?**"
+          },
+          {
+            "when": "follow-up failed",
+            "text": "Use **Did you watch a film?**"
+          }
+        ]
+      }
+    }
+  ]
+}

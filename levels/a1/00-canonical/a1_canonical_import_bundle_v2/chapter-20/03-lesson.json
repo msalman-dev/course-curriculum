@@ -1,0 +1,379 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C20-L03",
+  "chapter_id": "A1-C20",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Talking About Weather in Different Seasons",
+  "learner_promise": "Name the four seasons and give a simple weather description for each one.",
+  "micro_objective": "Use spring, summer, autumn, winter with in + season and simple weather adjectives.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter",
+      "in spring",
+      "in summer",
+      "in autumn",
+      "in winter",
+      "In summer, it's hot.",
+      "In winter, it's cold."
+    ],
+    "exposure": [
+      "here"
+    ]
+  },
+  "recycled_language": [
+    "sunny",
+    "rainy",
+    "cloudy",
+    "windy",
+    "hot",
+    "cold",
+    "It's..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can name the four seasons and describe simple seasonal weather.",
+    "recap": [
+      "In spring, it's rainy here.",
+      "In summer, it's hot here.",
+      "In autumn, it's windy here.",
+      "In winter, it's cold here."
+    ],
+    "next_preview": "Next: put today's weather and seasonal weather together in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C20-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 20 · Lesson 3",
+      "title": "Talking About Weather in Different Seasons",
+      "subtitle": "Connect the four seasons with simple weather descriptions.",
+      "image": {
+        "id": "a1-c20-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean four-part illustration of the same town park across spring, summer, autumn, and winter, with seasonal visual changes such as blossoms, strong sun, falling leaves, and cold winter conditions. No readable labels or text. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Name the four seasons",
+        "Use in + season",
+        "Describe simple seasonal weather"
+      ]
+    },
+    {
+      "id": "A1-C20-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Weather through the year",
+      "instruction": "Listen to Alex describe the weather in an imaginary town.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "In spring, it's rainy here.",
+          "audio": {
+            "text": "In spring, it's rainy here.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "spring",
+            "rainy"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "In summer, it's hot here.",
+          "audio": {
+            "text": "In summer, it's hot here.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "summer",
+            "hot"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "In autumn, it's windy here.",
+          "audio": {
+            "text": "In autumn, it's windy here.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "autumn",
+            "windy"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "In winter, it's cold here.",
+          "audio": {
+            "text": "In winter, it's cold here.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "winter",
+            "cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C20-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which season do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "In winter, it's cold here.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "winter",
+          "correct": true,
+          "feedback": "Correct. Alex says **winter**."
+        },
+        {
+          "text": "summer",
+          "correct": false,
+          "feedback": "Alex says **winter**."
+        },
+        {
+          "text": "spring",
+          "correct": false,
+          "feedback": "Alex says **winter**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L03-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Use in with a season",
+      "items": [
+        {
+          "label": "season first",
+          "text": "In summer, it's hot.",
+          "audio": {
+            "text": "In summer, it's hot.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "weather first",
+          "text": "It's cold in winter.",
+          "audio": {
+            "text": "It's cold in winter.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Both patterns are useful: **In summer, it's hot.** / **It's cold in winter.**"
+    },
+    {
+      "id": "A1-C20-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence uses the season phrase correctly?",
+      "options": [
+        {
+          "text": "In autumn, it's windy.",
+          "correct": true,
+          "feedback": "Yes. Use **in + season**."
+        },
+        {
+          "text": "At autumn, it's windy.",
+          "correct": false,
+          "feedback": "Use **in autumn**."
+        },
+        {
+          "text": "On autumn, it's windy.",
+          "correct": false,
+          "feedback": "Use **in autumn**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C20-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the season words clear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "spring · summer · autumn · winter",
+        "audio": {
+          "text": "spring, summer, autumn, winter",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "spring · **SUM**mer · **AU**tumn · **WIN**ter"
+      },
+      "tip": "Keep the stressed syllable clear in the longer season words.",
+      "record": true,
+      "accepted": [
+        "spring summer autumn winter"
+      ],
+      "feedback_clear": "Good. The four season words were clear.",
+      "near_misses": [
+        {
+          "pattern": "spring summer winter",
+          "feedback": "Include all four: **spring, summer, autumn, winter**."
+        }
+      ],
+      "feedback_no_match": "Say: **spring, summer, autumn, winter**."
+    },
+    {
+      "id": "A1-C20-L03-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Describe one season",
+      "situation": "Use the imaginary town from the lesson.",
+      "partner": {
+        "audio": {
+          "text": "What's the weather like in summer?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Answer about summer.",
+      "support": {
+        "kind": "frame",
+        "text": "In summer, it's ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "In summer, it's hot.",
+        "In summer, it is hot.",
+        "It's hot in summer.",
+        "It is hot in summer."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Summer hot.",
+          "feedback": "Use the full sentence: **In summer, it's hot.**"
+        }
+      ],
+      "feedback_success": "Good. You described weather in one season.",
+      "feedback_no_match": "Say: **In summer, it's hot.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C20-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe two seasons",
+      "situation": "Use an imaginary place where summer is hot and winter is cold.",
+      "goal": "Answer one question about summer and one about winter.",
+      "phrase_bank": [
+        "In summer, it's hot.",
+        "In winter, it's cold."
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What's the weather like in summer?",
+          "audio": {
+            "text": "What's the weather like in summer?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe summer",
+            "required": true,
+            "accepted": [
+              "In summer, it's hot.",
+              "It's hot in summer."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Summer hot.",
+                "feedback": "Use: **In summer, it's hot.**"
+              }
+            ],
+            "feedback_no_match": "Say: **In summer, it's hot.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And in winter?",
+          "audio": {
+            "text": "And in winter?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe winter",
+            "required": true,
+            "accepted": [
+              "In winter, it's cold.",
+              "It's cold in winter."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Winter cold.",
+                "feedback": "Use: **In winter, it's cold.**"
+              }
+            ],
+            "feedback_no_match": "Say: **In winter, it's cold.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You described weather in two seasons.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

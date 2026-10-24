@@ -1,0 +1,306 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C25-L01",
+  "chapter_id": "A1-C25",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Building a Short Message",
+  "learner_promise": "Write a short friendly message with a clear beginning and ending.",
+  "micro_objective": "Use Hi/Hello, one short message sentence, and See you later with basic capitals and full stops.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Hi.",
+      "Hello.",
+      "I'm at home.",
+      "I'm at work.",
+      "See you later.",
+      "Hi Maya. I'm at home. See you later."
+    ],
+    "exposure": [
+      "message"
+    ]
+  },
+  "recycled_language": [
+    "I'm at home.",
+    "I'm at work.",
+    "See you later."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can build a short message with a greeting, one clear sentence, and an ending.",
+    "recap": [
+      "Hi Maya.",
+      "I'm at home.",
+      "See you later."
+    ],
+    "next_preview": "Next: send a simple update about where you are or how available you are.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C25-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 25 · Lesson 1",
+      "title": "Building a Short Message",
+      "subtitle": "Put three simple parts together: hello, information, and an ending.",
+      "image": {
+        "id": "a1-c25-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya looking at a phone with a simple chat interface made only of blank message bubbles, in a clean everyday setting. Use approved Maya character reference. No readable text, icons with words, names, or notifications. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Start the message",
+        "Write one clear sentence",
+        "Finish naturally"
+      ]
+    },
+    {
+      "id": "A1-C25-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the message",
+      "title": "A very short message",
+      "context": "Leo sends Maya a quick update.",
+      "image": {
+        "id": "a1-c25-l01-s02-message",
+        "aspect": "3:2",
+        "brief": "Leo holding a phone while Maya receives a message on another phone; show only blank chat bubbles with no readable text. Use approved character references. No text in the image.",
+        "characters": [
+          "leo",
+          "maya"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Hi Maya. I'm at home. See you later.",
+          "audio": {
+            "text": "Hi Maya. I'm at home. See you later.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C25-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which part starts the message?",
+      "options": [
+        {
+          "text": "Hi Maya.",
+          "correct": true,
+          "feedback": "Yes. The greeting starts the message."
+        },
+        {
+          "text": "I'm at home.",
+          "correct": false,
+          "feedback": "That gives the main information."
+        },
+        {
+          "text": "See you later.",
+          "correct": false,
+          "feedback": "That finishes the message."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L01-S04",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Three useful parts",
+      "explanation": "A simple message can be very short: **greeting → information → ending**.",
+      "examples": [
+        {
+          "text": "Hi Maya.",
+          "audio": {
+            "text": "Hi Maya.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Hi"
+          ]
+        },
+        {
+          "text": "I'm at home.",
+          "audio": {
+            "text": "I'm at home.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "I'm at home"
+          ]
+        },
+        {
+          "text": "See you later.",
+          "audio": {
+            "text": "See you later.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "See you later"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C25-L01-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the message easy to read",
+      "explanation": "Start a sentence with a **capital letter** and finish it with a **full stop**.",
+      "examples": [
+        {
+          "text": "Hi Maya.",
+          "audio": {
+            "text": "Hi Maya.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "H",
+            "."
+          ]
+        },
+        {
+          "text": "I'm at work.",
+          "audio": {
+            "text": "I'm at work.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "I",
+            "."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C25-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which message is easiest to read?",
+      "options": [
+        {
+          "text": "Hi Maya. I'm at work. See you later.",
+          "correct": true,
+          "feedback": "Correct. It has clear sentence beginnings and endings."
+        },
+        {
+          "text": "hi maya im at work see you later",
+          "correct": false,
+          "feedback": "Add capitals and full stops."
+        },
+        {
+          "text": "Hi Maya I'm at work See you later",
+          "correct": false,
+          "feedback": "Full stops help separate the three parts."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L01-S07",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the middle sentence",
+      "prompt": "Complete this short message with the location.",
+      "support": {
+        "kind": "frame",
+        "text": "Hi Maya. ___ See you later."
+      },
+      "secondary_text": "Write: I'm at home.",
+      "accepted": [
+        "I'm at home.",
+        "I am at home."
+      ],
+      "near_misses": [
+        {
+          "pattern": "at home",
+          "feedback": "Write a full sentence: **I'm at home.**"
+        },
+        {
+          "pattern": "im at home",
+          "feedback": "Use the apostrophe in **I'm**: **I'm at home.**"
+        }
+      ],
+      "feedback_success": "Good. Your middle sentence is clear.",
+      "feedback_no_match": "Write: **I'm at home.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C25-L01-S08",
+      "type": "text_input",
+      "activity_type": "AT-32",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Write the whole message",
+      "prompt": "Write a short message to Maya. Say hello, say you are at work, and finish with See you later.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hi Maya · at work · See you later"
+      },
+      "secondary_text": "Keep it to three short sentences.",
+      "accepted": [
+        "Hi Maya. I'm at work. See you later.",
+        "Hello Maya. I'm at work. See you later.",
+        "Hi Maya. I am at work. See you later.",
+        "Hello Maya. I am at work. See you later."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm at work.",
+          "feedback": "Good information. Add a greeting and ending: **Hi Maya. I'm at work. See you later.**"
+        },
+        {
+          "pattern": "Hi Maya. I'm at work.",
+          "feedback": "Add the ending: **Hi Maya. I'm at work. See you later.**"
+        }
+      ],
+      "feedback_success": "Great. You wrote a complete short message.",
+      "feedback_no_match": "Try: **Hi Maya. I'm at work. See you later.**",
+      "allow_retry": true
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C28-L04",
+  "chapter_id": "A1-C28",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking In and Getting Help",
+  "learner_promise": "Check in for a stay and handle one simple problem at reception.",
+  "micro_objective": "Integrate hotel check-in language with simple problem and help language.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I'd like to check in, please.",
+    "I have a reservation.",
+    "It's under {name}.",
+    "Two nights.",
+    "Here you are.",
+    "There's a problem.",
+    "I can't find my passport.",
+    "Can you help me, please?",
+    "Please wait here.",
+    "Thank you."
+  ],
+  "completion": {
+    "title": "Mission step complete",
+    "ability": "You can check in and ask for help with a simple reception problem.",
+    "recap": [
+      "I'd like to check in, please.",
+      "I have a reservation.",
+      "I can't find my passport.",
+      "Can you help me, please?"
+    ],
+    "next_preview": "Next: make a plan and confirm it in a short message.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C28-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "A1 Mission · Step 4",
+      "title": "Checking In and Getting Help",
+      "subtitle": "Use hotel language, then solve one simple problem.",
+      "image": {
+        "id": "a1-c28-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia at a hotel reception desk helping a traveller check in, while the traveller searches a small bag for a passport. Use approved Mia character reference. No readable forms, room numbers, signs, logos, or text. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Start the check-in",
+        "Confirm the stay",
+        "Ask for help if something is missing"
+      ]
+    },
+    {
+      "id": "A1-C28-L04-S02",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check in",
+      "situation": "Use an imaginary reservation for two nights.",
+      "goal": "Start the check-in, confirm the reservation, and give the stay length.",
+      "phrase_bank": [
+        "I'd like to check in, please.",
+        "I have a reservation.",
+        "It's under...",
+        "Two nights."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "start check-in",
+            "required": true,
+            "accepted": [
+              "I'd like to check in, please.",
+              "I would like to check in, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Check in, please.",
+                "feedback": "Use **I'd like to check in, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like to check in, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Do you have a reservation?",
+          "audio": {
+            "text": "Do you have a reservation?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm reservation",
+            "required": true,
+            "accepted": [
+              "I have a reservation.",
+              "Yes, I do. I have a reservation.",
+              "Yes, I do."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Reservation.",
+                "feedback": "Use **I have a reservation.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I have a reservation.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "What name is it under?",
+          "audio": {
+            "text": "What name is it under?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "It's under {name}.",
+              "It is under {name}.",
+              "My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Under {name}.",
+                "feedback": "Use **It's under Sami.** Use your own name."
+              }
+            ],
+            "feedback_no_match": "Say: **It's under Sami.** Use your own name.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "How many nights?",
+          "audio": {
+            "text": "How many nights?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give nights",
+            "required": true,
+            "accepted": [
+              "Two nights.",
+              "For two nights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Two.",
+                "feedback": "Say **Two nights.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Two nights.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Good. You completed the main check-in details.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What problem do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "There's a problem. I can't find my passport.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "the passport is missing",
+          "correct": true,
+          "feedback": "Correct. Leo cannot find his passport."
+        },
+        {
+          "text": "the key doesn't work",
+          "correct": false,
+          "feedback": "The problem is the passport."
+        },
+        {
+          "text": "the room is wrong",
+          "correct": false,
+          "feedback": "The problem is the passport."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L04-S04",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for help",
+      "situation": "At reception, you cannot find your passport.",
+      "goal": "Explain the problem, ask for help, and respond to the instruction.",
+      "phrase_bank": [
+        "There's a problem.",
+        "I can't find my passport.",
+        "Can you help me, please?",
+        "Okay.",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "announce problem",
+            "required": true,
+            "accepted": [
+              "There's a problem.",
+              "Excuse me. There's a problem.",
+              "Excuse me, there's a problem."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Problem.",
+                "feedback": "Use **There's a problem.**"
+              }
+            ],
+            "feedback_no_match": "Say: **There's a problem.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain missing passport",
+            "required": true,
+            "accepted": [
+              "I can't find my passport.",
+              "I cannot find my passport."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Passport.",
+                "feedback": "Use **I can't find my passport.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I can't find my passport.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?",
+              "I need help."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I can help. Please wait here.",
+          "audio": {
+            "text": "I can help. Please wait here.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond to wait instruction",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait.",
+                "feedback": "Respond with **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You explained the problem and followed the response.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "Reception finds the passport and says “Here it is.” What do you say?",
+      "options": [
+        {
+          "text": "Thank you.",
+          "correct": true,
+          "feedback": "Correct. Thank the person after they help you."
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "This is not a shopping interaction."
+        },
+        {
+          "text": "What about you?",
+          "correct": false,
+          "feedback": "That is a social return question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ]
+}

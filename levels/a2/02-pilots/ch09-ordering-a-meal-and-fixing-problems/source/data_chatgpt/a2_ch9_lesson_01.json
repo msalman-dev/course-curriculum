@@ -1,0 +1,472 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C09-L01",
+  "chapter_id": "A2-C09",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Choosing from a Menu",
+  "learner_promise": "Ask about menu choices and ingredients before deciding what to eat.",
+  "micro_objective": "Ask about menu choices and ingredients before deciding what to eat.",
+  "estimated_minutes": 9,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "menu",
+      "starter",
+      "main course",
+      "dessert",
+      "Could I have ...?"
+    ],
+    "exposure": [
+      "vegetarian"
+    ],
+    "recycled_language": [
+      "A1-C12: ordering food at a café",
+      "A1-C22: making simple plans",
+      "A2-C07: food preferences and quantities"
+    ]
+  },
+  "recycled_language": [
+    "A1-C12: ordering food at a café",
+    "A1-C22: making simple plans",
+    "A2-C07: food preferences and quantities"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask about menu choices and ingredients before deciding what to eat.",
+    "recap": [
+      "menu",
+      "starter",
+      "main course"
+    ],
+    "next_preview": "Making a Clear Order",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C09-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 9 · Lesson 1",
+      "title": "Choosing from a Menu",
+      "subtitle": "Choose a dish by asking useful questions, not by guessing.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c09-l01-s01-opening",
+        "aspect": "3:2",
+        "brief": "Warm evening at a modest neighbourhood bistro. Maya and Alex look at a simple illustrated menu at a table; a server is walking towards them. No legible writing, no brand logos. No text in the image.",
+        "characters": [
+          "maya",
+          "alex",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C09-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A birthday menu",
+      "instruction": "Listen for the question Maya asks before choosing.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Happy birthday, Maya! Are you ready to order?",
+          "audio": {
+            "text": "Happy birthday, Maya! Are you ready to order?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Not yet. Could I have the menu, please?",
+          "audio": {
+            "text": "Not yet. Could I have the menu, please?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Of course. We have tomato soup to start, mushroom pasta for the main course, and pear cake for dessert.",
+          "audio": {
+            "text": "Of course. We have tomato soup to start, mushroom pasta for the main course, and pear cake for dessert.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Is there any cheese in the pasta?",
+          "audio": {
+            "text": "Is there any cheese in the pasta?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, there is. We can make it without cheese.",
+          "audio": {
+            "text": "Yes, there is. We can make it without cheese.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C09-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Maya want to know before ordering?",
+      "options": [
+        {
+          "text": "Whether the pasta has cheese.",
+          "correct": true,
+          "feedback": "Right. She asks about an ingredient."
+        },
+        {
+          "text": "How much the cake costs.",
+          "correct": false,
+          "feedback": "No — she asks about the pasta."
+        },
+        {
+          "text": "When the restaurant closes.",
+          "correct": false,
+          "feedback": "That is not her question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Food choices",
+      "target": {
+        "text": "A main course, please.",
+        "audio": {
+          "text": "A main course, please.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "The main course is the central dish in a meal.",
+      "example": {
+        "text": "The mushroom pasta is a main course.",
+        "audio": {
+          "text": "The mushroom pasta is a main course.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C09-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which dish is usually the main part of a meal?",
+      "options": [
+        {
+          "text": "Mushroom pasta.",
+          "correct": true,
+          "feedback": "Yes. It is listed as the main course."
+        },
+        {
+          "text": "Tomato soup to start.",
+          "correct": false,
+          "feedback": "That is a starter."
+        },
+        {
+          "text": "Pear cake after the meal.",
+          "correct": false,
+          "feedback": "That is dessert."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L01-S06",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask before you decide",
+      "target": {
+        "text": "Could I have the menu, please?",
+        "audio": {
+          "text": "Could I have the menu, please?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Could I have ...? is a polite way to ask for something.",
+      "example": {
+        "text": "Could I have the menu, please?",
+        "audio": {
+          "text": "Could I have the menu, please?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C09-L01-S07",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two useful menu questions",
+      "left": {
+        "label": "Choice",
+        "text": "What is the main course?",
+        "audio": {
+          "text": "What is the main course?",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Ingredient",
+        "text": "Is there any cheese in the pasta?",
+        "audio": {
+          "text": "Is there any cheese in the pasta?",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Ask about the dish, or ask about a specific ingredient. Both help you choose."
+    },
+    {
+      "id": "A2-C09-L01-S08",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex does not eat meat. Which question helps him choose?",
+      "options": [
+        {
+          "text": "Is there a vegetarian main course?",
+          "correct": true,
+          "feedback": "Yes — this checks which meal is suitable."
+        },
+        {
+          "text": "Can I have a dessert first?",
+          "correct": false,
+          "feedback": "That does not check the main course."
+        },
+        {
+          "text": "Where is the bill?",
+          "correct": false,
+          "feedback": "They have not ordered yet."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L01-S09",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Three parts of a meal",
+      "explanation": "A **starter** comes first; a **main course** is the central dish; **dessert** often comes last.",
+      "examples": [
+        {
+          "text": "Tomato soup is a starter.",
+          "audio": {
+            "text": "Tomato soup is a starter.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "starter"
+          ]
+        },
+        {
+          "text": "Mushroom pasta is a main course.",
+          "audio": {
+            "text": "Mushroom pasta is a main course.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "main course"
+          ]
+        },
+        {
+          "text": "Pear cake is dessert.",
+          "audio": {
+            "text": "Pear cake is dessert.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "dessert"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C09-L01-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the request gentle",
+      "instruction": "Listen for the polite rhythm, then say it naturally.",
+      "model": {
+        "text": "Could I have the menu, please?",
+        "audio": {
+          "text": "Could I have the menu, please?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Could I have the **MENU**, please?"
+      },
+      "tip": "Use a gentle rising-and-falling tone, not a loud command.",
+      "record": false,
+      "accepted": [
+        "Could I have the menu, please?"
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — the request sounds clear and polite.",
+      "feedback_no_match": "Listen again: **Could I have the menu, please?**"
+    },
+    {
+      "id": "A2-C09-L01-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about a dish",
+      "prompt": "You want the mushroom pasta, but you need to check whether it contains cheese. Ask Leo.",
+      "secondary_text": null,
+      "accepted": [
+        "Is there any cheese in the mushroom pasta?",
+        "Does the mushroom pasta have cheese?",
+        "Is there cheese in the pasta?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I have cheese.",
+          "feedback": "Ask about the dish: **Is there cheese in the pasta?**"
+        },
+        {
+          "pattern": "Can I have the bill?",
+          "feedback": "First check the ingredient: **Is there any cheese in the mushroom pasta?**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **Is there any cheese in the mushroom pasta?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "cheese · pasta · is there"
+      },
+      "situation": "You want the mushroom pasta, but you need to check whether it contains cheese. Ask Leo.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Is there anything you would like to know about the menu?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C09-L01-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for the menu",
+      "prompt": "Write a polite one-sentence request for a menu.",
+      "secondary_text": null,
+      "accepted": [
+        "Could I have the menu, please?",
+        "Can I have the menu, please?",
+        "May I have the menu, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Give me the menu.",
+          "feedback": "Make it polite: **Could I have the menu, please?**"
+        },
+        {
+          "pattern": "Could have menu?",
+          "feedback": "Use the full question: **Can I have the menu, please?**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **Could I have the menu, please?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "could · menu · please"
+      }
+    },
+    {
+      "id": "A2-C09-L01-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which question helps someone avoid cheese?",
+      "options": [
+        {
+          "text": "Is there any cheese in the soup?",
+          "correct": true,
+          "feedback": "Right — it checks an ingredient before ordering."
+        },
+        {
+          "text": "Do you want the bill?",
+          "correct": false,
+          "feedback": "That is about paying, not ingredients."
+        },
+        {
+          "text": "Is the dessert ready?",
+          "correct": false,
+          "feedback": "That does not ask about cheese."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

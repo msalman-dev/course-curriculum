@@ -1,0 +1,627 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C23-L04",
+  "chapter_id": "A1-C23",
+  "position": 4,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Checking In for a Stay",
+  "learner_promise": "Show that you can complete a simple hotel check-in.",
+  "micro_objective": "Demonstrate the Chapter 23 can-do through reservation language, nights, passport, room/key listening, and a short reception conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "check in",
+    "reservation",
+    "night",
+    "passport",
+    "room",
+    "key",
+    "I'd like to check in, please.",
+    "I have a reservation.",
+    "It's under {name}.",
+    "How many nights?",
+    "Two nights.",
+    "Can I see your passport?",
+    "Here you are."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 23 checkpoint.",
+    "recap": [
+      "start a check-in",
+      "confirm a reservation and give the name",
+      "confirm the number of nights",
+      "respond to a passport request",
+      "understand your room and key"
+    ],
+    "next_preview": "Next: Chapter 24 — Talking About Yesterday",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C23-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 23 checkpoint",
+      "subtitle": "Checking In for a Stay",
+      "body": "Check a few hotel phrases, then complete a short reception check-in."
+    },
+    {
+      "id": "A1-C23-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What room information do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Here's your key. You're in room twenty-one.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "room 21 + key",
+          "correct": true,
+          "feedback": "Correct. Room twenty-one, and a key."
+        },
+        {
+          "text": "room 12 + key",
+          "correct": false,
+          "feedback": "Listen for twenty-one. The answer is **room 21 + key**."
+        },
+        {
+          "text": "room 21 + passport",
+          "correct": false,
+          "feedback": "Leo gives a key, not a passport. The answer is **room 21 + key**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C23-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You already booked the stay. Which sentence fits?",
+      "options": [
+        {
+          "text": "I have a reservation.",
+          "correct": true,
+          "feedback": "Correct. This tells reception you already booked."
+        },
+        {
+          "text": "I have a menu.",
+          "correct": false,
+          "feedback": "A menu belongs to a food context."
+        },
+        {
+          "text": "I have a bus stop.",
+          "correct": false,
+          "feedback": "Use **I have a reservation.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your booking is for three nights. Reception asks “How many nights?” Which answer fits?",
+      "options": [
+        {
+          "text": "Three nights.",
+          "correct": true,
+          "feedback": "Correct. The booking is for three nights."
+        },
+        {
+          "text": "Room twelve.",
+          "correct": false,
+          "feedback": "That is a room, not a number of nights. The answer is **Three nights.**"
+        },
+        {
+          "text": "Here you are.",
+          "correct": false,
+          "feedback": "That is for giving something. The answer is **Three nights.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does the receptionist ask to see?",
+      "stimulus": {
+        "audio": {
+          "text": "Your passport, please.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "passport",
+          "correct": true,
+          "feedback": "Correct. The receptionist asks for the **passport**."
+        },
+        {
+          "text": "key",
+          "correct": false,
+          "feedback": "The receptionist asks to see the **passport**."
+        },
+        {
+          "text": "menu",
+          "correct": false,
+          "feedback": "The receptionist asks to see the **passport**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C23-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C23-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C23-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C23-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C23-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Evening check-in",
+      "situation": "It is evening. You arrive at a small hotel. Your reservation is for three nights.",
+      "learner_role": "Check in, give your name, correct the receptionist about the number of nights, show your passport, and take your key.",
+      "goal": "Show that you can check in and correct one wrong detail.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A hotel receptionist. Polite and a little quick."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I'd like to check in, please.",
+        "My name is...",
+        "It's under...",
+        "I have a reservation.",
+        "Yes, I do.",
+        "No, three nights.",
+        "Three nights.",
+        "Here you are.",
+        "Thank you.",
+        "Thanks.",
+        "Goodbye."
+      ],
+      "forbidden_topics": [
+        "room problems",
+        "Wi-Fi",
+        "breakfast details",
+        "payment",
+        "complex booking changes"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "greet",
+          "text": "Good evening. Can I help you?",
+          "audio": {
+            "text": "Good evening. Can I help you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "start check-in",
+            "required": true,
+            "accepted": [
+              "I'd like to check in, please.",
+              "I would like to check in, please.",
+              "Hello. (I'd|I would) like to check in, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Check in, please.",
+                "feedback": "Use the full request: **I'd like to check in, please.**"
+              },
+              {
+                "pattern": "(I'd|I would) like to check in.",
+                "feedback": "Add **please**: **I'd like to check in, please.**"
+              },
+              {
+                "pattern": "I want to check in[, please].",
+                "feedback": "Use the polite form: **I'd like to check in, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like to check in, please.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask name",
+          "text": "Okay. What's your name, please?",
+          "audio": {
+            "text": "Okay. What's your name, please?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "My name is {name}.",
+              "(It's|It is) under {name}.",
+              "(I'm|I am) {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Under {name}.",
+                "feedback": "Use the full phrase: **It's under Adam.** Use your own name."
+              },
+              {
+                "pattern": "{name}.",
+                "feedback": "Use a full answer: **My name is Adam.** Use your own name."
+              }
+            ],
+            "feedback_no_match": "Say your name: **My name is Adam.** Use your own name."
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask reservation",
+          "text": "Thank you, {learner_name}. Do you have a reservation?",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "confirm reservation",
+            "required": true,
+            "accepted": [
+              "I have a reservation.",
+              "Yes, I do. I have a reservation.",
+              "Yes, I do.",
+              "Yes. I have a reservation."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Reservation.",
+                "feedback": "Use the full sentence: **I have a reservation.**"
+              },
+              {
+                "pattern": "I have reservation.",
+                "feedback": "Add **a**: **I have a reservation.**"
+              },
+              {
+                "pattern": "Yes.",
+                "feedback": "Say the full answer: **Yes, I do. I have a reservation.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I have a reservation.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask nights",
+          "text": "Two nights?",
+          "audio": {
+            "text": "Two nights?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm nights",
+            "required": true,
+            "accepted": [
+              "No, three nights.",
+              "No. Three nights.",
+              "No, for three nights.",
+              "Three nights.",
+              "No, it's three nights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Yes,] two nights.",
+                "feedback": "Your reservation is for three nights. Correct Leo: **No, three nights.**"
+              },
+              {
+                "pattern": "Yes.",
+                "feedback": "Your reservation is for three nights. Correct Leo: **No, three nights.**"
+              },
+              {
+                "pattern": "(No.|Three.|No, three.)",
+                "feedback": "Say the whole answer: **No, three nights.**"
+              }
+            ],
+            "feedback_no_match": "Correct Leo: **No, three nights.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask passport",
+          "text": "Three nights. Your passport, please.",
+          "audio": {
+            "text": "Three nights. Your passport, please.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give passport",
+            "required": true,
+            "accepted": [
+              "Here you are.",
+              "Yes. Here you are.",
+              "Sure. Here you are."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Passport.",
+                "feedback": "Use the handover phrase: **Here you are.**"
+              },
+              {
+                "pattern": "Here.",
+                "feedback": "Say the whole phrase: **Here you are.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Here you are.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "give room and key",
+          "text": "Thank you. Here's your key. You're in room twenty-one.",
+          "audio": {
+            "text": "Thank you. Here's your key. You're in room twenty-one.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "close",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks.",
+              "Thank you. Goodbye.",
+              "Thanks. Goodbye."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              },
+              {
+                "pattern": "Goodbye.",
+                "feedback": "Thank Leo first: **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close",
+          "text": "Goodbye.",
+          "audio": {
+            "text": "Goodbye.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught check-in phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner started the check-in",
+        "learner gave a name",
+        "learner confirmed the reservation",
+        "learner corrected the number of nights",
+        "learner responded to the passport request",
+        "learner closed politely after receiving the key"
+      ],
+      "not_required": [
+        "real passport information",
+        "real reservation data",
+        "payment",
+        "hotel problem language"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You checked in and corrected a wrong detail."
+        ],
+        "improvement": [
+          {
+            "when": "opening failed",
+            "text": "Use **I'd like to check in, please.**"
+          },
+          {
+            "when": "reservation failed",
+            "text": "Use **I have a reservation.**"
+          },
+          {
+            "when": "name failed",
+            "text": "Use **My name is Adam.** Use your own name."
+          },
+          {
+            "when": "nights failed",
+            "text": "When a detail is wrong, correct it: **No, three nights.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C23-L04-S03",
+          "A1-C23-L04-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C23-L04-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C23-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C23-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C23-L04-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can complete a simple hotel check-in."
+    },
+    "passed": {
+      "title": "You can check in for a stay",
+      "can_do_list": [
+        "Start the check-in",
+        "Confirm a reservation",
+        "Give the reservation name",
+        "Confirm the stay length",
+        "Respond to a passport request",
+        "Understand your room and key"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 23"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not start the check-in",
+          "focus_card": "I'd like to check in, please.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "start check-in"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not confirm the reservation",
+          "focus_card": "I have a reservation.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "confirm reservation"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the name",
+          "focus_card": "My name is...",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give name"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not correct the number of nights",
+          "focus_card": "No, three nights.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "confirm nights"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not respond to the passport request",
+          "focus_card": "Here you are.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give passport"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C23-L04-S02"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C23-L02",
+  "chapter_id": "A1-C23",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Confirming Your Stay",
+  "learner_promise": "Confirm a simple stay detail, show your passport, and understand your room and key.",
+  "micro_objective": "Use night, passport, room, and key in a short reception exchange.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "night",
+      "passport",
+      "room",
+      "key",
+      "How many nights?",
+      "Two nights.",
+      "Can I see your passport?",
+      "Here you are.",
+      "Here's your key.",
+      "You're in room twelve."
+    ],
+    "exposure": [
+      "one night",
+      "three nights"
+    ]
+  },
+  "recycled_language": [
+    "numbers",
+    "Here you are."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can confirm the length of a stay, respond to a passport request, and understand your room and key.",
+    "recap": [
+      "How many nights?",
+      "Two nights.",
+      "Here you are.",
+      "Here's your key.",
+      "You're in room twelve."
+    ],
+    "next_preview": "Next: complete the full check-in in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C23-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 23 · Lesson 2",
+      "title": "Confirming Your Stay",
+      "subtitle": "Answer a few short reception questions and receive your key.",
+      "image": {
+        "id": "a1-c23-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "A hotel reception counter with a passport, a simple room key card, and a small room-number plaque shown as blank shapes without readable text, while Leo speaks with Mia at reception. Use approved character references. No readable numbers, labels, logos, or text. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      },
+      "features": [
+        "Answer How many nights?",
+        "Respond to a passport request",
+        "Understand room and key"
+      ]
+    },
+    {
+      "id": "A1-C23-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A few final details",
+      "instruction": "Listen to Leo finish checking in.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "How many nights?",
+          "audio": {
+            "text": "How many nights?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "How many nights?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Two nights.",
+          "audio": {
+            "text": "Two nights.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Two nights"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Can I see your passport?",
+          "audio": {
+            "text": "Can I see your passport?",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "passport"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Here you are.",
+          "audio": {
+            "text": "Here you are.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Thank you. You're in room twelve. Here's your key.",
+          "audio": {
+            "text": "Thank you. You're in room twelve. Here's your key.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "room",
+            "key"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C23-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How long is the stay?",
+      "stimulus": {
+        "audio": {
+          "text": "How many nights? Two nights.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "two nights",
+          "correct": true,
+          "feedback": "Correct. The stay is **two nights**."
+        },
+        {
+          "text": "one night",
+          "correct": false,
+          "feedback": "The answer is **two nights**."
+        },
+        {
+          "text": "three nights",
+          "correct": false,
+          "feedback": "The answer is **two nights**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Identification for check-in",
+      "target": {
+        "text": "passport",
+        "audio": {
+          "text": "passport",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "an official travel document with your name and photo",
+      "example": {
+        "text": "Can I see your passport?",
+        "audio": {
+          "text": "Can I see your passport?",
+          "speaker": "mia"
+        }
+      },
+      "note": "You do not need to say any passport number in this course.",
+      "image": {
+        "id": "a1-c23-l02-passport",
+        "aspect": "1:1",
+        "brief": "A simple closed passport-like travel document on a reception counter, with no country name, emblem, number, photograph, or readable text. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C23-L02-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Room or key?",
+      "items": [
+        {
+          "label": "where you stay",
+          "text": "room",
+          "audio": {
+            "text": "room",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "what opens it",
+          "text": "key",
+          "audio": {
+            "text": "key",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "At the end of check-in, reception may tell you the room number and give you the key."
+    },
+    {
+      "id": "A1-C23-L02-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which room do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "You're in room twelve.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "room 12",
+          "correct": true,
+          "feedback": "Correct. The room is **twelve**."
+        },
+        {
+          "text": "room 2",
+          "correct": false,
+          "feedback": "Maya says **twelve**."
+        },
+        {
+          "text": "room 20",
+          "correct": false,
+          "feedback": "Maya says **twelve**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L02-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make nights easy to hear",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "one night · two nights · three nights",
+        "audio": {
+          "text": "one night, two nights, three nights",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "plural_s",
+        "marked_text": "one night · two night**s** · three night**s**"
+      },
+      "tip": "Make the final sound in **nights** clear when the stay is more than one night.",
+      "record": true,
+      "accepted": [
+        "one night two nights three nights"
+      ],
+      "feedback_clear": "Good. The singular and plural were clear.",
+      "near_misses": [
+        {
+          "pattern": "one night two night three night",
+          "feedback": "Add the plural sound: **two nights, three nights**."
+        }
+      ],
+      "feedback_no_match": "Say: **one night, two nights, three nights**."
+    },
+    {
+      "id": "A1-C23-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Confirm the stay details",
+      "situation": "Your imaginary reservation is for two nights.",
+      "goal": "Answer the stay-length question and respond to the passport request.",
+      "phrase_bank": [
+        "Two nights.",
+        "Here you are.",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "How many nights?",
+          "audio": {
+            "text": "How many nights?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say stay length",
+            "required": true,
+            "accepted": [
+              "Two nights.",
+              "For two nights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Two.",
+                "feedback": "Say the full detail: **Two nights.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Two nights.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Can I see your passport?",
+          "audio": {
+            "text": "Can I see your passport?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give passport",
+            "required": true,
+            "accepted": [
+              "Here you are.",
+              "Yes. Here you are."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Passport.",
+                "feedback": "Use the handover phrase: **Here you are.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Here you are.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Thank you. You're in room twelve. Here's your key.",
+          "audio": {
+            "text": "Thank you. You're in room twelve. Here's your key.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "close politely",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You confirmed the stay and received the room key.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

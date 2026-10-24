@@ -1,0 +1,598 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C23-L06",
+  "chapter_id": "A2-C23",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Making a Plan That Works",
+  "learner_promise": "Arrange a new event and handle a revised time",
+  "micro_objective": "Arrange a new event and handle a revised time",
+  "estimated_minutes": 12,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C22: making simple plans",
+      "A2-C20: intentions and confirmed arrangements",
+      "A2-C22: exchanging clear messages",
+      "C23-L01: inviting with would like to / let's",
+      "C23-L02: accepting or declining politely",
+      "C23-L03: alternative time with how about + -ing",
+      "C23-L04: confirming who/when/where"
+    ]
+  },
+  "recycled_language": [
+    "A1-C22: making simple plans",
+    "A2-C20: intentions and confirmed arrangements",
+    "A2-C22: exchanging clear messages",
+    "C23-L01: inviting with would like to / let's",
+    "C23-L02: accepting or declining politely",
+    "C23-L03: alternative time with how about + -ing",
+    "C23-L04: confirming who/when/where"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Arrange a new event and handle a revised time",
+    "recap": [],
+    "next_preview": "Chapter 24 — Making Polite Requests and Asking Permission",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new weekend photo walk",
+      "subtitle": "Invite a friend, respond to an unexpected conflict, and confirm the revised arrangement.",
+      "body": "This is a new social event. Listen closely, choose a workable alternative, and settle the final day, time, place and people. Your short answers and Conversation Practice are scored.",
+      "id": "A2-C23-L06-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "New invitation",
+      "title": "The photo walk changes",
+      "context": "You want to invite Alex to a photo walk by the river on Saturday at 10 a.m., starting at Fountain Gate. Alex replies in a voice message. Listen for why the original time does not work.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Thanks for asking. I’d like to come, but I promised to help my sister move on Saturday morning. I’m free on Sunday after three.",
+          "audio": {
+            "text": "Thanks for asking. I’d like to come, but I promised to help my sister move on Saturday morning. I’m free on Sunday after three.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c23-l06-transfer",
+        "aspect": "3:2",
+        "brief": "Alex checking a simple, unlabelled calendar at home with a camera and walking shoes on a table. No readable text. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      },
+      "id": "A2-C23-L06-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen: why can’t Alex join the Saturday morning walk?",
+      "options": [
+        {
+          "text": "He is helping his sister move.",
+          "correct": true,
+          "feedback": "Correct — Alex has a family commitment on Saturday morning."
+        },
+        {
+          "text": "He does not enjoy taking photos.",
+          "correct": false,
+          "feedback": "Alex says he would like to come."
+        },
+        {
+          "text": "He has to work at the café.",
+          "correct": false,
+          "feedback": "Alex did not mention work."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C23-L06-S03"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a warm invitation",
+      "prompt": "Rewrite your original invitation to Alex warmly and clearly, including the original Saturday time and Fountain Gate.",
+      "secondary_text": null,
+      "accepted": [
+        "Would you like to join me for a photo walk on Saturday at ten at Fountain Gate?",
+        "Would you like to come for a photo walk by the river on Saturday at 10 a.m.? We can meet at Fountain Gate.",
+        "Let’s meet at Fountain Gate on Saturday at ten for a photo walk, if you’re free."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Come to my house now.",
+          "feedback": "Invite Alex to the **Saturday photo walk** with the meeting time and gate."
+        },
+        {
+          "pattern": "Would you like to go out sometime?",
+          "feedback": "Give a clear event and **Saturday at ten**."
+        }
+      ],
+      "feedback_success": "That communicates the plan clearly and politely.",
+      "feedback_no_match": "One natural answer is: **Would you like to join me for a photo walk on Saturday at ten at Fountain Gate?**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "photo walk · Saturday ten · Fountain Gate"
+      },
+      "id": "A2-C23-L06-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Offer a new time Alex can manage.",
+      "mode": "words",
+      "items": [
+        "four?",
+        "Sunday",
+        "How",
+        "meeting",
+        "at",
+        "on",
+        "about"
+      ],
+      "correct_orders": [
+        [
+          "How",
+          "about",
+          "meeting",
+          "on",
+          "Sunday",
+          "at",
+          "four?"
+        ]
+      ],
+      "feedback_correct": "Good — **How about meeting on Sunday at four?**",
+      "feedback_incorrect": "Recheck the order and punctuation: **How about meeting on Sunday at four?**",
+      "id": "A2-C23-L06-S05"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the new meeting point",
+      "prompt": "The old gate is closed on Sunday. Alex agrees to Sunday at four at Riverside Gate. Write a final confirmation of the changed day, time and place.",
+      "secondary_text": null,
+      "accepted": [
+        "So we’re meeting on Sunday at four at Riverside Gate?",
+        "Great, Sunday at 4 p.m. at Riverside Gate works for me.",
+        "Let’s meet at Riverside Gate on Sunday at four. See you then!"
+      ],
+      "near_misses": [
+        {
+          "pattern": "See you Saturday at ten at Fountain Gate.",
+          "feedback": "That is the old arrangement. Confirm **Sunday at four at Riverside Gate**."
+        },
+        {
+          "pattern": "Sunday is fine.",
+          "feedback": "Include the exact **time and gate** too."
+        }
+      ],
+      "feedback_success": "That communicates the plan clearly and politely.",
+      "feedback_no_match": "One natural answer is: **So we’re meeting on Sunday at four at Riverside Gate?**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "Sunday · four · Riverside Gate"
+      },
+      "id": "A2-C23-L06-S06"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Quick self-check before your conversation",
+      "explanation": "A useful social plan includes an invitation, a polite response to changed availability, a real alternative and a final check of time and place. The next scripted conversation uses the same fresh photo-walk situation, but you must choose what to say yourself.",
+      "examples": [
+        {
+          "text": "Would you like to join us?",
+          "audio": {
+            "text": "Would you like to join us?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Would you like to"
+          ]
+        },
+        {
+          "text": "So we’re meeting on Sunday at four?",
+          "audio": {
+            "text": "So we’re meeting on Sunday at four?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Sunday at four"
+          ]
+        }
+      ],
+      "id": "A2-C23-L06-S07"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Make a Plan That Works",
+      "scenario_id": "A2-C23-AI-02",
+      "useful_language": [],
+      "id": "A2-C23-L06-S08"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C23-AI-02",
+      "id": "A2-C23-L06-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C23-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "A photo walk with a sudden change",
+      "situation": "New transfer event: an informal photo walk near a river. Original invitation Saturday 10 a.m. at Fountain Gate. Alex cannot because he is helping his sister move. Alex is free Sunday after 3 p.m.; Sunday 4 p.m. is possible, but Fountain Gate is closed Sundays so meet at Riverside Gate. Alex will bring a friend.",
+      "learner_role": "Friend inviting Alex on a short photo walk.",
+      "goal": "Invite warmly, respond to a refusal without pressure, choose a feasible replacement, and confirm the revised day/time/place and group.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Friend and scripted conversation partner; follows the stated availability and constraints."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Would you like to ...?",
+        "I’d love to, but ...",
+        "How about meeting ...?",
+        "Could we do ... instead?",
+        "That works for me.",
+        "So we’re meeting ...?"
+      ],
+      "forbidden_topics": [
+        "unrestricted AI chat",
+        "advanced negotiation language",
+        "new grammar beyond A2"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I heard you’re planning a short photo walk by the river. What is the plan for Saturday morning?",
+          "audio": {
+            "text": "I heard you’re planning a short photo walk by the river. What is the plan for Saturday morning?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "invite with specific plan",
+            "required": true,
+            "accepted": [
+              "Would you like to join me for a photo walk on Saturday at ten, starting at Fountain Gate?",
+              "Would you like to come on a photo walk on Saturday at 10 a.m. at Fountain Gate?",
+              "Let’s take photos by the river on Saturday at ten, starting at Fountain Gate."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Do you like photography?",
+                "feedback": "Invite Alex to a **specific photo walk**, not only ask about hobbies."
+              },
+              {
+                "pattern": "Come to the river whenever you want.",
+                "feedback": "Give the proposed **Saturday ten** time and **Fountain Gate** meeting point."
+              }
+            ],
+            "feedback_no_match": "Try the missing step: You can say: **Would you like to join me for a photo walk on Saturday at ten, starting at Fountain Gate?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I’d like to, but I’m helping my sister move on Saturday morning. I can come on Sunday after three. What do you think?",
+          "audio": {
+            "text": "I’d like to, but I’m helping my sister move on Saturday morning. I can come on Sunday after three. What do you think?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond kindly and offer feasible new time",
+            "required": true,
+            "accepted": [
+              "No problem. How about meeting on Sunday at four?",
+              "Of course. Could we do Sunday at four instead?",
+              "I understand. Let’s meet on Sunday at four."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Then Saturday at ten it is.",
+                "feedback": "Alex is busy Saturday morning. Offer **Sunday after three**."
+              },
+              {
+                "pattern": "You must change your plans.",
+                "feedback": "Respect the refusal and offer an alternative."
+              }
+            ],
+            "feedback_no_match": "Try the missing step: You can say: **No problem. How about meeting on Sunday at four?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Sunday at four is great, but Fountain Gate is closed on Sundays. We can meet at Riverside Gate.",
+          "audio": {
+            "text": "Sunday at four is great, but Fountain Gate is closed on Sundays. We can meet at Riverside Gate.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept available meeting point",
+            "required": true,
+            "accepted": [
+              "That works for me. Let’s meet at Riverside Gate instead.",
+              "Sure, we can meet at Riverside Gate on Sunday.",
+              "Riverside Gate is fine. How about meeting there at four?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Let’s meet at Fountain Gate.",
+                "feedback": "Fountain Gate is closed on Sunday. Use **Riverside Gate**."
+              },
+              {
+                "pattern": "I’m not sure where to go.",
+                "feedback": "Repeat the **new meeting gate**."
+              }
+            ],
+            "feedback_no_match": "Try the missing step: You can say: **That works for me. Let’s meet at Riverside Gate instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Perfect. My friend is coming too. Can you check the complete plan, including who is coming?",
+          "audio": {
+            "text": "Perfect. My friend is coming too. Can you check the complete plan, including who is coming?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm final participants and revised details",
+            "required": true,
+            "accepted": [
+              "So you, your friend and I are meeting on Sunday at four at Riverside Gate for the photo walk?",
+              "We’re meeting for the photo walk on Sunday at four at Riverside Gate. Your friend is coming too, right?",
+              "Just to check: Sunday at four, Riverside Gate, for you, your friend and me?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "We’re meeting Saturday at ten at Fountain Gate.",
+                "feedback": "That is the original plan, not the **revised** one."
+              },
+              {
+                "pattern": "See you at the river.",
+                "feedback": "Confirm **Sunday, four and Riverside Gate** and include the friend."
+              }
+            ],
+            "feedback_no_match": "Try the missing step: You can say: **So you, your friend and I are meeting on Sunday at four at Riverside Gate for the photo walk?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Great, we have a clear plan now. See you there!",
+          "audio": {
+            "text": "Great, we have a clear plan now. See you there!",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another natural meaning-equivalent A2 sentence",
+          "response": "Accept appropriate wording only if it preserves the required details and communicative intent; continue."
+        },
+        {
+          "when": "learner needs help",
+          "response": "Give one small cue, then a contextual near-miss correction if needed; retry only the missing move."
+        }
+      ],
+      "success_criteria": [
+        "invite with the event and original details",
+        "give a polite response to a refusal and offer a valid time",
+        "adapt to a changed meeting place",
+        "confirm the workable plan including participants"
+      ],
+      "not_required": [
+        "perfect accent",
+        "long speeches",
+        "advanced formal writing"
+      ],
+      "can_do_rubric": {
+        "3": "Invites, responds to a change and confirms a workable plan independently with accurate details.",
+        "2": "Completes the essential social-planning moves with limited support or a successful repair.",
+        "1": "Needs substantial prompting or leaves a key detail or agreement unresolved.",
+        "0": "Cannot complete the essential invitation/replanning exchange."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You proposed a workable change and checked the final plan."
+        ],
+        "improvement": [
+          {
+            "when": "invitation unclear",
+            "text": "Name the activity and suggest a day or time when you invite someone."
+          },
+          {
+            "when": "reason missing",
+            "text": "Use a short, genuine reason when a time does not work."
+          },
+          {
+            "when": "alternative incomplete",
+            "text": "Offer an available time rather than repeating the unavailable one."
+          },
+          {
+            "when": "agreement incomplete",
+            "text": "Finish by checking the agreed day, time and meeting place."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C23-L06-S04",
+          "A2-C23-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C23-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C23-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C23-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C23-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can make a plan that works",
+      "body": "You invited a friend, responded kindly to a conflict and confirmed the revised social plan with accurate details."
+    },
+    "passed": {
+      "title": "You can arrange and change social plans",
+      "can_do_list": [
+        "Invite someone naturally",
+        "Accept or decline with a reason",
+        "Suggest another available time",
+        "Confirm the agreed time, place and people"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 23"
+    },
+    "not_yet": {
+      "title": "Practise the missing step",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C23-L06-S03 incorrect",
+          "focus_card": "Alex is helping his sister move on Saturday morning, so he needs a different time.",
+          "retry": "micro",
+          "cta": "Listen again for the reason"
+        },
+        {
+          "when": "scored_screen A2-C23-L06-S04 incorrect",
+          "focus_card": "Warm invitation with activity, Saturday ten and Fountain Gate.",
+          "retry": "micro",
+          "cta": "Retry the invitation detail"
+        },
+        {
+          "when": "scored_screen A2-C23-L06-S05 incorrect",
+          "focus_card": "How about meeting on Sunday at four?",
+          "retry": "micro",
+          "cta": "Retry the alternative detail"
+        },
+        {
+          "when": "scored_screen A2-C23-L06-S06 incorrect",
+          "focus_card": "Sunday at four at Riverside Gate.",
+          "retry": "micro",
+          "cta": "Retry the confirmation detail"
+        },
+        {
+          "when": "learner_move invite with specific plan did not match",
+          "focus_card": "Would you like to join me for a photo walk on Saturday at ten, starting at Fountain Gate?",
+          "retry": "part",
+          "cta": "Practise: invite with specific plan"
+        },
+        {
+          "when": "learner_move respond kindly and offer feasible new time did not match",
+          "focus_card": "No problem. How about meeting on Sunday at four?",
+          "retry": "part",
+          "cta": "Practise: respond kindly and offer feasible new time"
+        },
+        {
+          "when": "learner_move accept available meeting point did not match",
+          "focus_card": "That works for me. Let’s meet at Riverside Gate instead.",
+          "retry": "part",
+          "cta": "Practise: accept available meeting point"
+        },
+        {
+          "when": "learner_move confirm final participants and revised details did not match",
+          "focus_card": "So you, your friend and I are meeting on Sunday at four at Riverside Gate for the photo walk?",
+          "retry": "part",
+          "cta": "Practise: confirm final participants and revised details"
+        }
+      ]
+    }
+  }
+}

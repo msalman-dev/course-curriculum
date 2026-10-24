@@ -1,0 +1,423 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C01-L01",
+  "chapter_id": "A2-C01",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Describing Someone's Personality",
+  "learner_promise": "Describe someone's character with real examples.",
+  "micro_objective": "Use patient, honest, polite, confident and shy with be, and support one trait with an observed example.",
+  "estimated_minutes": 8,
+  "support_range": ["S0", "S3"],
+  "target_language": {
+    "core": [
+      "patient",
+      "honest",
+      "polite",
+      "confident",
+      "shy",
+      "He's very patient."
+    ],
+    "exposure": [
+      "volunteer group"
+    ]
+  },
+  "recycled_language": [
+    "friendly (A1-C07)",
+    "kind (A1-C07)",
+    "funny (A1-C07)",
+    "quiet (A1-C07)",
+    "He's... / She's... (A1-C07)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can describe someone's character and give a real example.",
+    "recap": [
+      "patient · honest · polite",
+      "confident · shy",
+      "She's very patient.",
+      "He helps me with my homework."
+    ],
+    "next_preview": "Next: give a careful first impression with seems and looks.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C01-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 1",
+      "title": "Describing Someone's Personality",
+      "subtitle": "Say what a person is like — and show it with a real example.",
+      "image": {
+        "id": "a2-c01-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A small community garden with four or five adults of different ages working together: one person carefully showing a younger person how to plant seedlings, another person laughing with a wheelbarrow. Warm, welcoming atmosphere. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "Five useful character words",
+        "Match traits to real examples",
+        "Describe a friend"
+      ]
+    },
+    {
+      "id": "A2-C01-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "At the volunteer group",
+      "title": "New people, new faces",
+      "context": "Maya and Alex help at a community garden on Saturdays. Alex wants to know about the other volunteers.",
+      "image": {
+        "id": "a2-c01-l01-s02-garden",
+        "aspect": "3:2",
+        "brief": "Maya and Alex standing at the edge of a community garden, Maya pointing towards a group of volunteers working between plant beds. No text in the image.",
+        "characters": ["maya", "alex"]
+      },
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "So many new people! Tell me about them.",
+          "audio": { "text": "So many new people! Tell me about them.", "speaker": "alex" }
+        },
+        {
+          "speaker": "maya",
+          "text": "OK. Everyone here is really friendly.",
+          "audio": { "text": "OK. Everyone here is really friendly.", "speaker": "maya" }
+        }
+      ]
+    },
+    {
+      "id": "A2-C01-L01-S03",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Character plus example",
+      "instruction": "Listen. Maya gives a character word and then a real example.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Sara is very patient. She explains everything two times.",
+          "audio": { "text": "Sara is very patient. She explains everything two times.", "speaker": "maya" },
+          "highlight": ["patient"]
+        },
+        {
+          "speaker": "alex",
+          "text": "And the man with the wheelbarrow?",
+          "audio": { "text": "And the man with the wheelbarrow?", "speaker": "alex" },
+          "highlight": []
+        },
+        {
+          "speaker": "maya",
+          "text": "That's Tom. He's honest. He says what he thinks.",
+          "audio": { "text": "That's Tom. He's honest. He says what he thinks.", "speaker": "maya" },
+          "highlight": ["honest"]
+        }
+      ]
+    },
+    {
+      "id": "A2-C01-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Character word",
+      "target": {
+        "text": "patient",
+        "audio": { "text": "patient", "speaker": "narrator" }
+      },
+      "meaning": "A patient person stays calm and takes time with people.",
+      "example": {
+        "text": "Sara is very patient. She explains everything two times.",
+        "audio": { "text": "Sara is very patient. She explains everything two times.", "speaker": "narrator" }
+      },
+      "note": "A good description gives the word **and** an example.",
+      "image": {
+        "id": "a2-c01-l01-s04-patient",
+        "aspect": "1:1",
+        "brief": "A calm woman kneeling by a plant bed, patiently showing a confused new volunteer how to hold a small gardening tool, both relaxed. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A2-C01-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which character word fits Mia's friend?",
+      "stimulus": {
+        "audio": { "text": "My friend is great. She helps me with my English every week, and she never gets angry with my mistakes.", "speaker": "mia" }
+      },
+      "options": [
+        {
+          "text": "patient",
+          "correct": true,
+          "feedback": "Yes. Helping every week and staying calm with mistakes shows she's **patient**."
+        },
+        {
+          "text": "funny",
+          "correct": false,
+          "feedback": "Mia doesn't talk about jokes. The example shows a **patient** friend."
+        },
+        {
+          "text": "quiet",
+          "correct": false,
+          "feedback": "Mia doesn't say how much her friend talks. The example shows a **patient** friend."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confident or shy?",
+      "items": [
+        {
+          "label": "confident",
+          "text": "He's confident. He talks to everyone.",
+          "audio": { "text": "He's confident. He talks to everyone.", "speaker": "narrator" }
+        },
+        {
+          "label": "shy",
+          "text": "She's shy. She doesn't talk a lot with new people.",
+          "audio": { "text": "She's shy. She doesn't talk a lot with new people.", "speaker": "narrator" }
+        }
+      ],
+      "note": "Shy is not bad — shy people often talk more when they know you."
+    },
+    {
+      "id": "A2-C01-L01-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ben asks a lot of questions and talks to every new volunteer. Which word fits?",
+      "options": [
+        {
+          "text": "confident",
+          "correct": true,
+          "feedback": "Yes. Talking to everyone shows he's **confident**."
+        },
+        {
+          "text": "shy",
+          "correct": false,
+          "feedback": "A shy person doesn't talk a lot with new people. Ben talks to everyone, so he's **confident**."
+        },
+        {
+          "text": "patient",
+          "correct": false,
+          "feedback": "The example is about talking to people, not staying calm. Ben is **confident**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C01-L01-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two more useful words",
+      "explanation": "Polite is about good manners. Honest is about saying the truth.",
+      "examples": [
+        {
+          "text": "Lena is polite. She says please and thank you.",
+          "audio": { "text": "Lena is polite. She says please and thank you.", "speaker": "narrator" },
+          "highlight": ["polite"]
+        },
+        {
+          "text": "Tom is honest. He says what he thinks.",
+          "audio": { "text": "Tom is honest. He says what he thinks.", "speaker": "narrator" },
+          "highlight": ["honest"]
+        }
+      ],
+      "check": {
+        "prompt": "Your friend tells you the truth about your cooking. Which word fits?",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "honest",
+            "correct": true,
+            "feedback": "Yes. Saying the truth shows an **honest** friend."
+          },
+          {
+            "text": "polite",
+            "correct": false,
+            "feedback": "Polite is about good manners. Saying the truth shows an **honest** friend."
+          },
+          {
+            "text": "shy",
+            "correct": false,
+            "feedback": "Shy is about being quiet with new people. Saying the truth shows an **honest** friend."
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C01-L01-S09",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the first part",
+      "instruction": "These character words are stressed on the first part. Listen and repeat.",
+      "model": {
+        "text": "PAtient. CONfident. HONest. She's very patient.",
+        "audio": { "text": "Patient. Confident. Honest. She's very patient.", "speaker": "narrator" }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**PA**tient. **CON**fident. **HON**est. She's very **PA**tient."
+      },
+      "tip": "Say the first part of each word a little longer and stronger.",
+      "record": true,
+      "accepted": [
+        "Patient. Confident. Honest. She's very patient."
+      ],
+      "feedback_clear": "Good. The stressed first parts were clear.",
+      "near_misses": [
+        {
+          "pattern": "Patient. Confident. Honest.",
+          "feedback": "Good words. Now add the sentence: **Patient. Confident. Honest. She's very patient.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Patient. Confident. Honest. She's very patient.**"
+    },
+    {
+      "id": "A2-C01-L01-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two character words",
+      "situation": "Think of a friend you know well.",
+      "partner": {
+        "audio": { "text": "What's your friend like?", "speaker": "alex" }
+      },
+      "prompt": "Describe your friend with two character words.",
+      "support": {
+        "kind": "frame",
+        "text": "He's ___ and ___. / She's ___ and ___."
+      },
+      "secondary_text": "Use words like patient, honest, polite, confident, shy, friendly, kind, funny or quiet.",
+      "accepted": [
+        "(He's|She's|My friend is) [very] (patient|honest|polite|confident|shy|friendly|kind|funny|quiet) and [very] (patient|honest|polite|confident|shy|friendly|kind|funny|quiet)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(He's|She's|My friend is) [very] (patient|honest|polite|confident|shy|friendly|kind|funny|quiet).",
+          "feedback": "Good start. Add a second word: **She's patient and funny.**"
+        },
+        {
+          "pattern": "(Patient|Honest|Polite|Confident|Shy|Friendly|Kind|Funny|Quiet) and (patient|honest|polite|confident|shy|friendly|kind|funny|quiet).",
+          "feedback": "Good words. Use a full sentence: **He's patient and funny.**"
+        }
+      ],
+      "feedback_success": "Great. Two clear character words in one sentence.",
+      "feedback_no_match": "Try: **She's patient and funny.** Use words that fit your friend.",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C01-L01-S11",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Word plus example",
+      "situation": "Your practice friend is Sami. He is patient, and he helps you with your homework every week.",
+      "goal": "Give a character word, then show it with the example.",
+      "phrase_bank": [
+        "He's very patient.",
+        "He helps me with my homework every week."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Tell me about Sami. What's he like?",
+          "audio": { "text": "Tell me about Sami. What's he like?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "give a character word",
+            "required": true,
+            "accepted": [
+              "(He's|Sami is) [very] patient."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Patient.",
+                "feedback": "Use a full sentence: **He's very patient.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's very patient.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Really? Why do you say that?",
+          "audio": { "text": "Really? Why do you say that?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "give the example",
+            "required": true,
+            "accepted": [
+              "[Because] he helps me with my homework [every week]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "He helps me.",
+                "feedback": "Good. Say what he helps with: **He helps me with my homework every week.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He helps me with my homework every week.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "That's a real friend!",
+          "audio": { "text": "That's a real friend!", "speaker": "mia" }
+        }
+      ],
+      "feedback_success": "Great. You gave a character word and showed it with a real example.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

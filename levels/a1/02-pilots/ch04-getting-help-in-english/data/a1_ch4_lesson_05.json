@@ -1,0 +1,319 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C04-L05",
+  "chapter_id": "A1-C04",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Handling a Communication Problem",
+  "learner_promise": "Use your help phrases together in a short real-life conversation.",
+  "micro_objective": "Combine non-understanding, repetition, meaning, spelling, and help requests in one supported interaction.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Sorry?",
+    "I don't understand.",
+    "Can you say that again, please?",
+    "Can you speak more slowly, please?",
+    "What does ... mean?",
+    "How do you spell that?",
+    "Can you help me, please?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can handle a simple communication problem in English.",
+    "recap": [
+      "show that you do not understand",
+      "ask for repetition or meaning",
+      "ask for help"
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 4 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C04-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 4 · Lesson 5",
+      "title": "Handling a Communication Problem",
+      "subtitle": "Use your help phrases together in one conversation.",
+      "image": {
+        "id": "a1-c04-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex helps Maya at a simple study-group desk while Maya asks a question about a blank form. Use approved character references. No text in the image.",
+        "characters": [
+          "alex",
+          "maya"
+        ]
+      },
+      "features": [
+        "Show when English is not clear",
+        "Ask about a word",
+        "Ask for help"
+      ]
+    },
+    {
+      "id": "A1-C04-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You do not know the word surname. Which question helps?",
+      "options": [
+        {
+          "text": "What does surname mean?",
+          "correct": true,
+          "feedback": "Yes. This asks about the meaning."
+        },
+        {
+          "text": "How old are you?",
+          "correct": false,
+          "feedback": "That asks about age."
+        },
+        {
+          "text": "Where do you live?",
+          "correct": false,
+          "feedback": "That asks about place."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone is speaking too fast. Which request helps most?",
+      "options": [
+        {
+          "text": "Can you speak more slowly, please?",
+          "correct": true,
+          "feedback": "Yes. This directly asks the person to slow down."
+        },
+        {
+          "text": "Can I use this?",
+          "correct": false,
+          "feedback": "That asks permission to use something."
+        },
+        {
+          "text": "What's your email address?",
+          "correct": false,
+          "feedback": "That asks for contact information."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C04-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C04-AI-01",
+      "useful_language": [
+        "I don't understand.",
+        "Can you say that again, please?",
+        "What does ... mean?",
+        "Can you help me, please?"
+      ]
+    },
+    {
+      "id": "A1-C04-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C04-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C04-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Getting help at a study desk",
+      "situation": "Alex is helping you complete a simple study-group form. Some English is not clear.",
+      "learner_role": "You are a learner completing the form.",
+      "goal": "Show when you do not understand, ask for repetition or meaning, and ask for simple help.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Friendly study-group helper. Clear, patient, and brief."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Sorry?",
+        "I don't understand.",
+        "Can you say that again, please?",
+        "Can you repeat that, please?",
+        "Can you speak more slowly, please?",
+        "What does ... mean?",
+        "How do you spell that?",
+        "Can you write it, please?",
+        "Can you help me, please?"
+      ],
+      "forbidden_topics": [
+        "family",
+        "jobs",
+        "hobbies",
+        "shopping",
+        "travel"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "give unfamiliar instruction",
+          "text": "Please write your surname here.",
+          "audio": {
+            "text": "Please write your surname here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "show non-understanding",
+            "required": true,
+            "accepted": [
+              "Sorry?",
+              "I don't understand.",
+              "Sorry, I don't understand.",
+              "Can you say that again, please?",
+              "Can you repeat that, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I understand.",
+                "feedback": "Say: **I don't understand.**"
+              }
+            ],
+            "feedback_no_match": "Try: **Sorry, I don't understand.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "repeat",
+          "text": "Please write your surname here.",
+          "audio": {
+            "text": "Please write your surname here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask meaning",
+            "required": true,
+            "accepted": [
+              "What does surname mean?",
+              "Sorry, what does surname mean?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What surname mean?",
+                "feedback": "Add **does**: **What does surname mean?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What does surname mean?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "explain",
+          "text": "It means family name.",
+          "audio": {
+            "text": "It means family name.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?",
+              "Can you write it, please?",
+              "How do you spell that?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use the polite question: **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Ask for help: **Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond",
+          "text": "Of course.",
+          "audio": {
+            "text": "Of course.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct Chapter 4 help phrase",
+          "response": "accept it when it solves the same communication problem and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner showed non-understanding or asked for repetition",
+        "learner asked what surname means",
+        "learner asked for simple help, writing, or spelling"
+      ],
+      "not_required": [
+        "spelling surname themselves",
+        "giving real personal information"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You kept the conversation going when English was not clear."
+        ],
+        "improvement": [
+          {
+            "when": "meaning question failed",
+            "text": "Use **What does ... mean?** to ask about a word."
+          },
+          {
+            "when": "help request failed",
+            "text": "Use **Can you help me, please?** for simple help."
+          }
+        ]
+      }
+    }
+  ]
+}

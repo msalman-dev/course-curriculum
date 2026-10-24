@@ -1,0 +1,346 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C18-L03",
+  "chapter_id": "A1-C18",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Talking About Skills with Someone",
+  "learner_promise": "Put can, can't, and ability questions together in one short conversation.",
+  "micro_objective": "Integrate ability statements, Can you...? questions, short answers, and What can you do? in supported conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I can...",
+    "I can't...",
+    "Can you...?",
+    "Yes, I can.",
+    "No, I can't.",
+    "What can you do?",
+    "swim",
+    "cook",
+    "drive",
+    "speak English",
+    "ride a bike",
+    "play football"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can have a short conversation about simple abilities.",
+    "recap": [
+      "Can you swim?",
+      "Yes, I can.",
+      "What can you do?",
+      "I can cook."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 18 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C18-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 18 · Lesson 3",
+      "title": "Talking About Skills with Someone",
+      "subtitle": "Answer questions, describe one ability, and ask about another person's skill.",
+      "image": {
+        "id": "a1-c18-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia welcoming a visitor at a simple community activity centre with visual cues for swimming, cooking, cycling, and football around the space, without readable labels. Use approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Answer Can you...?",
+        "Say one thing you can do",
+        "Ask another person about a skill"
+      ]
+    },
+    {
+      "id": "A1-C18-L03-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What can Leo do?",
+      "stimulus": {
+        "audio": {
+          "text": "I can't swim, but I can cook.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "cook",
+          "correct": true,
+          "feedback": "Correct. Leo says he can **cook**."
+        },
+        {
+          "text": "swim",
+          "correct": false,
+          "feedback": "Leo says he **can't swim**."
+        },
+        {
+          "text": "drive",
+          "correct": false,
+          "feedback": "Leo does not mention driving."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C18-L03-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C18-AI-01",
+      "useful_language": [
+        "Yes, I can.",
+        "No, I can't.",
+        "I can cook.",
+        "What can you do?",
+        "Can you swim?"
+      ]
+    },
+    {
+      "id": "A1-C18-L03-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C18-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C18-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Finding an activity that fits",
+      "situation": "You are at a community club. Mia asks about a few simple abilities before suggesting an activity.",
+      "learner_role": "Answer ability questions, say one thing you can do, and ask Mia about one skill.",
+      "goal": "Use can/can't naturally in a short club conversation.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly club helper asking simple ability questions."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Yes, I can.",
+        "No, I can't.",
+        "I can swim.",
+        "I can cook.",
+        "I can drive.",
+        "I can speak English.",
+        "I can ride a bike.",
+        "I can play football.",
+        "I can't swim.",
+        "I can't cook.",
+        "I can't drive.",
+        "I can't speak English.",
+        "I can't ride a bike.",
+        "I can't play football.",
+        "Can you swim?",
+        "Can you cook?",
+        "Can you drive?",
+        "Can you ride a bike?",
+        "Can you play football?",
+        "What can you do?"
+      ],
+      "forbidden_topics": [
+        "advanced sports vocabulary",
+        "competition results",
+        "professional skills",
+        "qualifications"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask swimming",
+          "text": "Can you swim?",
+          "audio": {
+            "text": "Can you swim?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer swimming",
+            "required": true,
+            "accepted": [
+              "Yes, I can.",
+              "No, I can't."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the full short answer: **Yes, I can.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use the full short answer: **No, I can't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I can.** or **No, I can't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask football",
+          "text": "Can you play football?",
+          "audio": {
+            "text": "Can you play football?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer football",
+            "required": true,
+            "accepted": [
+              "Yes, I can.",
+              "No, I can't."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I can.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I can't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I can.** or **No, I can't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask open skill",
+          "text": "What can you do?",
+          "audio": {
+            "text": "What can you do?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "state one ability",
+            "required": true,
+            "accepted": [
+              "I can swim.",
+              "I can cook.",
+              "I can drive.",
+              "I can speak English.",
+              "I can ride a bike.",
+              "I can play football."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Cook.",
+                "feedback": "Use a full sentence: **I can cook.**"
+              }
+            ],
+            "feedback_no_match": "Try: **I can cook.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Mia one ability",
+            "required": true,
+            "accepted": [
+              "Can you swim?",
+              "Can you cook?",
+              "Can you drive?",
+              "Can you ride a bike?",
+              "Can you play football?",
+              "Can you speak English?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You can cook?",
+                "feedback": "Use the question order: **Can you cook?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Can you cook?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "answer",
+          "text": "Yes, I can.",
+          "audio": {
+            "text": "Yes, I can.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught ability phrase for the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner answered two Can you...? questions",
+        "learner stated one ability",
+        "learner asked Mia one ability question"
+      ],
+      "not_required": [
+        "real abilities",
+        "advanced club vocabulary",
+        "detailed explanations"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You answered ability questions, described one skill, and asked about another person's skill."
+        ],
+        "improvement": [
+          {
+            "when": "short answer failed",
+            "text": "Use **Yes, I can.** or **No, I can't.**"
+          },
+          {
+            "when": "ability statement failed",
+            "text": "Use **I can cook.** or another taught ability."
+          },
+          {
+            "when": "question failed",
+            "text": "Use **Can you cook?** or another taught skill."
+          }
+        ]
+      }
+    }
+  ]
+}

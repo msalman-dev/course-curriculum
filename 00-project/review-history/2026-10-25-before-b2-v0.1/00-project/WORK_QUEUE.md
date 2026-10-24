@@ -1,0 +1,60 @@
+# Work queue
+
+Last updated: 24 October 2026. Checkboxes describe evidence, not intentions.
+
+## 1. Stabilise English B1–C2 design
+
+- [x] Recover the available files and establish level status.
+- [x] Map the B1 proposal against exact locked A2 lesson outlines.
+- [x] Expand all 25 B1 chapters to a 150-lesson provisional outline, preserving C01.
+- [x] Review B1 design coverage against all 423 supplied source rows; revise to v0.4 (156 outlines), with explicit gaps, scope decisions and evidence limits. Full-text lexical checks remain for authoring.
+- [x] Build the B1 40-feature introduction/practice/retrieval/transfer matrix and selected lexical-family schedule. Nine B2 handoff requirements now need actual B2 lesson placements; late-feature B2 retrieval is specified but not delivered.
+- [ ] Draft B2 exit outcomes, learning arc, chapter records, varied lesson outlines, vocabulary/chunk progression, pronunciation, text genres, mediation, online interaction and transfer evidence.
+- [ ] Audit the B1→B2 boundary and record source rows used for each coverage decision.
+- [ ] Draft C1 in the same complete structure; audit B2→C1.
+- [ ] Build a C2-specific competency and source framework, then its syllabus and outlines; audit C1→C2.
+- [ ] Review all proposed B1–C2 syllabuses for internal consistency and prepare a concrete owner-review package. Keep drafts labelled until an actual approval decision is recorded.
+
+B2 design must extend productive aspect, narrative control, speculation, reported viewpoints, conditional reasoning, argument, evidence, negotiation, data explanation and source synthesis. C1 must develop flexible discourse, implicit stance, register, precision and complex mediation. C2 must develop highly precise synthesis, stylistic flexibility and interpretation of subtle meanings across demanding genres; rare words alone are insufficient. These are design directions, not finished chapter maps or a prescribed CEFR grammar list.
+
+## 2. Produce full English lessons, level by level
+
+- [ ] Verify the current live content schema, evaluator, scorer, audio and UI constraints in the application repository when it is available.
+- [ ] Editorially review the existing B1 C01 package, preserving useful material.
+- [ ] Produce B1 C02 as a complete calibration pilot: full original input, activities, answers, feedback, pronunciation, writing, scripted practice, fresh checkpoint and review.
+- [ ] Test success, near miss, wrong answer, support ladder, critical failure and targeted retry. Compare learner experience with C01.
+- [ ] Produce B1 C03–C06; then C07–C10; C11–C14; C15–C18; C19–C22; C23–C25, adjusting batch sizes to evidence. C01/C02 are not to be regenerated unnecessarily.
+- [ ] Review the B1 complete level and exit evidence.
+- [ ] Pilot B2; produce all B2 chapter packages; review its complete level.
+- [ ] Pilot C1; produce all C1 chapter packages; review its complete level.
+- [ ] Pilot C2; produce all C2 chapter packages; review its complete level.
+
+A complete package includes chapter and lesson JSON against the verified runtime contract, human-readable previews, original texts/dialogues/audio scripts, activities and keys, natural variants/near misses, communicative production, pronunciation, conversation practice, fresh transfer checkpoint, retry routing, authoring review and an evidence-based validation report. Do not substitute generic screen templates for authored content.
+
+## 3. Review English from the beginning
+
+- [ ] A1, each chapter and its final mission.
+- [ ] A2, each chapter and its final mission; prioritise known C27 listening-evidence risk during live QA.
+- [ ] B1, B2, C1 and C2, each chapter and exit mission.
+- [ ] Audit every level boundary, prerequisites, cumulative vocabulary/chunks, grammar, pronunciation, reading/listening genres, writing, speaking, mediation, online interaction and independent transfer.
+- [ ] Resolve unnecessary repetition, unprepared assessed language, missing outcomes, inconsistent answers and invalid assessment claims. Propose canonical corrections separately.
+- [ ] Produce final readiness and remaining-risk reports with exact evidence.
+
+## 4. German
+
+- [ ] Review the locked German A1 syllabus, source basis, platform-readiness checklist and existing five-lesson C01 pilot.
+- [ ] Add official German-oriented coverage and lexical references with provenance (Council of Europe, Goethe-Institut, telc or other suitable primary providers).
+- [ ] Audit German A1 outcomes before expanding; retain appropriate du/Sie, case/gender/article learning, word order, verb frames, pronunciation and spelling support.
+- [ ] Draft German A2–C2 progression and lesson outlines in German-specific terms; resolve boundaries before full production.
+- [ ] Calibrate German A1 C06 pilot where still useful, then finish A1 and produce A2–C2 packages level by level.
+- [ ] Review German A1–C2 from the beginning using the same evidence standard.
+
+English-first is the working recommendation. If the user prefers interleaving German, adjust the queue without duplicating existing work.
+
+## 5. Deferred website images
+
+- [ ] Inventory existing artwork and character references.
+- [ ] Stabilise cast, visual style, IDs, aspect ratios, accessibility text and per-screen briefs after lesson content is stable.
+- [ ] Generate a small reviewed image batch, then remaining assets with consistent references and filenames.
+
+Do not generate images during curriculum work merely to fill missing asset paths.

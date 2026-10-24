@@ -1,0 +1,522 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C14-L06",
+  "chapter_id": "A1-C14",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Finding Your Way Around Town",
+  "learner_promise": "Show that you can ask where a place is and follow or give very simple directions.",
+  "micro_objective": "Demonstrate the Chapter 14 can-do through place vocabulary, location phrases, route listening, and a short direction exchange.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "station",
+    "park",
+    "shop",
+    "bank",
+    "restaurant",
+    "hotel",
+    "Where is the...?",
+    "Is there a... near here?",
+    "near",
+    "next to",
+    "opposite",
+    "go straight",
+    "turn left",
+    "turn right",
+    "at the corner"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 14 checkpoint.",
+    "recap": [
+      "ask where a place is",
+      "understand a landmark",
+      "follow simple directions",
+      "give a short route"
+    ],
+    "next_preview": "Next: Chapter 15 — Getting Around Town",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C14-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 14 checkpoint",
+      "subtitle": "Finding Your Way Around Town",
+      "body": "Check a few places and location phrases, then ask for and give simple directions."
+    },
+    {
+      "id": "A1-C14-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What route do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Go straight. Turn left at the corner. The station is next to the park.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "straight → left → station next to the park",
+          "correct": true,
+          "feedback": "Correct. Go **straight**, turn **left**, then the station is **next to the park**."
+        },
+        {
+          "text": "straight → right → bank opposite the shop",
+          "correct": false,
+          "feedback": "The correct route is **straight → left → station next to the park**."
+        },
+        {
+          "text": "left → straight → hotel near the bank",
+          "correct": false,
+          "feedback": "The correct route starts with **go straight**, then **turn left**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C14-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You need the station. Which question fits?",
+      "options": [
+        {
+          "text": "Where is the station?",
+          "correct": true,
+          "feedback": "Correct. **Where is the station?** asks for its location."
+        },
+        {
+          "text": "What time is the station?",
+          "correct": false,
+          "feedback": "That does not ask where the station is."
+        },
+        {
+          "text": "Do you like the station?",
+          "correct": false,
+          "feedback": "That asks about a preference."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The bank is across from the shop. Which sentence fits?",
+      "options": [
+        {
+          "text": "The bank is opposite the shop.",
+          "correct": true,
+          "feedback": "Correct. **Opposite** means across from."
+        },
+        {
+          "text": "The bank is next to the shop.",
+          "correct": false,
+          "feedback": "Next to means beside, not across from."
+        },
+        {
+          "text": "The bank is in the shop.",
+          "correct": false,
+          "feedback": "The correct phrase is **opposite the shop**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C14-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which way does Leo say to turn?",
+      "stimulus": {
+        "audio": {
+          "text": "Turn right at the corner.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "right",
+          "correct": true,
+          "feedback": "Correct. Leo says **turn right**."
+        },
+        {
+          "text": "left",
+          "correct": false,
+          "feedback": "Leo says **right**."
+        },
+        {
+          "text": "straight",
+          "correct": false,
+          "feedback": "Leo says **turn right at the corner**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C14-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C14-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C14-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C14-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C14-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Find the station and help with the bank",
+      "situation": "You are in an imaginary town. Ask Alex where the station is. Then Alex asks you how to reach the bank.",
+      "learner_role": "Ask for the station and give directions to the bank.",
+      "goal": "Use a location question, understand a landmark, and give a short route.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly person in town exchanging simple directions with you."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Excuse me. Where is the station?",
+        "Where is the station?",
+        "Is it near the park?",
+        "Go straight.",
+        "Turn right at the corner.",
+        "It's opposite the shop.",
+        "It is opposite the shop."
+      ],
+      "forbidden_topics": [
+        "transport tickets",
+        "complex addresses",
+        "distances",
+        "street names"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "greet",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for station",
+            "required": true,
+            "accepted": [
+              "Excuse me. Where is the station?",
+              "Where is the station?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where the station?",
+                "feedback": "Add **is**: **Where is the station?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Where is the station?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give station location",
+          "text": "It's near the park.",
+          "audio": {
+            "text": "It's near the park.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "check station landmark",
+            "required": true,
+            "accepted": [
+              "Is it near the park?",
+              "Near the park?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "It near the park?",
+                "feedback": "Use: **Is it near the park?**"
+              }
+            ],
+            "feedback_no_match": "Check: **Is it near the park?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "confirm",
+          "text": "Yes, it is.",
+          "audio": {
+            "text": "Yes, it is.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask bank route",
+          "text": "How do I get to the bank?",
+          "audio": {
+            "text": "How do I get to the bank?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give first step",
+            "required": true,
+            "accepted": [
+              "Go straight."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Straight.",
+                "feedback": "Use the full direction: **Go straight.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Go straight.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "give second step",
+            "required": true,
+            "accepted": [
+              "Turn right at the corner."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Turn right.",
+                "feedback": "Add the landmark: **Turn right at the corner.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Turn right at the corner.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "identify bank",
+            "required": true,
+            "accepted": [
+              "It's opposite the shop.",
+              "It is opposite the shop.",
+              "The bank is opposite the shop."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Opposite the shop.",
+                "feedback": "Use a full sentence: **It's opposite the shop.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's opposite the shop.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner asked for the station",
+        "learner checked the station landmark",
+        "learner gave two route steps",
+        "learner identified the bank using opposite"
+      ],
+      "not_required": [
+        "real town knowledge",
+        "complex navigation",
+        "transport language"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You asked for a place and gave a short route using a landmark."
+        ],
+        "improvement": [
+          {
+            "when": "place question failed",
+            "text": "Use **Where is the station?**"
+          },
+          {
+            "when": "direction step failed",
+            "text": "Use **Go straight. Turn right at the corner.**"
+          },
+          {
+            "when": "landmark failed",
+            "text": "Use **It's opposite the shop.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C14-L06-S03",
+          "A1-C14-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C14-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C14-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C14-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C14-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can ask for a place and give very simple directions."
+    },
+    "passed": {
+      "title": "You can find your way around town",
+      "can_do_list": [
+        "Ask where a place is",
+        "Understand a simple landmark",
+        "Follow short directions",
+        "Give a two-step route"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 14"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not ask for the station",
+          "focus_card": "Where is the station?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not check the landmark",
+          "focus_card": "Is it near the park?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the first route step",
+          "focus_card": "Go straight.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the turn",
+          "focus_card": "Turn right at the corner.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not identify the bank",
+          "focus_card": "It's opposite the shop.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

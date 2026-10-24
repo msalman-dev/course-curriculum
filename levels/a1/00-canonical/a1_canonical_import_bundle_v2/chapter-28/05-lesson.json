@@ -1,0 +1,259 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C28-L05",
+  "chapter_id": "A1-C28",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Making a Plan by Message",
+  "learner_promise": "Make a simple plan with a day and time, then confirm it in a short written message.",
+  "micro_objective": "Integrate availability, on + day, at + time, place, and short-message writing.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Are you free on Tuesday?",
+    "Let's meet at the café.",
+    "What time?",
+    "At seven.",
+    "Sounds good.",
+    "Hi Maya.",
+    "See you there.",
+    "Sorry, I can't.",
+    "How about seven?"
+  ],
+  "completion": {
+    "title": "Mission step complete",
+    "ability": "You can make a plan and confirm it with a short message.",
+    "recap": [
+      "Are you free tomorrow?",
+      "At seven.",
+      "Sounds good.",
+      "Hi Maya. See you there."
+    ],
+    "next_preview": "Next: complete the full A1 mission.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C28-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "A1 Mission · Step 5",
+      "title": "Making a Plan by Message",
+      "subtitle": "Agree on a day, time, and place, then make the plan clear in writing.",
+      "image": {
+        "id": "a1-c28-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo making a simple plan in person, followed by a visual cue of a phone with blank chat bubbles confirming the plan. Use approved character references. No readable messages, times, labels, or text. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Check availability on a day",
+        "Agree on an exact time and place",
+        "Confirm the plan in writing"
+      ]
+    },
+    {
+      "id": "A1-C28-L05-S02",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the plan",
+      "situation": "You and Maya want to meet on Tuesday at a café.",
+      "goal": "Check availability, agree on seven, and accept the plan.",
+      "phrase_bank": [
+        "Are you free on Tuesday?",
+        "Let's meet at the café.",
+        "At seven.",
+        "Sounds good."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "check availability",
+            "required": true,
+            "accepted": [
+              "Are you free on Tuesday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You free Tuesday?",
+                "feedback": "Use **Are you free on Tuesday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you free on Tuesday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I am. Let's meet at the café.",
+          "audio": {
+            "text": "Yes, I am. Let's meet at the café.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask time",
+            "required": true,
+            "accepted": [
+              "What time?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Time?",
+                "feedback": "Use **What time?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What time?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "At seven.",
+          "audio": {
+            "text": "At seven.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept plan",
+            "required": true,
+            "accepted": [
+              "Sounds good.",
+              "That's good for me.",
+              "That is good for me.",
+              "Good idea.",
+              "Great."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use a natural planning response such as **Sounds good.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Sounds good.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Good. You agreed on the plan.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which message clearly confirms the plan?",
+      "options": [
+        {
+          "text": "Hi Maya. Tuesday at seven at the café sounds good. See you there.",
+          "correct": true,
+          "feedback": "Correct. The day, time, place, and closing are clear."
+        },
+        {
+          "text": "Hi Maya. I'm at work.",
+          "correct": false,
+          "feedback": "This is an update, not a plan confirmation."
+        },
+        {
+          "text": "Hi Maya. How much is it?",
+          "correct": false,
+          "feedback": "That is a shopping question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C28-L05-S04",
+      "type": "text_input",
+      "activity_type": "AT-32",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the plan",
+      "prompt": "Write a short message to Maya. Confirm Tuesday at seven at the café and finish with See you there.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hi Maya · Tuesday · seven · café · See you there"
+      },
+      "secondary_text": "Use two or three short sentences.",
+      "accepted": [
+        "Hi Maya. Tuesday at seven at the café sounds good. See you there.",
+        "Hello Maya. Tuesday at seven at the café sounds good. See you there.",
+        "Hi Maya. Tuesday at seven at the café. See you there.",
+        "Hello Maya. Tuesday at seven at the café. See you there."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Tuesday at seven at the café.",
+          "feedback": "Good details. Add a greeting and closing."
+        },
+        {
+          "pattern": "Hi Maya. Tuesday at seven at the café sounds good.",
+          "feedback": "Add **See you there.**"
+        }
+      ],
+      "feedback_success": "Great. Your message makes the plan clear.",
+      "feedback_no_match": "Try: **Hi Maya. Tuesday at seven at the café sounds good. See you there.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C28-L05-S05",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Change one time",
+      "prompt": "You cannot meet at six. Write a short reply and suggest seven.",
+      "support": {
+        "kind": "keywords",
+        "text": "Sorry · can't · seven"
+      },
+      "secondary_text": "Two short sentences are enough.",
+      "accepted": [
+        "Sorry, I can't. How about seven?",
+        "Sorry, I cannot. How about seven?",
+        "Sorry, I'm busy. How about seven?",
+        "Sorry, I am busy. How about seven?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "How about seven?",
+          "feedback": "Add the polite decline first: **Sorry, I can't.**"
+        }
+      ],
+      "feedback_success": "Good. You changed the plan clearly and politely.",
+      "feedback_no_match": "Write: **Sorry, I can't. How about seven?**",
+      "allow_retry": true
+    }
+  ]
+}

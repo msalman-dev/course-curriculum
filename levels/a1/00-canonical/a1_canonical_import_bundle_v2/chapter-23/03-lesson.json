@@ -1,0 +1,384 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C23-L03",
+  "chapter_id": "A1-C23",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Checking In at Reception",
+  "learner_promise": "Put the check-in language together in one short reception conversation.",
+  "micro_objective": "Integrate check-in request, reservation, name, nights, passport, room, and key.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I'd like to check in, please.",
+    "I have a reservation.",
+    "It's under {name}.",
+    "Two nights.",
+    "Can I see your passport?",
+    "Here you are.",
+    "You're in room twelve.",
+    "Here's your key."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can complete a simple hotel check-in.",
+    "recap": [
+      "I'd like to check in, please.",
+      "I have a reservation.",
+      "It's under {name}.",
+      "Two nights.",
+      "Here you are."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 23 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C23-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 23 · Lesson 3",
+      "title": "Checking In at Reception",
+      "subtitle": "Go from arrival to receiving your room key.",
+      "image": {
+        "id": "a1-c23-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex at a hotel reception desk helping a traveller check in, with a small travel bag, a passport-like document, and a simple key card visible. Use approved Alex character reference. No readable forms, numbers, labels, logos, or text. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      },
+      "features": [
+        "Start the check-in",
+        "Confirm the stay details",
+        "Receive the room key"
+      ]
+    },
+    {
+      "id": "A1-C23-L03-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What information does the receptionist ask for?",
+      "stimulus": {
+        "audio": {
+          "text": "What name is it under? How many nights?",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "the reservation name and number of nights",
+          "correct": true,
+          "feedback": "Correct. Reception asks for the **name** and **number of nights**."
+        },
+        {
+          "text": "the ticket price and bus stop",
+          "correct": false,
+          "feedback": "Those are transport details, not hotel check-in details."
+        },
+        {
+          "text": "the weather and season",
+          "correct": false,
+          "feedback": "Reception asks about the reservation and stay."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L03-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C23-AI-01",
+      "useful_language": [
+        "I'd like to check in, please.",
+        "I have a reservation.",
+        "It's under {name}.",
+        "Two nights.",
+        "Here you are.",
+        "Thank you."
+      ]
+    },
+    {
+      "id": "A1-C23-L03-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C23-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C23-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Checking in at reception",
+      "situation": "You arrive at a hotel reception with an imaginary reservation for two nights.",
+      "learner_role": "Start the check-in, confirm the reservation name and stay length, respond to the passport request, and receive the room key.",
+      "goal": "Complete a simple check-in from arrival to receiving the key.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly hotel receptionist."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I'd like to check in, please.",
+        "I would like to check in, please.",
+        "I have a reservation.",
+        "It's under {name}.",
+        "It is under {name}.",
+        "My name is {name}.",
+        "Two nights.",
+        "For two nights.",
+        "Here you are.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "room problems",
+        "Wi-Fi",
+        "breakfast details",
+        "payment",
+        "complex booking changes"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "greet",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "start check-in",
+            "required": true,
+            "accepted": [
+              "I'd like to check in, please.",
+              "I would like to check in, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Check in, please.",
+                "feedback": "Use the full request: **I'd like to check in, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like to check in, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask reservation",
+          "text": "Do you have a reservation?",
+          "audio": {
+            "text": "Do you have a reservation?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm reservation",
+            "required": true,
+            "accepted": [
+              "I have a reservation.",
+              "Yes, I do. I have a reservation.",
+              "Yes, I do."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Reservation.",
+                "feedback": "Use **I have a reservation.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I have a reservation.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask name",
+          "text": "What name is it under?",
+          "audio": {
+            "text": "What name is it under?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "It's under {name}.",
+              "It is under {name}.",
+              "My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Under {name}.",
+                "feedback": "Use the full phrase: **It's under {name}.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's under {name}.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask nights",
+          "text": "How many nights?",
+          "audio": {
+            "text": "How many nights?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm nights",
+            "required": true,
+            "accepted": [
+              "Two nights.",
+              "For two nights."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Two.",
+                "feedback": "Say **Two nights.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Two nights.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask passport",
+          "text": "Can I see your passport?",
+          "audio": {
+            "text": "Can I see your passport?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give passport",
+            "required": true,
+            "accepted": [
+              "Here you are.",
+              "Yes. Here you are."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Passport.",
+                "feedback": "Use **Here you are.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Here you are.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give room and key",
+          "text": "Thank you. You're in room twelve. Here's your key.",
+          "audio": {
+            "text": "Thank you. You're in room twelve. Here's your key.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "close",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught check-in phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner started the check-in",
+        "learner confirmed the reservation",
+        "learner gave the reservation name",
+        "learner confirmed two nights",
+        "learner responded to the passport request",
+        "learner closed politely after receiving the key"
+      ],
+      "not_required": [
+        "real passport details",
+        "real booking information",
+        "payment",
+        "hotel problem language"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You completed the check-in from arrival to receiving the room key."
+        ],
+        "improvement": [
+          {
+            "when": "check-in opening failed",
+            "text": "Use **I'd like to check in, please.**"
+          },
+          {
+            "when": "reservation failed",
+            "text": "Use **I have a reservation.**"
+          },
+          {
+            "when": "name failed",
+            "text": "Use **It's under {name}.**"
+          },
+          {
+            "when": "nights failed",
+            "text": "Use **Two nights.**"
+          }
+        ]
+      }
+    }
+  ]
+}

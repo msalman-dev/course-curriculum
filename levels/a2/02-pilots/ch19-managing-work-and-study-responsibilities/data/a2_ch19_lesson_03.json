@@ -1,0 +1,475 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C19-L03",
+  "chapter_id": "A2-C19",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Asking About a Deadline",
+  "learner_promise": "Ask politely to change a deadline and confirm the agreed time.",
+  "micro_objective": "Ask politely to change a deadline and confirm the agreed time.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "submit",
+      "prepare",
+      "Could I ...?",
+      "Could we change ...?",
+      "instead"
+    ],
+    "exposure": [
+      "extension"
+    ]
+  },
+  "recycled_language": [
+    "A1-C16: work and study",
+    "A2-C03: routines and frequency",
+    "A2-C04: now versus usual",
+    "A2-C14: have to for obligations",
+    "C19-L01: deadline and shift"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask politely to change a deadline and confirm the agreed time.",
+    "recap": [
+      "submit",
+      "prepare",
+      "Could I ...?"
+    ],
+    "next_preview": "Planning the Next Week",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C19-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 19 · Lesson 3",
+      "title": "Asking About a Deadline",
+      "subtitle": "Ask for a realistic change and confirm what is agreed.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c19-l03-s01-scene",
+        "aspect": "3:2",
+        "brief": "Mia and Leo compare a project calendar beside a laptop in the shared office. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C19-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Can we move the deadline?",
+      "instruction": "Listen for the request and the time Leo actually agrees to.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "The slides are due on Wednesday at four now.",
+          "audio": {
+            "text": "The slides are due on Wednesday at four now.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I work until three on Wednesday. Could I submit them on Thursday morning instead?",
+          "audio": {
+            "text": "I work until three on Wednesday. Could I submit them on Thursday morning instead?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Thursday is too late, but you can send them by six on Wednesday.",
+          "audio": {
+            "text": "Thursday is too late, but you can send them by six on Wednesday.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Thank you. So the new deadline is Wednesday at six?",
+          "audio": {
+            "text": "Thank you. So the new deadline is Wednesday at six?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, six in the evening.",
+          "audio": {
+            "text": "Yes, six in the evening.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C19-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What new time does Leo agree to?",
+      "options": [
+        {
+          "text": "Wednesday at six.",
+          "correct": true,
+          "feedback": "Right. He accepts Wednesday at six."
+        },
+        {
+          "text": "Thursday morning.",
+          "correct": false,
+          "feedback": "Mia requested that, but Leo refused."
+        },
+        {
+          "text": "Wednesday at four.",
+          "correct": false,
+          "feedback": "That was the earlier time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask politely for more time",
+      "target": {
+        "text": "Could I submit it later?",
+        "audio": {
+          "text": "Could I submit it later?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Could I ...? introduces a polite request.",
+      "example": {
+        "text": "Could I submit my project on Thursday?",
+        "audio": {
+          "text": "Could I submit my project on Thursday?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C19-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence asks for a specific change?",
+      "options": [
+        {
+          "text": "Could I submit the slides on Thursday morning instead?",
+          "correct": true,
+          "feedback": "Correct — a polite request with a proposed time."
+        },
+        {
+          "text": "Change the deadline now.",
+          "correct": false,
+          "feedback": "This is an order, not a request."
+        },
+        {
+          "text": "I have a lot of work.",
+          "correct": false,
+          "feedback": "That explains the problem but suggests no solution."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L03-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A request is not an agreement",
+      "note": "Confirm the actual agreement, not the request that was refused.",
+      "items": [
+        {
+          "label": "Mia asks",
+          "text": "Could I submit it on Thursday?",
+          "audio": {
+            "text": "Could I submit it on Thursday?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Leo agrees",
+          "text": "You can submit it by six on Wednesday.",
+          "audio": {
+            "text": "You can submit it by six on Wednesday.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C19-L03-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Prepare and submit",
+      "target": {
+        "text": "I have to submit the slides.",
+        "audio": {
+          "text": "I have to submit the slides.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Submit means send completed work to the person collecting it.",
+      "example": {
+        "text": "I need to prepare the slides before I submit them.",
+        "audio": {
+          "text": "I need to prepare the slides before I submit them.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C19-L03-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A short deadline conversation",
+      "explanation": "Give the reason, propose a time and then repeat the time the other person accepts.",
+      "examples": [
+        {
+          "text": "I have a shift on Wednesday.",
+          "audio": {
+            "text": "I have a shift on Wednesday.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "shift"
+          ]
+        },
+        {
+          "text": "Could I send it later?",
+          "audio": {
+            "text": "Could I send it later?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Could I"
+          ]
+        },
+        {
+          "text": "So the deadline is six?",
+          "audio": {
+            "text": "So the deadline is six?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "deadline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C19-L03-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask politely to submit later.",
+      "mode": "words",
+      "items": [
+        "I",
+        "on",
+        "it",
+        "Thursday?",
+        "submit",
+        "Could"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "I",
+          "submit",
+          "it",
+          "on",
+          "Thursday?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could I submit it on Thursday?**",
+      "feedback_incorrect": "Use this order: **Could I submit it on Thursday?**"
+    },
+    {
+      "id": "A2-C19-L03-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the revised time",
+      "instruction": "Listen, then repeat the useful phrase.",
+      "model": {
+        "text": "Could I submit it by six?",
+        "audio": {
+          "text": "Could I submit it by six?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "Could I submit it by **SIX**?"
+      },
+      "tip": "Stress the part of the deadline that is changing.",
+      "record": false,
+      "accepted": [
+        "Could I submit it by six?"
+      ],
+      "near_misses": [],
+      "feedback_clear": "Clear and easy to follow.",
+      "feedback_no_match": "Listen: **Could I submit it by six?**"
+    },
+    {
+      "id": "A2-C19-L03-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Request a new deadline",
+      "prompt": "Your report is due Tuesday at four. Your shift ends at four. Ask Leo for Tuesday at six.",
+      "secondary_text": null,
+      "accepted": [
+        "Could I submit the report on Tuesday at six instead?",
+        "I have a shift until four. Could I send the report at six on Tuesday?",
+        "Could we change the report deadline to six on Tuesday, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Could I send it next Friday?",
+          "feedback": "Ask for Tuesday: **Could I submit the report on Tuesday at six instead?**"
+        },
+        {
+          "pattern": "Change the deadline!",
+          "feedback": "Ask politely: **Could we change the report deadline to six on Tuesday, please?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear.",
+      "feedback_no_match": "For example: **Could I submit the report on Tuesday at six instead?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "report · Tuesday · six · could"
+      },
+      "situation": "Your report is due Tuesday at four. Your shift ends at four. Ask Leo for Tuesday at six.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Can you send the report by four on Tuesday?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C19-L03-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the new deadline",
+      "prompt": "Leo agrees to Tuesday at six. Write one short confirmation.",
+      "secondary_text": null,
+      "accepted": [
+        "Thanks. The new deadline is Tuesday at six.",
+        "Okay, I can send the report by six on Tuesday.",
+        "Thank you. The report is due Tuesday at six."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The new deadline is Wednesday.",
+          "feedback": "It is Tuesday: **Thanks. The new deadline is Tuesday at six.**"
+        },
+        {
+          "pattern": "I can send it next week.",
+          "feedback": "Confirm the exact time: **Okay, I can send the report by six on Tuesday.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear.",
+      "feedback_no_match": "For example: **Thanks. The new deadline is Tuesday at six.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Tuesday · six · report"
+      }
+    },
+    {
+      "id": "A2-C19-L03-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Why do colleagues repeat an agreed deadline?",
+      "options": [
+        {
+          "text": "To make sure both understand the same time.",
+          "correct": true,
+          "feedback": "Exactly. Confirmation prevents misunderstanding."
+        },
+        {
+          "text": "To change it again without asking.",
+          "correct": false,
+          "feedback": "Repeating confirms, rather than changes, an agreement."
+        },
+        {
+          "text": "To avoid finishing the task.",
+          "correct": false,
+          "feedback": "Confirmation helps the task get done."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

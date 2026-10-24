@@ -1,0 +1,463 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C16-L01",
+  "chapter_id": "A2-C16",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Choosing the Right Room",
+  "learner_promise": "Ask about room features and select a suitable room.",
+  "micro_objective": "Ask about room features and select a suitable room.",
+  "estimated_minutes": 9,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "single room",
+      "double room",
+      "quiet",
+      "Wi-Fi",
+      "per night",
+      "a room with ...",
+      "available"
+    ],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C23: checking in and basic hotel interaction",
+      "A2-C09: polite requests and resolving service problems",
+      "A2-C11: comparing options for a need"
+    ]
+  },
+  "recycled_language": [
+    "A1-C23: checking in and basic hotel interaction",
+    "A2-C09: polite requests and resolving service problems",
+    "A2-C11: comparing options for a need"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask about room features and select a suitable room.",
+    "recap": [
+      "single room",
+      "double room",
+      "quiet"
+    ],
+    "next_preview": "Confirming the Booking",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C16-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 16 · Lesson 1",
+      "title": "Choosing the Right Room",
+      "subtitle": "Maya needs a quiet room for a weekend course. Compare two options before choosing.",
+      "features": [
+        "See it in context",
+        "Notice useful English",
+        "Use it in a real situation"
+      ],
+      "image": {
+        "id": "a2-c16-l01-s01-opening",
+        "aspect": "3:2",
+        "brief": "Bright small hotel reception, two different tidy room entrances visible behind Maya, a calm courtyard through a window, Leo welcoming at the desk. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C16-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two rooms, two prices",
+      "instruction": "Listen. Which room better meets Maya’s needs?",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I need a quiet room with Wi-Fi for my weekend course.",
+          "audio": {
+            "text": "I need a quiet room with Wi-Fi for my weekend course.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "We have a single room for sixty-eight pounds per night. It is quiet and has Wi-Fi.",
+          "audio": {
+            "text": "We have a single room for sixty-eight pounds per night. It is quiet and has Wi-Fi.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Is there a double room too?",
+          "audio": {
+            "text": "Is there a double room too?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes. The double room is seventy-six pounds per night, but it is beside the street.",
+          "audio": {
+            "text": "Yes. The double room is seventy-six pounds per night, but it is beside the street.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The single room sounds better for me.",
+          "audio": {
+            "text": "The single room sounds better for me.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C16-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya needs quiet and Wi-Fi. Which room is the better choice?",
+      "options": [
+        {
+          "text": "The single room at £68 per night.",
+          "correct": true,
+          "feedback": "Yes — it is quiet and has Wi-Fi."
+        },
+        {
+          "text": "The double room beside the street.",
+          "correct": false,
+          "feedback": "It costs more and may be noisy."
+        },
+        {
+          "text": "Neither room has Wi-Fi.",
+          "correct": false,
+          "feedback": "The single room has Wi-Fi."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A room for one person",
+      "target": {
+        "text": "a single room",
+        "audio": {
+          "text": "a single room",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A single room is intended for one guest.",
+      "example": {
+        "text": "I need a single room for two nights.",
+        "audio": {
+          "text": "I need a single room for two nights.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C16-L01-S05",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Choose the room size",
+      "left": {
+        "label": "One guest",
+        "text": "I would like a single room.",
+        "audio": {
+          "text": "I would like a single room.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Two guests",
+        "text": "We would like a double room.",
+        "audio": {
+          "text": "We would like a double room.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Single and double describe the room type. Choose a room for the people staying there."
+    },
+    {
+      "id": "A2-C16-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Two people are travelling together. Which room type should they ask about?",
+      "options": [
+        {
+          "text": "A double room.",
+          "correct": true,
+          "feedback": "Right — they need a room for two."
+        },
+        {
+          "text": "A single room.",
+          "correct": false,
+          "feedback": "That is normally for one guest."
+        },
+        {
+          "text": "A key card.",
+          "correct": false,
+          "feedback": "That opens a room door; it is not a room type."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L01-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for a feature you need",
+      "target": {
+        "text": "a room with Wi-Fi",
+        "audio": {
+          "text": "a room with Wi-Fi",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "With connects a room to a useful feature.",
+      "example": {
+        "text": "Is there a quiet room with Wi-Fi?",
+        "audio": {
+          "text": "Is there a quiet room with Wi-Fi?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C16-L01-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask, then choose",
+      "explanation": "Use **Is there ...?** to ask about a feature. Use **I’d like ...** to choose. The price is given **per night**.",
+      "examples": [
+        {
+          "text": "Is there Wi-Fi in the room?",
+          "audio": {
+            "text": "Is there Wi-Fi in the room?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Wi-Fi"
+          ]
+        },
+        {
+          "text": "I’d like a quiet single room, please.",
+          "audio": {
+            "text": "I’d like a quiet single room, please.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "quiet single room"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C16-L01-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the words in order to ask about Wi-Fi.",
+      "mode": "words",
+      "items": [
+        "in",
+        "the",
+        "room?",
+        "Is",
+        "there",
+        "Wi-Fi"
+      ],
+      "correct_orders": [
+        [
+          "Is",
+          "there",
+          "Wi-Fi",
+          "in",
+          "the",
+          "room?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Is there Wi-Fi in the room?**",
+      "feedback_incorrect": "Use this order: **Is there Wi-Fi in the room?**"
+    },
+    {
+      "id": "A2-C16-L01-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the feature that matters",
+      "instruction": "Listen and repeat the useful phrase with natural stress.",
+      "model": {
+        "text": "I need a quiet room with Wi-Fi.",
+        "audio": {
+          "text": "I need a quiet room with Wi-Fi.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I need a **QUIET** room with **WI-FI**."
+      },
+      "tip": "Clear stress helps reception understand which room features matter.",
+      "record": false,
+      "accepted": [
+        "I need a quiet room with Wi-Fi."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — the important information is clear.",
+      "feedback_no_match": "Listen again: **I need a quiet room with Wi-Fi.**"
+    },
+    {
+      "id": "A2-C16-L01-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for a quiet room",
+      "prompt": "At reception, ask Leo for a quiet single room with Wi-Fi.",
+      "secondary_text": null,
+      "accepted": [
+        "I'd like a quiet single room with Wi-Fi, please.",
+        "Do you have a quiet single room with Wi-Fi?",
+        "Is there a quiet single room with Wi-Fi?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I want the noisy double room.",
+          "feedback": "You need a quiet room: **I'd like a quiet single room with Wi-Fi, please.**"
+        },
+        {
+          "pattern": "Where is my key card?",
+          "feedback": "Ask about the room first: **Do you have a quiet single room with Wi-Fi?**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **I'd like a quiet single room with Wi-Fi, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "quiet · single · Wi-Fi"
+      },
+      "situation": "At reception, ask Leo for a quiet single room with Wi-Fi.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "What kind of room would you like?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C16-L01-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Choose the suitable room",
+      "prompt": "Write a short message choosing the quiet single room at £68 per night.",
+      "secondary_text": null,
+      "accepted": [
+        "I'd like the quiet single room for £68 per night, please.",
+        "I would like the quiet single room at sixty-eight pounds per night.",
+        "The single room at £68 per night is better for me."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I want the double room beside the street.",
+          "feedback": "That room does not match Maya’s need for quiet: **I'd like the quiet single room for £68 per night, please.**"
+        },
+        {
+          "pattern": "There is no Wi-Fi anywhere.",
+          "feedback": "The single room has Wi-Fi: **I would like the quiet single room at sixty-eight pounds per night.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and polite.",
+      "feedback_no_match": "For example: **I'd like the quiet single room for £68 per night, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "quiet · single · £68"
+      }
+    },
+    {
+      "id": "A2-C16-L01-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A traveller needs one quiet room, but the cheapest option has no Wi-Fi. What should they check before booking?",
+      "options": [
+        {
+          "text": "Whether the room with Wi-Fi is available.",
+          "correct": true,
+          "feedback": "Correct — check the needed feature and availability."
+        },
+        {
+          "text": "The colour of the reception desk.",
+          "correct": false,
+          "feedback": "That does not help with the accommodation needs."
+        },
+        {
+          "text": "Whether it has two beds when travelling alone.",
+          "correct": false,
+          "feedback": "One quiet room with Wi-Fi is the main need."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

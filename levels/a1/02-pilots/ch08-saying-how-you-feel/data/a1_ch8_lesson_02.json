@@ -1,0 +1,367 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C08-L02",
+  "chapter_id": "A1-C08",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Checking How Someone Feels",
+  "learner_promise": "Check if someone is okay and ask about simple everyday states.",
+  "micro_objective": "Use Are you okay/tired/hungry/thirsty/worried? with Yes, I am / No, I'm not.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Are you okay?",
+      "Are you tired?",
+      "Are you hungry?",
+      "Are you thirsty?",
+      "Are you worried?",
+      "Yes, I am.",
+      "No, I'm not.",
+      "I'm hungry.",
+      "I'm thirsty.",
+      "I'm worried."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I'm...",
+    "tired",
+    "a little",
+    "very"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can check how someone feels and answer simple yes-or-no feeling questions.",
+    "recap": [
+      "Are you okay?",
+      "Are you hungry?",
+      "Yes, I am.",
+      "No, I'm not. I'm thirsty."
+    ],
+    "next_preview": "Next: use the chapter language in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C08-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 8 · Lesson 2",
+      "title": "Checking How Someone Feels",
+      "subtitle": "Ask a simple question when someone may not feel okay.",
+      "image": {
+        "id": "a1-c08-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex notices Mia sitting quietly with an empty water bottle and looking a little tired; he checks on her in a friendly everyday way. Use approved character references. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask Are you okay?",
+        "Talk about hunger and thirst",
+        "Answer Yes, I am or No, I'm not"
+      ]
+    },
+    {
+      "id": "A1-C08-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Are you okay?",
+      "instruction": "Listen to Alex check on Mia.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Are you okay?",
+          "audio": {
+            "text": "Are you okay?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Are you okay?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, I am. I'm a little tired.",
+          "audio": {
+            "text": "Yes, I am. I'm a little tired.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Yes, I am.",
+            "a little tired"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Are you hungry?",
+          "audio": {
+            "text": "Are you hungry?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, I'm not. I'm thirsty.",
+          "audio": {
+            "text": "No, I'm not. I'm thirsty.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "No, I'm not.",
+            "thirsty"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C08-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want food. Which sentence fits?",
+      "options": [
+        {
+          "text": "I'm hungry.",
+          "correct": true,
+          "feedback": "Yes. **I'm hungry.**"
+        },
+        {
+          "text": "I'm thirsty.",
+          "correct": false,
+          "feedback": "Thirsty means you want a drink."
+        },
+        {
+          "text": "I'm tired.",
+          "correct": false,
+          "feedback": "Tired means you need rest."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Leo need?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm thirsty.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "a drink",
+          "correct": true,
+          "feedback": "Correct. **Thirsty** means wanting a drink."
+        },
+        {
+          "text": "food",
+          "correct": false,
+          "feedback": "Wanting food means **hungry**."
+        },
+        {
+          "text": "sleep",
+          "correct": false,
+          "feedback": "Needing rest means **tired**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L02-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Thinking about a problem",
+      "target": {
+        "text": "worried",
+        "audio": {
+          "text": "worried",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "not calm because you are thinking about a problem",
+      "example": {
+        "text": "I'm a little worried.",
+        "audio": {
+          "text": "I'm a little worried.",
+          "speaker": "maya"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c08-l02-s05-worried",
+        "aspect": "1:1",
+        "brief": "A respectful portrait of an adult looking mildly worried and thoughtful, not distressed, simple light background. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C08-L02-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two short answers",
+      "items": [
+        {
+          "label": "yes",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "label": "no",
+          "text": "No, I'm not.",
+          "audio": {
+            "text": "No, I'm not.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "note": "Use these short answers after **Are you...?**"
+    },
+    {
+      "id": "A1-C08-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check on someone",
+      "situation": "Leo looks tired.",
+      "partner": {
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask if he is tired.",
+      "support": {
+        "kind": "frame",
+        "text": "Are you ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Are you tired?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "You are tired?",
+          "feedback": "Use the question order: **Are you tired?**"
+        }
+      ],
+      "feedback_success": "Good. You checked how he feels.",
+      "feedback_no_match": "Ask: **Are you tired?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C08-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Are you okay?",
+      "situation": "You check on Mia. She is okay, but she is thirsty.",
+      "goal": "Ask if she is okay, then ask about one simple state.",
+      "phrase_bank": [
+        "Are you okay?",
+        "Are you hungry?",
+        "Are you thirsty?",
+        "Yes, I am.",
+        "No, I'm not."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask if Mia is okay",
+            "required": true,
+            "accepted": [
+              "Are you okay?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You okay?",
+                "feedback": "Use the full question: **Are you okay?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you okay?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask if Mia is hungry",
+            "required": true,
+            "accepted": [
+              "Are you hungry?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You are hungry?",
+                "feedback": "Use: **Are you hungry?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you hungry?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, I'm not. I'm thirsty.",
+          "audio": {
+            "text": "No, I'm not. I'm thirsty.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "feedback_success": "Great. You checked how someone feels with two simple questions.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

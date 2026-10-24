@@ -1,0 +1,362 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C12-L03",
+  "chapter_id": "A1-C12",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Ordering at a Café",
+  "learner_promise": "Put the chapter language together in one short café conversation.",
+  "micro_objective": "Integrate menu, ordering, Anything else?, and bill language in a supported café roleplay.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Can I see the menu, please?",
+    "I'd like...",
+    "Can I have..., please?",
+    "Anything else?",
+    "That's all, thank you.",
+    "Can I have the bill, please?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can complete a short café interaction from menu to bill.",
+    "recap": [
+      "Can I see the menu, please?",
+      "I'd like a coffee, please.",
+      "That's all, thank you.",
+      "Can I have the bill, please?"
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 12 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C12-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 12 · Lesson 3",
+      "title": "Ordering at a Café",
+      "subtitle": "Use the chapter language in one complete café visit.",
+      "image": {
+        "id": "a1-c12-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "A friendly café counter and nearby table, with Alex as café worker and a customer viewpoint ready to order; a menu card, coffee cup, tea cup, sandwich, and small bill folder are visible. Use the approved Alex character reference. No readable text. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask for the menu",
+        "Order a drink and food",
+        "Finish and ask for the bill"
+      ]
+    },
+    {
+      "id": "A1-C12-L03-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Mia order?",
+      "stimulus": {
+        "audio": {
+          "text": "I'd like a tea and a sandwich, please.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "tea and a sandwich",
+          "correct": true,
+          "feedback": "Correct. Mia orders **tea and a sandwich**."
+        },
+        {
+          "text": "coffee and a sandwich",
+          "correct": false,
+          "feedback": "Mia says **tea**."
+        },
+        {
+          "text": "tea only",
+          "correct": false,
+          "feedback": "Mia orders **tea and a sandwich**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C12-L03-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C12-AI-01",
+      "useful_language": [
+        "Can I see the menu, please?",
+        "I'd like a coffee, please.",
+        "Can I have a sandwich, please?",
+        "That's all, thank you.",
+        "Can I have the bill, please?"
+      ]
+    },
+    {
+      "id": "A1-C12-L03-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C12-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C12-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "A short café visit",
+      "situation": "You are at a café. You want to see the menu, order a drink and a sandwich, then ask for the bill.",
+      "learner_role": "Be the café customer.",
+      "goal": "Ask for the menu, order politely, finish the order, and ask for the bill.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly café worker who keeps the interaction short and clear."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Can I see the menu, please?",
+        "I'd like a coffee, please.",
+        "I would like a coffee, please.",
+        "Can I have a coffee, please?",
+        "I'd like a tea, please.",
+        "Can I have a tea, please?",
+        "Can I have a sandwich, please?",
+        "I'd like a sandwich, please.",
+        "That's all, thank you.",
+        "Can I have the bill, please?"
+      ],
+      "forbidden_topics": [
+        "prices",
+        "complex menu questions",
+        "dietary restrictions",
+        "restaurant complaints"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "greet",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for menu",
+            "required": true,
+            "accepted": [
+              "Can I see the menu, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Menu please.",
+                "feedback": "Use the full request: **Can I see the menu, please?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can I see the menu, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give menu",
+          "text": "Of course. Here you are.",
+          "audio": {
+            "text": "Of course. Here you are.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask order",
+          "text": "What would you like?",
+          "audio": {
+            "text": "What would you like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a drink",
+            "required": true,
+            "accepted": [
+              "I'd like a coffee, please.",
+              "I would like a coffee, please.",
+              "Can I have a coffee, please?",
+              "I'd like a tea, please.",
+              "I would like a tea, please.",
+              "Can I have a tea, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I like coffee.",
+                "feedback": "For an order, say **I'd like a coffee, please.**"
+              }
+            ],
+            "feedback_no_match": "Order a drink, for example: **I'd like a coffee, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask anything else",
+          "text": "Anything else?",
+          "audio": {
+            "text": "Anything else?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "add a sandwich",
+            "required": true,
+            "accepted": [
+              "Can I have a sandwich, please?",
+              "I'd like a sandwich, please.",
+              "I would like a sandwich, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "A sandwich.",
+                "feedback": "Use a polite request: **Can I have a sandwich, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can I have a sandwich, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask anything else again",
+          "text": "Anything else?",
+          "audio": {
+            "text": "Anything else?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "finish order",
+            "required": true,
+            "accepted": [
+              "That's all, thank you.",
+              "That's all. Thank you.",
+              "No, that's all, thank you."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Close politely: **That's all, thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **That's all, thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give order",
+          "text": "Here you are.",
+          "audio": {
+            "text": "Here you are.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for bill",
+            "required": true,
+            "accepted": [
+              "Can I have the bill, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Bill please.",
+                "feedback": "Use the full request: **Can I have the bill, please?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Can I have the bill, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Of course.",
+          "audio": {
+            "text": "Of course.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught café request with the same function",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner asked for the menu",
+        "learner ordered a drink",
+        "learner added a sandwich",
+        "learner closed the order",
+        "learner asked for the bill"
+      ],
+      "not_required": [
+        "real food preferences",
+        "prices",
+        "payment method",
+        "complex menu vocabulary"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You handled the café interaction from menu to bill."
+        ],
+        "improvement": [
+          {
+            "when": "ordering phrase failed",
+            "text": "Use **I'd like...** or **Can I have... please?**"
+          },
+          {
+            "when": "bill request failed",
+            "text": "Use **Can I have the bill, please?**"
+          }
+        ]
+      }
+    }
+  ]
+}

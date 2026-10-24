@@ -1,0 +1,415 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C02-L03",
+  "chapter_id": "A2-C02",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Talking About Him, Her and Them",
+  "learner_promise": "Talk about people clearly without repeating their names.",
+  "micro_objective": "Use object pronouns him, her and them after verbs, and hers in a short ownership contrast; no full pronoun table.",
+  "estimated_minutes": 9,
+  "support_range": ["S0", "S3"],
+  "target_language": {
+    "core": [
+      "him",
+      "her",
+      "them",
+      "hers (bounded ownership contrast)",
+      "I can talk to her about everything."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "mine / yours (C02)",
+    "cousin, neighbour, colleague, close friend (C02)",
+    "spend time with, get on well with (C02)",
+    "my / your / his / her + noun (A1-C06)",
+    "want to (A1-C22)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can talk about people with him, her and them.",
+    "recap": [
+      "Call him. Help her.",
+      "I see them every week.",
+      "I can talk to her about everything.",
+      "The red bag is hers."
+    ],
+    "next_preview": "Next: what to say when friends disagree.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C02-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 2 · Lesson 3",
+      "title": "Talking About Him, Her and Them",
+      "subtitle": "Small words that keep a story clear.",
+      "image": {
+        "id": "a2-c02-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "A person telling a lively story to a friend at a café table, pointing in different directions as if referring to different absent people. No text in the image.",
+        "characters": []
+      },
+      "features": [
+        "him · her · them",
+        "hers for things people own",
+        "Keep references clear"
+      ]
+    },
+    {
+      "id": "A2-C02-L03-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "A group chat",
+      "title": "Too many names!",
+      "context": "Mia reads a message from her cousin. The names repeat again and again — pronouns make it shorter.",
+      "image": {
+        "id": "a2-c02-l03-s02-chat",
+        "aspect": "3:2",
+        "brief": "Mia looking at her phone with a slightly amused expression, a long message visible as abstract speech bubbles. No text in the image.",
+        "characters": ["mia"]
+      },
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Listen to this: Sami calls Sami's cousin, then Sami helps Sami's cousin, then Sami and Sami's cousin cook...",
+          "audio": { "text": "Listen to this: Sami calls Sami's cousin, then Sami helps Sami's cousin, then Sami and Sami's cousin cook...", "speaker": "mia" }
+        },
+        {
+          "speaker": "leo",
+          "text": "Help! Just say: Sami calls his cousin and helps him.",
+          "audio": { "text": "Help! Just say: Sami calls his cousin and helps him.", "speaker": "leo" }
+        }
+      ]
+    },
+    {
+      "id": "A2-C02-L03-S03",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "him, her and them",
+      "explanation": "After a verb, use him for a man, her for a woman, and them for two or more people.",
+      "examples": [
+        {
+          "text": "That's Sami. I help him with English.",
+          "audio": { "text": "That's Sami. I help him with English.", "speaker": "narrator" },
+          "highlight": ["him"]
+        },
+        {
+          "text": "My cousin is great. I can talk to her about everything.",
+          "audio": { "text": "My cousin is great. I can talk to her about everything.", "speaker": "narrator" },
+          "highlight": ["her"]
+        },
+        {
+          "text": "My neighbours are kind. I see them every day.",
+          "audio": { "text": "My neighbours are kind. I see them every day.", "speaker": "narrator" },
+          "highlight": ["them"]
+        }
+      ],
+      "check": {
+        "prompt": "Maya helps Leo every week. Maya helps ___.",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "him",
+            "correct": true,
+            "feedback": "Yes. After the verb, Leo becomes **him**."
+          },
+          {
+            "text": "he",
+            "correct": false,
+            "feedback": "He starts a sentence. After a verb, use **him**."
+          },
+          {
+            "text": "his",
+            "correct": false,
+            "feedback": "His goes before a thing, like his bag. After a verb, use **him**."
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C02-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read the message. Who does them refer to?",
+      "context_lines": [
+        "\"Sami and Rana visit us every weekend. We really like them.\""
+      ],
+      "options": [
+        {
+          "text": "Sami and Rana",
+          "correct": true,
+          "feedback": "Yes. **Them** = the two people in the first sentence, Sami and Rana."
+        },
+        {
+          "text": "the weekends",
+          "correct": false,
+          "feedback": "You like people here, not days. **Them** = Sami and Rana."
+        },
+        {
+          "text": "only Rana",
+          "correct": false,
+          "feedback": "For one woman you'd say her. **Them** = Sami and Rana."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L03-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the words in order.",
+      "mode": "words",
+      "items": ["about", "can", "talk", "I", "her", "everything", "to"],
+      "correct_orders": [
+        ["I", "can", "talk", "to", "her", "about", "everything"]
+      ],
+      "feedback_correct": "Yes. **I can talk to her about everything.**",
+      "feedback_incorrect": "The order is: **I can talk to her about everything.**",
+      "stage_labels": []
+    },
+    {
+      "id": "A2-C02-L03-S06",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "her bag or hers?",
+      "explanation": "Her goes before the thing. Hers stands alone, like mine and yours.",
+      "examples": [
+        {
+          "text": "That's her bag.",
+          "audio": { "text": "That's her bag.", "speaker": "narrator" },
+          "highlight": ["her bag"]
+        },
+        {
+          "text": "The red bag is hers.",
+          "audio": { "text": "The red bag is hers.", "speaker": "narrator" },
+          "highlight": ["hers"]
+        }
+      ],
+      "check": {
+        "prompt": "The blue phone belongs to Rana. Which sentence is right?",
+        "stimulus": null,
+        "options": [
+          {
+            "text": "The blue phone is hers.",
+            "correct": true,
+            "feedback": "Yes. Alone at the end, use **hers**."
+          },
+          {
+            "text": "The blue phone is her.",
+            "correct": false,
+            "feedback": "Her needs a thing after it. Alone, use **hers**: **The blue phone is hers.**"
+          },
+          {
+            "text": "The blue phone is she.",
+            "correct": false,
+            "feedback": "She is for the person doing something. For owning, say: **The blue phone is hers.**"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A2-C02-L03-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Link the verb and the pronoun",
+      "instruction": "Him and her join the verb before them. Listen and repeat.",
+      "model": {
+        "text": "Call him. Help her. I see them every week.",
+        "audio": { "text": "Call him. Help her. I see them every week.", "speaker": "narrator" }
+      },
+      "focus": {
+        "kind": "linking",
+        "marked_text": "Call_him. Help_her. I see_them every week."
+      },
+      "tip": "Don't stop between the verb and him or her — they run together.",
+      "record": true,
+      "accepted": [
+        "Call him. Help her. I see them every week."
+      ],
+      "feedback_clear": "Good. The verb and pronoun ran together naturally.",
+      "near_misses": [
+        {
+          "pattern": "Call him. Help her.",
+          "feedback": "Good. Add the last part: **Call him. Help her. I see them every week.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Call him. Help her. I see them every week.**"
+    },
+    {
+      "id": "A2-C02-L03-S08",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen carefully. Who does Leo want you to call?",
+      "stimulus": {
+        "audio": { "text": "Rana knows the answer. Call her, please — not Sami.", "speaker": "leo" }
+      },
+      "options": [
+        {
+          "text": "Rana",
+          "correct": true,
+          "feedback": "Yes. **Call her** — her is Rana."
+        },
+        {
+          "text": "Sami",
+          "correct": false,
+          "feedback": "Leo says not Sami. **Call her** means Rana."
+        },
+        {
+          "text": "Rana and Sami",
+          "correct": false,
+          "feedback": "That would be call them. **Call her** means only Rana."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L03-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "No names twice",
+      "situation": "Your friends Sami and Rana are at the park. You want to meet your friends at the park.",
+      "partner": {
+        "audio": { "text": "Sami and Rana are at the park. What do you want to do?", "speaker": "mia" }
+      },
+      "prompt": "Answer with them instead of the names.",
+      "support": {
+        "kind": "frame",
+        "text": "I want to meet ___ at the park."
+      },
+      "secondary_text": "One pronoun replaces both names.",
+      "accepted": [
+        "I want to meet them [at the park].",
+        "I want to see them [at the park]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I want to meet Sami and Rana [at the park].",
+          "feedback": "Mia just said the names — replace them: **I want to meet them at the park.**"
+        },
+        {
+          "pattern": "I want to meet (him|her) [at the park].",
+          "feedback": "Two people, so use them: **I want to meet them at the park.**"
+        }
+      ],
+      "feedback_success": "Great. One small word, and everyone knows who you mean.",
+      "feedback_no_match": "Try: **I want to meet them at the park.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C02-L03-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Your cousin, your neighbours",
+      "situation": "Mia asks about your cousin and your neighbours. Answer with pronouns, not names.",
+      "goal": "Use her or him for one person and them for your neighbours.",
+      "phrase_bank": [
+        "I can talk to her about everything.",
+        "I see them every week."
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Do you get on well with your cousin?",
+          "audio": { "text": "Do you get on well with your cousin?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "answer about the cousin with a pronoun",
+            "required": true,
+            "accepted": [
+              "Yes, I can talk to (her|him) about everything.",
+              "Yes, I get on [really] well with (her|him).",
+              "Yes, I spend a lot of time with (her|him)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Add a sentence with him or her: **Yes, I can talk to her about everything.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, I can talk to her about everything.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "And your neighbours?",
+          "audio": { "text": "And your neighbours?", "speaker": "mia" }
+        },
+        {
+          "learner": {
+            "move": "answer about the neighbours with them",
+            "required": true,
+            "accepted": [
+              "I see them every (day|week).",
+              "I get on [really] well with them.",
+              "I [sometimes] help them [with the garden]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I see him every (day|week).",
+                "feedback": "Neighbours are more than one person: **I see them every week.**"
+              }
+            ],
+            "feedback_no_match": "Use them: **I see them every week.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "You know a lot of nice people!",
+          "audio": { "text": "You know a lot of nice people!", "speaker": "mia" }
+        }
+      ],
+      "feedback_success": "Great. You talked about different people without repeating one name.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

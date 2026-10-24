@@ -1,0 +1,321 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L01",
+  "chapter_id": "A1-C22",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Checking If Someone Is Free",
+  "learner_promise": "Ask whether someone is free and answer simply.",
+  "micro_objective": "Use Are you free tonight/tomorrow/on Saturday? with I'm free / I'm busy.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "free",
+      "busy",
+      "tonight",
+      "tomorrow",
+      "Are you free tonight?",
+      "Are you free tomorrow?",
+      "Are you free on Saturday?",
+      "Yes, I am.",
+      "Sorry, I'm busy."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "today",
+    "tomorrow",
+    "Saturday",
+    "tonight"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can check whether someone is available for a simple plan.",
+    "recap": [
+      "Are you free tomorrow?",
+      "Yes, I am.",
+      "Sorry, I'm busy."
+    ],
+    "next_preview": "Next: suggest something to do together.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 22 · Lesson 1",
+      "title": "Checking If Someone Is Free",
+      "subtitle": "Start a plan by checking another person's availability.",
+      "image": {
+        "id": "a1-c22-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo checking their phones while chatting casually about plans, with a simple calendar-like visual cue in the background but no readable dates or text. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Ask Are you free...?",
+        "Use tonight and tomorrow",
+        "Say free or busy"
+      ]
+    },
+    {
+      "id": "A1-C22-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Are you free tomorrow?",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Are you free tomorrow?",
+          "audio": {
+            "text": "Are you free tomorrow?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Are you free tomorrow?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Are you free tonight?",
+          "audio": {
+            "text": "Are you free tonight?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Sorry, I'm busy.",
+          "audio": {
+            "text": "Sorry, I'm busy.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "busy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C22-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Free or busy?",
+      "items": [
+        {
+          "label": "available",
+          "text": "I'm free.",
+          "audio": {
+            "text": "I'm free.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "not available",
+          "text": "I'm busy.",
+          "audio": {
+            "text": "I'm busy.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **free** when you can make a plan and **busy** when you cannot."
+    },
+    {
+      "id": "A1-C22-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know if someone can meet tomorrow. What do you ask?",
+      "options": [
+        {
+          "text": "Are you free tomorrow?",
+          "correct": true,
+          "feedback": "Yes. This checks availability."
+        },
+        {
+          "text": "Where are you tomorrow?",
+          "correct": false,
+          "feedback": "That asks about location, not availability."
+        },
+        {
+          "text": "Do you like tomorrow?",
+          "correct": false,
+          "feedback": "Use **Are you free tomorrow?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Is Mia free?",
+      "stimulus": {
+        "audio": {
+          "text": "Are you free on Saturday? Sorry, I'm busy.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "no",
+          "correct": true,
+          "feedback": "Correct. Mia says **I'm busy.**"
+        },
+        {
+          "text": "yes",
+          "correct": false,
+          "feedback": "Mia says **I'm busy.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the question smooth",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Are you free tomorrow?",
+        "audio": {
+          "text": "Are you free tomorrow?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "linking",
+        "marked_text": "Are_you free tomorrow?"
+      },
+      "tip": "Keep **Are you** connected and make **free** clear.",
+      "record": true,
+      "accepted": [
+        "Are you free tomorrow?"
+      ],
+      "feedback_clear": "Good. The question sounded smooth and clear.",
+      "near_misses": [
+        {
+          "pattern": "You free tomorrow?",
+          "feedback": "Use the full question: **Are you free tomorrow?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Are you free tomorrow?**"
+    },
+    {
+      "id": "A1-C22-L01-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Check two times",
+      "situation": "Ask Leo about tomorrow and Saturday.",
+      "goal": "Check two possible times.",
+      "phrase_bank": [
+        "Are you free tomorrow?",
+        "Are you free on Saturday?",
+        "Yes, I am.",
+        "Sorry, I'm busy."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask tomorrow",
+            "required": true,
+            "accepted": [
+              "Are you free tomorrow?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You free tomorrow?",
+                "feedback": "Use **Are you free tomorrow?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you free tomorrow?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Sorry, I'm busy.",
+          "audio": {
+            "text": "Sorry, I'm busy.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Saturday",
+            "required": true,
+            "accepted": [
+              "Are you free on Saturday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Are you free Saturday?",
+                "feedback": "Use **on Saturday**: **Are you free on Saturday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you free on Saturday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "feedback_success": "Great. You checked two possible times.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

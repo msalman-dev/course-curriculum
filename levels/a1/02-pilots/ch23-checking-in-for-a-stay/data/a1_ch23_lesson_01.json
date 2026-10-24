@@ -1,0 +1,354 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C23-L01",
+  "chapter_id": "A1-C23",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Arriving at Reception",
+  "learner_promise": "Start a simple check-in and say you have a reservation.",
+  "micro_objective": "Use I'd like to check in, please; I have a reservation; and It's under {name}.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "reception",
+      "check in",
+      "reservation",
+      "I'd like to check in, please.",
+      "I have a reservation.",
+      "It's under {name}."
+    ],
+    "exposure": [
+      "What name is it under?"
+    ]
+  },
+  "recycled_language": [
+    "I'd like..., please.",
+    "My name is {name}."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can start a simple hotel check-in and give the reservation name.",
+    "recap": [
+      "I'd like to check in, please.",
+      "I have a reservation.",
+      "It's under..."
+    ],
+    "next_preview": "Next: confirm the stay details and get the room key.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C23-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 23 · Lesson 1",
+      "title": "Arriving at Reception",
+      "subtitle": "Use short phrases to start your check-in.",
+      "image": {
+        "id": "a1-c23-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A calm hotel reception desk with Maya arriving with a small travel bag and Alex behind the desk as receptionist. Use approved character references. No readable signs, forms, room numbers, logos, or text. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      },
+      "features": [
+        "Say you want to check in",
+        "Say you have a reservation",
+        "Give the reservation name"
+      ]
+    },
+    {
+      "id": "A1-C23-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At reception",
+      "instruction": "Listen to Maya start her check-in.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'd like to check in, please.",
+          "audio": {
+            "text": "I'd like to check in, please.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "check in"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "I have a reservation.",
+          "audio": {
+            "text": "I have a reservation.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "reservation"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "What name is it under?",
+          "audio": {
+            "text": "What name is it under?",
+            "speaker": "alex"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C23-L01-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "You already booked the stay",
+      "target": {
+        "text": "reservation",
+        "audio": {
+          "text": "reservation",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "a room or service you booked before you arrived",
+      "example": {
+        "text": "I have a reservation.",
+        "audio": {
+          "text": "I have a reservation.",
+          "speaker": "maya"
+        }
+      },
+      "note": "You do not need to explain the booking details yet."
+    },
+    {
+      "id": "A1-C23-L01-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Start the check-in",
+      "items": [
+        {
+          "label": "what you want to do",
+          "text": "I'd like to check in, please.",
+          "audio": {
+            "text": "I'd like to check in, please.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "your booking",
+          "text": "I have a reservation.",
+          "audio": {
+            "text": "I have a reservation.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "These two short phrases tell reception why you are there."
+    },
+    {
+      "id": "A1-C23-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You already booked a room. Which sentence fits?",
+      "options": [
+        {
+          "text": "I have a reservation.",
+          "correct": true,
+          "feedback": "Yes. This tells reception that you already booked."
+        },
+        {
+          "text": "I have a menu.",
+          "correct": false,
+          "feedback": "A menu is used in a café or restaurant."
+        },
+        {
+          "text": "I have a ticket.",
+          "correct": false,
+          "feedback": "A ticket is for travel or entry, not a hotel booking."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C23-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the check-in request smooth",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I'd like to check in, please.",
+        "audio": {
+          "text": "I'd like to check in, please.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "chunking",
+        "marked_text": "I'd like to check in | please."
+      },
+      "tip": "Say the request as one smooth phrase, then add please.",
+      "record": true,
+      "accepted": [
+        "I'd like to check in, please."
+      ],
+      "feedback_clear": "Good. The request sounded clear and polite.",
+      "near_misses": [
+        {
+          "pattern": "Check in please.",
+          "feedback": "Practise the full request: **I'd like to check in, please.**"
+        }
+      ],
+      "feedback_no_match": "Say: **I'd like to check in, please.**"
+    },
+    {
+      "id": "A1-C23-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Start your check-in",
+      "situation": "You have an imaginary reservation at a hotel.",
+      "partner": {
+        "audio": {
+          "text": "Hello. Can I help you?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Say what you want to do.",
+      "support": {
+        "kind": "frame",
+        "text": "I'd like to ___, please."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I'd like to check in, please.",
+        "I would like to check in, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Check in, please.",
+          "feedback": "Use the full request: **I'd like to check in, please.**"
+        }
+      ],
+      "feedback_success": "Good. You started the check-in politely.",
+      "feedback_no_match": "Say: **I'd like to check in, please.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C23-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Give your reservation details",
+      "situation": "Use an imaginary reservation and your own or an imaginary name.",
+      "goal": "Say you have a reservation and give the name.",
+      "phrase_bank": [
+        "I have a reservation.",
+        "It's under...",
+        "My name is..."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Do you have a reservation?",
+          "audio": {
+            "text": "Do you have a reservation?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm reservation",
+            "required": true,
+            "accepted": [
+              "I have a reservation.",
+              "Yes, I do. I have a reservation.",
+              "Yes, I do."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Reservation.",
+                "feedback": "Use a full phrase: **I have a reservation.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I have a reservation.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "What name is it under?",
+          "audio": {
+            "text": "What name is it under?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give reservation name",
+            "required": true,
+            "accepted": [
+              "It's under {name}.",
+              "It is under {name}.",
+              "My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Under {name}.",
+                "feedback": "Use a full phrase: **It's under Sami.** Use your own name."
+              }
+            ],
+            "feedback_no_match": "Say: **It's under Sami.** Use your own name.",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You gave the key reservation information.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "DE-A1-C01-L04",
+  "chapter_id": "DE-A1-C01",
+  "position": 4,
+  "kind": "lesson",
+  "title": "One evening, two conversations",
+  "learner_promise": "Talk to a friend and to Herr Demir, and choose du or Sie.",
+  "micro_objective": "Combine greeting, name exchange, how are you and goodbye in two conversations, switching between du and Sie.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Hallo! (C01)",
+    "Guten Tag! (C01)",
+    "Ich heiße … (C01)",
+    "Wie heißt du? (C01)",
+    "Wie heißen Sie? (C01)",
+    "Wie geht's? (C01)",
+    "Wie geht es Ihnen? (C01)",
+    "Gut, danke. Und dir? / Und Ihnen? (C01)",
+    "Freut mich. (C01)",
+    "Tschüss! / Auf Wiedersehen! (C01)"
+  ],
+  "completion": {
+    "title": "Sehr gut!",
+    "ability": "You can switch between du and Sie in short conversations.",
+    "recap": [
+      "du with friends: Hallo! · Und dir? · Tschüss!",
+      "Sie in formal situations: Guten Tag! · Und Ihnen? · Auf Wiedersehen!"
+    ],
+    "next_preview": "Next: your Chapter 1 checkpoint.",
+    "cta": "Continue to the checkpoint"
+  },
+  "screens": [
+    {
+      "id": "DE-A1-C01-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 4",
+      "title": "One evening, two conversations",
+      "subtitle": "Talk to a friend and to Herr Demir, and choose du or Sie.",
+      "image": {
+        "id": "de-a1-c01-l04-s01-two-scenes",
+        "aspect": "3:2",
+        "brief": "Split scene in the course building in the evening. Left: the course café, where Mateo (29, slim, short dark curly hair, short beard, warm medium-brown skin, glasses, mustard jumper over a white T-shirt, dark jeans) and Lena (24, fair skin with freckles, reddish-blond hair in a high ponytail, forest-green work overshirt, grey T-shirt) wave hello casually. Right: the course office, where Herr Demir (47, tall, short black hair greying at the temples, trimmed moustache, olive skin, charcoal knit over a light-blue shirt, lanyard badge without readable text) stands politely at his desk. The contrast between a relaxed friendly scene and a formal office scene is clear. Modern editorial learning-app illustration, adult proportions, simple background, no logos. No text in the image.",
+        "characters": [
+          "mateo",
+          "lena",
+          "demir"
+        ]
+      },
+      "features": [
+        "Listen: du or Sie?",
+        "Write a short reply",
+        "Two conversations"
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Who is Mateo talking to?",
+      "stimulus": {
+        "audio": {
+          "text": "Guten Abend! Wie geht es Ihnen?",
+          "speaker": "mateo"
+        }
+      },
+      "options": [
+        {
+          "text": "Herr Demir",
+          "correct": true,
+          "feedback": "Yes. **Wie geht es Ihnen**? uses Sie. Mateo is talking to Herr Demir."
+        },
+        {
+          "text": "A friend",
+          "correct": false,
+          "feedback": "With a friend Mateo says **Wie geht's**? Here he says **Wie geht es Ihnen**?, so he's talking to Herr Demir."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the formal question.",
+      "mode": "words",
+      "items": [
+        "es",
+        "Ihnen",
+        "Wie",
+        "?",
+        "geht"
+      ],
+      "correct_orders": [
+        [
+          "Wie",
+          "geht",
+          "es",
+          "Ihnen",
+          "?"
+        ]
+      ],
+      "feedback_correct": "Correct: **Wie geht es Ihnen**?",
+      "feedback_incorrect": "Not quite. The question is **Wie geht es Ihnen**?"
+    },
+    {
+      "id": "DE-A1-C01-L04-S04",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Reply to Mateo",
+      "prompt": "Before class, Mateo writes in the course chat. Answer him and ask back.",
+      "stimulus": {
+        "text": "Hallo! Wie geht's? :)"
+      },
+      "support": {
+        "kind": "frame",
+        "text": "Gut, danke. Und dir?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "[Hallo, Mateo!] Gut, danke. Und dir?",
+        "[Hallo!] (Danke, gut|Sehr gut, danke|Super, danke|Es geht). Und dir?",
+        "[Hallo!] (Gut|Sehr gut|Super). Und dir?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[Hallo!] (Gut|Sehr gut|Super)[, danke].",
+          "feedback": "Good. Now ask back: **Gut, danke. Und dir?**"
+        },
+        {
+          "pattern": "[Hallo!] (Gut|Sehr gut)[, danke]. Und Ihnen?",
+          "feedback": "Mateo is a classmate, so write **Und dir**?: **Gut, danke. Und dir?**"
+        }
+      ],
+      "feedback_success": "Nice. A friendly reply.",
+      "allow_retry": true,
+      "feedback_no_match": "Answer and ask back: **Gut, danke. Und dir?**"
+    },
+    {
+      "id": "DE-A1-C01-L04-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation Practice",
+      "scenario_id": "DE-A1-C01-AI-01",
+      "useful_language": [
+        "Gut, danke. Und dir?",
+        "Hallo! Ich heiße …",
+        "Wie heißt du?",
+        "Freut mich.",
+        "Tschüss!"
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L04-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "DE-A1-C01-AI-01"
+    },
+    {
+      "id": "DE-A1-C01-L04-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation Practice",
+      "scenario_id": "DE-A1-C01-AI-02",
+      "useful_language": [
+        "Guten Tag!",
+        "Ich heiße …",
+        "Gut, danke. Und Ihnen?",
+        "Auf Wiedersehen!"
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L04-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "DE-A1-C01-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "DE-A1-C01-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Conversation Practice: before class",
+      "situation": "Before class you're in the course café. Mateo is there with his flatmate, who walked him to the course and is about to leave. You haven't met her before.",
+      "learner_role": "You are Mateo's classmate.",
+      "goal": "Answer Mateo, meet his flatmate, and say goodbye when she leaves.",
+      "characters": [
+        {
+          "id": "mateo",
+          "role": "Your classmate. Friendly and relaxed."
+        },
+        {
+          "id": "lena",
+          "role": "Mateo's flatmate. You meet her for the first time."
+        }
+      ],
+      "support_level": "S3",
+      "register": "du",
+      "allowed_language": [
+        "Hallo!",
+        "Wie geht's?",
+        "Gut, danke. Und dir?",
+        "Ich heiße …",
+        "Wie heißt du?",
+        "Freut mich.",
+        "Tschüss!"
+      ],
+      "forbidden_topics": [
+        "countries",
+        "jobs",
+        "numbers",
+        "spelling"
+      ],
+      "turns": [
+        {
+          "speaker": "mateo",
+          "text": "Hallo! Wie geht's?",
+          "audio": {
+            "text": "Hallo! Wie geht's?",
+            "speaker": "mateo"
+          },
+          "move": "ask how the learner is"
+        },
+        {
+          "learner": {
+            "move": "answer and ask back",
+            "required": true,
+            "accepted": [
+              "Gut, danke. Und dir?",
+              "[Hallo!] (Danke, gut|Sehr gut, danke|Super, danke|Es geht). Und dir?",
+              "[Hallo!] (Gut|Sehr gut|Super)[, danke]. Und dir?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Hallo!] (Gut|Sehr gut|Super)[, danke].",
+                "feedback": "Good. Now ask Mateo back: **Gut, danke. Und dir?**"
+              },
+              {
+                "pattern": "[Hallo!] (Gut|Sehr gut)[, danke]. Und Ihnen?",
+                "feedback": "Mateo is a classmate, so use **Und dir**?: **Gut, danke. Und dir?**"
+              },
+              {
+                "pattern": "[Hallo!] (Gut|Sehr gut)[, danke]. Und du?",
+                "feedback": "After **Wie geht's**? ask back with **Und dir**?: **Gut, danke. Und dir?**"
+              }
+            ],
+            "feedback_no_match": "Answer and ask back: **Gut, danke. Und dir?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mateo",
+          "text": "Super, danke!",
+          "audio": {
+            "text": "Super, danke!",
+            "speaker": "mateo"
+          },
+          "move": "answer"
+        },
+        {
+          "speaker": "lena",
+          "text": "Hallo!",
+          "audio": {
+            "text": "Hallo!",
+            "speaker": "lena"
+          },
+          "move": "greet"
+        },
+        {
+          "learner": {
+            "move": "greet and ask her name",
+            "required": true,
+            "accepted": [
+              "Hallo! Ich heiße {name}. Wie heißt du?",
+              "[Hallo!] (Ich heiße|Ich bin|Mein Name ist) {name}. (Wie heißt du|Und du)?",
+              "[Hallo!] Wie heißt du?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Hallo!] (Ich heiße|Ich bin|Mein Name ist) {name}.",
+                "feedback": "Good. Now ask her name: **Hallo! Ich heiße Anna. Wie heißt du?**"
+              },
+              {
+                "pattern": "[(Hallo|Guten Abend)!] [(Ich heiße|Ich bin) {name}.] Wie heißen Sie?",
+                "feedback": "She's your age and Mateo's friend, so use **du**: **Hallo! Ich heiße Anna. Wie heißt du?**"
+              },
+              {
+                "pattern": "[Hallo!] Wie geht's?",
+                "feedback": "You're meeting her for the first time. Ask her name: **Hallo! Wie heißt du?**"
+              }
+            ],
+            "feedback_no_match": "Greet her and ask her name: **Hallo! Ich heiße Anna. Wie heißt du?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "lena",
+          "text": "Ich bin Lena. Freut mich!",
+          "audio": {
+            "text": "Ich bin Lena. Freut mich!",
+            "speaker": "lena"
+          },
+          "move": "give name"
+        },
+        {
+          "learner": {
+            "move": "respond",
+            "required": false,
+            "accepted": [
+              "Freut mich, Lena.",
+              "Freut mich.",
+              "Danke, freut mich."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tschüss.",
+                "feedback": "Not yet. First answer: **Freut mich.**"
+              },
+              {
+                "pattern": "Wie heißt du?",
+                "feedback": "She just told you: Lena. Answer: **Freut mich.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Freut mich.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "lena",
+          "text": "Tschüss!",
+          "audio": {
+            "text": "Tschüss!",
+            "speaker": "lena"
+          },
+          "move": "leave"
+        },
+        {
+          "learner": {
+            "move": "say goodbye",
+            "required": true,
+            "accepted": [
+              "Tschüss, Lena!",
+              "Tschüss!",
+              "Tschüss, tschüss!"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Auf Wiedersehen[, Lena].",
+                "feedback": "With a friend, **Tschüss!** is more natural: **Tschüss, Lena!**"
+              },
+              {
+                "pattern": "(Hallo|Guten Abend).",
+                "feedback": "She's leaving. Say goodbye: **Tschüss, Lena!**"
+              }
+            ],
+            "feedback_no_match": "Say goodbye: **Tschüss, Lena!**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses Sie with Mateo or Lena",
+          "response": "near miss: hint to use du with classmates and friends"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "answered Wie geht's? and asked back with Und dir?",
+        "asked Lena's name before she gave it",
+        "said goodbye with Tschüss"
+      ],
+      "not_required": [
+        "Freut mich."
+      ],
+      "feedback_success": "Great. You talked to Mateo and met Lena, all with du.",
+      "feedback_examples": {
+        "strength": [
+          "You used du with a friend and asked her name."
+        ],
+        "improvement": [
+          {
+            "when": "learner used Sie with friends",
+            "text": "With friends and classmates use **du**: **Wie heißt du?**"
+          },
+          {
+            "when": "learner did not ask back",
+            "text": "Answer, then ask back: **Gut, danke. Und dir?**"
+          }
+        ]
+      }
+    },
+    {
+      "id": "DE-A1-C01-AI-02",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Conversation Practice: at the office",
+      "situation": "Before class you go to the course office. Herr Demir is checking names on the course list.",
+      "learner_role": "You are a new student on the course.",
+      "goal": "Greet Herr Demir, give your name, answer his question, and say goodbye.",
+      "characters": [
+        {
+          "id": "demir",
+          "role": "Course coordinator. Polite and professional."
+        }
+      ],
+      "support_level": "S3",
+      "register": "Sie",
+      "allowed_language": [
+        "Guten Tag!",
+        "Ich heiße …",
+        "Wie geht es Ihnen?",
+        "Gut, danke. Und Ihnen?",
+        "Auf Wiedersehen!"
+      ],
+      "forbidden_topics": [
+        "countries",
+        "jobs",
+        "numbers",
+        "spelling"
+      ],
+      "turns": [
+        {
+          "speaker": "demir",
+          "text": "Guten Tag! Wie heißen Sie?",
+          "audio": {
+            "text": "Guten Tag! Wie heißen Sie?",
+            "speaker": "demir"
+          },
+          "move": "greet and ask the name"
+        },
+        {
+          "learner": {
+            "move": "greet and give name",
+            "required": true,
+            "accepted": [
+              "Guten Tag, Herr Demir! Ich heiße {name}.",
+              "Guten Tag! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+              "[Guten Tag, Herr Demir!] (Ich heiße|Ich bin|Mein Name ist) {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Hallo! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+                "feedback": "Herr Demir is formal, so greet with **Guten Tag**: **Guten Tag! Ich heiße Anna.**"
+              },
+              {
+                "pattern": "[Guten Tag!] (Ich heiße|Ich bin|Mein Name ist) {name}. (Und du|Wie heißt du)?",
+                "feedback": "Herr Demir is formal, and he asked you. Just give your name: **Guten Tag! Ich heiße Anna.**"
+              },
+              {
+                "pattern": "{name}.",
+                "feedback": "Say the whole sentence: **Guten Tag! Ich heiße Anna.**"
+              }
+            ],
+            "feedback_no_match": "Greet him and give your name: **Guten Tag! Ich heiße Anna.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "demir",
+          "text": "Danke. Wie geht es Ihnen?",
+          "audio": {
+            "text": "Danke. Wie geht es Ihnen?",
+            "speaker": "demir"
+          },
+          "move": "ask how the learner is"
+        },
+        {
+          "learner": {
+            "move": "answer and ask back",
+            "required": true,
+            "accepted": [
+              "Gut, danke. Und Ihnen?",
+              "(Danke, gut|Sehr gut, danke|Es geht). Und Ihnen?",
+              "(Gut|Sehr gut)[, danke]. Und Ihnen?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Gut|Sehr gut)[, danke]. Und dir?",
+                "feedback": "Herr Demir is formal, so use **Und Ihnen**?: **Gut, danke. Und Ihnen?**"
+              },
+              {
+                "pattern": "(Gut|Sehr gut)[, danke].",
+                "feedback": "Good. Now ask him back: **Gut, danke. Und Ihnen?**"
+              },
+              {
+                "pattern": "(Gut|Sehr gut)[, danke]. Und Sie?",
+                "feedback": "After **Wie geht es Ihnen**? ask back with **Und Ihnen**?: **Gut, danke. Und Ihnen?**"
+              }
+            ],
+            "feedback_no_match": "Answer and ask back: **Gut, danke. Und Ihnen?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "demir",
+          "text": "Gut, danke. Auf Wiedersehen!",
+          "audio": {
+            "text": "Gut, danke. Auf Wiedersehen!",
+            "speaker": "demir"
+          },
+          "move": "say goodbye"
+        },
+        {
+          "learner": {
+            "move": "say goodbye",
+            "required": true,
+            "accepted": [
+              "Auf Wiedersehen, Herr Demir!",
+              "Auf Wiedersehen!",
+              "Danke! Auf Wiedersehen!"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tschüss[, Herr Demir].",
+                "feedback": "Herr Demir is formal. Say **Auf Wiedersehen!**"
+              },
+              {
+                "pattern": "Guten Tag.",
+                "feedback": "That's a greeting. To say goodbye: **Auf Wiedersehen!**"
+              }
+            ],
+            "feedback_no_match": "Say goodbye politely: **Auf Wiedersehen!**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses du with Herr Demir",
+          "response": "near miss: hint to use Sie in formal situations"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "greeted formally and gave a name",
+        "answered Wie geht es Ihnen? and asked back with Und Ihnen?",
+        "said goodbye with Auf Wiedersehen"
+      ],
+      "feedback_success": "Very good. You talked to Herr Demir politely, with Sie.",
+      "feedback_examples": {
+        "strength": [
+          "You used Sie with Herr Demir from greeting to goodbye."
+        ],
+        "improvement": [
+          {
+            "when": "learner used du forms",
+            "text": "With Herr Demir use **Sie**: **Gut, danke. Und Ihnen?**"
+          },
+          {
+            "when": "learner said Tschüss",
+            "text": "In formal situations say **Auf Wiedersehen!**"
+          }
+        ]
+      }
+    }
+  ]
+}

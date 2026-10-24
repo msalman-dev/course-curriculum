@@ -1,0 +1,572 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C16-L05",
+  "chapter_id": "A2-C16",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Resolving a Booking Problem",
+  "learner_promise": "Use a new confirmation to correct a room mismatch and confirm the solution.",
+  "micro_objective": "Use a new confirmation to correct a room mismatch and confirm the solution.",
+  "estimated_minutes": 10,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C23: checking in and basic hotel interaction",
+      "A2-C09: polite requests and resolving service problems",
+      "A2-C11: comparing options for a need",
+      "C16-L01: comparing room features and choosing a room",
+      "C16-L02: confirmation, nights, check-in/out",
+      "C16-L03: naming a room problem and requesting a practical fix"
+    ]
+  },
+  "recycled_language": [
+    "A1-C23: checking in and basic hotel interaction",
+    "A2-C09: polite requests and resolving service problems",
+    "A2-C11: comparing options for a need",
+    "C16-L01: comparing room features and choosing a room",
+    "C16-L02: confirmation, nights, check-in/out",
+    "C16-L03: naming a room problem and requesting a practical fix"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Use a new confirmation to correct a room mismatch and confirm the solution.",
+    "recap": [],
+    "next_preview": "Chapter 17 — Improving Your Lifestyle and Giving Advice",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C16-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different guesthouse, a different booking",
+      "subtitle": "Read your reservation, check the room offered and agree on a workable solution.",
+      "body": "You are arriving at Willow Guesthouse for two nights. You reserved a double room with Wi-Fi, but reception has prepared a single room. Read the fresh information carefully and use it to solve the problem."
+    },
+    {
+      "id": "A2-C16-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Willow Guesthouse",
+      "title": "What did you book?",
+      "context": "You booked a quiet double room with Wi-Fi from 21 May to 23 May. You need Wi-Fi to finish work tonight. At reception, the desk note shows a single room. Alex says a double room without Wi-Fi is ready now; a double room with Wi-Fi is ready at 6 p.m. Today is 21 May at 4 p.m.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "A double room without Wi-Fi is ready now. A double room with Wi-Fi will be ready at six.",
+          "audio": {
+            "text": "A double room without Wi-Fi is ready now. A double room with Wi-Fi will be ready at six.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c16-l05-s02-guesthouse",
+        "aspect": "3:2",
+        "brief": "Unfamiliar countryside guesthouse reception, Alex showing a blank booking card across a wooden counter, one guest with a laptop bag, soft late-afternoon light; two room keys behind desk, no written signs or room numbers. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C16-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "READ BOTH NOTES\nYour confirmation: 21–23 May · two nights · quiet DOUBLE room · Wi-Fi included\nReception room note: 21–23 May · two nights · SINGLE room · Wi-Fi not included\n\nWhich part of the room booking is wrong?",
+      "options": [
+        {
+          "text": "The room type and Wi-Fi do not match.",
+          "correct": true,
+          "feedback": "Correct — the confirmation says double with Wi-Fi, but the assigned room is single without it."
+        },
+        {
+          "text": "The departure date is two days too early.",
+          "correct": false,
+          "feedback": "Both notes show 23 May as check-out."
+        },
+        {
+          "text": "The booking is only for one night.",
+          "correct": false,
+          "feedback": "Both notes say two nights."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You need a double room WITH Wi-Fi. Reception has two options. Which option fits your needs?",
+      "options": [
+        {
+          "text": "Wait until 6 p.m. for the double room with Wi-Fi.",
+          "correct": true,
+          "feedback": "Yes — this option keeps both the room type and needed connection."
+        },
+        {
+          "text": "Take the double room without Wi-Fi now.",
+          "correct": false,
+          "feedback": "That room does not have the Wi-Fi you need."
+        },
+        {
+          "text": "Keep the single room without Wi-Fi.",
+          "correct": false,
+          "feedback": "That matches neither the type nor the feature you booked."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Make a polite request to correct the room assignment.",
+      "mode": "words",
+      "items": [
+        "my",
+        "room,",
+        "please?",
+        "Could",
+        "you",
+        "change"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "change",
+          "my",
+          "room,",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could you change my room, please?**",
+      "feedback_incorrect": "Use this order: **Could you change my room, please?**"
+    },
+    {
+      "id": "A2-C16-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence explains the mismatch clearly and politely?",
+      "options": [
+        {
+          "text": "I booked a double room with Wi-Fi, but this is a single room.",
+          "correct": true,
+          "feedback": "Exactly — it states the expected room and the actual problem."
+        },
+        {
+          "text": "I want to buy a new jacket, please.",
+          "correct": false,
+          "feedback": "This is not a clothing purchase."
+        },
+        {
+          "text": "Breakfast is my problem and the date is wrong.",
+          "correct": false,
+          "feedback": "The booking dates match; the room and Wi-Fi do not."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C16-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Correct the reservation",
+      "scenario_id": "A2-C16-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C16-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C16-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C16-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "Room type problem at Willow Guesthouse",
+      "situation": "Fresh reservation: 21–23 May, double with Wi-Fi for two nights. Assigned room is single without Wi-Fi. Reception has a double without Wi-Fi now, or a double with Wi-Fi at six. The guest needs Wi-Fi.",
+      "learner_role": "Guest checking in with a booking confirmation.",
+      "goal": "State the expected room, identify the mismatch, politely ask for the correct room, choose the workable time and confirm check-out.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "The receptionist, who checks room bookings and offers practical solutions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "double room",
+        "single room",
+        "Wi-Fi",
+        "two nights",
+        "21 May",
+        "23 May",
+        "at six",
+        "booking",
+        "could you",
+        "check out"
+      ],
+      "forbidden_topics": [
+        "legal compensation disputes",
+        "advanced hotel policy",
+        "unrestricted live AI dialogue"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Good afternoon. Your room is ready. Can you tell me what your booking says?",
+          "audio": {
+            "text": "Good afternoon. Your room is ready. Can you tell me what your booking says?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "state the double room booking and Wi-Fi",
+            "required": true,
+            "accepted": [
+              "My booking is for a double room with Wi-Fi for two nights.",
+              "I reserved a quiet double room with Wi-Fi for two nights.",
+              "I booked a double room with Wi-Fi from 21 May to 23 May."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I asked for a single room with no Wi-Fi.",
+                "feedback": "The confirmation says double with Wi-Fi: **My booking is for a double room with Wi-Fi for two nights.**"
+              },
+              {
+                "pattern": "I need two single rooms.",
+                "feedback": "You booked one double room: **I reserved a quiet double room with Wi-Fi for two nights.**"
+              }
+            ],
+            "feedback_no_match": "For example: **My booking is for a double room with Wi-Fi for two nights.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "The room I have here is a single room. Is that a problem?",
+          "audio": {
+            "text": "The room I have here is a single room. Is that a problem?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the single room mismatch",
+            "required": true,
+            "accepted": [
+              "Yes, this is a single room, but I booked a double room.",
+              "I reserved a double room, not a single room.",
+              "The room type is wrong. I booked a double room."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, a single room is what I booked.",
+                "feedback": "That is not what the confirmation says: **Yes, this is a single room, but I booked a double room.**"
+              },
+              {
+                "pattern": "The check-out date is wrong.",
+                "feedback": "The dates match; the type is wrong: **I reserved a double room, not a single room.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, this is a single room, but I booked a double room.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I am sorry about that. What change would help?",
+          "audio": {
+            "text": "I am sorry about that. What change would help?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "request the booked room politely",
+            "required": true,
+            "accepted": [
+              "Could I have the double room with Wi-Fi, please?",
+              "Could you change this to a double room with Wi-Fi?",
+              "I would like the double room with Wi-Fi that I booked, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Give me any single room.",
+                "feedback": "Ask for the room you booked: **Could I have the double room with Wi-Fi, please?**"
+              },
+              {
+                "pattern": "Could you bring more towels?",
+                "feedback": "The issue is the room type and Wi-Fi: **Could you change this to a double room with Wi-Fi?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I have the double room with Wi-Fi, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I have a double room without Wi-Fi now, or a double room with Wi-Fi at six. Which would you like?",
+          "audio": {
+            "text": "I have a double room without Wi-Fi now, or a double room with Wi-Fi at six. Which would you like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose the feasible six o clock room",
+            "required": true,
+            "accepted": [
+              "I can wait until six for the double room with Wi-Fi.",
+              "I would like to wait for the double room with Wi-Fi, please.",
+              "The double room with Wi-Fi at six, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I will take the room without Wi-Fi now.",
+                "feedback": "You need Wi-Fi tonight: **I can wait until six for the double room with Wi-Fi.**"
+              },
+              {
+                "pattern": "Please give me the single room now.",
+                "feedback": "Choose the option that meets both needs: **I would like to wait for the double room with Wi-Fi, please.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I can wait until six for the double room with Wi-Fi.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I have changed the booking. You will check out on 23 May. Is that correct?",
+          "audio": {
+            "text": "I have changed the booking. You will check out on 23 May. Is that correct?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm check out date and close politely",
+            "required": true,
+            "accepted": [
+              "Yes, I check out on 23 May. Thank you for helping.",
+              "Yes, 23 May is correct. Thank you.",
+              "That is right. I leave on 23 May. Thanks for fixing the booking."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, I check out on 21 May.",
+                "feedback": "The confirmation says two nights, ending 23 May: **Yes, I check out on 23 May. Thank you for helping.**"
+              },
+              {
+                "pattern": "I am arriving on 23 May.",
+                "feedback": "That is your departure date: **Yes, 23 May is correct. Thank you.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, I check out on 23 May. Thank you for helping.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Thank you. Your double room with Wi-Fi will be ready at six.",
+          "audio": {
+            "text": "Thank you. Your double room with Wi-Fi will be ready at six.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another natural taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "use the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "state the double room booking and Wi-Fi",
+        "explain the single room mismatch",
+        "request the booked room politely",
+        "choose the feasible six o clock room",
+        "confirm check out date and close politely"
+      ],
+      "not_required": [
+        "complaint escalation",
+        "compensation negotiations",
+        "unfamiliar room categories"
+      ],
+      "can_do_rubric": {
+        "3": "The learner identifies booking facts, states the issue and accepts a feasible polite solution independently.",
+        "2": "The learner completes the essential task with one or more helpful prompts or corrections.",
+        "1": "Several essential moves need full models or the solution remains unclear.",
+        "0": "The learner cannot state the issue or reach a practical solution."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the room details and asked for a workable solution."
+        ],
+        "improvement": [
+          {
+            "when": "booking unclear",
+            "text": "Use the confirmation to state the room and dates."
+          },
+          {
+            "when": "problem unclear",
+            "text": "Name the exact room feature that is wrong."
+          },
+          {
+            "when": "request unclear",
+            "text": "Ask politely for the room or change you need."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C16-L05-S04",
+          "A2-C16-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C16-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C16-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C16-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C16-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can fix a room booking problem",
+      "body": "You checked the confirmation, explained the mismatch and agreed on the room that fits your needs."
+    },
+    "passed": {
+      "title": "You can ask for a practical room change",
+      "can_do_list": [
+        "Check accommodation details",
+        "Explain what is different",
+        "Request a suitable room",
+        "Confirm the agreed solution"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 16"
+    },
+    "not_yet": {
+      "title": "Practise the part you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C16-L05-S03 incorrect",
+          "focus_card": "The confirmation says a double room with Wi-Fi, not a single room.",
+          "retry": "micro",
+          "cta": "Check what was booked again"
+        },
+        {
+          "when": "learner_move state the double room booking and Wi-Fi did not match",
+          "focus_card": "My booking is for a double room with Wi-Fi for two nights.",
+          "retry": "part",
+          "cta": "Practise stating your booking"
+        },
+        {
+          "when": "learner_move explain the single room mismatch did not match",
+          "focus_card": "Yes, this is a single room, but I booked a double room.",
+          "retry": "part",
+          "cta": "Practise explaining the mismatch"
+        },
+        {
+          "when": "learner_move request the booked room politely did not match",
+          "focus_card": "Could I have the double room with Wi-Fi, please?",
+          "retry": "part",
+          "cta": "Practise asking for the correct room"
+        },
+        {
+          "when": "learner_move choose the feasible six o clock room did not match",
+          "focus_card": "I can wait until six for the double room with Wi-Fi.",
+          "retry": "part",
+          "cta": "Practise choosing a workable option"
+        },
+        {
+          "when": "learner_move confirm check out date and close politely did not match",
+          "focus_card": "Yes, I check out on 23 May. Thank you for helping.",
+          "retry": "part",
+          "cta": "Practise confirming your departure"
+        }
+      ]
+    }
+  }
+}

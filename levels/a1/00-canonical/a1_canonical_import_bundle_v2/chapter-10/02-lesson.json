@@ -1,0 +1,368 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C10-L02",
+  "chapter_id": "A1-C10",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Talking About Months and Birthdays",
+  "learner_promise": "Say a simple month for a birthday or event.",
+  "micro_objective": "Use January, June, birthday, in + month, and When is your birthday? in a supported context.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "January",
+      "June",
+      "birthday",
+      "in January",
+      "in June",
+      "When is your birthday?",
+      "My birthday is in June."
+    ],
+    "exposure": [
+      "calendar",
+      "month"
+    ]
+  },
+  "recycled_language": [
+    "When is...?",
+    "my",
+    "your"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask about a birthday and answer with a simple month.",
+    "recap": [
+      "When is your birthday?",
+      "My birthday is in June.",
+      "The event is in January."
+    ],
+    "next_preview": "Next: ask and tell simple clock times.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C10-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 10 · Lesson 2",
+      "title": "Talking About Months and Birthdays",
+      "subtitle": "Use a month to say when a birthday or event happens.",
+      "image": {
+        "id": "a1-c10-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex and Mia looking at a simple year calendar with one winter month area and one summer month area highlighted, plus a small birthday-cake icon; no readable month names or numbers. Use approved character references. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "Meet January and June in context",
+        "Use in + month",
+        "Ask When is your birthday?"
+      ]
+    },
+    {
+      "id": "A1-C10-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "When is your birthday?",
+      "instruction": "Listen to Alex and Mia.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "When is your birthday?",
+          "audio": {
+            "text": "When is your birthday?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "When is your birthday?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "My birthday is in June.",
+          "audio": {
+            "text": "My birthday is in June.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "in June"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "When is your birthday?",
+          "audio": {
+            "text": "When is your birthday?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "My birthday is in January.",
+          "audio": {
+            "text": "My birthday is in January.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "in January"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C10-L02-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Day or month?",
+      "items": [
+        {
+          "label": "day",
+          "text": "on Monday",
+          "audio": {
+            "text": "on Monday",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "month",
+          "text": "in June",
+          "audio": {
+            "text": "in June",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **on** with a day and **in** with a month."
+    },
+    {
+      "id": "A1-C10-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which phrase fits a month?",
+      "options": [
+        {
+          "text": "in June",
+          "correct": true,
+          "feedback": "Yes. Use **in** with a month."
+        },
+        {
+          "text": "on June",
+          "correct": false,
+          "feedback": "Use **in June**."
+        },
+        {
+          "text": "at June",
+          "correct": false,
+          "feedback": "Use **in June**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "When is Maya's birthday?",
+      "stimulus": {
+        "audio": {
+          "text": "My birthday is in January.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "January",
+          "correct": true,
+          "feedback": "Correct. Maya says **January**."
+        },
+        {
+          "text": "June",
+          "correct": false,
+          "feedback": "Maya says **January**."
+        },
+        {
+          "text": "Monday",
+          "correct": false,
+          "feedback": "Maya gives a month, **January**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the month",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "JANuary · JUNE",
+        "audio": {
+          "text": "January, June",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**JAN**uary · **JUNE**"
+      },
+      "tip": "Keep the strong part clear.",
+      "record": true,
+      "accepted": [
+        "January June"
+      ],
+      "feedback_clear": "Good. The month names were clear.",
+      "near_misses": [
+        {
+          "pattern": "June",
+          "feedback": "Say both: **January, June**."
+        }
+      ],
+      "feedback_no_match": "Say: **January, June**."
+    },
+    {
+      "id": "A1-C10-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give the month",
+      "situation": "In this practice profile, your birthday is in June.",
+      "partner": {
+        "audio": {
+          "text": "When is your birthday?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Answer with the practice month.",
+      "support": {
+        "kind": "frame",
+        "text": "My birthday is in ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "My birthday is in June.",
+        "It's in June.",
+        "It is in June."
+      ],
+      "near_misses": [
+        {
+          "pattern": "My birthday is on June.",
+          "feedback": "Use **in** with a month: **My birthday is in June.**"
+        }
+      ],
+      "feedback_success": "Good. You used the month correctly.",
+      "feedback_no_match": "Say: **My birthday is in June.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C10-L02-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about a birthday",
+      "situation": "You and Leo use imaginary birthday months.",
+      "goal": "Ask Leo about his birthday and answer one birthday question.",
+      "phrase_bank": [
+        "When is your birthday?",
+        "My birthday is in January.",
+        "My birthday is in June."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask birthday month",
+            "required": true,
+            "accepted": [
+              "When is your birthday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "When your birthday?",
+                "feedback": "Add **is**: **When is your birthday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **When is your birthday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "My birthday is in January.",
+          "audio": {
+            "text": "My birthday is in January.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "When is your birthday?",
+          "audio": {
+            "text": "When is your birthday?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give practice month June",
+            "required": true,
+            "accepted": [
+              "My birthday is in June.",
+              "It's in June.",
+              "It is in June."
+            ],
+            "near_misses": [
+              {
+                "pattern": "In June.",
+                "feedback": "Use the full answer: **My birthday is in June.**"
+              }
+            ],
+            "feedback_no_match": "Say: **My birthday is in June.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about birthday months.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

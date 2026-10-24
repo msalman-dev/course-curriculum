@@ -1,0 +1,543 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C09-L05",
+  "chapter_id": "A2-C09",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Sorting Out Dinner",
+  "learner_promise": "Order dinner, respond to one unavailable dish, and resolve an incorrect meal politely.",
+  "micro_objective": "Order dinner, respond to one unavailable dish, and resolve an incorrect meal politely.",
+  "estimated_minutes": 12,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "C09-L01: menu sections and ingredient questions",
+      "C09-L02: orders with and without ingredients",
+      "C09-L03: too cold, missing, not enough, polite repair",
+      "C09-L04: available alternatives and the bill"
+    ]
+  },
+  "recycled_language": [
+    "C09-L01: menu sections and ingredient questions",
+    "C09-L02: orders with and without ingredients",
+    "C09-L03: too cold, missing, not enough, polite repair",
+    "C09-L04: available alternatives and the bill"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Order dinner, respond to one unavailable dish, and resolve an incorrect meal politely.",
+    "recap": [],
+    "next_preview": "Managing a Restaurant Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C09-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 9 · Lesson 5",
+      "title": "Sorting Out Dinner",
+      "subtitle": "Use what you know in a real restaurant exchange.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c09-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "A neighbourhood bistro at an early evening birthday gathering. A plate of mushroom pasta and a small rice dish on Maya and Alex’s table; Leo, the server, is listening politely. No readable menus or signs. No text in the image.",
+        "characters": [
+          "maya",
+          "alex",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C09-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex wants a main course with no cheese. Which question helps?",
+      "options": [
+        {
+          "text": "Is there any cheese in the pasta?",
+          "correct": true,
+          "feedback": "Right. It checks his food preference."
+        },
+        {
+          "text": "Is the bill ready?",
+          "correct": false,
+          "feedback": "They are choosing a dish."
+        },
+        {
+          "text": "Where does your friend work?",
+          "correct": false,
+          "feedback": "That is not related to the dish."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Make a polite order that leaves out cheese.",
+      "mode": "words",
+      "items": [
+        "without",
+        "the",
+        "cheese,",
+        "I'd",
+        "please.",
+        "pasta",
+        "like"
+      ],
+      "correct_orders": [
+        [
+          "I'd",
+          "like",
+          "the",
+          "pasta",
+          "without",
+          "cheese,",
+          "please."
+        ]
+      ],
+      "feedback_correct": "Right: **I'd like the pasta without cheese, please.**",
+      "feedback_incorrect": "The useful order is **I'd like the pasta without cheese, please.**"
+    },
+    {
+      "id": "A2-C09-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: sort out a birthday dinner",
+      "scenario_id": "A2-C09-AI-01",
+      "useful_language": [
+        "Could I have ...?",
+        "I’d like ... without ...",
+        "What do you recommend?",
+        "This is too cold.",
+        "Could you change it?"
+      ]
+    },
+    {
+      "id": "A2-C09-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C09-AI-01"
+    },
+    {
+      "id": "A2-C09-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The dish you asked for is unavailable. What is the useful next step?",
+      "options": [
+        {
+          "text": "Ask what the server recommends.",
+          "correct": true,
+          "feedback": "Yes — then you can choose an available dish."
+        },
+        {
+          "text": "Repeat the exact same order louder.",
+          "correct": false,
+          "feedback": "The dish is not available."
+        },
+        {
+          "text": "Leave without answering.",
+          "correct": false,
+          "feedback": "Try asking about another dish first."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C09-L05-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask for a missing drink",
+      "prompt": "Your glass of water was not brought to the table. Explain the problem and ask politely.",
+      "secondary_text": null,
+      "accepted": [
+        "Excuse me, my water is missing. Could you bring it, please?",
+        "I did not get my water. Could I have it, please?",
+        "Sorry, I have no water. Could you bring a glass, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "My water is too hot.",
+          "feedback": "The issue is that it never arrived: **Excuse me, my water is missing. Could you bring it, please?**"
+        },
+        {
+          "pattern": "Bring water!",
+          "feedback": "Try a request: **I did not get my water. Could I have it, please?**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **Excuse me, my water is missing. Could you bring it, please?**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "water · missing · could you"
+      },
+      "situation": "Your glass of water was not brought to the table. Explain the problem and ask politely.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Is everything all right at your table?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A2-C09-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the final choice",
+      "prompt": "The server suggests vegetable rice instead of fish. Write one sentence to accept this alternative.",
+      "secondary_text": null,
+      "accepted": [
+        "I'd like the vegetable rice instead, please.",
+        "The vegetable rice sounds good, thank you.",
+        "Could I have the vegetable rice, please?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "I want the fish.",
+          "feedback": "It is not available: **Could I have the vegetable rice, please?**"
+        },
+        {
+          "pattern": "Rice was yesterday.",
+          "feedback": "Accept the choice: **The vegetable rice sounds good, thank you.**"
+        }
+      ],
+      "feedback_success": "Good — you made your meaning clear.",
+      "feedback_no_match": "For example: **I'd like the vegetable rice instead, please.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "vegetable rice · instead · please"
+      }
+    },
+    {
+      "id": "A2-C09-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A replacement is on the table and everything is fine. What can you do next?",
+      "options": [
+        {
+          "text": "Thank the server and ask for the bill when ready.",
+          "correct": true,
+          "feedback": "Yes — that closes the problem politely."
+        },
+        {
+          "text": "Ask for the same replacement again.",
+          "correct": false,
+          "feedback": "The correct food has already arrived."
+        },
+        {
+          "text": "Say the server has brought nothing.",
+          "correct": false,
+          "feedback": "That would not match the situation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C09-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A birthday dinner with one unexpected change",
+      "situation": "You are ordering with Maya and Alex at Willow Bistro. The mushroom pasta is unavailable; Leo suggests vegetable rice. The rice arrives too cold, and Leo can bring it hot. Finish by asking for the bill.",
+      "learner_role": "A customer having a meal with a friend.",
+      "goal": "Order a starter and main course, choose an alternative, report the problem and confirm the solution.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Restaurant server who answers questions and offers only available solutions."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "starter",
+        "main course",
+        "without cheese",
+        "could I have",
+        "I’d like",
+        "what do you recommend",
+        "not available",
+        "instead",
+        "too cold",
+        "change it",
+        "bill"
+      ],
+      "forbidden_topics": [
+        "legal disputes",
+        "complex refunds",
+        "unrestricted AI conversation",
+        "advanced conditional requests"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good evening! What would you like to start with?",
+          "audio": {
+            "text": "Good evening! What would you like to start with?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a starter",
+            "required": true,
+            "accepted": [
+              "Could I have the tomato soup, please?",
+              "I'd like the tomato soup, please.",
+              "Tomato soup, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The dessert, please.",
+                "feedback": "Start with the starter: **Could I have the tomato soup, please?**"
+              },
+              {
+                "pattern": "I like soup every day.",
+                "feedback": "Place an order: **Tomato soup, please.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I have the tomato soup, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "And what would you like for your main course?",
+          "audio": {
+            "text": "And what would you like for your main course?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a main course with a detail",
+            "required": true,
+            "accepted": [
+              "I'd like the mushroom pasta without cheese, please.",
+              "Could I have the mushroom pasta without cheese, please?",
+              "The mushroom pasta without cheese, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Pasta with cheese, please.",
+                "feedback": "The requested change is without cheese: **The mushroom pasta without cheese, please.**"
+              },
+              {
+                "pattern": "I am eating soup.",
+                "feedback": "Order a main course: **Could I have the mushroom pasta without cheese, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **I'd like the mushroom pasta without cheese, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I'm sorry, the mushroom pasta is not available. I recommend vegetable rice. Is that okay?",
+          "audio": {
+            "text": "I'm sorry, the mushroom pasta is not available. I recommend vegetable rice. Is that okay?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept the available alternative",
+            "required": true,
+            "accepted": [
+              "The vegetable rice sounds good, thank you.",
+              "I'd like the vegetable rice instead, please.",
+              "Vegetable rice, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want mushroom pasta only.",
+                "feedback": "It is unavailable: **Vegetable rice, please.**"
+              },
+              {
+                "pattern": "Could I have pear cake?",
+                "feedback": "Choose the suggested main course: **The vegetable rice sounds good, thank you.**"
+              }
+            ],
+            "feedback_no_match": "For example: **The vegetable rice sounds good, thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Here is your rice. Is everything okay?",
+          "audio": {
+            "text": "Here is your rice. Is everything okay?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe a meal problem and request a fix",
+            "required": true,
+            "accepted": [
+              "Sorry, the rice is too cold. Could you change it, please?",
+              "This rice is too cold. Could I have a hot one, please?",
+              "Excuse me, my rice is cold. Could you bring it hot, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is no rice.",
+                "feedback": "The rice arrived; it is cold: **This rice is too cold. Could I have a hot one, please?**"
+              },
+              {
+                "pattern": "The rice is good, thank you.",
+                "feedback": "Report the real problem: **Sorry, the rice is too cold. Could you change it, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Sorry, the rice is too cold. Could you change it, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Of course. I'll bring a hot plate now. Can I do anything else?",
+          "audio": {
+            "text": "Of course. I'll bring a hot plate now. Can I do anything else?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the fix and ask for the bill",
+            "required": true,
+            "accepted": [
+              "Thank you. Could we have the bill, please?",
+              "Thanks for changing it. Can we have the bill, please?",
+              "Thank you. The bill, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Can you bring the cold rice again?",
+                "feedback": "The server offered a hot plate: **Thank you. Could we have the bill, please?**"
+              },
+              {
+                "pattern": "I would like more cheese.",
+                "feedback": "Close the service issue politely: **Thanks for changing it. Can we have the bill, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Thank you. Could we have the bill, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close exchange",
+          "text": "Thanks for explaining. Enjoy your evening!",
+          "audio": {
+            "text": "Thanks for explaining. Enjoy your evening!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different clear taught answer",
+          "response": "use declared accepted variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted conversation support ladder"
+        }
+      ],
+      "success_criteria": [
+        "order a starter",
+        "order a main course with a detail",
+        "accept the available alternative",
+        "describe a meal problem and request a fix",
+        "confirm the fix and ask for the bill"
+      ],
+      "not_required": [
+        "perfect accent",
+        "specialist restaurant language",
+        "long explanations"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves are completed independently, politely and with accurate details.",
+        "2": "Essential transaction is completed with some guidance or repair.",
+        "1": "Multiple key moves require full models, or the solution remains unclear.",
+        "0": "Cannot complete a basic order or resolve the problem."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You asked useful questions and requested a practical solution politely."
+        ],
+        "improvement": [
+          {
+            "when": "request not polite",
+            "text": "Try Could I have ...? or Could you change it, please?"
+          },
+          {
+            "when": "problem missing or unclear",
+            "text": "Say what is wrong before asking for a replacement."
+          },
+          {
+            "when": "available replacement ignored",
+            "text": "Choose a replacement the server said is available."
+          }
+        ]
+      }
+    }
+  ]
+}

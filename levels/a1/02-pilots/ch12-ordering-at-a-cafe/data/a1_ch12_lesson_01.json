@@ -1,0 +1,392 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C12-L01",
+  "chapter_id": "A1-C12",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Ordering a Drink and Snack",
+  "learner_promise": "Order one or two simple café items politely.",
+  "micro_objective": "Use I'd like... and Can I have... please? with familiar food and drink words.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I'd like...",
+      "Can I have..., please?",
+      "coffee",
+      "tea",
+      "sandwich",
+      "please",
+      "thank you"
+    ],
+    "exposure": [
+      "What would you like?"
+    ]
+  },
+  "recycled_language": [
+    "coffee",
+    "tea",
+    "sandwich",
+    "water",
+    "juice"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can order a simple drink or snack politely.",
+    "recap": [
+      "I'd like a coffee, please.",
+      "Can I have a sandwich, please?",
+      "Thank you."
+    ],
+    "next_preview": "Next: handle the beginning and end of the café interaction.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C12-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 12 · Lesson 1",
+      "title": "Ordering a Drink and Snack",
+      "subtitle": "Use two polite ways to order familiar café items.",
+      "image": {
+        "id": "a1-c12-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya standing at a simple café counter with a coffee cup, tea cup, and sandwich visible; a friendly café worker is behind the counter. Use the approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Order with I'd like...",
+        "Order with Can I have...?",
+        "Use please and thank you"
+      ]
+    },
+    {
+      "id": "A1-C12-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A simple order",
+      "instruction": "Listen to Maya order two things.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Hello. What would you like?",
+          "audio": {
+            "text": "Hello. What would you like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'd like a coffee, please.",
+          "audio": {
+            "text": "I'd like a coffee, please.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "I'd like",
+            "please"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Can I have a sandwich, please?",
+          "audio": {
+            "text": "Can I have a sandwich, please?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Can I have",
+            "please"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Sure.",
+          "audio": {
+            "text": "Sure.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thank you.",
+          "audio": {
+            "text": "Thank you.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Thank you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C12-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two polite ways to order",
+      "items": [
+        {
+          "label": "request 1",
+          "text": "I'd like a coffee, please.",
+          "audio": {
+            "text": "I'd like a coffee, please.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "request 2",
+          "text": "Can I have a coffee, please?",
+          "audio": {
+            "text": "Can I have a coffee, please?",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "note": "Both are polite ways to order something in a café."
+    },
+    {
+      "id": "A1-C12-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence is a polite café order?",
+      "options": [
+        {
+          "text": "I'd like a tea, please.",
+          "correct": true,
+          "feedback": "Yes. This is a polite café order."
+        },
+        {
+          "text": "I like tea.",
+          "correct": false,
+          "feedback": "That describes a preference, not an order."
+        },
+        {
+          "text": "Do you like tea?",
+          "correct": false,
+          "feedback": "That asks about a preference."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C12-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Leo order?",
+      "stimulus": {
+        "audio": {
+          "text": "Can I have a tea, please?",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "tea",
+          "correct": true,
+          "feedback": "Correct. Leo orders **tea**."
+        },
+        {
+          "text": "coffee",
+          "correct": false,
+          "feedback": "Leo says **tea**."
+        },
+        {
+          "text": "a sandwich",
+          "correct": false,
+          "feedback": "Leo orders **tea**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C12-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Sound polite",
+      "instruction": "Listen and repeat the request.",
+      "model": {
+        "text": "Can I have a coffee, please?",
+        "audio": {
+          "text": "Can I have a coffee, please?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "Can I have a coffee, please?"
+      },
+      "tip": "Keep your voice smooth and friendly. Do not sound abrupt.",
+      "record": true,
+      "accepted": [
+        "Can I have a coffee, please?"
+      ],
+      "feedback_clear": "Good. The request sounded clear and polite.",
+      "near_misses": [
+        {
+          "pattern": "Coffee please.",
+          "feedback": "Use the full polite request: **Can I have a coffee, please?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Can I have a coffee, please?**"
+    },
+    {
+      "id": "A1-C12-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Order one drink",
+      "situation": "You are at a café counter.",
+      "partner": {
+        "audio": {
+          "text": "What would you like?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Order a coffee or tea politely.",
+      "support": {
+        "kind": "frame",
+        "text": "I'd like a ___, please."
+      },
+      "secondary_text": "Use coffee or tea.",
+      "accepted": [
+        "I'd like a coffee, please.",
+        "I would like a coffee, please.",
+        "I'd like a tea, please.",
+        "I would like a tea, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I like coffee.",
+          "feedback": "For an order, say **I'd like a coffee, please.**"
+        }
+      ],
+      "feedback_success": "Good. You ordered politely.",
+      "feedback_no_match": "Try: **I'd like a coffee, please.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C12-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Order two things",
+      "situation": "You order a drink and a sandwich at a café.",
+      "goal": "Order one drink, then add a sandwich.",
+      "phrase_bank": [
+        "I'd like a coffee, please.",
+        "Can I have a sandwich, please?",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "What would you like?",
+          "audio": {
+            "text": "What would you like?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a drink",
+            "required": true,
+            "accepted": [
+              "I'd like a coffee, please.",
+              "I would like a coffee, please.",
+              "I'd like a tea, please.",
+              "I would like a tea, please.",
+              "Can I have a coffee, please?",
+              "Can I have a tea, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I like coffee.",
+                "feedback": "Use an ordering phrase: **I'd like a coffee, please.**"
+              }
+            ],
+            "feedback_no_match": "Order a drink, for example: **I'd like a coffee, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Sure.",
+          "audio": {
+            "text": "Sure.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "order a sandwich",
+            "required": true,
+            "accepted": [
+              "Can I have a sandwich, please?",
+              "I'd like a sandwich, please.",
+              "I would like a sandwich, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "A sandwich.",
+                "feedback": "Use a polite request: **Can I have a sandwich, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can I have a sandwich, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Of course.",
+          "audio": {
+            "text": "Of course.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Great. You ordered two café items politely.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

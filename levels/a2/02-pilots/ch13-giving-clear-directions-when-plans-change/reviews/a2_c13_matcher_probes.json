@@ -1,0 +1,214 @@
+{
+  "A2-C13-L01-S10": [
+    {"text": "It's opposite the library.", "expect": "accepted"},
+    {"text": "it is opposite the library", "expect": "accepted"},
+    {"text": "Its opposite the library!", "expect": "accepted"},
+    {"text": "Opposite the library.", "expect": "near_miss"},
+    {"text": "It's across from the library.", "expect": "near_miss"},
+    {"text": "The library is big.", "expect": "no_match"}
+  ],
+  "A2-C13-L01-S11": [
+    {"text": "It's opposite the library.", "expect": "accepted"},
+    {"text": "The cinema is across from the library.", "expect": "accepted"},
+    {"text": "Opposite the library.", "expect": "accepted"},
+    {"text": "It's just across the road from the library.", "expect": "accepted"},
+    {"text": "Cinema is opposite library.", "expect": "accepted"},
+    {"text": "The cinema is opposite the library, across the street.", "expect": "accepted"},
+    {"text": "The cinema is next to the library.", "expect": "near_miss"},
+    {"text": "It's between the library.", "expect": "near_miss"},
+    {"text": "The cinema opposite the library.", "expect": "near_miss"},
+    {"text": "The library is behind the cinema.", "expect": "near_miss"},
+    {"text": "I like the cinema.", "expect": "no_match"}
+  ],
+  "A2-C13-L01-S12": [
+    {"text": "It's between the bakery and the pharmacy.", "expect": "accepted"},
+    {"text": "The library is between the pharmacy and the bakery.", "expect": "accepted"},
+    {"text": "Library is between bakery and pharmacy.", "expect": "accepted"},
+    {"text": "The library is on River Road, between the bakery and the pharmacy.", "expect": "accepted"},
+    {"text": "The library is next to the bakery.", "expect": "near_miss"},
+    {"text": "The pharmacy is between the bakery and the library.", "expect": "near_miss"},
+    {"text": "The library is between the bakery.", "expect": "near_miss"},
+    {"text": "The library between the bakery and the pharmacy.", "expect": "near_miss"},
+    {"text": "The library is on River Road.", "expect": "no_match"}
+  ],
+  "A2-C13-L02-S10": [
+    {"text": "Go past the cinema, then turn right.", "expect": "accepted"},
+    {"text": "go past the cinema then turn right", "expect": "accepted"},
+    {"text": "Go past the cinema and then turn right.", "expect": "accepted"},
+    {"text": "Go past the cinema.", "expect": "near_miss"},
+    {"text": "Go pass the cinema, then turn right.", "expect": "near_miss"},
+    {"text": "Turn left at the park.", "expect": "no_match"}
+  ],
+  "A2-C13-L02-S11": [
+    {"text": "First, go past the cinema and then turn right after the lights.", "expect": "accepted"},
+    {"text": "Walk straight past the cinema, then turn right after the traffic lights.", "expect": "accepted"},
+    {"text": "Go past cinema and turn right after the lights.", "expect": "accepted"},
+    {"text": "Go past the cinema. Then turn right after the lights.", "expect": "accepted"},
+    {"text": "Go past the cinema and turn right before the traffic lights.", "expect": "near_miss"},
+    {"text": "Go past the cinema, then turn left after the lights.", "expect": "near_miss"},
+    {"text": "Go past the cinema.", "expect": "near_miss"},
+    {"text": "Go pass the cinema and turn right after the traffic lights.", "expect": "near_miss"},
+    {"text": "Go past the museum.", "expect": "near_miss"},
+    {"text": "The cinema is big.", "expect": "no_match"}
+  ],
+  "A2-C13-L02-S12": [
+    {"text": "First go past the cinema, then turn right after the lights, and then cross the road near the park.", "expect": "accepted"},
+    {"text": "Go past the cinema and turn right after the traffic lights. Cross the street by the park.", "expect": "accepted"},
+    {"text": "Walk past the cinema, turn right after the lights, then cross at the park.", "expect": "accepted"},
+    {"text": "Go past the cinema, turn left after the traffic lights, then cross near the park.", "expect": "near_miss"},
+    {"text": "Go past the cinema, turn right before the lights and cross near the park.", "expect": "near_miss"},
+    {"text": "Go past the cinema, then turn right after the traffic lights.", "expect": "near_miss"},
+    {"text": "Go past the cinema and stop.", "expect": "near_miss"},
+    {"text": "The museum is near the park.", "expect": "no_match"}
+  ],
+  "A2-C13-L03-S10": [
+    {"text": "No, turn right, not left.", "expect": "accepted"},
+    {"text": "no turn right not left", "expect": "accepted"},
+    {"text": "No! Turn right, not left!", "expect": "accepted"},
+    {"text": "No, turn right.", "expect": "near_miss"},
+    {"text": "No, turn left, not right.", "expect": "near_miss"},
+    {"text": "Go past the cinema.", "expect": "no_match"}
+  ],
+  "A2-C13-L03-S11": [
+    {"text": "No, you turn right after the lights.", "expect": "accepted"},
+    {"text": "No, turn right, not left.", "expect": "accepted"},
+    {"text": "No, go right after the traffic lights.", "expect": "accepted"},
+    {"text": "No, not left. Turn right after the lights.", "expect": "accepted"},
+    {"text": "Not left, turn right.", "expect": "accepted"},
+    {"text": "Yes, turn left after the lights.", "expect": "near_miss"},
+    {"text": "Turn right after the lights.", "expect": "near_miss"},
+    {"text": "No, turn left after the traffic lights.", "expect": "near_miss"},
+    {"text": "Turn left or right.", "expect": "near_miss"},
+    {"text": "The museum is opposite the park.", "expect": "no_match"}
+  ],
+  "A2-C13-L03-S12": [
+    {"text": "Sorry, Bridge Street is closed today, so take Willow Road.", "expect": "accepted"},
+    {"text": "Bridge Street is closed. You can walk along Willow Road instead.", "expect": "accepted"},
+    {"text": "Bridge Street is closed, but Willow Road is open.", "expect": "accepted"},
+    {"text": "Use Willow Road because Bridge Street is closed.", "expect": "accepted"},
+    {"text": "Use Willow Road.", "expect": "near_miss"},
+    {"text": "Bridge Street is closed.", "expect": "near_miss"},
+    {"text": "Bridge Street close, so use Willow Road.", "expect": "near_miss"},
+    {"text": "You can use Bridge Street.", "expect": "near_miss"},
+    {"text": "I don't know.", "expect": "near_miss"},
+    {"text": "The museum is open.", "expect": "no_match"}
+  ],
+  "A2-C13-L04-S08": [
+    {"text": "Do you mean the crossing by the park?", "expect": "accepted"},
+    {"text": "Sorry, do you mean the pedestrian crossing next to the park?", "expect": "accepted"},
+    {"text": "Did you mean the crossing near the park?", "expect": "accepted"},
+    {"text": "Is that right?", "expect": "accepted"},
+    {"text": "The crossing near the park.", "expect": "near_miss"},
+    {"text": "You mean the crossing near the park?", "expect": "near_miss"},
+    {"text": "Are you mean the crossing beside the park?", "expect": "near_miss"},
+    {"text": "Do you mean the crossing near the cinema?", "expect": "near_miss"},
+    {"text": "Turn left now.", "expect": "no_match"}
+  ],
+  "A2-C13-L04-S09": [
+    {"text": "The entrance is opposite the park.", "expect": "accepted"},
+    {"text": "It's across from the park.", "expect": "accepted"},
+    {"text": "You'll find the museum entrance across from the park.", "expect": "accepted"},
+    {"text": "Opposite the park.", "expect": "accepted"},
+    {"text": "The museum entrance is across the road from the park.", "expect": "accepted"},
+    {"text": "The entrance is in the park.", "expect": "near_miss"},
+    {"text": "The entrance is next to the cinema.", "expect": "near_miss"},
+    {"text": "The entrance opposite the park.", "expect": "near_miss"},
+    {"text": "See you soon!", "expect": "no_match"}
+  ],
+  "A2-C13-AI-01#1": [
+    {"text": "First, walk past the cinema on Market Lane.", "expect": "accepted"},
+    {"text": "Go straight past the cinema.", "expect": "accepted"},
+    {"text": "Walk along Market Lane and go past the cinema.", "expect": "accepted"},
+    {"text": "Take Market Lane past the cinema.", "expect": "accepted"},
+    {"text": "Go along Market Lane.", "expect": "near_miss"},
+    {"text": "Go pass the cinema.", "expect": "near_miss"},
+    {"text": "Go along Bridge Street.", "expect": "near_miss"},
+    {"text": "Go straight to the museum.", "expect": "near_miss"},
+    {"text": "I like museums.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-01#3": [
+    {"text": "Turn right onto Willow Road after the lights.", "expect": "accepted"},
+    {"text": "Take Willow Road. Turn right after the lights.", "expect": "accepted"},
+    {"text": "Turn right after the traffic lights and take Willow Road.", "expect": "accepted"},
+    {"text": "Go past the cinema and then turn right into Willow Road.", "expect": "accepted"},
+    {"text": "Willow Road.", "expect": "near_miss"},
+    {"text": "Turn left after the lights onto Willow Road.", "expect": "near_miss"},
+    {"text": "Turn right before the lights.", "expect": "near_miss"},
+    {"text": "Use Bridge Street.", "expect": "near_miss"},
+    {"text": "I don't know the museum.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-01#5": [
+    {"text": "Cross at the crossing next to the park.", "expect": "accepted"},
+    {"text": "Take the pedestrian crossing near the park.", "expect": "accepted"},
+    {"text": "Cross the road by the park.", "expect": "accepted"},
+    {"text": "At the crossing beside the park.", "expect": "accepted"},
+    {"text": "Across the road near the park.", "expect": "near_miss"},
+    {"text": "Cross at the traffic lights.", "expect": "near_miss"},
+    {"text": "Don't cross the road.", "expect": "near_miss"},
+    {"text": "Cross the road near the cinema.", "expect": "near_miss"},
+    {"text": "Thank you very much.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-01#7": [
+    {"text": "Yes, it's opposite the park.", "expect": "accepted"},
+    {"text": "That's right, the entrance is across from the park.", "expect": "accepted"},
+    {"text": "Yes, it is.", "expect": "accepted"},
+    {"text": "Exactly, opposite the park.", "expect": "accepted"},
+    {"text": "Yes.", "expect": "near_miss"},
+    {"text": "No, it isn't.", "expect": "near_miss"},
+    {"text": "Yes, the museum is in the park.", "expect": "near_miss"},
+    {"text": "The museum is closed on Monday.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-02#1": [
+    {"text": "Take Hill Street and go past the bakery.", "expect": "accepted"},
+    {"text": "First, walk up Hill Street past the bakery.", "expect": "accepted"},
+    {"text": "Go north on Hill Street, then go past the bakery.", "expect": "accepted"},
+    {"text": "Go past the bakery on Hill Street.", "expect": "accepted"},
+    {"text": "Follow Hill Street.", "expect": "near_miss"},
+    {"text": "Go along Canal Walk.", "expect": "near_miss"},
+    {"text": "Go pass the bakery on Hill Street.", "expect": "near_miss"},
+    {"text": "Turn right at the station.", "expect": "near_miss"},
+    {"text": "The sports hall is big.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-02#3": [
+    {"text": "Turn right onto Park Road.", "expect": "accepted"},
+    {"text": "Now go right at the lights and walk along Park Road.", "expect": "accepted"},
+    {"text": "Turn right.", "expect": "accepted"},
+    {"text": "Turn to the right after the traffic lights.", "expect": "accepted"},
+    {"text": "Turn left onto Park Road.", "expect": "near_miss"},
+    {"text": "Take Park Road.", "expect": "near_miss"},
+    {"text": "Go straight onto Canal Walk.", "expect": "near_miss"},
+    {"text": "The bakery is nice.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-02#5": [
+    {"text": "No, it's closed, so use the crossing across from the pharmacy.", "expect": "accepted"},
+    {"text": "No, that one is closed. Cross the road opposite the pharmacy.", "expect": "accepted"},
+    {"text": "No, take the crossing opposite the pharmacy instead.", "expect": "accepted"},
+    {"text": "Use the crossing opposite the pharmacy, not the one by the bakery.", "expect": "accepted"},
+    {"text": "No, that crossing is closed.", "expect": "near_miss"},
+    {"text": "Yes, you can.", "expect": "near_miss"},
+    {"text": "No.", "expect": "near_miss"},
+    {"text": "Cross anywhere near the road.", "expect": "near_miss"},
+    {"text": "The bakery sells bread.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-02#7": [
+    {"text": "It's across from the pharmacy.", "expect": "accepted"},
+    {"text": "The sports hall entrance is on Park Road, opposite the pharmacy.", "expect": "accepted"},
+    {"text": "Opposite the pharmacy.", "expect": "accepted"},
+    {"text": "It's across the road from the pharmacy.", "expect": "accepted"},
+    {"text": "It's next to the pharmacy.", "expect": "near_miss"},
+    {"text": "The entrance opposite the pharmacy.", "expect": "near_miss"},
+    {"text": "It's opposite the bakery.", "expect": "near_miss"},
+    {"text": "It's between the bakery and the station.", "expect": "near_miss"},
+    {"text": "I don't know.", "expect": "no_match"}
+  ],
+  "A2-C13-AI-02#9": [
+    {"text": "No, you turn right after the lights.", "expect": "accepted"},
+    {"text": "No, turn right onto Park Road, not left.", "expect": "accepted"},
+    {"text": "Not left. Go right at the traffic lights.", "expect": "accepted"},
+    {"text": "Turn right after the lights.", "expect": "accepted"},
+    {"text": "Yes, turn left.", "expect": "near_miss"},
+    {"text": "No, turn left after the lights.", "expect": "near_miss"},
+    {"text": "No.", "expect": "near_miss"},
+    {"text": "The sports hall opens at nine.", "expect": "no_match"}
+  ]
+}

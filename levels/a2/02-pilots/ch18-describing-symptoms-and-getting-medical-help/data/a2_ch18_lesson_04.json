@@ -1,0 +1,572 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C18-L04",
+  "chapter_id": "A2-C18",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Understanding Simple Instructions",
+  "learner_promise": "Confirm a clinic appointment and check practical instructions in a short conversation.",
+  "micro_objective": "Confirm a clinic appointment and check practical instructions in a short conversation.",
+  "estimated_minutes": 11,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A2-C18-L01: cough, dizzy, symptom descriptions",
+    "A2-C18-L02: since Monday, duration",
+    "A2-C18-L03: appointment, label, rest, need to, medicine"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Confirm a clinic appointment and check practical instructions in a short conversation.",
+    "recap": [
+      "A2-C18-L01: cough, dizzy, symptom descriptions",
+      "A2-C18-L02: since Monday, duration",
+      "A2-C18-L03: appointment, label, rest, need to, medicine"
+    ],
+    "next_preview": "Getting Help for a Health Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 18 · Lesson 4",
+      "title": "Understanding Simple Instructions",
+      "subtitle": "Use the language you know in a real clinic call.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c18-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Mia, a clinic nurse, speaks on the phone in a quiet reception area. A simple desk calendar and an unlabeled paper are visible. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "id": "A2-C18-L04-S01"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your written note says “rest today”. What should you report?",
+      "options": [
+        {
+          "text": "The note tells me to rest today.",
+          "correct": true,
+          "feedback": "Yes, this repeats the direction."
+        },
+        {
+          "text": "The note says to work all night.",
+          "correct": false,
+          "feedback": "That is the opposite of rest."
+        },
+        {
+          "text": "The note says nothing about rest.",
+          "correct": false,
+          "feedback": "It specifically mentions rest."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L04-S02"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Arrange this follow-up question.",
+      "mode": "words",
+      "items": [
+        "need",
+        "to",
+        "check",
+        "the",
+        "label?",
+        "Do",
+        "I"
+      ],
+      "correct_orders": [
+        [
+          "Do",
+          "I",
+          "need",
+          "to",
+          "check",
+          "the",
+          "label?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Do I need to check the label?**",
+      "feedback_incorrect": "The natural order is **Do I need to check the label?**",
+      "id": "A2-C18-L04-S03"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: call the clinic",
+      "scenario_id": "A2-C18-AI-01",
+      "useful_language": [
+        "I have a cough.",
+        "Since Monday.",
+        "Tuesday at four thirty.",
+        "Do I need to ...?"
+      ],
+      "id": "A2-C18-L04-S04"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C18-AI-01",
+      "id": "A2-C18-L04-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You did not hear the appointment time clearly. What is the best next step?",
+      "options": [
+        {
+          "text": "Ask the nurse to repeat the time.",
+          "correct": true,
+          "feedback": "Exactly. It is useful to clarify details."
+        },
+        {
+          "text": "Choose a time yourself and leave.",
+          "correct": false,
+          "feedback": "That could create a mix-up."
+        },
+        {
+          "text": "Say you do not have symptoms.",
+          "correct": false,
+          "feedback": "That does not solve the time problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L04-S06"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Repeat the appointment",
+      "prompt": "After the call, tell a friend your Tuesday appointment time.",
+      "secondary_text": null,
+      "accepted": [
+        "[(My appointment is|It is|The appointment is)] [on] (Tuesday at (four thirty|4:30|4.30|half past four)|at (four thirty|4:30|4.30|half past four) on Tuesday).",
+        "I have (an|my) appointment [on] (Tuesday at (four thirty|4:30|4.30|half past four)|at (four thirty|4:30|4.30|half past four) on Tuesday)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(My appointment is|It is|I have an appointment)] [on] ((Thursday|Monday|Wednesday|Friday) at (four thirty|4:30|4.30|half past four)|at (four thirty|4:30|4.30|half past four) on (Thursday|Monday|Wednesday|Friday)).",
+          "feedback": "Check the day — it is Tuesday: **My appointment is on Tuesday at four thirty.**"
+        },
+        {
+          "pattern": "[(My appointment is|It is|I have an appointment)] [on] Tuesday at (two thirty|2:30|three thirty|3:30|five thirty|5:30|four|4).",
+          "feedback": "Check the time — four thirty: **It is Tuesday at four thirty.**"
+        },
+        {
+          "pattern": "[(My appointment is|It is|I have an appointment)] [on] Tuesday.",
+          "feedback": "Add the time too: **My appointment is on Tuesday at four thirty.**"
+        }
+      ],
+      "feedback_success": "Good — your friend knows the day and the time.",
+      "feedback_no_match": "For example: **My appointment is on Tuesday at four thirty.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Tuesday · four thirty"
+      },
+      "situation": "After the call, tell a friend your Tuesday appointment time.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "When is your appointment?",
+          "speaker": "alex"
+        }
+      },
+      "id": "A2-C18-L04-S07"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a reminder",
+      "prompt": "Write a note to yourself: rest today and check your medicine label.",
+      "secondary_text": null,
+      "accepted": [
+        "[(I need to|I have to|Remember to|Note|Today)] rest today and (check|read) the [medicine] label.",
+        "Today rest and (check|read) the [medicine] label.",
+        "[(I need to|I have to|Remember to|Note|Today)] (check|read) the [medicine] label and rest today."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(I need to|I have to|Remember to|Note|Today)] rest today.",
+          "feedback": "Add the second instruction: **Rest today and check the medicine label.**"
+        },
+        {
+          "pattern": "[(I need to|I have to|Remember to|Note|Today)] (check|read) the [medicine] label.",
+          "feedback": "Add the first instruction: **I need to rest today and check the label.**"
+        },
+        {
+          "pattern": "[(I need to|I have to|Remember to|Note|Today)] rest tomorrow [and (check|read) the [medicine] label].",
+          "feedback": "The note says today: **Rest today and check the medicine label.**"
+        }
+      ],
+      "feedback_success": "Good — your note keeps both instructions.",
+      "feedback_no_match": "For example: **Rest today and check the medicine label.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "rest today · check label"
+      },
+      "id": "A2-C18-L04-S08"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Why should you repeat a clinic instruction in your own words?",
+      "options": [
+        {
+          "text": "To check that you understood it correctly.",
+          "correct": true,
+          "feedback": "Right — you can ask if anything is unclear."
+        },
+        {
+          "text": "To change the instruction.",
+          "correct": false,
+          "feedback": "A learner should not change a clinician’s directions."
+        },
+        {
+          "text": "To avoid reading the label.",
+          "correct": false,
+          "feedback": "Reading the label is still important."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L04-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C18-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "A call about a cough",
+      "situation": "You are calling Riverside Clinic. You have a cough since Monday and feel dizzy. Nurse Mia offers Tuesday at 4:30. A written clinic note says rest today and check the medicine label.",
+      "learner_role": "Patient contacting a clinic",
+      "goal": "Report symptoms and duration, confirm the appointment, explain the written note and ask one simple follow-up.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "Clinic nurse who helps with appointments and explains written clinic instructions."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "cough",
+        "dizzy",
+        "since Monday",
+        "Tuesday at four thirty",
+        "rest today",
+        "medicine label",
+        "Do I need to ...?"
+      ],
+      "forbidden_topics": [
+        "diagnosing illness",
+        "personal medical treatment decisions",
+        "unrestricted AI conversation",
+        "medicine dosage changes",
+        "advanced present-perfect grammar"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Hello, this is Mia at Riverside Clinic. What seems to be the problem?",
+          "audio": {
+            "text": "Hello, this is Mia at Riverside Clinic. What seems to be the problem?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "report symptoms",
+            "required": true,
+            "accepted": [
+              "[(Hello|Hi)] (I have|I've got|I have got) a [bad] cough [(and|and also)] I feel [(very|a little|a bit)] dizzy.",
+              "[(Hello|Hi)] I feel [(very|a little|a bit)] dizzy [(and|and also)] (I have|I've got|I have got) a [bad] cough."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Hello|Hi)] (I have|I've got|I have got) a [bad] cough.",
+                "feedback": "Good. Add how you feel: **I have a cough and I feel dizzy.**"
+              },
+              {
+                "pattern": "[(Hello|Hi)] I feel [(very|a little|a bit)] dizzy.",
+                "feedback": "Good. Add your other symptom: **I have a cough and I feel dizzy.**"
+              },
+              {
+                "pattern": "[(Hello|Hi)] (I have|I've got|I have got) [a] cough and I (am|have) [a] dizzy.",
+                "feedback": "Use feel with dizzy: **I have a cough. I feel dizzy.**"
+              },
+              {
+                "pattern": "(I have|I've got|I have got) a (stomachache|headache|fever).",
+                "feedback": "You are calling about a cough and dizziness: **I have a cough and I feel dizzy.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have a cough and I feel dizzy.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Thank you for telling me. How long have you had the cough?",
+          "audio": {
+            "text": "Thank you for telling me. How long have you had the cough?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "state symptom duration",
+            "required": true,
+            "accepted": [
+              "(I've|I have) had (a|this|the) cough since Monday.",
+              "(My cough|The cough|It) (started|began) on Monday.",
+              "[(Um|Well)] since Monday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(I have|I've got|I have got) [a] cough (since|for|from) Monday.",
+                "feedback": "Use I've had with since: **I've had a cough since Monday.**"
+              },
+              {
+                "pattern": "(I've|I have) had [a] cough for Monday.",
+                "feedback": "Use since with a starting day: **I've had a cough since Monday.**"
+              },
+              {
+                "pattern": "[(I've|I have) had a cough] since (Sunday|Tuesday|Wednesday|Thursday|Friday|Saturday).",
+                "feedback": "Use the day in your notes: **My cough started on Monday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I've had a cough since Monday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I can offer you Tuesday at four thirty. Is that okay?",
+          "audio": {
+            "text": "I can offer you Tuesday at four thirty. Is that okay?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the proposed appointment",
+            "required": true,
+            "accepted": [
+              "[(Yes|Okay|OK)] [please] (Tuesday at (four thirty|4:30|4.30|half past four)|(four thirty|4:30|4.30|half past four) on Tuesday) [((is|sounds) (fine|okay|OK|good|great|perfect)|works) [for me]] [(yes|that is fine|that is okay|that is great|that works)] [(thank you|thanks)]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Yes|Okay|OK)] [(that is|that sounds|it is)] (fine|okay|OK|good|great) [for me] [(thank you|thanks)].",
+                "feedback": "Repeat the day and time to check them: **Tuesday at four thirty is fine, thanks.**"
+              },
+              {
+                "pattern": "[(Yes|Okay|OK)] (Tuesday at (three thirty|3:30|five thirty|5:30|four|4)|(Wednesday|Thursday|Monday|Friday) at (four thirty|4:30|4.30|half past four)) [(is|sounds) (fine|okay|good)] [(thank you|thanks)].",
+                "feedback": "Check the offer — Tuesday at four thirty: **Yes, Tuesday at four thirty is okay.**"
+              },
+              {
+                "pattern": "[(Yes|Okay|OK)] (four thirty|4:30|4.30|half past four) [(is|sounds) (fine|okay|OK|good)] [(thank you|thanks)].",
+                "feedback": "Add the day too: **Tuesday at four thirty is fine, thanks.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Tuesday at four thirty is fine, thanks.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Your written clinic note says to rest today and check the medicine label. What does the note say?",
+          "audio": {
+            "text": "Your written clinic note says to rest today and check the medicine label. What does the note say?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "repeat an instruction",
+            "required": true,
+            "accepted": [
+              "[(It says [to]|The note says [to]|I need to|I have to|I should|Okay|OK)] rest today and (check|read) the [medicine] label.",
+              "[(It says [to]|The note says [to]|I need to|I have to|I should|Okay|OK)] (check|read) the [medicine] label and rest today."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(It says [to]|The note says [to]|I need to|I have to|I should|Okay|OK)] rest today.",
+                "feedback": "Good. Add the second instruction: **It says to rest today and check the medicine label.**"
+              },
+              {
+                "pattern": "[(It says [to]|The note says [to]|I need to|I have to|I should|Okay|OK)] (check|read) the [medicine] label.",
+                "feedback": "Good. Add the first instruction: **It says to rest today and check the medicine label.**"
+              },
+              {
+                "pattern": "[(It says [to]|I need to)] take [the] medicine (four times|three times|twice|two times) a day.",
+                "feedback": "The note does not give a dose. Repeat it: **It says to rest today and check the medicine label.**"
+              },
+              {
+                "pattern": "I do not need to check anything.",
+                "feedback": "The note says to check the label: **I need to rest today and check the label.**"
+              }
+            ],
+            "feedback_no_match": "For example: **It says to rest today and check the medicine label.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Is there anything you want to ask before we finish?",
+          "audio": {
+            "text": "Is there anything you want to ask before we finish?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask a follow-up question",
+            "required": true,
+            "accepted": [
+              "(Do I need to|Do I have to|Should I) (rest|stay at home) tomorrow [too]?",
+              "(Do I need to|Do I have to|Should I) (check with|ask|call|talk to|speak to|go to) the (pharmacy|pharmacist|clinic)?",
+              "(Do I need to|Do I have to|Should I) (read|check) the [medicine] label again?",
+              "(Do I need to|Do I have to|Should I) (take|buy|get) [(the|some)] medicine [today]?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I (need to|have to|should) (rest tomorrow [too]|check with the pharmacy|read the label again|take [the] medicine).",
+                "feedback": "Make it a question: **Do I need to rest tomorrow too?**"
+              },
+              {
+                "pattern": "(Am I need to|Am I need|Do I need) (rest tomorrow [too]|check with the pharmacy|call the pharmacy|read the label again)?",
+                "feedback": "Start with Do I need to: **Do I need to check with the pharmacy?**"
+              },
+              {
+                "pattern": "I need (two|three|four) tablets.",
+                "feedback": "Do not invent an amount; ask: **Should I read the label again?**"
+              },
+              {
+                "pattern": "I want a bigger jacket.",
+                "feedback": "Ask a follow-up about the instructions: **Do I need to check with the pharmacy?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Do I need to rest tomorrow too?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Good question. Please follow the written instructions. Ask the clinic or pharmacist if you are unsure. Goodbye.",
+          "audio": {
+            "text": "Good question. Please follow the written instructions. Ask the clinic or pharmacist if you are unsure. Goodbye.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different correct taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "report symptoms",
+        "state symptom duration",
+        "confirm the proposed appointment",
+        "repeat an instruction",
+        "ask a follow-up question"
+      ],
+      "not_required": [
+        "diagnosing or selecting medicine",
+        "changing a prescribed dose"
+      ],
+      "can_do_rubric": {
+        "3": "The learner reports the symptom and duration, confirms the arrangement, and accurately follows or checks instructions independently.",
+        "2": "The learner handles the main task with a hint or self-correction.",
+        "1": "The learner needs full models for several important details.",
+        "0": "The learner cannot communicate the problem or understand the next step."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave clear health details and confirmed the arrangements."
+        ],
+        "improvement": [
+          {
+            "when": "symptom unclear",
+            "text": "Name the problem clearly before adding detail."
+          },
+          {
+            "when": "time unclear",
+            "text": "Repeat the day and clock time to check the appointment."
+          },
+          {
+            "when": "instructions unclear",
+            "text": "Ask a short follow-up or repeat the written directions."
+          }
+        ]
+      }
+    }
+  ]
+}

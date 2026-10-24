@@ -1,0 +1,359 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C13-L05",
+  "chapter_id": "A1-C13",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Showing Someone Your Home",
+  "learner_promise": "Put the chapter language together in one short home conversation.",
+  "micro_objective": "Integrate home type, rooms, room contents, location phrases, and one home question.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "house",
+    "flat",
+    "kitchen",
+    "bedroom",
+    "living room",
+    "there is",
+    "there are",
+    "Is there...?",
+    "Are there...?",
+    "sofa",
+    "table",
+    "phone",
+    "on",
+    "under",
+    "next to"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can give someone a simple picture of a home and answer basic questions about it.",
+    "recap": [
+      "It's a flat.",
+      "There are two bedrooms.",
+      "There is a sofa in the living room.",
+      "It's on the table.",
+      "Is there a kitchen?"
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 13 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C13-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 13 · Lesson 5",
+      "title": "Showing Someone Your Home",
+      "subtitle": "Describe rooms, answer questions, and locate one thing.",
+      "image": {
+        "id": "a1-c13-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Leo visiting a simple flat with a visible living room, kitchen doorway, and hallway to bedrooms; a sofa and table are visible, with a phone on the table. Use approved Leo character reference. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      },
+      "features": [
+        "Describe the home",
+        "Answer room questions",
+        "Say where something is"
+      ]
+    },
+    {
+      "id": "A1-C13-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What do you learn about the flat?",
+      "stimulus": {
+        "audio": {
+          "text": "There are two bedrooms and there is a living room.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "two bedrooms and a living room",
+          "correct": true,
+          "feedback": "Correct. The flat has **two bedrooms and a living room**."
+        },
+        {
+          "text": "one bedroom and two kitchens",
+          "correct": false,
+          "feedback": "Maya says **two bedrooms and a living room**."
+        },
+        {
+          "text": "a bathroom only",
+          "correct": false,
+          "feedback": "Maya mentions bedrooms and a living room."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C13-L05-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C13-AI-01",
+      "useful_language": [
+        "It's a flat.",
+        "Yes, there are.",
+        "There is a sofa in the living room.",
+        "It's on the table.",
+        "Is there a kitchen?"
+      ]
+    },
+    {
+      "id": "A1-C13-L05-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C13-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C13-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Showing a friend your home",
+      "situation": "Leo is visiting an imaginary flat. It has a kitchen, a living room, and two bedrooms. There is a sofa in the living room, and your phone is on the table.",
+      "learner_role": "Describe the flat, answer Leo's questions, and ask one question about Leo's home.",
+      "goal": "Use rooms, there is/are, one place phrase, and one home question.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friendly visitor asking simple questions about the home."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I live in a flat.",
+        "It's a flat.",
+        "There is a kitchen.",
+        "There is a living room.",
+        "There are two bedrooms.",
+        "Yes, there are.",
+        "No, there aren't.",
+        "There is a sofa in the living room.",
+        "It's on the table.",
+        "The phone is on the table.",
+        "Is there a kitchen in your home?",
+        "Is there a kitchen?"
+      ],
+      "forbidden_topics": [
+        "rent",
+        "housing costs",
+        "addresses",
+        "complex furniture descriptions"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "ask home type",
+          "text": "Is this a house or a flat?",
+          "audio": {
+            "text": "Is this a house or a flat?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "say flat",
+            "required": true,
+            "accepted": [
+              "It's a flat.",
+              "It is a flat.",
+              "I live in a flat."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Flat.",
+                "feedback": "Use a full sentence: **It's a flat.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's a flat.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask bedrooms",
+          "text": "Are there two bedrooms?",
+          "audio": {
+            "text": "Are there two bedrooms?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm bedrooms",
+            "required": true,
+            "accepted": [
+              "Yes, there are.",
+              "Yes. There are two bedrooms.",
+              "There are two bedrooms."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the short answer: **Yes, there are.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, there are.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask living room contents",
+          "text": "What's in the living room?",
+          "audio": {
+            "text": "What's in the living room?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "say sofa",
+            "required": true,
+            "accepted": [
+              "There is a sofa in the living room.",
+              "There's a sofa in the living room."
+            ],
+            "near_misses": [
+              {
+                "pattern": "A sofa.",
+                "feedback": "Use a full sentence: **There is a sofa in the living room.**"
+              }
+            ],
+            "feedback_no_match": "Say: **There is a sofa in the living room.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask phone location",
+          "text": "Where is your phone?",
+          "audio": {
+            "text": "Where is your phone?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "locate phone",
+            "required": true,
+            "accepted": [
+              "It's on the table.",
+              "It is on the table.",
+              "The phone is on the table."
+            ],
+            "near_misses": [
+              {
+                "pattern": "On the table.",
+                "feedback": "Use a full sentence: **It's on the table.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's on the table.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Leo about kitchen",
+            "required": true,
+            "accepted": [
+              "Is there a kitchen in your home?",
+              "Is there a kitchen?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is a kitchen?",
+                "feedback": "Use the question order: **Is there a kitchen?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is there a kitchen?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "answer kitchen",
+          "text": "Yes, there is.",
+          "audio": {
+            "text": "Yes, there is.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct taught home sentence matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner identified the home as a flat",
+        "learner answered about bedrooms",
+        "learner described one living-room object",
+        "learner located the phone",
+        "learner asked one Is there...? question"
+      ],
+      "not_required": [
+        "real home information",
+        "address",
+        "detailed furniture vocabulary",
+        "long descriptions"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You described rooms, located an object, and asked about another home."
+        ],
+        "improvement": [
+          {
+            "when": "there are answer failed",
+            "text": "Use **Yes, there are.** for more than one."
+          },
+          {
+            "when": "location failed",
+            "text": "Use **It's on the table.**"
+          },
+          {
+            "when": "home question failed",
+            "text": "Use **Is there a kitchen?**"
+          }
+        ]
+      }
+    }
+  ]
+}

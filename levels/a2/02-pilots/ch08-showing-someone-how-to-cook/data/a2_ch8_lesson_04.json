@@ -1,0 +1,558 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C08-L04",
+  "chapter_id": "A2-C08",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Cooking Together from a Distance",
+  "learner_promise": "Talk someone through a recipe and solve one missing-ingredient problem.",
+  "micro_objective": "Talk someone through a recipe and solve one missing-ingredient problem.",
+  "estimated_minutes": 11,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "C08-L01: preparation actions",
+    "C08-L02: sequencing and cooking verbs",
+    "C08-L03: timings, amounts and use X instead"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Talk someone through a recipe and solve one missing-ingredient problem.",
+    "recap": [
+      "C08-L01: preparation actions",
+      "C08-L02: sequencing and cooking verbs",
+      "C08-L03: timings, amounts and use X instead"
+    ],
+    "next_preview": "Teaching a Simple Recipe",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C08-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 8 · Lesson 4",
+      "title": "Cooking Together from a Distance",
+      "subtitle": "Help Mia finish a meal even when the ingredients change.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c08-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Alex talks into a phone in his kitchen; Mia, in a separate kitchen, looks at her tomatoes and pan as she follows instructions. Their settings are distinct and realistic. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      }
+    },
+    {
+      "id": "A2-C08-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia wants to use a stove and water to cook pasta. Which action is right?",
+      "options": [
+        {
+          "text": "Boil the pasta.",
+          "correct": true,
+          "feedback": "Yes. Pasta cooks in hot water."
+        },
+        {
+          "text": "Bake the pasta without water.",
+          "correct": false,
+          "feedback": "You bake food in an oven. This pasta cooks in hot water."
+        },
+        {
+          "text": "Serve the pasta before cooking.",
+          "correct": false,
+          "feedback": "Serving is the final step."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C08-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Help Mia understand the order of the next step.",
+      "mode": "words",
+      "items": [
+        "vegetables",
+        "the",
+        "Then",
+        "mix.",
+        "add",
+        "and"
+      ],
+      "correct_orders": [
+        [
+          "Then",
+          "add",
+          "the",
+          "vegetables",
+          "and",
+          "mix."
+        ]
+      ],
+      "feedback_correct": "Right: **Then add the vegetables and mix.**",
+      "feedback_incorrect": "The useful order is **Then add the vegetables and mix.**"
+    },
+    {
+      "id": "A2-C08-L04-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: cook from a distance",
+      "scenario_id": "A2-C08-AI-01",
+      "useful_language": [
+        "First, cut ...",
+        "Then boil ...",
+        "for ten minutes",
+        "Use ... instead."
+      ]
+    },
+    {
+      "id": "A2-C08-L04-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C08-AI-01"
+    },
+    {
+      "id": "A2-C08-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "If Mia says “How long?”, which reply answers her question?",
+      "options": [
+        {
+          "text": "A little sauce.",
+          "correct": false,
+          "feedback": "That is an amount, not a duration."
+        },
+        {
+          "text": "For ten minutes.",
+          "correct": true,
+          "feedback": "Yes. This answers how long."
+        },
+        {
+          "text": "Two tomatoes.",
+          "correct": false,
+          "feedback": "That is a quantity."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C08-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain the ingredient change",
+      "prompt": "Mia says there is no sauce. Tell her a replacement in one clear sentence.",
+      "secondary_text": null,
+      "accepted": [
+        "[(You can|Just|Please)] (use|add) [the] [fresh] tomatoes instead [of [the] sauce] [please].",
+        "[We have no sauce] [so] [you can] (use|add) [the] [fresh] tomatoes instead [of [the] sauce].",
+        "Instead of [the] sauce [(use|add|you can use)] [the] [fresh] tomatoes."
+      ],
+      "near_misses": [
+        {
+          "pattern": "You have sauce.",
+          "feedback": "Mia has none: **You can use fresh tomatoes instead.**"
+        },
+        {
+          "pattern": "You can use ten minutes instead.",
+          "feedback": "Replace an ingredient, not a time: **Use tomatoes instead of sauce.**"
+        },
+        {
+          "pattern": "[(You can|Just)] (use|add) [the] [fresh] tomatoes.",
+          "feedback": "Good idea. Add instead to show the change: **You can use fresh tomatoes instead.**"
+        },
+        {
+          "pattern": "[(You can|Just)] (use|add) [the] [fresh] tomatoes instead (sauce|the sauce).",
+          "feedback": "Say instead of: **Use tomatoes instead of sauce.**"
+        }
+      ],
+      "feedback_success": "Yes — that gives clear, useful instructions.",
+      "feedback_no_match": "For example: **You can use fresh tomatoes instead.**",
+      "allow_retry": true,
+      "situation": "Mia says there is no sauce. Tell her a replacement in one clear sentence.",
+      "partner": {
+        "audio": {
+          "text": "I have tomatoes, but no sauce. What can I do?",
+          "speaker": "mia"
+        }
+      },
+      "text_fallback": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
+    },
+    {
+      "id": "A2-C08-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send the finishing instructions",
+      "prompt": "Write two short instructions: add the tomatoes to the pasta, then serve it.",
+      "secondary_text": null,
+      "accepted": [
+        "[(Then|Now|First|Next)] (add|put) (the tomatoes|them|tomatoes) (to|in|into|with) the pasta [and mix [(them|it)] [well]] (Finally|Then|After that|Next|Now|And then|And finally|and) serve (it|the pasta|the food|the meal|the dish).",
+        "[(Then|Now)] (add|put) [the] tomatoes and mix (them|it) with the pasta (Finally|Then|After that|Next|Now|And then|And finally|and) serve (it|the pasta|the food|the meal|the dish).",
+        "[(Then|Now)] mix the tomatoes (with|and) the pasta (Finally|Then|After that|Next|Now|And then|And finally|and) serve (it|the pasta|the food|the meal|the dish)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(First|Then)] serve (the pasta|it) [(Then|After that|Finally)] (add|put) [the] tomatoes [(to|in|into) the pasta].",
+          "feedback": "Put the steps in order: **Then add the tomatoes to the pasta. Finally, serve it.**"
+        },
+        {
+          "pattern": "Adding the tomatoes and serving.",
+          "feedback": "Use clear instructions: **Add the tomatoes and mix them with the pasta. Then serve it.**"
+        },
+        {
+          "pattern": "[(Then|Now)] (add|put) (the tomatoes|them|tomatoes) (to|in|into|with) the pasta [and mix [(them|it)] [well]].",
+          "feedback": "Good. Now add the last step: **Then add the tomatoes to the pasta. Finally, serve it.**"
+        },
+        {
+          "pattern": "[Finally] serve (it|the pasta|the food).",
+          "feedback": "Add the tomatoes first: **Then add the tomatoes to the pasta. Finally, serve it.**"
+        }
+      ],
+      "feedback_success": "Yes — that gives clear, useful instructions.",
+      "feedback_no_match": "For example: **Then add the tomatoes to the pasta. Finally, serve it.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "add · mix · finally · serve"
+      }
+    },
+    {
+      "id": "A2-C08-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which response shows that Mia can follow the instructions?",
+      "options": [
+        {
+          "text": "I know what to do first and how long to cook.",
+          "correct": true,
+          "feedback": "Yes. She has the order and timing."
+        },
+        {
+          "text": "I do not know any of the ingredients.",
+          "correct": false,
+          "feedback": "She has been told which ones to use."
+        },
+        {
+          "text": "The meal is ready before I cook it.",
+          "correct": false,
+          "feedback": "That skips the cooking steps."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C08-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "A recipe over the phone",
+      "situation": "Alex is helping Mia make a quick vegetable pasta from different kitchens. Mia has pasta and vegetables, but no sauce. She needs the order, a cooking time and a practical substitute.",
+      "learner_role": "You are helping a friend prepare a simple meal.",
+      "goal": "Give the preparation and cooking steps, state the cooking time, and help Mia replace sauce.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friend preparing a meal and asking questions."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "cut",
+        "mix",
+        "add",
+        "pan",
+        "boil",
+        "fry",
+        "bake",
+        "serve",
+        "recipe",
+        "sauce",
+        "cook for ... minutes",
+        "use ... instead",
+        "first",
+        "then",
+        "finally",
+        "a little",
+        "some",
+        "How much?",
+        "How long?"
+      ],
+      "forbidden_topics": [
+        "technical cooking science",
+        "new advanced tenses",
+        "unrestricted AI conversation",
+        "complex conditional sentences"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I have the vegetables ready. What should I do first?",
+          "audio": {
+            "text": "I have the vegetables ready. What should I do first?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give first preparation step",
+            "required": true,
+            "accepted": [
+              "[(OK|Okay)] [(First|First of all)] [please] cut (the vegetables|vegetables|them) [(into small pieces|into pieces)] [first] [please].",
+              "[(OK|Okay)] [First] you (need to|have to|can) cut (the vegetables|vegetables|them) [(into small pieces|into pieces)] [first]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "First, serve the vegetables.",
+                "feedback": "Prepare them before serving: **First, cut the vegetables.**"
+              },
+              {
+                "pattern": "[First] (cutting|cuts|cutted) [the] vegetables [first].",
+                "feedback": "Use a clear instruction: **Cut the vegetables first.**"
+              },
+              {
+                "pattern": "[First] boil [the] pasta [first].",
+                "feedback": "The pasta comes next. Prepare the vegetables first: **First, cut the vegetables.**"
+              },
+              {
+                "pattern": "[First] (add|mix) [the] vegetables [first].",
+                "feedback": "Cut them before you add or mix them: **First, cut the vegetables.**"
+              }
+            ],
+            "feedback_no_match": "For example: **First, cut the vegetables.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I have cut them. What should I do with the pasta?",
+          "audio": {
+            "text": "I have cut them. What should I do with the pasta?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give next cooking step",
+            "required": true,
+            "accepted": [
+              "[(Then|Next|After that|Now|And then)] [please] boil (the pasta|it|pasta) [(next|now)] [(in hot water|in water)] [for (ten|10) minutes].",
+              "[(Then|Next|After that|Now)] you (need to|have to|can) boil (the pasta|it|pasta) [for (ten|10) minutes]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Then bake the pasta.",
+                "feedback": "This recipe uses hot water: **Then boil the pasta.**"
+              },
+              {
+                "pattern": "[(Then|Next|After that)] (boiling|boils|boiled) [the] pasta.",
+                "feedback": "Give an instruction: **Then boil the pasta.**"
+              },
+              {
+                "pattern": "[(Then|Next|After that)] (fry|serve) [the] (pasta|it).",
+                "feedback": "The pasta needs hot water first: **Then boil the pasta.**"
+              },
+              {
+                "pattern": "[(Then|Next|After that)] cook (the pasta|it).",
+                "feedback": "Use the word for cooking in hot water: **Then boil the pasta.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Then boil the pasta.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "How long do I boil it?",
+          "audio": {
+            "text": "How long do I boil it?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "state cooking duration",
+            "required": true,
+            "accepted": [
+              "[(Boil|Cook)] [(it|the pasta|pasta)] for [about] (ten|10) minutes.",
+              "[(About|Just)] (ten|10) minutes.",
+              "You (need to|have to|can) (boil|cook) (it|the pasta) for [about] (ten|10) minutes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Boil|Cook)] [(it|the pasta|pasta)] [for] [about] (two|2|five|5|twenty|20|twelve|12) minutes.",
+                "feedback": "Check the recipe time: **Boil the pasta for ten minutes.**"
+              },
+              {
+                "pattern": "Boil for a little pasta.",
+                "feedback": "Give the cooking time: **Cook it for ten minutes.**"
+              },
+              {
+                "pattern": "[(Boil|Cook)] [(it|the pasta)] at (ten|10) [(o'clock|oclock)].",
+                "feedback": "At ten is a time on the clock. Say how long: **Boil the pasta for ten minutes.**"
+              },
+              {
+                "pattern": "(ten|10).",
+                "feedback": "Ten what? Add minutes: **Boil the pasta for ten minutes.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Boil the pasta for ten minutes.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Oh no, I don’t have any sauce. I have fresh tomatoes. What can I use?",
+          "audio": {
+            "text": "Oh no, I don’t have any sauce. I have fresh tomatoes. What can I use?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest ingredient replacement",
+            "required": true,
+            "accepted": [
+              "[(You can|Just|Please)] (use|add) [the] [fresh] tomatoes instead [of [the] sauce] [please].",
+              "[We have no sauce] [so] [you can] (use|add) [the] [fresh] tomatoes instead [of [the] sauce].",
+              "Instead of [the] sauce [(use|add|you can use)] [the] [fresh] tomatoes.",
+              "[(You can|Just)] (use|add) [the] [fresh] tomatoes.",
+              "[The] fresh tomatoes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Add more sauce.",
+                "feedback": "There is no sauce: **Use fresh tomatoes instead.**"
+              },
+              {
+                "pattern": "Use no food.",
+                "feedback": "There is a fresh alternative: **You can use tomatoes instead of sauce.**"
+              },
+              {
+                "pattern": "[(You can|Just)] (use|add) [(a little|some|the)] sauce [instead].",
+                "feedback": "Mia has no sauce. Use the tomatoes: **Use fresh tomatoes instead.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Use fresh tomatoes instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close exchange",
+          "text": "Thanks! I can follow the steps now.",
+          "audio": {
+            "text": "Thanks! I can follow the steps now.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different clear taught answer",
+          "response": "use declared accepted variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted conversation support ladder"
+        }
+      ],
+      "success_criteria": [
+        "give first preparation step",
+        "give next cooking step",
+        "state cooking duration",
+        "suggest ingredient replacement"
+      ],
+      "not_required": [
+        "complex recipe terminology",
+        "perfect accent",
+        "unrestricted conversation"
+      ],
+      "can_do_rubric": {
+        "3": "All required instructions are clear and correctly sequenced without assistance.",
+        "2": "The learner completes required moves with light support.",
+        "1": "Several moves require a strong model or are unclear.",
+        "0": "Cannot communicate one or more essential recipe steps."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave steps in order and adapted when an ingredient was missing."
+        ],
+        "improvement": [
+          {
+            "when": "step order unclear",
+            "text": "Use First, Then and Finally to make the order easy to follow."
+          },
+          {
+            "when": "amount or time incorrect",
+            "text": "Check the quantity or number of minutes before you answer."
+          },
+          {
+            "when": "substitution not given",
+            "text": "Say what ingredient you can use instead."
+          }
+        ]
+      }
+    }
+  ]
+}

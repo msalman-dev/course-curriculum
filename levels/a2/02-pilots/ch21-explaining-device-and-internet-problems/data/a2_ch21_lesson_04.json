@@ -1,0 +1,481 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C21-L04",
+  "chapter_id": "A2-C21",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking the Result",
+  "learner_promise": "Report whether a technical fix worked and ask what to try next.",
+  "micro_objective": "Give a clear success/failure update after trying a step.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "It works now.",
+      "It still does not work.",
+      "What should I try next?",
+      "I tried ..."
+    ],
+    "exposure": [
+      "The app has stopped. (fixed chunk only)"
+    ]
+  },
+  "recycled_language": [
+    "A1-C27: explaining an everyday problem",
+    "A2-C04: current actions versus usual actions",
+    "A2-C17: simple practical advice",
+    "C21-L01: fault details",
+    "C21-L02: repeated failures",
+    "C21-L03: troubleshoot steps"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Give a clear success/failure update after trying a step.",
+    "recap": [
+      "It works now.",
+      "It still does not work.",
+      "What should I try next?"
+    ],
+    "next_preview": "Helping with a Phone Problem",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 21 · Lesson 4",
+      "title": "Checking the Result",
+      "subtitle": "Leo follows the instructions and tells Alex which step helped.",
+      "features": [
+        "Hear it in a real situation",
+        "Notice useful English",
+        "Try it yourself"
+      ],
+      "image": {
+        "id": "a2-c21-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Leo sitting at the kitchen table with a smartphone showing a generic successful checkmark and Alex listening on a video call on a laptop, without any readable screen text. No text in the image.",
+        "characters": [
+          "leo",
+          "alex"
+        ]
+      },
+      "id": "A2-C21-L04-S01"
+    },
+    {
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Did the fix work?",
+      "instruction": "Listen for the unsuccessful step and the successful step.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Did restarting the app help?",
+          "audio": {
+            "text": "Did restarting the app help?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "No. I restarted it, but the ticket still did not open.",
+          "audio": {
+            "text": "No. I restarted it, but the ticket still did not open.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Can you check your connection?",
+          "audio": {
+            "text": "Can you check your connection?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes. The Wi-Fi was off. I am online now.",
+          "audio": {
+            "text": "Yes. The Wi-Fi was off. I am online now.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "And the ticket?",
+          "audio": {
+            "text": "And the ticket?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "It works now! I downloaded the confirmation message.",
+          "audio": {
+            "text": "It works now! I downloaded the confirmation message.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "id": "A2-C21-L04-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which step solved Leo’s ticket problem?",
+      "options": [
+        {
+          "text": "He checked the Wi-Fi and went online.",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "Restarting the app fixed it immediately.",
+          "correct": false,
+          "feedback": "Leo says restarting did not help."
+        },
+        {
+          "text": "He gave Alex his password.",
+          "correct": false,
+          "feedback": "No one shared a password."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L04-S03"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Report a successful fix",
+      "target": {
+        "text": "It works now.",
+        "audio": {
+          "text": "It works now.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use this when the action is successful after a change.",
+      "example": {
+        "text": "The ticket app works now.",
+        "audio": {
+          "text": "The ticket app works now.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "id": "A2-C21-L04-S04"
+    },
+    {
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two different results",
+      "note": "Still describes a problem that continues; now signals the successful change.",
+      "id": "A2-C21-L04-S05",
+      "items": [
+        {
+          "label": "Not fixed",
+          "text": "It still does not open.",
+          "audio": {
+            "text": "It still does not open.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Fixed",
+          "text": "It opens now.",
+          "audio": {
+            "text": "It opens now.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The app opened after the Wi-Fi was turned on. Which update is useful?",
+      "options": [
+        {
+          "text": "It works now. Thanks for your help.",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "It still does not open.",
+          "correct": false,
+          "feedback": "The app now opens correctly."
+        },
+        {
+          "text": "I always lose my phone.",
+          "correct": false,
+          "feedback": "That is not the result of the fix."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L04-S06"
+    },
+    {
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for another step",
+      "target": {
+        "text": "What should I try next?",
+        "audio": {
+          "text": "What should I try next?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use this when one suggestion did not solve the problem.",
+      "example": {
+        "text": "The app still does not work. What should I try next?",
+        "audio": {
+          "text": "The app still does not work. What should I try next?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "id": "A2-C21-L04-S07"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Report each result clearly",
+      "explanation": "After a step, say **I tried…** and **it worked / it still doesn't work**. **The app has stopped** is a fixed report, not a new grammar system.",
+      "examples": [
+        {
+          "text": "I restarted the app, but it still does not work.",
+          "audio": {
+            "text": "I restarted the app, but it still does not work.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "still does not work"
+          ]
+        },
+        {
+          "text": "It works now.",
+          "audio": {
+            "text": "It works now.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "works now"
+          ]
+        },
+        {
+          "text": "The app has stopped.",
+          "audio": {
+            "text": "The app has stopped.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "has stopped"
+          ]
+        }
+      ],
+      "id": "A2-C21-L04-S08"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a useful update after a failed step.",
+      "mode": "words",
+      "items": [
+        "It",
+        "does",
+        "open.",
+        "still",
+        "not"
+      ],
+      "correct_orders": [
+        [
+          "It",
+          "still",
+          "does",
+          "not",
+          "open."
+        ]
+      ],
+      "feedback_correct": "Correct: **It still does not open.**",
+      "feedback_incorrect": "The clear order is **It still does not open.**",
+      "id": "A2-C21-L04-S09"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress what has changed",
+      "instruction": "Listen to the stress. Repeat if helpful.",
+      "model": {
+        "text": "It WORKS now.",
+        "audio": {
+          "text": "It WORKS now.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "It **WORKS** now."
+      },
+      "tip": "Stress works to make the successful result clear.",
+      "record": false,
+      "accepted": [
+        "It works now."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good. That was clear.",
+      "feedback_no_match": "Say: **It works now.**",
+      "id": "A2-C21-L04-S10"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Report that the step failed",
+      "prompt": "Alex asked you to restart the ticket app. You did it, but the screen is still blank. Tell him.",
+      "secondary_text": null,
+      "accepted": [
+        "I restarted the app, but the screen is still blank.",
+        "I tried restarting the app. It still does not work.",
+        "I restarted it, but the ticket still will not open."
+      ],
+      "near_misses": [
+        {
+          "pattern": "It works perfectly now.",
+          "feedback": "The screen is still blank: **I restarted the app, but the screen is still blank.**"
+        },
+        {
+          "pattern": "I bought a ticket yesterday.",
+          "feedback": "Report the result of the restart: **I tried restarting the app. It still does not work.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and helpful.",
+      "feedback_no_match": "For example: **I restarted the app, but the screen is still blank.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "restarted · still · blank"
+      },
+      "situation": "Alex asked you to restart the ticket app. You did it, but the screen is still blank. Tell him.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Did restarting the app help?",
+          "speaker": "alex"
+        }
+      },
+      "id": "A2-C21-L04-S11"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a short support follow-up",
+      "prompt": "You checked the Wi-Fi and the ticket opens now. Write a polite result message.",
+      "secondary_text": null,
+      "accepted": [
+        "The ticket opens now. Thanks for your help.",
+        "I checked the Wi-Fi. It works now. Thank you.",
+        "The app works now. Thank you for helping me."
+      ],
+      "near_misses": [
+        {
+          "pattern": "The ticket still will not open.",
+          "feedback": "The ticket works now: **The ticket opens now. Thanks for your help.**"
+        },
+        {
+          "pattern": "Can you tell me your password?",
+          "feedback": "Report the result and say thanks: **The app works now. Thank you for helping me.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and helpful.",
+      "feedback_no_match": "For example: **The ticket opens now. Thanks for your help.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "ticket works · thank you"
+      },
+      "id": "A2-C21-L04-S12"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "prompt": "The step did NOT help. What is a useful follow-up question?",
+      "options": [
+        {
+          "text": "What should I try next?",
+          "correct": true,
+          "feedback": "Yes — this matches the information."
+        },
+        {
+          "text": "Why are you late for dinner?",
+          "correct": false,
+          "feedback": "That changes the topic."
+        },
+        {
+          "text": "Can I delete every app?",
+          "correct": false,
+          "feedback": "This is not a sensible next step."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C21-L04-S13"
+    }
+  ],
+  "ai_scenarios": []
+}

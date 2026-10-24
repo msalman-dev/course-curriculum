@@ -1,0 +1,515 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C02-L05",
+  "chapter_id": "A2-C02",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Describing an Important Relationship",
+  "learner_promise": "Show that you can describe an important relationship and follow who is who in a new story.",
+  "micro_objective": "Demonstrate the Chapter 2 can-do in a fresh transfer situation: an unfamiliar relationship in two exchanged messages, with pronoun references to resolve.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "cousin, relative, neighbour, colleague, close friend (C02)",
+    "spend time with, get on well with, share, trust, argue (C02)",
+    "We sometimes disagree. (C02)",
+    "him, her, them, hers (C02)",
+    "because (C01)",
+    "family words (A1-C06)"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 2 checkpoint.",
+    "recap": [
+      "say who a person is",
+      "say what you do together",
+      "follow him, her, them and hers in a story",
+      "admit a small disagreement",
+      "give a reason the person matters"
+    ],
+    "next_preview": "Next: Chapter 3 — Describing Habits and Changes",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C02-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 2 checkpoint",
+      "subtitle": "Describing an Important Relationship",
+      "body": "Read two messages about people you don't know, work out who is who, then describe an important person to Leo."
+    },
+    {
+      "id": "A2-C02-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Read the two messages. Whose scooter is outside?",
+      "context_lines": [
+        "Message 1 — Hana: \"My cousin Karim visits my sister every week. He helps her with her small shop.\"",
+        "Message 2 — Hana: \"They're both here now. The scooter outside is hers, not his.\""
+      ],
+      "options": [
+        {
+          "text": "the sister's",
+          "correct": true,
+          "feedback": "Correct. **Hers** points to the last her — Hana's sister."
+        },
+        {
+          "text": "Karim's",
+          "correct": false,
+          "feedback": "Hana says hers, not his. The scooter belongs to her sister."
+        },
+        {
+          "text": "Hana's",
+          "correct": false,
+          "feedback": "Hana writes my sister and then hers. The scooter belongs to her sister."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Rami works with Dana at the café. Who is Rami to Dana?",
+      "options": [
+        {
+          "text": "her colleague",
+          "correct": true,
+          "feedback": "Correct. People who work together are **colleagues**."
+        },
+        {
+          "text": "her cousin",
+          "correct": false,
+          "feedback": "A cousin is family. People who work together are **colleagues**."
+        },
+        {
+          "text": "her neighbour",
+          "correct": false,
+          "feedback": "A neighbour lives near you. People who work together are **colleagues**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the right word for the gap.",
+      "context_lines": [
+        "My neighbours are very kind. I see ___ every day."
+      ],
+      "options": [
+        {
+          "text": "them",
+          "correct": true,
+          "feedback": "Correct. After the verb, two or more people become **them**."
+        },
+        {
+          "text": "they",
+          "correct": false,
+          "feedback": "They starts a sentence. After the verb, the answer is **them**."
+        },
+        {
+          "text": "their",
+          "correct": false,
+          "feedback": "Their goes before a thing, like their house. After the verb, the answer is **them**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C02-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Maya talk about her cousin. What do they sometimes disagree about?",
+      "stimulus": {
+        "audio": {
+          "text": "I get on really well with my cousin. We spend time together every weekend, and I trust her completely. But we sometimes disagree about food — she puts sugar in everything!",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "food",
+          "correct": true,
+          "feedback": "Correct. They disagree about food — the sugar!"
+        },
+        {
+          "text": "films",
+          "correct": false,
+          "feedback": "Maya doesn't talk about films. They disagree about food."
+        },
+        {
+          "text": "money",
+          "correct": false,
+          "feedback": "Maya doesn't talk about money. They disagree about food."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A2-C02-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A2-C02-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C02-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A2-C02-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C02-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "A person for the photo wall",
+      "situation": "Leo is making a photo wall of people who matter to his friends. Your practice person is Samira: she's your colleague, you have lunch together every day, you sometimes disagree about books, and you trust her.",
+      "learner_role": "Tell Leo about Samira for the photo wall.",
+      "goal": "Say who Samira is, what you do together, admit the disagreement, and give the reason she matters.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend collecting stories for a photo wall. Asks short, warm questions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Samira is my colleague.",
+        "We have lunch together every day.",
+        "We sometimes disagree about books.",
+        "Because I trust her."
+      ],
+      "forbidden_topics": [
+        "private family problems",
+        "money",
+        "romantic detail"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "ask who the person is",
+          "text": "Samira — nice name! Who is she?",
+          "audio": {
+            "text": "Samira — nice name! Who is she?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify the relationship",
+            "required": true,
+            "accepted": [
+              "Samira is my colleague.",
+              "(She's|She is) my colleague."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My colleague.",
+                "feedback": "Use a full sentence: **Samira is my colleague.**"
+              },
+              {
+                "pattern": "(She's|Samira is) my (cousin|neighbour|close friend|relative).",
+                "feedback": "Check the card — you work together: **Samira is my colleague.**"
+              }
+            ],
+            "feedback_no_match": "Say who she is: **Samira is my colleague.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask about shared time",
+          "text": "And what do you two do together?",
+          "audio": {
+            "text": "And what do you two do together?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the shared activity",
+            "required": true,
+            "accepted": [
+              "We have lunch together every day.",
+              "We spend time together every day — we have lunch."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Lunch.",
+                "feedback": "Use a full sentence: **We have lunch together every day.**"
+              }
+            ],
+            "feedback_no_match": "Say: **We have lunch together every day.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask about disagreements",
+          "text": "Do you ever argue?",
+          "audio": {
+            "text": "Do you ever argue?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "admit the disagreement",
+            "required": true,
+            "accepted": [
+              "[Yes,] we sometimes disagree about books.",
+              "[Yes,] we [sometimes] argue about books, but it's never serious."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No[, never].",
+                "feedback": "The card says you disagree about one thing: **We sometimes disagree about books.**"
+              }
+            ],
+            "feedback_no_match": "Say: **We sometimes disagree about books.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "ask why she matters",
+          "text": "Last question: why does Samira matter to you?",
+          "audio": {
+            "text": "Last question: why does Samira matter to you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the reason with a pronoun",
+            "required": true,
+            "accepted": [
+              "Because I trust her.",
+              "Because I [can] (trust her|talk to her about everything).",
+              "She matters because I trust her."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because I trust Samira.",
+                "feedback": "You just said her name — use the pronoun: **Because I trust her.**"
+              },
+              {
+                "pattern": "Because I trust him.",
+                "feedback": "Samira is a woman: **Because I trust her.**"
+              }
+            ],
+            "feedback_no_match": "Give the reason: **Because I trust her.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close",
+          "text": "Perfect. Samira goes on the wall!",
+          "audio": {
+            "text": "Perfect. Samira goes on the wall!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner adds true extra detail from the card in scope",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow the support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner identified the relationship",
+        "learner described the shared activity",
+        "learner admitted the disagreement",
+        "learner gave the reason using a pronoun"
+      ],
+      "not_required": [
+        "a greeting",
+        "extra people"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used was a keyword hint or less",
+        "1": "all required turns matched only after a frame or model answer",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You described a whole relationship: who, what you share, the small disagreement, and why she matters."
+        ],
+        "improvement": [
+          {
+            "when": "relationship word missing or wrong",
+            "text": "Start with who the person is: **Samira is my colleague.**"
+          },
+          {
+            "when": "name repeated instead of a pronoun",
+            "text": "After the name is known, use the pronoun: **Because I trust her.**"
+          }
+        ]
+      },
+      "retry_variation": {
+        "characters": {
+          "leo": "alex"
+        },
+        "details": "A different card: Bilal — your neighbour; you play football together on Fridays; you disagree about football teams; you can talk to him about everything."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C02-L05-S03",
+          "A2-C02-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "reading",
+        "screens": [
+          "A2-C02-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C02-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C02-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C02-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can describe an important relationship clearly and follow who is who in a new story."
+    },
+    "passed": {
+      "title": "You can talk about friends and relationships",
+      "can_do_list": [
+        "Say who a person is and how you know them",
+        "Say what you do together",
+        "Follow him, her, them and hers in a story",
+        "Admit a small disagreement",
+        "Give a reason the person matters"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 2"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not identify the relationship",
+          "trigger": {
+            "learner_move": "identify the relationship"
+          },
+          "focus_card": "Samira is my colleague.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe the shared activity",
+          "trigger": {
+            "learner_move": "describe the shared activity"
+          },
+          "focus_card": "We have lunch together every day.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not admit the disagreement",
+          "trigger": {
+            "learner_move": "admit the disagreement"
+          },
+          "focus_card": "We sometimes disagree about books.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the reason with a pronoun",
+          "trigger": {
+            "learner_move": "give the reason with a pronoun"
+          },
+          "focus_card": "Because I trust her.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical reading item wrong: pronoun reference not resolved",
+          "trigger": {
+            "critical_screen": "A2-C02-L05-S02"
+          },
+          "focus_card": "her bag → the bag is hers",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

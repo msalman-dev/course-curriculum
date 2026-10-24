@@ -1,0 +1,465 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "DE-A1-C01-L01",
+  "chapter_id": "DE-A1-C01",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Hallo!",
+  "learner_promise": "Say hello to someone your age and swap names.",
+  "micro_objective": "Greet a peer with Hallo!, give a name with Ich heiße …, ask Wie heißt du? and return the question with Und du?",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S2"
+  ],
+  "target_language": {
+    "core": [
+      "Hallo!",
+      "Ich heiße …",
+      "Wie heißt du?",
+      "Und du?",
+      "Ich bin …"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [],
+  "completion": {
+    "title": "Super!",
+    "ability": "You can say hello and swap names with someone your age.",
+    "recap": [
+      "Hallo!",
+      "Ich heiße … / Ich bin …",
+      "Wie heißt du? · Und du?"
+    ],
+    "next_preview": "Next: greet someone formally with Sie.",
+    "cta": "Continue to Lesson 2"
+  },
+  "screens": [
+    {
+      "id": "DE-A1-C01-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 1",
+      "title": "Hallo!",
+      "subtitle": "Say hello to someone your age and swap names.",
+      "image": {
+        "id": "de-a1-c01-l01-s01-course-cafe",
+        "aspect": "3:2",
+        "brief": "Evening in a bright, simple community-college café. Mateo (29, slim, short dark curly hair, short beard, warm medium-brown skin, glasses, mustard jumper over a white T-shirt, dark jeans) sits at a small table with a coffee and looks up with a friendly smile, as if someone new is about to join him. Modern editorial learning-app illustration, adult proportions, simple background, no logos. No text in the image.",
+        "characters": [
+          "mateo"
+        ]
+      },
+      "features": [
+        "Meet a classmate",
+        "Listen and answer",
+        "Ask a name"
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Meet the language",
+      "title": "First evening of the course",
+      "context": "Your German course starts tonight. A man about your age sits down next to you in the course café.",
+      "image": {
+        "id": "de-a1-c01-l01-s02-first-meeting",
+        "aspect": "3:2",
+        "brief": "Mateo (29, slim, short dark curly hair, short beard, warm medium-brown skin, glasses, mustard jumper over a white T-shirt, dark jeans) sits down next to the viewer at a café table, turned towards them with an open, curious smile and a small wave. Casual, relaxed peer setting that reads as same-age classmates. Modern editorial learning-app illustration, adult proportions, simple background, no logos. No text in the image.",
+        "characters": [
+          "mateo"
+        ]
+      },
+      "lines": [
+        {
+          "speaker": "mateo",
+          "text": "Hallo! Wie heißt du?",
+          "audio": {
+            "text": "Hallo! Wie heißt du?",
+            "speaker": "mateo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "DE-A1-C01-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. What does he ask you?",
+      "stimulus": {
+        "audio": {
+          "text": "Hallo! Wie heißt du?",
+          "speaker": "mateo"
+        }
+      },
+      "options": [
+        {
+          "text": "Wie heißt du?",
+          "correct": true,
+          "feedback": "Yes. **Wie heißt du?** asks for your name."
+        },
+        {
+          "text": "Hallo!",
+          "correct": false,
+          "feedback": "He does say **Hallo!**, but then he asks a question: **Wie heißt du?**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say your name",
+      "target": {
+        "text": "Ich heiße Anna.",
+        "audio": {
+          "text": "Ich heiße Anna.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "My name is Anna. Use it with your own name.",
+      "example": {
+        "text": "Hallo! Ich heiße Anna.",
+        "audio": {
+          "text": "Hallo! Ich heiße Anna.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Ich bin Anna. also works.",
+      "image": null
+    },
+    {
+      "id": "DE-A1-C01-L01-S05",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen: Hallo!",
+      "instruction": "Listen to where the stress falls, then say it.",
+      "model": {
+        "text": "Hallo!",
+        "audio": {
+          "text": "Hallo!",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "hal-**LO**!"
+      },
+      "tip": "In **Hallo** the stress is on the second part: hal-**LO**. Learn the stress with each new word.",
+      "record": false,
+      "feedback_clear": "Good. That sounds friendly.",
+      "accepted": [
+        "Hallo!",
+        "Hallo, hallo!"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Hello.",
+          "feedback": "That's English. Say it in German: **Hallo!**"
+        }
+      ],
+      "feedback_no_match": "Say **Hallo!**"
+    },
+    {
+      "id": "DE-A1-C01-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mateo asks: Wie heißt du? What's a natural answer?",
+      "stimulus": {
+        "audio": {
+          "text": "Wie heißt du?",
+          "speaker": "mateo"
+        }
+      },
+      "options": [
+        {
+          "text": "Ich heiße Anna.",
+          "correct": true,
+          "feedback": "Yes. **Ich heiße** + your name answers the question."
+        },
+        {
+          "text": "Wie heißt du?",
+          "correct": false,
+          "feedback": "That asks the same question back. First give your name: **Ich heiße …**"
+        },
+        {
+          "text": "Hallo!",
+          "correct": false,
+          "feedback": "That's a greeting. He wants to know your name: **Ich heiße …**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "DE-A1-C01-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your turn",
+      "situation": "Mateo asks for your name.",
+      "partner": {
+        "audio": {
+          "text": "Hallo! Wie heißt du?",
+          "speaker": "mateo"
+        }
+      },
+      "prompt": "Answer with your name.",
+      "support": {
+        "kind": "frame",
+        "text": "Ich heiße …"
+      },
+      "secondary_text": "Use your own name.",
+      "accepted": [
+        "[Hallo!] Ich heiße {name}.",
+        "[Hallo!] Ich bin {name}.",
+        "[Hallo!] Mein Name ist {name}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "{name}.",
+          "feedback": "Good. Now say it with **Ich heiße**: **Ich heiße Anna.** Use your own name."
+        },
+        {
+          "pattern": "Hallo.",
+          "feedback": "Nice greeting. Now give your name: **Hallo! Ich heiße Anna.**"
+        },
+        {
+          "pattern": "Wie heißt du?",
+          "feedback": "Mateo asked first. Give your name: **Ich heiße Anna.**"
+        }
+      ],
+      "feedback_success": "Great. You told Mateo your name.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Answer with your name: **Ich heiße Anna.** Use your own name."
+    },
+    {
+      "id": "DE-A1-C01-L01-S08",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask back",
+      "target": {
+        "text": "Und du?",
+        "audio": {
+          "text": "Und du?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "And you? Give your name, then ask the same question back.",
+      "example": {
+        "text": "Ich heiße Anna. Und du?",
+        "audio": {
+          "text": "Ich heiße Anna. Und du?",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Use **Und du?** with friends and classmates.",
+      "image": null
+    },
+    {
+      "id": "DE-A1-C01-L01-S09",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the sentence out loud.",
+      "model": {
+        "text": "Ich heiße Anna.",
+        "audio": {
+          "text": "Ich heiße Anna.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "ich_ach_laut",
+        "marked_text": "**Ich** heiße Anna."
+      },
+      "tip": "In **ich**, keep your tongue high and breathe out softly. It is not ick and not ish.",
+      "record": true,
+      "feedback_clear": "Clear. Easy to understand.",
+      "accepted": [
+        "Ich heiße Anna.",
+        "Ich bin Anna.",
+        "Ich heiße {name}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Ich heiße.",
+          "feedback": "Add the name: **Ich heiße Anna.**"
+        },
+        {
+          "pattern": "Anna.",
+          "feedback": "Say the whole sentence: **Ich heiße Anna.**"
+        }
+      ],
+      "feedback_no_match": "Repeat: **Ich heiße Anna.**"
+    },
+    {
+      "id": "DE-A1-C01-L01-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Answer and ask back",
+      "situation": "Mateo asks again. This time, give your name and ask his.",
+      "partner": {
+        "audio": {
+          "text": "Hallo! Wie heißt du?",
+          "speaker": "mateo"
+        }
+      },
+      "prompt": "Give your name, then ask back.",
+      "support": {
+        "kind": "frame",
+        "text": "Ich heiße … Und du?"
+      },
+      "secondary_text": "Use your own name.",
+      "accepted": [
+        "[Hallo!] Ich heiße {name}. Und du?",
+        "[Hallo!] (Ich bin|Mein Name ist) {name}. Und du?",
+        "[Hallo!] (Ich heiße|Ich bin|Mein Name ist) {name}. Und wie heißt du?",
+        "{name}. Und du?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[Hallo!] (Ich heiße|Ich bin|Mein Name ist) {name}.",
+          "feedback": "Good. Now ask back: **Ich heiße Anna. Und du?**"
+        },
+        {
+          "pattern": "[Hallo!] (Ich heiße|Ich bin|Mein Name ist) {name}. (Und Sie|Wie heißen Sie)?",
+          "feedback": "Mateo is a classmate, so use **du**: **Ich heiße Anna. Und du?**"
+        },
+        {
+          "pattern": "Und du?",
+          "feedback": "First give your name, then ask: **Ich heiße Anna. Und du?**"
+        }
+      ],
+      "feedback_success": "Great. You answered and asked back. Mateo answers: Ich heiße Mateo.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Give your name and ask back: **Ich heiße Anna. Und du?**"
+    },
+    {
+      "id": "DE-A1-C01-L01-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet another classmate",
+      "situation": "Another new classmate, about your age, sits down and says hello. You don't know their name.",
+      "partner": null,
+      "prompt": "Greet them and ask their name.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hallo · Wie heißt du?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Hallo! Wie heißt du?",
+        "Wie heißt du?",
+        "Hallo! (Ich heiße|Ich bin|Mein Name ist) {name}. (Wie heißt du|Und du)?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Hallo.",
+          "feedback": "Good greeting. Now ask their name: **Hallo! Wie heißt du?**"
+        },
+        {
+          "pattern": "[Hallo!] Wie heißen Sie?",
+          "feedback": "This is a classmate your age, so use **du**: **Hallo! Wie heißt du?**"
+        },
+        {
+          "pattern": "[Hallo!] Heißt du?",
+          "feedback": "Start the question with **Wie**: **Hallo! Wie heißt du?**"
+        }
+      ],
+      "feedback_success": "Great. You asked a new classmate's name.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Greet them and ask: **Hallo! Wie heißt du?**"
+    },
+    {
+      "id": "DE-A1-C01-L01-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Reply to Mateo",
+      "prompt": "Mateo writes in the course group chat. Write back with a greeting and your name.",
+      "stimulus": {
+        "text": "Hallo! Ich bin Mateo :)"
+      },
+      "support": {
+        "kind": "frame",
+        "text": "Hallo, Mateo! Ich heiße …"
+      },
+      "secondary_text": "Type your own name.",
+      "accepted": [
+        "Hallo, Mateo! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+        "Hallo! (Ich heiße|Ich bin|Mein Name ist) {name}.",
+        "(Ich heiße|Ich bin|Mein Name ist) {name}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Hallo, Mateo.",
+          "feedback": "Add your name: **Hallo, Mateo! Ich heiße Anna.**"
+        },
+        {
+          "pattern": "{name}.",
+          "feedback": "Write a whole sentence: **Hallo, Mateo! Ich heiße Anna.**"
+        },
+        {
+          "pattern": "[Hallo!] Wie heißt du?",
+          "feedback": "Mateo already gave his name. Write yours: **Hallo, Mateo! Ich heiße Anna.**"
+        }
+      ],
+      "feedback_success": "Nice. Mateo knows your name now.",
+      "allow_retry": true,
+      "feedback_no_match": "Try: **Hallo, Mateo! Ich heiße Anna.** Use your own name."
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C05-L06",
+  "chapter_id": "A2-C05",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Sharing a Weekend Story",
+  "learner_promise": "Narrate a fresh 3–5 event timeline and handle a question",
+  "micro_objective": "Narrate a fresh 3–5 event timeline and handle a question",
+  "estimated_minutes": 13,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "Nora’s unfamiliar weekend calendar and new audio update"
+    ],
+    "recycled_language": [
+      "A1-C24: first/then/finally and simple past introduction",
+      "A1-C26: conversation follow-ups",
+      "C05-L01–L04: past events, order, did questions and negatives"
+    ]
+  },
+  "recycled_language": [
+    "A1-C24: first/then/finally and simple past introduction",
+    "A1-C26: conversation follow-ups",
+    "C05-L01–L04: past events, order, did questions and negatives"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Narrate a fresh 3–5 event timeline and handle a question",
+    "recap": [],
+    "next_preview": "Chapter 6 — Talking About Life Events",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C05-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new weekend, a new story",
+      "subtitle": "Sharing a Weekend Story",
+      "body": "It is Monday. Leo has a short note about Nora’s weekend, but one later detail is only in Mia’s audio update. Read and listen carefully. Then tell Leo the events in order, correct his guesses and ask one past question."
+    },
+    {
+      "id": "A2-C05-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the story",
+      "title": "Nora’s weekend note",
+      "context": "It is Monday. Use this note for the checkpoint. The audio will add a later event.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Saturday, 10 a.m.: Nora went to the museum. Saturday, 3 p.m.: she met her aunt. Sunday, 11 a.m.: she bought some bread near the lake.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c05-l06-s02-story",
+        "aspect": "3:2",
+        "brief": "A tabletop arrangement with three photographs: museum entrance, two relatives chatting by a cafe, a small paper bag of bread on a lakeside bench; no legible symbols or letters. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C05-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to Mia’s new information. What did Nora do LAST?",
+      "options": [
+        {
+          "text": "She saw a boat by the lake.",
+          "correct": true,
+          "feedback": "Yes. Mia says that happened on Sunday afternoon."
+        },
+        {
+          "text": "She met her aunt.",
+          "correct": false,
+          "feedback": "That was Saturday afternoon."
+        },
+        {
+          "text": "She bought bread.",
+          "correct": false,
+          "feedback": "That happened Sunday morning, before the boat."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "On Sunday morning, Nora bought bread. Later that afternoon she saw a boat by the lake. That was the last thing she did that weekend.",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C05-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "According to the written note, what did Nora do on Saturday afternoon?",
+      "options": [
+        {
+          "text": "She saw a boat.",
+          "correct": false,
+          "feedback": "That is from Sunday afternoon’s audio."
+        },
+        {
+          "text": "She met her aunt.",
+          "correct": true,
+          "feedback": "Right. The meeting was at 3 p.m. on Saturday."
+        },
+        {
+          "text": "She bought bread.",
+          "correct": false,
+          "feedback": "That happened Sunday morning."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C05-L06-S05",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct Leo’s date",
+      "prompt": "Leo says Nora bought bread on Saturday. Write one short sentence correcting him.",
+      "support": {
+        "kind": "keywords",
+        "text": "didn’t buy · Sunday, not Saturday"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "She didn’t buy bread on Saturday. She bought it on Sunday.",
+        "No, she bought bread on Sunday, not Saturday.",
+        "Nora bought the bread on Sunday, not Saturday.",
+        "She didn't buy bread on Saturday. She bought it on Sunday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "She didn't bought bread on Saturday.",
+          "feedback": "Use buy after didn’t: **She didn’t buy bread on Saturday. She bought it on Sunday.**"
+        },
+        {
+          "pattern": "She bought bread on Saturday.",
+          "feedback": "The note gives Sunday: **No, she bought bread on Sunday, not Saturday.**"
+        }
+      ],
+      "feedback_success": "Yes — that answer fits the situation.",
+      "feedback_no_match": "For example: **She didn’t buy bread on Saturday. She bought it on Sunday.**",
+      "allow_retry": false
+    },
+    {
+      "id": "A2-C05-L06-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "It is Monday. When did Nora go to the museum?",
+      "options": [
+        {
+          "text": "Two days ago.",
+          "correct": true,
+          "feedback": "Yes. Saturday was two days before Monday."
+        },
+        {
+          "text": "Yesterday.",
+          "correct": false,
+          "feedback": "Yesterday was Sunday."
+        },
+        {
+          "text": "Last month.",
+          "correct": false,
+          "feedback": "The note says Saturday, this weekend."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C05-L06-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your speaking checkpoint",
+      "scenario_id": "A2-C05-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C05-L06-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C05-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C05-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "An unfamiliar weekend timeline",
+      "situation": "On Monday, you and Leo discuss Nora’s weekend. You read her calendar: Saturday 10:00 museum, Saturday 15:00 met aunt, Sunday 11:00 bought bread. Mia’s audio adds Sunday afternoon: saw a boat by the lake. Leo has guessed two details incorrectly.",
+      "learner_role": "You have a simple weekend timeline to share and can ask about a past event.",
+      "goal": "Put the past events in order, correct a mistaken past assumption, answer a did-question and ask a new past question.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A classmate trying to understand Nora’s weekend."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "went/met/bought/saw",
+        "didn't buy",
+        "after that/finally",
+        "What did you do ...?"
+      ],
+      "forbidden_topics": [
+        "present perfect as a required response",
+        "untaught B1 narrative grammar",
+        "unrestricted live LLM conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I think Nora went to the lake on Saturday. What did she do first?",
+          "audio": {
+            "text": "I think Nora went to the lake on Saturday. What did she do first?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct and report first event",
+            "required": true,
+            "accepted": [
+              "No, she went to the museum on Saturday morning.",
+              "She went to the museum first on Saturday.",
+              "On Saturday morning, Nora went to the museum."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She went to the lake on Saturday.",
+                "feedback": "Use the new note: **No, she went to the museum on Saturday morning.**"
+              },
+              {
+                "pattern": "She go to the museum first.",
+                "feedback": "Use the past form: **She went to the museum first on Saturday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, she went to the museum on Saturday morning.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "And what did she do after the museum?",
+          "audio": {
+            "text": "And what did she do after the museum?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "report next event",
+            "required": true,
+            "accepted": [
+              "After that, she met her aunt on Saturday afternoon.",
+              "She met her aunt at three on Saturday.",
+              "Then Nora met her aunt in the afternoon."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She meets her aunt on Saturday.",
+                "feedback": "This is a finished event: **She met her aunt at three on Saturday.**"
+              },
+              {
+                "pattern": "She bought bread after the museum.",
+                "feedback": "The meeting came next: **Then Nora met her aunt in the afternoon.**"
+              }
+            ],
+            "feedback_no_match": "For example: **After that, she met her aunt on Saturday afternoon.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Did she buy bread on Saturday too?",
+          "audio": {
+            "text": "Did she buy bread on Saturday too?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct did-question about Sunday",
+            "required": true,
+            "accepted": [
+              "No, she didn’t. She bought some bread on Sunday morning.",
+              "She didn't buy bread on Saturday. She bought it on Sunday.",
+              "No. Nora bought bread on Sunday, not Saturday.",
+              "No, she didn't. She bought some bread on Sunday morning."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, she bought bread on Saturday.",
+                "feedback": "Check the note: **No, she didn’t. She bought some bread on Sunday morning.**"
+              },
+              {
+                "pattern": "She didn't bought bread on Saturday.",
+                "feedback": "Use buy after didn’t: **She didn't buy bread on Saturday. She bought it on Sunday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, she didn’t. She bought some bread on Sunday morning.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "What happened last? I only have the written note.",
+          "audio": {
+            "text": "What happened last? I only have the written note.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give last event from audio",
+            "required": true,
+            "accepted": [
+              "Finally, she saw a boat by the lake on Sunday afternoon.",
+              "On Sunday afternoon she saw a boat by the lake.",
+              "The last thing she did was see a boat by the lake on Sunday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Finally, she bought bread.",
+                "feedback": "Mia added a later event: **Finally, she saw a boat by the lake on Sunday afternoon.**"
+              },
+              {
+                "pattern": "She sees a boat on Saturday.",
+                "feedback": "Use the audio and past time: **On Sunday afternoon she saw a boat by the lake.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Finally, she saw a boat by the lake on Sunday afternoon.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thanks! Now ask me one question about my weekend.",
+          "audio": {
+            "text": "Thanks! Now ask me one question about my weekend.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask Leo an independent past question",
+            "required": true,
+            "accepted": [
+              "Where did you go on Saturday?",
+              "Who did you meet at the weekend?",
+              "What did you do on Sunday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What did you did on Sunday?",
+                "feedback": "Use do after did: **What did you do on Sunday?**"
+              },
+              {
+                "pattern": "What are you doing next weekend?",
+                "feedback": "Ask about the past weekend: **Where did you go on Saturday?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Where did you go on Saturday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I stayed at home on Sunday and watched a film. Thanks for asking!",
+          "audio": {
+            "text": "I stayed at home on Sunday and watched a film. Thanks for asking!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner expresses another clear accurate taught answer",
+          "response": "accept matched variants and continue the same communicative move"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use the support ladder on the current move"
+        }
+      ],
+      "success_criteria": [
+        "correct and report first event",
+        "report next event",
+        "correct did-question about Sunday",
+        "give last event from audio",
+        "ask Leo an independent past question"
+      ],
+      "not_required": [
+        "long narratives",
+        "unrestricted free-form speech",
+        "advanced tenses"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves independently completed with correct event sequence and questions.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only with strong models or hints.",
+        "0": "At least one required move is not completed."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You told events in order and asked a natural past question."
+        ],
+        "improvement": [
+          {
+            "when": "event order wrong",
+            "text": "Use first, after that and finally to keep the timeline clear."
+          },
+          {
+            "when": "did plus a past verb",
+            "text": "After did or didn’t, use the basic form of the verb."
+          },
+          {
+            "when": "missing question",
+            "text": "Ask one clear what, where or who question about the weekend."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C05-L06-S04",
+          "A2-C05-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C05-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C05-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C05-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C05-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can tell a weekend story",
+      "body": "You followed a new timeline, used accurate past forms, corrected details and asked a question."
+    },
+    "passed": {
+      "title": "You can talk about a past weekend",
+      "can_do_list": [
+        "Tell weekend events in order",
+        "Use past forms in short answers",
+        "Correct a mistaken past detail",
+        "Ask a natural did-question"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 5"
+    },
+    "not_yet": {
+      "title": "Practise the missing story detail",
+      "retry_targets": [
+        {
+          "when": "the critical listening screen A2-C05-L06-S03 was wrong",
+          "focus_card": "On Sunday afternoon, Nora saw a boat by the lake.",
+          "retry": "micro",
+          "cta": "Listen again"
+        },
+        {
+          "when": "learner_move correct and report first event did not match",
+          "focus_card": "No, she went to the museum on Saturday morning.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move report next event did not match",
+          "focus_card": "After that, she met her aunt on Saturday afternoon.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move correct did-question about Sunday did not match",
+          "focus_card": "No, she didn’t. She bought some bread on Sunday morning.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move give last event from audio did not match",
+          "focus_card": "Finally, she saw a boat by the lake on Sunday afternoon.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move ask Leo an independent past question did not match",
+          "focus_card": "Where did you go on Saturday?",
+          "retry": "part",
+          "cta": "Practise this part"
+        }
+      ]
+    }
+  }
+}

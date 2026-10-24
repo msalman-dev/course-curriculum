@@ -1,0 +1,358 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C05-L05",
+  "chapter_id": "A1-C05",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Finding a Lost Item",
+  "learner_promise": "Use your possession language in a simple lost-item situation.",
+  "micro_objective": "Combine lost-item, have, and ownership language in one supported conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I can't find my...",
+      "They're mine."
+    ],
+    "exposure": [
+      "What's wrong?",
+      "Look."
+    ]
+  },
+  "recycled_language": [
+    "phone",
+    "bag",
+    "wallet",
+    "keys",
+    "charger",
+    "headphones",
+    "Do you have...?",
+    "Yes, I do.",
+    "No, I don't.",
+    "Is this your...?",
+    "It's mine.",
+    "It's yours."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can handle a simple lost-item conversation.",
+    "recap": [
+      "I can't find my keys.",
+      "Do you have...?",
+      "They're mine."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 5 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C05-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 5 · Lesson 5",
+      "title": "Finding a Lost Item",
+      "subtitle": "Use your English when one of your things is missing.",
+      "image": {
+        "id": "a1-c05-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia helps Leo search for a small set of keys near bags and everyday items after class. Use approved character references. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      },
+      "features": [
+        "Say what you cannot find",
+        "Answer questions about your things",
+        "Identify an item as yours"
+      ]
+    },
+    {
+      "id": "A1-C05-L05-S02",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say what is missing",
+      "target": {
+        "text": "I can't find my keys.",
+        "audio": {
+          "text": "I can't find my keys.",
+          "speaker": "leo"
+        }
+      },
+      "meaning": "Use I can't find my... when something is missing.",
+      "example": {
+        "text": "I can't find my phone.",
+        "audio": {
+          "text": "I can't find my phone.",
+          "speaker": "leo"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A1-C05-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your keys are missing. Which sentence fits?",
+      "options": [
+        {
+          "text": "I can't find my keys.",
+          "correct": true,
+          "feedback": "Yes. This clearly says the keys are missing."
+        },
+        {
+          "text": "I have my keys.",
+          "correct": false,
+          "feedback": "That means the keys are with you."
+        },
+        {
+          "text": "It's yours.",
+          "correct": false,
+          "feedback": "That identifies an owner."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C05-L05-S04",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One item or plural items?",
+      "note": "Use **they're** for plural things such as keys or headphones.",
+      "items": [
+        {
+          "label": "one phone",
+          "text": "It's mine.",
+          "audio": {
+            "text": "It's mine.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "keys",
+          "text": "They're mine.",
+          "audio": {
+            "text": "They're mine.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C05-L05-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C05-AI-01",
+      "useful_language": [
+        "I can't find my...",
+        "Yes, I do. / No, I don't.",
+        "They're mine."
+      ]
+    },
+    {
+      "id": "A1-C05-L05-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C05-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C05-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Finding your keys",
+      "situation": "You cannot find your keys after class. Mia is helping you check the things on a table.",
+      "learner_role": "You are looking for your keys.",
+      "goal": "Say what is missing, answer a question about what you have, and identify the keys as yours.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A helpful classmate. Friendly, clear, and brief."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I can't find my keys.",
+        "I have...",
+        "I don't have...",
+        "Do you have...?",
+        "Yes, I do.",
+        "No, I don't.",
+        "Is this your...?",
+        "It's mine.",
+        "They're mine."
+      ],
+      "forbidden_topics": [
+        "family",
+        "work",
+        "travel",
+        "shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask problem",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "state lost item",
+            "required": true,
+            "accepted": [
+              "I can't find my keys.",
+              "I cannot find my keys.",
+              "My keys are missing."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My keys.",
+                "feedback": "Use the full phrase: **I can't find my keys.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I can't find my keys.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "ask possession",
+          "text": "Do you have your bag?",
+          "audio": {
+            "text": "Do you have your bag?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer possession",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "Yes, I do. I have my bag.",
+              "No, I don't.",
+              "No, I don't. I don't have my bag."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use the short answer: **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use the short answer: **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "show keys",
+          "text": "Look. Are these your keys?",
+          "audio": {
+            "text": "Look. Are these your keys?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm ownership",
+            "required": true,
+            "accepted": [
+              "Yes, they're mine.",
+              "Yes, they are mine.",
+              "Yes. They're mine.",
+              "They're mine."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, it's mine.",
+                "feedback": "For **keys**, use **they**: **Yes, they're mine.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, they're mine.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Great!",
+          "audio": {
+            "text": "Great!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct Chapter 5 possession phrase",
+          "response": "accept it if it solves the same communication task and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner said which item was missing",
+        "learner answered a Do you have...? question",
+        "learner identified the keys as theirs"
+      ],
+      "not_required": [
+        "describing the keys",
+        "using real personal belongings"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You explained what was missing and identified your keys."
+        ],
+        "improvement": [
+          {
+            "when": "lost-item turn failed",
+            "text": "Use **I can't find my keys.**"
+          },
+          {
+            "when": "ownership turn failed",
+            "text": "For plural keys, say **They're mine.**"
+          }
+        ]
+      }
+    }
+  ]
+}

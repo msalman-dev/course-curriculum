@@ -1,0 +1,330 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L01",
+  "chapter_id": "A1-C19",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Choosing an Item",
+  "learner_promise": "Point to a simple item and say which one you want.",
+  "micro_objective": "Use this/that with notebook, pen, bag, and charger, and recycle I'd like... please.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "notebook",
+      "pen",
+      "bag",
+      "charger",
+      "this",
+      "that",
+      "this notebook",
+      "that bag",
+      "I'd like this one, please.",
+      "I'd like that one, please."
+    ],
+    "exposure": [
+      "Which one?"
+    ]
+  },
+  "recycled_language": [
+    "bag",
+    "charger",
+    "I'd like..., please."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can point to one item and say which one you want.",
+    "recap": [
+      "this notebook",
+      "that bag",
+      "I'd like this one, please."
+    ],
+    "next_preview": "Next: ask how much an item costs.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 19 · Lesson 1",
+      "title": "Choosing an Item",
+      "subtitle": "Use this and that to show which item you mean.",
+      "image": {
+        "id": "a1-c19-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean stationery and everyday-items shop scene with a notebook and pen close to Maya, and a bag and phone charger farther away on a shelf. Use approved Maya character reference. No readable labels, brands, prices, or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Use this for something near",
+        "Use that for something farther away",
+        "Choose an item politely"
+      ]
+    },
+    {
+      "id": "A1-C19-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Which one?",
+      "instruction": "Listen to Maya choose an item.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Which one?",
+          "audio": {
+            "text": "Which one?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'd like this notebook, please.",
+          "audio": {
+            "text": "I'd like this notebook, please.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "this notebook"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "And the bag?",
+          "audio": {
+            "text": "And the bag?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "That bag, please.",
+          "audio": {
+            "text": "That bag, please.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "That bag"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C19-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Near or farther away?",
+      "items": [
+        {
+          "label": "near you",
+          "text": "this notebook",
+          "audio": {
+            "text": "this notebook",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "farther away",
+          "text": "that bag",
+          "audio": {
+            "text": "that bag",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **this** for one thing near you and **that** for one thing farther away."
+    },
+    {
+      "id": "A1-C19-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The pen is in your hand. Which phrase fits?",
+      "options": [
+        {
+          "text": "this pen",
+          "correct": true,
+          "feedback": "Yes. Use **this** for one thing near you."
+        },
+        {
+          "text": "that pen",
+          "correct": false,
+          "feedback": "Use **this pen** when it is near you."
+        },
+        {
+          "text": "these pen",
+          "correct": false,
+          "feedback": "For one pen, use **this pen**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which item does Leo choose?",
+      "stimulus": {
+        "audio": {
+          "text": "I'd like that charger, please.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "the charger",
+          "correct": true,
+          "feedback": "Correct. Leo chooses **that charger**."
+        },
+        {
+          "text": "the notebook",
+          "correct": false,
+          "feedback": "Leo says **charger**."
+        },
+        {
+          "text": "the bag",
+          "correct": false,
+          "feedback": "Leo says **charger**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L01-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Choose the notebook",
+      "situation": "The notebook is close to you on the counter.",
+      "partner": {
+        "audio": {
+          "text": "Which one would you like?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Choose it politely.",
+      "support": {
+        "kind": "frame",
+        "text": "I'd like this ___, please."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I'd like this notebook, please.",
+        "I would like this notebook, please.",
+        "This notebook, please."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Notebook.",
+          "feedback": "Make the choice clear: **I'd like this notebook, please.**"
+        }
+      ],
+      "feedback_success": "Good. You chose the item clearly and politely.",
+      "feedback_no_match": "Say: **I'd like this notebook, please.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C19-L01-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Choose two items",
+      "situation": "A notebook is near you and a bag is farther away.",
+      "goal": "Choose the near notebook, then identify the farther bag.",
+      "phrase_bank": [
+        "I'd like this notebook, please.",
+        "That bag, please."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Which notebook?",
+          "audio": {
+            "text": "Which notebook?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose near notebook",
+            "required": true,
+            "accepted": [
+              "I'd like this notebook, please.",
+              "This notebook, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "That notebook.",
+                "feedback": "The notebook is near you. Use **this notebook**."
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like this notebook, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "And which bag?",
+          "audio": {
+            "text": "And which bag?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose farther bag",
+            "required": true,
+            "accepted": [
+              "That bag, please.",
+              "I'd like that bag, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "This bag.",
+                "feedback": "The bag is farther away. Use **that bag**."
+              }
+            ],
+            "feedback_no_match": "Say: **That bag, please.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You used this and that to choose the right items.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

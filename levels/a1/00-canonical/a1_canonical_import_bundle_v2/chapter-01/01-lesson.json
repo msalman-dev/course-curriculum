@@ -1,0 +1,415 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L01",
+  "chapter_id": "A1-C01",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Saying Hello",
+  "learner_promise": "Learn to greet someone and say your name.",
+  "micro_objective": "Greet someone with Hello or Hi and give a name using I'm... or My name is....",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S2"
+  ],
+  "target_language": {
+    "core": [
+      "Hello.",
+      "Hi.",
+      "I'm...",
+      "My name is..."
+    ],
+    "exposure": [
+      "classmate"
+    ]
+  },
+  "recycled_language": [],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can greet someone and say your name.",
+    "recap": [
+      "Hello / Hi",
+      "I'm...",
+      "My name is..."
+    ],
+    "next_preview": "Next: ask someone their name.",
+    "cta": "Continue to Lesson 2"
+  },
+  "screens": [
+    {
+      "id": "A1-C01-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 1",
+      "title": "Saying Hello",
+      "subtitle": "Learn to greet someone and say your name.",
+      "image": {
+        "id": "a1-c01-l01-s01-hero",
+        "brief": "Maya and Leo outside a bright classroom entrance, smiling as they notice each other. Maya gives a small friendly wave. Clean modern editorial learning-app illustration,. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ],
+        "aspect": "3:2"
+      },
+      "features": [
+        "Meet useful phrases",
+        "Listen and speak",
+        "Use them yourself"
+      ]
+    },
+    {
+      "id": "A1-C01-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Meet the language",
+      "title": "A first meeting",
+      "context": "You meet a new classmate before class.",
+      "image": {
+        "id": "a1-c01-l01-s02-first-meeting",
+        "brief": "Maya and Leo meeting just outside a classroom. They face each other with relaxed friendly expressions. Maya waves and Leo smiles. Keep both characters consistent with the Chapter 1 character bible. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ],
+        "aspect": "3:2"
+      },
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Hi.",
+          "audio": {
+            "text": "Hi.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L01-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New greeting",
+      "target": {
+        "text": "Hello",
+        "audio": {
+          "text": "Hello.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A greeting when you meet someone.",
+      "example": {
+        "text": "Hello!",
+        "audio": {
+          "text": "Hello!",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c01-l01-s03-hello",
+        "brief": "Maya smiling and giving a small friendly wave against a simple light background. The illustration supports the meaning of a greeting but contains. No text in the image.",
+        "characters": [
+          "maya"
+        ],
+        "aspect": "3:2"
+      }
+    },
+    {
+      "id": "A1-C01-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New greeting",
+      "target": {
+        "text": "Hi",
+        "audio": {
+          "text": "Hi.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "A common friendly greeting.",
+      "example": {
+        "text": "Hi!",
+        "audio": {
+          "text": "Hi!",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Hello and Hi both work when you meet someone.",
+      "image": {
+        "id": "a1-c01-l01-s04-hi",
+        "brief": "Leo smiling with a relaxed greeting gesture against a simple light background. Keep the visual style consistent with Maya's greeting card. No text in the image.",
+        "characters": [
+          "leo"
+        ],
+        "aspect": "3:2"
+      }
+    },
+    {
+      "id": "A1-C01-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "Hi.",
+          "correct": true,
+          "feedback": "Yes. You heard **Hi**."
+        },
+        {
+          "text": "Hello.",
+          "correct": false,
+          "feedback": "Listen again. The speaker says **Hi**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L01-S06",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say your name",
+      "phrases": [
+        {
+          "text": "I'm Maya.",
+          "audio": {
+            "text": "I'm Maya.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "text": "My name is Maya.",
+          "audio": {
+            "text": "My name is Maya.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "note": "Both tell someone your name."
+    },
+    {
+      "id": "A1-C01-L01-S07",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "I'm is short for I am",
+      "explanation": "**I'm** is the short form of **I am**. Both are correct.",
+      "examples": [
+        {
+          "text": "I am Maya.",
+          "audio": {
+            "text": "I am Maya.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "I am"
+          ]
+        },
+        {
+          "text": "I'm Maya.",
+          "audio": {
+            "text": "I'm Maya.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "I'm"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L01-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write your name",
+      "situation": null,
+      "prompt": "Complete the introduction.",
+      "support": {
+        "kind": "frame",
+        "text": "I'm ___."
+      },
+      "secondary_text": "Type your real name or any name.",
+      "accepted": [
+        "I'm {name}.",
+        "I am {name}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "{name}.",
+          "feedback": "Add **I'm** before the name: **I'm Maya.**"
+        }
+      ],
+      "feedback_success": "Good. You wrote a name in the introduction.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Write a complete introduction, for example: **I'm Maya.**"
+    },
+    {
+      "id": "A1-C01-L01-S09",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the sentence out loud.",
+      "model": {
+        "text": "Hi. I'm Maya.",
+        "audio": {
+          "text": "Hi. I'm Maya.",
+          "speaker": "maya"
+        }
+      },
+      "focus": {
+        "kind": "contraction",
+        "marked_text": "Hi. **I'm** Maya."
+      },
+      "tip": "Say **I'm** as one short sound.",
+      "record": true,
+      "accepted": [
+        "Hi. (I'm|I am) Maya."
+      ],
+      "feedback_clear": "Clear. Your greeting and name were easy to understand.",
+      "near_misses": [
+        {
+          "pattern": "Hi. Maya.",
+          "feedback": "Add **I'm** before the name: **Hi. I'm Maya.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Hi. I'm Maya.**"
+    },
+    {
+      "id": "A1-C01-L01-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Practise",
+      "situation": "Maya says hello.",
+      "partner": {
+        "audio": {
+          "text": "Hi!",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Say hello and use the name Leo.",
+      "support": {
+        "kind": "frame",
+        "text": "Hi. I'm ___."
+      },
+      "secondary_text": "Use the name Leo.",
+      "accepted": [
+        "(Hi|Hello). (I'm|I am) Leo.",
+        "(Hi|Hello). My name is Leo."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Hi|Hello).",
+          "feedback": "Add the name: **Hi. I'm Leo.**"
+        },
+        {
+          "pattern": "(I'm|I am) Leo.",
+          "feedback": "Good name. Add a greeting: **Hi. I'm Leo.**"
+        }
+      ],
+      "feedback_success": "Great. You greeted someone and gave a name.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Say: **Hi. I'm Leo.**"
+    },
+    {
+      "id": "A1-C01-L01-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Your turn",
+      "situation": null,
+      "partner": {
+        "audio": {
+          "text": "Hi!",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Say hello and say your name.",
+      "support": {
+        "kind": "frame",
+        "text": "Hi. I'm ___."
+      },
+      "secondary_text": "You can use your real name or any name.",
+      "accepted": [
+        "(Hi|Hello). (I'm|I am) {name}.",
+        "(Hi|Hello). My name is {name}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Hi|Hello).",
+          "feedback": "Add your name: **Hi. I'm Maya.**"
+        },
+        {
+          "pattern": "(I'm|I am) {name}.",
+          "feedback": "Nice. Start with a greeting: **Hi. I'm Maya.**"
+        },
+        {
+          "pattern": "My name is {name}.",
+          "feedback": "Good. Add a greeting first: **Hello. My name is Maya.**"
+        }
+      ],
+      "feedback_success": "Great. You greeted someone and said your name.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Say a greeting and a name, for example: **Hi. I'm Maya.**"
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C22-L05",
+  "chapter_id": "A2-C22",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Managing an Email Exchange",
+  "learner_promise": "Read an updated booking, reply with all changed details, thank the sender and ask a useful question.",
+  "micro_objective": "Read an updated booking, reply with all changed details, thank the sender and ask a useful question.",
+  "estimated_minutes": 12,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C25: short messages",
+      "A2-C19: work commitments",
+      "A2-C20: making arrangements",
+      "A2-C21: confirmation messages",
+      "C22-L01: subject, reply, confirm, request",
+      "C22-L02: reason, details, because, so",
+      "C22-L03: Could you ...?, I am writing about ..., Thanks for your help., Thanks for ...",
+      "C22-L04: The new time is ..., The new place is ..., Please confirm ..., I can make the new time."
+    ]
+  },
+  "recycled_language": [
+    "A1-C25: short messages",
+    "A2-C19: work commitments",
+    "A2-C20: making arrangements",
+    "A2-C21: confirmation messages",
+    "C22-L01: subject, reply, confirm, request",
+    "C22-L02: reason, details, because, so",
+    "C22-L03: Could you ...?, I am writing about ..., Thanks for your help., Thanks for ...",
+    "C22-L04: The new time is ..., The new place is ..., Please confirm ..., I can make the new time."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Read an updated booking, reply with all changed details, thank the sender and ask a useful question.",
+    "recap": [],
+    "next_preview": "Writing a Useful Everyday Email",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C22-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 22 · Lesson 5",
+      "title": "Managing an Email Exchange",
+      "subtitle": "Bring the chapter language together in a changing situation.",
+      "features": [
+        "Meet the situation",
+        "Notice and practise useful English",
+        "Use it to complete a real task"
+      ],
+      "image": {
+        "id": "a2-c22-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Mia and Alex checking a club booking message at a community centre table, with a laptop and a paper calendar but no readable writing. No text in the image.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C22-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The organiser says “Please confirm the new date.” What must the reply include?",
+      "options": [
+        {
+          "text": "A clear yes or no about the new date.",
+          "correct": true,
+          "feedback": "Confirmation is the action requested."
+        },
+        {
+          "text": "Only the sender’s first name.",
+          "correct": false,
+          "feedback": "The new date still needs an answer."
+        },
+        {
+          "text": "The old date without comment.",
+          "correct": false,
+          "feedback": "That could cause confusion."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C22-L05-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a polite request for the list.",
+      "mode": "words",
+      "items": [
+        "you",
+        "Could",
+        "please?",
+        "list",
+        "materials",
+        "the",
+        "send"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "you",
+          "send",
+          "the",
+          "materials",
+          "list",
+          "please?"
+        ]
+      ],
+      "feedback_correct": "Good: **Could you send the materials list please?**",
+      "feedback_incorrect": "Build the idea in this order: **Could you send the materials list please?**"
+    },
+    {
+      "id": "A2-C22-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Managing an Email Exchange",
+      "scenario_id": "A2-C22-AI-01",
+      "useful_language": [
+        "confirm",
+        "new time",
+        "new place",
+        "Could you ...?",
+        "Thanks for the update"
+      ]
+    },
+    {
+      "id": "A2-C22-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C22-AI-01"
+    },
+    {
+      "id": "A2-C22-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your friend sends the right time but old room. What do you do?",
+      "options": [
+        {
+          "text": "Correct the room before they travel.",
+          "correct": true,
+          "feedback": "Both details are needed."
+        },
+        {
+          "text": "Say nothing because the time is right.",
+          "correct": false,
+          "feedback": "They may go to the wrong hall."
+        },
+        {
+          "text": "Cancel the whole class.",
+          "correct": false,
+          "feedback": "A correction is enough."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C22-L05-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Relay both changes",
+      "prompt": "Tell Maya: a club meeting has moved from Monday 5 p.m. Room 1 to Wednesday 6 p.m. Room 3.",
+      "secondary_text": null,
+      "accepted": [
+        "The club meeting is now on Wednesday at six in Room 3.",
+        "The new time is Wednesday at six, and the new place is Room 3.",
+        "It has moved to Wednesday at six in Room 3."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Monday at five in Room 1.",
+          "feedback": "That is the old arrangement: **The club meeting is now on Wednesday at six in Room 3.**"
+        },
+        {
+          "pattern": "It moved somewhere else.",
+          "feedback": "Say both changes: **The new time is Wednesday at six, and the new place is Room 3.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and useful.",
+      "feedback_no_match": "For example: **The club meeting is now on Wednesday at six in Room 3.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Wednesday 6 · Room 3"
+      },
+      "situation": "Tell Maya: a club meeting has moved from Monday 5 p.m. Room 1 to Wednesday 6 p.m. Room 3.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "What are the new meeting details?",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A2-C22-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send a short confirmation",
+      "prompt": "Your appointment changed to Friday at two in Room 5. You can come. Write a brief reply thanking the organiser.",
+      "secondary_text": null,
+      "accepted": [
+        "Thanks for the update. I can come on Friday at two in Room 5.",
+        "Friday at two in Room 5 works for me. Thank you.",
+        "I confirm the new time, Friday at two, and Room 5. Thanks."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Thursday at two in Room 5 is fine.",
+          "feedback": "The day is Friday: **Thanks for the update. I can come on Friday at two in Room 5.**"
+        },
+        {
+          "pattern": "I do not want to reply.",
+          "feedback": "Send confirmation: **Friday at two in Room 5 works for me. Thank you.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and useful.",
+      "feedback_no_match": "For example: **Thanks for the update. I can come on Friday at two in Room 5.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Friday two · Room 5 · thanks"
+      }
+    },
+    {
+      "id": "A2-C22-L05-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A useful email ending after someone sends the details is...",
+      "options": [
+        {
+          "text": "Thanks for your help. I look forward to the class.",
+          "correct": true,
+          "feedback": "Polite and relevant."
+        },
+        {
+          "text": "Send me fifty more emails.",
+          "correct": false,
+          "feedback": "Unnecessary and impolite."
+        },
+        {
+          "text": "I lost the room yesterday.",
+          "correct": false,
+          "feedback": "It does not acknowledge the update."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C22-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "Confirming a class-booking change",
+      "situation": "Mia received an email moving her community class from Tuesday at 6 p.m. in Hall A to Thursday at 7 p.m. in Hall B. Alex asks her to explain the changes and reply politely.",
+      "learner_role": "The person reading and confirming an updated booking.",
+      "goal": "Relay two practical changes, give a clear answer, and make a relevant request.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A conversation partner who responds to the practical situation."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "confirm",
+        "new time",
+        "new place",
+        "Could you ...?",
+        "Thanks for the update",
+        "reply",
+        "materials"
+      ],
+      "forbidden_topics": [
+        "advanced technical jargon",
+        "unrestricted AI chat",
+        "B1 formal argumentation"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "What does the organiser want us to do with the update?",
+          "audio": {
+            "text": "What does the organiser want us to do with the update?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "state requested action",
+            "required": true,
+            "accepted": [
+              "We need to confirm the new class details.",
+              "They want us to reply and confirm the change.",
+              "We should send a confirmation email."
+            ],
+            "near_misses": [
+              {
+                "pattern": "They want us to cancel forever.",
+                "feedback": "It is a change, not a cancellation: **We need to confirm the new class details.**"
+              },
+              {
+                "pattern": "The email is about lunch.",
+                "feedback": "Say what is required: **They want us to reply and confirm the change.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We need to confirm the new class details.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "When and where is the class now?",
+          "audio": {
+            "text": "When and where is the class now?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay time and place",
+            "required": true,
+            "accepted": [
+              "It is on Thursday at seven in Hall B.",
+              "The new time is Thursday at 7 p.m., and the new place is Hall B.",
+              "It has moved to Thursday at seven, Hall B."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tuesday at six in Hall A.",
+                "feedback": "Those are the old details: **It is on Thursday at seven in Hall B.**"
+              },
+              {
+                "pattern": "It is later in a new place.",
+                "feedback": "Give exact details: **The new time is Thursday at 7 p.m., and the new place is Hall B.**"
+              }
+            ],
+            "feedback_no_match": "For example: **It is on Thursday at seven in Hall B.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "That works for us. What will you say in the reply?",
+          "audio": {
+            "text": "That works for us. What will you say in the reply?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm new arrangements",
+            "required": true,
+            "accepted": [
+              "Thanks for the update. Thursday at seven in Hall B works for us.",
+              "I confirm the new time and place. Thank you.",
+              "We can come on Thursday at seven in Hall B. Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We cannot come on Thursday.",
+                "feedback": "You can attend: **We can come on Thursday at seven in Hall B. Thanks.**"
+              },
+              {
+                "pattern": "The time is Tuesday at six.",
+                "feedback": "Use the changed details: **Thanks for the update. Thursday at seven in Hall B works for us.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Thanks for the update. Thursday at seven in Hall B works for us.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "We still need the list of things to bring. Can you ask for it?",
+          "audio": {
+            "text": "We still need the list of things to bring. Can you ask for it?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "request materials politely",
+            "required": true,
+            "accepted": [
+              "Could you send us the materials list, please?",
+              "Could you tell us what to bring, please?",
+              "Can you send the list of materials? Thanks for your help."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Give us everything now!",
+                "feedback": "Ask politely: **Could you send us the materials list, please?**"
+              },
+              {
+                "pattern": "We do not want the course.",
+                "feedback": "Ask about the materials: **Could you tell us what to bring, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could you send us the materials list, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Great. Now we have a clear confirmation and a useful question.",
+          "audio": {
+            "text": "Great. Now we have a clear confirmation and a useful question.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner offers another correct A2 expression",
+          "response": "Accept an approved meaning-preserving answer and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "Use the scripted support ladder, with an explicit near miss before model support"
+        }
+      ],
+      "success_criteria": [
+        "state the action requested",
+        "relay the correct new time and place",
+        "confirm the arrangement",
+        "make a polite request"
+      ],
+      "not_required": [
+        "unfamiliar specialist vocabulary",
+        "multi-paragraph argumentation"
+      ],
+      "can_do_rubric": {
+        "3": "Completes all essential moves independently with accurate information and practical follow-up.",
+        "2": "Completes essential moves with some support or correction.",
+        "1": "Important information or the next action remains unclear without full prompts.",
+        "0": "Cannot communicate the essential problem or required action."
+      },
+      "feedback_examples": {
+        "strength": [
+          "Your explanation was clear and you checked the next step."
+        ],
+        "improvement": [
+          {
+            "when": "detail missing",
+            "text": "State the missing detail explicitly before asking your partner to act."
+          },
+          {
+            "when": "next action unclear",
+            "text": "Say what you want the other person to do next."
+          }
+        ]
+      }
+    }
+  ]
+}

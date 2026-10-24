@@ -1,0 +1,576 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C15-L06",
+  "chapter_id": "A2-C15",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Sharing a Trip with a Friend",
+  "learner_promise": "Tell a new travel story with a problem, cause and outcome, and answer a follow-up.",
+  "micro_objective": "Tell a new travel story with a problem, cause and outcome, and answer a follow-up.",
+  "estimated_minutes": 11,
+  "support_range": "S1-S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A2-C05: past simple events and did questions",
+      "A2-C06: story sequencing",
+      "A2-C14: delayed and missed transport connections",
+      "C15-L01–L04: journey, problems, sequencing and past follow-up questions"
+    ]
+  },
+  "recycled_language": [
+    "A2-C05: past simple events and did questions",
+    "A2-C06: story sequencing",
+    "A2-C14: delayed and missed transport connections",
+    "C15-L01–L04: journey, problems, sequencing and past follow-up questions"
+  ],
+  "completion": {
+    "title": "Chapter check complete",
+    "ability": "Tell a new travel story with a problem, cause and outcome, and answer a follow-up.",
+    "recap": [],
+    "next_preview": "",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C15-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new trip with a surprise ending",
+      "subtitle": "Understand a new holiday story, then tell it clearly.",
+      "body": "You and Leo took a trip to Willow Bay. Use the short travel note and Leo’s new audio update to explain the problem, what happened next and how the day ended."
+    },
+    {
+      "id": "A2-C15-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "A new day trip",
+      "title": "Your Willow Bay travel note",
+      "context": "You travelled with Leo to Willow Bay for one day. You went by coach on Sunday. Heavy rain delayed the coach. You had tickets for a boat tour at three o’clock, but you missed it. Later you took photos by a lighthouse before sunset. Listen to Leo’s update about what happened between the missed tour and the photos.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "We went to Willow Bay by coach. The rain delayed us, but we took some lovely photos in the end.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c15-l06-s02-scene",
+        "aspect": "3:2",
+        "brief": "Coastal bus stop near a small port, Leo with a light bag and a low stone lighthouse visible far across the water. No signboards or written text. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C15-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to Leo. What happened JUST BEFORE a worker showed you the path to the lighthouse?",
+      "options": [
+        {
+          "text": "You learned the next boat was full.",
+          "correct": true,
+          "feedback": "Yes. The next boat was full, so the worker suggested a different route."
+        },
+        {
+          "text": "You took the next boat tour.",
+          "correct": false,
+          "feedback": "Leo says you could not take the full boat."
+        },
+        {
+          "text": "You bought paintings at an art market.",
+          "correct": false,
+          "feedback": "That belongs to a different holiday story."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "leo",
+          "speaker": "After we missed the three o’clock boat, we went to the ticket desk. The next boat was full, so we could not take it. Then a worker showed us the path to the lighthouse. We got there before sunset and took some lovely photos."
+        }
+      }
+    },
+    {
+      "id": "A2-C15-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which detail explains WHY you missed the 3 p.m. boat tour?",
+      "options": [
+        {
+          "text": "Heavy rain delayed the coach.",
+          "correct": true,
+          "feedback": "Correct — the weather delayed your transport."
+        },
+        {
+          "text": "You were travelling by plane.",
+          "correct": false,
+          "feedback": "You travelled by coach."
+        },
+        {
+          "text": "You arrived on Saturday.",
+          "correct": false,
+          "feedback": "The trip was on Sunday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C15-L06-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a clear past-tense sentence that explains the result.",
+      "mode": "words",
+      "items": [
+        "boat.",
+        "the",
+        "missed",
+        "we",
+        "so",
+        "late,",
+        "was",
+        "coach",
+        "The"
+      ],
+      "correct_orders": [
+        [
+          "The",
+          "coach",
+          "was",
+          "late,",
+          "so",
+          "we",
+          "missed",
+          "the",
+          "boat."
+        ]
+      ],
+      "feedback_correct": "Exactly: **The coach was late, so we missed the boat.**",
+      "feedback_incorrect": "The natural order is **The coach was late, so we missed the boat.**"
+    },
+    {
+      "id": "A2-C15-L06-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence best tells the FINAL result of the Willow Bay story?",
+      "options": [
+        {
+          "text": "In the end we took photos by the lighthouse.",
+          "correct": true,
+          "feedback": "Yes. The photos were the final result."
+        },
+        {
+          "text": "In the end we visited Stonebridge art gallery.",
+          "correct": false,
+          "feedback": "That was a different story."
+        },
+        {
+          "text": "We will catch the first boat tomorrow.",
+          "correct": false,
+          "feedback": "This is about the trip that has finished."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C15-L06-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: tell the Willow Bay story",
+      "scenario_id": "A2-C15-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C15-L06-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C15-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C15-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "The missed boat at Willow Bay",
+      "situation": "You travelled with Leo to Willow Bay for one day. You went by coach on Sunday. Heavy rain delayed the coach. You had tickets for a boat tour at three o’clock, but you missed it. Later you took photos by a lighthouse before sunset. Listen to Leo’s update about what happened between the missed tour and the photos.",
+      "learner_role": "Leo’s travel companion telling Alex what happened.",
+      "goal": "Give a complete four-stage recount, explain the missed boat and answer the changed-plan follow-up.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Listener asking about the new holiday and one extra question."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Willow Bay",
+        "coach",
+        "delayed because",
+        "missed the boat",
+        "at first",
+        "then",
+        "in the end",
+        "the next boat was full"
+      ],
+      "forbidden_topics": [
+        "unrestricted travel advice",
+        "complex travel insurance claims",
+        "advanced conditional narratives",
+        "unrestricted live LLM dialogue"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "You and Leo went away on Sunday. Where did you go, and how did you travel?",
+          "audio": {
+            "text": "You and Leo went away on Sunday. Where did you go, and how did you travel?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the destination and transport",
+            "required": true,
+            "accepted": [
+              "We went to Willow Bay by coach.",
+              "Leo and I travelled to Willow Bay by coach.",
+              "On Sunday we travelled by coach to Willow Bay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We went to Stonebridge by train.",
+                "feedback": "This is the new trip: **We went to Willow Bay by coach.**"
+              },
+              {
+                "pattern": "We go Willow Bay on Sunday.",
+                "feedback": "Use the past: **Leo and I travelled to Willow Bay by coach.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We went to Willow Bay by coach.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Did your travel plans work out? Why not?",
+          "audio": {
+            "text": "Did your travel plans work out? Why not?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the delay and missed tour",
+            "required": true,
+            "accepted": [
+              "Our coach was delayed because of heavy rain, so we missed the boat tour.",
+              "We missed the boat tour because our coach arrived late in the rain.",
+              "The heavy rain delayed our coach, so we missed the boat at three."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We missed the tour because it was sunny.",
+                "feedback": "The cause was rain: **Our coach was delayed because of heavy rain, so we missed the boat tour.**"
+              },
+              {
+                "pattern": "Our coach is late so we catch boat.",
+                "feedback": "Tell the finished problem: **We missed the boat tour because our coach arrived late in the rain.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Our coach was delayed because of heavy rain, so we missed the boat tour.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "What did you do after you missed the boat?",
+          "audio": {
+            "text": "What did you do after you missed the boat?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "sequence the attempted solution and new plan",
+            "required": true,
+            "accepted": [
+              "At first we went to the ticket desk, but the next boat was full. Then we walked to the lighthouse.",
+              "At first we asked at the ticket desk, but the next boat was full. Then we went for a walk.",
+              "The next boat was full, so we went for a walk by the sea instead."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We caught the next boat and left the town.",
+                "feedback": "The next boat was full: **At first we asked at the ticket desk, but the next boat was full. Then we went for a walk.**"
+              },
+              {
+                "pattern": "We find museum after train late.",
+                "feedback": "Use the new trip’s solution: **The next boat was full, so we went for a walk by the sea instead.**"
+              }
+            ],
+            "feedback_no_match": "For example: **At first we went to the ticket desk, but the next boat was full. Then we walked to the lighthouse.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "That sounds like a change of plan. How did it end?",
+          "audio": {
+            "text": "That sounds like a change of plan. How did it end?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the outcome and a reaction",
+            "required": true,
+            "accepted": [
+              "In the end we reached the lighthouse before sunset and took lovely photos.",
+              "We took some lovely photos before sunset. In the end we had a good day.",
+              "We missed the boat, but in the end we took some lovely photos near the lighthouse."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We arrived after sunset and missed all the photos.",
+                "feedback": "The photos were before sunset: **In the end we reached the lighthouse before sunset and took lovely photos.**"
+              },
+              {
+                "pattern": "We going lighthouse tomorrow.",
+                "feedback": "Describe the actual ending: **We took some lovely photos before sunset. In the end we had a good day.**"
+              }
+            ],
+            "feedback_no_match": "For example: **In the end we reached the lighthouse before sunset and took lovely photos.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Was the next boat available after you missed the first one?",
+          "audio": {
+            "text": "Was the next boat available after you missed the first one?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer an unexpected past follow-up",
+            "required": true,
+            "accepted": [
+              "No, it was full, so we followed a walking path instead.",
+              "No, the next boat was full. We went for a walk instead.",
+              "No, we could not take it because it was full."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, we took the next boat.",
+                "feedback": "Leo said it was full: **No, the next boat was full. We went for a walk instead.**"
+              },
+              {
+                "pattern": "No the train was crowded.",
+                "feedback": "The question is about the next boat: **No, we could not take it because it was full.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, it was full, so we followed a walking path instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "That was an unexpected trip. Thanks for telling me!",
+          "audio": {
+            "text": "That was an unexpected trip. Thanks for telling me!",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a clear taught variant",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "apply the scripted support ladder and record help used"
+        }
+      ],
+      "success_criteria": [
+        "identify trip and transport",
+        "explain late coach and cause",
+        "sequence what happened after the missed boat",
+        "describe the outcome",
+        "answer the follow-up about the next boat"
+      ],
+      "not_required": [
+        "detailed grammar analysis",
+        "present perfect tense",
+        "formal written travel complaints"
+      ],
+      "can_do_rubric": {
+        "3": "The learner recounts events in order, explains the difficulty and its cause, describes the outcome, and handles a follow-up independently.",
+        "2": "The learner communicates the main trip, problem and outcome with some clarification or support.",
+        "1": "Important parts of the story are missing or require full models.",
+        "0": "The learner cannot communicate the trip events coherently."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You made the journey, difficulty and ending clear."
+        ],
+        "improvement": [
+          {
+            "when": "sequence unclear",
+            "text": "Use at first, then and in the end to show the order."
+          },
+          {
+            "when": "cause missing",
+            "text": "Explain why the problem happened with because or so."
+          },
+          {
+            "when": "past-question missing",
+            "text": "Use did with the base form to ask about past events."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C15-L06-S04",
+          "A2-C15-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C15-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C15-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C15-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C15-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can tell a travel story clearly",
+      "body": "You described your journey, explained the problem and cause, followed the changes and answered an extra question."
+    },
+    "passed": {
+      "title": "You can share a holiday experience",
+      "can_do_list": [
+        "Say where and how you travelled",
+        "Explain a delay and its result",
+        "Tell events in order",
+        "Give the ending and answer a follow-up"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 15"
+    },
+    "not_yet": {
+      "title": "Practise the part your story needs",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C15-L06-S03 incorrect",
+          "focus_card": "You learned the next boat was full.",
+          "retry": "micro",
+          "cta": "Listen for the step before the lighthouse path"
+        },
+        {
+          "when": "learner_move give the destination and transport did not match",
+          "focus_card": "We went to Willow Bay by coach.",
+          "retry": "part",
+          "cta": "Practise give the destination and transport"
+        },
+        {
+          "when": "learner_move explain the delay and missed tour did not match",
+          "focus_card": "Our coach was delayed because of heavy rain, so we missed the boat tour.",
+          "retry": "part",
+          "cta": "Practise explain the delay and missed tour"
+        },
+        {
+          "when": "learner_move sequence the attempted solution and new plan did not match",
+          "focus_card": "At first we went to the ticket desk, but the next boat was full. Then we walked to the lighthouse.",
+          "retry": "part",
+          "cta": "Practise sequence the attempted solution and new plan"
+        },
+        {
+          "when": "learner_move give the outcome and a reaction did not match",
+          "focus_card": "In the end we reached the lighthouse before sunset and took lovely photos.",
+          "retry": "part",
+          "cta": "Practise give the outcome and a reaction"
+        },
+        {
+          "when": "learner_move answer an unexpected past follow-up did not match",
+          "focus_card": "No, it was full, so we followed a walking path instead.",
+          "retry": "part",
+          "cta": "Practise answer an unexpected past follow-up"
+        }
+      ]
+    }
+  }
+}

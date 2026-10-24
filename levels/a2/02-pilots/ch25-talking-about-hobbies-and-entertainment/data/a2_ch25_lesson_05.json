@@ -1,0 +1,518 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C25-L05",
+  "chapter_id": "A2-C25",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Recommending an Activity",
+  "learner_promise": "Give a recommendation matched to someone's interests",
+  "micro_objective": "Give a recommendation matched to someone's interests",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S1",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "No new core language"
+    ]
+  },
+  "recycled_language": [
+    "A1-C17: free-time activities and hobbies",
+    "A1-C26: short conversation follow-ups",
+    "A2-C01: simple opinions and reasons",
+    "A2-C23: suggesting and agreeing on social plans"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Give a recommendation matched to someone's interests",
+    "recap": [
+      "listen to their tastes",
+      "ask a follow-up",
+      "recommend with because"
+    ],
+    "next_preview": "Helping a Friend Choose",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 25 · Lesson 5",
+      "title": "Recommending an Activity",
+      "subtitle": "Mia helps Alex choose an activity, but their preferences are different.",
+      "features": [
+        "Explore a real-life situation",
+        "Notice useful English",
+        "Use English in your own response"
+      ],
+      "image": {
+        "id": "a2-c25-l05-s01-opening",
+        "aspect": "3:2",
+        "brief": "Alex and Mia in a bright arts-club hallway with two spaces visible: a calm art table inside and a lively outdoor performance in the distance. No legible text, subtitles or signage.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      },
+      "id": "A2-C25-L05-S01"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex says, “I was bored by the long film.” Which reply shows you understand?",
+      "options": [
+        {
+          "text": "So the long film was boring for you?",
+          "correct": true,
+          "feedback": "Yes — his feeling was bored and the cause was the boring film."
+        },
+        {
+          "text": "So you were boring everyone?",
+          "correct": false,
+          "feedback": "This wrongly describes Alex as causing boredom."
+        },
+        {
+          "text": "So you hate all films and music?",
+          "correct": false,
+          "feedback": "He did not say that."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C25-L05-S02"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Make a recommendation with a reason.",
+      "mode": "words",
+      "items": [
+        "table",
+        "you",
+        "I’d",
+        "quiet",
+        "the",
+        "because",
+        "places.",
+        "drawing",
+        "recommend",
+        "like"
+      ],
+      "correct_orders": [
+        [
+          "I’d",
+          "recommend",
+          "the",
+          "drawing",
+          "table",
+          "because",
+          "you",
+          "like",
+          "quiet",
+          "places."
+        ]
+      ],
+      "feedback_correct": "Yes — **I’d recommend the drawing table because you like quiet places.**",
+      "feedback_incorrect": "Try again with this word order: **I’d recommend the drawing table because you like quiet places.**",
+      "id": "A2-C25-L05-S03"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Recommending an Activity",
+      "scenario_id": "A2-C25-AI-01",
+      "useful_language": [
+        "I enjoy ...ing because ...",
+        "Do you enjoy ...ing?",
+        "I see, but ...",
+        "I’d recommend ... because ..."
+      ],
+      "id": "A2-C25-L05-S04"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C25-AI-01",
+      "id": "A2-C25-L05-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex likes quiet places. Which choice matches best?",
+      "options": [
+        {
+          "text": "A busy outdoor show with loud songs.",
+          "correct": false,
+          "feedback": "He says he does not like noisy places."
+        },
+        {
+          "text": "A quiet indoor drawing table.",
+          "correct": true,
+          "feedback": "Right — he likes drawing and calm places."
+        },
+        {
+          "text": "A three-hour film he cannot leave.",
+          "correct": false,
+          "feedback": "He was bored during a very long film."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C25-L05-S06"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make the recommendation again",
+      "prompt": "Tell Alex your recommended arts-club activity in one or two sentences, with a reason based on his taste.",
+      "secondary_text": null,
+      "accepted": [
+        "I’d recommend the drawing table because you enjoy drawing and quiet places.",
+        "I think you should try the quiet drawing table because you like calm activities.",
+        "You might enjoy the indoor drawing table because the music show is too loud for you."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I recommend the music show because I like it.",
+          "feedback": "Use Alex’s tastes, not only your own."
+        },
+        {
+          "pattern": "The drawing table is nice.",
+          "feedback": "Explain why it fits Alex."
+        }
+      ],
+      "feedback_success": "Good — you communicated the key idea with a natural reason.",
+      "feedback_no_match": "One possible response: **I’d recommend the drawing table because you enjoy drawing and quiet places.**",
+      "allow_retry": true,
+      "situation": "Tell Alex your recommended arts-club activity in one or two sentences, with a reason based on his taste.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "I’d like something quiet this weekend.",
+          "speaker": "alex"
+        }
+      },
+      "support": {
+        "kind": "keywords",
+        "text": "I’d recommend · drawing table · because · quiet"
+      },
+      "id": "A2-C25-L05-S07"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a short recommendation",
+      "prompt": "Alex asks you to write one line for him. Recommend one club choice with a reason connected to his interests.",
+      "secondary_text": null,
+      "accepted": [
+        "I’d recommend the quiet drawing table because you enjoy drawing.",
+        "You might like the indoor drawing table because it is calm.",
+        "Try the drawing table because you prefer quiet places to loud shows."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Try the loud show because it is loud.",
+          "feedback": "That does not match what Alex likes."
+        },
+        {
+          "pattern": "You should go somewhere.",
+          "feedback": "Name a choice and support it."
+        }
+      ],
+      "feedback_success": "Clear message and a relevant reason.",
+      "feedback_no_match": "One possible response: **I’d recommend the quiet drawing table because you enjoy drawing.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "drawing table · quiet · because"
+      },
+      "id": "A2-C25-L05-S08"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which advice is most helpful when recommending something?",
+      "options": [
+        {
+          "text": "Only describe what you like.",
+          "correct": false,
+          "feedback": "A good recommendation needs to fit the other person."
+        },
+        {
+          "text": "Listen to the person’s interests, then give a reason.",
+          "correct": true,
+          "feedback": "Yes — a relevant reason makes the suggestion useful."
+        },
+        {
+          "text": "Choose the longest activity.",
+          "correct": false,
+          "feedback": "Length is not the same as a good match."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C25-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C25-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "An arts-club choice for Alex",
+      "situation": "Fresh tastes during the arts-club story: Alex was bored by a long film and dislikes noisy places. He likes drawing and calm settings. The arts club offers a quiet indoor drawing table or a loud outdoor music show. Learner as Mia must ask a relevant question, distinguish bored from boring and recommend based on his interests.",
+      "learner_role": "Mia, an arts-club member helping Alex choose a free-time activity",
+      "goal": "Explain a preference, ask a useful follow-up, respond to Alex’s reaction and recommend the quiet drawing table with a relevant reason.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Friend choosing an activity; enjoys drawing and calm places, dislikes noisy venues"
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I like / love / enjoy ...ing",
+        "I don’t enjoy ...ing",
+        "I was bored / excited",
+        "It was boring / exciting",
+        "I think ...",
+        "I agree / I see, but ...",
+        "Why do you like ...?",
+        "Do you enjoy ...?",
+        "I’d recommend ... because ..."
+      ],
+      "forbidden_topics": [
+        "unrestricted generative chat",
+        "complex film criticism or specialist genre labels",
+        "untaught advanced language"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Hi, Mia! I want to do something with the arts club on Saturday, but I don’t know what to choose. What do you enjoy doing?",
+          "audio": {
+            "text": "Hi, Mia! I want to do something with the arts club on Saturday, but I don’t know what to choose. What do you enjoy doing?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "state own hobby or entertainment preference and one reason",
+            "required": true,
+            "accepted": [
+              "I enjoy painting because it helps me relax.",
+              "I love watching short films because the stories are fun.",
+              "I like taking photos because I enjoy being outside."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I enjoy paint.",
+                "feedback": "Use painting after enjoy."
+              },
+              {
+                "pattern": "I like everything.",
+                "feedback": "Name at least one activity and why you like it."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I enjoy painting because it helps me relax.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Thanks! I tried a very long film last week, and I was bored. I sometimes like music, but I don’t like noisy places.",
+          "audio": {
+            "text": "Thanks! I tried a very long film last week, and I was bored. I sometimes like music, but I don’t like noisy places.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "acknowledge feeling and ask a relevant follow-up",
+            "required": true,
+            "accepted": [
+              "I understand. Do you enjoy painting or drawing?",
+              "That sounds boring. Would you like a quiet activity?",
+              "I see. Do you like watching short films?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You were boring.",
+                "feedback": "Say you were bored for Alex’s feeling."
+              },
+              {
+                "pattern": "How old is your bus?",
+                "feedback": "Ask a question about Alex’s interests or preferred activity."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I understand. Do you enjoy painting or drawing?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "I enjoy drawing, and I love quiet places. I saw two club choices: a quiet drawing table indoors, and a loud outdoor music show. I think I would enjoy the drawing table.",
+          "audio": {
+            "text": "I enjoy drawing, and I love quiet places. I saw two club choices: a quiet drawing table indoors, and a loud outdoor music show. I think I would enjoy the drawing table.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "gently respond to stated preference and reaction",
+            "required": true,
+            "accepted": [
+              "I agree. The drawing table sounds relaxing, and the music show might be too loud for you.",
+              "I think the drawing table is a better choice because you like quiet places.",
+              "Yes, I see why you prefer drawing; the other show sounds too noisy."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The music show is quiet.",
+                "feedback": "The programme says the music show is loud."
+              },
+              {
+                "pattern": "No, you must go to the show.",
+                "feedback": "Follow Alex’s preferences rather than ignoring them."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I agree. The drawing table sounds relaxing, and the music show might be too loud for you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Yes, but can you give me one clear recommendation? I’m free in the afternoon and I want to enjoy the event.",
+          "audio": {
+            "text": "Yes, but can you give me one clear recommendation? I’m free in the afternoon and I want to enjoy the event.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "recommend suitable activity with reason",
+            "required": true,
+            "accepted": [
+              "I’d recommend the drawing table because you enjoy drawing and quiet places.",
+              "You should try the indoor drawing table because you didn’t enjoy the long film.",
+              "I think the quiet drawing table is best because it matches what you like."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Go to the loud music show because I like it.",
+                "feedback": "Match the recommendation to Alex’s preferences."
+              },
+              {
+                "pattern": "I recommend something.",
+                "feedback": "Name the activity and give a concrete reason."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I’d recommend the drawing table because you enjoy drawing and quiet places.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond in conversation",
+          "text": "Great! I’ll try the drawing table on Saturday. Thanks for helping me choose.",
+          "audio": {
+            "text": "Great! I’ll try the drawing table on Saturday. Thanks for helping me choose.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "natural alternative expresses the same preference, reaction, follow-up or supported recommendation",
+          "response": "Accept clear meaning-equivalent A2 English, contractions and personal examples even if wording differs from authored examples."
+        },
+        {
+          "when": "learner has a near miss",
+          "response": "Briefly identify the unclear preference, reaction or reason. Retry only the missing move; never demand one exact wording."
+        }
+      ],
+      "success_criteria": [
+        "name an -ing hobby or entertainment preference and give a reason",
+        "ask Alex a natural follow-up about his interests",
+        "recognise he was bored and reflect the quiet/loud contrast accurately",
+        "recommend quiet indoor drawing table matched to Alex’s preference"
+      ],
+      "not_required": [
+        "perfect accent",
+        "professional review vocabulary",
+        "long answers"
+      ],
+      "can_do_rubric": {
+        "3": "Independently explains preferences, asks a relevant question and recommends a matching option with a clear reason; interprets a different reaction accurately.",
+        "2": "Communicates the essential preferences, follow-up, contrasting reaction and recommendation with minor support or successful repair.",
+        "1": "Gives a preference but omits a meaningful follow-up, confuses reactions or gives an unsupported recommendation after repeated prompts.",
+        "0": "Cannot communicate a relevant preference or make a supported recommendation."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You connected the recommendation to what the other person enjoys."
+        ],
+        "improvement": [
+          {
+            "when": "preference missing",
+            "text": "Use I enjoy or I like followed by an activity ending in -ing."
+          },
+          {
+            "when": "follow-up missing",
+            "text": "Ask which activity Alex enjoys or whether he likes quiet places."
+          },
+          {
+            "when": "reaction error",
+            "text": "Alex was bored by a long film; the film was boring for him."
+          },
+          {
+            "when": "unsupported recommendation",
+            "text": "Recommend the quiet drawing table because Alex likes drawing and quiet places."
+          }
+        ]
+      }
+    }
+  ]
+}

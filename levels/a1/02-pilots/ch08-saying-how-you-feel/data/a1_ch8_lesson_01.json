@@ -1,0 +1,415 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C08-L01",
+  "chapter_id": "A1-C08",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Saying How You Feel",
+  "learner_promise": "Say how you feel with a few useful everyday words.",
+  "micro_objective": "Answer How are you? with fine, happy, sad, or tired, and add a little or very when useful.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "How are you?",
+      "I'm fine.",
+      "I'm happy.",
+      "I'm sad.",
+      "I'm tired.",
+      "I'm a little tired.",
+      "I'm very happy."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "I'm...",
+    "How are you?"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say how you feel and make the feeling a little stronger or weaker.",
+    "recap": [
+      "I'm fine.",
+      "I'm tired.",
+      "I'm a little tired.",
+      "I'm very happy."
+    ],
+    "next_preview": "Next: check how another person feels.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C08-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 8 · Lesson 1",
+      "title": "Saying How You Feel",
+      "subtitle": "Use simple words to answer How are you?",
+      "image": {
+        "id": "a1-c08-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo greeting each other casually; Maya looks cheerful while Leo looks a little tired after a long day. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Answer How are you?",
+        "Use simple feeling words",
+        "Say a little or very"
+      ]
+    },
+    {
+      "id": "A1-C08-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "How are you today?",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Hi, Leo. How are you?",
+          "audio": {
+            "text": "Hi, Leo. How are you?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "How are you?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm a little tired.",
+          "audio": {
+            "text": "I'm a little tired.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "a little tired"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "How are you?",
+          "audio": {
+            "text": "How are you?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'm fine. I'm very happy.",
+          "audio": {
+            "text": "I'm fine. I'm very happy.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "fine",
+            "very happy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C08-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Leo feel?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm a little tired.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "tired",
+          "correct": true,
+          "feedback": "Yes. Leo is **tired**."
+        },
+        {
+          "text": "happy",
+          "correct": false,
+          "feedback": "Leo says he is **tired**."
+        },
+        {
+          "text": "fine",
+          "correct": false,
+          "feedback": "Leo says he is **a little tired**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone just got good news and is smiling. Which sentence fits?",
+      "options": [
+        {
+          "text": "I'm happy.",
+          "correct": true,
+          "feedback": "Yes. **I'm happy.**"
+        },
+        {
+          "text": "I'm sad.",
+          "correct": false,
+          "feedback": "Sad means not happy."
+        },
+        {
+          "text": "I'm tired.",
+          "correct": false,
+          "feedback": "Tired means needing rest."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L01-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "The opposite feeling",
+      "target": {
+        "text": "sad",
+        "audio": {
+          "text": "sad",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "not happy",
+      "example": {
+        "text": "I'm sad.",
+        "audio": {
+          "text": "I'm sad.",
+          "speaker": "mia"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c08-l01-s05-sad",
+        "aspect": "1:1",
+        "brief": "A simple respectful portrait of an adult with a clearly sad but not distressed expression, light uncluttered background. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C08-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A little or very?",
+      "items": [
+        {
+          "label": "small amount",
+          "text": "I'm a little tired.",
+          "audio": {
+            "text": "I'm a little tired.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "label": "strong feeling",
+          "text": "I'm very tired.",
+          "audio": {
+            "text": "I'm very tired.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "note": "Use **a little** for a small amount and **very** for a stronger feeling."
+    },
+    {
+      "id": "A1-C08-L01-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask naturally",
+      "instruction": "Listen and repeat the question.",
+      "model": {
+        "text": "How are you?",
+        "audio": {
+          "text": "How are you?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intonation",
+        "marked_text": "How are you?"
+      },
+      "tip": "Keep the question smooth and friendly.",
+      "record": true,
+      "accepted": [
+        "How are you?"
+      ],
+      "feedback_clear": "Good. The question sounded clear and natural.",
+      "near_misses": [
+        {
+          "pattern": "How you?",
+          "feedback": "Include **are**: **How are you?**"
+        }
+      ],
+      "feedback_no_match": "Say: **How are you?**"
+    },
+    {
+      "id": "A1-C08-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Answer the question",
+      "situation": "Maya asks how you feel. You can give a real or imaginary answer.",
+      "partner": {
+        "audio": {
+          "text": "How are you?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Answer with one feeling.",
+      "support": {
+        "kind": "frame",
+        "text": "I'm ___."
+      },
+      "secondary_text": "Use fine, happy, sad, or tired.",
+      "accepted": [
+        "I'm fine.",
+        "I am fine.",
+        "I'm happy.",
+        "I am happy.",
+        "I'm sad.",
+        "I am sad.",
+        "I'm tired.",
+        "I am tired.",
+        "I'm a little tired.",
+        "I am a little tired.",
+        "I'm very happy.",
+        "I am very happy."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Tired.",
+          "feedback": "Use a full answer: **I'm tired.**"
+        }
+      ],
+      "feedback_success": "Good. You said how you feel.",
+      "feedback_no_match": "Try: **I'm fine.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C08-L01-S09",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and answer",
+      "situation": "You and Maya greet each other.",
+      "goal": "Answer how you feel, then ask Maya the same question.",
+      "phrase_bank": [
+        "I'm fine.",
+        "I'm happy.",
+        "I'm a little tired.",
+        "How are you?"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Hi! How are you?",
+          "audio": {
+            "text": "Hi! How are you?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "say how you feel",
+            "required": true,
+            "accepted": [
+              "I'm fine.",
+              "I am fine.",
+              "I'm happy.",
+              "I am happy.",
+              "I'm sad.",
+              "I am sad.",
+              "I'm tired.",
+              "I am tired.",
+              "I'm a little tired.",
+              "I'm very happy."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Fine.",
+                "feedback": "Use a full answer: **I'm fine.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'm fine.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask how Maya feels",
+            "required": true,
+            "accepted": [
+              "How are you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How you?",
+                "feedback": "Add **are**: **How are you?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How are you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'm very happy today.",
+          "audio": {
+            "text": "I'm very happy today.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You answered and asked how someone feels.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

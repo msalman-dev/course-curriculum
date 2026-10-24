@@ -1,0 +1,547 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C12-L05",
+  "chapter_id": "A2-C12",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Describing a Place to Live",
+  "learner_promise": "Describe a new neighbourhood, compare past and present features, and propose a useful change.",
+  "micro_objective": "Describe a new neighbourhood, compare past and present features, and propose a useful change.",
+  "estimated_minutes": 10,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C13: homes and places near home",
+      "A1-C14: town places and directions",
+      "A2-C11: comparisons and reasons",
+      "C12-L01: description and nearby facilities",
+      "C12-L02: there was/were and changes",
+      "C12-L03: traffic, noisy, safe, not enough, We could + familiar action"
+    ]
+  },
+  "recycled_language": [
+    "A1-C13: homes and places near home",
+    "A1-C14: town places and directions",
+    "A2-C11: comparisons and reasons",
+    "C12-L01: description and nearby facilities",
+    "C12-L02: there was/were and changes",
+    "C12-L03: traffic, noisy, safe, not enough, We could + familiar action"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Describe a new neighbourhood, compare past and present features, and propose a useful change.",
+    "recap": [],
+    "next_preview": "Giving Clear Directions When Plans Change",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C12-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new home by Brook Court",
+      "subtitle": "Read unfamiliar neighbourhood information and help a resident suggest a change.",
+      "body": "Leo is considering a flat at Brook Court, a different area from Maple Lane. Use the new resident notice and map description. Your job is to explain the neighbourhood before and now, then suggest one realistic improvement."
+    },
+    {
+      "id": "A2-C12-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "A local update",
+      "title": "Brook Court, before and now",
+      "context": "You meet Leo near a housing area called Brook Court. A photo shows a library and a shared path. Read the residents’ notice next; it contains new information that does not appear in the photo.",
+      "lines": [],
+      "image": {
+        "id": "a2-c12-l05-s02-area",
+        "aspect": "3:2",
+        "brief": "Daylight view of a quiet residential walkway with a library and two outdoor shared tables, and a few ordinary street lamps with no visible indication of whether any works; Leo and Maya looking toward the path. No text in the image.",
+        "characters": [
+          "leo",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C12-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S5",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "READ THE NEW BROOK COURT NOTICE\nBEFORE: A small park beside the library.\nNOW: Two shared tables beside the library. Only one light works beside the path. Residents cannot see well in the evening.\n\nWhat is the main problem residents report?",
+      "options": [
+        {
+          "text": "There are not enough working lights along the path.",
+          "correct": true,
+          "feedback": "Right — only one light works and the path is hard to see."
+        },
+        {
+          "text": "There is no library in the area.",
+          "correct": false,
+          "feedback": "The library is still there."
+        },
+        {
+          "text": "There are too many benches to sit on.",
+          "correct": false,
+          "feedback": "The note is about visibility and lights."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C12-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence correctly tells Leo how this area changed?",
+      "options": [
+        {
+          "text": "There was a small park before, but now there are two shared tables.",
+          "correct": true,
+          "feedback": "Correct — one past feature and the current feature."
+        },
+        {
+          "text": "There are two shared tables before, but now there was a park.",
+          "correct": false,
+          "feedback": "That reverses the timeline."
+        },
+        {
+          "text": "There were no buildings before, and there are no buildings now.",
+          "correct": false,
+          "feedback": "The notice mentions the library."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C12-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the sentence about the old area.",
+      "mode": "words",
+      "items": [
+        "park",
+        "a",
+        "before.",
+        "was",
+        "There",
+        "small"
+      ],
+      "correct_orders": [
+        [
+          "There",
+          "was",
+          "a",
+          "small",
+          "park",
+          "before."
+        ]
+      ],
+      "feedback_correct": "Exactly: **There was a small park before.**",
+      "feedback_incorrect": "The useful order is **There was a small park before.**"
+    },
+    {
+      "id": "A2-C12-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which suggestion most directly helps people use the path in the evening?",
+      "options": [
+        {
+          "text": "We could add more lights along the path.",
+          "correct": true,
+          "feedback": "Yes — that solves the reported visibility problem."
+        },
+        {
+          "text": "We could make the path noisier.",
+          "correct": false,
+          "feedback": "Noise is not the reported problem."
+        },
+        {
+          "text": "We could remove the working light.",
+          "correct": false,
+          "feedback": "That makes visibility worse."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C12-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: explain the new neighbourhood",
+      "scenario_id": "A2-C12-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C12-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C12-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C12-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "A safer path at Brook Court",
+      "situation": "Leo wants to learn about Brook Court. The residents’ notice shows a past park, two present shared tables and a dim path with only one working light. Explain the changes and recommend a small improvement.",
+      "learner_role": "A resident explaining the neighbourhood information to Leo.",
+      "goal": "Independently describe present and past features, explain a current problem, then propose a useful change.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Community neighbour interested in practical local improvements."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "there are tables",
+        "there was a park",
+        "not enough lights",
+        "too dark",
+        "We could add lights",
+        "because"
+      ],
+      "forbidden_topics": [
+        "technical urban policy",
+        "unrestricted AI conversation",
+        "complex budget negotiations"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "I’m thinking of living near Brook Court. What is near the library now?",
+          "audio": {
+            "text": "I’m thinking of living near Brook Court. What is near the library now?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe a current feature",
+            "required": true,
+            "accepted": [
+              "There are two shared tables by the library now.",
+              "Now there are two tables next to the library.",
+              "There are two shared tables beside the library."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There is a small park there now.",
+                "feedback": "The park was there before: **There are two shared tables by the library now.**"
+              },
+              {
+                "pattern": "There were two tables ten years ago.",
+                "feedback": "Tell Leo what exists now: **Now there are two tables next to the library.**"
+              }
+            ],
+            "feedback_no_match": "For example: **There are two shared tables by the library now.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "And what was there before?",
+          "audio": {
+            "text": "And what was there before?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe a past feature",
+            "required": true,
+            "accepted": [
+              "There was a small park next to the library before.",
+              "Before, there was a small park there.",
+              "There was a park beside the library in the past."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There are a small park before.",
+                "feedback": "Use there was for the past: **There was a small park next to the library before.**"
+              },
+              {
+                "pattern": "There were two libraries before.",
+                "feedback": "The notice says one small park: **Before, there was a small park there.**"
+              }
+            ],
+            "feedback_no_match": "For example: **There was a small park next to the library before.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I saw people walking there this evening. What is difficult about the path?",
+          "audio": {
+            "text": "I saw people walking there this evening. What is difficult about the path?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the current local problem",
+            "required": true,
+            "accepted": [
+              "There are not enough lights along the path.",
+              "The path is too dark because only one light works.",
+              "It is difficult to see because there is only one working light."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There are too many lights.",
+                "feedback": "Only one light works: **There are not enough lights along the path.**"
+              },
+              {
+                "pattern": "The shops were crowded last year.",
+                "feedback": "Tell Leo the path problem now: **The path is too dark because only one light works.**"
+              }
+            ],
+            "feedback_no_match": "For example: **There are not enough lights along the path.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "What small change do you suggest?",
+          "audio": {
+            "text": "What small change do you suggest?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest one practical change",
+            "required": true,
+            "accepted": [
+              "We could add more lights along the path.",
+              "We could add lights beside the library.",
+              "We could add more lights to make the path safer."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We could turn off the last light.",
+                "feedback": "People need better lighting: **We could put more lights along the path.**"
+              },
+              {
+                "pattern": "There was a park before.",
+                "feedback": "Leo asked for an action: **We could add lights beside the library.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We could add more lights along the path.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Why is that useful?",
+          "audio": {
+            "text": "Why is that useful?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a simple reason for the improvement",
+            "required": false,
+            "accepted": [
+              "Because people need to see the path in the evening.",
+              "It can be safer because the path is dark now.",
+              "Because people cannot see well after dark."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Because the park had shops before.",
+                "feedback": "Explain the safety benefit: **Because people need to see the path in the evening.**"
+              },
+              {
+                "pattern": "Because there are too many lights now.",
+                "feedback": "There are not enough working lights: **Because people cannot see well after dark.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Because people need to see the path in the evening.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Thanks. That sounds like a helpful change.",
+          "audio": {
+            "text": "Thanks. That sounds like a helpful change.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "another correct A2 response",
+          "response": "accept permitted variants and continue"
+        },
+        {
+          "when": "learner needs a model",
+          "response": "use support ladder and retry only the missing move"
+        }
+      ],
+      "success_criteria": [
+        "accurately describe a present feature",
+        "describe the past feature",
+        "identify the actual lighting problem",
+        "suggest a relevant change"
+      ],
+      "not_required": [
+        "future conditional grammar",
+        "formal planning reports",
+        "detailed housing-law language"
+      ],
+      "can_do_rubric": {
+        "3": "The learner gives clear, accurate neighbourhood details, explains a local issue and suggests a practical change independently.",
+        "2": "The learner completes the essential explanation and suggestion with limited support.",
+        "1": "The learner needs full models for key details or a practical suggestion.",
+        "0": "The learner cannot describe the relevant place or suggest a change."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the neighbourhood and offered a practical improvement."
+        ],
+        "improvement": [
+          {
+            "when": "past and present mixed up",
+            "text": "Say what was there before and what is there now."
+          },
+          {
+            "when": "problem unclear",
+            "text": "Explain the specific problem with too or not enough."
+          },
+          {
+            "when": "suggestion missing",
+            "text": "Try We could plus one familiar action."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C12-L05-S04",
+          "A2-C12-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C12-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C12-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C12-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C12-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can describe an area and suggest a change",
+      "body": "You compared the old and new neighbourhood, explained the problem and proposed a practical solution."
+    },
+    "passed": {
+      "title": "You can explain a local issue",
+      "can_do_list": [
+        "Describe an area now",
+        "Explain a past change",
+        "Identify a local issue",
+        "Suggest an improvement"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 12"
+    },
+    "not_yet": {
+      "title": "Practise the missing neighbourhood move",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C12-L05-S03 incorrect",
+          "focus_card": "There are not enough working lights along the path.",
+          "retry": "micro",
+          "cta": "Read the resident warning again"
+        },
+        {
+          "when": "learner_move describe a current feature did not match",
+          "focus_card": "There are two shared tables by the library now.",
+          "retry": "part",
+          "cta": "Describe what is here now"
+        },
+        {
+          "when": "learner_move describe a past feature did not match",
+          "focus_card": "There was a small park next to the library before.",
+          "retry": "part",
+          "cta": "Describe what was here before"
+        },
+        {
+          "when": "learner_move explain the current local problem did not match",
+          "focus_card": "There are not enough lights along the path.",
+          "retry": "part",
+          "cta": "Explain the lighting problem"
+        },
+        {
+          "when": "learner_move suggest one practical change did not match",
+          "focus_card": "We could add more lights along the path.",
+          "retry": "part",
+          "cta": "Suggest a practical change"
+        }
+      ]
+    }
+  }
+}

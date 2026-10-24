@@ -1,0 +1,369 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C19-L05",
+  "chapter_id": "A1-C19",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Buying Something in a Shop",
+  "learner_promise": "Put choosing, price, and payment language together in one short purchase.",
+  "micro_objective": "Integrate item selection, price question, purchase decision, and payment in a supported shopping conversation.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "I'll take it."
+    ]
+  },
+  "recycled_language": [
+    "I'd like this notebook, please.",
+    "How much is this notebook?",
+    "Card, please.",
+    "Can I pay by card?",
+    "receipt",
+    "Thank you."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can complete a basic purchase from choosing an item to paying.",
+    "recap": [
+      "I'd like this notebook, please.",
+      "How much is this notebook?",
+      "I'll take it.",
+      "Card, please."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 19 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C19-L05-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 19 · Lesson 5",
+      "title": "Buying Something in a Shop",
+      "subtitle": "Choose an item, ask the price, and complete the payment.",
+      "image": {
+        "id": "a1-c19-l05-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex working at a simple shop counter while a customer points to a nearby notebook; a card terminal and receipt printer are visible. Use approved Alex character reference. No readable labels, prices, logos, or text. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      },
+      "features": [
+        "Choose the item",
+        "Ask the price",
+        "Pay and finish politely"
+      ]
+    },
+    {
+      "id": "A1-C19-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What happens first in this shopping interaction?",
+      "stimulus": {
+        "audio": {
+          "text": "I'd like this notebook, please. How much is it?",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "choose the notebook and ask the price",
+          "correct": true,
+          "feedback": "Correct. Maya chooses the notebook and asks the price."
+        },
+        {
+          "text": "ask for a receipt before choosing",
+          "correct": false,
+          "feedback": "The item is chosen first."
+        },
+        {
+          "text": "ask for directions to the station",
+          "correct": false,
+          "feedback": "This is a shopping interaction."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C19-L05-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "You decide to buy it",
+      "target": {
+        "text": "I'll take it.",
+        "audio": {
+          "text": "I'll take it.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Say this when you decide you want to buy the item.",
+      "example": {
+        "text": "It's five pounds. — I'll take it.",
+        "audio": {
+          "text": "It's five pounds. I'll take it.",
+          "speaker": "maya"
+        }
+      },
+      "note": "You can also repeat the item request, for example: **I'd like this notebook, please.**"
+    },
+    {
+      "id": "A1-C19-L05-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C19-AI-01",
+      "useful_language": [
+        "I'd like this notebook, please.",
+        "How much is this notebook?",
+        "I'll take it.",
+        "Card, please.",
+        "Thank you."
+      ]
+    },
+    {
+      "id": "A1-C19-L05-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C19-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C19-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Buying a notebook",
+      "situation": "You are in a small shop. A notebook is near you, a bag is farther away, and you want to buy the notebook.",
+      "learner_role": "Choose the notebook, ask its price, decide to buy it, and pay by card.",
+      "goal": "Complete a simple purchase from choosing an item to paying.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly shop assistant."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "I'd like this notebook, please.",
+        "This notebook, please.",
+        "How much is this notebook?",
+        "It's cheap.",
+        "It's expensive.",
+        "I'll take it.",
+        "I want this notebook.",
+        "I'd like this notebook, please.",
+        "Card, please.",
+        "Cash, please.",
+        "Can I pay by card?",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "discounts",
+        "returns",
+        "sizes",
+        "complex bargaining",
+        "online shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "offer help",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose notebook",
+            "required": true,
+            "accepted": [
+              "I'd like this notebook, please.",
+              "I would like this notebook, please.",
+              "This notebook, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Notebook.",
+                "feedback": "Make the choice clear: **I'd like this notebook, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'd like this notebook, please.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask price",
+            "required": true,
+            "accepted": [
+              "How much is this notebook?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How much this notebook?",
+                "feedback": "Add **is**: **How much is this notebook?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How much is this notebook?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give price",
+          "text": "It's five pounds.",
+          "audio": {
+            "text": "It's five pounds.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm purchase",
+            "required": true,
+            "accepted": [
+              "I'd like this notebook, please.",
+              "I want this notebook.",
+              "I'll take it."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Say clearly that you want it, for example: **I'll take it.**"
+              }
+            ],
+            "feedback_no_match": "Say: **I'll take it.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask payment",
+          "text": "Cash or card?",
+          "audio": {
+            "text": "Cash or card?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose payment",
+            "required": true,
+            "accepted": [
+              "Card, please.",
+              "Can I pay by card?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Card.",
+                "feedback": "Add **please**: **Card, please.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Card, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give receipt",
+          "text": "Here's your receipt.",
+          "audio": {
+            "text": "Here's your receipt.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank assistant",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught phrase matching the required shopping move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner chose the correct item",
+        "learner asked the price",
+        "learner confirmed the purchase",
+        "learner chose a payment method",
+        "learner closed politely"
+      ],
+      "not_required": [
+        "real money",
+        "bargaining",
+        "discount language",
+        "returns",
+        "sizes"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You chose the item, asked the price, paid, and closed the purchase politely."
+        ],
+        "improvement": [
+          {
+            "when": "item choice failed",
+            "text": "Use **I'd like this notebook, please.**"
+          },
+          {
+            "when": "price question failed",
+            "text": "Use **How much is this notebook?**"
+          },
+          {
+            "when": "payment failed",
+            "text": "Use **Card, please.** or **Can I pay by card?**"
+          }
+        ]
+      }
+    }
+  ]
+}

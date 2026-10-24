@@ -1,0 +1,334 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C27-L03",
+  "chapter_id": "A1-C27",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Understanding the Help You Get",
+  "learner_promise": "Understand a few simple responses after you ask for help.",
+  "micro_objective": "Recognise I can help, One moment please, Please wait here, and Here it is.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I can help.",
+      "One moment, please.",
+      "Please wait here.",
+      "Here it is."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Okay.",
+    "Thank you.",
+    "wait",
+    "here"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can understand and respond to a few common help phrases.",
+    "recap": [
+      "I can help.",
+      "One moment, please.",
+      "Please wait here.",
+      "Here it is."
+    ],
+    "next_preview": "Next: handle the whole problem in Conversation Practice.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C27-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 27 · Lesson 3",
+      "title": "Understanding the Help You Get",
+      "subtitle": "Know what to do when someone gives you a simple response.",
+      "image": {
+        "id": "a1-c27-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia at a public help desk assisting a traveller: she gestures for the person to wait, checks behind the desk, and then returns an item. Use approved Mia character reference. No readable signs or text. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Understand I can help",
+        "Understand One moment, please",
+        "Understand Please wait here"
+      ]
+    },
+    {
+      "id": "A1-C27-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One moment, please",
+      "instruction": "Listen to a simple help exchange.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "I can't find my passport. Can you help me, please?",
+          "audio": {
+            "text": "I can't find my passport. Can you help me, please?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I can help. One moment, please.",
+          "audio": {
+            "text": "I can help. One moment, please.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "I can help.",
+            "One moment, please."
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Please wait here.",
+          "audio": {
+            "text": "Please wait here.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Please wait here."
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Here it is.",
+          "audio": {
+            "text": "Here it is.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Here it is."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Thank you.",
+          "audio": {
+            "text": "Thank you.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C27-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Wait or receive the item?",
+      "items": [
+        {
+          "label": "stay here for a short time",
+          "text": "Please wait here.",
+          "audio": {
+            "text": "Please wait here.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "the item has been found",
+          "text": "Here it is.",
+          "audio": {
+            "text": "Here it is.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "These phrases tell you what is happening next."
+    },
+    {
+      "id": "A1-C27-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What should you do?",
+      "stimulus": {
+        "audio": {
+          "text": "One moment, please. Please wait here.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "wait here",
+          "correct": true,
+          "feedback": "Correct. The staff member asks you to wait."
+        },
+        {
+          "text": "leave now",
+          "correct": false,
+          "feedback": "You are asked to wait here."
+        },
+        {
+          "text": "pay by card",
+          "correct": false,
+          "feedback": "This is not a payment instruction."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Someone finds your passport and says “Here it is.” What is a natural response?",
+      "options": [
+        {
+          "text": "Thank you.",
+          "correct": true,
+          "feedback": "Yes. Thank the person after they help you."
+        },
+        {
+          "text": "How much is it?",
+          "correct": false,
+          "feedback": "This is not a shopping interaction."
+        },
+        {
+          "text": "Where were you yesterday?",
+          "correct": false,
+          "feedback": "That changes to a past conversation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen for the important action word",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Please WAIT here. Here it IS.",
+        "audio": {
+          "text": "Please wait here. Here it is.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "Please **WAIT** here. Here it **IS**."
+      },
+      "tip": "The stressed word helps you understand what happens next.",
+      "record": true,
+      "accepted": [
+        "Please wait here. Here it is."
+      ],
+      "feedback_clear": "Good. The important words were clear.",
+      "near_misses": [
+        {
+          "pattern": "Wait. Here.",
+          "feedback": "Use the complete phrases: **Please wait here. Here it is.**"
+        }
+      ],
+      "feedback_no_match": "Say: **Please wait here. Here it is.**"
+    },
+    {
+      "id": "A1-C27-L03-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Respond to the help",
+      "situation": "A staff member is helping you find a missing passport.",
+      "goal": "Respond when asked to wait, then thank the person when the passport is found.",
+      "phrase_bank": [
+        "Okay.",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "One moment, please. Please wait here.",
+          "audio": {
+            "text": "One moment, please. Please wait here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "agree to wait",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait.",
+                "feedback": "Respond to the instruction with **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Here it is.",
+          "audio": {
+            "text": "Here it is.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank helper",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You understood the help and responded naturally.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

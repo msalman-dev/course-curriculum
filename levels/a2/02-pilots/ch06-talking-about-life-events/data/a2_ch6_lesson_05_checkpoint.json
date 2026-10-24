@@ -1,0 +1,582 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C06-L05",
+  "chapter_id": "A2-C06",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Sharing a Life Story",
+  "learner_promise": "Give a connected, short past account and answer two questions",
+  "micro_objective": "Give a connected, short past account and answer two questions",
+  "estimated_minutes": 13,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "Nadia’s new life timeline; an additional audio recollection"
+    ]
+  },
+  "recycled_language": [
+    "A1-C06: family and people",
+    "A1-C03: dates, years and personal details",
+    "A2-C05: past events and first/then/after that",
+    "C06-L01: past milestones",
+    "C06-L02: ordering and time links",
+    "C06-L03: past questions and reactions"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Give a connected, short past account and answer two questions",
+    "recap": [
+      "A1-C06: family and people",
+      "A1-C03: dates, years and personal details",
+      "A2-C05: past events and first/then/after that",
+      "C06-L01: past milestones",
+      "C06-L02: ordering and time links"
+    ],
+    "next_preview": "Chapter 7 — Explaining Food Choices and Quantities",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C06-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different life story",
+      "subtitle": "Sharing a Life Story",
+      "body": "Mia and Leo are preparing a short community display about Nadia, a person you have not met. Read her timeline, listen to a new update, then explain three events and ask a follow-up question. Use the facts rather than guessing."
+    },
+    {
+      "id": "A2-C06-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the story",
+      "title": "Nadia’s three-event timeline",
+      "context": "Read the original timeline. The next audio clip adds another event.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "1995: Nadia was born in Sheffield. 2007: Her family moved to Norwich. 2017: She got a job at a library in Norwich.",
+          "audio": {
+            "text": "1995: Nadia was born in Sheffield. 2007: Her family moved to Norwich. 2017: She got a job at a library in Norwich.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c06-l05-s02-story",
+        "aspect": "3:2",
+        "brief": "A scrapbook table with three distinct photos of a childhood home, boxes outside a new house and library shelves; no readable captions, years or lettering. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C06-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "According to Nadia’s WRITTEN timeline, where did her family move in 2007?",
+      "options": [
+        {
+          "text": "To Sheffield.",
+          "correct": false,
+          "feedback": "She was born in Sheffield but later moved away."
+        },
+        {
+          "text": "To Leeds.",
+          "correct": false,
+          "feedback": "Leeds is not in this timeline."
+        },
+        {
+          "text": "To Norwich.",
+          "correct": true,
+          "feedback": "Yes. Her family moved to Norwich in 2007."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C06-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Mia’s new update. What important event happened in 2020?",
+      "options": [
+        {
+          "text": "Nadia got married.",
+          "correct": true,
+          "feedback": "Yes — that is Mia’s additional event."
+        },
+        {
+          "text": "Nadia was born.",
+          "correct": false,
+          "feedback": "She was born in 1995."
+        },
+        {
+          "text": "Nadia started her job at the library.",
+          "correct": false,
+          "feedback": "The library job started in 2017."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "One more thing for the family display: Nadia got married in 2020. That was after she started work at the library.",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C06-L05-S05",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct the wrong year",
+      "prompt": "Leo says Nadia started work at the library in 2007. Write a sentence with the correct year.",
+      "support": {
+        "kind": "keywords",
+        "text": "job · library · 2017"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Nadia got a job at the library in 2017.",
+        "She got a job at the library in 2017, not 2007.",
+        "Nadia started her job at the library in 2017."
+      ],
+      "near_misses": [
+        {
+          "pattern": "She get a job in 2007.",
+          "feedback": "Use the correct date: **Nadia got a job at the library in 2017.**"
+        },
+        {
+          "pattern": "She got a job in Sheffield in 2017.",
+          "feedback": "The job was in Norwich: **Nadia started her job at the library in 2017.**"
+        }
+      ],
+      "feedback_success": "Yes — that gives the information clearly.",
+      "feedback_no_match": "For example: **Nadia got a job at the library in 2017.**",
+      "allow_retry": false
+    },
+    {
+      "id": "A2-C06-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence keeps Nadia’s events in the correct order?",
+      "options": [
+        {
+          "text": "She got married before she was born.",
+          "correct": false,
+          "feedback": "Birth comes first."
+        },
+        {
+          "text": "She started the library job before she moved.",
+          "correct": false,
+          "feedback": "The move happened in 2007, ten years earlier."
+        },
+        {
+          "text": "She moved to Norwich before she got a job there.",
+          "correct": true,
+          "feedback": "Right. She moved in 2007 and got the job in 2017."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C06-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your life-story checkpoint",
+      "scenario_id": "A2-C06-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C06-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C06-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C06-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "The new community biography",
+      "situation": "New person and timeline: Nadia was born in Sheffield in 1995, moved to Norwich in 2007, got a library job in 2017; separate new Mia audio says she got married in 2020. Leo has the written timeline but missed the audio and makes one wrong claim.",
+      "learner_role": "You help Leo present Nadia’s short life story and ask him a question about his own past.",
+      "goal": "Give three time-linked past events, fix a wrong order, pass on an audio detail, and ask a past question.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A classmate preparing a community display."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "was born in",
+        "moved to",
+        "got a job",
+        "got married",
+        "before/after",
+        "Where did ...?"
+      ],
+      "forbidden_topics": [
+        "present perfect as a required response",
+        "advanced relative clauses",
+        "untaught B1 narrative grammar",
+        "unrestricted live LLM conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I want to introduce Nadia in the community display. Where was she born?",
+          "audio": {
+            "text": "I want to introduce Nadia in the community display. Where was she born?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "report birthplace",
+            "required": true,
+            "accepted": [
+              "Nadia was born in Sheffield in 1995.",
+              "She was born in Sheffield.",
+              "She was born in Sheffield in 1995."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She was born in Norwich.",
+                "feedback": "Check the new timeline: **Nadia was born in Sheffield in 1995.**"
+              },
+              {
+                "pattern": "She born in Sheffield.",
+                "feedback": "Use was born: **She was born in Sheffield.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Nadia was born in Sheffield in 1995.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "What happened after that? Tell me about the move.",
+          "audio": {
+            "text": "What happened after that? Tell me about the move.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "report move and time",
+            "required": true,
+            "accepted": [
+              "After that, she moved to Norwich in 2007.",
+              "Her family moved to Norwich in 2007.",
+              "She moved to Norwich after she lived in Sheffield."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She moved to Sheffield in 2007.",
+                "feedback": "Check the place: **Her family moved to Norwich in 2007.**"
+              },
+              {
+                "pattern": "She move to Norwich in 2007.",
+                "feedback": "Use the past form: **After that, she moved to Norwich in 2007.**"
+              }
+            ],
+            "feedback_no_match": "For example: **After that, she moved to Norwich in 2007.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I think she started working at the library before she moved. Am I right?",
+          "audio": {
+            "text": "I think she started working at the library before she moved. Am I right?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct work sequence",
+            "required": true,
+            "accepted": [
+              "No, she got a job at the library after the move.",
+              "She moved to Norwich before she got her library job.",
+              "No. First she moved to Norwich, then she got a job at the library."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, she got a job before she moved.",
+                "feedback": "The job came later: **No, she got a job at the library after the move.**"
+              },
+              {
+                "pattern": "She gets a job before she moves.",
+                "feedback": "Use the correct past sequence: **She moved to Norwich before she got her library job.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, she got a job at the library after the move.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I read the timeline, but I missed Mia’s new audio. What happened in 2020?",
+          "audio": {
+            "text": "I read the timeline, but I missed Mia’s new audio. What happened in 2020?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay later event from audio",
+            "required": true,
+            "accepted": [
+              "She got married in 2020.",
+              "Nadia got married in 2020.",
+              "After she got the job, she got married in 2020."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She got married in 2017.",
+                "feedback": "The audio says 2020: **She got married in 2020.**"
+              },
+              {
+                "pattern": "She get married in 2020.",
+                "feedback": "Use got: **Nadia got married in 2020.**"
+              }
+            ],
+            "feedback_no_match": "For example: **She got married in 2020.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thank you. Now ask me one question about my own past.",
+          "audio": {
+            "text": "Thank you. Now ask me one question about my own past.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask an independent past follow-up",
+            "required": true,
+            "accepted": [
+              "Where did you grow up?",
+              "When did you start school?",
+              "Where were you born?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where you grew up?",
+                "feedback": "Use did for a past question: **Where did you grow up?**"
+              },
+              {
+                "pattern": "Where are you going tomorrow?",
+                "feedback": "Ask about my past: **Where were you born?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Where did you grow up?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I grew up in Manchester. Thanks for asking!",
+          "audio": {
+            "text": "I grew up in Manchester. Thanks for asking!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another clear and accurate taught answer",
+          "response": "accept matched variants and continue the same communicative move"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use the support ladder for the current move"
+        }
+      ],
+      "success_criteria": [
+        "report birthplace",
+        "report move and time",
+        "correct work sequence",
+        "relay later event from audio",
+        "ask an independent past follow-up"
+      ],
+      "not_required": [
+        "rare biographical verbs",
+        "a detailed biography",
+        "unrestricted free-form speech"
+      ],
+      "can_do_rubric": {
+        "3": "All required moves independently completed with correct facts, sequence and follow-up.",
+        "2": "Required moves completed with light support.",
+        "1": "Required moves completed only with strong models or hints.",
+        "0": "At least one required move is not completed."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You connected the life events and asked a clear past question."
+        ],
+        "improvement": [
+          {
+            "when": "sequence confusion",
+            "text": "Check the first event, then use before that or after that."
+          },
+          {
+            "when": "past verb error",
+            "text": "Use was born, moved, grew up or got in past accounts."
+          },
+          {
+            "when": "missing follow-up",
+            "text": "Ask one Where did ...? or When did ...? question."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C06-L05-S04",
+          "A2-C06-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C06-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C06-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C06-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C06-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can share a life story",
+      "body": "You understood a new timeline, linked the past events and asked a useful follow-up."
+    },
+    "passed": {
+      "title": "You can describe important past events",
+      "can_do_list": [
+        "Describe past milestones",
+        "Put life events in order",
+        "Give a date or place",
+        "Ask a past question"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 6"
+    },
+    "not_yet": {
+      "title": "Practise the missing life-story detail",
+      "retry_targets": [
+        {
+          "when": "the critical reading screen A2-C06-L05-S03 was wrong",
+          "focus_card": "In 2007, Nadia moved to Norwich.",
+          "retry": "micro",
+          "cta": "Read the timeline again"
+        },
+        {
+          "when": "learner_move report birthplace did not match",
+          "focus_card": "Nadia was born in Sheffield in 1995.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move report move and time did not match",
+          "focus_card": "After that, she moved to Norwich in 2007.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move correct work sequence did not match",
+          "focus_card": "No, she got a job at the library after the move.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move relay later event from audio did not match",
+          "focus_card": "She got married in 2020.",
+          "retry": "part",
+          "cta": "Practise this part"
+        },
+        {
+          "when": "learner_move ask an independent past follow-up did not match",
+          "focus_card": "Where did you grow up?",
+          "retry": "part",
+          "cta": "Practise this part"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "A2-C08-L01-S10": [
+    {
+      "text": "cut the tomatoes add them to the pan",
+      "expect": "accepted"
+    },
+    {
+      "text": "Cut the tomatoes, then add them to the pan.",
+      "expect": "accepted"
+    },
+    {
+      "text": "CUT the tomatoes. ADD them to the pan!",
+      "expect": "accepted"
+    },
+    {
+      "text": "Cut the tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add them to the pan.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Mix the pasta.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L01-S11": [
+    {
+      "text": "First cut them.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, first of all, cut the tomatoes into small pieces.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Cut the tomatoes, please.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You have to cut the tomatoes first.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Add the tomatoes to the pan first.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "First, cutting the tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Mix them first.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like tomatoes.",
+      "expect": "no_match"
+    },
+    {
+      "text": "Boil the pasta.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L01-S12": [
+    {
+      "text": "Then add them to the pan.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Next, put the tomatoes into the pan.",
+      "expect": "accepted"
+    },
+    {
+      "text": "add tomatoes to pan",
+      "expect": "accepted"
+    },
+    {
+      "text": "After that, add the tomatoes to the pan and mix them.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Add the tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Adding the tomatoes to the pan.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the tomatoes to the pan.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Serve the pasta.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L02-S10": [
+    {
+      "text": "first cut the vegetables then boil the pasta",
+      "expect": "accepted"
+    },
+    {
+      "text": "First, cut the vegetables, and then boil the pasta.",
+      "expect": "accepted"
+    },
+    {
+      "text": "FIRST, cut the vegetables. THEN, boil the pasta!",
+      "expect": "accepted"
+    },
+    {
+      "text": "First, cut the vegetables.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the vegetables, then boil the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Finally, serve it.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L02-S11": [
+    {
+      "text": "Now boil it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "And then boil the pasta in hot water.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil the pasta next.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Then you need to boil the pasta.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Then cook the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Then fry the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Then boiling the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the tomatoes.",
+      "expect": "no_match"
+    },
+    {
+      "text": "I am hungry.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L02-S12": [
+    {
+      "text": "Finally serve it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "And finally, serve the meal.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Lastly, serve the pasta with a little sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Serve the food now.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Serve the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Finally, serving the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Finally, boil the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like this recipe.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L03-S11": [
+    {
+      "text": "boil the pasta for ten minutes",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil the pasta for 10 minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "BOIL the pasta for TEN minutes!",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the pasta for ten.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the tomatoes.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L03-S12": [
+    {
+      "text": "Just a little.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Add just a little tomato sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "A little sauce, please.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You need a little tomato sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Not much, just a little sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Add many sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add a lot of sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add a few sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "For ten minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Two tomatoes.",
+      "expect": "no_match"
+    },
+    {
+      "text": "I do not know.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L03-S13": [
+    {
+      "text": "Just use the fresh tomatoes instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Instead of sauce, use fresh tomatoes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "We have no sauce, so use tomatoes instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You can add the tomatoes instead of the sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Use fresh tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use tomatoes instead sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use the sauce instead of tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the pasta for ten minutes.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L04-S07": [
+    {
+      "text": "Use tomatoes instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You can add the fresh tomatoes instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Instead of the sauce, you can use fresh tomatoes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Just use the tomatoes instead of sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You can use fresh tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use tomatoes instead sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "You have sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the vegetables.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-L04-S08": [
+    {
+      "text": "Add the tomatoes to the pasta and serve it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Now put the tomatoes in the pasta and mix them. Then serve the meal.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Mix the tomatoes with the pasta. Finally, serve it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Then add them to the pasta. After that, serve the food.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Serve the pasta. Then add the tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add the tomatoes to the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Finally, serve it.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the pasta for ten minutes.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-01#1": [
+    {
+      "text": "Cut them first.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, first of all, cut the vegetables into small pieces.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You need to cut the vegetables first.",
+      "expect": "accepted"
+    },
+    {
+      "text": "first cut vegetables",
+      "expect": "accepted"
+    },
+    {
+      "text": "First, cutting the vegetables.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "First, boil the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Mix the vegetables.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I like pasta.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-01#3": [
+    {
+      "text": "Boil it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Now boil the pasta in hot water.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Next you need to boil the pasta.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Then boil it for ten minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Then boiling the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Fry the pasta.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Then cook it.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the tomatoes.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-01#5": [
+    {
+      "text": "For ten minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil it for about 10 minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "About ten minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You need to cook it for ten minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil it for two minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil it at ten.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Ten.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Twenty minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "A little sauce.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-01#7": [
+    {
+      "text": "You can use the fresh tomatoes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Fresh tomatoes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Use tomatoes instead of the sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Just add the tomatoes instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Use some sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add more sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use no food.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the pasta.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-02#1": [
+    {
+      "text": "Cut them first, please.",
+      "expect": "accepted"
+    },
+    {
+      "text": "First of all, cut the vegetables into small pieces.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You have to cut the vegetables first.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, first cut them.",
+      "expect": "accepted"
+    },
+    {
+      "text": "First, serve the rice.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "First, cutting the vegetables.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Mix the rice first.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have no idea.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-02#3": [
+    {
+      "text": "Twelve minutes, not ten.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Boil it for 12 minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Now cook it for about twelve minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Not ten, twelve minutes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Ten minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cook it for twenty minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Twelve.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the rice for ten minutes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use the sauce.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-02#5": [
+    {
+      "text": "Use the tomato sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "You can add a little sauce instead.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Instead of tomatoes, use a little tomato sauce.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Just use some sauce instead of the tomatoes.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Use fresh tomatoes instead.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use the tomatoes.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Use a lot of sauce.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Boil the rice.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C08-AI-02#7": [
+    {
+      "text": "Add the sauce to the rice, mix it well and then serve it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Put a little sauce in the rice. Mix everything. Finally, serve it.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Now mix the rice with the sauce and serve.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Then add the tomato sauce and the vegetables to the rice, mix them together and serve the meal.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Add the sauce to the rice and mix it.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Add the tomatoes to the rice, mix and serve.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Finally, boil the rice.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Cut the vegetables.",
+      "expect": "no_match"
+    }
+  ]
+}

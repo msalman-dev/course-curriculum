@@ -1,0 +1,496 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C22-L06",
+  "chapter_id": "A1-C22",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Making Plans Together",
+  "learner_promise": "Show that you can make a simple plan with another person.",
+  "micro_objective": "Demonstrate the Chapter 22 can-do through availability, suggestions, time/place language, plan responses, listening, and a short conversation.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "free",
+    "busy",
+    "tonight",
+    "tomorrow",
+    "Let's...",
+    "Would you like to...?",
+    "What time?",
+    "Where?",
+    "at + time",
+    "at + place",
+    "How about...?",
+    "Sounds good."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 22 checkpoint.",
+    "recap": [
+      "check availability",
+      "suggest an activity",
+      "agree on a time",
+      "agree on a place",
+      "accept or change a simple plan"
+    ],
+    "next_preview": "Next: Chapter 23 — Checking In for a Stay",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C22-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 22 checkpoint",
+      "subtitle": "Making Plans Together",
+      "body": "Check a few planning phrases, then make one complete plan."
+    },
+    {
+      "id": "A1-C22-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What is the final plan?",
+      "stimulus": {
+        "audio": {
+          "text": "Let's meet on Sunday. At seven. At the park.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "Sunday · seven · park",
+          "correct": true,
+          "feedback": "Correct. The plan is **Sunday at seven at the park**."
+        },
+        {
+          "text": "Saturday · six · café",
+          "correct": false,
+          "feedback": "The plan is Sunday, seven, park."
+        },
+        {
+          "text": "tomorrow · five · station",
+          "correct": false,
+          "feedback": "The plan is Sunday, seven, park."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C22-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to check availability tomorrow. Which question fits?",
+      "options": [
+        {
+          "text": "Are you free tomorrow?",
+          "correct": true,
+          "feedback": "Correct. This checks availability."
+        },
+        {
+          "text": "What time tomorrow?",
+          "correct": false,
+          "feedback": "First check whether the person is free."
+        },
+        {
+          "text": "Where is tomorrow?",
+          "correct": false,
+          "feedback": "Use **Are you free tomorrow?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are busy on Saturday. Which response keeps the plan going?",
+      "options": [
+        {
+          "text": "Sorry, I'm busy. How about Sunday?",
+          "correct": true,
+          "feedback": "Correct. You decline politely and offer another day."
+        },
+        {
+          "text": "No.",
+          "correct": false,
+          "feedback": "This does not help find another option."
+        },
+        {
+          "text": "Sunday is a day.",
+          "correct": false,
+          "feedback": "Use **How about Sunday?** to suggest the alternative."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C22-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Does the new time work for Leo?",
+      "stimulus": {
+        "audio": {
+          "text": "How about seven? Sounds good.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "yes",
+          "correct": true,
+          "feedback": "Correct. **Sounds good** accepts the new time."
+        },
+        {
+          "text": "no",
+          "correct": false,
+          "feedback": "Leo accepts the new time."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C22-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C22-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C22-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C22-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C22-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Make a simple plan",
+      "situation": "You want to watch a film with Leo tomorrow. You agree to meet at seven at the café.",
+      "learner_role": "Check availability, suggest the activity, agree on a time, and give the meeting place.",
+      "goal": "Show that you can make a simple plan from start to finish.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend making a simple plan with you."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Are you free tomorrow?",
+        "Let's watch a film.",
+        "Would you like to watch a film?",
+        "What time?",
+        "At seven.",
+        "How about seven?",
+        "Sounds good.",
+        "Good idea.",
+        "Where?",
+        "At the café.",
+        "Let's meet at the café.",
+        "See you then."
+      ],
+      "forbidden_topics": [
+        "complex future grammar",
+        "long explanations",
+        "booking details",
+        "complex rescheduling"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "check tomorrow",
+            "required": true,
+            "accepted": [
+              "Are you free tomorrow?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You free tomorrow?",
+                "feedback": "Use **Are you free tomorrow?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you free tomorrow?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "confirm availability",
+          "text": "Yes, I am.",
+          "audio": {
+            "text": "Yes, I am.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest film",
+            "required": true,
+            "accepted": [
+              "Let's watch a film.",
+              "Would you like to watch a film?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Watch a film.",
+                "feedback": "Use **Let's watch a film.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Let's watch a film.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "accept and ask time",
+          "text": "Good idea. What time?",
+          "audio": {
+            "text": "Good idea. What time?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose seven",
+            "required": true,
+            "accepted": [
+              "At seven.",
+              "How about seven?",
+              "Let's meet at seven."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Seven.",
+                "feedback": "Use **At seven.**"
+              }
+            ],
+            "feedback_no_match": "Say: **At seven.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "accept and ask place",
+          "text": "Sounds good. Where?",
+          "audio": {
+            "text": "Sounds good. Where?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose cafe",
+            "required": true,
+            "accepted": [
+              "At the café.",
+              "At the cafe.",
+              "Let's meet at the café.",
+              "Let's meet at the cafe."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The café.",
+                "feedback": "Use **At the café.**"
+              }
+            ],
+            "feedback_no_match": "Say: **At the café.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "close",
+          "text": "Great. See you then.",
+          "audio": {
+            "text": "Great. See you then.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct taught planning phrase matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner checked availability",
+        "learner suggested an activity",
+        "learner chose a time",
+        "learner chose a place"
+      ],
+      "not_required": [
+        "real personal plans",
+        "future grammar explanation",
+        "complex reasons",
+        "complex changes"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You checked availability and made a clear plan with a time and place."
+        ],
+        "improvement": [
+          {
+            "when": "availability failed",
+            "text": "Use **Are you free tomorrow?**"
+          },
+          {
+            "when": "suggestion failed",
+            "text": "Use **Let's watch a film.**"
+          },
+          {
+            "when": "time failed",
+            "text": "Use **At seven.**"
+          },
+          {
+            "when": "place failed",
+            "text": "Use **At the café.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C22-L06-S03",
+          "A1-C22-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C22-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C22-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C22-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C22-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can make a simple plan with another person."
+    },
+    "passed": {
+      "title": "You can make plans together",
+      "can_do_list": [
+        "Check availability",
+        "Suggest an activity",
+        "Agree on a time",
+        "Agree on a place",
+        "Respond to a simple plan"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 22"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not check availability",
+          "focus_card": "Are you free tomorrow?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not suggest the activity",
+          "focus_card": "Let's watch a film.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the time",
+          "focus_card": "At seven.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not give the place",
+          "focus_card": "At the café.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

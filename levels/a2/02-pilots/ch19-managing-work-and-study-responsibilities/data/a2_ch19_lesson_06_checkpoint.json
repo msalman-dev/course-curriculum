@@ -1,0 +1,570 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C19-L06",
+  "chapter_id": "A2-C19",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Managing a Busy Week",
+  "learner_promise": "Interpret a new volunteer notice and agree on a realistic deadline.",
+  "micro_objective": "Interpret a new volunteer notice and agree on a realistic deadline.",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C16: work and study",
+    "A2-C03: routines and frequency",
+    "A2-C04: now versus usual",
+    "A2-C14: have to for obligations",
+    "C19-L01: task and deadline",
+    "C19-L02: rules",
+    "C19-L03: polite request",
+    "C19-L04: scheduling"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Interpret a new volunteer notice and agree on a realistic deadline.",
+    "recap": [
+      "A1-C16: work and study",
+      "A2-C03: routines and frequency",
+      "A2-C04: now versus usual",
+      "A2-C14: have to for obligations",
+      "C19-L01: task and deadline"
+    ],
+    "next_preview": "Chapter 20 — Talking About Future Goals",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C19-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new volunteer schedule",
+      "subtitle": "Managing a Busy Week",
+      "body": "You are helping at a local science fair. Read the new volunteer rules and manage a deadline that conflicts with your shift. This is a new event with new tasks and times."
+    },
+    {
+      "id": "A2-C19-L06-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Riverside Science Fair · volunteer notice",
+      "title": "Your volunteer tasks and rules",
+      "context": "NEW NOTICE: Everyone MUST attend the Wednesday briefing at 2 p.m. Volunteers MUST NOT enter the equipment room without a team leader. You DO NOT HAVE TO print the visitor guide: a digital copy is fine. The safety checklist is due Thursday at 4 p.m. Your shift ends Thursday at 5 p.m., so you need to ask for a later deadline.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Can you check the rules and talk to Maya about the checklist?",
+          "audio": {
+            "text": "Can you check the rules and talk to Maya about the checklist?",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c19-l06-s02-scene",
+        "aspect": "3:2",
+        "brief": "Science hall with plain safety equipment and blank displays; Alex and Maya stand near the welcome desk. No text in the image.",
+        "characters": [
+          "alex",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C19-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "According to the notice, which action is NOT allowed?",
+      "options": [
+        {
+          "text": "Entering the equipment room without a leader.",
+          "correct": true,
+          "feedback": "Right. Must not means forbidden."
+        },
+        {
+          "text": "Using the digital visitor guide.",
+          "correct": false,
+          "feedback": "Digital guides are permitted."
+        },
+        {
+          "text": "Attending the Wednesday briefing.",
+          "correct": false,
+          "feedback": "The briefing is required."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which action is optional?",
+      "options": [
+        {
+          "text": "Printing the visitor guide.",
+          "correct": true,
+          "feedback": "Yes. Printed copies are not necessary."
+        },
+        {
+          "text": "Attending Wednesday’s briefing.",
+          "correct": false,
+          "feedback": "The briefing is required."
+        },
+        {
+          "text": "Entering the equipment room alone.",
+          "correct": false,
+          "feedback": "Entering alone is forbidden."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L06-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the polite request for extra time.",
+      "mode": "words",
+      "items": [
+        "I",
+        "instead?",
+        "Could",
+        "at",
+        "six",
+        "the",
+        "checklist",
+        "submit"
+      ],
+      "correct_orders": [
+        [
+          "Could",
+          "I",
+          "submit",
+          "the",
+          "checklist",
+          "at",
+          "six",
+          "instead?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Could I submit the checklist at six instead?**",
+      "feedback_incorrect": "Use this order: **Could I submit the checklist at six instead?**"
+    },
+    {
+      "id": "A2-C19-L06-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your shift ends Thursday at five, but the checklist is due at four. What is the best next step?",
+      "options": [
+        {
+          "text": "Ask Maya for a six o’clock deadline and confirm her answer.",
+          "correct": true,
+          "feedback": "Exactly. Suggest a realistic change."
+        },
+        {
+          "text": "Ignore the checklist until Saturday.",
+          "correct": false,
+          "feedback": "That is too late."
+        },
+        {
+          "text": "Tell her printed visitor guides are forbidden.",
+          "correct": false,
+          "feedback": "Printing is optional, not forbidden."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C19-L06-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: the science fair plan",
+      "scenario_id": "A2-C19-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C19-L06-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C19-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C19-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "Volunteering at a science fair",
+      "situation": "New venue: science fair. Wednesday briefing at two is compulsory; equipment-room entry alone is forbidden; printing guides is optional; safety checklist due Thursday at four, while the learner works until five. Maya can extend to six.",
+      "learner_role": "A coworker helping to organise a small event.",
+      "goal": "Distinguish rules, explain a conflict, request a practical change and confirm the timetable.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "Project teammate who can explain rules and approve a small schedule change."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "science fair",
+        "briefing",
+        "safety checklist",
+        "Wednesday at two",
+        "Thursday at six",
+        "mustn't",
+        "don't have to",
+        "Could I ...?"
+      ],
+      "forbidden_topics": [
+        "unrestricted AI conversation",
+        "specialist legal disputes",
+        "advanced HR policy",
+        "productive going to future forms"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "For the science fair, what task do you have to finish before Thursday evening?",
+          "audio": {
+            "text": "For the science fair, what task do you have to finish before Thursday evening?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify the required task",
+            "required": true,
+            "accepted": [
+              "I have to finish the safety checklist by Thursday.",
+              "I need to submit the safety checklist on Thursday.",
+              "The safety checklist is due on Thursday, so I have to finish it."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I don't have to do the checklist.",
+                "feedback": "The checklist is required: **I have to finish the safety checklist by Thursday.**"
+              },
+              {
+                "pattern": "I have to finish the visitor guide.",
+                "feedback": "That is optional: **I need to submit the safety checklist on Thursday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have to finish the safety checklist by Thursday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Do we need printed visitor guides, and can we enter the equipment room alone?",
+          "audio": {
+            "text": "Do we need printed visitor guides, and can we enter the equipment room alone?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "distinguish optional from prohibited",
+            "required": true,
+            "accepted": [
+              "We don't have to print the guides, but we mustn't enter the equipment room alone.",
+              "Printed guides are optional, but we can't enter the equipment room without a team leader.",
+              "We don't need paper guides. We're not allowed to enter the equipment room alone."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We mustn't print the guides.",
+                "feedback": "Printing is optional: **We don't have to print the guides, but we mustn't enter the equipment room alone.**"
+              },
+              {
+                "pattern": "We don't have to follow the equipment rule.",
+                "feedback": "It is prohibited: **Printed guides are optional, but we can't enter the equipment room without a team leader.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We don't have to print the guides, but we mustn't enter the equipment room alone.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "The checklist has to arrive by four on Thursday. Does that fit your shift?",
+          "audio": {
+            "text": "The checklist has to arrive by four on Thursday. Does that fit your shift?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the schedule conflict",
+            "required": true,
+            "accepted": [
+              "I have a shift until five on Thursday, so I cannot send it by four.",
+              "My Thursday shift ends at five. The four o’clock deadline is difficult.",
+              "I work until five on Thursday, so I need a later deadline."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I finish work on Wednesday.",
+                "feedback": "The conflict is Thursday: **I have a shift until five on Thursday, so I cannot send it by four.**"
+              },
+              {
+                "pattern": "Four is perfect.",
+                "feedback": "Explain the conflict: **My Thursday shift ends at five. The four o’clock deadline is difficult.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have a shift until five on Thursday, so I cannot send it by four.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "What new time would help?",
+          "audio": {
+            "text": "What new time would help?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "request a new deadline",
+            "required": true,
+            "accepted": [
+              "Could I submit the checklist at six on Thursday instead?",
+              "Could we change the deadline to Thursday at six, please?",
+              "I can send it at six on Thursday. Would that be okay?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Could I send it on Saturday?",
+                "feedback": "Ask for Thursday at six: **Could I submit the checklist at six on Thursday instead?**"
+              },
+              {
+                "pattern": "I must change the deadline!",
+                "feedback": "Use a polite request: **Could we change the deadline to Thursday at six, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I submit the checklist at six on Thursday instead?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Thursday at six is fine. Remember, Wednesday’s briefing is still at two. Can you confirm?",
+          "audio": {
+            "text": "Thursday at six is fine. Remember, Wednesday’s briefing is still at two. Can you confirm?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the two agreed times",
+            "required": true,
+            "accepted": [
+              "Thank you. The briefing is Wednesday at two, and the checklist is due Thursday at six.",
+              "Okay. The briefing is Wednesday at two, and I can send the checklist by six on Thursday.",
+              "Thanks. Wednesday at two for the briefing, and Thursday at six for the checklist."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The briefing is Thursday at six.",
+                "feedback": "That is the checklist deadline: **Thank you. The briefing is Wednesday at two, and the checklist is due Thursday at six.**"
+              },
+              {
+                "pattern": "The checklist is due at four.",
+                "feedback": "The deadline changed: **Okay. The briefing is Wednesday at two, and I can send the checklist by six on Thursday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Thank you. The briefing is Wednesday at two, and the checklist is due Thursday at six.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Great. See you at the briefing.",
+          "audio": {
+            "text": "Great. See you at the briefing.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught answer",
+          "response": "use declared accepted variants"
+        },
+        {
+          "when": "learner requests support",
+          "response": "apply scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "identify the required task",
+        "distinguish optional from prohibited",
+        "explain the schedule conflict",
+        "request a new deadline",
+        "confirm the two agreed times"
+      ],
+      "not_required": [
+        "perfect accent",
+        "complex contract language"
+      ],
+      "can_do_rubric": {
+        "3": "Completes all required moves independently and accurately.",
+        "2": "Completes core negotiation with some support.",
+        "1": "Major task detail or rule distinction remains unclear.",
+        "0": "Cannot complete the core communication."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the responsibilities and reached a clear agreement."
+        ],
+        "improvement": [
+          {
+            "when": "confuses optional and forbidden",
+            "text": "Mustn’t means not allowed; don’t have to means not necessary."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C19-L06-S04",
+          "A2-C19-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C19-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C19-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C19-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C19-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can manage a busy week",
+      "body": "You identified which rules matter and negotiated a realistic deadline without relying on the practice script."
+    },
+    "passed": {
+      "title": "You can manage simple work and study obligations",
+      "can_do_list": [
+        "Explain a task and deadline",
+        "Distinguish optional and forbidden actions",
+        "Explain a schedule conflict",
+        "Ask for and confirm a change"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 19"
+    },
+    "not_yet": {
+      "title": "Practise the missing responsibility",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C19-L06-S03 incorrect",
+          "focus_card": "You mustn't enter the equipment room without a team leader.",
+          "retry": "micro",
+          "cta": "Review the science fair rule"
+        },
+        {
+          "when": "learner_move identify the required task did not match",
+          "focus_card": "I have to finish the safety checklist by Thursday.",
+          "retry": "part",
+          "cta": "Practise identify the required task"
+        },
+        {
+          "when": "learner_move distinguish optional from prohibited did not match",
+          "focus_card": "We don't have to print the guides, but we mustn't enter the equipment room alone.",
+          "retry": "part",
+          "cta": "Practise distinguish optional from prohibited"
+        },
+        {
+          "when": "learner_move explain the schedule conflict did not match",
+          "focus_card": "I have a shift until five on Thursday, so I cannot send it by four.",
+          "retry": "part",
+          "cta": "Practise explain the schedule conflict"
+        },
+        {
+          "when": "learner_move request a new deadline did not match",
+          "focus_card": "Could I submit the checklist at six on Thursday instead?",
+          "retry": "part",
+          "cta": "Practise request a new deadline"
+        },
+        {
+          "when": "learner_move confirm the two agreed times did not match",
+          "focus_card": "Thank you. The briefing is Wednesday at two, and the checklist is due Thursday at six.",
+          "retry": "part",
+          "cta": "Practise confirm the two agreed times"
+        }
+      ]
+    }
+  }
+}

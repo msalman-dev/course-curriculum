@@ -1,0 +1,508 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C03-L01",
+  "chapter_id": "A2-C03",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Explaining How Often I Do Things",
+  "learner_promise": "Describe how often everyday activities happen using a weekly schedule.",
+  "micro_objective": "Describe how often everyday activities happen using a weekly schedule.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "usually",
+      "rarely",
+      "once a week",
+      "twice a week"
+    ],
+    "exposure": [
+      "commute",
+      "three times a week",
+      "most days"
+    ]
+  },
+  "recycled_language": [
+    "A1-C09 daily routine",
+    "A1-C10 time and days",
+    "A1-C22 plans"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Describe how often everyday activities happen using a weekly schedule.",
+    "recap": [
+      "usually",
+      "rarely",
+      "once a week"
+    ],
+    "next_preview": "A Routine That Isn't Working",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C03-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 3 · Lesson 1",
+      "title": "Explaining How Often I Do Things",
+      "subtitle": "Talk about the routines you repeat each week.",
+      "features": [
+        "Hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c03-l01-s01-opening",
+        "aspect": "3:2",
+        "brief": "Alex and Maya sit by a sunny cafe window with a simple open weekly planner between them; a bicycle helmet and bus pass suggest different journeys. No text in the image.",
+        "characters": [
+          "alex",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C03-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Alex’s week",
+      "instruction": "Listen. How does Alex travel and exercise?",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Do you take the bus to work every day?",
+          "audio": {
+            "text": "Do you take the bus to work every day?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I usually take the bus. On Fridays, I walk.",
+          "audio": {
+            "text": "I usually take the bus. On Fridays, I walk.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Do you ever use your bike?",
+          "audio": {
+            "text": "Do you ever use your bike?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Rarely. But I exercise twice a week, on Tuesdays and Saturdays.",
+          "audio": {
+            "text": "Rarely. But I exercise twice a week, on Tuesdays and Saturdays.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I walk to work once a week. We both like a change!",
+          "audio": {
+            "text": "I walk to work once a week. We both like a change!",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C03-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How often does Alex exercise?",
+      "options": [
+        {
+          "text": "Once a month.",
+          "correct": false,
+          "feedback": "Look for the number of times in a week."
+        },
+        {
+          "text": "Twice a week.",
+          "correct": true,
+          "feedback": "Exactly—Tuesdays and Saturdays make two days."
+        },
+        {
+          "text": "Every day.",
+          "correct": false,
+          "feedback": "He says twice a week, not every day."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "I exercise twice a week, on Tuesdays and Saturdays.",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A2-C03-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "One useful frequency word",
+      "target": {
+        "text": "usually",
+        "audio": {
+          "text": "usually",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "On most days, but not always.",
+      "example": {
+        "text": "I usually take the bus to work.",
+        "audio": {
+          "text": "I usually take the bus to work.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C03-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex takes the bus Monday to Thursday but walks on Friday. Which sentence fits?",
+      "options": [
+        {
+          "text": "He never takes the bus.",
+          "correct": false,
+          "feedback": "He takes the bus on four days."
+        },
+        {
+          "text": "He takes the bus only once a week.",
+          "correct": false,
+          "feedback": "Check how many bus days there are."
+        },
+        {
+          "text": "He usually takes the bus.",
+          "correct": true,
+          "feedback": "Right. Most days, he takes the bus."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C03-L01-S06",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A less frequent habit",
+      "target": {
+        "text": "rarely",
+        "audio": {
+          "text": "rarely",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Not often; only on a few occasions.",
+      "example": {
+        "text": "I rarely use my bike.",
+        "audio": {
+          "text": "I rarely use my bike.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C03-L01-S07",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Once or twice?",
+      "note": "Count the number of days, not the number of weeks.",
+      "items": [
+        {
+          "label": "once a week",
+          "text": "I go swimming once a week, on Sunday.",
+          "audio": {
+            "text": "I go swimming once a week, on Sunday.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "twice a week",
+          "text": "I go swimming twice a week, on Tuesday and Sunday.",
+          "audio": {
+            "text": "I go swimming twice a week, on Tuesday and Sunday.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C03-L01-S08",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya goes to the gym on Monday and Thursday. What can she say?",
+      "options": [
+        {
+          "text": "I go to the gym once a week.",
+          "correct": false,
+          "feedback": "Monday and Thursday are two different days."
+        },
+        {
+          "text": "I rarely go to the gym every day.",
+          "correct": false,
+          "feedback": "That combines two different frequency meanings."
+        },
+        {
+          "text": "I go to the gym twice a week.",
+          "correct": true,
+          "feedback": "Yes—two days each week."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C03-L01-S09",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Where does usually go?",
+      "explanation": "Put **usually** or **rarely** before most action verbs. Use **once/twice a week** after the activity. With the verb be, keep **I am usually...** together.",
+      "examples": [
+        {
+          "text": "I usually walk home.",
+          "audio": {
+            "text": "I usually walk home.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "usually"
+          ]
+        },
+        {
+          "text": "I exercise twice a week.",
+          "audio": {
+            "text": "I exercise twice a week.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "twice a week"
+          ]
+        },
+        {
+          "text": "I am usually home at six.",
+          "audio": {
+            "text": "I am usually home at six.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "usually"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C03-L01-S10",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Say the habit naturally.",
+      "mode": "words",
+      "items": [
+        "walk",
+        "I",
+        "usually",
+        "home."
+      ],
+      "correct_orders": [
+        [
+          "I",
+          "usually",
+          "walk",
+          "home."
+        ]
+      ],
+      "feedback_correct": "Yes: **I usually walk home.**",
+      "feedback_incorrect": "Try this word order: **I usually walk home.**"
+    },
+    {
+      "id": "A2-C03-L01-S11",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the difference",
+      "instruction": "Listen to the frequency words in these contrasting habits.",
+      "model": {
+        "text": "I usually take the bus, but I rarely cycle.",
+        "audio": {
+          "text": "I usually take the bus, but I rarely cycle.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "I **usually** take the bus, but I **rarely** cycle."
+      },
+      "tip": "Give the frequency words more stress so the difference is easy to hear.",
+      "record": false,
+      "accepted": [
+        "I usually (take|catch) (the|a) bus but [I] rarely cycle."
+      ],
+      "feedback_clear": "Good. Listen to the main stressed words again.",
+      "near_misses": [
+        {
+          "pattern": "I usually (take|catch) (the|a) bus.",
+          "feedback": "Good start. Now add the contrast: **I usually take the bus, but I rarely cycle.**"
+        },
+        {
+          "pattern": "I usually (take|catch) (the|a) bus (but|and) I cycle.",
+          "feedback": "Add the frequency word before cycle: **I usually take the bus, but I rarely cycle.**"
+        }
+      ],
+      "feedback_no_match": "Listen to: **I usually take the bus, but I rarely cycle.**"
+    },
+    {
+      "id": "A2-C03-L01-S12",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Talk about your weekly activities",
+      "prompt": "Say how often you walk and exercise. In this example, you walk on most days and exercise on Monday and Thursday.",
+      "support": {
+        "kind": "keywords",
+        "text": "usually walk · exercise · twice a week"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "(I usually walk|usually I walk|I walk most days) [to work] [(most days|every day)] [(and|but)] [I] (exercise|go to the gym|do exercise) twice a week [on (Monday and [on] Thursday|Mondays and [on] Thursdays)].",
+        "I (exercise|go to the gym|do exercise) twice a week [on (Monday and [on] Thursday|Mondays and [on] Thursdays)] [(and|but)] [I] (usually walk|walk most days) [to work] [most days].",
+        "(I usually walk|usually I walk|I walk most days) [to work] [(and|but)] twice a week I (exercise|go to the gym|do exercise)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I usually walk [to work] [most days].",
+          "feedback": "Good. Now add how often you exercise: **I usually walk, and I exercise twice a week.**"
+        },
+        {
+          "pattern": "I (exercise|go to the gym|do exercise) twice a week [on (Monday and [on] Thursday|Mondays and [on] Thursdays)].",
+          "feedback": "Good. Now add your walking habit: **I usually walk, and I exercise twice a week.**"
+        },
+        {
+          "pattern": "[I usually walk [to work] [(and|but)]] I (exercise|go to the gym|do exercise) (two times|2 times) a week [on (Monday and [on] Thursday|Mondays and [on] Thursdays)][ [(and|but)] I usually walk [to work]].",
+          "feedback": "Good meaning. Use the short word twice: **I usually walk, and I exercise twice a week.**"
+        },
+        {
+          "pattern": "[I usually walk [to work] [(and|but)]] I (exercise|go to the gym|do exercise) (once a week|every day|one time a week) [on (Monday and [on] Thursday|Mondays and [on] Thursdays)][ [(and|but)] I usually walk [to work]].",
+          "feedback": "Monday and Thursday are two days: **I usually walk. I exercise twice a week.**"
+        },
+        {
+          "pattern": "I (never|rarely) walk [to work].",
+          "feedback": "The example says you walk most days: **I usually walk. I exercise twice a week.**"
+        }
+      ],
+      "feedback_success": "Good. Your meaning is clear and the detail fits the situation.",
+      "feedback_no_match": "A complete answer could be: **I usually walk. I exercise twice a week.**",
+      "allow_retry": true,
+      "situation": "Say how often you walk and exercise. In this example, you walk on most days and exercise on Monday and Thursday.",
+      "partner": {
+        "audio": {
+          "text": "How often do you walk and exercise?",
+          "speaker": "maya"
+        }
+      },
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C03-L01-S13",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A short message about your week",
+      "prompt": "Write to Alex. In this example, you read every evening and cook once a week.",
+      "support": {
+        "kind": "keywords",
+        "text": "usually read · evening · once a week"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "[(Hi|Hello) [Alex]] I (usually read [a book] [(in the evening|in the evenings|every evening|at night)]|read (in the evening|in the evenings|every evening|at night)) [(and|but)] [I] [only] cook once a week.",
+        "[(Hi|Hello) [Alex]] I [only] cook once a week [(and|but)] I (usually read [a book] [(in the evening|in the evenings|every evening|at night)]|read (in the evening|in the evenings|every evening|at night))."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(Hi|Hello) [Alex]] I usually read [a book] [(in the evening|in the evenings|every evening|at night)].",
+          "feedback": "Good. Add how often you cook: **I usually read every evening. I cook once a week.**"
+        },
+        {
+          "pattern": "[(Hi|Hello) [Alex]] I [only] cook once a week.",
+          "feedback": "Good. Add your reading habit: **I usually read every evening. I cook once a week.**"
+        },
+        {
+          "pattern": "[(Hi|Hello) [Alex]] [I usually read [(in the evening|in the evenings|every evening|at night)] [(and|but)]] I cook (one time|1 time) a week[ [(and|but)] I usually read [(in the evening|in the evenings|every evening|at night)]].",
+          "feedback": "Good meaning. Use the short word once: **I usually read every evening. I cook once a week.**"
+        },
+        {
+          "pattern": "[(Hi|Hello) [Alex]] I (read rarely|rarely read) [(in the evening|in the evenings|every evening|at night)] [and] [I] cook (every day|twice a week|often).",
+          "feedback": "Follow the example schedule: **I usually read every evening. I cook once a week.**"
+        },
+        {
+          "pattern": "[(Hi|Hello) [Alex]] [I usually read [(in the evening|in the evenings|every evening|at night)] [(and|but)]] I cook (twice a week|every day)[ [(and|but)] I usually read [(in the evening|in the evenings|every evening|at night)]].",
+          "feedback": "You cook on one day only: **I usually read every evening. I cook once a week.**"
+        }
+      ],
+      "feedback_success": "Good. Your meaning is clear and the detail fits the situation.",
+      "feedback_no_match": "A complete answer could be: **I usually read in the evening, and I cook once a week.**",
+      "allow_retry": true
+    }
+  ],
+  "ai_scenarios": []
+}

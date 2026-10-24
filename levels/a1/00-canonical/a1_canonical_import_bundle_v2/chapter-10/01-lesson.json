@@ -1,0 +1,402 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C10-L01",
+  "chapter_id": "A1-C10",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Talking About Days",
+  "learner_promise": "Say when something happens using a simple day.",
+  "micro_objective": "Use today, tomorrow, Monday, Tuesday, weekend, and on + day in simple calendar situations.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "today",
+      "tomorrow",
+      "Monday",
+      "Tuesday",
+      "weekend",
+      "on Monday",
+      "When is...?",
+      "It's on Monday."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "morning",
+    "afternoon",
+    "evening"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask when something happens and answer with a simple day.",
+    "recap": [
+      "Today is Monday.",
+      "The class is tomorrow.",
+      "It's on Tuesday.",
+      "When is the lesson?"
+    ],
+    "next_preview": "Next: talk about months and birthdays.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C10-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 10 · Lesson 1",
+      "title": "Talking About Days",
+      "subtitle": "Use a simple calendar to talk about when something happens.",
+      "image": {
+        "id": "a1-c10-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo looking at a simple weekly calendar with two highlighted class days, one current day marker, and one next-day marker; no readable text or numbers. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Use today and tomorrow",
+        "Talk about Monday and Tuesday",
+        "Ask When is...?"
+      ]
+    },
+    {
+      "id": "A1-C10-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "When is the class?",
+      "instruction": "Listen to Maya and Leo check a simple calendar.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Today is Monday.",
+          "audio": {
+            "text": "Today is Monday.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Today",
+            "Monday"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "When is the English class?",
+          "audio": {
+            "text": "When is the English class?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "When is"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "It's on Tuesday.",
+          "audio": {
+            "text": "It's on Tuesday.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "on Tuesday"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "So the class is tomorrow.",
+          "audio": {
+            "text": "So the class is tomorrow.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "tomorrow"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C10-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Today or tomorrow?",
+      "items": [
+        {
+          "label": "this day",
+          "text": "today",
+          "audio": {
+            "text": "today",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "the next day",
+          "text": "tomorrow",
+          "audio": {
+            "text": "tomorrow",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "**Today** means this day. **Tomorrow** means the next day."
+    },
+    {
+      "id": "A1-C10-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Today is Monday. The class is the next day. When is it?",
+      "options": [
+        {
+          "text": "Tuesday",
+          "correct": true,
+          "feedback": "Yes. The next day after Monday is **Tuesday**."
+        },
+        {
+          "text": "Monday",
+          "correct": false,
+          "feedback": "Monday is today."
+        },
+        {
+          "text": "weekend",
+          "correct": false,
+          "feedback": "The class is the next day, Tuesday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L01-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Saturday and Sunday together",
+      "target": {
+        "text": "weekend",
+        "audio": {
+          "text": "weekend",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Saturday and Sunday",
+      "example": {
+        "text": "See you at the weekend.",
+        "audio": {
+          "text": "See you at the weekend.",
+          "speaker": "maya"
+        }
+      },
+      "note": "For this chapter, focus on recognising **weekend** as the end of the week.",
+      "image": {
+        "id": "a1-c10-l01-weekend",
+        "aspect": "1:1",
+        "brief": "A simple two-day calendar-style weekend scene showing relaxed home and outdoor activities across two days, with no readable day names or numbers. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C10-L01-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "When is the lesson?",
+      "stimulus": {
+        "audio": {
+          "text": "The lesson is on Monday.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Monday",
+          "correct": true,
+          "feedback": "Correct. The lesson is **on Monday**."
+        },
+        {
+          "text": "Tuesday",
+          "correct": false,
+          "feedback": "Alex says **Monday**."
+        },
+        {
+          "text": "tomorrow",
+          "correct": false,
+          "feedback": "Alex gives a day name: **Monday**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L01-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the day",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "MONday · TUESday",
+        "audio": {
+          "text": "Monday, Tuesday",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "**MON**day · **TUES**day"
+      },
+      "tip": "The first part is stronger in these two day names.",
+      "record": true,
+      "accepted": [
+        "Monday Tuesday"
+      ],
+      "feedback_clear": "Good. The stressed part was clear.",
+      "near_misses": [
+        {
+          "pattern": "Monday",
+          "feedback": "Say both: **Monday, Tuesday**."
+        }
+      ],
+      "feedback_no_match": "Say: **Monday, Tuesday**."
+    },
+    {
+      "id": "A1-C10-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say the day",
+      "situation": "A practice class is on Monday.",
+      "partner": {
+        "audio": {
+          "text": "When is the class?",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Answer with the day.",
+      "support": {
+        "kind": "frame",
+        "text": "It's on ___."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "It's on Monday.",
+        "It is on Monday.",
+        "On Monday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "It's Monday.",
+          "feedback": "Good meaning. Practise the full pattern: **It's on Monday.**"
+        }
+      ],
+      "feedback_success": "Good. You gave the day clearly.",
+      "feedback_no_match": "Say: **It's on Monday.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C10-L01-S09",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Check the calendar",
+      "situation": "You and Mia check two practice events.",
+      "goal": "Answer one day question, then ask when another event is.",
+      "phrase_bank": [
+        "It's on Tuesday.",
+        "When is the lesson?"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "When is the English class?",
+          "audio": {
+            "text": "When is the English class?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give Tuesday",
+            "required": true,
+            "accepted": [
+              "It's on Tuesday.",
+              "It is on Tuesday.",
+              "On Tuesday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tuesday.",
+                "feedback": "Use the full pattern: **It's on Tuesday.**"
+              }
+            ],
+            "feedback_no_match": "Say: **It's on Tuesday.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask when lesson is",
+            "required": true,
+            "accepted": [
+              "When is the lesson?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "When the lesson?",
+                "feedback": "Add **is**: **When is the lesson?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **When is the lesson?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "It's on Monday.",
+          "audio": {
+            "text": "It's on Monday.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about simple days.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

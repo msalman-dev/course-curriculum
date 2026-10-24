@@ -1,0 +1,355 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C27-L01",
+  "chapter_id": "A1-C27",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Saying There Is a Problem",
+  "learner_promise": "Say clearly that something is wrong and explain one simple problem.",
+  "micro_objective": "Use There's a problem, This isn't my..., I can't find my..., and ... doesn't work with familiar items.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "problem",
+      "There's a problem.",
+      "This isn't my bag.",
+      "I can't find my passport.",
+      "My phone doesn't work."
+    ],
+    "exposure": [
+      "wrong"
+    ]
+  },
+  "recycled_language": [
+    "bag",
+    "passport",
+    "phone",
+    "my",
+    "I can't find my..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say that something is wrong and give one simple problem.",
+    "recap": [
+      "There's a problem.",
+      "This isn't my bag.",
+      "I can't find my passport.",
+      "My phone doesn't work."
+    ],
+    "next_preview": "Next: ask another person for help.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C27-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 27 · Lesson 1",
+      "title": "Saying There Is a Problem",
+      "subtitle": "Use a short sentence to explain what is wrong.",
+      "image": {
+        "id": "a1-c27-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "A clean everyday help-desk scene with three small visual problem cues: a traveller holding the wrong bag, another person looking for a passport, and a phone that is not working. Use approved Maya character reference for one person. No readable labels, signs, brands, or text. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "features": [
+        "Say there is a problem",
+        "Explain a missing item",
+        "Explain an item problem"
+      ]
+    },
+    {
+      "id": "A1-C27-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Three simple problems",
+      "instruction": "Listen to three short examples.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Excuse me. There's a problem. This isn't my bag.",
+          "audio": {
+            "text": "Excuse me. There's a problem. This isn't my bag.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "There's a problem.",
+            "This isn't my bag."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I can't find my passport.",
+          "audio": {
+            "text": "I can't find my passport.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "can't find"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "My phone doesn't work.",
+          "audio": {
+            "text": "My phone doesn't work.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "doesn't work"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C27-L01-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Missing or not working?",
+      "items": [
+        {
+          "label": "you do not know where it is",
+          "text": "I can't find my passport.",
+          "audio": {
+            "text": "I can't find my passport.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "the item is here, but it has a problem",
+          "text": "My phone doesn't work.",
+          "audio": {
+            "text": "My phone doesn't work.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **can't find** for a missing item and **doesn't work** for an item that is not working."
+    },
+    {
+      "id": "A1-C27-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You have a bag, but it belongs to another person. Which sentence fits?",
+      "options": [
+        {
+          "text": "This isn't my bag.",
+          "correct": true,
+          "feedback": "Yes. This explains that the bag is not yours."
+        },
+        {
+          "text": "My bag doesn't work.",
+          "correct": false,
+          "feedback": "A bag is not normally described this way."
+        },
+        {
+          "text": "I can't find my bag.",
+          "correct": false,
+          "feedback": "You have the bag; the problem is that it is not yours."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the problem?",
+      "stimulus": {
+        "audio": {
+          "text": "I can't find my passport.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "the passport is missing",
+          "correct": true,
+          "feedback": "Correct. Alex says he can't find his passport."
+        },
+        {
+          "text": "the phone doesn't work",
+          "correct": false,
+          "feedback": "The problem is the passport."
+        },
+        {
+          "text": "the bag is not his",
+          "correct": false,
+          "feedback": "The problem is the passport."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L01-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the problem word",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I can't find my PASSPORT. My PHONE doesn't work.",
+        "audio": {
+          "text": "I can't find my passport. My phone doesn't work.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "I can't find my **PASSPORT**. My **PHONE** doesn't work."
+      },
+      "tip": "Stress the important item word so the problem is easy to understand.",
+      "record": true,
+      "accepted": [
+        "I can't find my passport. My phone doesn't work."
+      ],
+      "feedback_clear": "Good. The key problem words were clear.",
+      "near_misses": [
+        {
+          "pattern": "Passport. Phone.",
+          "feedback": "Use the full problem sentences."
+        }
+      ],
+      "feedback_no_match": "Say: **I can't find my passport. My phone doesn't work.**"
+    },
+    {
+      "id": "A1-C27-L01-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain one problem",
+      "situation": "Use an imaginary situation.",
+      "partner": {
+        "audio": {
+          "text": "What's wrong?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Choose one problem from the lesson.",
+      "support": {
+        "kind": "keywords",
+        "text": "This isn't my bag. / I can't find my passport. / My phone doesn't work."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "This isn't my bag.",
+        "This is not my bag.",
+        "I can't find my passport.",
+        "I cannot find my passport.",
+        "My phone doesn't work.",
+        "My phone does not work."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Passport.",
+          "feedback": "Use a full problem sentence: **I can't find my passport.**"
+        }
+      ],
+      "feedback_success": "Good. You explained the problem clearly.",
+      "feedback_no_match": "Try: **I can't find my passport.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C27-L01-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Say there is a problem",
+      "situation": "You are at a help desk with the wrong bag.",
+      "goal": "Get attention and explain the problem.",
+      "phrase_bank": [
+        "Excuse me.",
+        "There's a problem.",
+        "This isn't my bag."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "get attention and say problem",
+            "required": true,
+            "accepted": [
+              "Excuse me. There's a problem.",
+              "Excuse me, there's a problem."
+            ],
+            "near_misses": [
+              {
+                "pattern": "There's a problem.",
+                "feedback": "Good. Add **Excuse me** to get the person's attention politely."
+              }
+            ],
+            "feedback_no_match": "Say: **Excuse me. There's a problem.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain wrong bag",
+            "required": true,
+            "accepted": [
+              "This isn't my bag.",
+              "This is not my bag."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wrong bag.",
+                "feedback": "Use the full sentence: **This isn't my bag.**"
+              }
+            ],
+            "feedback_no_match": "Say: **This isn't my bag.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You got attention and explained the problem.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

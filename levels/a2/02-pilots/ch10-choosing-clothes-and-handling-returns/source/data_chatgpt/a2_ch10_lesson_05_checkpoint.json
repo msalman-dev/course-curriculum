@@ -1,0 +1,579 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C10-L05",
+  "chapter_id": "A2-C10",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Choosing and Exchanging an Item",
+  "learner_promise": "Select a suitable replacement jacket and complete a fresh exchange using a receipt.",
+  "micro_objective": "Select a suitable replacement jacket and complete a fresh exchange using a receipt.",
+  "estimated_minutes": 10,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C19: clothing size, colours and price",
+      "A1-C27: explaining a simple problem",
+      "A2-C05: past simple bought and yesterday",
+      "A2-C09: polite Could I ...? / Could you ...? requests",
+      "C10-L01: fit, try on, too tight, too loose, comfortable, larger size",
+      "C10-L02: this/that/these/those, one",
+      "C10-L03: bought, receipt, exchange, refund, polite request"
+    ]
+  },
+  "recycled_language": [
+    "A1-C19: clothing size, colours and price",
+    "A1-C27: explaining a simple problem",
+    "A2-C05: past simple bought and yesterday",
+    "A2-C09: polite Could I ...? / Could you ...? requests",
+    "C10-L01: fit, try on, too tight, too loose, comfortable, larger size",
+    "C10-L02: this/that/these/those, one",
+    "C10-L03: bought, receipt, exchange, refund, polite request"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Select a suitable replacement jacket and complete a fresh exchange using a receipt.",
+    "recap": [],
+    "next_preview": "Chapter 11 — Comparing Everyday Options",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C10-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different shop, a different size",
+      "subtitle": "Use a new size chart and receipt to solve a return.",
+      "body": "At Oak Street Clothing, you need to exchange a jacket that is too loose. Read the receipt and size information carefully; then speak to the assistant without copying your practice conversation."
+    },
+    {
+      "id": "A2-C10-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "At Oak Street Clothing",
+      "title": "Your new jacket does not fit",
+      "context": "You bought a green jacket in size M. It is too loose, and you want size S. Today is 8 June. Size guide: S = chest 90–95 cm; M = 96–100 cm; L = 101–106 cm. The size S jacket is hanging on a rack farther away. You have a receipt, and Mia is helping at the counter. The next screen shows the purchase date on the receipt.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "The jacket is too loose. I think a smaller size will fit better.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c10-l05-s02-oak-street",
+        "aspect": "3:2",
+        "brief": "Quiet clothing shop with a customer holding a loose green jacket, a smaller green jacket hanging farther away, Mia at the service counter and a small blank receipt. No lettering, shop signs or numbers. No text in the image.",
+        "characters": [
+          "leo",
+          "mia"
+        ]
+      }
+    },
+    {
+      "id": "A2-C10-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "READ THE RECEIPT\nOak Street Clothing — Green jacket, size M\nBought: 6 June · £38.00\nReturns with receipt: within 14 days\n\nOn which date was the jacket bought?",
+      "options": [
+        {
+          "text": "6 June.",
+          "correct": true,
+          "feedback": "Correct — that is the purchase date shown on the receipt."
+        },
+        {
+          "text": "8 June.",
+          "correct": false,
+          "feedback": "That is today, not the purchase date."
+        },
+        {
+          "text": "16 June.",
+          "correct": false,
+          "feedback": "That date does not appear as the purchase date."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your size M jacket is too loose. Which available size should you ask to try?",
+      "options": [
+        {
+          "text": "Size S — the smaller jacket.",
+          "correct": true,
+          "feedback": "Yes — it is the next smaller size."
+        },
+        {
+          "text": "Size L — a larger jacket.",
+          "correct": false,
+          "feedback": "That gives even more room."
+        },
+        {
+          "text": "Another size M jacket.",
+          "correct": false,
+          "feedback": "You already know M is too loose."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a polite request for the smaller item.",
+      "mode": "words",
+      "items": [
+        "a",
+        "this",
+        "please.",
+        "size,",
+        "to",
+        "I'd",
+        "smaller",
+        "exchange",
+        "for",
+        "like"
+      ],
+      "correct_orders": [
+        [
+          "I'd",
+          "like",
+          "to",
+          "exchange",
+          "this",
+          "for",
+          "a",
+          "smaller",
+          "size,",
+          "please."
+        ]
+      ],
+      "feedback_correct": "Exactly: **I'd like to exchange this for a smaller size, please.**",
+      "feedback_incorrect": "The natural order is **I'd like to exchange this for a smaller size, please.**"
+    },
+    {
+      "id": "A2-C10-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia points to one green jacket across the shop. What can you say?",
+      "options": [
+        {
+          "text": "Could I try on that jacket, please?",
+          "correct": true,
+          "feedback": "Exactly — that refers to one farther item."
+        },
+        {
+          "text": "Could I try on these jacket, please?",
+          "correct": false,
+          "feedback": "These is for plural things."
+        },
+        {
+          "text": "Can I return this restaurant, please?",
+          "correct": false,
+          "feedback": "That is not a clothing request."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C10-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: exchange the green jacket",
+      "scenario_id": "A2-C10-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C10-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C10-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C10-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "A loose jacket at Oak Street Clothing",
+      "situation": "You are at Oak Street Clothing on 8 June. You bought a size M green jacket on 6 June; the receipt is in your hand. It is too loose. Ask Mia for size S, point to that one across the shop and finish the exchange.",
+      "learner_role": "A shopper asking for a practical exchange.",
+      "goal": "Independently identify the fit problem, ask for a smaller size, use the receipt date, identify the correct item and confirm the solution.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "Shop assistant who helps with sizes, receipts and exchanges."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "jacket",
+        "too loose",
+        "smaller size",
+        "size S",
+        "6 June",
+        "receipt",
+        "that one",
+        "exchange"
+      ],
+      "forbidden_topics": [
+        "legal disputes",
+        "advanced consumer rights",
+        "complex refunds",
+        "unrestricted AI conversation"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Hello! Is there something wrong with the green jacket?",
+          "audio": {
+            "text": "Hello! Is there something wrong with the green jacket?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain why this jacket does not fit",
+            "required": true,
+            "accepted": [
+              "This jacket is too loose.",
+              "The green jacket is too loose for me.",
+              "It doesn't fit. It is too loose."
+            ],
+            "near_misses": [
+              {
+                "pattern": "It is too tight.",
+                "feedback": "There is too much room: **This jacket is too loose.**"
+              },
+              {
+                "pattern": "I like your restaurant.",
+                "feedback": "Describe the fit: **The green jacket is too loose for me.**"
+              }
+            ],
+            "feedback_no_match": "For example: **This jacket is too loose.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I understand. What change would you like?",
+          "audio": {
+            "text": "I understand. What change would you like?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "request a smaller size",
+            "required": true,
+            "accepted": [
+              "I'd like to exchange it for a smaller size, please.",
+              "Could I exchange this for size S, please?",
+              "Can I try a smaller size, please?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Can I have size L?",
+                "feedback": "You need a smaller size: **Could I exchange this for size S, please?**"
+              },
+              {
+                "pattern": "I want to keep this loose jacket.",
+                "feedback": "Ask for the change: **Can I try a smaller size, please?**"
+              }
+            ],
+            "feedback_no_match": "For example: **I'd like to exchange it for a smaller size, please.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Can you tell me when you bought the jacket? Do you have a receipt?",
+          "audio": {
+            "text": "Can you tell me when you bought the jacket? Do you have a receipt?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give the correct purchase date and receipt",
+            "required": true,
+            "accepted": [
+              "I bought it on 6 June. Here is the receipt.",
+              "Yes, I have the receipt. I bought it on 6 June.",
+              "Here is my receipt. I bought the jacket on 6 June."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I bought it on 8 June.",
+                "feedback": "Eight June is today: **I bought it on 6 June. Here is the receipt.**"
+              },
+              {
+                "pattern": "I lost the receipt.",
+                "feedback": "You have the receipt: **Yes, I have the receipt. I bought it on 6 June.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I bought it on 6 June. Here is the receipt.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Size S is on the rack over there. Which jacket would you like to try?",
+          "audio": {
+            "text": "Size S is on the rack over there. Which jacket would you like to try?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify the farther size S jacket",
+            "required": true,
+            "accepted": [
+              "Could I try on that green jacket, please?",
+              "I would like that one, please.",
+              "That size S jacket, please."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I want this size M jacket.",
+                "feedback": "You need size S over there: **That size S jacket, please.**"
+              },
+              {
+                "pattern": "I want these jacket.",
+                "feedback": "One item, farther away: **I would like that one, please.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Could I try on that green jacket, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "The smaller jacket fits you well. Would you like to exchange it now?",
+          "audio": {
+            "text": "The smaller jacket fits you well. Would you like to exchange it now?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept the suitable exchange and close politely",
+            "required": true,
+            "accepted": [
+              "Yes, I would like to exchange it. Thank you.",
+              "Yes, this size fits well. Thanks for your help.",
+              "Yes, please. This jacket is comfortable. Thank you."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, the loose size is better.",
+                "feedback": "The new size fits: **Yes, this size fits well. Thanks for your help.**"
+              },
+              {
+                "pattern": "I want a large jacket instead.",
+                "feedback": "Confirm the smaller one: **Yes, please. This jacket is comfortable. Thank you.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Yes, I would like to exchange it. Thank you.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close exchange",
+          "text": "All done. Thank you for coming in!",
+          "audio": {
+            "text": "All done. Thank you for coming in!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another clear taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "explain why this jacket does not fit",
+        "request a smaller size",
+        "give the correct purchase date and receipt",
+        "identify the farther size S jacket",
+        "accept the suitable exchange and close politely"
+      ],
+      "not_required": [
+        "full adjective comparison paradigms",
+        "formal legal language",
+        "complex written complaints"
+      ],
+      "can_do_rubric": {
+        "3": "The learner identifies the item and fit, shows proof, requests the correct replacement and completes the exchange independently.",
+        "2": "The essential exchange is completed with some hints or self-correction.",
+        "1": "Several key moves require full models or the replacement remains unclear.",
+        "0": "The learner cannot communicate the clothing problem or request a solution."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You explained the fit and requested a suitable replacement politely."
+        ],
+        "improvement": [
+          {
+            "when": "fit unclear",
+            "text": "Say whether the item is too tight or too loose."
+          },
+          {
+            "when": "item unclear",
+            "text": "Use this/that to show exactly which item you mean."
+          },
+          {
+            "when": "proof missing",
+            "text": "Tell the assistant when you bought it and show the receipt."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C10-L05-S04",
+          "A2-C10-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C10-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C10-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C10-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C10-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can exchange an unsuitable item",
+      "body": "You identified the problem, used the receipt and asked for the correct replacement size."
+    },
+    "passed": {
+      "title": "You can solve a simple clothing problem",
+      "can_do_list": [
+        "Describe how clothes fit",
+        "Choose this/that/these/those",
+        "Explain a past purchase",
+        "Request and complete an exchange"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 10"
+    },
+    "not_yet": {
+      "title": "Practise the step you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C10-L05-S03 incorrect",
+          "focus_card": "6 June.",
+          "retry": "micro",
+          "cta": "Read the purchase date again"
+        },
+        {
+          "when": "learner_move explain why this jacket does not fit did not match",
+          "focus_card": "This jacket is too loose.",
+          "retry": "part",
+          "cta": "Practise explaining the loose jacket"
+        },
+        {
+          "when": "learner_move request a smaller size did not match",
+          "focus_card": "I'd like to exchange it for a smaller size, please.",
+          "retry": "part",
+          "cta": "Practise requesting the smaller size"
+        },
+        {
+          "when": "learner_move give the correct purchase date and receipt did not match",
+          "focus_card": "I bought it on 6 June. Here is the receipt.",
+          "retry": "part",
+          "cta": "Practise giving the purchase date"
+        },
+        {
+          "when": "learner_move identify the farther size S jacket did not match",
+          "focus_card": "Could I try on that green jacket, please?",
+          "retry": "part",
+          "cta": "Practise pointing to the distant jacket"
+        },
+        {
+          "when": "learner_move accept the suitable exchange and close politely did not match",
+          "focus_card": "Yes, I would like to exchange it. Thank you.",
+          "retry": "part",
+          "cta": "Practise confirming the exchange"
+        }
+      ]
+    }
+  }
+}

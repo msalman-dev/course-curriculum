@@ -1,0 +1,526 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C07-L06",
+  "chapter_id": "A1-C07",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Describing People",
+  "learner_promise": "Show that you can describe and identify someone using several simple clues.",
+  "micro_objective": "Demonstrate the Chapter 7 can-do through appearance, personality, clothing and integrated description.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "tall",
+    "short",
+    "long hair",
+    "short hair",
+    "curly hair",
+    "friendly",
+    "quiet",
+    "funny",
+    "kind",
+    "shirt",
+    "coat",
+    "shoes",
+    "red",
+    "blue",
+    "black",
+    "white",
+    "He's...",
+    "She's...",
+    "He has...",
+    "She has...",
+    "He's wearing...",
+    "She's wearing..."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 7 checkpoint.",
+    "recap": [
+      "describe height",
+      "describe hair",
+      "use simple personality words",
+      "describe basic clothes and colours",
+      "identify someone from several clues"
+    ],
+    "next_preview": "Next: Chapter 8 — Saying How You Feel",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C07-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 7 checkpoint",
+      "subtitle": "Describing People",
+      "body": "Listen for appearance, personality, and clothing clues, then describe one person."
+    },
+    {
+      "id": "A1-C07-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Which complete description do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "She's tall. She has curly hair. She's wearing a blue shirt. She's friendly.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "tall · curly hair · blue shirt · friendly",
+          "correct": true,
+          "feedback": "Correct. All four clues match."
+        },
+        {
+          "text": "short · long hair · red coat · quiet",
+          "correct": false,
+          "feedback": "Those clues do not match the audio."
+        },
+        {
+          "text": "tall · short hair · black shoes · funny",
+          "correct": false,
+          "feedback": "The hair, clothing, and personality clues are different."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C07-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence correctly describes hair?",
+      "options": [
+        {
+          "text": "He has short hair.",
+          "correct": true,
+          "feedback": "Correct. Use **has** for hair."
+        },
+        {
+          "text": "He is short hair.",
+          "correct": false,
+          "feedback": "Use **has**: **He has short hair.**"
+        },
+        {
+          "text": "He has short.",
+          "correct": false,
+          "feedback": "Include **hair**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which clothing description is correct?",
+      "options": [
+        {
+          "text": "She's wearing a red coat.",
+          "correct": true,
+          "feedback": "Correct. The colour comes before the clothing word."
+        },
+        {
+          "text": "She's wearing a coat red.",
+          "correct": false,
+          "feedback": "Say **a red coat**."
+        },
+        {
+          "text": "She wearing red coat.",
+          "correct": false,
+          "feedback": "Use **She's wearing a red coat.**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C07-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which word describes personality?",
+      "stimulus": {
+        "audio": {
+          "text": "He's kind.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "kind",
+          "correct": true,
+          "feedback": "Correct. Kind describes personality."
+        },
+        {
+          "text": "tall",
+          "correct": false,
+          "feedback": "Tall describes appearance."
+        },
+        {
+          "text": "blue",
+          "correct": false,
+          "feedback": "Blue is a colour."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C07-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C07-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C07-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C07-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C07-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Describe Nina",
+      "situation": "Alex is looking for Nina in a group. Nina is tall, has curly hair, is wearing a blue shirt, and is friendly.",
+      "learner_role": "Give the four key clues so Alex can identify Nina.",
+      "goal": "Show that you can combine appearance, clothing, and personality details.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friend trying to find Nina."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "She's tall.",
+        "She is tall.",
+        "She has curly hair.",
+        "She's wearing a blue shirt.",
+        "She is wearing a blue shirt.",
+        "She's friendly.",
+        "She is friendly."
+      ],
+      "forbidden_topics": [
+        "age guesses",
+        "eye colour",
+        "complex physical detail",
+        "judgements about attractiveness"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask height",
+          "text": "I'm looking for Nina. Is she tall or short?",
+          "audio": {
+            "text": "I'm looking for Nina. Is she tall or short?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe height",
+            "required": true,
+            "accepted": [
+              "She's tall.",
+              "She is tall."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tall.",
+                "feedback": "Use the full sentence: **She's tall.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's tall.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask hair",
+          "text": "What about her hair?",
+          "audio": {
+            "text": "What about her hair?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe hair",
+            "required": true,
+            "accepted": [
+              "She has curly hair."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Curly hair.",
+                "feedback": "Use the full sentence: **She has curly hair.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She has curly hair.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask clothing",
+          "text": "What is she wearing?",
+          "audio": {
+            "text": "What is she wearing?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe clothing",
+            "required": true,
+            "accepted": [
+              "She's wearing a blue shirt.",
+              "She is wearing a blue shirt."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Blue shirt.",
+                "feedback": "Use the full sentence: **She's wearing a blue shirt.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's wearing a blue shirt.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask personality",
+          "text": "Is she friendly or quiet?",
+          "audio": {
+            "text": "Is she friendly or quiet?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe personality",
+            "required": true,
+            "accepted": [
+              "She's friendly.",
+              "She is friendly."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Friendly.",
+                "feedback": "Use the full sentence: **She's friendly.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's friendly.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Thanks. I can find her now.",
+          "audio": {
+            "text": "Thanks. I can find her now.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught phrase that performs the same move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave height",
+        "learner gave hair",
+        "learner gave clothing",
+        "learner gave personality"
+      ],
+      "not_required": [
+        "eye colour",
+        "age",
+        "advanced appearance vocabulary"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You combined four clear details to identify Nina."
+        ],
+        "improvement": [
+          {
+            "when": "height failed",
+            "text": "Use **She's tall.**"
+          },
+          {
+            "when": "hair failed",
+            "text": "Use **She has curly hair.**"
+          },
+          {
+            "when": "clothing failed",
+            "text": "Use **She's wearing a blue shirt.**"
+          },
+          {
+            "when": "personality failed",
+            "text": "Use **She's friendly.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C07-L06-S03",
+          "A1-C07-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C07-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C07-L06-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C07-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C07-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can describe and identify someone using several simple clues."
+    },
+    "passed": {
+      "title": "You can describe people",
+      "can_do_list": [
+        "Describe height",
+        "Describe hair",
+        "Use simple personality words",
+        "Describe basic clothes and colours",
+        "Combine clues to identify someone"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 7"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not describe height",
+          "focus_card": "She's tall.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe height"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe hair",
+          "focus_card": "She has curly hair.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe hair"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe clothing",
+          "focus_card": "She's wearing a blue shirt.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe clothing"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not describe personality",
+          "focus_card": "She's friendly.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe personality"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C07-L06-S02"
+          }
+        }
+      ]
+    }
+  }
+}

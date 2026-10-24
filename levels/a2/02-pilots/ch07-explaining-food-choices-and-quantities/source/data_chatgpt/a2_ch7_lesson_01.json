@@ -1,0 +1,446 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C07-L01",
+  "chapter_id": "A2-C07",
+  "position": 1,
+  "kind": "lesson",
+  "title": "What Can Everyone Eat?",
+  "learner_promise": "Explain food preferences and food restrictions",
+  "micro_objective": "Explain food preferences and food restrictions",
+  "estimated_minutes": 8,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [
+      "vegetarian",
+      "spicy",
+      "not too spicy",
+      "fresh",
+      "healthy",
+      "snack"
+    ],
+    "exposure": [
+      "avoid spicy food"
+    ],
+    "recycled_language": [
+      "A1-C11: food preferences and familiar foods",
+      "A1-C12: ordering and asking politely",
+      "A1-C19: quantities and shopping"
+    ]
+  },
+  "recycled_language": [
+    "A1-C11: food preferences and familiar foods",
+    "A1-C12: ordering and asking politely",
+    "A1-C19: quantities and shopping"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Explain food preferences and food restrictions",
+    "recap": [
+      "vegetarian",
+      "spicy",
+      "not too spicy"
+    ],
+    "next_preview": "What Do We Have?",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C07-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 7 · Lesson 1",
+      "title": "What Can Everyone Eat?",
+      "subtitle": "Choose picnic food that suits everybody",
+      "features": [
+        "Hear or read it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c07-l01-s01-opening",
+        "aspect": "3:2",
+        "brief": "Mia and Leo are seated at a park picnic table with an open bag of vegetables, bread and a picnic blanket, discussing a shared meal. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C07-L01-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Read the message",
+      "title": "Messages from the guests",
+      "context": "Read three messages before Mia and Leo choose the food.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Amira: I'm vegetarian, so I don't eat meat. Jo: I don't like spicy food. Please choose something mild. Sam: I love fresh vegetables. A healthy snack is fine for me.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c07-l01-s02-message",
+        "aspect": "3:2",
+        "brief": "Three phone screens shown only as blank coloured message bubbles beside a basket of vegetables, with no visible writing. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C07-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which food is suitable for Amira?",
+      "options": [
+        {
+          "text": "A chicken sandwich.",
+          "correct": false,
+          "feedback": "Amira is vegetarian; chicken is meat."
+        },
+        {
+          "text": "A fresh tomato sandwich without meat.",
+          "correct": true,
+          "feedback": "Yes — there is no meat in that sandwich."
+        },
+        {
+          "text": "A spicy beef wrap.",
+          "correct": false,
+          "feedback": "A beef wrap contains meat."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L01-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A food preference",
+      "target": {
+        "text": "I am vegetarian.",
+        "audio": {
+          "text": "I am vegetarian.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Someone who is vegetarian does not eat meat or fish.",
+      "example": {
+        "text": "Amira is vegetarian, so she wants a meal without meat.",
+        "audio": {
+          "text": "Amira is vegetarian, so she wants a meal without meat.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C07-L01-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Jo says the food must not be spicy. Which request matches?",
+      "options": [
+        {
+          "text": "Please make it very hot.",
+          "correct": false,
+          "feedback": "That means very spicy, the opposite of Jo’s request."
+        },
+        {
+          "text": "Please make it not too spicy.",
+          "correct": true,
+          "feedback": "Yes — Jo wants mild food."
+        },
+        {
+          "text": "Please add lots of chilli.",
+          "correct": false,
+          "feedback": "Chilli would make the food spicy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two different requests",
+      "left": {
+        "label": "vegetarian",
+        "text": "This tells you which foods a person does not eat.",
+        "audio": {
+          "text": "This tells you which foods a person does not eat.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "not too spicy",
+        "text": "This tells you how strong a flavour the person wants.",
+        "audio": {
+          "text": "This tells you how strong a flavour the person wants.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Both requests matter when you prepare one meal for several people."
+    },
+    {
+      "id": "A2-C07-L01-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which pair of words describes Sam’s preferred snack?",
+      "options": [
+        {
+          "text": "Salty and very spicy.",
+          "correct": false,
+          "feedback": "Sam did not ask for chilli."
+        },
+        {
+          "text": "Fresh and healthy.",
+          "correct": true,
+          "feedback": "Yes — Sam mentioned fresh vegetables and a healthy snack."
+        },
+        {
+          "text": "Meat and chilli.",
+          "correct": false,
+          "feedback": "Sam asked for fresh vegetables."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C07-L01-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Make a food choice and give a reason",
+      "explanation": "A short reason helps others understand your choice. Use **because** or **so** with a familiar sentence.",
+      "examples": [
+        {
+          "text": "We can make a vegetarian sandwich because Amira does not eat meat.",
+          "audio": {
+            "text": "We can make a vegetarian sandwich because Amira does not eat meat.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "because"
+          ]
+        },
+        {
+          "text": "Jo dislikes spicy food, so we can make a mild salad.",
+          "audio": {
+            "text": "Jo dislikes spicy food, so we can make a mild salad.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "so"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C07-L01-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Explain the choice for Amira.",
+      "mode": "words",
+      "items": [
+        "can",
+        "vegetarian,",
+        "salad.",
+        "we",
+        "so",
+        "make",
+        "Amira",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "Amira",
+          "is",
+          "vegetarian,",
+          "so",
+          "we",
+          "can",
+          "make",
+          "salad."
+        ]
+      ],
+      "feedback_correct": "Yes: **Amira is vegetarian, so we can make salad.**",
+      "feedback_incorrect": "Use this order: **Amira is vegetarian, so we can make salad.**"
+    },
+    {
+      "id": "A2-C07-L01-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Stress the food need",
+      "instruction": "Listen, then say the phrase if you like.",
+      "model": {
+        "text": "Jo wants mild food, not spicy food.",
+        "audio": {
+          "text": "Jo wants mild food, not spicy food.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "Jo wants **MILD** food, not **SPICY** food."
+      },
+      "tip": "Make the words that explain the preference stand out.",
+      "record": false,
+      "accepted": [
+        "Jo wants mild food, not spicy food."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Good — make the key words easy to hear.",
+      "feedback_no_match": "Listen again: **Jo wants mild food, not spicy food.**"
+    },
+    {
+      "id": "A2-C07-L01-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Help Mia choose a dish",
+      "prompt": "Mia asks: What can Amira eat? Make a simple suggestion and give a reason.",
+      "support": {
+        "kind": "keywords",
+        "text": "Amira · vegetarian · no meat"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "She can have a vegetable sandwich because she is vegetarian.",
+        "A vegetable sandwich is good because Amira does not eat meat.",
+        "We can make a vegetarian sandwich for Amira."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Amira can eat a chicken sandwich.",
+          "feedback": "Remember her food choice: **She can have a vegetable sandwich because she is vegetarian.**"
+        },
+        {
+          "pattern": "She vegetarian sandwich.",
+          "feedback": "Use a complete sentence: **We can make a vegetarian sandwich for Amira.**"
+        }
+      ],
+      "feedback_success": "Yes — that communicates the important detail.",
+      "feedback_no_match": "For example: **She can have a vegetable sandwich because she is vegetarian.**",
+      "allow_retry": true,
+      "situation": "Mia asks: What can Amira eat? Make a simple suggestion and give a reason.",
+      "partner": {
+        "audio": {
+          "text": "What can Amira eat at our picnic?",
+          "speaker": "mia"
+        }
+      },
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C07-L01-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Reply to Jo",
+      "prompt": "Write one line to Jo to say the food will be mild.",
+      "support": {
+        "kind": "keywords",
+        "text": "not too spicy · mild"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "We can make it not too spicy.",
+        "The food is not too spicy.",
+        "We can make a mild vegetable snack for you."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We can make it very spicy.",
+          "feedback": "Jo asked for mild food: **We can make it not too spicy.**"
+        },
+        {
+          "pattern": "Food not spicy you.",
+          "feedback": "Write a clear sentence: **The food is not too spicy.**"
+        }
+      ],
+      "feedback_success": "Yes — that communicates the important detail.",
+      "feedback_no_match": "For example: **We can make it not too spicy.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A2-C07-L01-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which choice works for Amira AND Jo?",
+      "options": [
+        {
+          "text": "A spicy meat pizza.",
+          "correct": false,
+          "feedback": "Meat and chilli do not match their needs."
+        },
+        {
+          "text": "A fresh vegetable salad without chilli.",
+          "correct": true,
+          "feedback": "Exactly — no meat and no strong spice."
+        },
+        {
+          "text": "A chicken curry with chilli.",
+          "correct": false,
+          "feedback": "Chicken is meat and chilli is spicy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

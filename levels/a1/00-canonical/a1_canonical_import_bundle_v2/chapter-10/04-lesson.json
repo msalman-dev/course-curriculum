@@ -1,0 +1,264 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C10-L04",
+  "chapter_id": "A1-C10",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking a Day and Time",
+  "learner_promise": "Ask for a day and exact time, then confirm the information.",
+  "micro_objective": "Integrate When is...?, What time is...?, on + day, and at + time in a short scheduling conversation.",
+  "estimated_minutes": 6,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "When is...?",
+    "on Tuesday",
+    "What time is...?",
+    "at nine o'clock"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can check and confirm a simple day and time.",
+    "recap": [
+      "When is the meeting?",
+      "It's on Tuesday.",
+      "What time is the meeting?",
+      "It's at nine o'clock."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 10 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C10-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 10 · Lesson 4",
+      "title": "Checking a Day and Time",
+      "subtitle": "Ask when something happens, then confirm the day and time.",
+      "image": {
+        "id": "a1-c10-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Mia and a classmate checking the day and time of a short study meeting while looking at a simple weekly calendar and an analogue clock showing nine o'clock; no readable text or numbers. Use the approved Mia character reference. No text in the image.",
+        "characters": [
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask for the day",
+        "Ask for the exact time",
+        "Confirm the day and time"
+      ]
+    },
+    {
+      "id": "A1-C10-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which phrase correctly combines a day and time?",
+      "options": [
+        {
+          "text": "Tuesday at nine o'clock",
+          "correct": true,
+          "feedback": "Yes. Use **at** before the clock time."
+        },
+        {
+          "text": "Tuesday on nine o'clock",
+          "correct": false,
+          "feedback": "Use **at nine o'clock**."
+        },
+        {
+          "text": "Tuesday in nine o'clock",
+          "correct": false,
+          "feedback": "Use **at** with a clock time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L04-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C10-AI-01",
+      "useful_language": [
+        "When is the meeting?",
+        "What time is the meeting?",
+        "Tuesday at nine o'clock."
+      ]
+    },
+    {
+      "id": "A1-C10-L04-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C10-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C10-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Checking a short meeting time",
+      "situation": "You and Mia are checking the day and time of a short study meeting. The practice information is Tuesday at nine o'clock.",
+      "learner_role": "Ask for the day and time, then confirm both details.",
+      "goal": "Check and confirm when the meeting happens.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly classmate checking a short study meeting time with you."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "When is the meeting?",
+        "It's on Tuesday.",
+        "What time is the meeting?",
+        "It's at nine o'clock.",
+        "Tuesday at nine o'clock.",
+        "Okay. Tuesday at nine o'clock."
+      ],
+      "forbidden_topics": [
+        "complex scheduling",
+        "dates with ordinal numbers",
+        "half-hour times",
+        "travel"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask meeting day",
+            "required": true,
+            "accepted": [
+              "When is the meeting?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "When the meeting?",
+                "feedback": "Add **is**: **When is the meeting?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **When is the meeting?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give day",
+          "text": "It's on Tuesday.",
+          "audio": {
+            "text": "It's on Tuesday.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask meeting time",
+            "required": true,
+            "accepted": [
+              "What time is the meeting?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What time the meeting?",
+                "feedback": "Add **is**: **What time is the meeting?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What time is the meeting?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "give time",
+          "text": "It's at nine o'clock.",
+          "audio": {
+            "text": "It's at nine o'clock.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm day and time",
+            "required": true,
+            "accepted": [
+              "Okay. Tuesday at nine o'clock.",
+              "Tuesday at nine o'clock.",
+              "Okay, Tuesday at nine o'clock."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Tuesday nine o'clock.",
+                "feedback": "Add **at** before the time: **Tuesday at nine o'clock.**"
+              }
+            ],
+            "feedback_no_match": "Confirm: **Tuesday at nine o'clock.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "close",
+          "text": "Great. See you then.",
+          "audio": {
+            "text": "Great. See you then.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct Chapter 10 form",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner asked for the day",
+        "learner asked for the time",
+        "learner confirmed Tuesday at nine o'clock"
+      ],
+      "not_required": [
+        "real calendar information",
+        "ordinal dates",
+        "minutes other than exact hours"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You checked both the day and the time."
+        ],
+        "improvement": [
+          {
+            "when": "time preposition failed",
+            "text": "Use **at** before a clock time."
+          }
+        ]
+      }
+    }
+  ]
+}

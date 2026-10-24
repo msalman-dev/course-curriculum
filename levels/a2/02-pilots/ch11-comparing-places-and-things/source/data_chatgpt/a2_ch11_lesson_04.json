@@ -1,0 +1,544 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C11-L04",
+  "chapter_id": "A2-C11",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Choosing Somewhere to Study",
+  "learner_promise": "Agree on a better study place using comparisons and reasons.",
+  "micro_objective": "Use chapter language in a multi-turn choice with competing priorities.",
+  "estimated_minutes": 15,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A1-C19: shopping prices and everyday objects",
+      "A1-C13: places, home and simple descriptions",
+      "A2-C10: comparing clothing options in familiar contexts",
+      "C11-L01: bigger, smaller, cheaper, more expensive, than",
+      "C11-L02: better, worse, more, less, the best option",
+      "C11-L03: quieter, faster, slower, not as ... as, the cheapest option"
+    ]
+  },
+  "recycled_language": [
+    "A1-C19: shopping prices and everyday objects",
+    "A1-C13: places, home and simple descriptions",
+    "A2-C10: comparing clothing options in familiar contexts",
+    "C11-L01: bigger, smaller, cheaper, more expensive, than",
+    "C11-L02: better, worse, more, less, the best option",
+    "C11-L03: quieter, faster, slower, not as ... as, the cheapest option"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Agree on a better study place using comparisons and reasons.",
+    "recap": [
+      "Compare the facts",
+      "Give a reason",
+      "Choose a suitable option"
+    ],
+    "next_preview": "Making a Better Choice",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C11-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 11 · Lesson 4",
+      "title": "Choosing Somewhere to Study",
+      "subtitle": "Mia and Alex must agree where to study. Price and quietness point in different directions.",
+      "features": [
+        "See or hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c11-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "Mia and Alex at a city street corner comparing a lively café with people inside and a quieter lounge with open seating across the street; no names or signs shown. No text in the image.",
+        "characters": [
+          "mia",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C11-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "East Café: drink £5, 5-minute walk, noisy. Park Lounge: drink £7, 10-minute walk, quiet. Which place is quieter?",
+      "options": [
+        {
+          "text": "Park Lounge.",
+          "correct": true,
+          "feedback": "Yes — Park Lounge is quiet."
+        },
+        {
+          "text": "East Café.",
+          "correct": false,
+          "feedback": "East Café is noisy."
+        },
+        {
+          "text": "Both are equally noisy.",
+          "correct": false,
+          "feedback": "One is quiet; the other is noisy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C11-L04-S03",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a comparison before the conversation.",
+      "mode": "words",
+      "items": [
+        "is",
+        "Park",
+        "East",
+        "cheaper",
+        "Lounge.",
+        "Café",
+        "than"
+      ],
+      "correct_orders": [
+        [
+          "East",
+          "Café",
+          "is",
+          "cheaper",
+          "than",
+          "Park",
+          "Lounge."
+        ]
+      ],
+      "feedback_correct": "Exactly: **East Café is cheaper than Park Lounge.**",
+      "feedback_incorrect": "The natural order is **East Café is cheaper than Park Lounge.**"
+    },
+    {
+      "id": "A2-C11-L04-S04",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: choose a café",
+      "scenario_id": "A2-C11-AI-01",
+      "useful_language": [
+        "cheaper than",
+        "quieter than",
+        "better for",
+        "the best option",
+        "because"
+      ]
+    },
+    {
+      "id": "A2-C11-L04-S05",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C11-AI-01"
+    },
+    {
+      "id": "A2-C11-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You need quiet for an important exam. Which is the stronger reason?",
+      "options": [
+        {
+          "text": "Park Lounge is quieter, but it costs more.",
+          "correct": true,
+          "feedback": "Yes. This reason matches the study need."
+        },
+        {
+          "text": "East Café is cheaper, so it must be quieter.",
+          "correct": false,
+          "feedback": "Price does not tell you how noisy a place is."
+        },
+        {
+          "text": "Both places close at the same time.",
+          "correct": false,
+          "feedback": "Closing times have not been given."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C11-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Explain the price difference",
+      "prompt": "Your friend only has £5 for a drink. Compare East Café (£5) with Park Lounge (£7).",
+      "secondary_text": null,
+      "accepted": [
+        "East Café is cheaper than Park Lounge.",
+        "A drink costs less at East Café than at Park Lounge.",
+        "Park Lounge is more expensive than East Café."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Park Lounge is cheaper than East Café.",
+          "feedback": "Park costs more: **East Café is cheaper than Park Lounge.**"
+        },
+        {
+          "pattern": "They are the same price.",
+          "feedback": "They cost £5 and £7: **Park Lounge is more expensive than East Café.**"
+        }
+      ],
+      "feedback_success": "Good — you made the comparison clear.",
+      "feedback_no_match": "For example: **East Café is cheaper than Park Lounge.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "East · cheaper · Park"
+      },
+      "situation": "Your friend only has £5 for a drink. Compare East Café (£5) with Park Lounge (£7).",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "My friend only has five pounds. What is different about the prices?",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A2-C11-L04-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send a short recommendation",
+      "prompt": "Write a message for a friend who needs quiet study. Choose Park Lounge and give one reason.",
+      "secondary_text": null,
+      "accepted": [
+        "Park Lounge is better for quiet study because it is quieter.",
+        "I think Park Lounge is the best option because it is quiet.",
+        "Park Lounge is quieter than East Café, so I recommend it."
+      ],
+      "near_misses": [
+        {
+          "pattern": "East Café is quieter than Park Lounge.",
+          "feedback": "East is noisy: **Park Lounge is better for quiet study because it is quieter.**"
+        },
+        {
+          "pattern": "Park Lounge costs less than East Café.",
+          "feedback": "Park costs £7, not £5: **Park Lounge is quieter than East Café, so I recommend it.**"
+        }
+      ],
+      "feedback_success": "Good — you made the comparison clear.",
+      "feedback_no_match": "For example: **Park Lounge is better for quiet study because it is quieter.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Park Lounge · quiet · because"
+      }
+    },
+    {
+      "id": "A2-C11-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex now says that saving money matters more than quietness. What changes?",
+      "options": [
+        {
+          "text": "East Café becomes more suitable because a drink is cheaper.",
+          "correct": true,
+          "feedback": "Correct — a changed priority can change the best choice."
+        },
+        {
+          "text": "Park Lounge becomes cheaper.",
+          "correct": false,
+          "feedback": "The prices have not changed."
+        },
+        {
+          "text": "Both places become quiet.",
+          "correct": false,
+          "feedback": "Their noise levels have not changed."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C11-AI-01",
+      "mode": "practice",
+      "band": "A2-Early",
+      "title": "Choosing a study café",
+      "situation": "Mia and Alex compare East Café (£5, 5 minutes, noisy) and Park Lounge (£7, 10 minutes, quiet). They need to choose for studying before an exam.",
+      "learner_role": "A friend helping agree on a suitable study location.",
+      "goal": "Compare price and quietness, respond to a competing budget priority and explain the final choice.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A familiar study partner helping make a practical decision."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "cheaper than",
+        "more expensive than",
+        "quieter than",
+        "better for",
+        "the best option",
+        "because"
+      ],
+      "forbidden_topics": [
+        "complex investment or finance advice",
+        "unrestricted general AI chat",
+        "advanced abstract argument"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "East Café is five minutes away and a drink is five pounds. Park Lounge is ten minutes away and drinks are seven pounds. Which costs less?",
+          "audio": {
+            "text": "East Café is five minutes away and a drink is five pounds. Park Lounge is ten minutes away and drinks are seven pounds. Which costs less?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "compare the practice prices",
+            "required": true,
+            "accepted": [
+              "East Café is cheaper than Park Lounge.",
+              "Park Lounge is more expensive than East Café.",
+              "A drink at East Café costs less than one at Park Lounge."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Park Lounge is cheaper than East Café.",
+                "feedback": "Park costs more: **East Café is cheaper than Park Lounge.**"
+              },
+              {
+                "pattern": "Both cafés cost five pounds.",
+                "feedback": "Only East costs five pounds: **Park Lounge is more expensive than East Café.**"
+              }
+            ],
+            "feedback_no_match": "For example: **East Café is cheaper than Park Lounge.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "East is noisy, but Park Lounge is quiet. I have a big test tomorrow. Which is better for studying?",
+          "audio": {
+            "text": "East is noisy, but Park Lounge is quiet. I have a big test tomorrow. Which is better for studying?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "recommend for quiet study",
+            "required": true,
+            "accepted": [
+              "Park Lounge is better for quiet study because it is quieter.",
+              "I would choose Park Lounge because East Café is noisy.",
+              "Park Lounge is the best option for quiet study."
+            ],
+            "near_misses": [
+              {
+                "pattern": "East Café is better because it is noisy.",
+                "feedback": "Quiet is the priority: **Park Lounge is better for quiet study because it is quieter.**"
+              },
+              {
+                "pattern": "Park Lounge is worse for a test because it is quiet.",
+                "feedback": "Quiet helps for a test: **I would choose Park Lounge because East Café is noisy.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Park Lounge is better for quiet study because it is quieter.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Alex only has five pounds for a drink. What should I tell him?",
+          "audio": {
+            "text": "Alex only has five pounds for a drink. What should I tell him?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "recognise the budget trade-off",
+            "required": true,
+            "accepted": [
+              "East Café is cheaper, so it is better for his budget.",
+              "East Café costs less than Park Lounge.",
+              "Park Lounge is more expensive, so East Café is better for him."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Park Lounge is cheaper for Alex.",
+                "feedback": "A drink at Park costs £7: **East Café costs less than Park Lounge.**"
+              },
+              {
+                "pattern": "East Café is quieter than Park Lounge.",
+                "feedback": "That is not the price difference: **East Café is cheaper, so it is better for his budget.**"
+              }
+            ],
+            "feedback_no_match": "For example: **East Café is cheaper, so it is better for his budget.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "I need quiet more than a cheap drink. Where should we study? Give me a reason.",
+          "audio": {
+            "text": "I need quiet more than a cheap drink. Where should we study? Give me a reason.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give a final study recommendation",
+            "required": true,
+            "accepted": [
+              "Park Lounge is the best option for my test because it is quiet.",
+              "I recommend Park Lounge because it is quieter than East Café.",
+              "Park Lounge is better for studying, but it costs more."
+            ],
+            "near_misses": [
+              {
+                "pattern": "East Café is the best for quiet study because it is noisy.",
+                "feedback": "Choose the quiet place: **I recommend Park Lounge because it is quieter than East Café.**"
+              },
+              {
+                "pattern": "They are the same for quiet study.",
+                "feedback": "One is noisier: **Park Lounge is better for studying, but it costs more.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Park Lounge is the best option for my test because it is quiet.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Okay, I agree. What short message should we send Alex?",
+          "audio": {
+            "text": "Okay, I agree. What short message should we send Alex?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "summarise the shared choice",
+            "required": true,
+            "accepted": [
+              "We are studying at Park Lounge because it is quieter.",
+              "Let us meet at Park Lounge. It is better for quiet study.",
+              "Park Lounge is our choice because it is quiet."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We are studying at East Café because it is quieter.",
+                "feedback": "East is noisy: **We are studying at Park Lounge because it is quieter.**"
+              },
+              {
+                "pattern": "Park Lounge is cheaper so we chose it.",
+                "feedback": "It costs more: **Park Lounge is our choice because it is quiet.**"
+              }
+            ],
+            "feedback_no_match": "For example: **We are studying at Park Lounge because it is quieter.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond in conversation",
+          "text": "Great. I will tell him. See you there!",
+          "audio": {
+            "text": "Great. I will tell him. See you there!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another accurate, taught expression",
+          "response": "accept authored matching variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "compare the practice prices",
+        "recommend for quiet study",
+        "recognise the budget trade-off",
+        "give a final study recommendation",
+        "summarise the shared choice"
+      ],
+      "not_required": [
+        "productive superlative paradigms",
+        "unfamiliar abstract adjectives",
+        "complex conditional arguments"
+      ],
+      "can_do_rubric": {
+        "3": "Learner compares multiple relevant facts and makes a supported recommendation independently.",
+        "2": "Learner reaches a reasonable choice with limited hints or self-correction.",
+        "1": "Comparisons or reasons are largely modelled and the choice remains unclear.",
+        "0": "Learner cannot make a justified comparison or choice."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You compared the options using facts and explained your choice."
+        ],
+        "improvement": [
+          {
+            "when": "price comparison is incorrect",
+            "text": "Check which option costs less."
+          },
+          {
+            "when": "the reason is missing",
+            "text": "Support your choice with one fact about the options."
+          },
+          {
+            "when": "the choice ignores a stated need",
+            "text": "Read the person’s priority before you recommend an option."
+          }
+        ]
+      }
+    }
+  ]
+}

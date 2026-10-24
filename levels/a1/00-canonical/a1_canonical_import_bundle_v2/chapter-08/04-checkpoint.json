@@ -1,0 +1,474 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C08-L04",
+  "chapter_id": "A1-C08",
+  "position": 4,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Saying How You Feel",
+  "learner_promise": "Show that you can say how you feel and check how someone else feels.",
+  "micro_objective": "Demonstrate the Chapter 8 can-do through feeling vocabulary, simple question forms, listening, and a short check-in conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "fine",
+    "happy",
+    "sad",
+    "tired",
+    "hungry",
+    "thirsty",
+    "worried",
+    "a little",
+    "very",
+    "How are you?",
+    "Are you okay?",
+    "Are you...?",
+    "Yes, I am.",
+    "No, I'm not."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 8 checkpoint.",
+    "recap": [
+      "say how you feel",
+      "understand common feeling words",
+      "ask How are you?",
+      "check if someone is okay"
+    ],
+    "next_preview": "Next: Chapter 9 — Talking About Your Day",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C08-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 8 checkpoint",
+      "subtitle": "Saying How You Feel",
+      "body": "Check a few useful words and questions, then complete a short check-in conversation."
+    },
+    {
+      "id": "A1-C08-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "How does Leo feel?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm a little tired. I'm fine.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "a little tired and fine",
+          "correct": true,
+          "feedback": "Correct. Leo is **a little tired and fine**."
+        },
+        {
+          "text": "very sad",
+          "correct": false,
+          "feedback": "Leo says he is **a little tired and fine**."
+        },
+        {
+          "text": "hungry",
+          "correct": false,
+          "feedback": "Leo does not say he is hungry."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C08-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want a drink. Which sentence fits?",
+      "options": [
+        {
+          "text": "I'm thirsty.",
+          "correct": true,
+          "feedback": "Correct. **Thirsty** means wanting a drink."
+        },
+        {
+          "text": "I'm hungry.",
+          "correct": false,
+          "feedback": "Hungry means wanting food."
+        },
+        {
+          "text": "I'm tired.",
+          "correct": false,
+          "feedback": "Tired means needing rest."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which question asks about someone's general feeling?",
+      "options": [
+        {
+          "text": "How are you?",
+          "correct": true,
+          "feedback": "Correct. **How are you?** asks generally how someone feels."
+        },
+        {
+          "text": "Are you hungry?",
+          "correct": false,
+          "feedback": "That checks one specific state."
+        },
+        {
+          "text": "Do you have a charger?",
+          "correct": false,
+          "feedback": "That asks about possession."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C08-L04-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Maya say?",
+      "stimulus": {
+        "audio": {
+          "text": "No, I'm not. I'm thirsty.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "She is not hungry; she is thirsty.",
+          "correct": true,
+          "feedback": "Correct. She says **No, I'm not. I'm thirsty.**"
+        },
+        {
+          "text": "She is hungry.",
+          "correct": false,
+          "feedback": "She says **No, I'm not** and then says she is thirsty."
+        },
+        {
+          "text": "She is worried.",
+          "correct": false,
+          "feedback": "She says she is **thirsty**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C08-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C08-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C08-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C08-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C08-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "A quick check-in",
+      "situation": "You and Mia meet during a break. Use an imaginary feeling if you prefer.",
+      "learner_role": "Have a short check-in conversation with Mia.",
+      "goal": "Say how you feel, ask how Mia feels, and check if she is okay.",
+      "characters": [
+        {
+          "id": "mia",
+          "role": "A friendly classmate who is a little worried but okay."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I'm fine.",
+        "I'm happy.",
+        "I'm sad.",
+        "I'm tired.",
+        "I'm hungry.",
+        "I'm thirsty.",
+        "I'm worried.",
+        "I'm a little tired.",
+        "How are you?",
+        "Are you okay?",
+        "Yes, I am.",
+        "No, I'm not."
+      ],
+      "forbidden_topics": [
+        "medical diagnosis",
+        "health symptoms",
+        "work",
+        "travel",
+        "shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "mia",
+          "move": "ask learner feeling",
+          "text": "Hi! How are you?",
+          "audio": {
+            "text": "Hi! How are you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "say a feeling",
+            "required": true,
+            "accepted": [
+              "I'm fine.",
+              "I am fine.",
+              "I'm happy.",
+              "I am happy.",
+              "I'm sad.",
+              "I am sad.",
+              "I'm tired.",
+              "I am tired.",
+              "I'm hungry.",
+              "I am hungry.",
+              "I'm thirsty.",
+              "I am thirsty.",
+              "I'm worried.",
+              "I am worried.",
+              "I'm a little tired.",
+              "I'm very happy."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Fine.",
+                "feedback": "Use a full answer: **I'm fine.**"
+              }
+            ],
+            "feedback_no_match": "Answer with a full sentence, for example: **I'm fine.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask how Mia feels",
+            "required": true,
+            "accepted": [
+              "How are you?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How you?",
+                "feedback": "Add **are**: **How are you?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **How are you?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "say worried",
+          "text": "I'm a little worried.",
+          "audio": {
+            "text": "I'm a little worried.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "check if Mia is okay",
+            "required": true,
+            "accepted": [
+              "Are you okay?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You okay?",
+                "feedback": "Use the full question: **Are you okay?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Are you okay?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "confirm okay",
+          "text": "Yes, I am. Thanks.",
+          "audio": {
+            "text": "Yes, I am. Thanks.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives another correct Chapter 8 feeling in the first turn",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner said how they feel with a full sentence",
+        "learner asked How are you?",
+        "learner asked Are you okay?"
+      ],
+      "not_required": [
+        "real personal feelings",
+        "explaining reasons",
+        "medical information"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You said how you felt and checked how another person felt."
+        ],
+        "improvement": [
+          {
+            "when": "How are you turn failed",
+            "text": "Ask **How are you?** to invite a feeling answer."
+          },
+          {
+            "when": "okay turn failed",
+            "text": "Use **Are you okay?** to check on someone."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C08-L04-S03",
+          "A1-C08-L04-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C08-L04-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C08-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C08-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C08-L04-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can say how you feel and check how another person feels."
+    },
+    "passed": {
+      "title": "You can say how you feel",
+      "can_do_list": [
+        "Say a simple feeling",
+        "Understand common feeling words",
+        "Ask How are you?",
+        "Check if someone is okay"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 8"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not say how they feel",
+          "focus_card": "I'm fine.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask How are you?",
+          "focus_card": "How are you?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask Are you okay?",
+          "focus_card": "Are you okay?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

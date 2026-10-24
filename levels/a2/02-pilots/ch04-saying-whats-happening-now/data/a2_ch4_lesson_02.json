@@ -1,0 +1,487 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C04-L02",
+  "chapter_id": "A2-C04",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Where Is Everyone?",
+  "learner_promise": "Ask where people are and what they are doing right now.",
+  "micro_objective": "Ask where people are and what they are doing right now.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What are you doing?",
+      "What is ... doing?",
+      "Are you ...-ing?",
+      "at the moment"
+    ],
+    "exposure": [
+      "by the door",
+      "on the phone"
+    ]
+  },
+  "recycled_language": [
+    "C04-L01: action in progress",
+    "A1-C13: places",
+    "A1-C25: messages"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "Ask where people are and what they are doing right now.",
+    "recap": [
+      "What are you doing?",
+      "What is ... doing?",
+      "Are you ...-ing?"
+    ],
+    "next_preview": "Usually and Today",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C04-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 4 · Lesson 2",
+      "title": "Where Is Everyone?",
+      "subtitle": "Ask where people are and what they are doing.",
+      "features": [
+        "Hear it in context",
+        "Notice useful English",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c04-l02-s01-opening",
+        "aspect": "3:2",
+        "brief": "Community centre corridor during a shared delivery. Alex checks a phone beside a labelled-looking but blank notice board, while Maya carries a small box towards an open doorway. No visible letters or words. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      }
+    },
+    {
+      "id": "A2-C04-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Checking everyone’s location",
+      "instruction": "Listen to the updates. Where is everyone?",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Maya, where are you? Are you carrying the paper upstairs?",
+          "audio": {
+            "text": "Maya, where are you? Are you carrying the paper upstairs?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No, I’m not. I’m waiting in the hall at the moment.",
+          "audio": {
+            "text": "No, I’m not. I’m waiting in the hall at the moment.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "What is Nina doing?",
+          "audio": {
+            "text": "What is Nina doing?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "She’s meeting the driver outside.",
+          "audio": {
+            "text": "She’s meeting the driver outside.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Is she bringing the boxes inside?",
+          "audio": {
+            "text": "Is she bringing the boxes inside?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Not yet. She’s talking to the driver.",
+          "audio": {
+            "text": "Not yet. She’s talking to the driver.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C04-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Where is Maya now?",
+      "options": [
+        {
+          "text": "In the hall.",
+          "correct": true,
+          "feedback": "Yes. Maya says she is waiting there."
+        },
+        {
+          "text": "Outside with the driver.",
+          "correct": false,
+          "feedback": "Nina is outside with the driver."
+        },
+        {
+          "text": "Upstairs with the paper.",
+          "correct": false,
+          "feedback": "Maya says she is not taking the paper upstairs."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "No, I’m not. I’m waiting in the hall at the moment.",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A2-C04-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask about the action",
+      "target": {
+        "text": "What are you doing?",
+        "audio": {
+          "text": "What are you doing?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Ask what someone is doing right now.",
+      "example": {
+        "text": "What are you doing at the moment?",
+        "audio": {
+          "text": "What are you doing at the moment?",
+          "speaker": "narrator"
+        }
+      },
+      "note": null
+    },
+    {
+      "id": "A2-C04-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know Nina’s current activity. Which question fits?",
+      "options": [
+        {
+          "text": "What is Nina doing?",
+          "correct": true,
+          "feedback": "Yes. Ask what she is doing now."
+        },
+        {
+          "text": "What Nina is doing?",
+          "correct": false,
+          "feedback": "In a question, is comes before Nina."
+        },
+        {
+          "text": "What does Nina doing?",
+          "correct": false,
+          "feedback": "Use is ... doing for an action in progress."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C04-L02-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two kinds of update",
+      "note": "One asks for a place; the other asks for an action. A complete update can give both.",
+      "items": [
+        {
+          "label": "Ask where",
+          "text": "Where are you? — I’m in the hall.",
+          "audio": {
+            "text": "Where are you? — I’m in the hall.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Ask what",
+          "text": "What are you doing? — I’m waiting in the hall.",
+          "audio": {
+            "text": "What are you doing? — I’m waiting in the hall.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A2-C04-L02-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which is the best question to check a current action?",
+      "options": [
+        {
+          "text": "Are you carrying the boxes upstairs?",
+          "correct": true,
+          "feedback": "Correct. This is a yes/no question about now."
+        },
+        {
+          "text": "You are carrying the boxes upstairs?",
+          "correct": false,
+          "feedback": "Use Are you ...? for this direct question."
+        },
+        {
+          "text": "Do you carrying the boxes upstairs?",
+          "correct": false,
+          "feedback": "Do you ...? is for the usual action, not this -ing question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C04-L02-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Put am / is / are before the person",
+      "explanation": "Use **Are you ...-ing?** for a yes/no question and **What is she doing?** for an open question. A short answer is **No, I’m not.** or **Yes, I am.**",
+      "examples": [
+        {
+          "text": "Are you waiting in the hall?",
+          "audio": {
+            "text": "Are you waiting in the hall?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "Are you waiting"
+          ]
+        },
+        {
+          "text": "What is she doing?",
+          "audio": {
+            "text": "What is she doing?",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "What is",
+            "doing"
+          ]
+        },
+        {
+          "text": "No, I’m not.",
+          "audio": {
+            "text": "No, I’m not.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "I’m not"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A2-C04-L02-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask about Alex’s current activity.",
+      "mode": "words",
+      "items": [
+        "doing?",
+        "What",
+        "Alex",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "What",
+          "is",
+          "Alex",
+          "doing?"
+        ]
+      ],
+      "feedback_correct": "Yes: **What is Alex doing?**",
+      "feedback_incorrect": "Put the words in this order: **What is Alex doing?**"
+    },
+    {
+      "id": "A2-C04-L02-S10",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Hear the short forms",
+      "instruction": "Listen and notice the sound or stress. Repeat if useful.",
+      "model": {
+        "text": "What are you doing at the moment?",
+        "audio": {
+          "text": "What are you doing at the moment?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "What are you **DO**ing at the **MO**ment?"
+      },
+      "tip": "The words are and at can be light. Stress doing and moment so your question is easy to follow.",
+      "record": false,
+      "accepted": [
+        "What are you doing at the moment?"
+      ],
+      "feedback_clear": "Clear: you heard the main part.",
+      "near_misses": [],
+      "feedback_no_match": "Listen again: **What are you doing at the moment?**"
+    },
+    {
+      "id": "A2-C04-L02-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check where Maya is",
+      "prompt": "You need the boxes. Ask Maya where she is and what she is doing in one or two short questions.",
+      "support": {
+        "kind": "keywords",
+        "text": "Where are you? · What are you doing?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Where are you? What are you doing?",
+        "Where are you now, Maya? What are you doing?",
+        "What are you doing at the moment? Where are you?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Where do you go every day?",
+          "feedback": "Ask about now: **Where are you? What are you doing?**"
+        },
+        {
+          "pattern": "What you doing now?",
+          "feedback": "Put are before you: **What are you doing at the moment? Where are you?**"
+        }
+      ],
+      "feedback_success": "Good — your message fits the situation and is clear.",
+      "feedback_no_match": "Try a complete answer: **Where are you? What are you doing?**",
+      "allow_retry": true,
+      "situation": "You need the boxes. Ask Maya where she is and what she is doing in one or two short questions.",
+      "partner": {
+        "audio": {
+          "text": "Hello! You need an update?",
+          "speaker": "maya"
+        }
+      },
+      "text_fallback": true
+    },
+    {
+      "id": "A2-C04-L02-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Reply to Alex’s question",
+      "prompt": "Alex asks, “Are you meeting the driver?” You are not. You are studying in the hall. Write a clear reply.",
+      "support": {
+        "kind": "keywords",
+        "text": "No, I’m not · I’m studying · hall"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "No, I’m not. I’m studying in the hall.",
+        "No, I am not meeting the driver. I’m studying in the hall.",
+        "I’m not meeting the driver. I’m studying in the hall."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Yes, I am meeting the driver.",
+          "feedback": "That is not your activity: **No, I’m not. I’m studying in the hall.**"
+        },
+        {
+          "pattern": "No, I study in the hall every day.",
+          "feedback": "Give the action happening now: **No, I’m not. I’m studying in the hall.**"
+        }
+      ],
+      "feedback_success": "Good — your message fits the situation and is clear.",
+      "feedback_no_match": "Try a complete answer: **No, I’m not. I’m studying in the hall.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A2-C04-L02-S13",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Nina says she is busy with the driver. Which reply correctly reports that?",
+      "options": [
+        {
+          "text": "Nina is talking to the driver at the moment.",
+          "correct": true,
+          "feedback": "Yes. Is talking describes her present action."
+        },
+        {
+          "text": "Nina talks to the driver every Thursday.",
+          "correct": false,
+          "feedback": "This is a habit, not the current update."
+        },
+        {
+          "text": "Nina is talk to the driver.",
+          "correct": false,
+          "feedback": "Use is talking."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    }
+  ],
+  "ai_scenarios": []
+}

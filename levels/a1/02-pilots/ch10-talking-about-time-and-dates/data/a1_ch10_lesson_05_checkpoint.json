@@ -1,0 +1,470 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C10-L05",
+  "chapter_id": "A1-C10",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Days, Months and Time",
+  "learner_promise": "Show that you can understand and give a simple day, month, or time.",
+  "micro_objective": "Demonstrate the Chapter 10 can-do through day/month vocabulary, time prepositions, listening, and a simple scheduling conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "today",
+    "tomorrow",
+    "Monday",
+    "Tuesday",
+    "weekend",
+    "January",
+    "June",
+    "birthday",
+    "on",
+    "in",
+    "at",
+    "When is...?",
+    "What time is it?",
+    "o'clock"
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 10 checkpoint.",
+    "recap": [
+      "say a simple day",
+      "use in + month",
+      "tell an exact time",
+      "arrange a day and time"
+    ],
+    "next_preview": "Next: Chapter 11 — Talking About Food and Meals",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C10-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 10 checkpoint",
+      "subtitle": "Days, Months and Time",
+      "body": "Check a few days, months, and times, then arrange one simple class time."
+    },
+    {
+      "id": "A1-C10-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "When is the lesson?",
+      "stimulus": {
+        "audio": {
+          "text": "The lesson is on Tuesday at nine o'clock.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "Tuesday at 9:00",
+          "correct": true,
+          "feedback": "Correct. The lesson is **Tuesday at nine o'clock**."
+        },
+        {
+          "text": "Monday at 8:00",
+          "correct": false,
+          "feedback": "The correct answer is **Tuesday at 9:00**."
+        },
+        {
+          "text": "Tuesday at 8:00",
+          "correct": false,
+          "feedback": "Mia says **nine o'clock**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C10-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which phrase correctly uses a month?",
+      "options": [
+        {
+          "text": "in June",
+          "correct": true,
+          "feedback": "Correct. Use **in** with a month."
+        },
+        {
+          "text": "on June",
+          "correct": false,
+          "feedback": "Use **in June**."
+        },
+        {
+          "text": "at June",
+          "correct": false,
+          "feedback": "Use **in June**."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know the exact clock time. What do you ask?",
+      "options": [
+        {
+          "text": "What time is it?",
+          "correct": true,
+          "feedback": "Correct. **What time is it?** asks for the clock time."
+        },
+        {
+          "text": "When is it?",
+          "correct": false,
+          "feedback": "That asks more generally when something happens."
+        },
+        {
+          "text": "How are you?",
+          "correct": false,
+          "feedback": "That asks how someone feels."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C10-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "When is Alex's birthday?",
+      "stimulus": {
+        "audio": {
+          "text": "My birthday is in January.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "January",
+          "correct": true,
+          "feedback": "Correct. Alex says **January**."
+        },
+        {
+          "text": "June",
+          "correct": false,
+          "feedback": "Alex says **January**."
+        },
+        {
+          "text": "Monday",
+          "correct": false,
+          "feedback": "Alex gives a month, **January**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C10-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C10-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C10-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C10-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C10-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Arrange a simple class time",
+      "situation": "You and Alex are checking a practice English class. It is on Monday at eight o'clock.",
+      "learner_role": "Check the day and time of the class.",
+      "goal": "Ask when the class is, ask what time it is, and confirm Monday at eight o'clock.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly classmate checking the class schedule."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "When is the class?",
+        "It's on Monday.",
+        "What time is the class?",
+        "It's at eight o'clock.",
+        "Monday at eight o'clock."
+      ],
+      "forbidden_topics": [
+        "ordinal dates",
+        "half-hour times",
+        "complex scheduling",
+        "travel"
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask class day",
+            "required": true,
+            "accepted": [
+              "When is the class?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "When the class?",
+                "feedback": "Add **is**: **When is the class?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **When is the class?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give day",
+          "text": "It's on Monday.",
+          "audio": {
+            "text": "It's on Monday.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask class time",
+            "required": true,
+            "accepted": [
+              "What time is the class?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What time the class?",
+                "feedback": "Add **is**: **What time is the class?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What time is the class?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give time",
+          "text": "It's at eight o'clock.",
+          "audio": {
+            "text": "It's at eight o'clock.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm class day and time",
+            "required": true,
+            "accepted": [
+              "Monday at eight o'clock.",
+              "Okay. Monday at eight o'clock.",
+              "Okay, Monday at eight o'clock."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Monday eight o'clock.",
+                "feedback": "Add **at**: **Monday at eight o'clock.**"
+              }
+            ],
+            "feedback_no_match": "Confirm: **Monday at eight o'clock.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Exactly.",
+          "audio": {
+            "text": "Exactly.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses an equivalent correct Chapter 10 form",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner asked for the class day",
+        "learner asked for the class time",
+        "learner confirmed Monday at eight o'clock"
+      ],
+      "not_required": [
+        "real calendar information",
+        "birthday information",
+        "ordinal dates",
+        "minutes other than exact hours"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You checked both when the class is and what time it starts."
+        ],
+        "improvement": [
+          {
+            "when": "day question failed",
+            "text": "Use **When is the class?**"
+          },
+          {
+            "when": "time question failed",
+            "text": "Use **What time is the class?**"
+          },
+          {
+            "when": "time preposition failed",
+            "text": "Use **at** before the clock time."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C10-L05-S03",
+          "A1-C10-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C10-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C10-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C10-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C10-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can understand and arrange a simple day and time."
+    },
+    "passed": {
+      "title": "You can talk about simple days, months and times",
+      "can_do_list": [
+        "Use a simple day",
+        "Use in + month",
+        "Ask and tell an exact time",
+        "Arrange a simple day and time"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 10"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not ask for the class day",
+          "focus_card": "When is the class?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask class day"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not ask for the class time",
+          "focus_card": "What time is the class?",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask class time"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not confirm Monday at eight o'clock",
+          "focus_card": "Monday at eight o'clock.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "confirm class day and time"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C10-L05-S02"
+          }
+        },
+        {
+          "when": "other-items threshold is not met",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "A2-C18-L01-S10": [
+    {
+      "text": "i have a headache",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a HEADACHE!",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a headache",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have headache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Headache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "My head.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L01-S11": [
+    {
+      "text": "Not really. I have a cough, but no fever.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I've got a cough but I haven't got a fever.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I don't have a fever, but I have a cough.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a bad cough today and no fever.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have cough but no fever.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a fever.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I am fine, thank you.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L01-S12": [
+    {
+      "text": "I've got a stomach ache and I feel a bit dizzy.",
+      "expect": "accepted"
+    },
+    {
+      "text": "my stomach hurts and i feel dizzy",
+      "expect": "accepted"
+    },
+    {
+      "text": "I feel dizzy and I have a stomachache.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have stomach pain and I feel very dizzy.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a stomachache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a stomachache and I am dizzy.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I feel stomachache and dizzy.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a headache.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L02-S10": [
+    {
+      "text": "I've had a headache for 2 days.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have had a headache for two days.",
+      "expect": "accepted"
+    },
+    {
+      "text": "i've had a headache for two days",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a headache for two days.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a headache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Two days.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L02-S11": [
+    {
+      "text": "I have had this headache for 2 days.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I've had a headache for two days now.",
+      "expect": "accepted"
+    },
+    {
+      "text": "My headache started two days ago.",
+      "expect": "accepted"
+    },
+    {
+      "text": "The headache began two days ago.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a headache since two days.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a headache since two days.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a headache for two weeks.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "For two days.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L02-S12": [
+    {
+      "text": "I have had this cough since Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "i've had a cough since monday",
+      "expect": "accepted"
+    },
+    {
+      "text": "My cough began on Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "The cough started on Monday!",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a cough since Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a cough for Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a cough since Friday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Since Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a headache.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L03-S10": [
+    {
+      "text": "Wednesday at 4:30.",
+      "expect": "accepted"
+    },
+    {
+      "text": "wednesday at four thirty",
+      "expect": "accepted"
+    },
+    {
+      "text": "Wednesday at four thirty!",
+      "expect": "accepted"
+    },
+    {
+      "text": "Wednesday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Wednesday at three thirty.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Thursday.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L03-S11": [
+    {
+      "text": "Yes, Friday at 10:15 is fine for me.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, ten fifteen on Friday, thanks.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Friday at a quarter past ten sounds good, thank you.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Yes please, Friday at ten fifteen.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Yes, that's fine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Friday at eleven fifteen is fine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Ten fifteen is fine, thanks.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Thursday at ten fifteen is fine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a headache.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L03-S12": [
+    {
+      "text": "Do I need to rest at home today?",
+      "expect": "accepted"
+    },
+    {
+      "text": "do i need to take a rest today",
+      "expect": "accepted"
+    },
+    {
+      "text": "Do I have to rest today?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Should I rest at home today?",
+      "expect": "accepted"
+    },
+    {
+      "text": "I need to rest today.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Am I need to rest today?",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Do I need to come on Monday?",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Can I make an appointment?",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L04-S07": [
+    {
+      "text": "It's on Tuesday at 4:30.",
+      "expect": "accepted"
+    },
+    {
+      "text": "My appointment is at half past four on Tuesday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "On Tuesday at four thirty.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have an appointment at 4.30 on Tuesday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "It's on Thursday at four thirty.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "My appointment is Tuesday at two thirty.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "It's on Tuesday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-L04-S08": [
+    {
+      "text": "Remember to rest today and check the medicine label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have to check the label and rest today.",
+      "expect": "accepted"
+    },
+    {
+      "text": "rest today and read the medicine label",
+      "expect": "accepted"
+    },
+    {
+      "text": "Note: rest today and check the label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Rest today.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Check the medicine label.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I need to rest tomorrow and check the label.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Buy some medicine.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-01#1": [
+    {
+      "text": "Hello, I've got a cough and I feel a bit dizzy.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a bad cough and I feel very dizzy.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I feel dizzy, and I have a cough.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Hi. I have a cough. I feel a little dizzy.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I feel dizzy.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a cough and I am dizzy.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a headache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Tuesday is fine.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-01#3": [
+    {
+      "text": "Since Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "It started on Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have had this cough since Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "My cough began on Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a cough since Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had a cough for Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Since Friday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I feel dizzy.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-01#5": [
+    {
+      "text": "Yes, Tuesday at 4:30 is fine for me.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, half past four on Tuesday, thanks.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Tuesday at four thirty sounds good, thank you.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Yes please, Tuesday at four thirty.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Yes, that's fine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Wednesday at four thirty is fine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Four thirty is okay, thanks.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-01#7": [
+    {
+      "text": "The note says rest today and read the medicine label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have to rest today and check the label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "It says to check the medicine label and rest today.",
+      "expect": "accepted"
+    },
+    {
+      "text": "OK, rest today and check the label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Rest today.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "It says to check the label.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "It says to take medicine four times a day.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Tuesday at four thirty.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-01#9": [
+    {
+      "text": "Do I need to call the pharmacy?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Should I rest tomorrow too?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Do I need to take the medicine?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Do I have to read the label again?",
+      "expect": "accepted"
+    },
+    {
+      "text": "I need to rest tomorrow.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Am I need to check with the pharmacy?",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I need three tablets.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Thank you, goodbye.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-02#1": [
+    {
+      "text": "Hello, I've got a stomach ache.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a pain in my stomach.",
+      "expect": "accepted"
+    },
+    {
+      "text": "My stomach hurts a lot.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have stomach pain today.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a cough.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I feel stomachache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Stomachache.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Friday at ten fifteen.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-02#3": [
+    {
+      "text": "I've had it since Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Since Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "The pain started on Monday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have had stomach pain for three days.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I have a stomachache since Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I've had it for Monday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Since Thursday.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "For two days.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I feel dizzy.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-02#5": [
+    {
+      "text": "It's now at 10:15 on Friday.",
+      "expect": "accepted"
+    },
+    {
+      "text": "The new time is Friday at a quarter past ten.",
+      "expect": "accepted"
+    },
+    {
+      "text": "At ten fifteen, thanks.",
+      "expect": "accepted"
+    },
+    {
+      "text": "My appointment is on Friday at 10.15.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Friday at eleven thirty.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "It's on Thursday at ten fifteen.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Friday at ten thirty.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I have a stomachache.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-02#7": [
+    {
+      "text": "I have to rest today and read the medicine label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "It says check the label and rest today.",
+      "expect": "accepted"
+    },
+    {
+      "text": "I must rest today and check the label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "The note says rest today and check the medicine label.",
+      "expect": "accepted"
+    },
+    {
+      "text": "Rest today.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I need to check the label.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "The note says to rest tomorrow.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I need to take the medicine four times a day.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Friday at ten fifteen.",
+      "expect": "no_match"
+    }
+  ],
+  "A2-C18-AI-02#9": [
+    {
+      "text": "Can I take it with food?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Should I call the clinic if I have a question?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Do I have to take the medicine every day?",
+      "expect": "accepted"
+    },
+    {
+      "text": "Do I need to check the label again?",
+      "expect": "accepted"
+    },
+    {
+      "text": "I need to take it with food.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "Am I need to call the pharmacy?",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I will take extra medicine.",
+      "expect": "near_miss"
+    },
+    {
+      "text": "I am going to buy a coat.",
+      "expect": "no_match"
+    }
+  ]
+}

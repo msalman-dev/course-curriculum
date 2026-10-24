@@ -1,0 +1,328 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C24-L03",
+  "chapter_id": "A1-C24",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Asking About Yesterday",
+  "learner_promise": "Ask another person what they did yesterday and answer a simple follow-up question.",
+  "micro_objective": "Use What did you do yesterday?, Did you...?, Yes, I did., and No, I didn't.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What did you do yesterday?",
+      "Did you work yesterday?",
+      "Did you watch a film?",
+      "Did you play games?",
+      "Did you visit a friend?",
+      "Yes, I did.",
+      "No, I didn't."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "work",
+    "watch a film",
+    "play games",
+    "visit a friend",
+    "yesterday"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask what someone did yesterday and ask one simple follow-up question.",
+    "recap": [
+      "What did you do yesterday?",
+      "Did you watch a film?",
+      "Yes, I did.",
+      "No, I didn't."
+    ],
+    "next_preview": "Next: have a full short conversation about yesterday.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C24-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 24 · Lesson 3",
+      "title": "Asking About Yesterday",
+      "subtitle": "Ask an open question, then check one past activity.",
+      "image": {
+        "id": "a1-c24-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Alex chatting the morning after a normal day, with subtle visual thought cues for working, watching a film, playing games, and visiting a friend. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "maya",
+          "alex"
+        ]
+      },
+      "features": [
+        "Ask What did you do yesterday?",
+        "Ask Did you...?",
+        "Use Yes, I did / No, I didn't"
+      ]
+    },
+    {
+      "id": "A1-C24-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "What did you do yesterday?",
+      "instruction": "Listen to Maya and Alex.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "What did you do yesterday?",
+          "audio": {
+            "text": "What did you do yesterday?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "What did you do yesterday?"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "I worked.",
+          "audio": {
+            "text": "I worked.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Did you watch a film last night?",
+          "audio": {
+            "text": "Did you watch a film last night?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Did you watch"
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes, I did.",
+          "audio": {
+            "text": "Yes, I did.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Yes, I did."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C24-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Open question or yes/no question?",
+      "items": [
+        {
+          "label": "many possible answers",
+          "text": "What did you do yesterday?",
+          "audio": {
+            "text": "What did you do yesterday?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "check one activity",
+          "text": "Did you watch a film?",
+          "audio": {
+            "text": "Did you watch a film?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **What did you do...?** for an open answer. Use **Did you...?** to check one past activity."
+    },
+    {
+      "id": "A1-C24-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which past question is correct?",
+      "options": [
+        {
+          "text": "Did you watch a film?",
+          "correct": true,
+          "feedback": "Yes. After **did**, use the base form **watch**."
+        },
+        {
+          "text": "Did you watched a film?",
+          "correct": false,
+          "feedback": "After **did**, use **watch**, not watched."
+        },
+        {
+          "text": "Do you watched a film?",
+          "correct": false,
+          "feedback": "Use the past question: **Did you watch a film?**"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Did Leo visit a friend?",
+      "stimulus": {
+        "audio": {
+          "text": "Did you visit a friend yesterday? No, I didn't.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "no",
+          "correct": true,
+          "feedback": "Correct. Leo says **No, I didn't.**"
+        },
+        {
+          "text": "yes",
+          "correct": false,
+          "feedback": "Leo says **No, I didn't.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C24-L03-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep did you together",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "Did you watch a film?",
+        "audio": {
+          "text": "Did you watch a film?",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "connected_speech",
+        "marked_text": "Did_you watch a film?"
+      },
+      "tip": "In natural speech, **did you** often runs together. Keep the question clear, not slow word by word.",
+      "record": true,
+      "accepted": [
+        "Did you watch a film?"
+      ],
+      "feedback_clear": "Good. The question sounded smooth and clear.",
+      "near_misses": [
+        {
+          "pattern": "You watch a film?",
+          "feedback": "Include **Did**: **Did you watch a film?**"
+        }
+      ],
+      "feedback_no_match": "Say: **Did you watch a film?**"
+    },
+    {
+      "id": "A1-C24-L03-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask about yesterday",
+      "situation": "You and Leo use imaginary information about yesterday.",
+      "goal": "Ask an open past question, then one follow-up question.",
+      "phrase_bank": [
+        "What did you do yesterday?",
+        "Did you watch a film?",
+        "Did you work yesterday?",
+        "Yes, I did.",
+        "No, I didn't."
+      ],
+      "turns": [
+        {
+          "learner": {
+            "move": "ask open past question",
+            "required": true,
+            "accepted": [
+              "What did you do yesterday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "What you did yesterday?",
+                "feedback": "Use **What did you do yesterday?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **What did you do yesterday?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I worked.",
+          "audio": {
+            "text": "I worked.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask one past follow-up",
+            "required": true,
+            "accepted": [
+              "Did you watch a film?",
+              "Did you play games?",
+              "Did you visit a friend?",
+              "Did you work yesterday?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Did you watched a film?",
+                "feedback": "After **did**, use **watch**: **Did you watch a film?**"
+              }
+            ],
+            "feedback_no_match": "Ask, for example: **Did you watch a film?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "No, I didn't.",
+          "audio": {
+            "text": "No, I didn't.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked an open question and a past follow-up question.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

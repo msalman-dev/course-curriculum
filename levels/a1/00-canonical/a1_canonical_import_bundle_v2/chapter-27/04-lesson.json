@@ -1,0 +1,342 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C27-L04",
+  "chapter_id": "A1-C27",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Handling a Simple Problem",
+  "learner_promise": "Put the problem and help language together in one short interaction.",
+  "micro_objective": "Integrate announcing a problem, explaining it, asking for help, understanding a response, and closing politely.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Excuse me. There's a problem.",
+    "This isn't my bag.",
+    "I can't find my passport.",
+    "My phone doesn't work.",
+    "Can you help me, please?",
+    "One moment, please.",
+    "Please wait here.",
+    "Thank you."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can handle a simple everyday problem from explanation to help.",
+    "recap": [
+      "There's a problem.",
+      "This isn't my bag.",
+      "Can you help me, please?",
+      "Okay.",
+      "Thank you."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 27 checkpoint.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C27-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 27 · Lesson 4",
+      "title": "Handling a Simple Problem",
+      "subtitle": "Explain what is wrong, ask for help, and follow the response.",
+      "image": {
+        "id": "a1-c27-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex at a public help desk helping a traveller who has received the wrong bag. A second bag is visible behind the desk as the likely correct item. Use approved Alex character reference. No readable signs, tags, brands, or text. No text in the image.",
+        "characters": [
+          "alex"
+        ]
+      },
+      "features": [
+        "Explain the problem",
+        "Ask for help",
+        "Follow the response"
+      ]
+    },
+    {
+      "id": "A1-C27-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the problem?",
+      "stimulus": {
+        "audio": {
+          "text": "Excuse me. There's a problem. This isn't my bag.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "the bag is not hers",
+          "correct": true,
+          "feedback": "Correct. Maya says **This isn't my bag.**"
+        },
+        {
+          "text": "the phone doesn't work",
+          "correct": false,
+          "feedback": "The problem is the bag."
+        },
+        {
+          "text": "the passport is missing",
+          "correct": false,
+          "feedback": "The problem is the bag."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C27-L04-S03",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C27-AI-01",
+      "useful_language": [
+        "Excuse me. There's a problem.",
+        "This isn't my bag.",
+        "Can you help me, please?",
+        "Okay.",
+        "Thank you."
+      ]
+    },
+    {
+      "id": "A1-C27-L04-S04",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C27-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C27-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "The wrong bag",
+      "situation": "You are at a help desk with a bag that is not yours.",
+      "learner_role": "Get the staff member's attention, explain the problem, ask for help, follow a simple instruction, and thank the person.",
+      "goal": "Handle one simple everyday problem from start to finish.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A calm staff member at a public help desk."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Excuse me. There's a problem.",
+        "Excuse me, there's a problem.",
+        "This isn't my bag.",
+        "This is not my bag.",
+        "Can you help me, please?",
+        "Can you help me?",
+        "I need help.",
+        "Okay.",
+        "Thank you.",
+        "Thanks."
+      ],
+      "forbidden_topics": [
+        "compensation",
+        "formal complaints",
+        "insurance",
+        "complex explanations",
+        "arguments"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "greet",
+          "text": "Hello. Can I help you?",
+          "audio": {
+            "text": "Hello. Can I help you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "announce problem",
+            "required": true,
+            "accepted": [
+              "Excuse me. There's a problem.",
+              "Excuse me, there's a problem.",
+              "There's a problem."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Problem.",
+                "feedback": "Use a full phrase: **There's a problem.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Excuse me. There's a problem.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask problem",
+          "text": "What's wrong?",
+          "audio": {
+            "text": "What's wrong?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain wrong bag",
+            "required": true,
+            "accepted": [
+              "This isn't my bag.",
+              "This is not my bag."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wrong bag.",
+                "feedback": "Use the full sentence: **This isn't my bag.**"
+              }
+            ],
+            "feedback_no_match": "Say: **This isn't my bag.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for help",
+            "required": true,
+            "accepted": [
+              "Can you help me, please?",
+              "Can you help me?",
+              "I need help."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Help me.",
+                "feedback": "Use the polite request: **Can you help me, please?**"
+              }
+            ],
+            "feedback_no_match": "Say: **Can you help me, please?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "give instruction",
+          "text": "I can help. One moment, please. Please wait here.",
+          "audio": {
+            "text": "I can help. One moment, please. Please wait here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "agree to wait",
+            "required": true,
+            "accepted": [
+              "Okay.",
+              "Okay, thank you.",
+              "Yes, okay."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Wait here.",
+                "feedback": "Respond to the instruction with **Okay.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Okay.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "return correct bag",
+          "text": "Here it is.",
+          "audio": {
+            "text": "Here it is.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank helper",
+            "required": true,
+            "accepted": [
+              "Thank you.",
+              "Thanks."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say **Thank you.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Thank you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught phrase that performs the same problem-solving move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow the normal practice support ladder"
+        }
+      ],
+      "success_criteria": [
+        "learner said there was a problem",
+        "learner explained the wrong-bag problem",
+        "learner asked for help",
+        "learner understood and accepted the wait instruction",
+        "learner thanked the helper"
+      ],
+      "not_required": [
+        "real personal problem",
+        "long explanation",
+        "formal complaint language",
+        "compensation"
+      ],
+      "feedback_examples": {
+        "strength": [
+          "You explained the problem, asked for help, and followed the response."
+        ],
+        "improvement": [
+          {
+            "when": "problem announcement failed",
+            "text": "Use **Excuse me. There's a problem.**"
+          },
+          {
+            "when": "problem explanation failed",
+            "text": "Use **This isn't my bag.**"
+          },
+          {
+            "when": "help request failed",
+            "text": "Use **Can you help me, please?**"
+          }
+        ]
+      }
+    }
+  ]
+}

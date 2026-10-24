@@ -1,0 +1,499 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C20-L04",
+  "chapter_id": "A2-C20",
+  "position": 4,
+  "kind": "integration",
+  "title": "Making Plans That Work",
+  "learner_promise": "Discuss a learning goal, keep a confirmed appointment and adjust one flexible step.",
+  "micro_objective": "Discuss a learning goal, keep a confirmed appointment and adjust one flexible step.",
+  "estimated_minutes": 13,
+  "support_range": "S1-S3",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "C20-L01: goal, going to, reason",
+      "C20-L02: first/then/after that",
+      "C20-L03: present continuous for fixed arrangements",
+      "A2-C19: changing work schedules"
+    ]
+  },
+  "recycled_language": [
+    "C20-L01: goal, going to, reason",
+    "C20-L02: first/then/after that",
+    "C20-L03: present continuous for fixed arrangements",
+    "A2-C19: changing work schedules"
+  ],
+  "completion": {
+    "title": "Well done!",
+    "ability": "Discuss a learning goal, keep a confirmed appointment and adjust one flexible step.",
+    "recap": [],
+    "next_preview": "Talking About My Goals",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C20-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 20 · Lesson 4",
+      "title": "Making Plans That Work",
+      "subtitle": "Help Leo keep his goal when a work shift changes.",
+      "features": [
+        "Meet the situation",
+        "Notice useful language",
+        "Use it yourself"
+      ],
+      "image": {
+        "id": "a2-c20-l04-s01-opening",
+        "aspect": "3:2",
+        "brief": "An evening meeting room: Leo with a weekly planner showing abstract colour blocks, Maya with a notebook; both considering how to fit study around work, friendly realistic illustration. No text in the image.",
+        "characters": [
+          "leo",
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A2-C20-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo wants to practise English every Tuesday, but work has changed to Tuesday evenings. What should he change?",
+      "options": [
+        {
+          "text": "Move the practice to a free evening.",
+          "correct": true,
+          "feedback": "That fits the information and the speaker's meaning."
+        },
+        {
+          "text": "Cancel his already confirmed Wednesday meeting.",
+          "correct": false,
+          "feedback": "Not here. The shift affects Tuesday, not Wednesday."
+        },
+        {
+          "text": "Stop practising English for two months.",
+          "correct": false,
+          "feedback": "Not here. He can choose a different free day."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C20-L04-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Flexible step or fixed time?",
+      "left": {
+        "label": "Intention (can move)",
+        "text": "I'm going to practise English on Tuesday.",
+        "audio": {
+          "text": "I'm going to practise English on Tuesday.",
+          "speaker": "narrator"
+        }
+      },
+      "right": {
+        "label": "Confirmed arrangement (keep if possible)",
+        "text": "I'm meeting Alex on Wednesday at six.",
+        "audio": {
+          "text": "I'm meeting Alex on Wednesday at six.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "A changed work shift affects Tuesday practice, not the booked Wednesday meeting."
+    },
+    {
+      "id": "A2-C20-L04-S04",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a helpful change to Leo’s plan.",
+      "mode": "words",
+      "items": [
+        "instead.",
+        "Thursday",
+        "on",
+        "practise",
+        "can",
+        "You"
+      ],
+      "correct_orders": [
+        [
+          "You",
+          "can",
+          "practise",
+          "on",
+          "Thursday",
+          "instead."
+        ]
+      ],
+      "feedback_correct": "Exactly: **You can practise on Thursday instead.**",
+      "feedback_incorrect": "A clear sentence is **You can practise on Thursday instead.**"
+    },
+    {
+      "id": "A2-C20-L04-S05",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: make the goal work",
+      "scenario_id": "A2-C20-AI-01",
+      "useful_language": [
+        "I'm going to ...",
+        "You're meeting Alex on Wednesday at six.",
+        "You can practise on Thursday instead.",
+        "First ... Then ..."
+      ]
+    },
+    {
+      "id": "A2-C20-L04-S06",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C20-AI-01"
+    },
+    {
+      "id": "A2-C20-L04-S07",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "In Leo’s new plan, which action is still fixed?",
+      "options": [
+        {
+          "text": "Meeting Alex on Wednesday at six.",
+          "correct": true,
+          "feedback": "That fits the information and the speaker's meaning."
+        },
+        {
+          "text": "Practising speaking on Tuesday.",
+          "correct": false,
+          "feedback": "Not here. Tuesday conflicts with his work shift."
+        },
+        {
+          "text": "Starting a new course every day.",
+          "correct": false,
+          "feedback": "Not here. No new course was booked."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C20-L04-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the revised schedule",
+      "prompt": "Leo is working on Tuesday evening. Tell Maya which step is moving and which meeting is staying.",
+      "secondary_text": null,
+      "accepted": [
+        "Leo is going to practise on Thursday instead. He's meeting Alex on Wednesday at six.",
+        "He can't practise on Tuesday, so he's going to practise on Thursday. He's meeting Alex on Wednesday at six.",
+        "Leo's meeting with Alex is on Wednesday at six. He's going to practise speaking on Thursday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "He's meeting Alex on Tuesday at six.",
+          "feedback": "The agreed meeting is on Wednesday: **Leo's meeting with Alex is on Wednesday at six. He's going to practise speaking on Thursday.**"
+        },
+        {
+          "pattern": "He's going to practise on Tuesday evening.",
+          "feedback": "He works then: **Leo is going to practise on Thursday instead. He's meeting Alex on Wednesday at six.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and fits this situation.",
+      "feedback_no_match": "For example: **Leo is going to practise on Thursday instead. He's meeting Alex on Wednesday at six.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "Wednesday six · Thursday instead"
+      },
+      "situation": "Leo is working on Tuesday evening. Tell Maya which step is moving and which meeting is staying.",
+      "text_fallback": true,
+      "partner": {
+        "audio": {
+          "text": "Can you explain Leo’s new plan?",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A2-C20-L04-S09",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Send Leo a short plan",
+      "prompt": "Write two connected sentences telling Leo that his Wednesday meeting stays fixed and his Tuesday practice moves to Thursday.",
+      "secondary_text": null,
+      "accepted": [
+        "You're meeting Alex on Wednesday at six. You're going to practise on Thursday instead.",
+        "Your meeting with Alex is on Wednesday at six. You can practise on Thursday instead of Tuesday.",
+        "You're still meeting Alex on Wednesday. Then you can practise speaking on Thursday."
+      ],
+      "near_misses": [
+        {
+          "pattern": "You are meeting Alex on Tuesday at six.",
+          "feedback": "The agreed meeting is Wednesday: **You're meeting Alex on Wednesday at six. You're going to practise on Thursday instead.**"
+        },
+        {
+          "pattern": "Practise Tuesday, not Thursday.",
+          "feedback": "Tuesday is now a work evening: **Your meeting with Alex is on Wednesday at six. You can practise on Thursday instead of Tuesday.**"
+        }
+      ],
+      "feedback_success": "Good — your message is clear and fits this situation.",
+      "feedback_no_match": "For example: **You're meeting Alex on Wednesday at six. You're going to practise on Thursday instead.**",
+      "allow_retry": true,
+      "support": {
+        "kind": "keywords",
+        "text": "meeting Wednesday · practise Thursday"
+      }
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C20-AI-01",
+      "mode": "practice",
+      "band": "A2-Mid",
+      "title": "Leo changes a weekly study step",
+      "situation": "At the community centre, Leo hopes to improve his English over the next two months. His plan is to listen to a short story every morning, practise speaking on Tuesday evenings and meet Alex on Wednesday at six. A new work shift now takes Tuesday evening, but the Wednesday meeting is still confirmed. Discuss how to move the speaking practice to Thursday.",
+      "learner_role": "A friend helping Leo make a realistic plan.",
+      "goal": "Explain an intention and reason, describe an agreed Wednesday meeting, explain the Tuesday conflict, and move a practice step to Thursday.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Friend planning English practice"
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "goal",
+        "going to",
+        "because",
+        "first",
+        "then",
+        "after that",
+        "on Wednesday at six",
+        "on Thursday",
+        "work on Tuesday",
+        "meeting Alex"
+      ],
+      "forbidden_topics": [
+        "complex career coaching",
+        "financial forecasting",
+        "live LLM conversation",
+        "productive weather predictions"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I want to improve my English over the next two months. What is one thing I can do each day?",
+          "audio": {
+            "text": "I want to improve my English over the next two months. What is one thing I can do each day?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "suggest a useful daily action",
+            "required": true,
+            "accepted": [
+              "You can listen to a short English story every morning to improve.",
+              "First, listen to a short story every morning to practise English.",
+              "You can start with a short English story each morning."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You listened to a story last year.",
+                "feedback": "Suggest a future step: **You can listen to a short English story every morning to improve.**"
+              },
+              {
+                "pattern": "Stop learning English.",
+                "feedback": "Support the goal: **First, listen to a short story every morning to practise English.**"
+              }
+            ],
+            "feedback_no_match": "For example: **You can listen to a short English story every morning to improve.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good. Alex and I have already agreed to meet on Wednesday at six. Can you remind me of that arrangement?",
+          "audio": {
+            "text": "Good. Alex and I have already agreed to meet on Wednesday at six. Can you remind me of that arrangement?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the confirmed Wednesday meeting",
+            "required": true,
+            "accepted": [
+              "You're meeting Alex on Wednesday at six.",
+              "You and Alex are meeting on Wednesday at six.",
+              "The meeting with Alex is on Wednesday at six."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You're going to meet Alex sometime next month.",
+                "feedback": "The appointment has a fixed time: **You're meeting Alex on Wednesday at six.**"
+              },
+              {
+                "pattern": "You met Alex on Tuesday.",
+                "feedback": "The confirmed meeting is still in the future: **You and Alex are meeting on Wednesday at six.**"
+              }
+            ],
+            "feedback_no_match": "For example: **You're meeting Alex on Wednesday at six.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "My new work shift is on Tuesday evening, so I can't practise speaking then. What can I change?",
+          "audio": {
+            "text": "My new work shift is on Tuesday evening, so I can't practise speaking then. What can I change?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "move a practice step around work",
+            "required": true,
+            "accepted": [
+              "You can practise speaking on Thursday instead.",
+              "Then you're going to practise on Thursday, not Tuesday.",
+              "Move your speaking practice to Thursday evening."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You can practise speaking on Tuesday evening.",
+                "feedback": "Tuesday conflicts with work: **You can practise speaking on Thursday instead.**"
+              },
+              {
+                "pattern": "Cancel your Wednesday meeting with Alex.",
+                "feedback": "The Wednesday meeting is still confirmed: **Move your speaking practice to Thursday evening.**"
+              }
+            ],
+            "feedback_no_match": "For example: **You can practise speaking on Thursday instead.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Great. Can you tell me my next two steps in order?",
+          "audio": {
+            "text": "Great. Can you tell me my next two steps in order?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "summarise the revised steps",
+            "required": true,
+            "accepted": [
+              "First, you're going to listen every morning. Then you're going to practise speaking on Thursday.",
+              "First, listen to a short story every day. After that, practise speaking on Thursday.",
+              "You're going to listen every morning, then practise speaking on Thursday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "First, practise on Tuesday. Then listen once a year.",
+                "feedback": "Thursday is the revised day: **You're going to listen every morning, then practise speaking on Thursday.**"
+              },
+              {
+                "pattern": "You can stop going to work.",
+                "feedback": "Keep the work shift and adapt the goal: **First, listen to a short story every day. After that, practise speaking on Thursday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **First, you're going to listen every morning. Then you're going to practise speaking on Thursday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thanks! My meeting on Wednesday stays the same, and I can practise on Thursday. That works.",
+          "audio": {
+            "text": "Thanks! My meeting on Wednesday stays the same, and I can practise on Thursday. That works.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a clear taught equivalent",
+          "response": "accept listed alternatives and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use scripted hint ladder"
+        }
+      ],
+      "success_criteria": [
+        "state a doable intention",
+        "distinguish confirmed Wednesday meeting",
+        "adjust Tuesday conflict",
+        "sequence next steps"
+      ],
+      "not_required": [
+        "future simple system",
+        "complex negotiations",
+        "advanced predictions"
+      ],
+      "can_do_rubric": {
+        "3": "Describes the goal, distinguishes the booked meeting and adapts a step with minimal support.",
+        "2": "Communicates essential plan and change with support.",
+        "1": "Needs repeated full models or confuses the agreed time and intended step.",
+        "0": "Cannot communicate a workable revised plan."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You kept the fixed meeting and moved only the flexible practice step."
+        ],
+        "improvement": [
+          {
+            "when": "arrangement vague",
+            "text": "Give the confirmed day and time."
+          },
+          {
+            "when": "change missing",
+            "text": "Explain which flexible step moves to another day."
+          }
+        ]
+      }
+    }
+  ]
+}

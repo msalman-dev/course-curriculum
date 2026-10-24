@@ -1,0 +1,601 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C25-L06",
+  "chapter_id": "A2-C25",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Helping a Friend Choose",
+  "learner_promise": "Compare two unfamiliar activities and justify one choice",
+  "micro_objective": "Compare two unfamiliar activities and justify one choice",
+  "estimated_minutes": 14,
+  "support_range": "S1-S5",
+  "target_language": {
+    "core": [],
+    "exposure": [
+      "No new core language"
+    ],
+    "recycled_language": [
+      "A1-C17: free-time activities and hobbies",
+      "A1-C26: short conversation follow-ups",
+      "A2-C01: simple opinions and reasons",
+      "A2-C23: suggesting and agreeing on social plans"
+    ]
+  },
+  "recycled_language": [
+    "A1-C17: free-time activities and hobbies",
+    "A1-C26: short conversation follow-ups",
+    "A2-C01: simple opinions and reasons",
+    "A2-C23: suggesting and agreeing on social plans"
+  ],
+  "completion": {
+    "title": "Chapter checkpoint complete",
+    "ability": "Compare two unfamiliar activities and justify one choice",
+    "recap": [
+      "read an unfamiliar review",
+      "interpret different reactions",
+      "compare and recommend"
+    ],
+    "next_preview": "Chapter 26 — Solving Payment and Service Problems",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two unfamiliar films, two different reactions",
+      "subtitle": "Use a short review and new listings to help someone choose.",
+      "body": "This is a new situation. Read the programme and one viewer’s review before deciding. Four short tasks and a Conversation Practice assess your choices; respond naturally in your own words.",
+      "id": "A2-C25-L06-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A weekend film guide and viewer review",
+      "eyebrow": "Transfer reading · new listings",
+      "context": "NEW AT HARBOUR HALL THIS WEEKEND: (A) Rooftop Colours — a 40-minute quiet film about a photographer finding beautiful colours around the city; gentle music and a slow story. (B) Weekend Beats — a 40-minute film about friends getting ready for a concert; funny moments, lively songs and a fast story.\n\nMaya’s review of an earlier film, A Walk in Paint: “I enjoy taking photos and watching quiet stories. A Walk in Paint was slow, but I was interested because the pictures were beautiful. My brother was bored by it. I don’t enjoy listening to very loud music.”",
+      "lines": [],
+      "image": {
+        "id": "a2-c25-l06-transfer",
+        "aspect": "3:2",
+        "brief": "Distinct original cinema lobby artwork. Two contrasting textless film posters: a calm colourful rooftop cityscape with a camera and a lively band rehearsal room. Maya reads a paper programme. No readable writing.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "id": "A2-C25-L06-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Read Maya’s review. Which answer correctly describes her reaction AND her brother’s?",
+      "options": [
+        {
+          "text": "Maya was bored by A Walk in Paint; her brother was interested.",
+          "correct": false,
+          "feedback": "You have reversed their reactions. Read who enjoyed the pictures."
+        },
+        {
+          "text": "Maya was interested in A Walk in Paint; her brother was bored.",
+          "correct": true,
+          "feedback": "Correct — Maya liked the beautiful pictures, while her brother was bored."
+        },
+        {
+          "text": "Both people were excited by the loud music in A Walk in Paint.",
+          "correct": false,
+          "feedback": "The review describes an earlier quiet film and two different reactions."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C25-L06-S03"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read the new listings. Which option has a faster story and lively songs?",
+      "options": [
+        {
+          "text": "Rooftop Colours.",
+          "correct": false,
+          "feedback": "It has gentle music and a slow story."
+        },
+        {
+          "text": "Neither film.",
+          "correct": false,
+          "feedback": "The music film is lively and fast."
+        },
+        {
+          "text": "Weekend Beats.",
+          "correct": true,
+          "feedback": "Right — its description says lively songs and a fast story."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C25-L06-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Complete a sentence about your own media preference.",
+      "mode": "words",
+      "items": [
+        "short",
+        "evening.",
+        "I",
+        "my",
+        "watching",
+        "because",
+        "films",
+        "fit",
+        "enjoy",
+        "they"
+      ],
+      "correct_orders": [
+        [
+          "I",
+          "enjoy",
+          "watching",
+          "short",
+          "films",
+          "because",
+          "they",
+          "fit",
+          "my",
+          "evening."
+        ]
+      ],
+      "feedback_correct": "Yes — **I enjoy watching short films because they fit my evening.**",
+      "feedback_incorrect": "Try again with this word order: **I enjoy watching short films because they fit my evening.**",
+      "id": "A2-C25-L06-S05"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Choose a film for Maya",
+      "prompt": "Based on the review and listings, write a short recommendation to Maya. Name the best film and explain why it matches her preferences.",
+      "secondary_text": null,
+      "accepted": [
+        "I’d recommend Rooftop Colours because you enjoy photography and quiet stories.",
+        "I think you would like Rooftop Colours because it has gentle music and beautiful pictures.",
+        "You should choose Rooftop Colours because you like calm films, not loud music."
+      ],
+      "near_misses": [
+        {
+          "pattern": "You should see Weekend Beats because I like loud music.",
+          "feedback": "The recommendation is for Maya, who dislikes loud music."
+        },
+        {
+          "pattern": "Rooftop Colours is good.",
+          "feedback": "Add a reason from the review: quiet story, gentle music or beautiful pictures."
+        }
+      ],
+      "feedback_success": "Clear message and a relevant reason.",
+      "feedback_no_match": "One possible response: **I’d recommend Rooftop Colours because you enjoy photography and quiet stories.**",
+      "allow_retry": false,
+      "support": {
+        "kind": "keywords",
+        "text": "Rooftop Colours · calm / pictures / photography · because"
+      },
+      "id": "A2-C25-L06-S06"
+    },
+    {
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Now use all four skills together",
+      "explanation": "Say what you enjoy, ask Maya about her preference, recognise why she and her brother reacted differently, and recommend the option that fits her tastes.",
+      "examples": [
+        {
+          "text": "I enjoy watching quiet films.",
+          "audio": {
+            "text": "I enjoy watching quiet films.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "enjoy",
+            "watching"
+          ]
+        },
+        {
+          "text": "I’d recommend Rooftop Colours because you like photography.",
+          "audio": {
+            "text": "I’d recommend Rooftop Colours because you like photography.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "recommend",
+            "because"
+          ]
+        }
+      ],
+      "id": "A2-C25-L06-S07"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: Helping a Friend Choose",
+      "scenario_id": "A2-C25-AI-02",
+      "useful_language": [],
+      "id": "A2-C25-L06-S08"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C25-AI-02",
+      "id": "A2-C25-L06-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C25-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "A new weekend programme",
+      "situation": "Independent transfer: learner reads two previously unseen film listings at Harbour Hall and Maya’s review of an earlier quiet film. Maya was interested; her brother was bored by that same earlier film. Learner must describe own media tastes, ask a relevant follow-up, interpret their contrasting reactions and compare both options before recommending a film that matches Maya’s preferences. No reuse of arts-club drawing table practice.",
+      "learner_role": "Friend advising Maya on two new weekend films",
+      "goal": "Explain own preference, ask Maya a real follow-up, distinguish her reaction from her brother’s and recommend a fitting unfamiliar film with a concrete comparative reason.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "Viewer who enjoys photography and quiet stories; dislikes loud music"
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "I like / love / enjoy ...ing",
+        "I don’t enjoy ...ing",
+        "I was bored / excited",
+        "It was boring / exciting",
+        "I think ...",
+        "I agree / I see, but ...",
+        "Why do you like ...?",
+        "Do you enjoy ...?",
+        "I’d recommend ... because ..."
+      ],
+      "forbidden_topics": [
+        "unrestricted generative chat",
+        "complex film criticism or specialist genre labels",
+        "untaught advanced language"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "I’m choosing a new film at Harbour Hall. We have Rooftop Colours and Weekend Beats. What do you enjoy watching, and why?",
+          "audio": {
+            "text": "I’m choosing a new film at Harbour Hall. We have Rooftop Colours and Weekend Beats. What do you enjoy watching, and why?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "express a personal media preference with reason",
+            "required": true,
+            "accepted": [
+              "I enjoy watching short films because I can finish the story in one evening.",
+              "I like watching quiet films because I enjoy relaxing.",
+              "I love watching funny films because they make me laugh."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I enjoy watch films.",
+                "feedback": "Use watching after enjoy."
+              },
+              {
+                "pattern": "Films.",
+                "feedback": "Add a clear preference and a reason."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I enjoy watching short films because I can finish the story in one evening.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Thanks! My review says I was interested in the quiet photography film, but my brother was bored. What would you ask to understand my taste?",
+          "audio": {
+            "text": "Thanks! My review says I was interested in the quiet photography film, but my brother was bored. What would you ask to understand my taste?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask a meaningful follow-up about Maya tastes",
+            "required": true,
+            "accepted": [
+              "Do you enjoy watching quiet films more than lively films?",
+              "Why did you enjoy Rooftop Colours?",
+              "Do you like listening to gentle music in a film?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Are you a rooftop?",
+                "feedback": "Ask about Maya’s media taste or reaction."
+              },
+              {
+                "pattern": "Do you have a dog?",
+                "feedback": "Ask a relevant question about the choice."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **Do you enjoy watching quiet films more than lively films?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "I liked the beautiful pictures in A Walk in Paint, and I enjoy calm stories. My brother was bored because he likes fast music and lots of action.",
+          "audio": {
+            "text": "I liked the beautiful pictures in A Walk in Paint, and I enjoy calm stories. My brother was bored because he likes fast music and lots of action.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "interpret different viewer reactions accurately",
+            "required": true,
+            "accepted": [
+              "You were interested because of the pictures, but your brother was bored because he prefers fast stories.",
+              "I see. You liked the quiet film, but your brother thought it was boring.",
+              "So A Walk in Paint was interesting for you, but boring for your brother."
+            ],
+            "near_misses": [
+              {
+                "pattern": "You were bored and your brother was excited by A Walk in Paint.",
+                "feedback": "That reverses the two reactions."
+              },
+              {
+                "pattern": "Both of you loved the same film.",
+                "feedback": "Maya liked it, but her brother was bored."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **You were interested because of the pictures, but your brother was bored because he prefers fast stories.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "That’s right. Can you compare the two new films and recommend one for me with a reason?",
+          "audio": {
+            "text": "That’s right. Can you compare the two new films and recommend one for me with a reason?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "compare both unfamiliar films and recommend one that matches Maya interests",
+            "required": true,
+            "accepted": [
+              "I’d recommend Rooftop Colours because it has gentle music and beautiful pictures; Weekend Beats has loud songs and a faster story.",
+              "Rooftop Colours is quieter than Weekend Beats, and you enjoy calm stories, so I’d recommend Rooftop Colours.",
+              "I think you should watch Rooftop Colours because you love photography. Weekend Beats is louder and faster."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I recommend Weekend Beats because I enjoy loud music.",
+                "feedback": "The choice should fit Maya’s quiet-film preference."
+              },
+              {
+                "pattern": "Watch Rooftop Colours.",
+                "feedback": "Compare the two options and give a personal reason connected to Maya’s tastes."
+              }
+            ],
+            "feedback_no_match": "Complete this step. For example: **I’d recommend Rooftop Colours because it has gentle music and beautiful pictures; Weekend Beats has loud songs and a faster story.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "respond in conversation",
+          "text": "Thank you. Rooftop Colours sounds like a good match for me. I’ll invite my brother to pick his own film!",
+          "audio": {
+            "text": "Thank you. Rooftop Colours sounds like a good match for me. I’ll invite my brother to pick his own film!",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "natural alternative expresses the same preference, reaction, follow-up or supported recommendation",
+          "response": "Accept clear meaning-equivalent A2 English, contractions and personal examples even if wording differs from authored examples."
+        },
+        {
+          "when": "learner has a near miss",
+          "response": "Briefly identify the unclear preference, reaction or reason. Retry only the missing move; never demand one exact wording."
+        }
+      ],
+      "success_criteria": [
+        "explain a media preference using an activity and a reason",
+        "ask a meaningful question about Maya’s entertainment preferences",
+        "correctly say Maya liked A Walk in Paint whereas her brother was bored",
+        "compare the two unseen films and recommend Rooftop Colours based on the review"
+      ],
+      "not_required": [
+        "perfect accent",
+        "professional review vocabulary",
+        "long answers"
+      ],
+      "can_do_rubric": {
+        "3": "Independently explains preferences, asks a relevant question and recommends a matching option with a clear reason; interprets a different reaction accurately.",
+        "2": "Communicates the essential preferences, follow-up, contrasting reaction and recommendation with minor support or successful repair.",
+        "1": "Gives a preference but omits a meaningful follow-up, confuses reactions or gives an unsupported recommendation after repeated prompts.",
+        "0": "Cannot communicate a relevant preference or make a supported recommendation."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You connected the recommendation to what the other person enjoys."
+        ],
+        "improvement": [
+          {
+            "when": "preference without reason",
+            "text": "Explain what you enjoy watching and why."
+          },
+          {
+            "when": "no follow-up question",
+            "text": "Ask Maya why she likes the film or which kind of music she prefers."
+          },
+          {
+            "when": "contrasting reactions reversed",
+            "text": "Maya enjoyed A Walk in Paint; her brother was bored by it."
+          },
+          {
+            "when": "unmatched choice or weak reason",
+            "text": "Choose based on Maya’s taste: Rooftop Colours has a quiet story and beautiful photos. Compare it with Weekend Beats."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "review_comprehension",
+        "screens": [
+          "A2-C25-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "listing_details",
+        "screens": [
+          "A2-C25-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "preference_form",
+        "screens": [
+          "A2-C25-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "supported_recommendation",
+        "screens": [
+          "A2-C25-L06-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C25-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C25-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can help someone choose",
+      "body": "You interpreted two reactions, asked about a preference and supported your recommendation with a reason."
+    },
+    "passed": {
+      "title": "You can describe tastes and make a recommendation",
+      "can_do_list": [
+        "Describe what you enjoy doing",
+        "Distinguish someone’s feeling from the cause",
+        "Ask about another person’s opinion",
+        "Recommend something that matches their interests"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 25"
+    },
+    "not_yet": {
+      "title": "Practise the part that needs another try",
+      "retry_targets": [
+        {
+          "when": "scored_screen A2-C25-L06-S03 incorrect",
+          "focus_card": "Maya enjoyed A Walk in Paint. Her brother was bored by it. Do not reverse the two people.",
+          "retry": "micro",
+          "cta": "Read the review again"
+        },
+        {
+          "when": "scored_screen A2-C25-L06-S04 incorrect",
+          "focus_card": "Weekend Beats has lively songs and a fast story; Rooftop Colours is calm.",
+          "retry": "micro",
+          "cta": "Check the listings again"
+        },
+        {
+          "when": "scored_screen A2-C25-L06-S05 incorrect",
+          "focus_card": "After enjoy, use the -ing form, then connect a simple reason with because.",
+          "retry": "micro",
+          "cta": "Try the preference again"
+        },
+        {
+          "when": "scored_screen A2-C25-L06-S06 incorrect",
+          "focus_card": "Match your suggestion to Maya’s review: photography, gentle music and quiet stories.",
+          "retry": "micro",
+          "cta": "Give a stronger reason"
+        },
+        {
+          "when": "learner_move express a personal media preference with reason did not match",
+          "focus_card": "I enjoy watching short films because I can finish the story in one evening.",
+          "retry": "part",
+          "cta": "Practise: express a personal media preference with reason"
+        },
+        {
+          "when": "learner_move ask a meaningful follow-up about Maya tastes did not match",
+          "focus_card": "Do you enjoy watching quiet films more than lively films?",
+          "retry": "part",
+          "cta": "Practise: ask a meaningful follow-up about Maya tastes"
+        },
+        {
+          "when": "learner_move interpret different viewer reactions accurately did not match",
+          "focus_card": "You were interested because of the pictures, but your brother was bored because he prefers fast stories.",
+          "retry": "part",
+          "cta": "Practise: interpret different viewer reactions accurately"
+        },
+        {
+          "when": "learner_move compare both unfamiliar films and recommend one that matches Maya interests did not match",
+          "focus_card": "I’d recommend Rooftop Colours because it has gentle music and beautiful pictures; Weekend Beats has loud songs and a faster story.",
+          "retry": "part",
+          "cta": "Practise: compare both unfamiliar films and recommend one that matches Maya interests"
+        }
+      ]
+    }
+  }
+}

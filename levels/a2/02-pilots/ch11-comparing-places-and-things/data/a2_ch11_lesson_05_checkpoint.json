@@ -1,0 +1,573 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C11-L05",
+  "chapter_id": "A2-C11",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Making a Better Choice",
+  "learner_promise": "Compare new options and recommend one with practical reasons.",
+  "micro_objective": "Use a new fact sheet and independent comparisons to choose a suitable study place.",
+  "estimated_minutes": 15,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C19: shopping prices and everyday objects",
+    "A1-C13: places, home and simple descriptions",
+    "A2-C10: comparing clothing options in familiar contexts",
+    "C11-L01: bigger, smaller, cheaper, more expensive, than",
+    "C11-L02: better, worse, more, less, the best option",
+    "C11-L03: quieter, faster, slower, not as ... as, the cheapest option"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Compare new options and recommend one with practical reasons.",
+    "recap": [
+      "Compare the facts",
+      "Give a reason",
+      "Choose a suitable option"
+    ],
+    "next_preview": "Chapter 12 — Describing a Neighbourhood and Community",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A2-C11-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Three new places, one important need",
+      "subtitle": "You need a quiet place to study at 7 p.m. Compare the real facts.",
+      "body": "Read a new fact sheet, answer the questions, then talk to Leo. The best choice must be quiet and open at seven."
+    },
+    {
+      "id": "A2-C11-L05-S02",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Community study options",
+      "title": "Choose an evening study place",
+      "context": "Today you and Leo need to study at 7 p.m. and would prefer somewhere quiet and reasonably priced.\n\nRiverside Room — free; 12-minute walk; quiet; closes at 6 p.m.\nStation Café — you must buy a £3 drink to use a table; 4-minute walk; noisy; closes at 9 p.m.\nMuseum Study Desk — entry £1; 7-minute walk; quiet; closes at 8 p.m.\n\nAll three places have free seats. Choose using both the closing time and noise level.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "I need a quiet place at seven this evening.",
+          "audio": {
+            "text": "I need a quiet place at seven this evening.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "image": {
+        "id": "a2-c11-l05-s02-situation",
+        "aspect": "3:2",
+        "brief": "An illustrated street view with three distinct study places: a community room, a noisy café with people, and a quiet museum reading area with desks; Leo holds a notebook. No visible sign text or prices. No text in the image.",
+        "characters": [
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A2-C11-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "READ THE FACT SHEET. Which place is both quiet and open at 7 p.m.?",
+      "options": [
+        {
+          "text": "Museum Study Desk.",
+          "correct": true,
+          "feedback": "Correct — quiet, and open until eight."
+        },
+        {
+          "text": "Riverside Room.",
+          "correct": false,
+          "feedback": "It is quiet, but it closes at six."
+        },
+        {
+          "text": "Station Café.",
+          "correct": false,
+          "feedback": "It stays open, but it is noisy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C11-L05-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which option is the shortest walk?",
+      "options": [
+        {
+          "text": "Station Café.",
+          "correct": true,
+          "feedback": "Yes — it is four minutes away."
+        },
+        {
+          "text": "Museum Study Desk.",
+          "correct": false,
+          "feedback": "It is seven minutes away."
+        },
+        {
+          "text": "Riverside Room.",
+          "correct": false,
+          "feedback": "It is twelve minutes away."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C11-L05-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build an accurate comparison of minimum study costs.",
+      "mode": "words",
+      "items": [
+        "desk",
+        "than",
+        "The",
+        "is",
+        "Station",
+        "museum",
+        "cheaper",
+        "Café."
+      ],
+      "correct_orders": [
+        [
+          "The",
+          "museum",
+          "desk",
+          "is",
+          "cheaper",
+          "than",
+          "Station",
+          "Café."
+        ]
+      ],
+      "feedback_correct": "Exactly: **The museum desk is cheaper than Station Café.**",
+      "feedback_incorrect": "The natural order is **The museum desk is cheaper than Station Café.**"
+    },
+    {
+      "id": "A2-C11-L05-S06",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which is the cheapest place, even though it closes too early?",
+      "options": [
+        {
+          "text": "Riverside Room.",
+          "correct": true,
+          "feedback": "Yes — it is free, but closes at six."
+        },
+        {
+          "text": "Museum Study Desk.",
+          "correct": false,
+          "feedback": "That costs one pound, so it is not cheapest."
+        },
+        {
+          "text": "Station Café.",
+          "correct": false,
+          "feedback": "Tea there costs three pounds."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A2-C11-L05-S07",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: choose a place for tonight",
+      "scenario_id": "A2-C11-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A2-C11-L05-S08",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A2-C11-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C11-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Early",
+      "title": "Choosing an evening study space",
+      "situation": "At 7 p.m., compare Riverside Room (free, closes six, quiet), Station Café (minimum £3, closes nine, noisy, four-minute walk) and Museum Study Desk (£1, closes eight, quiet, seven-minute walk). The learner must use facts, not a model script.",
+      "learner_role": "A learner deciding where to study with Leo.",
+      "goal": "Choose a quiet place open at seven and defend the choice when Leo mentions the closer café.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A familiar study partner helping make a practical decision."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "cheaper than",
+        "more expensive than",
+        "quieter than",
+        "not as quiet as",
+        "faster to get to",
+        "better for",
+        "the best option",
+        "because"
+      ],
+      "forbidden_topics": [
+        "complex investment or finance advice",
+        "unrestricted general AI chat",
+        "advanced abstract argument"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "At Station Café, you must buy a three-pound drink to use a table. The museum costs one pound to enter. Which is cheaper?",
+          "audio": {
+            "text": "At Station Café, you must buy a three-pound drink to use a table. The museum costs one pound to enter. Which is cheaper?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "compare the checkpoint prices",
+            "required": true,
+            "accepted": [
+              "The museum desk is cheaper than Station Café.",
+              "Station Café is more expensive than the museum desk.",
+              "The museum desk costs less than Station Café."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Station Café is cheaper than the museum desk.",
+                "feedback": "Station costs £3: **The museum desk is cheaper than Station Café.**"
+              },
+              {
+                "pattern": "They cost the same amount.",
+                "feedback": "They cost £1 and £3: **The museum desk costs less than Station Café.**"
+              }
+            ],
+            "feedback_no_match": "For example: **The museum desk is cheaper than Station Café.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Riverside Room is free and quiet. Can we study there at seven?",
+          "audio": {
+            "text": "Riverside Room is free and quiet. Can we study there at seven?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify an unsuitable closing time",
+            "required": true,
+            "accepted": [
+              "No, Riverside Room closes at six.",
+              "It is quiet, but it closes before seven.",
+              "Riverside is free, but it is closed at seven."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, it stays open until eight.",
+                "feedback": "That is the museum: **No, Riverside Room closes at six.**"
+              },
+              {
+                "pattern": "Riverside is open at seven.",
+                "feedback": "It closes at six: **Riverside is free, but it is closed at seven.**"
+              }
+            ],
+            "feedback_no_match": "For example: **No, Riverside Room closes at six.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Station Café is noisy. The museum desk is quiet. How do they compare?",
+          "audio": {
+            "text": "Station Café is noisy. The museum desk is quiet. How do they compare?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "compare the checkpoint noise levels",
+            "required": true,
+            "accepted": [
+              "The museum desk is quieter than Station Café.",
+              "Station Café is not as quiet as the museum desk.",
+              "The museum is better for quiet study than Station Café."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Station Café is quieter than the museum.",
+                "feedback": "The café is noisy: **The museum desk is quieter than Station Café.**"
+              },
+              {
+                "pattern": "The two places are equally quiet.",
+                "feedback": "The fact sheet says different things: **Station Café is not as quiet as the museum desk.**"
+              }
+            ],
+            "feedback_no_match": "For example: **The museum desk is quieter than Station Café.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "So which place is the best option for our study session at seven? Tell me why.",
+          "audio": {
+            "text": "So which place is the best option for our study session at seven? Tell me why.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "recommend with two relevant facts",
+            "required": true,
+            "accepted": [
+              "Museum Study Desk is the best option because it is quiet and open until eight.",
+              "I choose the museum desk because it is quiet and open at seven.",
+              "The museum desk is better for us because it is quiet and closes at eight."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Riverside Room is best because it is free.",
+                "feedback": "It closes before seven: **I choose the museum desk because it is quiet and open at seven.**"
+              },
+              {
+                "pattern": "Station Café is best because it is quiet.",
+                "feedback": "Station Café is noisy: **The museum desk is better for us because it is quiet and closes at eight.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Museum Study Desk is the best option because it is quiet and open until eight.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Station Café is only four minutes away. The museum is seven minutes away. Does that change your choice?",
+          "audio": {
+            "text": "Station Café is only four minutes away. The museum is seven minutes away. Does that change your choice?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "keep or revise a reasoned choice",
+            "required": true,
+            "accepted": [
+              "Station Café is faster to get to, but the museum is quieter.",
+              "The café is faster to get to, but the museum is better for quiet study.",
+              "No. I still choose the museum because it is quieter."
+            ],
+            "near_misses": [
+              {
+                "pattern": "The museum is a shorter walk than Station Café.",
+                "feedback": "Four minutes is shorter than seven: **Station Café is faster to get to, but the museum is quieter.**"
+              },
+              {
+                "pattern": "Station Café is quieter, so I change my choice.",
+                "feedback": "Station is noisy: **No. I still choose the museum because it is quieter.**"
+              }
+            ],
+            "feedback_no_match": "For example: **Station Café is faster to get to, but the museum is quieter.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good choice. Let’s meet at the museum desk!",
+          "audio": {
+            "text": "Good choice. Let’s meet at the museum desk!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another accurate, taught expression",
+          "response": "accept authored matching variants and continue"
+        },
+        {
+          "when": "learner needs help",
+          "response": "use the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "compare the checkpoint prices",
+        "identify an unsuitable closing time",
+        "compare the checkpoint noise levels",
+        "recommend with two relevant facts",
+        "keep or revise a reasoned choice"
+      ],
+      "not_required": [
+        "productive superlative paradigms",
+        "unfamiliar abstract adjectives",
+        "complex conditional arguments"
+      ],
+      "can_do_rubric": {
+        "3": "Learner compares multiple relevant facts and makes a supported recommendation independently.",
+        "2": "Learner reaches a reasonable choice with limited hints or self-correction.",
+        "1": "Comparisons or reasons are largely modelled and the choice remains unclear.",
+        "0": "Learner cannot make a justified comparison or choice."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You compared the options using facts and explained your choice."
+        ],
+        "improvement": [
+          {
+            "when": "price comparison is incorrect",
+            "text": "Check which option costs less."
+          },
+          {
+            "when": "the reason is missing",
+            "text": "Support your choice with one fact about the options."
+          },
+          {
+            "when": "the choice ignores a stated need",
+            "text": "Read the person’s priority before you recommend an option."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C11-L05-S04",
+          "A2-C11-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C11-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C11-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C11-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C11-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can choose the best option for a need",
+      "body": "You compared real facts and made a recommendation that meets the time and noise requirements."
+    },
+    "passed": {
+      "title": "You can compare everyday options",
+      "can_do_list": [
+        "Compare prices using than",
+        "Explain better/worse for a purpose",
+        "Compare quietness and convenience",
+        "Recommend an option using evidence"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 11"
+    },
+    "not_yet": {
+      "title": "Practise the comparison you need",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C11-L05-S03 incorrect",
+          "focus_card": "Museum Study Desk.",
+          "retry": "micro",
+          "cta": "Read the opening times and noise level again"
+        },
+        {
+          "when": "learner_move compare the checkpoint prices did not match",
+          "focus_card": "The museum desk is cheaper than Station Café.",
+          "retry": "part",
+          "cta": "Practise compare the checkpoint prices"
+        },
+        {
+          "when": "learner_move identify an unsuitable closing time did not match",
+          "focus_card": "No, Riverside Room closes at six.",
+          "retry": "part",
+          "cta": "Practise identify an unsuitable closing time"
+        },
+        {
+          "when": "learner_move compare the checkpoint noise levels did not match",
+          "focus_card": "The museum desk is quieter than Station Café.",
+          "retry": "part",
+          "cta": "Practise compare the checkpoint noise levels"
+        },
+        {
+          "when": "learner_move recommend with two relevant facts did not match",
+          "focus_card": "Museum Study Desk is the best option because it is quiet and open until eight.",
+          "retry": "part",
+          "cta": "Practise recommend with two relevant facts"
+        },
+        {
+          "when": "learner_move keep or revise a reasoned choice did not match",
+          "focus_card": "Station Café is faster to get to, but the museum is quieter.",
+          "retry": "part",
+          "cta": "Practise keep or revise a reasoned choice"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C11-L01",
+  "chapter_id": "A1-C11",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Talking About Food You Like",
+  "learner_promise": "Learn useful food words and say what you like or do not like.",
+  "micro_objective": "Recognise six common foods and use I like..., I don't like..., and Do you like...?",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "bread",
+      "rice",
+      "chicken",
+      "cheese",
+      "apple",
+      "banana",
+      "I like...",
+      "I don't like...",
+      "Do you like...?",
+      "Yes, I do.",
+      "No, I don't."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Do you...?",
+    "Yes, I do.",
+    "No, I don't."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can name common foods and say what you like or do not like.",
+    "recap": [
+      "I like rice.",
+      "I don't like bananas.",
+      "Do you like apples?",
+      "Yes, I do. / No, I don't."
+    ],
+    "next_preview": "Next: talk about breakfast, lunch, and dinner.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C11-L01-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 11 · Lesson 1",
+      "title": "Talking About Food You Like",
+      "subtitle": "Meet six useful foods and use them to talk about your preferences.",
+      "image": {
+        "id": "a1-c11-l01-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo at a casual table with six clearly visible everyday foods: bread, rice, chicken, cheese, apples, and bananas. Keep each food visually distinct and easy to recognise on a small screen. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Meet food words in context",
+        "Say what you like and do not like",
+        "Ask another person about a food"
+      ]
+    },
+    {
+      "id": "A1-C11-L01-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Food on the table",
+      "instruction": "Listen to Maya and Leo talk about a few foods.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I like rice and chicken.",
+          "audio": {
+            "text": "I like rice and chicken.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "rice",
+            "chicken"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I like bread and cheese.",
+          "audio": {
+            "text": "I like bread and cheese.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "bread",
+            "cheese"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Do you like chicken?",
+          "audio": {
+            "text": "Do you like chicken?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Do you like"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C11-L01-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which food do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "cheese",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "cheese",
+          "correct": true,
+          "feedback": "Yes. You heard **cheese**."
+        },
+        {
+          "text": "bread",
+          "correct": false,
+          "feedback": "You heard **cheese**."
+        },
+        {
+          "text": "rice",
+          "correct": false,
+          "feedback": "You heard **cheese**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C11-L01-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which two foods does Leo mention?",
+      "options": [
+        {
+          "text": "bread and cheese",
+          "correct": true,
+          "feedback": "Correct. Leo says **bread and cheese**."
+        },
+        {
+          "text": "rice and chicken",
+          "correct": false,
+          "feedback": "Maya mentions rice and chicken."
+        },
+        {
+          "text": "apple and banana",
+          "correct": false,
+          "feedback": "Leo says **bread and cheese**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "I like bread and cheese.",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A1-C11-L01-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Two common fruits",
+      "target": {
+        "text": "apple · banana",
+        "audio": {
+          "text": "apple, banana",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "two common fruits",
+      "example": {
+        "text": "I like apples and bananas.",
+        "audio": {
+          "text": "I like apples and bananas.",
+          "speaker": "mia"
+        }
+      },
+      "note": "You may hear **apple/apples** and **banana/bananas** depending on whether we mean one fruit or the food in general.",
+      "image": {
+        "id": "a1-c11-l01-s05-fruit",
+        "aspect": "1:1",
+        "brief": "A clear simple still life with one red apple and one yellow banana on a light background. No text in the image.",
+        "characters": []
+      }
+    },
+    {
+      "id": "A1-C11-L01-S06",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Like or don't like?",
+      "items": [
+        {
+          "label": "positive",
+          "text": "I like chicken.",
+          "audio": {
+            "text": "I like chicken.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "label": "negative",
+          "text": "I don't like cheese.",
+          "audio": {
+            "text": "I don't like cheese.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "note": "Use **I like...** for a positive preference and **I don't like...** for a negative preference."
+    },
+    {
+      "id": "A1-C11-L01-S07",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What does Mia not like?",
+      "stimulus": {
+        "audio": {
+          "text": "I like rice, but I don't like bananas.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "bananas",
+          "correct": true,
+          "feedback": "Correct. Mia says **I don't like bananas.**"
+        },
+        {
+          "text": "rice",
+          "correct": false,
+          "feedback": "Mia says she likes rice."
+        },
+        {
+          "text": "cheese",
+          "correct": false,
+          "feedback": "Mia does not mention cheese."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C11-L01-S08",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say one food you like",
+      "situation": "Use a real or imaginary preference.",
+      "partner": {
+        "audio": {
+          "text": "What food do you like?",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Choose one food from the lesson.",
+      "support": {
+        "kind": "frame",
+        "text": "I like ___."
+      },
+      "secondary_text": "Use bread, rice, chicken, cheese, apples, or bananas.",
+      "accepted": [
+        "I like bread.",
+        "I like rice.",
+        "I like chicken.",
+        "I like cheese.",
+        "I like apples.",
+        "I like bananas."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Rice.",
+          "feedback": "Use a full sentence: **I like rice.**"
+        }
+      ],
+      "feedback_success": "Good. You said one thing you like.",
+      "feedback_no_match": "Try: **I like rice.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C11-L01-S09",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Ask and answer about food",
+      "situation": "You and Maya compare simple food preferences.",
+      "goal": "Answer one question, then ask Maya about another food.",
+      "phrase_bank": [
+        "Yes, I do.",
+        "No, I don't.",
+        "I like...",
+        "I don't like...",
+        "Do you like...?"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Do you like rice?",
+          "audio": {
+            "text": "Do you like rice?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer rice preference",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "No, I don't.",
+              "Yes, I do. I like rice.",
+              "No, I don't. I don't like rice."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about apples",
+            "required": true,
+            "accepted": [
+              "Do you like apples?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "You like apples?",
+                "feedback": "Use the full question: **Do you like apples?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Do you like apples?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked and answered about food preferences.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

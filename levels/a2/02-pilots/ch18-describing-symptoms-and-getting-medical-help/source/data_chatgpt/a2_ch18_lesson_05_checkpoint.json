@@ -1,0 +1,576 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A2-C18-L05",
+  "chapter_id": "A2-C18",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Getting Help for a Health Problem",
+  "learner_promise": "Describe a new symptom, state its duration, confirm a changed appointment and follow simple written directions.",
+  "micro_objective": "Describe a new symptom, state its duration, confirm a changed appointment and follow simple written directions.",
+  "estimated_minutes": 11,
+  "support_range": "S5",
+  "target_language": {
+    "core": [],
+    "exposure": [],
+    "recycled_language": [
+      "A2-C18-L01: stomachache and pain",
+      "A2-C18-L02: since Monday",
+      "A2-C18-L03: appointment, checking time, medicine label, rest",
+      "A2-C18-L04: checking instructions and asking follow-up questions"
+    ]
+  },
+  "recycled_language": [
+    "A2-C18-L01: stomachache and pain",
+    "A2-C18-L02: since Monday",
+    "A2-C18-L03: appointment, checking time, medicine label, rest",
+    "A2-C18-L04: checking instructions and asking follow-up questions"
+  ],
+  "completion": {
+    "title": "Chapter complete",
+    "ability": "Describe a new symptom, state its duration, confirm a changed appointment and follow simple written directions.",
+    "recap": [
+      "Say what is wrong",
+      "Explain duration",
+      "Confirm next steps"
+    ],
+    "next_preview": "Chapter 19",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A different health problem",
+      "subtitle": "Getting Help for a Health Problem",
+      "body": "Today is Thursday. You need a Friday appointment at Harbour Clinic. You have had a stomachache since Monday. Read the original appointment note, then listen to the voice message: the appointment time has changed. Use the new time when you speak to the clinic.",
+      "id": "A2-C18-L05-S01"
+    },
+    {
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Harbour Clinic · Thursday",
+      "title": "Your information",
+      "context": "Your symptom: stomachache. Starting day: Monday. Original booking: Friday at 11:30. Printed clinic note: Rest today and check the medicine label. IMPORTANT: A new voice message changes the appointment time. Listen before you answer.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Your appointment time may have changed. Please listen to the clinic message.",
+          "audio": null
+        }
+      ],
+      "image": {
+        "id": "a2-c18-l05-s02-clinic-note",
+        "aspect": "3:2",
+        "brief": "An adult learner at a kitchen table with a phone, a closed blank appointment card and a glass of water. Maya sits nearby. The card has no writing or numbers. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      },
+      "id": "A2-C18-L05-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen to the clinic message. What is the NEW appointment time?",
+      "options": [
+        {
+          "text": "Friday at 10:15.",
+          "correct": true,
+          "feedback": "Correct. The voicemail changes eleven thirty to ten fifteen."
+        },
+        {
+          "text": "Friday at 11:30.",
+          "correct": false,
+          "feedback": "That is the original time in the written note, not the update."
+        },
+        {
+          "text": "Thursday at 10:15.",
+          "correct": false,
+          "feedback": "The day remains Friday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Hello. This is Leo from Harbour Clinic. Your Friday appointment was at eleven thirty. It is now at ten fifteen on Friday. Please come at ten fifteen.",
+          "speaker": "leo"
+        }
+      },
+      "id": "A2-C18-L05-S03"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence correctly gives the starting day of the stomachache?",
+      "options": [
+        {
+          "text": "I've had a stomachache since Monday.",
+          "correct": true,
+          "feedback": "Correct — since gives the starting day."
+        },
+        {
+          "text": "I've had a cough for two days.",
+          "correct": false,
+          "feedback": "That is a different problem from earlier practice."
+        },
+        {
+          "text": "I have a stomachache since Friday.",
+          "correct": false,
+          "feedback": "The problem began Monday, not Friday."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L05-S04"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build a useful question about instructions.",
+      "mode": "words",
+      "items": [
+        "need",
+        "to",
+        "check",
+        "the",
+        "label?",
+        "Do",
+        "I"
+      ],
+      "correct_orders": [
+        [
+          "Do",
+          "I",
+          "need",
+          "to",
+          "check",
+          "the",
+          "label?"
+        ]
+      ],
+      "feedback_correct": "Exactly: **Do I need to check the label?**",
+      "feedback_incorrect": "The natural order is **Do I need to check the label?**",
+      "id": "A2-C18-L05-S05"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "The printed note says “Rest today and check the medicine label.” What should you do with these instructions?",
+      "options": [
+        {
+          "text": "Repeat the two instructions and ask if you are unsure.",
+          "correct": true,
+          "feedback": "Right — confirm the directions rather than guessing."
+        },
+        {
+          "text": "Change the medicine amount yourself.",
+          "correct": false,
+          "feedback": "Do not change medicine instructions."
+        },
+        {
+          "text": "Ignore the label because you have an appointment.",
+          "correct": false,
+          "feedback": "The note tells you to check the label."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "A2-C18-L05-S06"
+    },
+    {
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Conversation Practice: speak to Harbour Clinic",
+      "scenario_id": "A2-C18-AI-02",
+      "useful_language": [],
+      "id": "A2-C18-L05-S07"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A2-C18-AI-02",
+      "id": "A2-C18-L05-S08"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A2-C18-AI-02",
+      "mode": "checkpoint",
+      "band": "A2-Mid",
+      "title": "A changed appointment at Harbour Clinic",
+      "situation": "You have had a stomachache since Monday. Today is Thursday. A written appointment note originally says Friday 11:30, but an audio update changes the visit to Friday 10:15. The printed instructions say rest today and check the medicine label.",
+      "learner_role": "Patient asking for help and checking instructions",
+      "goal": "Explain the symptom and its duration, identify the changed appointment time, repeat the written note, and ask a follow-up.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Clinic nurse who helps with appointments and explains written clinic instructions."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "stomachache",
+        "since Monday",
+        "Friday",
+        "ten fifteen",
+        "rest today",
+        "medicine label",
+        "pharmacy",
+        "Do I need to ...?"
+      ],
+      "forbidden_topics": [
+        "diagnosing illness",
+        "personal medical treatment decisions",
+        "unrestricted AI conversation",
+        "medicine dosage changes",
+        "advanced present-perfect grammar"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Hello, this is Leo from Harbour Clinic. What would you like help with?",
+          "audio": {
+            "text": "Hello, this is Leo from Harbour Clinic. What would you like help with?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "describe the stomachache",
+            "required": true,
+            "accepted": [
+              "I have a stomachache.",
+              "My stomach hurts.",
+              "I have pain in my stomach."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I have a cough.",
+                "feedback": "Use the symptom in your note: **I have a stomachache.**"
+              },
+              {
+                "pattern": "I have a jacket problem.",
+                "feedback": "You are calling about your stomach: **My stomach hurts.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I have a stomachache.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Thank you. How long have you had that problem?",
+          "audio": {
+            "text": "Thank you. How long have you had that problem?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain when the problem began",
+            "required": true,
+            "accepted": [
+              "I've had a stomachache since Monday.",
+              "My stomachache started on Monday.",
+              "I have had stomach pain since Monday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I have had it since Thursday.",
+                "feedback": "Thursday is today; the problem began Monday: **My stomachache started on Monday.**"
+              },
+              {
+                "pattern": "I've had a stomachache for Monday.",
+                "feedback": "Use since with the day: **I've had a stomachache since Monday.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I've had a stomachache since Monday.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "I see you received a message changing your Friday appointment. Can you tell me the new time?",
+          "audio": {
+            "text": "I see you received a message changing your Friday appointment. Can you tell me the new time?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the updated appointment",
+            "required": true,
+            "accepted": [
+              "It is on Friday at ten fifteen.",
+              "Friday at ten fifteen, thank you.",
+              "My appointment is at ten fifteen on Friday."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Friday at eleven thirty.",
+                "feedback": "That was the old time: **It is on Friday at ten fifteen.**"
+              },
+              {
+                "pattern": "Thursday at ten fifteen.",
+                "feedback": "The appointment is on Friday: **Friday at ten fifteen, thank you.**"
+              }
+            ],
+            "feedback_no_match": "For example: **It is on Friday at ten fifteen.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Your printed clinic note says: rest today and check the medicine label. Could you repeat those directions?",
+          "audio": {
+            "text": "Your printed clinic note says: rest today and check the medicine label. Could you repeat those directions?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "repeat the written instructions",
+            "required": true,
+            "accepted": [
+              "I need to rest today and check the medicine label.",
+              "Rest today and check the label.",
+              "The note says to rest today and check the medicine label."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I need to take four tablets today.",
+                "feedback": "Do not add directions: **Rest today and check the label.**"
+              },
+              {
+                "pattern": "The note says to rest tomorrow.",
+                "feedback": "The note says today: **I need to rest today and check the medicine label.**"
+              }
+            ],
+            "feedback_no_match": "For example: **I need to rest today and check the medicine label.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Good. Do you have one question about what to do?",
+          "audio": {
+            "text": "Good. Do you have one question about what to do?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask a clear follow-up",
+            "required": true,
+            "accepted": [
+              "Do I need to call the pharmacy if I have a question?",
+              "Do I need to read the label again?",
+              "Should I check the instructions with the pharmacy?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "I am going to buy a coat.",
+                "feedback": "Ask about the directions: **Do I need to read the label again?**"
+              },
+              {
+                "pattern": "I will take extra medicine.",
+                "feedback": "Do not change the instructions; ask: **Should I check the instructions with the pharmacy?**"
+              }
+            ],
+            "feedback_no_match": "For example: **Do I need to call the pharmacy if I have a question?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "respond in conversation",
+          "text": "Yes, please ask the pharmacist or clinic if anything on the label is unclear. We will see you Friday. Goodbye.",
+          "audio": {
+            "text": "Yes, please ask the pharmacist or clinic if anything on the label is unclear. We will see you Friday. Goodbye.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner gives a different correct taught response",
+          "response": "accept listed variants and continue"
+        },
+        {
+          "when": "learner needs support",
+          "response": "apply the scripted support ladder"
+        }
+      ],
+      "success_criteria": [
+        "describe the stomachache",
+        "explain when the problem began",
+        "confirm the updated appointment",
+        "repeat the written instructions",
+        "ask a clear follow-up"
+      ],
+      "not_required": [
+        "diagnostic interpretations",
+        "specific medicine or dose changes"
+      ],
+      "can_do_rubric": {
+        "3": "The learner reports the symptom and duration, confirms the arrangement, and accurately follows or checks instructions independently.",
+        "2": "The learner handles the main task with a hint or self-correction.",
+        "1": "The learner needs full models for several important details.",
+        "0": "The learner cannot communicate the problem or understand the next step."
+      },
+      "feedback_examples": {
+        "strength": [
+          "You correctly explained your problem, used the new time and checked the instructions."
+        ],
+        "improvement": [
+          {
+            "when": "symptom unclear",
+            "text": "Name the problem clearly before adding detail."
+          },
+          {
+            "when": "time unclear",
+            "text": "Repeat the day and clock time to check the appointment."
+          },
+          {
+            "when": "instructions unclear",
+            "text": "Ask a short follow-up or repeat the written directions."
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A2-C18-L05-S04",
+          "A2-C18-L05-S06"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A2-C18-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A2-C18-L05-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A2-C18-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A2-C18-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "You can organise simple medical help",
+      "body": "You described your symptoms and duration, checked the changed appointment, and confirmed the instructions without guessing."
+    },
+    "passed": {
+      "title": "You handled a short clinic conversation",
+      "can_do_list": [
+        "State a symptom and duration",
+        "Confirm a new appointment time",
+        "Repeat written directions",
+        "Ask one follow-up question"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 18"
+    },
+    "not_yet": {
+      "title": "Practise the missing step",
+      "retry_targets": [
+        {
+          "when": "critical_screen A2-C18-L05-S03 incorrect",
+          "focus_card": "Friday at ten fifteen.",
+          "retry": "micro",
+          "cta": "Listen for the new appointment time"
+        },
+        {
+          "when": "learner_move describe the stomachache did not match",
+          "focus_card": "I have a stomachache.",
+          "retry": "part",
+          "cta": "Practise: describe the stomachache"
+        },
+        {
+          "when": "learner_move explain when the problem began did not match",
+          "focus_card": "I've had a stomachache since Monday.",
+          "retry": "part",
+          "cta": "Practise: explain when the problem began"
+        },
+        {
+          "when": "learner_move confirm the updated appointment did not match",
+          "focus_card": "It is on Friday at ten fifteen.",
+          "retry": "part",
+          "cta": "Practise: confirm the updated appointment"
+        },
+        {
+          "when": "learner_move repeat the written instructions did not match",
+          "focus_card": "I need to rest today and check the medicine label.",
+          "retry": "part",
+          "cta": "Practise: repeat the written instructions"
+        },
+        {
+          "when": "learner_move ask a clear follow-up did not match",
+          "focus_card": "Do I need to call the pharmacy if I have a question?",
+          "retry": "part",
+          "cta": "Practise: ask a clear follow-up"
+        }
+      ]
+    }
+  }
+}

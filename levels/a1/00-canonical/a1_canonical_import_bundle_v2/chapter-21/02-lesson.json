@@ -1,0 +1,279 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C21-L02",
+  "chapter_id": "A1-C21",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Saying You Feel Unwell",
+  "learner_promise": "Say simply that you have a cold or do not feel well.",
+  "micro_objective": "Use I have a cold, I don't feel well, and I feel sick.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "cold",
+      "I have a cold.",
+      "I don't feel well.",
+      "I feel sick."
+    ],
+    "exposure": [
+      "Are you okay?"
+    ]
+  },
+  "recycled_language": [
+    "fine",
+    "tired"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say simply that you feel unwell.",
+    "recap": [
+      "I have a cold.",
+      "I don't feel well.",
+      "I feel sick."
+    ],
+    "next_preview": "Next: ask and answer What's wrong?",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C21-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 21 · Lesson 2",
+      "title": "Saying You Feel Unwell",
+      "subtitle": "Use a few simple phrases when the problem is more general.",
+      "image": {
+        "id": "a1-c21-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya sitting indoors looking mildly unwell with a tissue and a glass of water nearby, while Leo checks on her. Keep the scene non-graphic and calm. Use approved character references. No readable text. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Say I have a cold",
+        "Say I don't feel well",
+        "Say I feel sick"
+      ]
+    },
+    {
+      "id": "A1-C21-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Are you okay?",
+      "instruction": "Listen to Leo check on Maya.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Are you okay?",
+          "audio": {
+            "text": "Are you okay?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I don't feel well.",
+          "audio": {
+            "text": "I don't feel well.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "don't feel well"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Do you have a cold?",
+          "audio": {
+            "text": "Do you have a cold?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes. I have a cold.",
+          "audio": {
+            "text": "Yes. I have a cold.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "have a cold"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C21-L02-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A common simple illness",
+      "target": {
+        "text": "a cold",
+        "audio": {
+          "text": "a cold",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "a common minor illness that can affect your nose or throat",
+      "example": {
+        "text": "I have a cold.",
+        "audio": {
+          "text": "I have a cold.",
+          "speaker": "maya"
+        }
+      },
+      "note": "Here, **cold** means an illness, not low temperature."
+    },
+    {
+      "id": "A1-C21-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How does Alex feel?",
+      "stimulus": {
+        "audio": {
+          "text": "I don't feel well.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "unwell",
+          "correct": true,
+          "feedback": "Correct. Alex says **I don't feel well.**"
+        },
+        {
+          "text": "fine",
+          "correct": false,
+          "feedback": "Alex says he does not feel well."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L02-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence says you have a common cold illness?",
+      "options": [
+        {
+          "text": "I have a cold.",
+          "correct": true,
+          "feedback": "Yes. **I have a cold.**"
+        },
+        {
+          "text": "I am cold.",
+          "correct": false,
+          "feedback": "That means your body feels cold, not that you have the illness."
+        },
+        {
+          "text": "It is cold.",
+          "correct": false,
+          "feedback": "That can describe weather or temperature."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C21-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Keep the phrase together",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "I have a cold. I don't feel well.",
+        "audio": {
+          "text": "I have a cold. I don't feel well.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "chunking",
+        "marked_text": "I have a cold. | I don't feel well."
+      },
+      "tip": "Learn each one as a complete useful phrase.",
+      "record": true,
+      "accepted": [
+        "I have a cold. I don't feel well."
+      ],
+      "feedback_clear": "Good. The two phrases were clear.",
+      "near_misses": [
+        {
+          "pattern": "Cold. Not well.",
+          "feedback": "Use the full phrases: **I have a cold. I don't feel well.**"
+        }
+      ],
+      "feedback_no_match": "Say: **I have a cold. I don't feel well.**"
+    },
+    {
+      "id": "A1-C21-L02-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Say that you feel unwell",
+      "situation": "Use an imaginary health problem.",
+      "partner": {
+        "audio": {
+          "text": "Are you okay?",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Choose one simple answer.",
+      "support": {
+        "kind": "options",
+        "text": "I have a cold. / I don't feel well. / I feel sick."
+      },
+      "secondary_text": null,
+      "accepted": [
+        "I have a cold.",
+        "I don't feel well.",
+        "I do not feel well.",
+        "I feel sick."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Cold.",
+          "feedback": "Use the full phrase: **I have a cold.**"
+        }
+      ],
+      "feedback_success": "Good. You explained that you feel unwell.",
+      "feedback_no_match": "Try: **I don't feel well.**",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}
