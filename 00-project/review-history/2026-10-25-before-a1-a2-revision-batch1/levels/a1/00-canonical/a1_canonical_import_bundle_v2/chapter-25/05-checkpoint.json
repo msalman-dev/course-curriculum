@@ -1,0 +1,439 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C25-L05",
+  "chapter_id": "A1-C25",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Writing Simple Messages",
+  "learner_promise": "Show that you can write a short update and reply clearly to a simple plan.",
+  "micro_objective": "Demonstrate the Chapter 25 can-do through message structure, punctuation, short written updates, plan replies, and a scripted message exchange.",
+  "estimated_minutes": 9,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Hi / Hello",
+    "I'm at home.",
+    "I'm at work.",
+    "I'm free.",
+    "I'm busy.",
+    "See you later.",
+    "See you tomorrow.",
+    "Sounds good.",
+    "Sorry, I can't.",
+    "How about seven?",
+    "See you there."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 25 checkpoint.",
+    "recap": [
+      "build a short message",
+      "write a simple update",
+      "use clear capitals and full stops",
+      "accept or change a simple plan in writing"
+    ],
+    "next_preview": "Next: Chapter 26 — Keeping a Short Conversation Going",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C25-L05-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 25 checkpoint",
+      "subtitle": "Writing Simple Messages",
+      "body": "Read a short message, check the writing, then reply to a simple plan."
+    },
+    {
+      "id": "A1-C25-L05-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Read the message: “Hi Maya. I'm at work. I'm busy. See you tomorrow.” What does the writer tell Maya?",
+      "options": [
+        {
+          "text": "The writer is at work, busy, and will see Maya tomorrow.",
+          "correct": true,
+          "feedback": "Correct. Those are the three important pieces of information."
+        },
+        {
+          "text": "The writer is at home and free today.",
+          "correct": false,
+          "feedback": "The message says **at work** and **busy**."
+        },
+        {
+          "text": "The writer wants to meet at the café at seven.",
+          "correct": false,
+          "feedback": "There is no café or time in this message."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L05-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which message is easiest to read?",
+      "options": [
+        {
+          "text": "Hi Leo. I'm at home. See you later.",
+          "correct": true,
+          "feedback": "Correct. It uses clear capitals and full stops."
+        },
+        {
+          "text": "hi leo im at home see you later",
+          "correct": false,
+          "feedback": "Add capital letters and full stops."
+        },
+        {
+          "text": "Hi Leo I'm at home See you later",
+          "correct": false,
+          "feedback": "Full stops separate the ideas clearly."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L05-S04",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a quick update",
+      "prompt": "Write to Maya: say hello, say you're busy, and say See you tomorrow.",
+      "support": {
+        "kind": "keywords",
+        "text": "Hi Maya · busy · See you tomorrow"
+      },
+      "secondary_text": "Three short sentences are enough.",
+      "accepted": [
+        "Hi Maya. I'm busy. See you tomorrow.",
+        "Hello Maya. I'm busy. See you tomorrow.",
+        "Hi Maya. I am busy. See you tomorrow.",
+        "Hello Maya. I am busy. See you tomorrow."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm busy. See you tomorrow.",
+          "feedback": "Good information. Add a greeting at the start."
+        },
+        {
+          "pattern": "Hi Maya. I'm busy.",
+          "feedback": "Add the ending: **See you tomorrow.**"
+        }
+      ],
+      "feedback_success": "Good. Your update is short and complete.",
+      "feedback_no_match": "Try: **Hi Maya. I'm busy. See you tomorrow.**",
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C25-L05-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You can't meet at six, but seven works. Which reply is best?",
+      "options": [
+        {
+          "text": "Sorry, I can't. How about seven?",
+          "correct": true,
+          "feedback": "Correct. It declines politely and gives a clear alternative."
+        },
+        {
+          "text": "No.",
+          "correct": false,
+          "feedback": "This does not help the plan move forward."
+        },
+        {
+          "text": "I'm at home.",
+          "correct": false,
+          "feedback": "That is an update, not a clear reply to the time."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L05-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start message checkpoint",
+      "title": "Message checkpoint",
+      "scenario_id": "A1-C25-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C25-L05-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C25-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C25-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Reply to a simple plan",
+      "situation": "Leo sends you a short message about meeting tomorrow. You reply in writing and handle one changed time.",
+      "learner_role": "Write a clear reply, suggest another time, then close the plan.",
+      "goal": "Show that you can write short messages that make a simple plan clear.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "A friend sending short planning messages."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Hi Leo.",
+        "Hello Leo.",
+        "Sorry, I can't.",
+        "Sorry, I'm busy.",
+        "How about seven?",
+        "How about Sunday?",
+        "Sounds good.",
+        "Yes, that's good.",
+        "See you there.",
+        "See you tomorrow."
+      ],
+      "forbidden_topics": [
+        "long explanations",
+        "formal email language",
+        "complex future grammar",
+        "detailed scheduling"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "move": "send first plan",
+          "text": "Hi. Are you free tomorrow? Let's meet at the park at six.",
+          "audio": {
+            "text": "Hi. Are you free tomorrow? Let's meet at the park at six.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "decline six and suggest seven",
+            "required": true,
+            "accepted": [
+              "Sorry, I can't. How about seven?",
+              "Sorry, I cannot. How about seven?",
+              "Sorry, I'm busy. How about seven?",
+              "Sorry, I am busy. How about seven?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How about seven?",
+                "feedback": "Add the polite decline first: **Sorry, I can't. How about seven?**"
+              },
+              {
+                "pattern": "Sorry, I can't.",
+                "feedback": "Add another time: **How about seven?**"
+              }
+            ],
+            "feedback_no_match": "Write: **Sorry, I can't. How about seven?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "accept new time",
+          "text": "Seven is good. See you at the park.",
+          "audio": {
+            "text": "Seven is good. See you at the park.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "close the message exchange",
+            "required": true,
+            "accepted": [
+              "Sounds good. See you there.",
+              "Yes, that's good. See you there.",
+              "Yes, that is good. See you there.",
+              "See you there.",
+              "Great. See you there."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Sounds good.",
+                "feedback": "Add the closing: **See you there.**"
+              }
+            ],
+            "feedback_no_match": "Write: **Sounds good. See you there.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct taught message reply matching the required move",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner declined the first time politely",
+        "learner suggested another time",
+        "learner closed the final plan clearly"
+      ],
+      "not_required": [
+        "real personal plans",
+        "long messages",
+        "new vocabulary",
+        "formal sign-off"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "Your messages were short, clear, and made the final plan easy to understand."
+        ],
+        "improvement": [
+          {
+            "when": "decline missing",
+            "text": "Start with **Sorry, I can't.**"
+          },
+          {
+            "when": "new time missing",
+            "text": "Add **How about seven?**"
+          },
+          {
+            "when": "closing missing",
+            "text": "Finish with **See you there.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "reading",
+        "screens": [
+          "A1-C25-L05-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C25-L05-S03",
+          "A1-C25-L05-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "writing_control",
+        "screens": [
+          "A1-C25-L05-S04"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C25-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C25-L05-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can write short everyday messages and clear replies to simple plans."
+    },
+    "passed": {
+      "title": "You can write simple messages",
+      "can_do_list": [
+        "Build a short message",
+        "Write a simple update",
+        "Use clear capitals and full stops",
+        "Reply to a simple plan",
+        "Suggest another simple time"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 25"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not decline the first time clearly",
+          "focus_card": "Sorry, I can't.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not suggest another time",
+          "focus_card": "How about seven?",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "can_do below 2 because the learner did not close the final plan",
+          "focus_card": "See you there.",
+          "retry": "part",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "writing update item wrong",
+          "focus_card": "Hi Maya. I'm busy. See you tomorrow.",
+          "retry": "micro",
+          "cta": "Try that part again"
+        },
+        {
+          "when": "critical reading item wrong",
+          "retry": "micro",
+          "cta": "Try that part again"
+        }
+      ]
+    }
+  }
+}

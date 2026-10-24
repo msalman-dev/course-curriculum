@@ -149,38 +149,32 @@
     },
     {
       "id": "A1-C09-L04-S05",
-      "type": "choice",
-      "activity_type": "AT-16",
-      "support_level": "S0",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
       "scored": true,
       "critical": false,
       "cta": "Continue",
-      "prompt": "When does Leo work?",
-      "stimulus": {
-        "audio": {
-          "text": "I work in the afternoon.",
-          "speaker": "leo"
-        }
-      },
-      "options": [
+      "title": "Correct an imaginary routine",
+      "prompt": "You study in the morning, and you do not work then. Write one sentence telling Alex what you do not do in the morning.",
+      "secondary_text": null,
+      "accepted": [
+        "I don't work in the morning.",
+        "I do not work in the morning."
+      ],
+      "near_misses": [
         {
-          "text": "in the afternoon",
-          "correct": true,
-          "feedback": "Correct. Leo works **in the afternoon**."
-        },
-        {
-          "text": "in the morning",
-          "correct": false,
-          "feedback": "Leo says **in the afternoon**."
-        },
-        {
-          "text": "at night",
-          "correct": false,
-          "feedback": "Leo says **in the afternoon**."
+          "pattern": "I not work in the morning.",
+          "feedback": "Use don't + work: I don't work in the morning."
         }
       ],
-      "transcript_after": true,
-      "max_replays": 1
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I don't work in the morning.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     },
     {
       "id": "A1-C09-L04-S06",

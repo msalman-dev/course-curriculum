@@ -62,22 +62,22 @@
       "scored": true,
       "critical": true,
       "cta": "Continue",
-      "prompt": "Read the message: “Hi Maya. I'm at work. I'm busy. See you tomorrow.” What does the writer tell Maya?",
+      "prompt": "Read the message: “Hi Leo. I'm at home. I'm free. See you at the park at six.” What does the writer tell Leo?",
       "options": [
         {
-          "text": "The writer is at work, busy, and will see Maya tomorrow.",
+          "text": "The writer is at home, free, and will meet at the park at six.",
           "correct": true,
-          "feedback": "Correct. Those are the three important pieces of information."
+          "feedback": "Correct. Three things: at home, free, and the park at six."
         },
         {
-          "text": "The writer is at home and free today.",
+          "text": "The writer is at work and busy today.",
           "correct": false,
-          "feedback": "The message says **at work** and **busy**."
+          "feedback": "The message says **I'm at home. I'm free.**"
         },
         {
-          "text": "The writer wants to meet at the café at seven.",
+          "text": "The writer wants to meet tomorrow at seven.",
           "correct": false,
-          "feedback": "There is no café or time in this message."
+          "feedback": "The message says **at the park at six**."
         }
       ],
       "transcript_after": false,
@@ -121,30 +121,31 @@
       "critical": false,
       "cta": "Continue",
       "title": "Write a quick update",
-      "prompt": "Write to Maya: say hello, say you're busy, and say See you tomorrow.",
+      "prompt": "Write to Mia: say hello, say you're free, and say See you tomorrow.",
       "support": {
         "kind": "keywords",
-        "text": "Hi Maya · busy · See you tomorrow"
+        "text": "Hi · free · tomorrow"
       },
       "secondary_text": "Three short sentences are enough.",
       "accepted": [
-        "Hi Maya. I'm busy. See you tomorrow.",
-        "Hello Maya. I'm busy. See you tomorrow.",
-        "Hi Maya. I am busy. See you tomorrow.",
-        "Hello Maya. I am busy. See you tomorrow."
+        "(Hi|Hello) Mia. (I'm|I am) free. See you tomorrow."
       ],
       "near_misses": [
         {
-          "pattern": "I'm busy. See you tomorrow.",
-          "feedback": "Good information. Add a greeting at the start."
+          "pattern": "(I'm|I am) free. See you tomorrow.",
+          "feedback": "Start with a greeting: **Hi Mia. I'm free. See you tomorrow.**"
         },
         {
-          "pattern": "Hi Maya. I'm busy.",
-          "feedback": "Add the ending: **See you tomorrow.**"
+          "pattern": "(Hi|Hello) Mia. (I'm|I am) free.",
+          "feedback": "Add the ending: **Hi Mia. I'm free. See you tomorrow.**"
+        },
+        {
+          "pattern": "(Hi|Hello) Mia. (I'm|I am) busy. See you tomorrow.",
+          "feedback": "Say that you are **free**: **Hi Mia. I'm free. See you tomorrow.**"
         }
       ],
-      "feedback_success": "Good. Your update is short and complete.",
-      "feedback_no_match": "Try: **Hi Maya. I'm busy. See you tomorrow.**",
+      "feedback_success": "Correct. **Hi Mia. I'm free. See you tomorrow.**",
+      "feedback_no_match": "Write: **Hi Mia. I'm free. See you tomorrow.**",
       "allow_retry": true
     },
     {
@@ -177,6 +178,36 @@
       "max_replays": null
     },
     {
+      "id": "A1-C25-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A fresh profile for another group",
+      "prompt": "New imaginary profile: your name is Leo, you live in Accra, and you study English. Write three short sentences.",
+      "secondary_text": "Extra writing practice. This short profile is not included in the checkpoint score.",
+      "accepted": [
+        "I'm Leo. I live in Accra. I study English.",
+        "I am Leo. I live in Accra. I study English.",
+        "My name is Leo. I live in Accra. I study English."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Leo. I live Accra. I study English.",
+          "feedback": "Use live in Accra."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I'm Leo. I live in Accra. I study English.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
+    },
+    {
       "id": "A1-C25-L05-S06",
       "type": "ai_setup",
       "activity_type": null,
@@ -204,28 +235,28 @@
       "id": "A1-C25-AI-02",
       "mode": "checkpoint",
       "band": "A1-Early",
-      "title": "Reply to a simple plan",
-      "situation": "Leo sends you a short message about meeting tomorrow. You reply in writing and handle one changed time.",
-      "learner_role": "Write a clear reply, suggest another time, then close the plan.",
-      "goal": "Show that you can write short messages that make a simple plan clear.",
+      "title": "Change the day",
+      "situation": "Mia sends you a message about meeting on Saturday. You reply in writing. You are busy on Saturday but free on Sunday.",
+      "learner_role": "Reply to Mia, suggest Sunday, then close the plan.",
+      "goal": "Show that you can write short messages that change a plan and keep it clear.",
       "characters": [
         {
-          "id": "leo",
-          "role": "A friend sending short planning messages."
+          "id": "mia",
+          "role": "A friend sending short messages about a plan."
         }
       ],
       "support_level": "S5",
       "allowed_language": [
-        "Hi Leo.",
-        "Hello Leo.",
+        "Hi Mia.",
+        "Hello Mia.",
         "Sorry, I can't.",
         "Sorry, I'm busy.",
-        "How about seven?",
         "How about Sunday?",
+        "How about seven?",
         "Sounds good.",
         "Yes, that's good.",
         "See you there.",
-        "See you tomorrow."
+        "See you on Sunday."
       ],
       "forbidden_topics": [
         "long explanations",
@@ -235,12 +266,12 @@
       ],
       "turns": [
         {
-          "speaker": "leo",
-          "move": "send first plan",
-          "text": "Hi. Are you free tomorrow? Let's meet at the park at six.",
+          "speaker": "mia",
+          "move": "send plan",
+          "text": "Hi! Are you free on Saturday? Let's meet at the café at six.",
           "audio": {
-            "text": "Hi. Are you free tomorrow? Let's meet at the park at six.",
-            "speaker": "leo"
+            "text": "Hi! Are you free on Saturday? Let's meet at the café at six.",
+            "speaker": "mia"
           }
         },
         {
@@ -248,32 +279,42 @@
             "move": "decline six and suggest seven",
             "required": true,
             "accepted": [
-              "Sorry, I can't. How about seven?",
-              "Sorry, I cannot. How about seven?",
-              "Sorry, I'm busy. How about seven?",
-              "Sorry, I am busy. How about seven?"
+              "Sorry, (I can't|I cannot). How about Sunday[ at six]?",
+              "Sorry, (I'm|I am) busy[ on Saturday]. How about Sunday[ at six]?",
+              "[Hi Mia.] Sorry, (I can't|I cannot)[ on Saturday]. How about Sunday[ at six]?"
             ],
             "near_misses": [
               {
-                "pattern": "How about seven?",
-                "feedback": "Add the polite decline first: **Sorry, I can't. How about seven?**"
+                "pattern": "How about Sunday?",
+                "feedback": "First say that Saturday doesn't work: **Sorry, I can't. How about Sunday?**"
               },
               {
-                "pattern": "Sorry, I can't.",
-                "feedback": "Add another time: **How about seven?**"
+                "pattern": "Sorry, (I can't|I cannot)[ on Saturday].",
+                "feedback": "Add another day: **Sorry, I can't. How about Sunday?**"
+              },
+              {
+                "pattern": "Sorry, (I can't|I cannot). How about seven?",
+                "feedback": "The problem is the day, not the time. Suggest Sunday: **Sorry, I can't. How about Sunday?**"
+              },
+              {
+                "pattern": "Sounds good. See you there.",
+                "feedback": "You are busy on Saturday. Write: **Sorry, I can't. How about Sunday?**"
+              },
+              {
+                "pattern": "No. How about Sunday[ at six]?",
+                "feedback": "Say it politely: **Sorry, I can't. How about Sunday?**"
               }
             ],
-            "feedback_no_match": "Write: **Sorry, I can't. How about seven?**",
-            "branches": []
+            "feedback_no_match": "Write: **Sorry, I can't. How about Sunday?**"
           }
         },
         {
-          "speaker": "leo",
-          "move": "accept new time",
-          "text": "Seven is good. See you at the park.",
+          "speaker": "mia",
+          "move": "accept new day",
+          "text": "Sunday is good. See you at the café at six.",
           "audio": {
-            "text": "Seven is good. See you at the park.",
-            "speaker": "leo"
+            "text": "Sunday is good. See you at the café at six.",
+            "speaker": "mia"
           }
         },
         {
@@ -281,20 +322,27 @@
             "move": "close the message exchange",
             "required": true,
             "accepted": [
-              "Sounds good. See you there.",
-              "Yes, that's good. See you there.",
-              "Yes, that is good. See you there.",
-              "See you there.",
-              "Great. See you there."
+              "Sounds good. See you (there|on Sunday)[ at six].",
+              "Yes, (that's|that is) good. See you (there|on Sunday)[ at six].",
+              "[Sounds good.] See you on Sunday.",
+              "Great. See you (there|on Sunday)[ at six].",
+              "[Okay.] See you on Sunday[ at six]."
             ],
             "near_misses": [
               {
-                "pattern": "Sounds good.",
-                "feedback": "Add the closing: **See you there.**"
+                "pattern": "(Sounds good.|Great.)",
+                "feedback": "Add a clear ending: **Sounds good. See you on Sunday.**"
+              },
+              {
+                "pattern": "See you tomorrow.",
+                "feedback": "The plan is for Sunday: **See you on Sunday.**"
+              },
+              {
+                "pattern": "Yes.",
+                "feedback": "Make the reply complete: **Sounds good. See you on Sunday.**"
               }
             ],
-            "feedback_no_match": "Write: **Sounds good. See you there.**",
-            "branches": []
+            "feedback_no_match": "Write: **Sounds good. See you on Sunday.**"
           }
         }
       ],
@@ -309,8 +357,8 @@
         }
       ],
       "success_criteria": [
-        "learner declined the first time politely",
-        "learner suggested another time",
+        "learner declined Saturday politely",
+        "learner suggested Sunday",
         "learner closed the final plan clearly"
       ],
       "not_required": [
@@ -327,7 +375,7 @@
       },
       "feedback_examples": {
         "strength": [
-          "Your messages were short, clear, and made the final plan easy to understand."
+          "Your messages were short, clear, and changed the plan to a day that works."
         ],
         "improvement": [
           {
@@ -335,12 +383,12 @@
             "text": "Start with **Sorry, I can't.**"
           },
           {
-            "when": "new time missing",
-            "text": "Add **How about seven?**"
+            "when": "new day missing",
+            "text": "Add **How about Sunday?**"
           },
           {
             "when": "closing missing",
-            "text": "Finish with **See you there.**"
+            "text": "Finish with **See you on Sunday.**"
           }
         ]
       }
@@ -405,33 +453,42 @@
       "title": "Almost there",
       "retry_targets": [
         {
-          "when": "can_do below 2 because the learner did not decline the first time clearly",
-          "focus_card": "Sorry, I can't.",
+          "when": "can_do below 2 because the learner did not decline Saturday clearly",
+          "focus_card": "Sorry, I can't. How about Sunday?",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "decline six and suggest seven"
+          }
         },
         {
-          "when": "can_do below 2 because the learner did not suggest another time",
-          "focus_card": "How about seven?",
+          "when": "can_do below 2 because the learner did not suggest another day",
+          "focus_card": "How about Sunday?",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not close the final plan",
-          "focus_card": "See you there.",
+          "focus_card": "See you on Sunday.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "close the message exchange"
+          }
         },
         {
           "when": "writing update item wrong",
-          "focus_card": "Hi Maya. I'm busy. See you tomorrow.",
+          "focus_card": "Hi Mia. I'm free. See you tomorrow.",
           "retry": "micro",
           "cta": "Try that part again"
         },
         {
           "when": "critical reading item wrong",
           "retry": "micro",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C25-L05-S02"
+          }
         }
       ]
     }

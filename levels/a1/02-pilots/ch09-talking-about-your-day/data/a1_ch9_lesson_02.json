@@ -5,9 +5,9 @@
   "position": 2,
   "kind": "lesson",
   "title": "Asking About Someone's Day",
-  "learner_promise": "Ask what another person normally does during the day.",
-  "micro_objective": "Use What do you do in the morning/afternoon/evening? and simple routine answers.",
-  "estimated_minutes": 7,
+  "learner_promise": "Ask about a routine and give a clear positive or negative answer.",
+  "micro_objective": "Ask about a normal routine, give a short yes/no answer, and explain what you or a group do not do.",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
@@ -20,7 +20,12 @@
       "I work.",
       "I study.",
       "I go home.",
-      "I sleep at night."
+      "I sleep at night.",
+      "I don't work in the morning.",
+      "Do you study in the evening?",
+      "Yes, I do.",
+      "No, I don't.",
+      "They don't work in the evening."
     ],
     "exposure": [
       "Do you work in the morning?",
@@ -46,7 +51,9 @@
       "What do you do in the morning?",
       "I work in the morning.",
       "What do you do in the evening?",
-      "I go home in the evening."
+      "I go home in the evening.",
+      "Do you study in the evening?",
+      "No, I don't. I study in the morning."
     ],
     "next_preview": "Next: compare a normal day in Conversation Practice.",
     "cta": "Continue"
@@ -259,7 +266,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Ask and answer about a normal day",
       "situation": "You and Maya compare a real or imaginary routine.",
       "goal": "Answer one routine question, then ask Maya about another part of her day.",
@@ -325,6 +332,197 @@
       "feedback_success": "Great. You asked and answered about a normal day.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C09-L02-S08",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Something you do, something you do not do",
+      "items": [
+        {
+          "label": "positive",
+          "text": "I study in the morning.",
+          "audio": {
+            "text": "I study in the morning.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "negative",
+          "text": "I don't work in the morning.",
+          "audio": {
+            "text": "I don't work in the morning.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "group",
+          "text": "They don't work in the evening.",
+          "audio": {
+            "text": "They don't work in the evening.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use don't + the action with I, you, we and they. This extends don't have and don't like to other routine actions."
+    },
+    {
+      "id": "A1-C09-L02-S09",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask and answer about a routine",
+      "items": [
+        {
+          "label": "question",
+          "text": "Do you study in the evening?",
+          "audio": {
+            "text": "Do you study in the evening?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "yes",
+          "text": "Yes, I do.",
+          "audio": {
+            "text": "Yes, I do.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "no",
+          "text": "No, I don't. I study in the morning.",
+          "audio": {
+            "text": "No, I don't. I study in the morning.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Ask Do you + the action. Give a short answer, then add a useful detail if you want."
+    },
+    {
+      "id": "A1-C09-L02-S10",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You study in the morning and do not study in the evening. Answer: Do you study in the evening?",
+      "options": [
+        {
+          "text": "No, I don't. I study in the morning.",
+          "correct": true,
+          "feedback": "Yes. Your answer and added detail agree."
+        },
+        {
+          "text": "Yes, I do. I study in the evening.",
+          "correct": false,
+          "feedback": "That changes the routine in the question."
+        },
+        {
+          "text": "No, I not study in the evening.",
+          "correct": false,
+          "feedback": "Use don't: No, I don't study in the evening."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C09-L02-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask a new routine question",
+      "prompt": "Ask whether Mia works in the morning. Speak to Mia directly.",
+      "secondary_text": null,
+      "accepted": [
+        "Do you work in the morning?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "You work in the morning?",
+          "feedback": "Practise the full question: Do you work in the morning?"
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Do you work in the morning?",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Ask whether Mia works in the morning. Speak to Mia directly.",
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C09-L02-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct a different routine",
+      "prompt": "Your imaginary routine: you study in the evening, and you do not work then. Tell Leo what you do not do in the evening.",
+      "secondary_text": null,
+      "accepted": [
+        "I don't work in the evening.",
+        "I do not work in the evening."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I not work in the evening.",
+          "feedback": "Use don't + work: I don't work in the evening."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I don't work in the evening.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
+    },
+    {
+      "id": "A1-C09-L02-S13",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Explain a group routine",
+      "prompt": "Maya and Leo study in the afternoon. They do not work then. Write the negative fact using they.",
+      "secondary_text": null,
+      "accepted": [
+        "They don't work in the afternoon.",
+        "They do not work in the afternoon."
+      ],
+      "near_misses": [
+        {
+          "pattern": "They doesn't work in the afternoon.",
+          "feedback": "Use don't with they."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: They don't work in the afternoon.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     }
   ]
 }

@@ -12,8 +12,8 @@ The user asked for a recommendation on whether to finish syllabuses first or ful
 
 | Course | Curriculum | Full lesson files observed | Readiness |
 |---|---|---|---|
-| English A1 | Locked, 28 chapters | 147 lessons across 28 chapters | Owner-finalised; final cross-level audit still requested |
-| English A2 | Locked, 27 chapters | 149 lessons across 27 chapters | Owner-finalised; several later reviews retain offline/live-QA caveats |
+| English A1 | Reopened working revision, 28 chapters | 147 lessons across 28 chapters | Batch 1 revises C06/C09/C16/C25; broader editorial/live review pending |
+| English A2 | Reopened working revision, 27 chapters | 149 lessons across 27 chapters | Batch 1 revises C27 assessed audio placement; broader editorial/live review pending |
 | English B1 | Reviewed design draft v0.4 | C01: 7 lessons | Not locked; 156 total provisional lesson outlines including the existing 7; source/progression design review complete |
 | English B2 | Initial design draft v0.1 | No full lessons | 24 chapters/152 outlines; source/boundary design checks complete, not locked or production-ready |
 | English C1 | Initial design draft v0.1 | No full lessons | 22 chapters/140 outlines; source/boundary design checks complete, not locked or production-ready |
@@ -46,11 +46,11 @@ No new full lesson packages, images, audio, live app imports, deployments, curre
 - B1 C01's historical all-correct play-through does not cover failure/support/retry paths.
 - The B1 v0.2 primary standalone reference dataset is absent. Available master and blueprint records may support coverage; do not pretend the missing source was read.
 - A2 structured proposal metadata still says PROPOSED; its canonical locked wrapper governs status. Preserve historical source wording.
-- Do not move or overwrite the locked baselines or existing pilot packages.
+- English A1/A2 are reopened: back up and log authorised improvements. German A1 remains locked; preserve its syllabus/pilot.
 
 ## Exact next batch
 
-Prepare targeted A1 teaching-map/profile corrections from OR-02/OR-03 in `00-project/reviews/2026-10-25-a1-c1/a1_c1_curriculum_and_originality_review_v1.md`, preserving locked files. Then prepare the A2 C27 audio-only assessment fix and B1 C01 critical-language/scripted-label fixes (OR-04–OR-06). Proceed to the full B1 C02 calibration pilot after predecessor corrections are concrete. C2 remains deferred.
+Check later retrieval and checkpoint coverage for batch-1 A1 forms/profile, then continue the deeper A1/A2 chapter-by-chapter review from A1 C01. Improve structure/content where evidence supports it, with stable IDs where practical. B1 C01 fixes OR-05/OR-06 remain pending before the B1 C02 pilot. Live UI/matcher/audio validation remains unavailable here. C2 stays deferred.
 
 ## B1 design-review batch — 24 October 2026
 
@@ -91,3 +91,9 @@ The user postponed C2 for all languages and set A1–C1 as the current scope. En
 Reviewed 126 chapter designs and 744 current lesson entries against 1,194 supplied Busuu card records. Static text/structure checks covered 303 existing lesson files (2,829 screens). Found eight distinct short exact title overlaps, all generic; no distinctive copied passage or adjacent exact lesson-title run was found. Full Busuu lesson bodies are unavailable, so no blanket originality guarantee is made. Chapter order and intended outcomes differ substantially. All chapter/lesson dispositions, optional title proposals and concrete OR-01–OR-10 actions are saved in `00-project/reviews/2026-10-25-a1-c1`.
 
 The review also identifies actual A1 teaching-map discrepancies, a profile-evidence check, A2 C27 listening-display risk, B1 C01 perfect-language dependence and misleading AI label, and missing extended-performance evaluation. C1 terminal-level plans contain internal retrieval; C2 need not be reopened. No curriculum or lesson files changed; full-content review/live validation remains pending.
+
+## Owner reopened A1/A2 and revision batch 1 — 25 October 2026
+
+The owner explicitly authorises changes to English A1/A2 chapters, lessons and content; previous locks are no longer a barrier to revision. Batch 1 changes 16 active lesson files: A1 C06 family reference/possession, C09 routine pronouns/negatives/questions, C16 third-person question/negative forms, C25 simple profile writing, and A2 C27 assessed audio placement. All lesson/chapter IDs remain stable, and 28/27 chapters plus 147/149 lessons are retained provisionally. No new full lessons were added. Historical originals are backed up; A1 canonical import mirrors/hash manifest are synchronised but not live validated.
+
+Current report: `00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`. Source review OR-02/OR-03 has concrete teaching/practice corrections; broader cumulative coverage and live checks remain open. OR-04 has a data fix, with transcript timing/back-navigation still a release gate. B1 C01 OR-05/OR-06 remain pending. Media generation, actual UI, matcher execution and new proficiency evidence were not completed.

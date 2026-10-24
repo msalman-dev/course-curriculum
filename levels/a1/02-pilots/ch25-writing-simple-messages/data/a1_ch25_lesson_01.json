@@ -4,10 +4,10 @@
   "chapter_id": "A1-C25",
   "position": 1,
   "kind": "lesson",
-  "title": "Building a Short Message",
-  "learner_promise": "Write a short friendly message with a clear beginning and ending.",
-  "micro_objective": "Use Hi/Hello, one short message sentence, and See you later with basic capitals and full stops.",
-  "estimated_minutes": 8,
+  "title": "Building a Short Message and Profile",
+  "learner_promise": "Write a short message and a simple personal profile using familiar English.",
+  "micro_objective": "Use clear sentence boundaries in a short practical message and a simple two- or three-sentence profile with familiar personal information.",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
@@ -28,15 +28,19 @@
   "recycled_language": [
     "I'm at home.",
     "I'm at work.",
-    "See you later."
+    "See you later.",
+    "I'm ...",
+    "I live in ...",
+    "I study ..."
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can build a short message with a greeting, one clear sentence, and an ending.",
+    "ability": "You can write a short practical message and a simple personal profile.",
     "recap": [
       "Hi Maya.",
       "I'm at home.",
-      "See you later."
+      "See you later.",
+      "I'm Maya. I live in Cairo. I study English."
     ],
     "next_preview": "Next: send a simple update about where you are or how available you are.",
     "cta": "Continue"
@@ -51,7 +55,7 @@
       "critical": false,
       "cta": "Start",
       "eyebrow": "Chapter 25 · Lesson 1",
-      "title": "Building a Short Message",
+      "title": "Building a Short Message and Profile",
       "subtitle": "Put three simple parts together: hello, information, and an ending.",
       "image": {
         "id": "a1-c25-l01-s01-hero",
@@ -274,7 +278,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Write the whole message",
       "prompt": "Write a short message to Maya. Say hello, say you are at work, and finish with See you later.",
       "support": {
@@ -301,6 +305,109 @@
       "feedback_success": "Great. You wrote a complete short message.",
       "feedback_no_match": "Try: **Hi Maya. I'm at work. See you later.**",
       "allow_retry": true
+    },
+    {
+      "id": "A1-C25-L01-S09",
+      "type": "situation",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A profile for a study group",
+      "context": "I'm Maya. I live in Cairo. I study English.",
+      "lines": []
+    },
+    {
+      "id": "A1-C25-L01-S10",
+      "type": "notice",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A profile and a message have different jobs",
+      "explanation": "A profile gives a few facts about you. A message is written to someone for a reason. A profile does not need Hi Maya or See you later. Use a capital at each sentence beginning and a full stop at the end.",
+      "examples": [
+        {
+          "text": "I'm Maya. I live in Cairo. I study English.",
+          "audio": {
+            "text": "I'm Maya. I live in Cairo. I study English.",
+            "speaker": "narrator"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C25-L01-S11",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which text is a simple personal profile?",
+      "options": [
+        {
+          "text": "I'm Leo. I live in Rome. I study English.",
+          "correct": true,
+          "feedback": "Yes. It gives three facts about Leo."
+        },
+        {
+          "text": "Hi Leo. I'm at home. See you later.",
+          "correct": false,
+          "feedback": "This is a message to Leo, not a profile."
+        },
+        {
+          "text": "I live Rome study English.",
+          "correct": false,
+          "feedback": "Use complete sentences: I live in Rome. I study English."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C25-L01-S12",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a different profile",
+      "prompt": "Use an imaginary profile: your name is Alex, you live in Lima, and you study English. Write three short sentences.",
+      "secondary_text": null,
+      "accepted": [
+        "I'm Alex. I live in Lima. I study English.",
+        "I am Alex. I live in Lima. I study English.",
+        "My name is Alex. I live in Lima. I study English."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Alex. I live Lima. I study English.",
+          "feedback": "Add in before Lima: I live in Lima."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I'm Alex. I live in Lima. I study English.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
+    },
+    {
+      "id": "A1-C25-L01-S13",
+      "type": "notice",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Make it yours",
+      "explanation": "For optional personal practice, write two or three short sentences on paper or in your own notes. Use your name or an imaginary name, a city, and what you study. Check: one idea per sentence; I and names begin with capitals; each sentence has a full stop. Your own profile is self-reviewed here, not automatically graded.",
+      "examples": []
     }
   ]
 }

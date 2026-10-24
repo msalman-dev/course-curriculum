@@ -1,0 +1,48 @@
+# Start here — LanguaCinema curriculum
+
+Last updated: 25 October 2026, Asia/Riyadh.
+
+The objective is complete English and German courses, including full learner content. English A1/A2 are owner-finalised. Work continues with English B1–C1, then an English A1–C1 review. German begins from the existing locked A1 syllabus and Chapter 1 pilot. Images are a later priority.
+
+Read in this order:
+
+1. `../AGENTS.md` — durable working instructions and source boundaries.
+2. `PROJECT_STATE.md` — verified status and last completed work.
+3. `WORK_QUEUE.md` — the next batch and remaining work.
+4. `QUALITY_STANDARD.md` — what “complete” means.
+5. `baseline_audit_2026-10-24.md` — initial filesystem evidence and stale-document findings.
+6. `../references/catalogs/local_source_register_v1.md` and `../references/catalogs/official_source_register_v1.md` — what sources are actually available.
+
+Current B1 working documents:
+
+- `../levels/b1/01-curriculum-development/en_b1_syllabus_and_lesson_outlines_v0.4.md`
+- `../levels/b1/01-curriculum-development/en_b1_lesson_outlines_v0.4.json` (planning metadata, not importable lessons)
+- `../levels/b1/01-curriculum-development/en_b1_a2_boundary_audit_v1.md`
+
+The current review is `../levels/b1/01-curriculum-development/en_b1_curriculum_review_report_v1.md`. Its companion progression matrix, source ledger, selected lexical families and B1→B2 handoff specify the remaining design/production obligations. The older B1 proposals and C01 full pilot are preserved. New B1 outlines do not replace full content. B2 and C1 now have initial complete design drafts; C2 is deferred for every language; English A1–C1 is the active scope.
+
+Current B2 working documents:
+
+- `../levels/b2/01-curriculum-development/en_b2_syllabus_and_lesson_outlines_v0.1.md` — 24 chapters / 152 provisional outlines.
+- `../levels/b2/01-curriculum-development/en_b2_design_review_v1.md` — decisions, evidence limits and remaining gates.
+- `../levels/b2/01-curriculum-development/en_b2_b1_boundary_audit_v1.md` — verified B1 anchors and all nine predecessor obligations assigned.
+- `../levels/b2/01-curriculum-development/en_b2_progression_recycling_matrix_v1.md` — 37 feature pathways and selected lexical families.
+- `../levels/b2/01-curriculum-development/en_b2_c1_handoff_requirements_v1.md` — eight requirements to assign during C1 design.
+
+The B2 draft is planning content only. Full activities, evaluation, media and live validation remain unfinished. All eight C1 handoff requirements now have actual C1 outline placements; teaching/evaluation remain pending.
+
+Current C1 working documents:
+
+- `../levels/c1/01-curriculum-development/en_c1_syllabus_and_lesson_outlines_v0.1.md` — 22 chapters / 140 provisional outlines.
+- `../levels/c1/01-curriculum-development/en_c1_design_review_v1.md` — decisions, limits and remaining gates.
+- `../levels/c1/01-curriculum-development/en_c1_b2_boundary_audit_v1.md` — exact B2 anchors and eight assigned predecessor obligations.
+- `../levels/c1/01-curriculum-development/en_c1_progression_recycling_matrix_v1.md` — 40 pathways and 22 selected lexical families.
+- `../levels/c1/01-curriculum-development/en_c1_c2_handoff_requirements_v1.md` — six preserved requirements for a possible future C2 phase; currently deferred.
+
+These remain planning drafts. The English A1–C1 design/originality review is now recorded in `reviews/2026-10-25-a1-c1/a1_c1_curriculum_and_originality_review_v1.md`. Read its OR-01–OR-10 actions and `ORIGINALITY_STANDARD.md`. Next prepare targeted A1 teaching-map/profile corrections, then A2 listening and B1 C01 fixes before the B1 C02 pilot. Full content/live approval remains pending. C2 stays deferred.
+
+For a new chat, attach this folder or point the assistant to it and say:
+
+> Continue this curriculum project. Read AGENTS.md and 00-project/START_HERE.md, PROJECT_STATE.md and WORK_QUEUE.md first. Verify the files, continue the next unfinished batch, and update the project records. Preserve the locked English A1/A2 and German A1 baselines. The final goal is full course content, not outlines alone; images remain deferred.
+
+No dependence on chat memory is intended. Historical records still need to be verified when files or the live platform change.

@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-25",
+  "status": "PASS — bounded local data/authoring checks only",
+  "changed_active_lessons": 16,
+  "new_screens": 37,
+  "changed_lessons_screens_before": 113,
+  "changed_lessons_screens_after": 150,
+  "checks": [
+    "16 active lesson JSON records parse and retain their chapter/lesson IDs, position and every prior screen ID",
+    "All added screens have unique valid IDs, required local fields, nonempty CTA and appropriate choice/production fields",
+    "All choice screens in changed lessons have exactly one correct answer",
+    "All existing checkpoint weights, pass gates and component membership remain byte-for-byte equivalent as data; references resolve to scored screens",
+    "All critical screen IDs resolve and remain scored",
+    "All 15 changed A1 lesson import mirrors equal active JSON; changed chapter mirrors also match",
+    "Every A1 import-manifest file hash matches the staged overlay or unchanged source file; manifest explicitly invalidates inherited readiness",
+    "New departure/gate/arrival details are absent from pre-critical A2 screens and present only in the critical audio stimulus before answer feedback; live transcript visibility remains untested",
+    "Feature-to-screen trace resolves new teaching/practice/output/transfer IDs and same-lesson teaching occurs before required output",
+    "No contiguous eight-token overlap from supplied Busuu card titles/descriptions in newly added screen JSON"
+  ],
+  "not_run": [
+    "current application schema validator",
+    "real answer matcher including near-miss precedence",
+    "importer",
+    "audio synthesis/playback",
+    "browser/UI/accessibility rendering",
+    "retry routing",
+    "learner or calibrated assessor performance"
+  ],
+  "remaining": [
+    "long-range retrieval and complete A1/A2 chapter editorial review",
+    "delayed productive retrieval for the changed reference/question patterns",
+    "current A2 transcript timing/back-navigation test",
+    "new audio scripts require production/verification"
+  ]
+}

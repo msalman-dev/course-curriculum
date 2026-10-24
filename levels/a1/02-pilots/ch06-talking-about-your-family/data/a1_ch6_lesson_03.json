@@ -5,9 +5,9 @@
   "position": 3,
   "kind": "lesson",
   "title": "Identifying Someone in a Family Photo",
-  "learner_promise": "Ask who someone is, identify the person, and add a simple name or age.",
-  "micro_objective": "Use Who is he/she?, He/She is my..., His/Her name is..., and simple age language in one family-photo interaction.",
-  "estimated_minutes": 8,
+  "learner_promise": "Explain who people are and whose family they belong to.",
+  "micro_objective": "Identify people in a family photo, give names/ages, and show a family relationship with a name + 's or their.",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
@@ -21,7 +21,10 @@
       "His name is...",
       "Her name is...",
       "He's ... years old.",
-      "She's ... years old."
+      "She's ... years old.",
+      "their",
+      "Maya's brother",
+      "Leo's sister"
     ],
     "exposure": [
       "Who's he?",
@@ -45,7 +48,9 @@
     "recap": [
       "Who is she? She's my sister.",
       "Her name is Lina.",
-      "She's 20 years old."
+      "She's 20 years old.",
+      "This is Maya's brother.",
+      "Their mother is Amal."
     ],
     "next_preview": "Next: learn a few more family words.",
     "cta": "Continue"
@@ -61,7 +66,7 @@
       "cta": "Start",
       "eyebrow": "Chapter 6 · Lesson 3",
       "title": "Identifying Someone in a Family Photo",
-      "subtitle": "Say who the person is, then add one simple detail.",
+      "subtitle": "Identify people, give simple details, and make family relationships clear.",
       "image": {
         "id": "a1-c06-l03-s01-hero",
         "aspect": "3:2",
@@ -302,7 +307,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Identify her and add two details",
       "situation": "In the practice photo, the woman is your sister. Her name is Nora and she is 20.",
       "goal": "Identify her, give her name, and give her age.",
@@ -396,6 +401,184 @@
       "feedback_success": "Great. You identified her and added two simple details.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C06-L03-S09",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One name, one family relationship",
+      "items": [
+        {
+          "label": "Maya's family",
+          "text": "This is Maya's brother.",
+          "audio": {
+            "text": "This is Maya's brother.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Leo's family",
+          "text": "This is Leo's sister.",
+          "audio": {
+            "text": "This is Leo's sister.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Add 's to a person's name to show the relationship: Maya's brother. This is different from He's, meaning He is."
+    },
+    {
+      "id": "A1-C06-L03-S10",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Lina is Maya’s sister. Which introduction gives that relationship?",
+      "options": [
+        {
+          "text": "This is Maya's sister.",
+          "correct": true,
+          "feedback": "Yes. Maya's sister is Lina."
+        },
+        {
+          "text": "This is Maya sister.",
+          "correct": false,
+          "feedback": "Add 's after Maya: Maya's sister."
+        },
+        {
+          "text": "This is Maya's brother.",
+          "correct": false,
+          "feedback": "The person is her sister, not her brother."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L03-S11",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two people, one family",
+      "items": [
+        {
+          "label": "two people",
+          "text": "Lina and Rami are here. Their mother is Amal.",
+          "audio": {
+            "text": "Lina and Rami are here. Their mother is Amal.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "one person",
+          "text": "His mother is Amal. Her mother is Amal.",
+          "audio": {
+            "text": "His mother is Amal. Her mother is Amal.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use their for something connected with the two people. It does not mean there, a place."
+    },
+    {
+      "id": "A1-C06-L03-S12",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Lina and Rami have the same mother, Amal. Complete: ___ mother is Amal.",
+      "options": [
+        {
+          "text": "Their",
+          "correct": true,
+          "feedback": "Yes. Their refers to Lina and Rami."
+        },
+        {
+          "text": "His",
+          "correct": false,
+          "feedback": "His refers to one male person, not both people here."
+        },
+        {
+          "text": "There",
+          "correct": false,
+          "feedback": "There is about a place. Use their here."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L03-S13",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Introduce a different family member",
+      "prompt": "New photo: Rami is Leo's brother. Introduce Rami in one short sentence.",
+      "secondary_text": null,
+      "accepted": [
+        "This is Leo's brother.",
+        "He's Leo's brother.",
+        "He is Leo's brother.",
+        "Rami is Leo's brother."
+      ],
+      "near_misses": [
+        {
+          "pattern": "This is Leo brother.",
+          "feedback": "Add 's: This is Leo's brother."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: This is Leo's brother.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "New photo: Rami is Leo's brother. Introduce Rami in one short sentence.",
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C06-L03-S14",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Tell us about both people",
+      "prompt": "In an imaginary family, Nora and Sami have the same father, Nabil. Say who Nabil is, using their.",
+      "secondary_text": null,
+      "accepted": [
+        "Their father is Nabil.",
+        "Nabil is their father."
+      ],
+      "near_misses": [
+        {
+          "pattern": "There father is Nabil.",
+          "feedback": "Use their for the family relationship: Their father is Nabil."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Their father is Nabil.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     }
   ]
 }

@@ -1,0 +1,401 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C06-L03",
+  "chapter_id": "A1-C06",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Identifying Someone in a Family Photo",
+  "learner_promise": "Ask who someone is, identify the person, and add a simple name or age.",
+  "micro_objective": "Use Who is he/she?, He/She is my..., His/Her name is..., and simple age language in one family-photo interaction.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Who is he?",
+      "Who is she?",
+      "He's my...",
+      "She's my...",
+      "His name is...",
+      "Her name is...",
+      "He's ... years old.",
+      "She's ... years old."
+    ],
+    "exposure": [
+      "Who's he?",
+      "Who's she?",
+      "What's his name?",
+      "What's her name?",
+      "How old is he?",
+      "How old is she?"
+    ]
+  },
+  "recycled_language": [
+    "mother",
+    "father",
+    "sister",
+    "brother",
+    "age numbers"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can identify a family member and add a simple name or age.",
+    "recap": [
+      "Who is she? She's my sister.",
+      "Her name is Lina.",
+      "She's 20 years old."
+    ],
+    "next_preview": "Next: learn a few more family words.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C06-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 6 · Lesson 3",
+      "title": "Identifying Someone in a Family Photo",
+      "subtitle": "Say who the person is, then add one simple detail.",
+      "image": {
+        "id": "a1-c06-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo looking at a simple family photo together; Maya points to one woman and one man in the photo while Leo asks about them. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Ask Who is he? or Who is she?",
+        "Identify the family member",
+        "Add a name or age"
+      ]
+    },
+    {
+      "id": "A1-C06-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Who is she?",
+      "instruction": "Listen to Leo ask about Maya's family photo.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Who is she?",
+          "audio": {
+            "text": "Who is she?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Who is she?"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "She's my sister. Her name is Lina.",
+          "audio": {
+            "text": "She's my sister. Her name is Lina.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "She's my sister.",
+            "Her name is Lina."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "How old is she?",
+          "audio": {
+            "text": "How old is she?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "She's 20 years old.",
+          "audio": {
+            "text": "She's 20 years old.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "She's 20 years old."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C06-L03-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "His or her?",
+      "items": [
+        {
+          "label": "a man or boy",
+          "text": "His name is Adam.",
+          "audio": {
+            "text": "His name is Adam.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "a woman or girl",
+          "text": "Her name is Lina.",
+          "audio": {
+            "text": "Her name is Lina.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use **his** for a man or boy and **her** for a woman or girl."
+    },
+    {
+      "id": "A1-C06-L03-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are asking about a woman in the photo. Which question fits?",
+      "options": [
+        {
+          "text": "Who is she?",
+          "correct": true,
+          "feedback": "Yes. Ask **Who is she?**"
+        },
+        {
+          "text": "Who is he?",
+          "correct": false,
+          "feedback": "Use **she** for a woman or girl."
+        },
+        {
+          "text": "Do you have a sister?",
+          "correct": false,
+          "feedback": "That asks whether someone has a sister."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L03-S05",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the woman's name?",
+      "stimulus": {
+        "audio": {
+          "text": "She's my sister. Her name is Lina.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "Lina",
+          "correct": true,
+          "feedback": "Correct. Maya says **Her name is Lina.**"
+        },
+        {
+          "text": "Adam",
+          "correct": false,
+          "feedback": "The name is **Lina**."
+        },
+        {
+          "text": "Maya",
+          "correct": false,
+          "feedback": "The family member's name is **Lina**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L03-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How old is the man?",
+      "stimulus": {
+        "audio": {
+          "text": "He's my brother. His name is Adam. He's 22 years old.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "22",
+          "correct": true,
+          "feedback": "Correct. He is **22 years old**."
+        },
+        {
+          "text": "20",
+          "correct": false,
+          "feedback": "He is **22**."
+        },
+        {
+          "text": "12",
+          "correct": false,
+          "feedback": "He is **22**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L03-S07",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Use the short forms smoothly",
+      "instruction": "Listen and repeat.",
+      "model": {
+        "text": "She's my sister. He's my brother.",
+        "audio": {
+          "text": "She's my sister. He's my brother.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "contraction",
+        "marked_text": "**She's** my sister. **He's** my brother."
+      },
+      "tip": "Use **he's** and **she's** as smooth short forms in conversation.",
+      "record": true,
+      "accepted": [
+        "She's my sister. He's my brother."
+      ],
+      "feedback_clear": "Good. The short forms sounded clear.",
+      "near_misses": [
+        {
+          "pattern": "She my sister. He my brother.",
+          "feedback": "Include **is**: **She's my sister. He's my brother.**"
+        }
+      ],
+      "feedback_no_match": "Say: **She's my sister. He's my brother.**"
+    },
+    {
+      "id": "A1-C06-L03-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Identify her and add two details",
+      "situation": "In the practice photo, the woman is your sister. Her name is Nora and she is 20.",
+      "goal": "Identify her, give her name, and give her age.",
+      "phrase_bank": [
+        "She's my sister.",
+        "Her name is Nora.",
+        "She's 20 years old."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Who is she?",
+          "audio": {
+            "text": "Who is she?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify sister",
+            "required": true,
+            "accepted": [
+              "She's my sister.",
+              "She is my sister."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My sister.",
+                "feedback": "Use the full answer: **She's my sister.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's my sister.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "What's her name?",
+          "audio": {
+            "text": "What's her name?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give sister name",
+            "required": true,
+            "accepted": [
+              "Her name is Nora.",
+              "Nora."
+            ],
+            "near_misses": [
+              {
+                "pattern": "His name is Nora.",
+                "feedback": "For a woman or girl, use **her**: **Her name is Nora.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Her name is Nora.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "How old is she?",
+          "audio": {
+            "text": "How old is she?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give sister age",
+            "required": true,
+            "accepted": [
+              "She's 20 years old.",
+              "She is 20 years old.",
+              "She's 20.",
+              "She is 20."
+            ],
+            "near_misses": [
+              {
+                "pattern": "20.",
+                "feedback": "Use a full answer: **She's 20.**"
+              }
+            ],
+            "feedback_no_match": "Say: **She's 20 years old.**",
+            "branches": []
+          }
+        }
+      ],
+      "feedback_success": "Great. You identified her and added two simple details.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

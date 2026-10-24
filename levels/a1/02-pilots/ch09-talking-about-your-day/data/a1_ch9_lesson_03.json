@@ -7,7 +7,7 @@
   "title": "Comparing a Normal Day",
   "learner_promise": "Use the chapter language in a short conversation about daily routines.",
   "micro_objective": "Integrate routine actions and What do you do...? questions in a supported comparison.",
-  "estimated_minutes": 6,
+  "estimated_minutes": 9,
   "support_range": [
     "S0",
     "S3"
@@ -124,8 +124,40 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "scenario_id": "A1-C09-AI-01"
+    },
+    {
+      "id": "A1-C09-L03-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "A routine that is different",
+      "prompt": "Your imaginary routine: you study in the morning and do not work then. Give both details.",
+      "secondary_text": null,
+      "accepted": [
+        "I study in the morning. I don't work in the morning.",
+        "I don't work in the morning. I study in the morning.",
+        "I study in the morning. I do not work in the morning."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I study in the morning.",
+          "feedback": "Add the contrast: I don't work in the morning."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I study in the morning. I don't work in the morning.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Your imaginary routine: you study in the morning and do not work then. Give both details.",
+      "text_fallback": true
     }
   ],
   "ai_scenarios": [

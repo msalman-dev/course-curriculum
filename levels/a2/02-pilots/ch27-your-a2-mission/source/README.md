@@ -1,3 +1,5 @@
+> Current revision note — 25 October 2026: the active `../data/a2_ch27_lesson_07_checkpoint.json` was revised after the v1 source snapshot and validation report. Use `a2_c27_revision_batch1_preview.md` for the current changed lesson. `data_chatgpt/`, the old preview and v1 reports are historical; they do not validate the changed file. Live audio/transcript/replay/back-navigation testing remains pending.
+
 # English A2 — Chapter 27: Your A2 Mission
 
 Complete standalone **authoring draft** matching the **locked v3 syllabus**; not a live-production export. Only Chapter 27 is generated.

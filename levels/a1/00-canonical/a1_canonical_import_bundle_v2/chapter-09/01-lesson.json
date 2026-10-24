@@ -6,8 +6,8 @@
   "kind": "lesson",
   "title": "Talking About a Typical Day",
   "learner_promise": "Learn useful actions for talking about a normal day.",
-  "micro_objective": "Use wake up, get up, work, study, go home, and sleep with simple parts of the day.",
-  "estimated_minutes": 8,
+  "micro_objective": "Describe a normal day with I, we or they and clear parts of the day.",
+  "estimated_minutes": 11,
   "support_range": [
     "S0",
     "S3"
@@ -23,7 +23,9 @@
       "in the morning",
       "in the afternoon",
       "in the evening",
-      "at night"
+      "at night",
+      "We work in the morning.",
+      "They study in the evening."
     ],
     "exposure": []
   },
@@ -225,7 +227,7 @@
       },
       "note": null,
       "image": {
-        "id": "a1-c09-l01-go-home",
+        "id": "a1-c09-l01-s05-go-home",
         "aspect": "1:1",
         "brief": "An adult arriving at the door of their home in the evening with a small everyday bag, simple realistic illustration, no clock or written time. No text in the image.",
         "characters": []
@@ -346,7 +348,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "From morning to night",
       "situation": "Tell Leo two parts of a real or imaginary day.",
       "goal": "Say one daytime action and one night action.",
@@ -413,6 +415,102 @@
       "feedback_success": "Great. You described two parts of a normal day.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C09-L01-S10",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One person or a group",
+      "items": [
+        {
+          "label": "one person",
+          "text": "I work in the morning.",
+          "audio": {
+            "text": "I work in the morning.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "you and another person",
+          "text": "We work in the morning.",
+          "audio": {
+            "text": "We work in the morning.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "two other people",
+          "text": "They study in the evening.",
+          "audio": {
+            "text": "They study in the evening.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "With I, you, we and they, use the same action form here: work, study, sleep. Use we when you are in the group; they when you are talking about other people."
+    },
+    {
+      "id": "A1-C09-L01-S11",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You and Alex study in the evening. Which sentence includes you both?",
+      "options": [
+        {
+          "text": "We study in the evening.",
+          "correct": true,
+          "feedback": "Yes. We includes you and Alex."
+        },
+        {
+          "text": "They study in the evening.",
+          "correct": false,
+          "feedback": "They means other people. You are part of this group."
+        },
+        {
+          "text": "We studies in the evening.",
+          "correct": false,
+          "feedback": "With we, use study, not studies."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C09-L01-S12",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Describe two other people",
+      "prompt": "Mia and Leo study in the morning. Say this using they.",
+      "secondary_text": null,
+      "accepted": [
+        "They study in the morning."
+      ],
+      "near_misses": [
+        {
+          "pattern": "They studies in the morning.",
+          "feedback": "With they, use study."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: They study in the morning.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Mia and Leo study in the morning. Say this using they.",
+      "text_fallback": true
     }
   ]
 }

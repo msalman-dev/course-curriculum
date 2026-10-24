@@ -7,7 +7,7 @@
   "title": "Talking About Work and Study with Someone",
   "learner_promise": "Use the chapter language in one short work-and-study conversation.",
   "micro_objective": "Integrate job, workplace, work-or-study, subject, and study-place questions in supported conversation.",
-  "estimated_minutes": 7,
+  "estimated_minutes": 9,
   "support_range": [
     "S0",
     "S3"
@@ -126,8 +126,69 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "scenario_id": "A1-C16-AI-01"
+    },
+    {
+      "id": "A1-C16-L05-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A changed work detail",
+      "prompt": "A new profile: Alex works in an office, not at a hospital. Correct the hospital detail using he.",
+      "secondary_text": null,
+      "accepted": [
+        "He doesn't work at a hospital.",
+        "He does not work at a hospital."
+      ],
+      "near_misses": [
+        {
+          "pattern": "He doesn't works at a hospital.",
+          "feedback": "Use work after doesn't."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: He doesn't work at a hospital.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "A new profile: Alex works in an office, not at a hospital. Correct the hospital detail using he.",
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C16-L05-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Check a new work detail",
+      "prompt": "Maya is talking about Leo. Ask her whether he works in an office.",
+      "secondary_text": null,
+      "accepted": [
+        "Does he work in an office?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Does he works in an office?",
+          "feedback": "Use work after Does he."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Does he work in an office?",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Maya is talking about Leo. Ask her whether he works in an office.",
+      "text_fallback": true
     }
   ],
   "ai_scenarios": [

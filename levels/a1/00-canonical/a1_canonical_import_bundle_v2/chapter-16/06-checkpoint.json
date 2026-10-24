@@ -134,57 +134,57 @@
     },
     {
       "id": "A1-C16-L06-S04",
-      "type": "choice",
-      "activity_type": "AT-37",
-      "support_level": "S0",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
       "scored": true,
       "critical": false,
       "cta": "Continue",
-      "prompt": "You want to know the subject. What do you ask?",
-      "options": [
+      "title": "Ask about an unfamiliar person",
+      "prompt": "Someone shows you a photo of their brother. Ask whether he works at a hospital. Use he.",
+      "secondary_text": null,
+      "accepted": [
+        "Does he work at a hospital?",
+        "Does he work in a hospital?"
+      ],
+      "near_misses": [
         {
-          "text": "What do you study?",
-          "correct": true,
-          "feedback": "Correct. **What** asks about the subject."
-        },
-        {
-          "text": "Where do you study?",
-          "correct": false,
-          "feedback": "That asks about the place."
-        },
-        {
-          "text": "Where do you work?",
-          "correct": false,
-          "feedback": "That asks about a workplace."
+          "pattern": "Does he works at a hospital?",
+          "feedback": "Use work after Does he."
         }
       ],
-      "transcript_after": false,
-      "max_replays": null
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Does he work at a hospital?",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     },
     {
       "id": "A1-C16-L06-S05",
       "type": "choice",
       "activity_type": "AT-37",
-      "support_level": "S0",
+      "support_level": "S1",
       "scored": true,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Which sentence is correct about Mia's sister?",
+      "prompt": "Mia's sister works at a hospital, not at a school. Which update gives both facts?",
       "options": [
         {
-          "text": "She works at a hospital.",
+          "text": "She works at a hospital. She doesn't work at a school.",
           "correct": true,
-          "feedback": "Correct. With **she**, use **works**."
+          "feedback": "Correct. Both workplace details match."
         },
         {
-          "text": "She work at a hospital.",
+          "text": "She work at a hospital. She doesn't work at a school.",
           "correct": false,
-          "feedback": "With **she**, use **works**."
+          "feedback": "Use works in the positive sentence with she."
         },
         {
-          "text": "She working at a hospital.",
+          "text": "She works at a school. She doesn't work at a hospital.",
           "correct": false,
-          "feedback": "Use **She works at a hospital.**"
+          "feedback": "Those workplaces are reversed."
         }
       ],
       "transcript_after": false,
@@ -530,42 +530,63 @@
           "when": "can_do below 2 because the learner did not give the job",
           "focus_card": "I'm a teacher.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give imaginary job"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not give the workplace",
           "focus_card": "I work at a school.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give workplace"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not ask work or study",
           "focus_card": "Do you work or study?",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask work or study"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not ask the subject",
           "focus_card": "What do you study?",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask subject"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not ask the study place",
           "focus_card": "Where do you study?",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "ask study place"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not describe the sister's work",
           "focus_card": "She's a doctor. She works at a hospital.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe sister's work"
+          }
         },
         {
           "when": "critical listening item wrong",
           "retry": "micro",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C16-L06-S02"
+          }
         }
       ]
     }

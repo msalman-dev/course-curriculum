@@ -2,7 +2,7 @@
 
 Last updated: 25 October 2026, Asia/Riyadh.
 
-The objective is complete English and German courses, including full learner content. English A1/A2 are owner-finalised. Work continues with English B1–C1, then an English A1–C1 review. German begins from the existing locked A1 syllabus and Chapter 1 pilot. Images are a later priority.
+The objective is complete English and German courses, including full learner content. English A1/A2 were reopened for revision by the owner on 25 October 2026; their earlier locked status is historical. Work continues with English B1–C1, then an English A1–C1 review. German begins from the existing locked A1 syllabus and Chapter 1 pilot. Images are a later priority.
 
 Read in this order:
 
@@ -43,6 +43,10 @@ These remain planning drafts. The English A1–C1 design/originality review is n
 
 For a new chat, attach this folder or point the assistant to it and say:
 
-> Continue this curriculum project. Read AGENTS.md and 00-project/START_HERE.md, PROJECT_STATE.md and WORK_QUEUE.md first. Verify the files, continue the next unfinished batch, and update the project records. Preserve the locked English A1/A2 and German A1 baselines. The final goal is full course content, not outlines alone; images remain deferred.
+> Continue this curriculum project. Read AGENTS.md and 00-project/START_HERE.md, PROJECT_STATE.md and WORK_QUEUE.md first. Verify the files, continue the next unfinished batch, and update the project records. Continue revising English A1/A2 with backups and clear validation; preserve the locked German A1 baseline. The final goal is full course content, not outlines alone; images remain deferred.
 
 No dependence on chat memory is intended. Historical records still need to be verified when files or the live platform change.
+
+## Current A1/A2 revision
+
+The owner authorises direct chapter/lesson/content improvements in English A1/A2. Batch 1 has corrected explicit teaching and profile tasks in A1 C06/C09/C16/C25 and removed the pre-answer A2 C27 announcement transcript. Read `revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`. Next verify delayed retrieval and checkpoint alignment for these changed skills, then continue deeper chapter-by-chapter review from A1 C01. Local checks do not establish live compatibility or final readiness.

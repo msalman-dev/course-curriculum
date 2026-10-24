@@ -1,5 +1,12 @@
 # A1 Canonical Syllabus v1
 
+## Current status — reopened by the owner, 25 October 2026
+
+**WORKING REVISION — NOT RE-LOCKED OR RELEASE-VALIDATED.** The owner explicitly authorised modifying English A1/A2, including their chapter/lesson structure and content. Historical locked/approved statements below record the previous baseline and do not freeze this working revision. Chapter and lesson IDs remain stable in revision batch 1; the old version is preserved in the project review-history backup. The filename is retained to preserve existing links. The current revision report is `../../../00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`.
+
+Batch 1 corrects specific teaching/evidence gaps. It does not establish that every chapter is optimal, that all answers are editorially approved, or that current live UI/scoring/audio tests passed. Continue the deeper A1/A2 chapter review before relocking.
+
+
 ## Status
 
 **LOCKED — A1 Canonical Syllabus v1**
@@ -541,7 +548,8 @@ First Contact Mission after this chapter.
 - simple yes/no questions
 
 ### Pre-Exposure Chunks / Boundaries
-- None
+- `Do you have...?`, `I don't have...` and short answers are bounded possession frames taught in the actual C05 package; C09 extends the do/don't pattern to other routine verbs.
+- `It's mine/yours`, `these are` and `they're mine` are limited possession/plural-reference patterns here. C06 expands family reference; A2 retrieves mine/yours and extends to hers.
 
 ### Core Vocabulary
 - phone
@@ -633,7 +641,8 @@ Feeds into Personal World Mission after Chapter 10.
 - `they`
 - `his / her / their`
 - `have / has`
-- possessive `'s`
+- possessive `'s` for a named family relationship, explicitly taught/practised in A1-C06-L03 and retrieved in L05/L06
+- `their` for two named people, explicitly taught in A1-C06-L03 with bounded productive practice and supplemental checkpoint transfer
 
 ### Grammar Recycled
 - `he / she`
@@ -1001,6 +1010,11 @@ Feeds into Personal World Mission after Chapter 10.
 
 ### Soft Prerequisites
 - meal vocabulary may be supported as needed
+
+### Revision batch 1 evidence
+- L01: I/we/they routine statements, contrast and productive practice.
+- L02: generalised don’t + routine action, Do you questions and short answers, with fresh controlled output.
+- L03: integrated positive/negative routine; L04-S05: fresh scored negative-routine statement.
 
 ### Recycling Role
 Home language, have, broad personal-information patterns.
@@ -1648,7 +1662,7 @@ Everyday Tasks Mission after this chapter.
 ### Grammar Introduced / Expanded
 - third-person `-s`
 - limited `does` questions
-- limited `doesn't` negatives
+- limited `doesn't` negatives, explicitly taught with base-verb control in A1-C16-L04 and retrieved in L05/L06
 
 ### Grammar Recycled
 - present simple
@@ -2468,6 +2482,7 @@ Feeds into A1 Mission Prep after Chapter 27.
 - work/free-time language
 
 ### Pre-Exposure Chunks / Boundaries
+- Actual A1-C24-L03 teaches bounded `What did you do yesterday?`, `Did you work/watch/play/visit...?` and `Yes, I did / No, I didn’t`. Record this as early functional question/short-answer teaching; the wider irregular-past and productive negative-statement system remains A2.
 - `went home`, `had breakfast`, `met a friend` are lexical exposure; irregular-past system remains mainly A2
 
 ### Core Vocabulary
@@ -2637,6 +2652,11 @@ Plans, apologies, personal details, time, linkers.
 - 26 conversation
 - 27 problems
 - 28 final mission
+
+### Revision batch 1 profile evidence
+- A1-C25-L01 introduces a three-sentence fictional study-group profile using already familiar identity/location/study forms, plus self-reviewed personal writing.
+- A1-C25-L03 retrieves the profile with changed facts.
+- A1-C25-L05-S08 collects a fresh bounded fictional profile as supplemental unscored practice; it is not included in the mastery score and does not establish free-writing proficiency.
 
 ### Canonical Checkpoint Criteria
 Read a short practical message and write an appropriate reply that communicates the required information clearly.

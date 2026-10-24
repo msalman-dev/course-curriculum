@@ -9,7 +9,7 @@ Owner request, 25 October 2026: review English A1–C1 and ensure the course doe
 5. Check new titles against all supplied source levels, then inspect semantic sequence and longer passage overlap. Retain source IDs, file versions, decisions and limits. Automated matching is a filter, not a plagiarism verdict.
 6. Treat blueprint files labelled original as project-authored references with provenance to inspect, not proof of originality. Do not copy templated learner content from them without review.
 7. Repeat originality checks on each full authoring batch. The current Busuu dataset contains card metadata only, so full-proprietary-body independence cannot be certified from it.
-8. Keep locked IDs and canonical files intact during reviews. Stage proposed changes separately and synchronise all display/import mirrors only when implementing an authorised correction. Preserve historical review evidence.
+8. The owner reopened English A1/A2 on 25 October 2026. Back up and revise these canonical files and lessons directly where useful; keep IDs stable where practical and synchronise display/import mirrors. German A1 remains locked. Preserve historical review evidence.
 9. Keep German progression language-specific. Do not translate the English or Busuu structure into German and describe that alone as original.
 
 Current review: reviews/2026-10-25-a1-c1/a1_c1_curriculum_and_originality_review_v1.md. No legal conclusion or universal similarity guarantee is implied.

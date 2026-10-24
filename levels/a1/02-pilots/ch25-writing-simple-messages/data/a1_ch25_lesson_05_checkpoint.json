@@ -178,6 +178,36 @@
       "max_replays": null
     },
     {
+      "id": "A1-C25-L05-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A fresh profile for another group",
+      "prompt": "New imaginary profile: your name is Leo, you live in Accra, and you study English. Write three short sentences.",
+      "secondary_text": "Extra writing practice. This short profile is not included in the checkpoint score.",
+      "accepted": [
+        "I'm Leo. I live in Accra. I study English.",
+        "I am Leo. I live in Accra. I study English.",
+        "My name is Leo. I live in Accra. I study English."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Leo. I live Accra. I study English.",
+          "feedback": "Use live in Accra."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I'm Leo. I live in Accra. I study English.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
+    },
+    {
       "id": "A1-C25-L05-S06",
       "type": "ai_setup",
       "activity_type": null,

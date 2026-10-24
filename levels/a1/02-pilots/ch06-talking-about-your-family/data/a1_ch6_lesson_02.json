@@ -6,8 +6,8 @@
   "kind": "lesson",
   "title": "Talking About Brothers and Sisters",
   "learner_promise": "Ask and answer simple questions about brothers and sisters.",
-  "micro_objective": "Transfer Do you have...? / I have... / I don't have... from possessions to family relationships.",
-  "estimated_minutes": 7,
+  "micro_objective": "Ask about brothers/sisters, answer for yourself, and give one simple have/has family fact about another person.",
+  "estimated_minutes": 10,
   "support_range": [
     "S0",
     "S3"
@@ -19,7 +19,9 @@
       "Yes, I do.",
       "No, I don't.",
       "I have one brother.",
-      "I have two sisters."
+      "I have two sisters.",
+      "She has two sisters.",
+      "He has one brother."
     ],
     "exposure": []
   },
@@ -230,7 +232,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Ask and answer",
       "situation": "You and Maya talk about brothers and sisters. You can use a real or imaginary family.",
       "goal": "Answer one question and ask one question.",
@@ -303,6 +305,102 @@
       "feedback_success": "Great. You asked and answered about brothers and sisters.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C06-L02-S07",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your family or another person’s family",
+      "items": [
+        {
+          "label": "you",
+          "text": "I have two sisters.",
+          "audio": {
+            "text": "I have two sisters.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "another person",
+          "text": "She has two sisters.",
+          "audio": {
+            "text": "She has two sisters.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "another person",
+          "text": "He has one brother.",
+          "audio": {
+            "text": "He has one brother.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use have with I/you; use has with he/she. Keep Do you have ...? when you ask the other person directly."
+    },
+    {
+      "id": "A1-C06-L02-S08",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "A new family profile says: Nora — two sisters. Which sentence gives that fact?",
+      "options": [
+        {
+          "text": "She has two sisters.",
+          "correct": true,
+          "feedback": "Yes. Use has with she."
+        },
+        {
+          "text": "She have two sisters.",
+          "correct": false,
+          "feedback": "Use has, not have, with she."
+        },
+        {
+          "text": "She has one brother.",
+          "correct": false,
+          "feedback": "That changes the family detail."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L02-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Tell someone about a different family",
+      "prompt": "Omar has one sister. Give that fact using he.",
+      "secondary_text": null,
+      "accepted": [
+        "He has one sister."
+      ],
+      "near_misses": [
+        {
+          "pattern": "He have one sister.",
+          "feedback": "Use has with he: He has one sister."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: He has one sister.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Omar has one sister. Give that fact using he.",
+      "text_fallback": true
     }
   ]
 }

@@ -1,0 +1,519 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C06-L06",
+  "chapter_id": "A1-C06",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Talking About Your Family",
+  "learner_promise": "Show that you can introduce family members and answer simple questions about them.",
+  "micro_objective": "Demonstrate the Chapter 6 can-do through family vocabulary, simple questions, and a short family-photo conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "family",
+    "mother",
+    "father",
+    "sister",
+    "brother",
+    "parents",
+    "grandmother",
+    "grandfather",
+    "son",
+    "daughter",
+    "Do you have...?",
+    "Who is he?",
+    "Who is she?",
+    "He's my...",
+    "She's my...",
+    "His name is...",
+    "Her name is...",
+    "He's... years old.",
+    "She's... years old."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 6 checkpoint.",
+    "recap": [
+      "introduce family members",
+      "ask about brothers and sisters",
+      "identify people in a photo",
+      "give a name or age"
+    ],
+    "next_preview": "Next: Chapter 7 — Describing People",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C06-L06-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 6 checkpoint",
+      "subtitle": "Talking About Your Family",
+      "body": "Check a few family words and phrases, then complete a short family-photo conversation."
+    },
+    {
+      "id": "A1-C06-L06-S02",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Who are the two people?",
+      "stimulus": {
+        "audio": {
+          "text": "These are my parents.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "her mother and father",
+          "correct": true,
+          "feedback": "Correct. **Parents** means mother and father."
+        },
+        {
+          "text": "her brother and sister",
+          "correct": false,
+          "feedback": "The correct answer is **her mother and father**."
+        },
+        {
+          "text": "her grandmother and grandfather",
+          "correct": false,
+          "feedback": "Those are grandparents, not parents."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C06-L06-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to ask if Mia has a brother. What do you say?",
+      "options": [
+        {
+          "text": "Do you have a brother?",
+          "correct": true,
+          "feedback": "Correct. **Do you have a brother?**"
+        },
+        {
+          "text": "Who is he?",
+          "correct": false,
+          "feedback": "That asks who a specific man or boy is."
+        },
+        {
+          "text": "Is this your brother?",
+          "correct": false,
+          "feedback": "That checks a specific person in front of you."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L06-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which family member does Leo mention?",
+      "stimulus": {
+        "audio": {
+          "text": "This is my grandmother.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "grandmother",
+          "correct": true,
+          "feedback": "Correct. Leo says **grandmother**."
+        },
+        {
+          "text": "mother",
+          "correct": false,
+          "feedback": "Leo says **grandmother**."
+        },
+        {
+          "text": "daughter",
+          "correct": false,
+          "feedback": "Leo says **grandmother**."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C06-L06-S05",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are talking about your brother, Sami. Which sentence fits?",
+      "options": [
+        {
+          "text": "His name is Sami.",
+          "correct": true,
+          "feedback": "Correct. Use **his** for a man or boy."
+        },
+        {
+          "text": "Her name is Sami.",
+          "correct": false,
+          "feedback": "Use **his** for a brother."
+        },
+        {
+          "text": "My name is Sami.",
+          "correct": false,
+          "feedback": "That gives your own name."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C06-L06-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C06-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C06-L06-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C06-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C06-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Family photo checkpoint",
+      "situation": "You are practising with an imaginary family photo. Omar is your brother and he is 22.",
+      "learner_role": "Pretend Omar in the practice photo is your brother.",
+      "goal": "Identify him, give his name and age, and answer a simple question about a sister.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A friendly classmate looking at the practice family photo."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "He's my brother.",
+        "His name is Omar.",
+        "He's 22 years old.",
+        "Yes, I do.",
+        "No, I don't."
+      ],
+      "forbidden_topics": [
+        "appearance",
+        "work",
+        "travel",
+        "shopping"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "ask identity",
+          "text": "Who is he?",
+          "audio": {
+            "text": "Who is he?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify brother",
+            "required": true,
+            "accepted": [
+              "He's my brother.",
+              "He is my brother."
+            ],
+            "near_misses": [
+              {
+                "pattern": "My brother.",
+                "feedback": "Use the full answer: **He's my brother.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's my brother.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask name",
+          "text": "What's his name?",
+          "audio": {
+            "text": "What's his name?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "His name is Omar.",
+              "Omar."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Her name is Omar.",
+                "feedback": "For a man or boy, say **His name is Omar.**"
+              }
+            ],
+            "feedback_no_match": "Say: **His name is Omar.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask age",
+          "text": "How old is he?",
+          "audio": {
+            "text": "How old is he?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give age",
+            "required": true,
+            "accepted": [
+              "He's 22 years old.",
+              "He is 22 years old.",
+              "He's 22.",
+              "He is 22."
+            ],
+            "near_misses": [
+              {
+                "pattern": "22.",
+                "feedback": "Use a full answer: **He's 22.**"
+              }
+            ],
+            "feedback_no_match": "Say: **He's 22 years old.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "ask sister question",
+          "text": "Do you have a sister?",
+          "audio": {
+            "text": "Do you have a sister?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "answer sister question",
+            "required": true,
+            "accepted": [
+              "Yes, I do.",
+              "No, I don't.",
+              "Yes, I do. I have one sister.",
+              "I have one sister."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes.",
+                "feedback": "Use **Yes, I do.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Use **No, I don't.**"
+              }
+            ],
+            "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner uses another correct Chapter 6 form with the same meaning",
+          "response": "accept it and continue"
+        },
+        {
+          "when": "learner is silent or unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner identified Omar as a brother",
+        "learner gave his name",
+        "learner gave his age",
+        "learner answered the sister question"
+      ],
+      "not_required": [
+        "real family information",
+        "describing appearance"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You introduced a family member and answered a simple family question."
+        ],
+        "improvement": [
+          {
+            "when": "his/her confusion",
+            "text": "Use **his** for a man or boy."
+          },
+          {
+            "when": "age turn failed",
+            "text": "Use **He's 22.**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C06-L06-S03",
+          "A1-C06-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C06-L06-S02"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C06-L06-S04"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C06-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C06-L06-S02"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can introduce family members and share simple details about them."
+    },
+    "passed": {
+      "title": "You can talk about your family",
+      "can_do_list": [
+        "Name close family members",
+        "Ask about a brother or sister",
+        "Identify someone in a family photo",
+        "Give a simple name or age"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 6"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not identify Omar",
+          "focus_card": "He's my brother.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "identify brother"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not give Omar's name",
+          "focus_card": "His name is Omar.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give name"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not give Omar's age",
+          "focus_card": "He's 22.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give age"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not answer the sister question",
+          "focus_card": "Yes, I do. / No, I don't.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer sister question"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C06-L06-S02"
+          }
+        }
+      ]
+    }
+  }
+}

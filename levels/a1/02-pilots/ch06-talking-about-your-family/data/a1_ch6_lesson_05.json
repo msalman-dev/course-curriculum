@@ -7,7 +7,7 @@
   "title": "Showing Someone Your Family",
   "learner_promise": "Put the chapter language together in one short conversation.",
   "micro_objective": "Integrate family vocabulary, sibling questions, he/she, his/her, and age language in a supported family-photo conversation.",
-  "estimated_minutes": 7,
+  "estimated_minutes": 9,
   "support_range": [
     "S0",
     "S3"
@@ -125,8 +125,41 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "scenario_id": "A1-C06-AI-01"
+    },
+    {
+      "id": "A1-C06-L05-S05",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "A new photo to describe",
+      "prompt": "In a different photo, Hala is Mia’s sister. Introduce her using Mia’s name.",
+      "secondary_text": null,
+      "accepted": [
+        "This is Mia's sister.",
+        "She's Mia's sister.",
+        "She is Mia's sister.",
+        "Hala is Mia's sister."
+      ],
+      "near_misses": [
+        {
+          "pattern": "This is Mia sister.",
+          "feedback": "Use Mia's sister to show the family relationship."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: This is Mia's sister.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "In a different photo, Hala is Mia’s sister. Introduce her using Mia’s name.",
+      "text_fallback": true
     }
   ],
   "ai_scenarios": [

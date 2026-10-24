@@ -6,8 +6,8 @@
   "kind": "lesson",
   "title": "Talking About Someone Else's Work",
   "learner_promise": "Say a simple job and workplace for another person.",
-  "micro_objective": "Use he/she + job and he/she works + workplace with familiar family, job, and workplace words.",
-  "estimated_minutes": 8,
+  "micro_objective": "Describe another person’s workplace, correct a wrong workplace, and ask/check a simple third-person work question.",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
@@ -21,7 +21,11 @@
       "She's a teacher.",
       "She works at a school.",
       "He's a shop assistant.",
-      "He works in a shop."
+      "He works in a shop.",
+      "She doesn't work at a school.",
+      "Does she work at a hospital?",
+      "Yes, she does.",
+      "No, she doesn't."
     ],
     "exposure": [
       "What does your sister do?",
@@ -259,7 +263,7 @@
       "near_misses": [
         {
           "pattern": "I work. She work.",
-          "feedback": "Add the final sound in **works**: **She works.**"
+          "feedback": "Add the final sound in **works**: **I work. She works.**"
         }
       ],
       "feedback_no_match": "Say: **I work. She works.**"
@@ -293,7 +297,7 @@
       "near_misses": [
         {
           "pattern": "She's a doctor. She work at a hospital.",
-          "feedback": "With **she**, use **works**: **She works at a hospital.**"
+          "feedback": "With **she**, use **works**: **She's a doctor. She works at a hospital.**"
         },
         {
           "pattern": "Doctor. Hospital.",
@@ -312,7 +316,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Talk about two people",
       "situation": "Use imaginary family profiles: your mother is a teacher at a school, and your brother is an engineer in an office.",
       "goal": "Give a job and workplace for each person.",
@@ -379,6 +383,220 @@
       "feedback_success": "Great. You described two people's jobs and workplaces.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C16-L04-S09",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct the workplace",
+      "items": [
+        {
+          "label": "positive",
+          "text": "She works at a hospital.",
+          "audio": {
+            "text": "She works at a hospital.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "negative",
+          "text": "She doesn't work at a school.",
+          "audio": {
+            "text": "She doesn't work at a school.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use doesn't + work. Keep work in its basic form after doesn't; do not say doesn't works."
+    },
+    {
+      "id": "A1-C16-L04-S10",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check before you say it",
+      "items": [
+        {
+          "label": "question",
+          "text": "Does she work at a hospital?",
+          "audio": {
+            "text": "Does she work at a hospital?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "yes",
+          "text": "Yes, she does.",
+          "audio": {
+            "text": "Yes, she does.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "no",
+          "text": "No, she doesn't.",
+          "audio": {
+            "text": "No, she doesn't.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Use Does + he/she + work. Do not add -s to work in this question."
+    },
+    {
+      "id": "A1-C16-L04-S14",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "An imaginary sister works at a hospital, not at a school. Answer: Does she work at a school?",
+      "options": [
+        {
+          "text": "No, she doesn't.",
+          "correct": true,
+          "feedback": "Correct. She works at a hospital."
+        },
+        {
+          "text": "Yes, she does.",
+          "correct": false,
+          "feedback": "That would say she works at the school."
+        },
+        {
+          "text": "No, she don't.",
+          "correct": false,
+          "feedback": "Use does with she: No, she doesn’t."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L04-S15",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "An imaginary brother works in an office. Answer: Does he work in an office?",
+      "options": [
+        {
+          "text": "Yes, he does.",
+          "correct": true,
+          "feedback": "Correct. The answer agrees with the profile."
+        },
+        {
+          "text": "No, he doesn't.",
+          "correct": false,
+          "feedback": "The profile says he works in an office."
+        },
+        {
+          "text": "Yes, he do.",
+          "correct": false,
+          "feedback": "Use does with he: Yes, he does."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L04-S11",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your brother works in an office, not at a school. Which correction fits?",
+      "options": [
+        {
+          "text": "He doesn't work at a school. He works in an office.",
+          "correct": true,
+          "feedback": "Yes. You corrected the workplace."
+        },
+        {
+          "text": "He doesn't works at a school. He works in an office.",
+          "correct": false,
+          "feedback": "After doesn't, use work."
+        },
+        {
+          "text": "He works at a school.",
+          "correct": false,
+          "feedback": "That gives the wrong workplace."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C16-L04-S12",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check a different person’s workplace",
+      "prompt": "Ask whether Leo works at a school, using he.",
+      "secondary_text": null,
+      "accepted": [
+        "Does he work at a school?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Does he works at a school?",
+          "feedback": "Use work after Does he."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Does he work at a school?",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "Ask whether Leo works at a school, using he.",
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C16-L04-S13",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Correct the wrong workplace",
+      "prompt": "An imaginary sister works at a hospital, not in an office. Say where she does not work.",
+      "secondary_text": null,
+      "accepted": [
+        "She doesn't work in an office.",
+        "She does not work in an office."
+      ],
+      "near_misses": [
+        {
+          "pattern": "She doesn't works in an office.",
+          "feedback": "Use work after doesn't."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: She doesn't work in an office.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      },
+      "situation": "An imaginary sister works at a hospital, not in an office. Say where she does not work.",
+      "text_fallback": true
     }
   ]
 }

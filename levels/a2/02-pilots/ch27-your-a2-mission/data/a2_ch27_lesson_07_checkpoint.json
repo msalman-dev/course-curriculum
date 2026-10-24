@@ -57,41 +57,16 @@
       "id": "A2-C27-L07-S01"
     },
     {
-      "type": "dialogue",
+      "id": "A2-C27-L07-S02",
+      "type": "situation",
       "activity_type": null,
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Station announcement — listen for the new departure",
-      "instruction": "Listen for the new bus time, gate and arrival time.",
-      "lines": [
-        {
-          "speaker": "narrator",
-          "text": "Attention, passengers travelling to Lakeford. The nine o’clock bus from Gate One is cancelled.",
-          "audio": {
-            "text": "Attention, passengers travelling to Lakeford. The nine o’clock bus from Gate One is cancelled.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "speaker": "narrator",
-          "text": "The replacement bus leaves at nine thirty-five from Gate Three. It should arrive in Lakeford at ten twenty.",
-          "audio": {
-            "text": "The replacement bus leaves at nine thirty-five from Gate Three. It should arrive in Lakeford at ten twenty.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "speaker": "narrator",
-          "text": "Please use Gate Three, not Gate One. Thank you.",
-          "audio": {
-            "text": "Please use Gate Three, not Gate One. Thank you.",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "id": "A2-C27-L07-S02"
+      "title": "Check for a journey update",
+      "context": "Alex and Mia planned to take the 9:00 bus from Gate 1. Before travelling, they need to check whether the departure has changed.",
+      "lines": []
     },
     {
       "type": "situation",
@@ -119,7 +94,7 @@
       "scored": true,
       "critical": true,
       "cta": "Continue",
-      "prompt": "After listening and reading, which update must Alex give Mia?",
+      "prompt": "Read the organiser message, then listen to the station announcement. Which update must Alex give Mia?",
       "options": [
         {
           "text": "The bus is still at 9:00 from Gate 1; meet at the front gate at 10:15.",
@@ -137,9 +112,15 @@
           "feedback": "10:20 is the arrival time, not the bus departure. The meeting is at 10:50."
         }
       ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "A2-C27-L07-S04"
+      "transcript_after": true,
+      "max_replays": 2,
+      "id": "A2-C27-L07-S04",
+      "stimulus": {
+        "audio": {
+          "text": "Attention, passengers travelling to Lakeford. The nine o’clock bus from Gate One is cancelled. The replacement bus leaves at nine thirty-five from Gate Three. It should arrive in Lakeford at ten twenty. Please use Gate Three, not Gate One. Thank you.",
+          "speaker": "narrator"
+        }
+      }
     },
     {
       "type": "situation",

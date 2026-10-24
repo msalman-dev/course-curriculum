@@ -165,30 +165,59 @@
       "id": "A1-C06-L06-S05",
       "type": "choice",
       "activity_type": "AT-37",
-      "support_level": "S0",
+      "support_level": "S1",
       "scored": true,
       "critical": false,
       "cta": "Continue",
-      "prompt": "You are talking about your brother, Sami. Which sentence fits?",
+      "prompt": "Salma is Mia's sister. Adam is Salma's son. Which sentence introduces Adam accurately?",
       "options": [
         {
-          "text": "His name is Sami.",
+          "text": "This is Salma's son. His name is Adam.",
           "correct": true,
-          "feedback": "Correct. Use **his** for a man or boy."
+          "feedback": "Correct. Adam is Salma's son."
         },
         {
-          "text": "Her name is Sami.",
+          "text": "This is Salma son. His name is Adam.",
           "correct": false,
-          "feedback": "Use **his** for a brother."
+          "feedback": "Use Salma's son to show the relationship."
         },
         {
-          "text": "My name is Sami.",
+          "text": "This is Mia's brother. His name is Adam.",
           "correct": false,
-          "feedback": "That gives your own name."
+          "feedback": "Adam is Salma's son, not Mia's brother."
         }
       ],
       "transcript_after": false,
       "max_replays": null
+    },
+    {
+      "id": "A1-C06-L06-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "One family detail about two people",
+      "prompt": "In a new imaginary family, Yara and Omar have the same mother, Nadia. Write one sentence using their.",
+      "secondary_text": null,
+      "accepted": [
+        "Their mother is Nadia.",
+        "Nadia is their mother."
+      ],
+      "near_misses": [
+        {
+          "pattern": "There mother is Nadia.",
+          "feedback": "Use their for the relationship: Their mother is Nadia."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: Their mother is Nadia.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     },
     {
       "id": "A1-C06-L06-S06",
@@ -473,30 +502,45 @@
           "when": "can_do below 2 because the learner did not identify Omar",
           "focus_card": "He's my brother.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "identify brother"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not give Omar's name",
           "focus_card": "His name is Omar.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give name"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not give Omar's age",
           "focus_card": "He's 22.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give age"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not answer the sister question",
           "focus_card": "Yes, I do. / No, I don't.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "answer sister question"
+          }
         },
         {
           "when": "critical listening item wrong",
           "retry": "micro",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C06-L06-S02"
+          }
         }
       ]
     }

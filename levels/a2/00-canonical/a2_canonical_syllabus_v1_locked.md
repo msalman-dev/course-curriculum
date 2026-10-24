@@ -1,5 +1,12 @@
 # A2 Canonical Syllabus v1
 
+## Current status — reopened by the owner, 25 October 2026
+
+**WORKING REVISION — NOT RE-LOCKED OR RELEASE-VALIDATED.** The owner explicitly authorised modifying English A1/A2, including their chapter/lesson structure and content. Historical locked/approved statements below record the previous baseline and do not freeze this working revision. Chapter and lesson IDs remain stable in revision batch 1; the old version is preserved in the project review-history backup. The filename is retained to preserve existing links. The current revision report is `../../../00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`.
+
+Batch 1 corrects specific teaching/evidence gaps. It does not establish that every chapter is optimal, that all answers are editorially approved, or that current live UI/scoring/audio tests passed. Continue the deeper A1/A2 chapter review before relocking.
+
+
 ## Status
 
 **CANONICAL / LOCKED — A2 Canonical Syllabus v1**
@@ -206,7 +213,7 @@ See `en_a2_checkpoint_evidence_v3.md` for **all 27 chapter-specific transfer sce
 
 **Can-Do:** Explain who important people are, what you do together, and why you get on well or sometimes disagree.  
 **Functions:** describe relationships; refer back to people; explain shared activities and disagreements  
-**New language / grammar:** object pronouns; possessive pronouns mine/yours/hers (small practical set); spend time + -ing  
+**New language / grammar:** object pronouns; mine/yours retrieved from actual A1-C05-L04; hers extends the small practical ownership set; spend time + -ing  
 **Recycled:** A1 family, possessive adjectives, simple present, because.  
 **Productive lexical candidates:** relative, cousin, neighbour, colleague, close friend, support, trust, argue, share  
 **Chunks:** get on well with; spend time with; I can talk to her; we sometimes disagree  
@@ -839,7 +846,7 @@ All **31/31** original chapter themes mapped exactly once. This is topic coverag
 | A2 chapter | New or expanded language | Key later recycling |
 |---:|---|---|
 | 01 | look / seem + adjective (bounded); because / so for one reason | C25 opinions; C27 mission |
-| 02 | object pronouns; possessive pronouns mine/yours/hers (small practical set); spend time + -ing | C23 social plans; C25 discussion; C27 mission |
+| 02 | object pronouns; mine/yours retrieved from actual A1-C05-L04; hers extends the small practical ownership set; spend time + -ing | C23 social plans; C25 discussion; C27 mission |
 | 03 | frequency adverbs beyond A1; once/twice a week; usually/often placement | C17 lifestyle advice; C19 work balance; C27 mission |
 | 04 | present continuous affirmative/negative/questions; contrast with present simple | C21 tech problems; C23 changed plans; C27 mission |
 | 05 | past simple regular/irregular; did/didn’t questions; ago; -ed endings | C06 life events; C15 travel stories; C27 mission |
@@ -1018,3 +1025,7 @@ C22’s 60–90-word email is an **authentic production target**. The presence o
 ## Longitudinal CEFR check
 
 C14, C22 and C27 explicitly evidence relaying practical information; C11 covers bounded best/cheapest; C19 distinguishes required/not necessary/prohibited; C22 includes short thanks/apology. These additions fit within the original chapter counts.
+
+## Revision batch 1 — actual prerequisite and listening updates
+
+A1 mine/yours are taught in A1-C05-L04, so A2 C02 retrieves them and extends to hers rather than claiming first introduction. A1 C24 has bounded did questions/short answers; A2 C05 expands beyond that. A2-C27-L07 now places the station audio stimulus directly on critical S04. Earlier S02 contains only the original journey plan, with no new departure/gate/arrival answers. Live transcript timing, replay and back-navigation remain unverified; do not relabel the changed data as live validated.

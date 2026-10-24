@@ -14,7 +14,10 @@ Last updated: 25 October 2026. Checkboxes describe evidence, not intentions.
 - [x] Draft C1 v0.1: 22 chapters/140 outlines; account for 234 source rows; assign all eight B2 obligations; build 40 pathways, 22 selected lexical families and eight exit-evidence dimensions. Full texts/evaluation remain pending.
 - [x] Review C1 as the active terminal level: inspect C2-H01–H06 and ensure essential C1 consolidation and exit evidence are completed within C1. Preserve genuinely C2-specific extensions for later.
 - [x] Review English A1–C1 design/progression/originality; record 126 chapter and 744 title dispositions plus 303-file static scan in `reviews/2026-10-25-a1-c1`. Full editorial/live approval remains pending.
-- [ ] Resolve review actions OR-02/OR-03 into concrete A1 teaching-map/profile proposals; prepare narrow OR-04 A2 listening and OR-05/OR-06 B1 C01 corrections. Optional title proposals are OR-01. Preserve locked baselines.
+- [x] Apply first A1 teaching-map/profile corrections and the A2 C27 pre-answer transcript data fix (batch 1); sync A1 import mirrors, retain backups and record validation limits.
+- [ ] Verify delayed retrieval and independent checkpoint evidence for revised A1 skills; deeper A1/A2 content, chapter-structure and workload review remains open.
+- [ ] Live-test revised A2 listening rendering/replay/back-navigation and revised A1 screens/matchers. OR-04 is data-corrected, not release-closed.
+- [ ] Apply B1 C01 critical-language/scripted-label corrections (OR-05/OR-06). Optional remaining generic-title refinements are secondary.
 - [ ] Implement authorised corrections, collect missing evidence and prepare a concrete owner-review package for actual revised versions. Keep drafts labelled until approval is recorded.
 
 B2 design must extend productive aspect, narrative control, speculation, reported viewpoints, conditional reasoning, argument, evidence, negotiation, data explanation and source synthesis. C1 must develop flexible discourse, implicit stance, register, precision and complex mediation. These are design directions, not finished chapter maps or a prescribed CEFR grammar list.
@@ -38,7 +41,7 @@ A complete package includes chapter and lesson JSON against the verified runtime
 - [ ] A2, each chapter and its final mission; prioritise known C27 listening-evidence risk during live QA.
 - [ ] B1, B2 and C1, each chapter and exit mission.
 - [ ] Audit every level boundary, prerequisites, cumulative vocabulary/chunks, grammar, pronunciation, reading/listening genres, writing, speaking, mediation, online interaction and independent transfer.
-- [ ] Resolve unnecessary repetition, unprepared assessed language, missing outcomes, inconsistent answers and invalid assessment claims. Propose canonical corrections separately.
+- [ ] Resolve unnecessary repetition, unprepared assessed language, missing outcomes, inconsistent answers and invalid assessment claims. English A1/A2 changes are authorised; record backed-up revisions and any ID migration. German A1 remains locked.
 - [ ] Produce final readiness and remaining-risk reports with exact evidence.
 
 ## 4. German
@@ -63,3 +66,7 @@ Do not generate images during curriculum work merely to fill missing asset paths
 ## 6. Deferred C2 — all languages
 
 Owner decision, 25 October 2026: focus on A1–C1. C2 source work, design, full content and review are postponed until explicitly reopened. Preserve existing C1→C2 handoff files as future references, not active tasks.
+
+## Current owner authorisation — 25 October 2026
+
+English A1/A2 are open for direct revision, including chapter/lesson/content changes. Do not request routine approval again. Start the next deeper review at A1 C01 while tracking carryforward changes from batch 1. Retain the 28/27 chapter structure provisionally; neither optimality nor a need for wholesale replacement has been established.

@@ -7,7 +7,7 @@
   "title": "Replying to a Simple Plan",
   "learner_promise": "Write a clear yes or no reply to a simple plan.",
   "micro_objective": "Recycle plan language in writing: Sounds good, Sorry I can't, How about...?, and See you there.",
-  "estimated_minutes": 8,
+  "estimated_minutes": 10,
   "support_range": [
     "S0",
     "S3"
@@ -230,7 +230,7 @@
       "support_level": "S3",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
+      "cta": "Continue",
       "title": "Suggest another time",
       "prompt": "You can't meet at six. Write a short reply and suggest seven.",
       "support": {
@@ -257,6 +257,36 @@
       "feedback_success": "Great. You declined politely and suggested another time.",
       "feedback_no_match": "Try: **Sorry, I can't. How about seven?**",
       "allow_retry": true
+    },
+    {
+      "id": "A1-C25-L03-S08",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Introduce yourself before sending a message",
+      "prompt": "A new study group needs a short profile. Use this imaginary information: your name is Mia, you live in Rabat, you study English.",
+      "secondary_text": null,
+      "accepted": [
+        "I'm Mia. I live in Rabat. I study English.",
+        "I am Mia. I live in Rabat. I study English.",
+        "My name is Mia. I live in Rabat. I study English."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Mia. I live Rabat. I study English.",
+          "feedback": "Add in before Rabat."
+        }
+      ],
+      "feedback_success": "Good — the information and sentence are clear.",
+      "feedback_no_match": "One possible answer: I'm Mia. I live in Rabat. I study English.",
+      "allow_retry": true,
+      "support": {
+        "kind": "none",
+        "text": null
+      }
     }
   ]
 }

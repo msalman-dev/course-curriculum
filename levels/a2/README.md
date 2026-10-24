@@ -1,3 +1,5 @@
+> Current status — 25 October 2026: the owner reopened English A1/A2 for revision. The earlier locked baseline is historical. Read `../../00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md` and the changed-chapter previews before using these files. Current live schema, matcher, audio and player checks remain pending.
+
 # English A2 — curriculum area
 
 **Status: CANONICAL / LOCKED.** Approved by the content owner on 13 October 2026. Pilot lesson production (C01–C02) follows the locked syllabus.
