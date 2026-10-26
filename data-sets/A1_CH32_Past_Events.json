@@ -1,0 +1,97 @@
+{
+  "course": "Original English Course",
+  "level": "A1",
+  "format": "app-ready",
+  "status": "reference_gold_standard",
+  "lesson_model": "The number of lessons is NOT fixed — it follows the weight of the chapter. Each lesson is a full, meaningful session (roughly 5-8 activity screens) that carries a coherent cluster of teaching points from input to practice, not a single tiny point. A light chapter may need 2 lessons; a heavy grammar chapter more. Past simple 'be' is heavy (positive, questions, negatives, short answers, weak-form pronunciation, plus free production and assessment), so it runs 4 substantial lessons. All content is original.",
+  "screen_schema": ["screen_id","screen_type","skill","instruction","prompt","target_language","correct_answer","options","feedback_correct","feedback_incorrect","audio_required","audio_script","interaction_type","scored","difficulty","distractor_notes"],
+  "chapters": [
+    {
+      "chapter_id": "A1-CH32",
+      "chapter_title": "Past Events",
+      "level": "A1",
+      "chapter_goal": "Talk about simple past events (where you were and how you felt).",
+      "cefr_can_do": "I can say where I was in the recent past and ask others, using was/were and simple time expressions.",
+      "grammar_focus": "past simple of 'be': was / were (positive, negative, questions, short answers); time expressions: yesterday, last night, last week",
+      "vocabulary_set": ["yesterday","last night","last week","was","were","at home","at work","fun","busy","tired"],
+      "pronunciation_focus": "weak forms of was /wəz/ and were /wə/ in statements; strong forms in short answers",
+      "recycled_from": ["A1-CH01 (be: I am/you are)","A1-CH10 (feelings)","A1-CH17-19 (places)"],
+      "story_episode": {
+        "episode_id": "A1-CH32-EP",
+        "arc": "New in Class",
+        "characters": ["Sara","Omar","Lina"],
+        "synopsis": "It's Monday. The friends talk about where they were yesterday: Omar at work (busy), Lina at home (tired), Sara at a party (fun).",
+        "cliffhanger": "Sara had fun at the party — but what did she actually do there?"
+      },
+      "lesson_count": 4,
+      "lesson_count_reason": "Heavy grammar chapter. Input+positive forms fill a full session; questions+negatives another; pronunciation+speaking another; free production+assessment another. A lighter chapter (e.g. greetings) would need only 2.",
+      "lessons": [
+        {
+          "lesson_id": "A1-CH32-L1",
+          "lesson_title": "Where Were You Yesterday?",
+          "lesson_stage": "Discover",
+          "lesson_goal": "Follow the friends' Monday chat and use was/were to say where you were and how you felt.",
+          "estimated_minutes": 10,
+          "target_skills": ["vocabulary","grammar","listening","reading"],
+          "why_this_lesson_exists": "This is the learner's first past tense. One full session takes them from the time words and the story, through the was/were contrast, to their own first positive past sentences — with recycled places and feelings so old vocabulary becomes new output.",
+          "screens": [
+            {"screen_id":"A1-CH32-L1-S1","screen_type":"story_opener","skill":"reading","instruction":"It's Monday. Read what your friends say.","prompt":"Yesterday was Sunday. Today Sara, Omar, and Lina talk about it. 'Where were you yesterday?' Sara asks. Each friend has a different story.","target_language":["Where were you yesterday?","yesterday"],"correct_answer":null,"options":[],"feedback_correct":"","feedback_incorrect":"","audio_required":true,"audio_script":"Narrator: It's Monday. Yesterday was Sunday. Sara asks her friends, 'Where were you yesterday?' Each friend has a different story.","interaction_type":"read_and_listen","scored":false,"difficulty":1,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L1-S2","screen_type":"vocabulary_discovery","skill":"vocabulary","instruction":"Tap each phrase to hear it and see the meaning.","prompt":"Time words, places and feelings you'll need.","target_language":["yesterday","last night","last week","at home","at work","busy","tired","fun"],"correct_answer":null,"options":[],"feedback_correct":"","feedback_incorrect":"","audio_required":true,"audio_script":"yesterday. last night. last week. at home. at work. busy. tired. fun.","interaction_type":"tap_to_hear","scored":false,"difficulty":1,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L1-S3","screen_type":"meaning_check","skill":"vocabulary","instruction":"Choose the best word.","prompt":"The party was great. It was ___.","target_language":["fun"],"correct_answer":"fun","options":["fun","tired","busy"],"feedback_correct":"Yes — a great party is fun.","feedback_incorrect":"A great party is 'fun'. 'Tired' and 'busy' describe hard days.","audio_required":false,"audio_script":null,"interaction_type":"single_choice","scored":true,"difficulty":1,"distractor_notes":{"tired":"opposite feeling","busy":"collocates with work, not a good party"}},
+            {"screen_id":"A1-CH32-L1-S4","screen_type":"grammar_in_context","skill":"grammar","instruction":"Look at the pattern, then fill the gaps.","prompt":"Pattern: I / he / she was ...   |   you / we / they were ...\nComplete: I ___ at home. We ___ at work.","target_language":["I was at home.","We were at work."],"correct_answer":["was","were"],"options":["was","were"],"feedback_correct":"Correct! 'I was' and 'we were'.","feedback_incorrect":"'was' with I/he/she; 'were' with you/we/they.","audio_required":false,"audio_script":null,"interaction_type":"multi_gap_fill","scored":true,"difficulty":2,"distractor_notes":{"was":"wrong with we/you/they","were":"wrong with I/he/she — the core split"}},
+            {"screen_id":"A1-CH32-L1-S5","screen_type":"short_dialogue","skill":"reading","instruction":"Read and listen to the friends.","prompt":"Sara: Where were you yesterday? | Omar: I was at work. It was busy. | Lina: I was at home. I was tired. | Sara: I was at a party. It was fun!","target_language":["I was at work.","It was busy.","I was at home.","It was fun!"],"correct_answer":null,"options":[],"feedback_correct":"","feedback_incorrect":"","audio_required":true,"audio_script":"Sara: Where were you yesterday? Omar: I was at work. It was busy. Lina: I was at home. I was tired. Sara: I was at a party. It was fun!","interaction_type":"read_and_listen","scored":false,"difficulty":1,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L1-S6","screen_type":"listening_comprehension","skill":"listening","instruction":"Listen. Where was Omar yesterday?","prompt":"[audio: Omar's line]","target_language":["at work"],"correct_answer":"at work","options":["at work","at home","at a party"],"feedback_correct":"Yes — Omar was at work, and it was busy.","feedback_incorrect":"Listen again: Omar says 'I was at work.'","audio_required":true,"audio_script":"Omar: I was at work yesterday. It was very busy.","interaction_type":"single_choice","scored":true,"difficulty":2,"distractor_notes":{"at home":"where Lina was","at a party":"where Sara was — speaker-confusion traps"}},
+            {"screen_id":"A1-CH32-L1-S7","screen_type":"sentence_building","skill":"grammar","instruction":"Build a true-for-you sentence.","prompt":"tired / was / I / yesterday","target_language":["Yesterday I was tired."],"correct_answer":"Yesterday I was tired.","options":["Yesterday","I","was","tired"],"feedback_correct":"Great — a time word, a place-or-feeling, in the past!","feedback_incorrect":"Try: Yesterday + I + was + tired.","audio_required":false,"audio_script":null,"interaction_type":"reorder_tokens","scored":true,"difficulty":2,"distractor_notes":null}
+          ]
+        },
+        {
+          "lesson_id": "A1-CH32-L2",
+          "lesson_title": "Asking and Answering",
+          "lesson_stage": "Build",
+          "lesson_goal": "Ask past questions and answer them with short answers and negatives.",
+          "estimated_minutes": 10,
+          "target_skills": ["grammar","listening"],
+          "why_this_lesson_exists": "Positive statements alone can't hold a conversation. A full session on questions, negatives, and short answers gives the learner both sides of a real past-tense exchange and heads off the classic 'I weren't' error.",
+          "screens": [
+            {"screen_id":"A1-CH32-L2-S1","screen_type":"review_warmup","skill":"review","instruction":"Warm-up. Choose was or were.","prompt":"They ___ at work last week.","target_language":["They were at work last week."],"correct_answer":"were","options":["was","were"],"feedback_correct":"Correct — 'they were'.","feedback_incorrect":"With 'they', use 'were'.","audio_required":false,"audio_script":null,"interaction_type":"single_choice","scored":true,"difficulty":1,"distractor_notes":{"was":"singular form with plural subject — the most common A1 error"}},
+            {"screen_id":"A1-CH32-L2-S2","screen_type":"grammar_in_context","skill":"grammar","instruction":"Look at the question pattern.","prompt":"Where were you yesterday?   |   Were you at work?","target_language":["Where were you yesterday?","Were you at work?"],"correct_answer":null,"options":[],"feedback_correct":"","feedback_incorrect":"","audio_required":true,"audio_script":"Where were you yesterday? Were you at work?","interaction_type":"read_and_hear","scored":false,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L2-S3","screen_type":"sentence_building","skill":"grammar","instruction":"Build the question.","prompt":"yesterday / were / where / you","target_language":["Where were you yesterday?"],"correct_answer":"Where were you yesterday?","options":["Where","were","you","yesterday"],"feedback_correct":"Perfect question!","feedback_incorrect":"Order: Where + were + you + yesterday?","audio_required":false,"audio_script":null,"interaction_type":"reorder_tokens","scored":true,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L2-S4","screen_type":"grammar_in_context","skill":"grammar","instruction":"Negatives. Look, then fill the gap.","prompt":"I wasn't at home. They weren't at work.\nComplete: She ___ at work yesterday. (not)","target_language":["She wasn't at work yesterday."],"correct_answer":"wasn't","options":["wasn't","weren't"],"feedback_correct":"Correct — 'she wasn't'.","feedback_incorrect":"With 'she', use 'wasn't' (was + not).","audio_required":false,"audio_script":null,"interaction_type":"single_choice","scored":true,"difficulty":2,"distractor_notes":{"weren't":"plural negative with singular 'she'"}},
+            {"screen_id":"A1-CH32-L2-S5","screen_type":"meaning_check","skill":"grammar","instruction":"Answer for the picture (Lina is at home).","prompt":"Were you at work yesterday, Lina?","target_language":["No, I wasn't."],"correct_answer":"No, I wasn't.","options":["No, I wasn't.","Yes, I was.","No, I weren't."],"feedback_correct":"Correct short answer — Lina was at home.","feedback_incorrect":"Lina was at home, so: 'No, I wasn't.'","audio_required":false,"audio_script":null,"interaction_type":"single_choice","scored":true,"difficulty":2,"distractor_notes":{"Yes, I was.":"contradicts the picture","No, I weren't.":"I + weren't agreement error"}},
+            {"screen_id":"A1-CH32-L2-S6","screen_type":"listening_comprehension","skill":"listening","instruction":"Listen. What is the question?","prompt":"[audio]","target_language":["Where were you last night?"],"correct_answer":"Where were you last night?","options":["Where were you last night?","Where are you tonight?","Were you at home?"],"feedback_correct":"Yes — a 'where' question about the past.","feedback_incorrect":"Listen for 'where' and 'were'.","audio_required":true,"audio_script":"Where were you last night?","interaction_type":"single_choice","scored":true,"difficulty":3,"distractor_notes":{"Where are you tonight?":"present tense — past/present confusion","Were you at home?":"yes/no question, not a 'where' question"}}
+          ]
+        },
+        {
+          "lesson_id": "A1-CH32-L3",
+          "lesson_title": "Say It Like a Local",
+          "lesson_stage": "Practise & Speak",
+          "lesson_goal": "Say was/were with natural weak stress, then speak and roleplay about the weekend.",
+          "estimated_minutes": 11,
+          "target_skills": ["pronunciation","listening","speaking"],
+          "why_this_lesson_exists": "Was/were are almost always weak in real speech and strong only in short answers; getting this right is what makes the learner sound natural. This session trains the sound, then immediately spends it in a speaking task and an AI roleplay so pronunciation lives inside real talk.",
+          "screens": [
+            {"screen_id":"A1-CH32-L3-S1","screen_type":"pronunciation_practice","skill":"pronunciation","instruction":"Listen to the difference, then repeat.","prompt":"Quiet in a sentence: I was /wəz/ at home.  |  Strong in a short answer: Yes, I WAS.","target_language":["I was at home.","Yes, I was.","We were tired.","Yes, we were."],"correct_answer":null,"options":[],"feedback_correct":"Great — quiet in the sentence, strong in the answer.","feedback_incorrect":"In the sentence, say 'was' quickly: /wəz/.","audio_required":true,"audio_script":"Listen. I was /wəz/ at home. Now the short answer, strong: Yes, I WAS. Again: We were /wə/ tired. Yes, we WERE.","interaction_type":"listen_and_repeat","scored":false,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L3-S2","screen_type":"listening_comprehension","skill":"listening","instruction":"Listen and choose the missing word.","prompt":"'We ___ at home last night.'","target_language":["We were at home last night."],"correct_answer":"were","options":["was","were","are"],"feedback_correct":"Yes — weak 'were' /wə/.","feedback_incorrect":"Subject 'we' needs 'were'.","audio_required":true,"audio_script":"We were at home last night.","interaction_type":"single_choice","scored":true,"difficulty":3,"distractor_notes":{"was":"wrong number; weak form makes it hard to hear","are":"present tense — 'last night' signals past"}},
+            {"screen_id":"A1-CH32-L3-S3","screen_type":"speaking_task","skill":"speaking","instruction":"Speak about you. Record 3 sentences.","prompt":"Say where you were yesterday, where you were last night, and how you felt. Use a time word each time.","target_language":["Yesterday I was ...","Last night I was ...","I was tired / busy. It was fun."],"correct_answer":null,"options":[],"feedback_correct":"Great — three clear past sentences with time words.","feedback_incorrect":"Add a time word (yesterday / last night) to each sentence.","audio_required":false,"audio_script":null,"interaction_type":"voice_record","scored":true,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L3-S4","screen_type":"speaking_task","skill":"speaking","instruction":"Answer out loud.","prompt":"Were you busy last week? Give the short answer, then add one sentence.","target_language":["Yes, I was. I was at work.","No, I wasn't. I was at home."],"correct_answer":null,"options":[],"feedback_correct":"Nice — short answer plus a detail.","feedback_incorrect":"Start with the short answer: 'Yes, I was.' / 'No, I wasn't.'","audio_required":true,"audio_script":"Were you busy last week?","interaction_type":"voice_record","scored":true,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L3-S5","screen_type":"ai_roleplay","skill":"speaking","instruction":"Talk with Sara about the weekend.","prompt":"You are Sara, a friendly classmate on Monday morning. Ask the learner about yesterday and last week: 'Where were you yesterday?', 'Were you busy?', 'How was it?'. Ask ONE short question at a time. Use only was/were and known A1 words. React warmly ('Oh, nice!'), then gently correct any was/were mistake after the learner answers. End with 'See you in class!'","target_language":["I was at ...","Yes, I was. / No, I wasn't.","It was fun / busy / tiring."],"correct_answer":null,"options":[],"feedback_correct":"You held a real past-tense conversation!","feedback_incorrect":"That's okay — keep answers short: 'I was at home. It was quiet.'","audio_required":true,"audio_script":"Sara: Hi! Good morning. Where were you yesterday?","interaction_type":"ai_conversation","scored":true,"difficulty":3,"distractor_notes":null}
+          ]
+        },
+        {
+          "lesson_id": "A1-CH32-L4",
+          "lesson_title": "My Yesterday",
+          "lesson_stage": "Produce & Prove",
+          "lesson_goal": "Write freely about the past and prove the chapter goal in a checkpoint.",
+          "estimated_minutes": 9,
+          "target_skills": ["writing","review"],
+          "why_this_lesson_exists": "The learner now has every piece. This closing session pulls them together into free written output and a communicative checkpoint that gates the next chapter — so the chapter ends on proof, not just practice.",
+          "screens": [
+            {"screen_id":"A1-CH32-L4-S1","screen_type":"review_warmup","skill":"review","instruction":"Quick recall. Fill the gaps.","prompt":"Yesterday I ___ at home and my friends ___ at work.","target_language":["Yesterday I was at home and my friends were at work."],"correct_answer":["was","were"],"options":["was","were"],"feedback_correct":"Correct — 'I was', 'my friends were'.","feedback_incorrect":"'I was' (singular), 'my friends were' (plural).","audio_required":false,"audio_script":null,"interaction_type":"multi_gap_fill","scored":true,"difficulty":1,"distractor_notes":{"was":"wrong with plural 'my friends'","were":"wrong with 'I'"}},
+            {"screen_id":"A1-CH32-L4-S2","screen_type":"mini_writing","skill":"writing","instruction":"Write about yesterday. 5 short sentences.","prompt":"Where were you yesterday and last night? How did you feel? Use was/were and at least two time words (yesterday, last night, last week).","target_language":["Yesterday I was ...","Last night I was ...","It was ...","I wasn't ..."],"correct_answer":null,"options":[],"feedback_correct":"Nice — correct was/were and clear time words.","feedback_incorrect":"Check each verb: 'I/he/she was', 'you/we/they were'. Add a time word.","audio_required":false,"audio_script":null,"interaction_type":"free_text","scored":true,"difficulty":2,"distractor_notes":null},
+            {"screen_id":"A1-CH32-L4-S3","screen_type":"checkpoint","skill":"review","instruction":"Checkpoint — prove the goal.","prompt":"A friend asks about your weekend. Say where you were, answer their yes/no questions, and ask them one question back.","target_language":["I was at ...","No, I wasn't.","Where were you?"],"correct_answer":null,"options":[],"feedback_correct":"Chapter goal complete! You can talk about where you were and ask others.","feedback_incorrect":"Almost there — review was/were questions and try the task again.","audio_required":true,"audio_script":"Friend: So, how was your weekend? Where were you?","interaction_type":"mixed_task","scored":true,"difficulty":3,"distractor_notes":null,"pass_standard":"70% or higher across scored screens, or successful completion of the communicative task. Success = uses was/were mostly correctly, answers yes/no questions, asks at least one past question, understandable pronunciation."}
+          ]
+        }
+      ]
+    }
+  ]
+}
