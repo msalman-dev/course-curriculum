@@ -10,6 +10,8 @@ Before calling a lesson a full learning experience, review the actual learner ro
 
 Observe a learner trying a representative lesson before scaling a new authoring pattern. Local parsing, count, coverage and matcher tests do not establish engagement, useful learning, valid assessment or CEFR mastery. Earlier B1/B2 production claims must be read as file inventory until this deeper review is completed. Preserve honest evidence limits for scripted responses, TTS and independent writing/speech.
 
+Technical minimum (added 27 Oct 2026): a chapter is not "drafted" until the LanguaCinema app's own validator reports no errors (`tools/validate_with_app.ts`). Proposed screen types are allowed but must be specified for the player, and natural learner answers must be tested through the app matcher. The worked example is B1-C04 R4 (`reviews/2026-10-27-claude-reset/review.md`).
+
 These are local project quality criteria, not an external certification standard.
 
 ## Status ladder

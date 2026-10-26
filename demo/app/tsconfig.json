@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "next-intl": ["./src/shims/next-intl.tsx"],
+      "@/lib/api": ["./src/shims/api.ts"],
+      "@/components/course-player/LessonAudio": ["./src/shims/LessonAudio.tsx"],
+      "@/*": ["../../../In-Progress/LanguaCinema/web/src/*"],
+      "react": ["./node_modules/@types/react"],
+      "react/*": ["./node_modules/@types/react/*"],
+      "lucide-react": ["./node_modules/lucide-react"],
+      "clsx": ["./node_modules/clsx"],
+      "tailwind-merge": ["./node_modules/tailwind-merge"],
+      "class-variance-authority": ["./node_modules/class-variance-authority"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

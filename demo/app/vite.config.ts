@@ -1,0 +1,60 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { defineConfig, type Plugin } from 'vite';
+import react from '@vitejs/plugin-react';
+import { viteSingleFile } from 'vite-plugin-singlefile';
+
+// The preview renders the REAL LanguaCinema course-player components, imported straight from the
+// app's web source (read-only). Only three things are swapped for local shims:
+//   next-intl        → src/shims/next-intl.tsx (same hooks, messages bundled from the app)
+//   LessonAudio      → src/shims/LessonAudio.tsx (browser voice or pre-generated clips, no API)
+//   @/lib/api        → src/shims/api.ts (never reached by the player; guards against network code)
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+export const WEB = path.resolve(process.env.LANGUACINEMA_WEB ?? '/home/mahmoud/Documents/In-Progress/LanguaCinema/web');
+const local = (p: string) => path.resolve(here, p);
+const mod = (name: string) => path.resolve(here, 'node_modules', name);
+
+/** Redirects every import of course-player/LessonAudio (relative or aliased) to the shim. */
+const lessonAudioShim = (): Plugin => ({
+  name: 'lessonaudio-shim',
+  enforce: 'pre',
+  resolveId(source, importer) {
+    if (!/(^|\/)LessonAudio$/.test(source)) return null;
+    const fromApp = source.startsWith(WEB) || (importer && importer.startsWith(WEB));
+    return fromApp ? local('src/shims/LessonAudio.tsx') : null;
+  },
+});
+
+export default defineConfig({
+  root: here,
+  base: './',
+  plugins: [lessonAudioShim(), react(), viteSingleFile()],
+  resolve: {
+    alias: [
+      { find: /^next-intl$/, replacement: local('src/shims/next-intl.tsx') },
+      { find: /^@\/lib\/api$/, replacement: local('src/shims/api.ts') },
+      { find: /^@\/components\/course-player\/LessonAudio$/, replacement: local('src/shims/LessonAudio.tsx') },
+      { find: /^@\/(.*)$/, replacement: `${WEB}/src/$1` },
+      // One copy of each runtime library, even for files that live in the app repo.
+      { find: /^react$/, replacement: mod('react') },
+      { find: /^react\/(.*)$/, replacement: `${mod('react')}/$1` },
+      { find: /^react-dom$/, replacement: mod('react-dom') },
+      { find: /^react-dom\/(.*)$/, replacement: `${mod('react-dom')}/$1` },
+      { find: /^lucide-react$/, replacement: mod('lucide-react') },
+      { find: /^clsx$/, replacement: mod('clsx') },
+      { find: /^tailwind-merge$/, replacement: mod('tailwind-merge') },
+      { find: /^class-variance-authority$/, replacement: mod('class-variance-authority') },
+    ],
+    dedupe: ['react', 'react-dom', 'lucide-react', 'clsx', 'tailwind-merge'],
+  },
+  define: { 'import.meta.env.LANGUACINEMA_WEB': JSON.stringify(WEB) },
+  server: { fs: { allow: [here, WEB, path.resolve(here, '../..')] } },
+  build: {
+    outDir: local('dist'),
+    emptyOutDir: true,
+    chunkSizeWarningLimit: 20000,
+    assetsInlineLimit: 100_000_000,
+  },
+  logLevel: 'warn',
+});

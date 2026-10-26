@@ -1,327 +1,683 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L04",
-  "chapter_id": "B1-C04",
-  "position": 4,
-  "kind": "lesson",
-  "title": "How Long Have You Done It?",
-  "learner_promise": "Describe an ongoing state or regular activity with an accurate starting point or duration",
-  "micro_objective": "Describe an ongoing state or regular activity with an accurate starting point or duration",
-  "estimated_minutes": 14,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L04",
+ "chapter_id": "B1-C04",
+ "position": 4,
+ "kind": "lesson",
+ "title": "How Long Have You Done It?",
+ "learner_promise": "Say how long something has been true, and keep state verbs simple.",
+ "micro_objective": "Describe an ongoing state or regular activity with How long have you…? and an accurate for/since phrase; keep state verbs (know, have, own, believe) in simple form",
+ "estimated_minutes": 14,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "How long have you + past participle…?",
+   "for + length of time / since + starting point",
+   "state verbs in present perfect simple: know, have (own), own, believe",
+   "stick with (it) / give up"
   ],
-  "target_language": {
-    "core": [
-      "How long have you…?",
-      "for + duration / since + starting point",
-      "stick with / give up"
-    ],
-    "exposure": []
-  },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map",
-    "Earlier development language in this chapter"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Describe an ongoing state or regular activity with an accurate starting point or duration",
-    "recap": [
-      "How long have you…?",
-      "for + duration / since + starting point",
-      "stick with / give up"
-    ],
-    "next_preview": "Next: Sharing a Progress Update",
-    "cta": "Continue"
-  },
-  "screens": [
-    {
-      "type": "lesson_opening",
-      "title": "How Long Have You Done It?",
-      "subtitle": "Connect a current activity or state to its starting point.",
-      "id": "B1-C04-L04-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "dialogue",
-      "title": "Keeping a hobby going",
-      "instruction": "Stick with means continue despite difficulty; give up means stop trying.",
-      "lines": [
-        {
-          "speaker": "alex",
-          "text": "How long have you known the group organiser?",
-          "audio": {
-            "text": "How long have you known the group organiser?",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "I’ve known her since 2024. We still meet every week.",
-          "audio": {
-            "text": "I’ve known her since 2024. We still meet every week.",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "And how long have you studied photography?",
-          "audio": {
-            "text": "And how long have you studied photography?",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "I’ve studied it for two years. At first it was difficult, but I stuck with it. I didn’t give up.",
-          "audio": {
-            "text": "I’ve studied it for two years. At first it was difficult, but I stuck with it. I didn’t give up.",
-            "speaker": "maya"
-          }
-        }
-      ],
-      "id": "B1-C04-L04-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "comparison",
-      "title": "Starting point or length?",
-      "items": [
-        {
-          "label": "Starting point",
-          "text": "I’ve known her since 2024.",
-          "audio": {
-            "text": "I’ve known her since 2024.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Duration",
-          "text": "I’ve studied photography for two years.",
-          "audio": {
-            "text": "I’ve studied photography for two years.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Question",
-          "text": "How long have you studied photography?",
-          "audio": {
-            "text": "How long have you studied photography?",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Since names when something began: since Monday/since 2024. For names its length: for two days/for two years. These examples continue now. A2’s fixed headache chunks used for/since; now apply the pattern to other states and regular activities.",
-      "id": "B1-C04-L04-S03",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "The activity started in 2024 and continues now. Which phrase names the starting point?",
-      "options": [
-        {
-          "text": "since 2024",
-          "correct": true,
-          "feedback": "Since introduces the starting point."
-        },
-        {
-          "text": "for 2024",
-          "correct": false,
-          "feedback": "For needs a duration, such as two years."
-        },
-        {
-          "text": "since two years",
-          "correct": false,
-          "feedback": "Two years is a duration, so use for."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L04-S04",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "Describe duration",
-      "prompt": "Complete: “She has worked here ___ six months.”",
-      "accepted": [
-        "for"
-      ],
-      "near_misses": [],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **for**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "id": "B1-C04-L04-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "Describe a starting point",
-      "prompt": "Complete: “We have lived here ___ March.”",
-      "accepted": [
-        "since"
-      ],
-      "near_misses": [],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **since**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "id": "B1-C04-L04-S06",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "notice",
-      "title": "Use the form your meaning needs",
-      "explanation": "I have known her for years uses the simple form for a state. For regular study, I have studied photography for two years is sufficient here. You may hear I’ve been studying…, but the continuous system is not required in this chapter. Do not change a continuing state into a finished period: I lived there for two years normally presents a completed stay in this context.",
-      "note": "",
-      "id": "B1-C04-L04-S07",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "You are still learning and continue despite difficulty. Which phrase fits?",
-      "options": [
-        {
-          "text": "I’m sticking with it.",
-          "correct": true,
-          "feedback": "You are continuing, not abandoning the goal."
-        },
-        {
-          "text": "I gave up last year.",
-          "correct": false,
-          "feedback": "That says you stopped trying."
-        },
-        {
-          "text": "I have never started.",
-          "correct": false,
-          "feedback": "That contradicts the ongoing learning."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L04-S08",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "title": "A continuing activity",
-      "situation": "Practice facts: you started learning English in 2023 and still study it. You have known your study partner for six months.",
-      "goal": "Use a starting point and a duration accurately.",
-      "turns": [
-        {
-          "speaker": "alex",
-          "text": "How long have you studied English?",
-          "audio": {
-            "text": "How long have you studied English?",
-            "speaker": "alex"
-          }
-        },
-        {
-          "learner": {
-            "move": "give a starting point",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) studied English since 2023.",
-              "Since 2023."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve studied English since 2023.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "How long have you known your study partner?",
-          "audio": {
-            "text": "How long have you known your study partner?",
-            "speaker": "alex"
-          }
-        },
-        {
-          "learner": {
-            "move": "give a duration",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) known (my study partner|them|him|her) for six months.",
-              "For six months."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve known my study partner for six months.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        }
-      ],
-      "phrase_bank": [],
-      "text_fallback": true,
-      "allow_retry": true,
-      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
-      "id": "B1-C04-L04-S09",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "A real or invented timeline",
-      "prompt": "Write three sentences about a continuing hobby or state. Give a starting point, a duration if you can calculate it accurately, and a plan to continue or stop.",
-      "stimulus": {
-        "text": "You may choose an invented timeline instead of sharing personal information. State the current month/year if your duration calculation needs it."
-      },
-      "secondary_text": "Self/teacher review: for/since match their meanings; activity still continuing where claimed; stick with/give up conveys the intended choice. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "It is October 2026. I’ve studied drawing since October 2025, so I’ve studied it for one year. I’m going to stick with it.",
-      "review_criteria": [
-        "for/since match their meanings",
-        "activity still continuing where claimed",
-        "stick with/give up conveys the intended choice"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L04-S10",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
-    }
+  "exposure": [
+   "You’ve been practising a lot. (heard once; present perfect continuous is not taught in this chapter)",
+   "keep going"
   ]
+ },
+ "recycled_language": [
+  "A2-C18-L02: How long have you had it? / for / since (fixed health chunks)",
+  "B1-C04-L02: past simple for when it started",
+  "B1-C04-L03: present perfect results"
+ ],
+ "completion": {
+  "title": "Keep going!",
+  "ability": "You can say how long something has been true, with for and since, and use know, have and believe without -ing.",
+  "recap": [
+   "How long have you…?",
+   "for four weeks · since March",
+   "I’ve known her / I’ve had it (no -ing)",
+   "stick with it · give up"
+  ],
+  "next_preview": "Next: one week to go. Write your update for the group chat.",
+  "cta": "Continue to Lesson 5"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L04-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 4 · Week 4",
+   "title": "How Long Have You Done It?",
+   "subtitle": "Amina picked up her old guitar again. Talk about how long things have been true, with for and since.",
+   "image": {
+    "id": "b1-c04-l04-s01-hero",
+    "aspect": "3:2",
+    "brief": "Amina sitting on a chair in a practice room with an old, well-loved acoustic guitar, Leo listening in the doorway. No text in the image.",
+    "characters": [
+     "amina",
+     "leo"
+    ]
+   },
+   "features": [
+    "How long have you…?",
+    "for three years · since March",
+    "know, have, believe: no -ing"
+   ]
+  },
+  {
+   "id": "B1-C04-L04-S02",
+   "type": "situation",
+   "activity_type": "AT-01",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Week 4 · The practice room",
+   "title": "Leo hears music",
+   "context": "Leo hears a guitar in the practice room. It’s Amina.",
+   "image": {
+    "id": "b1-c04-l04-s02-practice-room",
+    "aspect": "3:2",
+    "brief": "Leo leaning in a doorway smiling while Amina plays guitar. No text in the image.",
+    "characters": [
+     "leo",
+     "amina"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "leo",
+     "text": "Amina! That sounds great. How long have you played the guitar?",
+     "audio": {
+      "text": "Amina! That sounds great. How long have you played the guitar?",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Since I was sixteen. But I gave up for years.",
+     "audio": {
+      "text": "Since I was sixteen. But I gave up for years.",
+      "speaker": "amina"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L04-S03",
+   "type": "dialogue",
+   "activity_type": "AT-16",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Amina’s guitar",
+   "instruction": "Listen first. How long has Amina practised every day?",
+   "listen_first": true,
+   "lines": [
+    {
+     "speaker": "leo",
+     "text": "Really? Why did you give up?",
+     "audio": {
+      "text": "Really? Why did you give up?",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "I was busy at university. The guitar stayed under my bed for ten years!",
+     "audio": {
+      "text": "I was busy at university. The guitar stayed under my bed for ten years!",
+      "speaker": "amina"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "And now?",
+     "audio": {
+      "text": "And now?",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Now I practise every evening. I’ve practised every day for four weeks.",
+     "audio": {
+      "text": "Now I practise every evening. I’ve practised every day for four weeks.",
+      "speaker": "amina"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "I can tell! You’ve been practising a lot. How long have you known your teacher?",
+     "audio": {
+      "text": "I can tell! You’ve been practising a lot. How long have you known your teacher?",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Since March. She’s always believed in me.",
+     "audio": {
+      "text": "Since March. She’s always believed in me.",
+      "speaker": "amina"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "Well, don’t give up this time. Stick with it!",
+     "audio": {
+      "text": "Well, don’t give up this time. Stick with it!",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "I will. I’ve had this guitar for twelve years. It’s time!",
+     "audio": {
+      "text": "I will. I’ve had this guitar for twelve years. It’s time!",
+      "speaker": "amina"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L04-S04",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "How long has Amina practised every day?",
+   "options": [
+    {
+     "text": "For four weeks",
+     "correct": true,
+     "feedback": "Yes. **I’ve practised every day for four weeks**: since the challenge started."
+    },
+    {
+     "text": "Since she was sixteen",
+     "correct": false,
+     "feedback": "That’s when she **started playing**. Then she gave up for years."
+    },
+    {
+     "text": "For ten years",
+     "correct": false,
+     "feedback": "That’s how long the guitar stayed **under her bed**!"
+    }
+   ],
+   "transcript_after": true
+  },
+  {
+   "id": "B1-C04-L04-S05",
+   "type": "comparison",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "for or since?",
+   "items": [
+    {
+     "text": "I’ve practised for four weeks.",
+     "audio": {
+      "text": "I’ve practised for four weeks.",
+      "speaker": "amina"
+     },
+     "label": "for + a length of time"
+    },
+    {
+     "text": "I’ve known her since March.",
+     "audio": {
+      "text": "I’ve known her since March.",
+      "speaker": "amina"
+     },
+     "label": "since + a starting point"
+    }
+   ],
+   "note": "Both are about something that **started in the past and is still true now**. Ask about it with **How long have you…?**",
+   "check": {
+    "prompt": "Amina got her guitar twelve years ago. She still has it. Which sentence is right?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "She’s had it for twelve years.",
+      "correct": true,
+      "feedback": "Yes. Twelve years is a length of time, so **for**."
+     },
+     {
+      "text": "She’s had it since twelve years.",
+      "correct": false,
+      "feedback": "Twelve years is a length, not a starting point: **for twelve years**."
+     },
+     {
+      "text": "She has it for twelve years.",
+      "correct": false,
+      "feedback": "For time up to now, use **has had**: **She’s had it for twelve years.**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L04-S06",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Know, have, believe: no -ing",
+   "explanation": "Some verbs describe a **state**, not an action: **know**, **have** (= own), **own**, **believe**, **like**, **be**. They usually stay simple, even for a long time up to now.",
+   "examples": [
+    {
+     "text": "I’ve known Leo since the first week.",
+     "audio": {
+      "text": "I’ve known Leo since the first week.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "I’ve known"
+     ]
+    },
+    {
+     "text": "I’ve owned this bike since 2020.",
+     "audio": {
+      "text": "I’ve owned this bike since 2020.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "I’ve owned"
+     ]
+    },
+    {
+     "text": "She’s always believed in me.",
+     "audio": {
+      "text": "She’s always believed in me.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "She’s always believed"
+     ]
+    }
+   ],
+   "check": {
+    "prompt": "You want to ask Leo about his friendship with Maya. Which question is right?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "How long have you known Maya?",
+      "correct": true,
+      "feedback": "Yes. **Know** is a state: **have known**."
+     },
+     {
+      "text": "How long are you knowing Maya?",
+      "correct": false,
+      "feedback": "**Know** doesn’t take -ing. Ask: **How long have you known Maya?**"
+     },
+     {
+      "text": "How long do you know Maya?",
+      "correct": false,
+      "feedback": "**Do you know** is about now only. For the time up to now: **How long have you known Maya?**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L04-S07",
+   "type": "phrase_set",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Keep going, or stop?",
+   "phrases": [
+    {
+     "text": "Stick with it!",
+     "audio": {
+      "text": "Stick with it!",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "Don’t give up.",
+     "audio": {
+      "text": "Don’t give up.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "I gave up for years.",
+     "audio": {
+      "text": "I gave up for years.",
+      "speaker": "amina"
+     }
+    },
+    {
+     "text": "I’ve kept going.",
+     "audio": {
+      "text": "I’ve kept going.",
+      "speaker": "amina"
+     }
+    }
+   ],
+   "note": "**Give up** = stop trying. **Stick with** something = keep doing it, even when it’s hard."
+  },
+  {
+   "id": "B1-C04-L04-S08",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo is curious",
+   "context": "Your facts: you met Maya at the sign-up evening, four weeks ago.",
+   "turn": {
+    "speaker": "leo",
+    "text": "You and Maya talk like old friends. How long have you known her?",
+    "audio": {
+     "text": "You and Maya talk like old friends. How long have you known her?",
+     "speaker": "leo"
+    }
+   },
+   "prompt": "What do you say?",
+   "options": [
+    {
+     "text": "Only for four weeks!",
+     "correct": true,
+     "feedback": "Yes. Four weeks is a length of time, so **for**.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Only four weeks? Wow. It feels much longer!",
+      "audio": {
+       "text": "Only four weeks? Wow. It feels much longer!",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Since four weeks.",
+     "correct": false,
+     "feedback": "Four weeks is a length of time: **for four weeks**. Or use a starting point: **since the sign-up evening**.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Since…? Oh, you mean for four weeks.",
+      "audio": {
+       "text": "Since…? Oh, you mean for four weeks.",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "I know her four weeks.",
+     "correct": false,
+     "feedback": "For time up to now, say **I’ve known her for four weeks.**",
+     "reply": {
+      "speaker": "leo",
+      "text": "Sorry, how long?",
+      "audio": {
+       "text": "Sorry, how long?",
+       "speaker": "leo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L04-S09",
+   "type": "text_input",
+   "activity_type": "AT-10",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Amina’s Show & Share profile",
+   "prompt": "Write one sentence for Amina’s profile: she got her guitar twelve years ago, and she still has it.",
+   "stimulus": null,
+   "support": {
+    "kind": "frame",
+    "text": "She’s had…"
+   },
+   "secondary_text": null,
+   "feedback_success": "Exactly. **She’s had her guitar for twelve years.**",
+   "allow_retry": true,
+   "accepted": [
+    "(she's|she has) had (it|her guitar|the guitar|this guitar) for (twelve|12) years.",
+    "Amina has had (it|her guitar|the guitar) for (twelve|12) years."
+   ],
+   "near_misses": [
+    {
+     "pattern": "(she's|she has) had (it|her guitar|the guitar) since (twelve|12) years.",
+     "feedback": "Twelve years is a length: **She’s had her guitar for twelve years.**"
+    },
+    {
+     "pattern": "She has (it|her guitar|the guitar) for (twelve|12) years.",
+     "feedback": "Use **has had**: **She’s had her guitar for twelve years.**"
+    },
+    {
+     "pattern": "(she's|she has) having (it|her guitar|the guitar) for (twelve|12) years.",
+     "feedback": "**Have** (= own) doesn’t take -ing: **She’s had her guitar for twelve years.**"
+    }
+   ],
+   "feedback_no_match": "One way: **She’s had her guitar for twelve years.**"
+  },
+  {
+   "id": "B1-C04-L04-S10",
+   "type": "pronunciation",
+   "activity_type": "AT-26",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "How long have you known her?",
+   "instruction": "Listen and repeat. Say the question as one smooth group.",
+   "model": {
+    "text": "How long have you known her?",
+    "audio": {
+     "text": "How long have you known her?",
+     "speaker": "leo"
+    }
+   },
+   "focus": {
+    "kind": "weak_forms",
+    "marked_text": "How **LONG** have_you **KNOWN** her?"
+   },
+   "tip": "Stress **long** and **known**. **Have you** is quick and soft, and **her** is light: “knownher”.",
+   "record": true,
+   "feedback_clear": "Smooth and clear.",
+   "accepted": [
+    "How long have you known her?"
+   ],
+   "near_misses": [
+    {
+     "pattern": "How long do you know her?",
+     "feedback": "Use **have you known**: **How long have you known her?**"
+    },
+    {
+     "pattern": "How long have you know her?",
+     "feedback": "Say **known**: **How long have you known her?**"
+    }
+   ],
+   "feedback_no_match": "Try: **How long have you known her?**"
+  },
+  {
+   "id": "B1-C04-L04-S11",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Amina asks you",
+   "situation": "Your facts: you’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.",
+   "goal": "Answer with for or since, and say how you stuck with your challenge.",
+   "phrase_bank": [
+    "for three years",
+    "since week one",
+    "I nearly gave up, but…",
+    "I stuck with it."
+   ],
+   "turns": [
+    {
+     "speaker": "amina",
+     "text": "How long have you lived here?",
+     "audio": {
+      "text": "How long have you lived here?",
+      "speaker": "amina"
+     }
+    },
+    {
+     "learner": {
+      "move": "give a length of time",
+      "required": true,
+      "accepted": [
+       "[(I've|I have|Ive) lived here] for (three|3) years.",
+       "(I've|I have|Ive) lived (here|in this town) for (three|3) years."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(I've|I have|Ive) lived here] since (three|3) years.",
+        "feedback": "Three years is a length: **I’ve lived here for three years.**"
+       },
+       {
+        "pattern": "I live here for (three|3) years.",
+        "feedback": "For time up to now: **I’ve lived here for three years.**"
+       },
+       {
+        "pattern": "I am living here (for|since) (three|3) years.",
+        "feedback": "Say: **I’ve lived here for three years.**"
+       }
+      ],
+      "feedback_no_match": "Give the length: **I’ve lived here for three years.**"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "And how long have you known Leo?",
+     "audio": {
+      "text": "And how long have you known Leo?",
+      "speaker": "amina"
+     }
+    },
+    {
+     "learner": {
+      "move": "give a starting point",
+      "required": true,
+      "accepted": [
+       "[(I've|I have|Ive) known (him|Leo)] since (week one|the first week|the sign-up evening|the start of the challenge).",
+       "[(I've|I have|Ive) known (him|Leo)] for (four|4) weeks."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(I've|I have|Ive) known (him|Leo)] since (four|4) weeks.",
+        "feedback": "Four weeks is a length: **for four weeks**. Or: **since week one.**"
+       },
+       {
+        "pattern": "I know (him|Leo) since week one.",
+        "feedback": "Use **have known**: **I’ve known him since week one.**"
+       },
+       {
+        "pattern": "I am knowing (him|Leo) since week one.",
+        "feedback": "**Know** doesn’t take -ing: **I’ve known him since week one.**"
+       }
+      ],
+      "feedback_no_match": "Give the start: **I’ve known him since week one.**"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Have you ever wanted to give up?",
+     "audio": {
+      "text": "Have you ever wanted to give up?",
+      "speaker": "amina"
+     }
+    },
+    {
+     "learner": {
+      "move": "say you stuck with it",
+      "required": true,
+      "accepted": [
+       "Yes in week (two|2) but I stuck with it.",
+       "Yes I nearly gave up but I stuck with it.",
+       "Yes but I stuck with it.",
+       "Yes but I (didn't|did not|didnt) give up.",
+       "Yes I nearly gave up in week (two|2) but I kept (going|baking)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "Yes but I stick with it.",
+        "feedback": "It’s a finished time (week two): **Yes, but I stuck with it.**"
+       },
+       {
+        "pattern": "Yes but I (didn't|did not|didnt) gave up.",
+        "feedback": "After **didn’t**, say **give up**: **Yes, but I didn’t give up.**"
+       }
+      ],
+      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Me too. Let’s both keep going!",
+     "audio": {
+      "text": "Me too. Let’s both keep going!",
+      "speaker": "amina"
+     }
+    }
+   ],
+   "feedback_success": "You used for and since correctly, and told her how you kept going.",
+   "text_fallback": true,
+   "allow_retry": true
+  },
+  {
+   "id": "B1-C04-L04-S12",
+   "type": "open_response",
+   "activity_type": "AT-35",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Something you’ve had for a long time",
+   "prompt": "Tell us about something that is still true: a thing you’ve had, a person you’ve known, a place you’ve lived, or a hobby you’ve stuck with. Say how long, and one memory of when it started.",
+   "situation": null,
+   "support": {
+    "kind": "frame",
+    "text": "I’ve had / known / lived… for… / since…\nI got it / met them / moved there…"
+   },
+   "allow_speech": true,
+   "watch_for": [
+    {
+     "pattern": "\\bsince\\s+(\\w+\\s+)?(years?|months?|weeks?|days?|hours?)\\b",
+     "feedback": "A length of time takes **for**: **for three years**. Use **since** with a starting point: **since 2020**, **since March**."
+    },
+    {
+     "pattern": "\\b(am|'m|is|are|been)\\s+(knowing|having (it|this|my|a|an)|owning|believing)\\b",
+     "feedback": "Know, own, believe and have (= own) usually don’t take -ing: **I’ve known her since March.**"
+    },
+    {
+     "pattern": "\\bI\\s+(know|live|own)\\b(\\s+\\w+){0,3}\\s+(for|since)\\b|\\bI\\s+have\\s+(a|an|this|my|the|it|these)\\b(\\s+\\w+){0,3}\\s+(for|since)\\b",
+     "feedback": "For time up to now, use **have** + the past participle: **I’ve known her for ten years.**, **I’ve lived here since 2019.**"
+    }
+   ],
+   "checklist": [
+    "I said how long, with for or since.",
+    "I used have + known / had / lived (no -ing for know or have).",
+    "I added one memory in the past."
+   ],
+   "model": {
+    "text": "I’ve known my best friend Sara since primary school. We met on the first day, when she gave me her pencil. I’ve had the pencil for twenty years!",
+    "audio": {
+     "text": "I’ve known my best friend Sara since primary school. We met on the first day, when she gave me her pencil. I’ve had the pencil for twenty years!",
+     "speaker": "amina"
+    }
+   },
+   "feedback_done": "What a nice story to share."
+  }
+ ]
 }

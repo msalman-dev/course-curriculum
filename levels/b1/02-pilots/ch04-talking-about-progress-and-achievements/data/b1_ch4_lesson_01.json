@@ -1,409 +1,696 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L01",
-  "chapter_id": "B1-C04",
-  "position": 1,
-  "kind": "lesson",
-  "title": "Have You Ever Tried It?",
-  "learner_promise": "Ask about experience without specifying a finished time",
-  "micro_objective": "Ask about experience without specifying a finished time",
-  "estimated_minutes": 14,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L01",
+ "chapter_id": "B1-C04",
+ "position": 1,
+ "kind": "lesson",
+ "title": "Have You Ever Tried It?",
+ "learner_promise": "Ask people about their life experiences and say what you’ve never done.",
+ "micro_objective": "Ask and answer about life experience without a finished time: Have you ever…? / Yes, I have / No, I haven’t / I’ve never…",
+ "estimated_minutes": 12,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "Have you ever + past participle…?",
+   "Yes, I have. / No, I haven’t.",
+   "I’ve never + past participle",
+   "common participles: tried, cooked, made, seen, done, been"
   ],
-  "target_language": {
-    "core": [
-      "have/has + past participle",
-      "Have you ever…? / I have never…",
-      "take up a hobby"
-    ],
-    "exposure": [
-      "tripod: a camera stand"
+  "exposure": [
+   "take up (a hobby)",
+   "Me neither."
+  ]
+ },
+ "recycled_language": [
+  "A2-C06-L03: past-simple questions about events",
+  "A2-C21-L03: Have you tried…? (fixed chunk)"
+ ],
+ "completion": {
+  "title": "Welcome to the challenge!",
+  "ability": "You can ask about life experiences and say what you have and haven’t done.",
+  "recap": [
+   "Have you ever…?",
+   "Yes, I have. / No, I haven’t.",
+   "I’ve never…",
+   "tried, made, seen, done, been"
+  ],
+  "next_preview": "Next: Leo cooks his first dinner, and you ask him how it went.",
+  "cta": "Continue to Lesson 2"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L01-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 1 · Week 1",
+   "title": "Have You Ever Tried It?",
+   "subtitle": "Join the Six-Week Challenge: ask people what they’ve done in their lives, and say what you’ve never done.",
+   "image": {
+    "id": "b1-c04-l01-s01-hero",
+    "aspect": "3:2",
+    "brief": "A bright community centre hall with a large hand-drawn poster area, Maya welcoming Leo, Amina and Tariq at a sign-up table, warm evening light. No text in the image.",
+    "characters": [
+     "maya",
+     "leo",
+     "amina",
+     "tariq"
     ]
+   },
+   "features": [
+    "Ask about life experiences",
+    "Answer with Yes, I have / No, I haven’t",
+    "Choose your own challenge"
+   ]
   },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Ask about experience without specifying a finished time",
-    "recap": [
-      "have/has + past participle",
-      "Have you ever…? / I have never…",
-      "take up a hobby"
-    ],
-    "next_preview": "Next: What Happened That Time?",
-    "cta": "Continue"
+  {
+   "id": "B1-C04-L01-S02",
+   "type": "situation",
+   "activity_type": "AT-01",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Week 1 · Sign-up evening",
+   "title": "One thing you’ve never done",
+   "context": "Maya runs the Six-Week Challenge at the community centre. Everyone picks something new and shows it at the Show & Share evening in week six.",
+   "image": {
+    "id": "b1-c04-l01-s02-sign-up",
+    "aspect": "3:2",
+    "brief": "Maya holding a clipboard, Leo laughing nervously beside a sign-up table with a cooking pot sketch on his form. No text in the image.",
+    "characters": [
+     "maya",
+     "leo"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "Welcome, everyone! Pick one thing you’ve never done, and learn it in six weeks.",
+     "audio": {
+      "text": "Welcome, everyone! Pick one thing you’ve never done, and learn it in six weeks.",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "Six weeks? I’ve never cooked for a group!",
+     "audio": {
+      "text": "Six weeks? I’ve never cooked for a group!",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Perfect, Leo. That’s your challenge, then.",
+     "audio": {
+      "text": "Perfect, Leo. That’s your challenge, then.",
+      "speaker": "maya"
+     }
+    }
+   ]
   },
-  "screens": [
+  {
+   "id": "B1-C04-L01-S03",
+   "type": "dialogue",
+   "activity_type": "AT-16",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Amina and Tariq sign up",
+   "instruction": "Listen first. Who has never played music in front of people?",
+   "listen_first": true,
+   "lines": [
     {
-      "type": "lesson_opening",
-      "title": "Have You Ever Tried It?",
-      "subtitle": "Ask about experience without naming a finished time.",
-      "id": "B1-C04-L01-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Amina, have you ever played in front of people?",
+     "audio": {
+      "text": "Amina, have you ever played in front of people?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "dialogue",
-      "title": "A first photography group",
-      "instruction": "Take up means start doing a hobby regularly. Listen for experience, not a date.",
-      "lines": [
-        {
-          "speaker": "maya",
-          "text": "Have you ever taken photos at night?",
-          "audio": {
-            "text": "Have you ever taken photos at night?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "Yes, I have, but I have never used a tripod.",
-          "audio": {
-            "text": "Yes, I have, but I have never used a tripod.",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "A tripod is a stand for a camera. I have used one. It helps keep the camera still.",
-          "audio": {
-            "text": "A tripod is a stand for a camera. I have used one. It helps keep the camera still.",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "Have you taken up any other hobbies?",
-          "audio": {
-            "text": "Have you taken up any other hobbies?",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Yes, I have taken up drawing too.",
-          "audio": {
-            "text": "Yes, I have taken up drawing too.",
-            "speaker": "maya"
-          }
-        }
-      ],
-      "id": "B1-C04-L01-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "amina",
+     "text": "No, I haven’t. I’ve played the guitar at home, but never on a stage.",
+     "audio": {
+      "text": "No, I haven’t. I’ve played the guitar at home, but never on a stage.",
+      "speaker": "amina"
+     }
     },
     {
-      "type": "comparison",
-      "title": "Experience up to now",
-      "items": [
-        {
-          "label": "Form",
-          "text": "I have tried night photography. She has tried it too.",
-          "audio": {
-            "text": "I have tried night photography. She has tried it too.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Negative",
-          "text": "I have not tried it. I haven’t tried it. She hasn’t tried it.",
-          "audio": {
-            "text": "I have not tried it. I haven’t tried it. She hasn’t tried it.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Question",
-          "text": "Have you ever tried it? Yes, I have. No, I haven’t.",
-          "audio": {
-            "text": "Have you ever tried it? Yes, I have. No, I haven’t.",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Use have/has + a past participle for experience up to now without a finished date. Ever asks whether it has happened at any time. Never means not at any time: I have never tried it. Do not add a second not.",
-      "id": "B1-C04-L01-S03",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Well, you can play at Show & Share in week six.",
+     "audio": {
+      "text": "Well, you can play at Show & Share in week six.",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "phrase_set",
-      "title": "Useful participles",
-      "phrases": [
-        {
-          "text": "try → tried",
-          "audio": {
-            "text": "try → tried",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "use → used",
-          "audio": {
-            "text": "use → used",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "take → taken",
-          "audio": {
-            "text": "take → taken",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "see → seen",
-          "audio": {
-            "text": "see → seen",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "do → done",
-          "audio": {
-            "text": "do → done",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "be → been",
-          "audio": {
-            "text": "be → been",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Regular tried/used share their past-simple spelling. Taken, seen, done and been are different forms to learn. I have been to a place means I have visited it and returned; do not treat been and went as interchangeable.",
-      "id": "B1-C04-L01-S04",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "amina",
+     "text": "Oh no… OK. I’ll try!",
+     "audio": {
+      "text": "Oh no… OK. I’ll try!",
+      "speaker": "amina"
+     }
     },
     {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Which question asks about any experience up to now?",
-      "options": [
-        {
-          "text": "Have you ever used a tripod?",
-          "correct": true,
-          "feedback": "Ever asks whether the experience has happened at any time."
-        },
-        {
-          "text": "Did you use a tripod last Saturday?",
-          "correct": false,
-          "feedback": "That asks about one finished time."
-        },
-        {
-          "text": "Are you using a tripod now?",
-          "correct": false,
-          "feedback": "That asks about the present moment."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L01-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Tariq, what about you? Have you ever run five kilometres?",
+     "audio": {
+      "text": "Tariq, what about you? Have you ever run five kilometres?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "A different verb form",
-      "prompt": "Complete: “She has ___ (take) up drawing.”",
+     "speaker": "tariq",
+     "text": "Yes, I have, once. But I walked half of it!",
+     "audio": {
+      "text": "Yes, I have, once. But I walked half of it!",
+      "speaker": "tariq"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L01-S04",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Who has never played music in front of people?",
+   "options": [
+    {
+     "text": "Amina",
+     "correct": true,
+     "feedback": "Yes. Amina says: **No, I haven’t.** She has only played at home."
+    },
+    {
+     "text": "Tariq",
+     "correct": false,
+     "feedback": "Tariq talks about running, not music. Listen again to Amina."
+    },
+    {
+     "text": "Maya",
+     "correct": false,
+     "feedback": "Maya asks the questions. Listen to Amina’s answer."
+    }
+   ],
+   "transcript_after": true
+  },
+  {
+   "id": "B1-C04-L01-S05",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Ask about life experience",
+   "target": {
+    "text": "Have you ever…?",
+    "audio": {
+     "text": "Have you ever…?",
+     "speaker": "narrator"
+    }
+   },
+   "meaning": "Ask if something has happened **at any time in someone’s life**. You don’t say when.",
+   "example": {
+    "text": "Have you ever run five kilometres?",
+    "audio": {
+     "text": "Have you ever run five kilometres?",
+     "speaker": "maya"
+    }
+   },
+   "note": "**Ever** means “at any time up to now”. The answer is about the person’s life so far."
+  },
+  {
+   "id": "B1-C04-L01-S06",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Short answers keep “have”",
+   "explanation": "Answer a **have** question with **have**: **Yes, I have.** / **No, I haven’t.** To say “not at any time”, use **I’ve never…**",
+   "examples": [
+    {
+     "text": "Yes, I have.",
+     "audio": {
+      "text": "Yes, I have.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "have"
+     ]
+    },
+    {
+     "text": "No, I haven’t.",
+     "audio": {
+      "text": "No, I haven’t.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "haven’t"
+     ]
+    },
+    {
+     "text": "I’ve never played on a stage.",
+     "audio": {
+      "text": "I’ve never played on a stage.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "I’ve never"
+     ]
+    }
+   ],
+   "check": {
+    "prompt": "Tariq asks Leo: “Have you ever cooked for six people?” Leo hasn’t. What does Leo say?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "No, I haven’t.",
+      "correct": true,
+      "feedback": "Right. A **have** question gets a **have** answer."
+     },
+     {
+      "text": "No, I didn’t.",
+      "correct": false,
+      "feedback": "**Didn’t** answers a **did** question. Tariq asked with **have**."
+     },
+     {
+      "text": "No, I haven’t never.",
+      "correct": false,
+      "feedback": "**Never** already means “not ever”. Say **No, I haven’t.** or **I’ve never cooked for six people.**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L01-S07",
+   "type": "phrase_set",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "After “have”: the -ed form, and some special ones",
+   "phrases": [
+    {
+     "text": "I’ve tried it.",
+     "audio": {
+      "text": "I’ve tried it.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "I’ve cooked for friends.",
+     "audio": {
+      "text": "I’ve cooked for friends.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "I’ve made bread.",
+     "audio": {
+      "text": "I’ve made bread.",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "I’ve seen that film.",
+     "audio": {
+      "text": "I’ve seen that film.",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "text": "I’ve done a 5K race.",
+     "audio": {
+      "text": "I’ve done a 5K race.",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "text": "I’ve been to Scotland.",
+     "audio": {
+      "text": "I’ve been to Scotland.",
+      "speaker": "amina"
+     }
+    }
+   ],
+   "note": "Most verbs use the same **-ed** form as the past: tried, cooked. Some change: make → **made**, see → **seen**, do → **done**, be → **been**. Learn them as you meet them."
+  },
+  {
+   "id": "B1-C04-L01-S08",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Maya turns to you",
+   "context": "Your challenge is baking bread. You tried it once, last year.",
+   "turn": {
+    "speaker": "maya",
+    "text": "So, have you ever baked bread?",
+    "audio": {
+     "text": "So, have you ever baked bread?",
+     "speaker": "maya"
+    }
+   },
+   "prompt": "What do you say?",
+   "options": [
+    {
+     "text": "Yes, I have, once.",
+     "correct": true,
+     "feedback": "Natural. **Yes, I have** answers the **have** question.",
+     "reply": {
+      "speaker": "maya",
+      "text": "Once? Great. This time you can bake a really good loaf.",
+      "audio": {
+       "text": "Once? Great. This time you can bake a really good loaf.",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "Yes, I did, once.",
+     "correct": false,
+     "feedback": "Maya asked with **have**, so answer with **have**: **Yes, I have.**",
+     "reply": {
+      "speaker": "maya",
+      "text": "Sorry? Oh, you mean you have. OK!",
+      "audio": {
+       "text": "Sorry? Oh, you mean you have. OK!",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "No, I’ve never bake.",
+     "correct": false,
+     "feedback": "Two things: you **have** tried it, and after **I’ve** the verb is **baked**.",
+     "reply": {
+      "speaker": "maya",
+      "text": "Never? I thought you tried it last year…",
+      "audio": {
+       "text": "Never? I thought you tried it last year…",
+       "speaker": "maya"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L01-S09",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo’s sign-up card",
+   "prompt": "Leo writes his challenge on the card. Complete it: “I’ve never ___ for friends.” (cook)",
+   "stimulus": null,
+   "support": {
+    "kind": "frame",
+    "text": "I’ve never ___ for friends."
+   },
+   "secondary_text": null,
+   "feedback_success": "Yes. **I’ve never cooked for friends.** That’s Leo’s challenge.",
+   "allow_retry": true,
+   "accepted": [
+    "cooked",
+    "(I've|I have|Ive) never cooked for friends."
+   ],
+   "near_misses": [
+    {
+     "pattern": "cook",
+     "feedback": "After **I’ve never**, use the -ed form: **cooked**."
+    },
+    {
+     "pattern": "cooking",
+     "feedback": "After **I’ve never**, use **cooked**."
+    },
+    {
+     "pattern": "(cookt|coocked|cokked)",
+     "feedback": "Nearly. The spelling is **cooked**."
+    }
+   ],
+   "feedback_no_match": "Use the -ed form after **I’ve never**: **I’ve never cooked for friends.**"
+  },
+  {
+   "id": "B1-C04-L01-S10",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You want to ask Amina about the stage. Build your question.",
+   "mode": "words",
+   "items": [
+    "played",
+    "ever",
+    "you",
+    "a",
+    "Have",
+    "stage?",
+    "on"
+   ],
+   "correct_orders": [
+    [
+     "Have",
+     "you",
+     "ever",
+     "played",
+     "on",
+     "a",
+     "stage?"
+    ]
+   ],
+   "feedback_correct": "**Have you ever played on a stage?** Have, then you, then ever, then the -ed form.",
+   "feedback_incorrect": "Start with **Have you ever**, then the verb: **played on a stage?**"
+  },
+  {
+   "id": "B1-C04-L01-S11",
+   "type": "pronunciation",
+   "activity_type": "AT-26",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Say it like a question you mean",
+   "instruction": "Listen, then ask the question out loud. Say **have you** quickly and lightly, and stress the activity.",
+   "model": {
+    "text": "Have you ever played on a stage?",
+    "audio": {
+     "text": "Have you ever played on a stage?",
+     "speaker": "maya"
+    }
+   },
+   "focus": {
+    "kind": "weak_forms",
+    "marked_text": "Have_you ever **PLAYED** on a **STAGE**?"
+   },
+   "tip": "**Have you** sounds short and soft, like “havya”. The important words, **played** and **stage**, are strong.",
+   "record": true,
+   "feedback_clear": "Clear question. The listener knows exactly what you’re asking.",
+   "accepted": [
+    "Have you ever played on a stage?"
+   ],
+   "near_misses": [
+    {
+     "pattern": "Have you ever play on a stage?",
+     "feedback": "Say the -ed ending: **Have you ever played on a stage?**"
+    },
+    {
+     "pattern": "Did you ever play on a stage?",
+     "feedback": "Start with **Have**: **Have you ever played on a stage?**"
+    }
+   ],
+   "feedback_no_match": "Try the whole question: **Have you ever played on a stage?**"
+  },
+  {
+   "id": "B1-C04-L01-S12",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Getting to know Tariq",
+   "situation": "Tariq sits next to you. Your facts: you’ve baked bread once. You’ve never run five kilometres.",
+   "goal": "Answer Tariq’s two questions, then ask him one.",
+   "phrase_bank": [
+    "Yes, I have.",
+    "No, I haven’t.",
+    "I’ve never…",
+    "Have you ever…?"
+   ],
+   "turns": [
+    {
+     "speaker": "tariq",
+     "text": "Hi! Have you ever baked bread?",
+     "audio": {
+      "text": "Hi! Have you ever baked bread?",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "learner": {
+      "move": "say you have",
+      "required": true,
       "accepted": [
-        "taken"
+       "Yes (I've|I have|Ive) baked (it|bread) once.",
+       "Yes I have[, once].",
+       "(I've|I have|Ive) baked (it|bread) once."
       ],
       "near_misses": [
-        {
-          "pattern": "took",
-          "feedback": "After has, use the participle **taken**, not past simple took."
-        }
+       {
+        "pattern": "Yes I did[, once].",
+        "feedback": "Tariq asked with **have**: **Yes, I have.**"
+       },
+       {
+        "pattern": "Yes (I've|I have|Ive) bake (it|bread)[ once].",
+        "feedback": "After **I’ve**, say **baked**: **Yes, I’ve baked it once.**"
+       }
       ],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **taken**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "id": "B1-C04-L01-S06",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "feedback_no_match": "You’ve baked bread once: **Yes, I have.**"
+     }
     },
     {
-      "type": "reorder",
-      "activity_type": "AT-08",
-      "prompt": "Ask about experience.",
-      "mode": "words",
-      "items": [
-        "ever",
-        "seen",
-        "a",
-        "night",
-        "market",
-        "Have",
-        "you"
-      ],
-      "correct_orders": [
-        [
-          "Have",
-          "you",
-          "ever",
-          "seen",
-          "a",
-          "night",
-          "market"
-        ]
-      ],
-      "feedback_correct": "Have you ever seen a night market",
-      "feedback_incorrect": "Use: **Have you ever seen a night market**.",
-      "id": "B1-C04-L01-S07",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "tariq",
+     "text": "Nice. Have you ever run five kilometres?",
+     "audio": {
+      "text": "Nice. Have you ever run five kilometres?",
+      "speaker": "tariq"
+     }
     },
     {
-      "type": "pronunciation",
-      "activity_type": "AT-26",
-      "title": "Keep the experience words clear",
-      "instruction": "Listen and say the line. Listen back to your recording or ask a partner about the focus below.",
-      "model": {
-        "text": "I’ve never tried it, but she has.",
-        "audio": {
-          "text": "I’ve never tried it, but she has.",
-          "speaker": "narrator"
-        }
-      },
-      "focus": {
-        "kind": "intelligibility",
-        "marked_text": "I’ve **NEVER TRIED** it | but **SHE HAS**."
-      },
-      "tip": "I’ve contracts I have. Keep never and tried clear; the final has contrasts her experience with yours. A typed response does not assess this contrast.",
-      "record": true,
+     "learner": {
+      "move": "say you never have",
+      "required": true,
       "accepted": [
-        "I’ve never tried it, but she has."
+       "No I (haven't|have not|havent).",
+       "(I've|I have|Ive) never run (five|5) (kilometres|km).",
+       "No (I've|I have|Ive) never (run (five|5) (kilometres|km)|done it).",
+       "No never."
       ],
-      "near_misses": [],
-      "feedback_clear": "Wording practised. Text matching cannot judge the sound; review it yourself or with a partner.",
-      "feedback_no_match": "Practise the model, keeping the important information clear.",
-      "id": "B1-C04-L01-S08",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "near_misses": [
+       {
+        "pattern": "No I (didn't|did not|didnt).",
+        "feedback": "He asked with **have**: **No, I haven’t.**"
+       },
+       {
+        "pattern": "(I've|I have|Ive) never (ran|runned) (five|5) (kilometres|km).",
+        "feedback": "After **I’ve never**, the form is **run**: **I’ve never run five kilometres.**"
+       },
+       {
+        "pattern": "No I (haven't|have not|havent) never.",
+        "feedback": "Use one negative: **No, I haven’t.**"
+       }
+      ],
+      "feedback_no_match": "You’ve never done it: **No, I haven’t.**"
+     }
     },
     {
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "title": "A hobby you have tried",
-      "situation": "Use practice facts: you have tried drawing; you have never used a tripod.",
-      "goal": "Answer two experience questions accurately.",
-      "turns": [
-        {
-          "speaker": "maya",
-          "text": "Have you ever tried drawing?",
-          "audio": {
-            "text": "Have you ever tried drawing?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "confirm an experience",
-            "required": true,
-            "accepted": [
-              "Yes [I have].",
-              "I have tried drawing.",
-              "I’ve tried drawing."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **Yes, I have.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Have you ever used a tripod?",
-          "audio": {
-            "text": "Have you ever used a tripod?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "deny an experience",
-            "required": true,
-            "accepted": [
-              "No [I (haven’t|have not)].",
-              "I (have never|haven’t|have not) used a tripod."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **No, I haven’t.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "You can try one at the group.",
-          "audio": {
-            "text": "You can try one at the group.",
-            "speaker": "maya"
-          }
-        }
-      ],
-      "phrase_bank": [],
-      "text_fallback": true,
-      "allow_retry": true,
-      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
-      "id": "B1-C04-L01-S09",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "tariq",
+     "text": "Me neither, really. Your turn: ask me something!",
+     "audio": {
+      "text": "Me neither, really. Your turn: ask me something!",
+      "speaker": "tariq"
+     }
     },
     {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "Ask a real experience question",
-      "prompt": "Write two questions about familiar activities. Answer one with a real or invented experience. Do not add a finished date yet.",
-      "stimulus": {
-        "text": "Choose drawing, cooking, travelling or another familiar activity."
-      },
-      "secondary_text": "Self/teacher review: have + participle; ever/never used meaningfully; no finished-date phrase with the experience form. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "Have you ever tried drawing? Have you ever taken photos at night? I have tried drawing, but I have never taken photos at night.",
-      "review_criteria": [
-        "have + participle",
-        "ever/never used meaningfully",
-        "no finished-date phrase with the experience form"
+     "learner": {
+      "move": "ask about his experience",
+      "required": true,
+      "accepted": [
+       "Have you ever (tried|baked|cooked|played|been|seen|made|done|run|sung|eaten|visited|swum|ridden|driven) [(a|an|the)] {name}",
+       "Have you ever (tried|baked|cooked|played|sung|swum|travelled|danced|painted|run)[(alone|abroad|in public)]?",
+       "Have you ever (been|travelled|gone) to {place}"
       ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L01-S10",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
+      "near_misses": [
+       {
+        "pattern": "Did you ever {name}",
+        "feedback": "For life experience, start with **Have you ever…?** **Have you ever tried yoga?**"
+       },
+       {
+        "pattern": "You have ever {name}",
+        "feedback": "Start the question with **Have**: **Have you ever tried yoga?**"
+       }
+      ],
+      "feedback_no_match": "Ask about any experience: **Have you ever tried yoga?**"
+     }
+    },
+    {
+     "speaker": "tariq",
+     "text": "Hmm, no, I haven’t! Maybe that’s my next challenge.",
+     "audio": {
+      "text": "Hmm, no, I haven’t! Maybe that’s my next challenge.",
+      "speaker": "tariq"
+     }
     }
-  ]
+   ],
+   "feedback_success": "You answered with have and haven’t, and asked your own question.",
+   "text_fallback": true,
+   "allow_retry": true
+  },
+  {
+   "id": "B1-C04-L01-S13",
+   "type": "open_response",
+   "activity_type": "AT-35",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Your challenge",
+   "prompt": "Choose something you’ve never done and would like to learn in six weeks. Tell Maya what it is, and something similar you **have** tried.",
+   "situation": "It can be real or imagined: cooking, a sport, an instrument, a language, drawing…",
+   "support": {
+    "kind": "frame",
+    "text": "I’ve never…\nI’ve tried…\nI’d like to…"
+   },
+   "allow_speech": true,
+   "watch_for": [
+    {
+     "pattern": "\\b(haven't|have not|didn't|don't)\\s+(\\w+\\s+)?never\\b",
+     "feedback": "**Never** already means “not ever”, so you don’t need **not**: **I’ve never tried it.**"
+    },
+    {
+     "pattern": "\\b(have|'ve)\\s+never\\s+(go|do|see|make|be|eat|take|write|run|swim|sing|cook|try|play|bake|draw)\\b(?!\\w)",
+     "feedback": "After **I’ve never**, use the -ed form or the special form: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**"
+    },
+    {
+     "pattern": "\\bI\\s+(have|'ve)\\s+(went|did|saw|ate|took|wrote|sang|swam|ran)\\b",
+     "feedback": "After **I’ve**, use the special form: **gone/been, done, seen, eaten, taken, written, sung, swum, run**."
+    }
+   ],
+   "checklist": [
+    "I said one thing I’ve never done.",
+    "I said one thing I have tried.",
+    "I used the -ed form (or a special form) after have."
+   ],
+   "model": {
+    "text": "I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.",
+    "audio": {
+     "text": "I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.",
+     "speaker": "amina"
+    }
+   },
+   "feedback_done": "Thanks for sharing. That’s your challenge for the next six weeks."
+  }
+ ]
 }

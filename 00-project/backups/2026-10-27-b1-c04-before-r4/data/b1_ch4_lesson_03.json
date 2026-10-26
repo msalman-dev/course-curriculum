@@ -1,0 +1,341 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C04-L03",
+  "chapter_id": "B1-C04",
+  "position": 3,
+  "kind": "lesson",
+  "title": "What Have You Finished So Far?",
+  "learner_promise": "Explain completed and unfinished steps in a current project",
+  "micro_objective": "Explain completed and unfinished steps in a current project",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "already / yet / just",
+      "make progress / reach a goal / so far"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Explain completed and unfinished steps in a current project",
+    "recap": [
+      "already / yet / just",
+      "make progress / reach a goal / so far"
+    ],
+    "next_preview": "Next: How Long Have You Done It?",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "What Have You Finished So Far?",
+      "subtitle": "Distinguish a completed result from a step still unfinished.",
+      "id": "B1-C04-L03-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "A photo display in progress",
+      "instruction": "So far means up to now. Make progress means move towards completing a goal.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "How is the photo display going?",
+          "audio": {
+            "text": "How is the photo display going?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "We’ve already chosen six photos. I’ve just printed the labels.",
+          "audio": {
+            "text": "We’ve already chosen six photos. I’ve just printed the labels.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Have you put up the display yet?",
+          "audio": {
+            "text": "Have you put up the display yet?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No, we haven’t put it up yet. We need a table first.",
+          "audio": {
+            "text": "No, we haven’t put it up yet. We need a table first.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "You’ve made progress. The goal is a complete display, and you haven’t reached that goal yet.",
+          "audio": {
+            "text": "You’ve made progress. The goal is a complete display, and you haven’t reached that goal yet.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "id": "B1-C04-L03-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "comparison",
+      "title": "Three different messages",
+      "items": [
+        {
+          "label": "Completed earlier than now",
+          "text": "We’ve already chosen the photos.",
+          "audio": {
+            "text": "We’ve already chosen the photos.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Very recently completed",
+          "text": "I’ve just printed the labels.",
+          "audio": {
+            "text": "I’ve just printed the labels.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Expected step, still unfinished",
+          "text": "We haven’t put up the display yet.",
+          "audio": {
+            "text": "We haven’t put up the display yet.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Already and just usually go between have/has and the participle. Yet usually goes at the end of a question or negative here. Have you finished yet? asks about an expected step. Just/ already do not require an exact number of minutes.",
+      "id": "B1-C04-L03-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which step is still unfinished?",
+      "options": [
+        {
+          "text": "Putting up the display.",
+          "correct": true,
+          "feedback": "They haven’t put it up yet."
+        },
+        {
+          "text": "Choosing six photos.",
+          "correct": false,
+          "feedback": "They have already chosen them."
+        },
+        {
+          "text": "Printing the labels.",
+          "correct": false,
+          "feedback": "Alex has just printed them."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C04-L03-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Say not finished",
+      "prompt": "Facts: the team still needs to book a table. Write a negative progress sentence with We and yet.",
+      "accepted": [
+        "We (haven’t|have not) booked a table yet."
+      ],
+      "near_misses": [
+        {
+          "pattern": "We haven’t book a table yet",
+          "feedback": "After haven’t, use **booked**."
+        }
+      ],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **We haven’t booked a table yet.**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C04-L03-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which statement fits the log?",
+      "options": [
+        {
+          "text": "She has just sent the message.",
+          "correct": true,
+          "feedback": "The message was sent moments ago; just fits."
+        },
+        {
+          "text": "She hasn’t sent the message yet.",
+          "correct": false,
+          "feedback": "The log says it is sent."
+        },
+        {
+          "text": "She has never sent any message.",
+          "correct": false,
+          "feedback": "That contradicts the completed message."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "context_lines": [
+        "Project log: message sent a moment ago. Table not booked. Photos chosen earlier."
+      ],
+      "id": "B1-C04-L03-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "title": "Hear the auxiliary and the result",
+      "instruction": "Listen and say the line. Listen back to your recording or ask a partner about the focus below.",
+      "model": {
+        "text": "She’s finished the labels, but we haven’t finished ours yet.",
+        "audio": {
+          "text": "She’s finished the labels, but we haven’t finished ours yet.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intelligibility",
+        "marked_text": "She’s **FINISHED THE LABELS** | but we **HAVEN’T** finished ours **YET**."
+      },
+      "tip": "Here she’s means she has: finished the labels is a completed action. Compare She’s ready, where she’s means she is. Use the whole clause and context, not the word finished alone. Text matching cannot assess the sound.",
+      "record": true,
+      "accepted": [
+        "She’s finished the labels, but we haven’t finished ours yet."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Wording practised. Text matching cannot judge the sound; review it yourself or with a partner.",
+      "feedback_no_match": "Practise the model, keeping the important information clear.",
+      "id": "B1-C04-L03-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Give a new progress update",
+      "situation": "New facts: you have already sent invitations; you have just checked the room; you have not ordered food.",
+      "goal": "Report done, just done and not done.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Have you sent the invitations?",
+          "audio": {
+            "text": "Have you sent the invitations?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "report an already completed step",
+            "required": true,
+            "accepted": [
+              "(I have|I’ve) already sent the invitations.",
+              "Yes (I have|I’ve) [already] sent them."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ve already sent the invitations.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And the room and food?",
+          "audio": {
+            "text": "And the room and food?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "contrast recent result and unfinished step",
+            "required": true,
+            "accepted": [
+              "(I have|I’ve) just checked the room [but|and] I (haven’t|have not) ordered [the] food yet."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ve just checked the room, but I haven’t ordered food yet.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C04-L03-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a useful status message",
+      "prompt": "Write three sentences for a teammate. Say what is done, what is not done, and whether you have reached the goal.",
+      "stimulus": {
+        "text": "New log: goal = ten labels ready; seven labels printed; three still need printing; room checked a moment ago."
+      },
+      "secondary_text": "Self/teacher review: seven done/three unfinished; just for the checked room; goal not reached yet; no invented finished date. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "We’ve printed seven labels so far, but we haven’t printed the last three yet. I’ve just checked the room. We’ve made progress, but we haven’t reached the goal yet.",
+      "review_criteria": [
+        "seven done/three unfinished",
+        "just for the checked room",
+        "goal not reached yet",
+        "no invented finished date"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C04-L03-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

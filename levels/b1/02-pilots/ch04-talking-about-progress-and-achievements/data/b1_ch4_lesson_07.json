@@ -1,444 +1,582 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L07",
-  "chapter_id": "B1-C04",
-  "position": 7,
-  "kind": "checkpoint",
-  "title": "A New Challenge Update",
-  "learner_promise": "Explain progress on an unseen project and distinguish finished events from current results",
-  "micro_objective": "Explain progress on an unseen project and distinguish finished events from current results",
-  "estimated_minutes": 22,
-  "support_range": [
-    "S0",
-    "S5"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L07",
+ "chapter_id": "B1-C04",
+ "position": 7,
+ "kind": "checkpoint",
+ "title": "Show & Share: Chapter 4 Checkpoint",
+ "learner_promise": "Show you can tell a progress story and answer questions that change the time.",
+ "micro_objective": "Explain progress on a new occasion, distinguishing a total so far, a finished moment, a duration and what is not done yet",
+ "estimated_minutes": 10,
+ "support_range": [
+  "S0",
+  "S5"
+ ],
+ "target_language": {
+  "core": [],
+  "exposure": []
+ },
+ "recycled_language": [
+  "B1-C04-L01: experience and participles",
+  "B1-C04-L02: finished occasion in the past",
+  "B1-C04-L03: so far / yet",
+  "B1-C04-L04: for / since, state verbs",
+  "B1-C04-L06: reactions and time changes"
+ ],
+ "completion": {
+  "title": "Checkpoint complete",
+  "ability": "You can tell a progress story and answer follow-up questions about time.",
+  "recap": [
+   "Total so far: I’ve baked ten loaves.",
+   "One moment: I baked it this afternoon.",
+   "How long: I’ve known her for six weeks.",
+   "Not yet: I haven’t tried it yet."
   ],
-  "target_language": {
-    "core": [],
-    "exposure": []
+  "next_preview": "Next chapter: Handling a Travel Problem",
+  "cta": "Continue"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L07-S01",
+   "type": "checkpoint_intro",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start checkpoint",
+   "title": "Show & Share evening",
+   "subtitle": "Chapter 4 checkpoint",
+   "body": "The hall is full. A reporter from the local newsletter is talking to everyone. Answer a few quick questions, then tell her your story.",
+   "image": {
+    "id": "b1-c04-l07-s01-hall",
+    "aspect": "3:2",
+    "brief": "A busy community hall at night with string lights, a small stage with a guitar, a table of bread and desserts, Nora holding a notebook and a small recorder. No text in the image.",
+    "characters": [
+     "nora"
+    ]
+   }
   },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map",
-    "Earlier development language in this chapter"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Explain progress on an unseen project and distinguish finished events from current results",
-    "recap": [
-      "Use the information accurately",
-      "Explain your choice",
-      "Respond to new information"
-    ],
-    "next_preview": "Next chapter: Handling a Travel Problem",
-    "cta": "Continue"
+  {
+   "id": "B1-C04-L07-S02",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": true,
+   "critical": true,
+   "cta": "Continue",
+   "prompt": "Listen to Amina talking to the reporter. What did Amina do for the first time tonight?",
+   "stimulus": {
+    "audio": {
+     "text": "I’ve played the guitar since I was sixteen, but I only started practising every day six weeks ago. Tonight I played on a stage for the first time. My hands were shaking, but everyone sang along.",
+     "speaker": "amina"
+    }
+   },
+   "options": [
+    {
+     "text": "She played on a stage.",
+     "correct": true,
+     "feedback": "Yes. **Tonight I played on a stage for the first time.**"
+    },
+    {
+     "text": "She started playing the guitar.",
+     "correct": false,
+     "feedback": "She’s played **since she was sixteen**. Tonight was her first time **on a stage**."
+    },
+    {
+     "text": "She practised every day.",
+     "correct": false,
+     "feedback": "She started that **six weeks ago**. Tonight was her first time **on a stage**."
+    }
+   ],
+   "transcript_after": true,
+   "max_replays": 2
   },
-  "screens": [
+  {
+   "id": "B1-C04-L07-S03",
+   "type": "choice",
+   "activity_type": "AT-13",
+   "support_level": "S0",
+   "scored": true,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "A visitor says: “I’ve never tried homemade bread.” Which reply fits best?",
+   "stimulus": null,
+   "options": [
     {
-      "type": "checkpoint_intro",
-      "title": "A New Challenge Update",
-      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
-      "id": "B1-C04-L07-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "text": "Really? Try some. I baked it this afternoon.",
+     "correct": true,
+     "feedback": "Natural: **this afternoon** is finished, so **baked**."
     },
     {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Which phrase gives a duration?",
-      "options": [
-        {
-          "text": "for six months",
-          "correct": true,
-          "feedback": "For plus a length of time."
-        },
-        {
-          "text": "since June",
-          "correct": false,
-          "feedback": "Since introduces a starting point."
-        },
-        {
-          "text": "last Thursday",
-          "correct": false,
-          "feedback": "That names a finished time."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "scored": true,
-      "id": "B1-C04-L07-S02",
-      "support_level": "S0",
-      "critical": false,
-      "cta": "Continue"
+     "text": "Really? Try some. I’ve baked it yesterday.",
+     "correct": false,
+     "feedback": "**Yesterday** is a finished time: **I baked it yesterday.**"
     },
     {
-      "type": "choice",
-      "activity_type": "AT-16",
-      "prompt": "What is the correct current status?",
-      "options": [
-        {
-          "text": "Four pages are written; two still need writing; checking has just finished.",
-          "correct": true,
-          "feedback": "The speaker separates four completed pages, two unfinished pages and the recent check."
-        },
-        {
-          "text": "Six pages are written, but none are checked.",
-          "correct": false,
-          "feedback": "Only four pages are written, and the check just finished."
-        },
-        {
-          "text": "The guide was finished last Tuesday.",
-          "correct": false,
-          "feedback": "Last Tuesday refers to one page, not the whole guide."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null,
-      "stimulus": {
-        "audio": {
-          "text": "We’ve written four pages of our six-page guide so far. I wrote the first page last Tuesday. We haven’t written the last two yet. I’ve just checked the four completed pages.",
-          "speaker": "narrator"
-        }
-      },
-      "scored": true,
-      "critical": true,
-      "id": "B1-C04-L07-S03",
-      "support_level": "S0",
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "A finished time",
-      "prompt": "Rewrite correctly: “She has sent the invitation yesterday.”",
-      "accepted": [
-        "She sent the invitation yesterday.",
-        "Yesterday she sent the invitation."
-      ],
-      "near_misses": [],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **She sent the invitation yesterday.**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "scored": true,
-      "id": "B1-C04-L07-S04",
-      "support_level": "S0",
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Your partner asks whether you have ever led a group. Which reply opens an experience account without inventing a date?",
-      "options": [
-        {
-          "text": "Yes, I have. I can tell you about one time.",
-          "correct": true,
-          "feedback": "The reply gives experience; a dated follow-up can come next."
-        },
-        {
-          "text": "Yes, I have led one yesterday.",
-          "correct": false,
-          "feedback": "Yesterday needs a past-simple clause."
-        },
-        {
-          "text": "I am knowing the organiser.",
-          "correct": false,
-          "feedback": "That is an unnatural state form and does not answer the question."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "scored": true,
-      "id": "B1-C04-L07-S05",
-      "support_level": "S0",
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "ai_setup",
-      "title": "A new situation",
-      "scenario_id": "B1-C04-SC-01",
-      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
-      "id": "B1-C04-L07-S06",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "ai_conversation",
-      "title": "A new recording project",
-      "scenario_id": "B1-C04-SC-01",
-      "activity_type": "AT-31",
-      "support_level": "S5",
-      "scored": true,
-      "id": "B1-C04-L07-S07",
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "Write from a new project log",
-      "prompt": "Write a clear progress message. Keep current results separate from dated events.",
-      "stimulus": {
-        "text": "Garden group: eight plants ready so far; you prepared three on Wednesday; two plants not ready; you have known the coordinator since May; next action = prepare the last two tomorrow. Coordinator means the person organising the work."
-      },
-      "secondary_text": "Self/teacher review: eight ready/two unfinished; Wednesday uses past simple; since May continues now; next action clear. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "We’ve prepared eight plants so far. I prepared three on Wednesday. We haven’t prepared the last two yet. I’ve known the coordinator since May, and I’m going to prepare the remaining plants tomorrow.",
-      "review_criteria": [
-        "eight ready/two unfinished",
-        "Wednesday uses past simple",
-        "since May continues now",
-        "next action clear"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L07-S08",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "speaking",
-      "activity_type": "AT-35",
-      "title": "Give an independent update",
-      "prompt": "Choose a new project and report experience, progress and unfinished work. A partner asks an unprepared time-reference question. Answer and clarify a misunderstanding.",
-      "stimulus": {
-        "text": "Use notes rather than a full script; actual content depends on your project."
-      },
-      "secondary_text": "Self/teacher review: accurate current/finished-time distinction; ongoing state and for/since where relevant; answer depends on the actual question; clear remaining work. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "No single model. The partner should be able to report what is done, when one event happened, and what remains.",
-      "review_criteria": [
-        "accurate current/finished-time distinction",
-        "ongoing state and for/since where relevant",
-        "answer depends on the actual question",
-        "clear remaining work"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L07-S09",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
+     "text": "Me too. I’ve never baked it.",
+     "correct": false,
+     "feedback": "After a negative (**never**), say **Me neither**. And you have baked it!"
     }
-  ],
-  "ai_scenarios": [
-    {
-      "id": "B1-C04-SC-01",
-      "title": "A new recording project",
-      "situation": "Fact card: you have chosen five questions; you chose the first two on Thursday; you have known the speaker since April; recorder not tested; your next plan is to test it tomorrow.",
-      "learner_role": "A volunteer reporting to Maya.",
-      "goal": "Give results, a dated detail, an ongoing state and an unfinished step.",
-      "turns": [
-        {
-          "speaker": "maya",
-          "text": "What have you finished so far?",
-          "audio": {
-            "text": "What have you finished so far?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "give completed result",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) chosen five questions [so far]."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve chosen five questions so far.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "When did you choose the first two?",
-          "audio": {
-            "text": "When did you choose the first two?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "give dated example",
-            "required": true,
-            "accepted": [
-              "I chose (them|the first two) on Thursday.",
-              "On Thursday."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I chose them on Thursday.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "How long have you known the speaker?",
-          "audio": {
-            "text": "How long have you known the speaker?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "give starting point",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) known (the speaker|her|him|them) since April.",
-              "Since April."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve known the speaker since April.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Have you tested the recorder yet?",
-          "audio": {
-            "text": "Have you tested the recorder yet?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "give unfinished step and next action",
-            "required": true,
-            "accepted": [
-              "I (haven’t|have not) tested (it|the recorder) yet (I’m|I am) going to test it tomorrow.",
-              "No [I (haven’t|have not)] (I’m|I am) going to test it tomorrow."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I haven’t tested the recorder yet. I’m going to test it tomorrow.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Thanks. Now I know what still needs doing.",
-          "audio": {
-            "text": "Thanks. Now I know what still needs doing.",
-            "speaker": "maya"
-          }
-        }
-      ],
-      "mode": "checkpoint",
-      "band": "B1-Early",
-      "support_level": "S5",
-      "characters": [
-        {
-          "id": "maya",
-          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
-        }
-      ],
-      "allowed_language": [
-        "Chapter development language"
-      ],
-      "forbidden_topics": [],
-      "success_criteria": [
-        "give completed result",
-        "give dated example",
-        "give starting point",
-        "give unfinished step and next action"
-      ],
-      "not_required": [
-        "one exact model wording",
-        "automatic proficiency certification"
-      ],
-      "can_do_rubric": {
-        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
-        "2": "All essential moves communicated with keyword support at most.",
-        "1": "Completed using frames/models or partner help.",
-        "0": "An essential fact or decision remains unresolved."
-      }
-    }
-  ],
-  "scoring": {
-    "components": [
-      {
-        "id": "retrieval",
-        "screens": [
-          "B1-C04-L07-S02"
-        ],
-        "weight": 10
-      },
-      {
-        "id": "listening",
-        "screens": [
-          "B1-C04-L07-S03"
-        ],
-        "weight": 20
-      },
-      {
-        "id": "language_in_use",
-        "screens": [
-          "B1-C04-L07-S04"
-        ],
-        "weight": 10
-      },
-      {
-        "id": "context_response",
-        "screens": [
-          "B1-C04-L07-S05"
-        ],
-        "weight": 10
-      },
-      {
-        "id": "can_do",
-        "scenario_id": "B1-C04-SC-01",
-        "weight": 50
-      }
-    ],
-    "pass": {
-      "can_do_min": 2,
-      "other_items_min_percent": 70,
-      "critical_screens": [
-        "B1-C04-L07-S03"
-      ]
-    }
+   ]
   },
-  "results": {
-    "passed": {
-      "title": "Checkpoint practice completed",
-      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+  {
+   "id": "B1-C04-L07-S04",
+   "type": "choice",
+   "activity_type": "AT-12",
+   "support_level": "S0",
+   "scored": true,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Tariq got his running shoes in week three. They still look new. What does he tell the reporter?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "I’ve had these shoes for three weeks.",
+     "correct": true,
+     "feedback": "Yes. **Have** (= own) + **for** a length of time."
     },
-    "not_yet": {
-      "title": "Practise the missing skill",
-      "retry_targets": [
-        {
-          "when": "critical comprehension wrong",
-          "trigger": {
-            "critical_screen": "B1-C04-L07-S03"
-          },
-          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
-          "retry": "micro",
-          "cta": "Practise this skill"
-        },
-        {
-          "when": "an essential conversation move is unresolved",
-          "trigger": {
-            "learner_move": "give completed result"
-          },
-          "focus_card": "Use the facts, respond to the new information, then confirm.",
-          "retry": "part",
-          "cta": "Practise this skill"
-        }
-      ]
+    {
+     "text": "I’ve had these shoes since three weeks.",
+     "correct": false,
+     "feedback": "Three weeks is a length of time, so **for three weeks**."
+    },
+    {
+     "text": "I’m having these shoes for three weeks.",
+     "correct": false,
+     "feedback": "**Have** (= own) doesn’t take -ing: **I’ve had these shoes for three weeks.**"
     }
+   ]
+  },
+  {
+   "id": "B1-C04-L07-S05",
+   "type": "text_input",
+   "activity_type": "AT-10",
+   "support_level": "S0",
+   "scored": true,
+   "critical": false,
+   "cta": "Continue",
+   "title": "The reporter’s notes",
+   "prompt": "The reporter wrote: “Tariq has run five kilometres last Saturday.” Write the sentence correctly.",
+   "stimulus": null,
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Correct. **Tariq ran five kilometres last Saturday.**",
+   "allow_retry": false,
+   "accepted": [
+    "Tariq ran (five|5) (kilometres|km) last Saturday.",
+    "Last Saturday Tariq ran (five|5) (kilometres|km).",
+    "(He|Tariq) ran (five|5) (kilometres|km) last Saturday."
+   ],
+   "near_misses": [
+    {
+     "pattern": "Tariq has ran (five|5) (kilometres|km) last Saturday.",
+     "feedback": "With **last Saturday**, use the past without has: **Tariq ran five kilometres last Saturday.**"
+    },
+    {
+     "pattern": "Tariq run (five|5) (kilometres|km) last Saturday.",
+     "feedback": "The past of run is **ran**: **Tariq ran five kilometres last Saturday.**"
+    }
+   ],
+   "feedback_no_match": "A finished time takes the past: **Tariq ran five kilometres last Saturday.**"
+  },
+  {
+   "id": "B1-C04-L07-S06",
+   "type": "ai_setup",
+   "activity_type": null,
+   "support_level": "S5",
+   "scored": false,
+   "critical": false,
+   "cta": "Start conversation",
+   "title": "Talk to the reporter",
+   "scenario_id": "B1-C04-AI-01",
+   "useful_language": []
+  },
+  {
+   "id": "B1-C04-L07-S07",
+   "type": "ai_conversation",
+   "activity_type": null,
+   "support_level": "S5",
+   "scored": true,
+   "critical": false,
+   "cta": "Continue",
+   "scenario_id": "B1-C04-AI-01"
   }
+ ],
+ "ai_scenarios": [
+  {
+   "id": "B1-C04-AI-01",
+   "mode": "checkpoint",
+   "band": "B1-Early",
+   "title": "Northgate News interview",
+   "situation": "Nora writes for the town newsletter. She is interviewing people at Show & Share. Your facts: you’ve baked ten loaves in six weeks. This afternoon you baked bread for everyone here. You’ve known Maya for six weeks. You haven’t tried sourdough yet. Next month you’re going to take a baking class.",
+   "learner_role": "You took part in the Six-Week Challenge. Answer Nora’s questions using your facts.",
+   "goal": "Give a progress report and answer follow-up questions that change the time: total so far, one finished moment, how long, not yet, next step.",
+   "characters": [
+    {
+     "id": "nora",
+     "role": "A friendly local reporter with a notebook. She asks short follow-up questions."
+    }
+   ],
+   "support_level": "S5",
+   "allowed_language": [
+    "I’ve baked ten loaves.",
+    "I baked it this afternoon.",
+    "I’ve known her for six weeks.",
+    "I haven’t tried sourdough yet.",
+    "I’m going to take a baking class."
+   ],
+   "forbidden_topics": [
+    "recipes in detail",
+    "prices",
+    "personal contact details"
+   ],
+   "turns": [
+    {
+     "speaker": "nora",
+     "text": "Hi! I’m Nora, from Northgate News. So, what was your challenge?",
+     "audio": {
+      "text": "Hi! I’m Nora, from Northgate News. So, what was your challenge?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "name the challenge",
+      "required": false,
+      "accepted": [
+       "[My challenge was] (baking bread|to bake bread|bread).",
+       "I (baked|learned to bake) bread.",
+       "(I've|I have|Ive) (baked|been baking) bread.",
+       "I wanted to learn to bake bread."
+      ],
+      "near_misses": [
+       {
+        "pattern": "My challenge is bake bread.",
+        "feedback": "Say: **My challenge was baking bread.**"
+       }
+      ],
+      "feedback_no_match": "Tell her: **My challenge was baking bread.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "Lovely. And how many loaves have you baked?",
+     "audio": {
+      "text": "Lovely. And how many loaves have you baked?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "give the total",
+      "required": true,
+      "accepted": [
+       "(I've|I have|Ive) baked (ten|10) [loaves][(in six weeks|so far)].",
+       "(Ten|10) [loaves][(so far|in six weeks)].",
+       "So far (I've|I have|Ive) baked (ten|10) [loaves]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "I baked (ten|10) loaves so far.",
+        "feedback": "With **so far**, use **I’ve**: **I’ve baked ten loaves.**"
+       },
+       {
+        "pattern": "(I've|I have|Ive) baked (ten|10) loafs.",
+        "feedback": "The plural is **loaves**: **I’ve baked ten loaves.**"
+       }
+      ],
+      "feedback_no_match": "Give the total: **I’ve baked ten loaves.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "Ten! Is this bread on the table yours? When did you bake it?",
+     "audio": {
+      "text": "Ten! Is this bread on the table yours? When did you bake it?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "give a finished time",
+      "required": true,
+      "accepted": [
+       "[Yes] I baked it this afternoon.",
+       "[Yes] this afternoon.",
+       "[Yes] I baked (it|them|the bread) this afternoon[ for everyone]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[Yes] (I've|I have|Ive) baked it this afternoon.",
+        "feedback": "This afternoon is finished: **I baked it this afternoon.**"
+       },
+       {
+        "pattern": "[Yes] I bake it this afternoon.",
+        "feedback": "It’s done: **I baked it this afternoon.**"
+       }
+      ],
+      "feedback_no_match": "Say when: **I baked it this afternoon.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "It smells wonderful. How long have you known Maya?",
+     "audio": {
+      "text": "It smells wonderful. How long have you known Maya?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "give a duration",
+      "required": true,
+      "accepted": [
+       "[(I've|I have|Ive) known her] for (six|6) weeks.",
+       "[(I've|I have|Ive) known her] since the (start|beginning) of the challenge.",
+       "[(I've|I have|Ive) known her] since (the sign-up evening|week one)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(I've|I have|Ive) known her] since (six|6) weeks.",
+        "feedback": "Six weeks is a length: **I’ve known her for six weeks.**"
+       },
+       {
+        "pattern": "I know her (for|since) (six|6) weeks.",
+        "feedback": "Use **have known**: **I’ve known her for six weeks.**"
+       },
+       {
+        "pattern": "I am knowing her (for|since) (six|6) weeks.",
+        "feedback": "**Know** doesn’t take -ing: **I’ve known her for six weeks.**"
+       }
+      ],
+      "feedback_no_match": "Say how long: **I’ve known her for six weeks.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "And have you tried sourdough yet?",
+     "audio": {
+      "text": "And have you tried sourdough yet?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "say not yet",
+      "required": true,
+      "accepted": [
+       "No not yet.",
+       "No I (haven't|have not|havent) (tried it|tried sourdough)[ yet].",
+       "Not yet.",
+       "I (haven't|have not|havent) tried (it|sourdough) yet."
+      ],
+      "near_misses": [
+       {
+        "pattern": "No I (didn't|did not|didnt) try (it|sourdough) yet.",
+        "feedback": "With **yet**, use **haven’t**: **No, I haven’t tried it yet.**"
+       },
+       {
+        "pattern": "No I (haven't|have not|havent) try (it|sourdough) yet.",
+        "feedback": "After **haven’t**, say **tried**: **I haven’t tried it yet.**"
+       }
+      ],
+      "feedback_no_match": "Not yet: **No, I haven’t tried it yet.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "So what’s next for you?",
+     "audio": {
+      "text": "So what’s next for you?",
+      "speaker": "nora"
+     }
+    },
+    {
+     "learner": {
+      "move": "say the next step",
+      "required": true,
+      "accepted": [
+       "I'm going to take a baking class[ next month].",
+       "Next month I'm going to take a baking class.",
+       "I'm taking a baking class next month."
+      ],
+      "near_misses": [
+       {
+        "pattern": "I take a baking class next month.",
+        "feedback": "For a plan: **I’m going to take a baking class next month.**"
+       },
+       {
+        "pattern": "I will take a baking class[ next month].",
+        "feedback": "For a plan you’ve already made: **I’m going to take a baking class.**"
+       }
+      ],
+      "feedback_no_match": "Your plan: **I’m going to take a baking class next month.**"
+     }
+    },
+    {
+     "speaker": "nora",
+     "text": "Wonderful. Thanks! Look out for your story in Northgate News.",
+     "audio": {
+      "text": "Wonderful. Thanks! Look out for your story in Northgate News.",
+      "speaker": "nora"
+     }
+    }
+   ],
+   "off_script": [
+    {
+     "when": "learner gives a different true-sounding answer with the right time form",
+     "response": "accept it and continue"
+    },
+    {
+     "when": "learner is silent or off topic",
+     "response": "follow support ladder D10"
+    }
+   ],
+   "success_criteria": [
+    "gives a total with the present perfect",
+    "switches to the past for a finished time",
+    "uses for/since and have known correctly",
+    "says not yet with haven’t",
+    "states a plan"
+   ],
+   "not_required": [
+    "describing the recipe",
+    "giving opinions about other participants"
+   ],
+   "can_do_rubric": {
+    "0": "one or more required turns never matched",
+    "1": "all required turns matched only after a frame or model",
+    "2": "all required turns matched; highest support used was a hint",
+    "3": "all required turns matched with no support beyond replay"
+   },
+   "feedback_examples": {
+    "strength": [
+     "You gave your total, told one finished moment, said how long and what’s next. That’s a full progress story."
+    ],
+    "improvement": [
+     {
+      "when": "finished-time turn needed support",
+      "text": "With a finished time, use the past: **I baked it this afternoon.**"
+     },
+     {
+      "when": "duration turn needed support",
+      "text": "For a length of time: **I’ve known her for six weeks.**"
+     },
+     {
+      "when": "not-yet turn needed support",
+      "text": "With yet, use haven’t: **I haven’t tried it yet.**"
+     }
+    ]
+   }
+  }
+ ],
+ "scoring": {
+  "components": [
+   {
+    "id": "retrieval",
+    "screens": [
+     "B1-C04-L07-S03",
+     "B1-C04-L07-S04"
+    ],
+    "weight": 10
+   },
+   {
+    "id": "listening",
+    "screens": [
+     "B1-C04-L07-S02"
+    ],
+    "weight": 20
+   },
+   {
+    "id": "language_control",
+    "screens": [
+     "B1-C04-L07-S05"
+    ],
+    "weight": 20
+   },
+   {
+    "id": "can_do",
+    "scenario_id": "B1-C04-AI-01",
+    "weight": 50
+   }
+  ],
+  "pass": {
+   "can_do_min": 2,
+   "other_items_min_percent": 70,
+   "critical_screens": [
+    "B1-C04-L07-S02"
+   ]
+  }
+ },
+ "results": {
+  "mastered": {
+   "title": "Excellent!",
+   "body": "You told your progress story clearly, and changed the time every time the question changed."
+  },
+  "passed": {
+   "title": "You can talk about your progress",
+   "body": null,
+   "can_do_list": [
+    "Ask and answer about life experience",
+    "Tell the story of one occasion in the past",
+    "Say what you’ve already done and haven’t done yet",
+    "Say how long, with for and since",
+    "Give a progress update and say what’s next"
+   ],
+   "cta": "Continue",
+   "secondary_cta": "Review Chapter 4"
+  },
+  "not_yet": {
+   "title": "Almost there",
+   "body": "One part needs a little more practice.",
+   "retry_targets": [
+    {
+     "when": "finished-time turn needed support",
+     "trigger": {
+      "learner_move": "give a finished time"
+     },
+     "focus_card": "I baked it this afternoon.",
+     "retry": "part",
+     "cta": "Try that part again"
+    },
+    {
+     "when": "duration turn needed support",
+     "trigger": {
+      "learner_move": "give a duration"
+     },
+     "focus_card": "I’ve known her for six weeks.",
+     "retry": "part",
+     "cta": "Try that part again"
+    },
+    {
+     "when": "not-yet turn needed support",
+     "trigger": {
+      "learner_move": "say not yet"
+     },
+     "focus_card": "I haven’t tried it yet.",
+     "retry": "part",
+     "cta": "Try that part again"
+    },
+    {
+     "when": "total turn needed support",
+     "trigger": {
+      "learner_move": "give the total"
+     },
+     "focus_card": "I’ve baked ten loaves.",
+     "retry": "part",
+     "cta": "Try that part again"
+    },
+    {
+     "when": "critical listening item wrong",
+     "trigger": {
+      "critical_screen": "B1-C04-L07-S02"
+     },
+     "focus_card": null,
+     "retry": "micro",
+     "cta": "Listen again"
+    }
+   ],
+   "secondary_cta": "Review Chapter 4"
+  }
+ }
 }

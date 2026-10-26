@@ -1,0 +1,208 @@
+{
+ "proposed-screens": {
+  "lesson": {
+   "schema_version": "lc-lesson/0.2",
+   "id": "B1-C99-L01",
+   "chapter_id": "B1-C99",
+   "position": 1,
+   "kind": "lesson",
+   "title": "Proposed screens (test fixture)",
+   "learner_promise": "Smoke-test fixture for the proposed screen types.",
+   "micro_objective": "fixture",
+   "estimated_minutes": 3,
+   "support_range": [
+    "S0",
+    "S3"
+   ],
+   "target_language": {
+    "core": [
+     "fixture"
+    ],
+    "exposure": []
+   },
+   "recycled_language": [],
+   "completion": {
+    "title": "Fixture complete",
+    "ability": "The proposed screens rendered.",
+    "recap": [
+     "reply_choice",
+     "open_response",
+     "listen_first",
+     "recap"
+    ],
+    "next_preview": null,
+    "cta": "Done"
+   },
+   "screens": [
+    {
+     "id": "B1-C99-L01-S01",
+     "type": "dialogue",
+     "activity_type": null,
+     "support_level": null,
+     "scored": false,
+     "critical": false,
+     "cta": "Continue",
+     "title": "Leo's dinner",
+     "instruction": "Listen first. What went wrong?",
+     "listen_first": true,
+     "lines": [
+      {
+       "speaker": "maya",
+       "text": "Have you ever cooked for a group?",
+       "audio": {
+        "text": "Have you ever cooked for a group?",
+        "speaker": "maya"
+       }
+      },
+      {
+       "speaker": "leo",
+       "text": "Yes, I have. I made curry for six friends last Saturday.",
+       "audio": {
+        "text": "Yes, I have. I made curry for six friends last Saturday.",
+        "speaker": "leo"
+       }
+      },
+      {
+       "speaker": "maya",
+       "text": "How did it go?",
+       "audio": {
+        "text": "How did it go?",
+        "speaker": "maya"
+       }
+      },
+      {
+       "speaker": "leo",
+       "text": "At first I was nervous, because I forgot the rice!",
+       "audio": {
+        "text": "At first I was nervous, because I forgot the rice!",
+        "speaker": "leo"
+       }
+      }
+     ]
+    },
+    {
+     "id": "B1-C99-L01-S02",
+     "type": "reply_choice",
+     "activity_type": null,
+     "support_level": null,
+     "scored": false,
+     "critical": false,
+     "cta": "Continue",
+     "title": "Keep the story going",
+     "context": "Leo has just told you he cooked for friends.",
+     "turn": {
+      "speaker": "leo",
+      "text": "I cooked for six friends last Saturday.",
+      "audio": {
+       "text": "I cooked for six friends last Saturday.",
+       "speaker": "leo"
+      }
+     },
+     "prompt": "What do you say next?",
+     "options": [
+      {
+       "text": "Have you ever cooked for six friends?",
+       "correct": false,
+       "feedback": "Leo has already told you that. Ask about **that** occasion: **What did you make?**",
+       "reply": {
+        "speaker": "leo",
+        "text": "Er\u2026 yes, I just told you. Last Saturday!",
+        "audio": {
+         "text": "Er\u2026 yes, I just told you. Last Saturday!",
+         "speaker": "leo"
+        }
+       }
+      },
+      {
+       "text": "What did you make?",
+       "correct": true,
+       "feedback": "Nice. **What did you make?** asks about one finished occasion, so it uses the past.",
+       "reply": {
+        "speaker": "leo",
+        "text": "Vegetable curry. But I forgot the rice!",
+        "audio": {
+         "text": "Vegetable curry. But I forgot the rice!",
+         "speaker": "leo"
+        }
+       }
+      },
+      {
+       "text": "What have you made last Saturday?",
+       "correct": false,
+       "feedback": "With **last Saturday**, use the past simple: **What did you make?**",
+       "reply": {
+        "speaker": "leo",
+        "text": "Sorry? Last Saturday? Oh, you mean what did I make?",
+        "audio": {
+         "text": "Sorry? Last Saturday? Oh, you mean what did I make?",
+         "speaker": "leo"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "B1-C99-L01-S03",
+     "type": "open_response",
+     "activity_type": null,
+     "support_level": null,
+     "scored": false,
+     "critical": false,
+     "cta": "Continue",
+     "title": "Your turn",
+     "prompt": "Tell Leo about a time you cooked for other people. Say or write two or three sentences.",
+     "situation": "It can be real or imagined.",
+     "support": {
+      "kind": "frame",
+      "text": "I've cooked for\u2026\nI made \u2026 last \u2026\nAt first, \u2026 In the end, \u2026"
+     },
+     "allow_speech": true,
+     "watch_for": [
+      {
+       "pattern": "\\b(have|has|'ve)\\s+\\w+(ed|en)?\\b[^.!?]*\\b(last|yesterday|ago|in 20\\d\\d)\\b",
+       "feedback": "When you say **when** it happened (last week, yesterday), use the past: **I cooked\u2026 last week.**"
+      }
+     ],
+     "checklist": [
+      "I said what I have done (an experience).",
+      "I told one occasion with a time, in the past.",
+      "I said how it went."
+     ],
+     "model": {
+      "text": "I've cooked for my family many times. Last Friday I made pasta for eight people. At first I was nervous, but in the end everyone enjoyed it.",
+      "audio": {
+       "text": "I've cooked for my family many times. Last Friday I made pasta for eight people. At first I was nervous, but in the end everyone enjoyed it.",
+       "speaker": "narrator"
+      }
+     },
+     "feedback_done": "Thanks for sharing. Read it aloud once more, then compare with the example."
+    },
+    {
+     "id": "B1-C99-L01-S04",
+     "type": "recap",
+     "activity_type": null,
+     "support_level": null,
+     "scored": false,
+     "critical": false,
+     "cta": "Finish",
+     "title": "Take this with you",
+     "items": [
+      "**Have you ever\u2026?** opens a topic.",
+      "**What did you make?** asks about one occasion.",
+      "**At first\u2026 In the end\u2026** tells how it went."
+     ]
+    }
+   ]
+  },
+  "characters": [
+   {
+    "id": "maya",
+    "name": "Maya"
+   },
+   {
+    "id": "leo",
+    "name": "Leo"
+   }
+  ]
+ }
+}

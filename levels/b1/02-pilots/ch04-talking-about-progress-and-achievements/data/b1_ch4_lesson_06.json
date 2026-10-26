@@ -1,230 +1,625 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L06",
-  "chapter_id": "B1-C04",
-  "position": 6,
-  "kind": "lesson",
-  "title": "Comparing Our Progress",
-  "learner_promise": "Discuss progress and respond to questions that require a change in time reference",
-  "micro_objective": "Discuss progress and respond to questions that require a change in time reference",
-  "estimated_minutes": 16,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L06",
+ "chapter_id": "B1-C04",
+ "position": 6,
+ "kind": "lesson",
+ "title": "Comparing Our Progress",
+ "learner_promise": "Catch up with friends, react to their news and tell your six-week story.",
+ "micro_objective": "Discuss progress in a conversation, reacting to news and changing time reference when follow-up questions require it",
+ "estimated_minutes": 14,
+ "support_range": [
+  "S0",
+  "S4"
+ ],
+ "target_language": {
+  "core": [
+   "reactions: That’s amazing! / Well done! / Oh no! / Don’t give up!",
+   "Me too. / Me neither.",
+   "How long did it take? vs How long have you…?"
   ],
-  "target_language": {
-    "core": [],
-    "exposure": []
-  },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map",
-    "Earlier development language in this chapter"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Discuss progress and respond to questions that require a change in time reference",
-    "recap": [
-      "Use the information accurately",
-      "Explain your choice",
-      "Respond to new information"
-    ],
-    "next_preview": "Next: A New Challenge Update",
-    "cta": "Continue"
-  },
-  "screens": [
-    {
-      "type": "lesson_opening",
-      "title": "Comparing Our Progress",
-      "subtitle": "Keep track of two people without mixing their results.",
-      "id": "B1-C04-L06-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "dialogue",
-      "title": "Same goal, different progress",
-      "instruction": "Listen for who has done what and when.",
-      "lines": [
-        {
-          "speaker": "maya",
-          "text": "I’ve already finished my two posters. What about you?",
-          "audio": {
-            "text": "I’ve already finished my two posters. What about you?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "I’ve finished one so far. I finished it yesterday, but I haven’t started the second yet.",
-          "audio": {
-            "text": "I’ve finished one so far. I finished it yesterday, but I haven’t started the second yet.",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "How long have you worked on it?",
-          "audio": {
-            "text": "How long have you worked on it?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "Since Monday. I’m going to stick with it and finish the second tomorrow.",
-          "audio": {
-            "text": "Since Monday. I’m going to stick with it and finish the second tomorrow.",
-            "speaker": "alex"
-          }
-        }
-      ],
-      "id": "B1-C04-L06-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "What is true about Alex?",
-      "options": [
-        {
-          "text": "One poster is finished; the second is not started.",
-          "correct": true,
-          "feedback": "So far gives one completed result; not started yet gives the remaining step."
-        },
-        {
-          "text": "Both posters were finished yesterday.",
-          "correct": false,
-          "feedback": "Only one was finished yesterday."
-        },
-        {
-          "text": "He has given up the project.",
-          "correct": false,
-          "feedback": "He plans to continue."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L06-S03",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "title": "Two volunteers’ progress",
-      "situation": "Use new facts: you have checked six names; Maya has checked four. You checked the first three on Tuesday; three names still need checking.",
-      "goal": "Compare results, answer a dated follow-up and state remaining work.",
-      "turns": [
-        {
-          "speaker": "maya",
-          "text": "I’ve checked four names. What about you?",
-          "audio": {
-            "text": "I’ve checked four names. What about you?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "give current total",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) checked six [names] [so far]."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve checked six names so far.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "When did you check the first three?",
-          "audio": {
-            "text": "When did you check the first three?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "switch to a dated event",
-            "required": true,
-            "accepted": [
-              "I checked (them|the first three) on Tuesday.",
-              "On Tuesday."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I checked them on Tuesday.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Have you finished all the names?",
-          "audio": {
-            "text": "Have you finished all the names?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "state remaining work",
-            "required": true,
-            "accepted": [
-              "No [I (haven’t|have not)] [I still need to check three (names|more)].",
-              "I (haven’t|have not) checked the last three [names] yet."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I haven’t checked the last three names yet.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        }
-      ],
-      "phrase_bank": [],
-      "text_fallback": true,
-      "allow_retry": true,
-      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
-      "id": "B1-C04-L06-S04",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "speaking",
-      "activity_type": "AT-35",
-      "title": "Ask about the actual progress",
-      "prompt": "With a partner, choose two small projects. Exchange real or invented progress. Ask one unprepared when question and one how long question, then summarise the differences.",
-      "stimulus": {
-        "text": "Respond to the answer you actually hear. Use an imaginary project if preferred."
-      },
-      "secondary_text": "Self/teacher review: current totals remain assigned to the right person; tense changes with finished time; for/since meaningful; listener can identify unfinished steps. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "There is no fixed exchange. A useful summary might be: I’ve finished two pages; Lina has finished three. She finished her first page on Monday, and she has worked on the project since last week.",
-      "review_criteria": [
-        "current totals remain assigned to the right person",
-        "tense changes with finished time",
-        "for/since meaningful",
-        "listener can identify unfinished steps"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L06-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
-    }
+  "exposure": [
+   "You’ve still got one day."
   ]
+ },
+ "recycled_language": [
+  "B1-C04-L01–L05: experience, one occasion, already/just/yet, for/since, update structure",
+  "A2-C20-L01: I’m going to…"
+ ],
+ "completion": {
+  "title": "Ready for Show & Share!",
+  "ability": "You can compare progress in a conversation, react to news and change time when the question changes.",
+  "recap": [
+   "That’s amazing! · Oh no! · Don’t give up!",
+   "Me too. / Me neither.",
+   "Have you… yet? → I did it on…",
+   "How long did it take? / How long have you…?"
+  ],
+  "next_preview": "Next: Show & Share. A reporter wants to hear your story.",
+  "cta": "Continue to the checkpoint"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L06-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 6 · Week 6",
+   "title": "Comparing Our Progress",
+   "subtitle": "The night before Show & Share. Catch up with the group, react to their news, and tell your six-week story.",
+   "image": {
+    "id": "b1-c04-l06-s01-hero",
+    "aspect": "3:2",
+    "brief": "The four friends around a café table at night, Tariq holding a race medal, Amina with a guitar case, Leo with a cake box. No text in the image.",
+    "characters": [
+     "maya",
+     "leo",
+     "amina",
+     "tariq"
+    ]
+   },
+   "features": [
+    "React to good and bad news",
+    "Ask the right follow-up question",
+    "Tell your six-week story"
+   ]
+  },
+  {
+   "id": "B1-C04-L06-S02",
+   "type": "dialogue",
+   "activity_type": "AT-16",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "At the café",
+   "instruction": "Listen first. Who has finished their challenge?",
+   "listen_first": true,
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "So, here we are. Tariq, have you done the 5K yet?",
+     "audio": {
+      "text": "So, here we are. Tariq, have you done the 5K yet?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "tariq",
+     "text": "I did it! I ran five kilometres on Saturday!",
+     "audio": {
+      "text": "I did it! I ran five kilometres on Saturday!",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "That’s amazing! How long did it take?",
+     "audio": {
+      "text": "That’s amazing! How long did it take?",
+      "speaker": "amina"
+     }
+    },
+    {
+     "speaker": "tariq",
+     "text": "Thirty-four minutes. Slow, but I didn’t stop once.",
+     "audio": {
+      "text": "Thirty-four minutes. Slow, but I didn’t stop once.",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Well done! Amina, have you learned the last part of your song?",
+     "audio": {
+      "text": "Well done! Amina, have you learned the last part of your song?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "amina",
+     "text": "Yes, I learned it on Wednesday. I’ve played it every night since then.",
+     "audio": {
+      "text": "Yes, I learned it on Wednesday. I’ve played it every night since then.",
+      "speaker": "amina"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "I haven’t made my dessert yet. I’ve tried three times, and they’ve all been terrible.",
+     "audio": {
+      "text": "I haven’t made my dessert yet. I’ve tried three times, and they’ve all been terrible.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Oh no! Don’t give up, Leo. You’ve still got one day!",
+     "audio": {
+      "text": "Oh no! Don’t give up, Leo. You’ve still got one day!",
+      "speaker": "maya"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L06-S03",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Who has finished their challenge?",
+   "options": [
+    {
+     "text": "Tariq",
+     "correct": true,
+     "feedback": "Yes. **I did it! I ran five kilometres on Saturday!**"
+    },
+    {
+     "text": "Leo",
+     "correct": false,
+     "feedback": "Not yet. Leo **hasn’t made his dessert yet**."
+    },
+    {
+     "text": "Nobody",
+     "correct": false,
+     "feedback": "Listen again to Tariq. He has some big news."
+    }
+   ],
+   "transcript_after": true
+  },
+  {
+   "id": "B1-C04-L06-S04",
+   "type": "phrase_set",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "React like a friend",
+   "phrases": [
+    {
+     "text": "That’s amazing!",
+     "audio": {
+      "text": "That’s amazing!",
+      "speaker": "amina"
+     }
+    },
+    {
+     "text": "Well done!",
+     "audio": {
+      "text": "Well done!",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "Oh no! What happened?",
+     "audio": {
+      "text": "Oh no! What happened?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "Don’t give up!",
+     "audio": {
+      "text": "Don’t give up!",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "Me too.",
+     "audio": {
+      "text": "Me too.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "Me neither.",
+     "audio": {
+      "text": "Me neither.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "text": "How about you?",
+     "audio": {
+      "text": "How about you?",
+      "speaker": "tariq"
+     }
+    }
+   ],
+   "note": "Use **Me too** after a positive sentence (I’ve finished. → Me too.) and **Me neither** after a negative one (I haven’t finished. → Me neither.)."
+  },
+  {
+   "id": "B1-C04-L06-S05",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo’s dessert",
+   "context": "You haven’t baked your sweet bread yet either.",
+   "turn": {
+    "speaker": "leo",
+    "text": "I haven’t made my dessert yet.",
+    "audio": {
+     "text": "I haven’t made my dessert yet.",
+     "speaker": "leo"
+    }
+   },
+   "prompt": "Reply to Leo.",
+   "options": [
+    {
+     "text": "Me neither! I haven’t baked my sweet bread yet.",
+     "correct": true,
+     "feedback": "Right. After a negative, **Me neither**.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Ha! Let’s both do it tonight, then.",
+      "audio": {
+       "text": "Ha! Let’s both do it tonight, then.",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Me too! I haven’t baked my sweet bread yet.",
+     "correct": false,
+     "feedback": "After a negative sentence, say **Me neither**.",
+     "reply": {
+      "speaker": "leo",
+      "text": "You too? Oh, you mean you haven’t either.",
+      "audio": {
+       "text": "You too? Oh, you mean you haven’t either.",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Well done!",
+     "correct": false,
+     "feedback": "**Well done** is for good news. Leo’s dessert isn’t ready yet.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Er… I said I haven’t made it.",
+      "audio": {
+       "text": "Er… I said I haven’t made it.",
+       "speaker": "leo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L06-S06",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Conversations change time",
+   "explanation": "Good conversations move between times. **Experience/now** (I’ve…) → **one moment** (I did… on Saturday) → **still true** (for… / since…) → **next** (I’m going to…). Your question decides the time.",
+   "examples": [
+    {
+     "text": "Have you done the 5K yet?",
+     "audio": {
+      "text": "Have you done the 5K yet?",
+      "speaker": "maya"
+     },
+     "highlight": [
+      "Have you done"
+     ]
+    },
+    {
+     "text": "I ran five kilometres on Saturday.",
+     "audio": {
+      "text": "I ran five kilometres on Saturday.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "ran",
+      "on Saturday"
+     ]
+    },
+    {
+     "text": "I’ve played it every night since then.",
+     "audio": {
+      "text": "I’ve played it every night since then.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "since then"
+     ]
+    }
+   ],
+   "check": {
+    "prompt": "Amina says: “I’ve played my song for my family.” You want to know about that time. What do you ask?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "When did you play it for them?",
+      "correct": true,
+      "feedback": "Yes. You’re asking about one occasion, so **did**."
+     },
+     {
+      "text": "When have you played it for them?",
+      "correct": false,
+      "feedback": "**When** asks about a finished time: **When did you play it for them?**"
+     },
+     {
+      "text": "How long have you played it for them?",
+      "correct": false,
+      "feedback": "She played it once, for her family. Ask about that time: **When did you play it?**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L06-S07",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Amina’s news",
+   "context": "Amina gets a message and smiles.",
+   "turn": {
+    "speaker": "amina",
+    "text": "My teacher heard me play the whole song this afternoon!",
+    "audio": {
+     "text": "My teacher heard me play the whole song this afternoon!",
+     "speaker": "amina"
+    }
+   },
+   "prompt": "Celebrate, and ask about that moment.",
+   "options": [
+    {
+     "text": "That’s amazing! What did she say?",
+     "correct": true,
+     "feedback": "Great. It happened this afternoon, a finished moment, so **What did she say?**",
+     "reply": {
+      "speaker": "amina",
+      "text": "She said, “You’re ready.” I nearly cried!",
+      "audio": {
+       "text": "She said, “You’re ready.” I nearly cried!",
+       "speaker": "amina"
+      }
+     }
+    },
+    {
+     "text": "That’s amazing! What has she said?",
+     "correct": false,
+     "feedback": "The moment is finished (this afternoon). Ask with **did**: **What did she say?**",
+     "reply": {
+      "speaker": "amina",
+      "text": "Has she…? Oh, you mean what did she say? She said I’m ready!",
+      "audio": {
+       "text": "Has she…? Oh, you mean what did she say? She said I’m ready!",
+       "speaker": "amina"
+      }
+     }
+    },
+    {
+     "text": "Don’t give up!",
+     "correct": false,
+     "feedback": "This is good news! Celebrate: **That’s amazing!**",
+     "reply": {
+      "speaker": "amina",
+      "text": "Give up? It went really well!",
+      "audio": {
+       "text": "Give up? It went really well!",
+       "speaker": "amina"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L06-S08",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Maya asks about your six weeks",
+   "situation": "Your facts: six weeks ago you had never baked properly. You’ve baked eight loaves so far. Your best loaf was last Sunday. You nearly gave up in week two. Tomorrow you’re bringing bread to Show & Share.",
+   "goal": "Tell Maya your story. Change the time when the question changes.",
+   "phrase_bank": [
+    "so far",
+    "last Sunday",
+    "I nearly gave up…",
+    "Tomorrow I’m going to…"
+   ],
+   "turns": [
+    {
+     "speaker": "maya",
+     "text": "So, how many loaves have you baked?",
+     "audio": {
+      "text": "So, how many loaves have you baked?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "give the total so far",
+      "required": true,
+      "accepted": [
+       "(I've|I have|Ive) baked (eight|8) [loaves] [so far].",
+       "(Eight|8) [loaves] so far.",
+       "So far (I've|I have|Ive) baked (eight|8) [loaves]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "I baked (eight|8) loaves so far.",
+        "feedback": "With **so far**, use **I’ve**: **I’ve baked eight loaves so far.**"
+       },
+       {
+        "pattern": "(I've|I have|Ive) baked (eight|8) loafs[ so far].",
+        "feedback": "The plural is **loaves**: **I’ve baked eight loaves so far.**"
+       }
+      ],
+      "feedback_no_match": "Give the total: **I’ve baked eight loaves so far.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Eight! Which one was the best?",
+     "audio": {
+      "text": "Eight! Which one was the best?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "describe one moment",
+      "required": true,
+      "accepted": [
+       "The (one|loaf) from last Sunday.",
+       "(My best loaf|The best one) was [the one] from last Sunday.",
+       "I baked (my|the) best (one|loaf) last Sunday.",
+       "Last Sunday.",
+       "[It was] the one (from|I baked) last Sunday."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(I've|I have|Ive) baked (my|the) best (one|loaf) last Sunday.",
+        "feedback": "Last Sunday is finished: **I baked my best loaf last Sunday.**"
+       },
+       {
+        "pattern": "The (one|loaf) (from|on) since Sunday.",
+        "feedback": "Just say the day: **The one from last Sunday.**"
+       }
+      ],
+      "feedback_no_match": "Name the moment: **I baked my best loaf last Sunday.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Have you ever wanted to give up?",
+     "audio": {
+      "text": "Have you ever wanted to give up?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "say you kept going",
+      "required": true,
+      "accepted": [
+       "Yes in week (two|2) but I stuck with it.",
+       "Yes I nearly gave up in week (two|2)",
+       "Yes I nearly gave up but I (didn't|did not|didnt).",
+       "Yes but I kept going."
+      ],
+      "near_misses": [
+       {
+        "pattern": "Yes in week (two|2) but I stick with it.",
+        "feedback": "Week two is finished: **Yes, in week two, but I stuck with it.**"
+       }
+      ],
+      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "I’m glad you didn’t. And what’s the plan for tomorrow?",
+     "audio": {
+      "text": "I’m glad you didn’t. And what’s the plan for tomorrow?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "say the next step",
+      "required": true,
+      "accepted": [
+       "I'm going to bring [some] bread[(to Show and Share|to Show & Share|tomorrow)].",
+       "I'm bringing [some] bread[ tomorrow].",
+       "Tomorrow I'm going to bring [some] bread."
+      ],
+      "near_misses": [
+       {
+        "pattern": "I bring [some] bread tomorrow.",
+        "feedback": "For a plan, say **I’m going to bring some bread.**"
+       },
+       {
+        "pattern": "I will bring [some] bread[ tomorrow].",
+        "feedback": "Good. For a plan you’ve already made, try **I’m going to bring some bread.**"
+       }
+      ],
+      "feedback_no_match": "Your plan: **I’m going to bring some bread.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Perfect. I can’t wait!",
+     "audio": {
+      "text": "Perfect. I can’t wait!",
+      "speaker": "maya"
+     }
+    }
+   ],
+   "feedback_success": "You moved between now, one moment and next, just like a real conversation.",
+   "text_fallback": true,
+   "allow_retry": true
+  },
+  {
+   "id": "B1-C04-L06-S09",
+   "type": "open_response",
+   "activity_type": "AT-31",
+   "support_level": "S4",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Your six weeks in one minute",
+   "prompt": "Tomorrow is Show & Share. Practise telling a friend about your six weeks: what you’ve done so far, one moment you remember, how long you’ve kept going, and what’s next.",
+   "situation": "Say it out loud if you can. You can use your bread story or your own challenge.",
+   "support": {
+    "kind": "keywords",
+    "text": "so far · already · last… / on… · for / since · not yet · going to"
+   },
+   "allow_speech": true,
+   "watch_for": [
+    {
+     "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave a finished time (**yesterday**, **last…**, **…ago**, **on Saturday**). With a finished time, use the past: **I baked it last Sunday.**"
+    },
+    {
+     "pattern": "\\bsince\\s+(\\w+\\s+)?(years?|months?|weeks?|days?|hours?)\\b",
+     "feedback": "A length of time takes **for**: **for three years**. Use **since** with a starting point: **since 2020**, **since March**."
+    },
+    {
+     "pattern": "\\b(didn't|did not|didnt)\\s+\\w+\\s+(\\w+\\s+){0,3}yet\\b",
+     "feedback": "With **yet**, use **haven’t**: **I haven’t finished it yet.**"
+    },
+    {
+     "pattern": "\\b(am|'m|is|are|been)\\s+(knowing|having (it|this|my|a|an)|owning|believing)\\b",
+     "feedback": "Know, own, believe and have (= own) usually don’t take -ing: **I’ve known her since March.**"
+    }
+   ],
+   "checklist": [
+    "I said what I’ve done so far.",
+    "I told one moment in the past, with a time.",
+    "I said how long, with for or since.",
+    "I said what’s next."
+   ],
+   "model": {
+    "text": "Six weeks ago, I was scared of the stage. I’ve practised every day for six weeks, and I’ve learned the whole song. On Wednesday I played it for my teacher, and she smiled the whole time. I haven’t played for a big group yet. Tomorrow is the day!",
+    "audio": {
+     "text": "Six weeks ago, I was scared of the stage. I’ve practised every day for six weeks, and I’ve learned the whole song. On Wednesday I played it for my teacher, and she smiled the whole time. I haven’t played for a big group yet. Tomorrow is the day!",
+     "speaker": "amina"
+    }
+   },
+   "feedback_done": "Ready for tomorrow. You’ve got a real story to tell."
+  }
+ ]
 }

@@ -1,504 +1,715 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L02",
-  "chapter_id": "B1-C04",
-  "position": 2,
-  "kind": "lesson",
-  "title": "What Happened That Time?",
-  "learner_promise": "Learn to turn an experience opener into a friendly conversation about one occasion.",
-  "micro_objective": "Switch from experience to a dated event when answering follow-up questions",
-  "estimated_minutes": 18,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L02",
+ "chapter_id": "B1-C04",
+ "position": 2,
+ "kind": "lesson",
+ "title": "What Happened That Time?",
+ "learner_promise": "Move from an experience to the story of one evening, and keep the conversation going.",
+ "micro_objective": "Switch from experience (present perfect) to one finished occasion (past simple) when asking and answering follow-up questions",
+ "estimated_minutes": 14,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "experience opener (present perfect) → past simple for one finished occasion",
+   "How did it go? / What was it like?",
+   "went (really) well · nervous · a disaster"
   ],
-  "target_language": {
-    "core": [
-      "experience opener → past-simple follow-ups about one finished occasion",
-      "did + base verb in questions; past form in positive event statements",
-      "What was it like? / How did it go?",
-      "At first… / in the end… / nervous / went well"
-    ],
-    "exposure": [
-      "negative result: It didn’t go very well (phrase-level support, not full negative system)"
+  "exposure": [
+   "burnt",
+   "Oh no! / Well done!"
+  ]
+ },
+ "recycled_language": [
+  "B1-C04-L01: Have you ever…? / Yes, I have",
+  "A2-C06-L03: When did…? / Where did…?",
+  "A2-C15-L04: did + base verb, What happened next?",
+  "A2-C15-L03: at first / then / in the end"
+ ],
+ "completion": {
+  "title": "Nice storytelling!",
+  "ability": "You can move from an experience to the story of one occasion, and ask good follow-up questions.",
+  "recap": [
+   "I’ve cooked for six people. → I cooked on Saturday.",
+   "When did you…? What did you…?",
+   "How did it go? What was it like?",
+   "At first… Then… In the end…"
+  ],
+  "next_preview": "Next: halfway through the challenge. What has Tariq done so far?",
+  "cta": "Continue to Lesson 3"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L02-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 2 · Week 2",
+   "title": "What Happened That Time?",
+   "subtitle": "Leo cooked dinner for six friends. Ask about that one evening and help him tell the story.",
+   "image": {
+    "id": "b1-c04-l02-s01-hero",
+    "aspect": "3:2",
+    "brief": "Leo in a small kitchen holding a big pot of curry, an empty rice packet on the counter, friends laughing at a table behind him. No text in the image.",
+    "characters": [
+     "leo"
     ]
+   },
+   "features": [
+    "Ask about one occasion: When did…? How did it go?",
+    "Tell a story: At first… In the end…",
+    "Share a story of your own"
+   ]
   },
-  "recycled_language": [
-    "B1-C04-L01: Have you ever…? and present-perfect experience",
-    "A2-C06-L03: questions about a past event",
-    "B1-C03-L02: a background action with past continuous (input recycling, not required for completion)"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Learn to turn an experience opener into a friendly conversation about one occasion.",
-    "recap": [
-      "Open with Have you ever…?",
-      "Move to the story with When did…?",
-      "React and follow up with What was it like? / How did it go?"
-    ],
-    "next_preview": "Next: What Have You Finished So Far?",
-    "cta": "Continue"
-  },
-  "screens": [
+  {
+   "id": "B1-C04-L02-S02",
+   "type": "situation",
+   "activity_type": "AT-01",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Week 2 · Monday at the centre",
+   "title": "Leo has news",
+   "context": "Leo arrives at the centre looking tired, but very happy.",
+   "image": {
+    "id": "b1-c04-l02-s02-news",
+    "aspect": "3:2",
+    "brief": "Leo grinning and showing Maya a photo on his phone of a dinner table for six. No text in the image.",
+    "characters": [
+     "leo",
+     "maya"
+    ]
+   },
+   "lines": [
     {
-      "id": "B1-C04-L02-R3-S01",
-      "type": "situation",
-      "title": "Dinner for six. One missing ingredient.",
-      "stage": "Meet Leo",
-      "scored": false,
-      "critical": false,
-      "body": "Leo cooked for his friends for the first time. It didn’t quite go to plan…",
-      "lines": [
-        {
-          "speaker": "Leo",
-          "text": "I made curry for six friends last Saturday.",
-          "audio": {
-            "text": "I made curry for six friends last Saturday."
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "But I forgot something important…",
-          "audio": {
-            "text": "But I forgot something important…"
-          }
-        }
-      ],
-      "note": "You’ll hear his story, learn how to keep it going, and share an experience of your own. Listen or read; use as much help as you like."
+     "speaker": "leo",
+     "text": "I did it! I’ve cooked for six people!",
+     "audio": {
+      "text": "I did it! I’ve cooked for six people!",
+      "speaker": "leo"
+     }
     },
     {
-      "id": "B1-C04-L02-R3-S02",
-      "type": "phrase_explorer",
-      "title": "Start with a little curiosity",
-      "stage": "Learn a phrase",
-      "scored": false,
-      "critical": false,
-      "body": "Before hearing the story, Maya asks about Leo’s experience. Tap the phrase to explore it.",
-      "lines": [
-        {
-          "speaker": "Maya",
-          "text": "Have you ever cooked for a group?",
-          "audio": {
-            "text": "Have you ever cooked for a group?"
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "Yes, I have.",
-          "audio": {
-            "text": "Yes, I have."
-          }
-        }
-      ],
-      "cards": [
-        {
-          "phrase": "Have you ever…?",
-          "meaning": "Find out whether someone has this experience in their life up to now. You are opening a topic.",
-          "example": "Have you ever travelled alone? → Yes, I have.\nHave you ever sung in public? → No, I haven’t."
-        }
-      ],
-      "note": "You met this opener in Lesson 1. Say it with an experience you are curious about, or simply listen again."
+     "speaker": "maya",
+     "text": "You’re joking! When did you do it?",
+     "audio": {
+      "text": "You’re joking! When did you do it?",
+      "speaker": "maya"
+     }
     },
     {
-      "id": "B1-C04-L02-R3-S03",
-      "type": "language_card",
-      "title": "Find the story behind “yes”",
-      "stage": "Learn a follow-up",
-      "scored": false,
-      "critical": false,
-      "body": "Leo says he has. Now ask about one occasion.",
-      "target": {
-        "text": "When did you do it?",
-        "audio": {
-          "text": "When did you do it?"
-        }
-      },
-      "meaning": "Ask when the experience happened. Leo can now tell you about a particular occasion.",
-      "example": {
-        "text": "Maya: When did you do it?\nLeo: Last Saturday. I made dinner for six friends.",
-        "audio": {
-          "text": "When did you do it? Last Saturday. I made dinner for six friends."
-        }
-      },
-      "note": "Have you ever…? opens the experience topic. When did…? moves into its story. Once that occasion is clear, you can keep using past simple without repeating the date."
-    },
-    {
-      "id": "B1-C04-L02-R3-S04",
-      "type": "story_step",
-      "title": "You’re chatting with Leo",
-      "stage": "Keep the story going",
-      "scored": false,
-      "critical": false,
-      "lines": [
-        {
-          "speaker": "Leo",
-          "text": "Yes, I have. I’ve cooked for a group.",
-          "audio": {
-            "text": "Yes, I have. I’ve cooked for a group."
-          }
-        }
-      ],
-      "body": "Ask about the occasion. You can use the suggested question or write your own.",
-      "options": [
-        {
-          "text": "When did you do it?",
-          "reply": "Last Saturday. I made vegetable curry.",
-          "coach": "When did…? brings the conversation to one finished occasion."
-        },
-        {
-          "text": "Who did you cook for?",
-          "reply": "Six friends, last Saturday. I made vegetable curry.",
-          "coach": "Who did…? asks about the people. Leo also gives you the occasion."
-        }
-      ],
-      "open_reply": "Last Saturday. I made vegetable curry for six friends.",
-      "hint": "Try: When did you do it? Or ask who he cooked for."
-    },
-    {
-      "id": "B1-C04-L02-R3-S05",
-      "type": "phrase_explorer",
-      "title": "A small change after “did”",
-      "stage": "Make it clearer",
-      "scored": false,
-      "critical": false,
-      "body": "Hear a question and its answer. Tap either pair to see how it works.",
-      "cards": [
-        {
-          "phrase": "What did you make? → I made curry.",
-          "meaning": "Did carries the past in this question, so the next verb is make. In the positive answer, use made.",
-          "example": "What did you make? → I made soup.\nNot: What did you made?"
-        },
-        {
-          "phrase": "Where did you go? → I went to a café.",
-          "meaning": "The same pattern works with go. After did use go; in a positive event statement use went.",
-          "example": "Where did you go? → I went to a café.\nNot: Where did you went?"
-        }
-      ],
-      "note": "The goal is a question you can use. Say one aloud with the audio before moving on."
-    },
-    {
-      "id": "B1-C04-L02-R3-S06",
-      "type": "practice_set",
-      "title": "Put your question together",
-      "stage": "Try it with help",
-      "scored": false,
-      "critical": false,
-      "instruction": "You want to know what Leo cooked. Tap the pieces to ask him. The hint is there whenever you need it.",
-      "items": [
-        {
-          "id": "1",
-          "kind": "order",
-          "prompt": "Ask Leo what he made.",
-          "pieces": [
-            "make?",
-            "you",
-            "What",
-            "did"
-          ],
-          "accepted": [
-            "What did you make?"
-          ],
-          "model_answer": "What did you make?",
-          "feedback_success": "Leo: “Vegetable curry. But I forgot the rice!” You’ve found the next part of the story.",
-          "hint": "What + did + you + make?"
-        }
-      ],
-      "note": "Say the question once you’ve built it. You can continue whenever you’re ready."
-    },
-    {
-      "id": "B1-C04-L02-R3-S07",
-      "type": "dialogue",
-      "title": "“I forgot the rice!”",
-      "stage": "Hear what happened",
-      "scored": false,
-      "critical": false,
-      "instruction": "Listen or read. Imagine you are there with Leo.",
-      "lines": [
-        {
-          "speaker": "Maya",
-          "text": "What did you make?",
-          "audio": {
-            "text": "What did you make?"
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "Vegetable curry. At first, I was quite nervous.",
-          "audio": {
-            "text": "Vegetable curry. At first, I was quite nervous."
-          }
-        },
-        {
-          "speaker": "Maya",
-          "text": "Why?",
-          "audio": {
-            "text": "Why?"
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "I forgot the rice! My brother went to the shop while I was cooking.",
-          "audio": {
-            "text": "I forgot the rice! My brother went to the shop while I was cooking."
-          }
-        }
-      ],
-      "note": "Nervous means worried about what might happen. Here Leo was worried at the beginning of the evening."
-    },
-    {
-      "id": "B1-C04-L02-R3-S08",
-      "type": "story_step",
-      "title": "Give Leo a reason to keep talking",
-      "stage": "Join in",
-      "scored": false,
-      "critical": false,
-      "lines": [
-        {
-          "speaker": "Leo",
-          "text": "I forgot the rice! Luckily, my brother went to the shop.",
-          "audio": {
-            "text": "I forgot the rice! Luckily, my brother went to the shop."
-          }
-        }
-      ],
-      "body": "React, then invite him to continue. Explore either response, or write your own.",
-      "options": [
-        {
-          "text": "Oh no! How did it go in the end?",
-          "reply": "It went well! Everyone enjoyed the curry, and we laughed about the rice.",
-          "coach": "Your reaction acknowledges the problem. How did it go? asks about the result."
-        },
-        {
-          "text": "That was lucky! What happened next?",
-          "reply": "We ate a little later, but everyone enjoyed the curry. We laughed about the rice.",
-          "coach": "Your reaction fits his brother’s help. What happened next? invites the next part."
-        }
-      ],
-      "open_reply": "In the end, it went well. Everyone enjoyed the curry, and we laughed about the rice.",
-      "hint": "React to the missing rice or his brother’s help. Then ask: How did it go? / What happened next?"
-    },
-    {
-      "id": "B1-C04-L02-R3-S09",
-      "type": "phrase_explorer",
-      "title": "Tell the beginning and the ending",
-      "stage": "Keep useful language",
-      "scored": false,
-      "critical": false,
-      "body": "These phrases help you share the feeling of an experience, as well as the facts. Tap one, listen, and change a detail.",
-      "cards": [
-        {
-          "phrase": "At first, I was nervous.",
-          "meaning": "Describe your feeling at the beginning. Nervous means worried about what may happen.",
-          "example": "At first, I was nervous. Later, I relaxed.\nYour idea: At first, I was excited / worried."
-        },
-        {
-          "phrase": "How did it go? → It went well.",
-          "meaning": "Ask about the result of an experience. Went well means it was successful.",
-          "example": "How did your talk go? → It went well.\nIt didn’t go very well. → There were problems."
-        },
-        {
-          "phrase": "In the end, we laughed about it.",
-          "meaning": "Tell the final result after something changes or a problem is solved.",
-          "example": "At first, I was nervous. In the end, we laughed about it."
-        }
-      ]
-    },
-    {
-      "id": "B1-C04-L02-R3-S10",
-      "type": "pronunciation",
-      "title": "Make it sound like a conversation",
-      "stage": "Hear it · say it",
-      "scored": false,
-      "critical": false,
-      "instruction": "Listen to Maya’s questions, then ask them aloud as if you want to hear Leo’s story.",
-      "model": {
-        "text": "When did you DO it?\nWhat did you MAKE?\nHow did it GO?",
-        "audio": {
-          "text": "When did you do it? What did you make? How did it go?"
-        }
-      },
-      "tip": "Give the important word a little emphasis. Keep the question together rather than pausing after every word.",
-      "note": "You can repeat without typing or checking anything. The browser voice is listening support; it does not evaluate your pronunciation."
-    },
-    {
-      "id": "B1-C04-L02-R3-S11",
-      "type": "dialogue",
-      "title": "Take the language somewhere new",
-      "stage": "A different story",
-      "scored": false,
-      "critical": false,
-      "body": "Nina has travelled alone. Listen for how her feelings change; the words below are here to help you follow.",
-      "lines": [
-        {
-          "speaker": "You",
-          "text": "Have you ever travelled alone?",
-          "audio": {
-            "text": "Have you ever travelled alone?"
-          }
-        },
-        {
-          "speaker": "Nina",
-          "text": "Yes, I have.",
-          "audio": {
-            "text": "Yes, I have."
-          }
-        },
-        {
-          "speaker": "You",
-          "text": "Where did you go?",
-          "audio": {
-            "text": "Where did you go?"
-          }
-        },
-        {
-          "speaker": "Nina",
-          "text": "I went to Bristol in April. At first, I was nervous. I took the wrong bus, but a woman helped me find the station.",
-          "audio": {
-            "text": "I went to Bristol in April. At first, I was nervous. I took the wrong bus, but a woman helped me find the station."
-          }
-        },
-        {
-          "speaker": "You",
-          "text": "Oh no! How did it go in the end?",
-          "audio": {
-            "text": "Oh no! How did it go in the end?"
-          }
-        },
-        {
-          "speaker": "Nina",
-          "text": "I had a great day. I’d like to go again.",
-          "audio": {
-            "text": "I had a great day. I’d like to go again."
-          }
-        }
-      ],
-      "note": "Pause and answer aloud: what would you ask Nina next? There is more than one useful question."
-    },
-    {
-      "id": "B1-C04-L02-R3-S12",
-      "type": "guided_exchange",
-      "title": "Now Leo is curious about you",
-      "stage": "Practise together",
-      "scored": false,
-      "critical": false,
-      "situation": "Use this story, or compare it with your own later: you cooked for friends last Friday. You made pasta. At first you were nervous, but everyone enjoyed it.",
-      "goal": "Try three short replies. Show a model whenever you want help.",
-      "phrase_bank": [
-        "Yes, I have.",
-        "I cooked… last Friday.",
-        "At first… / In the end…"
-      ],
-      "turns": [
-        {
-          "speaker": "Leo",
-          "text": "Have you ever cooked for friends?",
-          "audio": {
-            "text": "Have you ever cooked for friends?"
-          }
-        },
-        {
-          "learner": {
-            "move": "reply about your experience",
-            "accepted": [
-              "Yes [I have].",
-              "(I have|I’ve) cooked for friends."
-            ],
-            "near_misses": []
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "When did you do it?",
-          "audio": {
-            "text": "When did you do it?"
-          }
-        },
-        {
-          "learner": {
-            "move": "tell him when",
-            "accepted": [
-              "[I cooked [for friends]] last Friday.",
-              "I did it last Friday."
-            ],
-            "near_misses": [
-              {
-                "pattern": "I have cooked {detail} last Friday",
-                "feedback": "For last Friday, say I cooked… without have."
-              }
-            ]
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "How did it go?",
-          "audio": {
-            "text": "How did it go?"
-          }
-        },
-        {
-          "learner": {
-            "move": "share the result",
-            "accepted": [
-              "It went well.",
-              "[In the end] everyone enjoyed it.",
-              "[At first] I was nervous [but it went well]."
-            ],
-            "near_misses": []
-          }
-        },
-        {
-          "speaker": "Leo",
-          "text": "That sounds lovely. I’m glad it went well!",
-          "audio": {
-            "text": "That sounds lovely. I’m glad it went well!"
-          }
-        }
-      ],
-      "note": "This is a short authored conversation. A model can help if the demo doesn’t recognise your wording; your reply can still be valid."
-    },
-    {
-      "id": "B1-C04-L02-R3-S13",
-      "type": "personal_note",
-      "title": "Your experience, your words",
-      "stage": "Make it yours",
-      "scored": false,
-      "critical": false,
-      "body": "Think of cooking, travelling, performing, or another experience. It can be real or imagined. Say a few lines aloud, or save a short note below.",
-      "starter": "I’ve…\nI did it…\nAt first,…\nIn the end,…",
-      "hint": "Start with the experience, choose one occasion, and share a feeling or result. You don’t need a long story.",
-      "model_answer": "I’ve sung in public. I sang at a friend’s birthday last month. At first, I was nervous. In the end, everyone joined in.",
-      "note": "If you’re learning with someone, ask them When did you…? and one more question. If you’ve never done the activity, say No, I haven’t and choose a different one. There is no score here."
-    },
-    {
-      "id": "B1-C04-L02-R3-S14",
-      "type": "phrase_explorer",
-      "title": "Leave with a conversation you can use",
-      "stage": "Take it with you",
-      "scored": false,
-      "critical": false,
-      "body": "Choose a phrase to keep. Tomorrow, try it with a different experience.",
-      "cards": [
-        {
-          "phrase": "Have you ever…? → When did you…?",
-          "meaning": "Open a topic, then find one occasion.",
-          "example": "Have you ever performed? → Yes, I have.\nWhen did you do it? → Last month."
-        },
-        {
-          "phrase": "What was it like? / How did it go?",
-          "meaning": "Ask about the feeling or the result. These are useful follow-ups after someone gives an occasion.",
-          "example": "What was it like? → It was exciting.\nHow did it go? → It went well."
-        }
-      ],
-      "note": "You can revisit any part of the story. Next in this chapter: talking about what you have finished so far."
+     "speaker": "leo",
+     "text": "On Saturday. It was… interesting.",
+     "audio": {
+      "text": "On Saturday. It was… interesting.",
+      "speaker": "leo"
+     }
     }
-  ],
-  "quality_status": "learning_flow_revision_pending_owner_review",
-  "demo_extensions": [
-    "phrase_explorer",
-    "story_step",
-    "personal_note",
-    "practice_set"
-  ],
-  "authoring_note": "Third revision after owner rejected exam-heavy R2. Based on inspection of six A1 lessons: short input, phrase/meaning/example/audio, supported use. A1 itself is not fully approved. No compulsory practice checks. Know/own/believe coverage still pending L04 review.",
-  "learning_mode": "supported_story"
+   ]
+  },
+  {
+   "id": "B1-C04-L02-S03",
+   "type": "dialogue",
+   "activity_type": "AT-16",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo’s Saturday dinner",
+   "instruction": "Listen first. What went wrong?",
+   "listen_first": true,
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "What did you make?",
+     "audio": {
+      "text": "What did you make?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "Vegetable curry. My grandmother’s recipe.",
+     "audio": {
+      "text": "Vegetable curry. My grandmother’s recipe.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Lovely! How did it go?",
+     "audio": {
+      "text": "Lovely! How did it go?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "Well, at first I was really nervous. Then I opened the cupboard, and there was no rice!",
+     "audio": {
+      "text": "Well, at first I was really nervous. Then I opened the cupboard, and there was no rice!",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Oh no! What did you do?",
+     "audio": {
+      "text": "Oh no! What did you do?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "My brother ran to the shop. We ate an hour late.",
+     "audio": {
+      "text": "My brother ran to the shop. We ate an hour late.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "And in the end?",
+     "audio": {
+      "text": "And in the end?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "In the end, it went really well. Everyone asked for more.",
+     "audio": {
+      "text": "In the end, it went really well. Everyone asked for more.",
+      "speaker": "leo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L02-S04",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "What went wrong at Leo’s dinner?",
+   "options": [
+    {
+     "text": "There was no rice.",
+     "correct": true,
+     "feedback": "Yes. Leo opened the cupboard and **there was no rice**."
+    },
+    {
+     "text": "The curry was too spicy.",
+     "correct": false,
+     "feedback": "Nobody says that. Everyone asked for more! Listen for the cupboard."
+    },
+    {
+     "text": "His friends arrived an hour late.",
+     "correct": false,
+     "feedback": "They **ate** an hour late, because Leo’s brother went to the shop for rice."
+    }
+   ],
+   "transcript_after": true
+  },
+  {
+   "id": "B1-C04-L02-S05",
+   "type": "comparison",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Any time in your life, or that one time?",
+   "items": [
+    {
+     "text": "I’ve cooked for six people.",
+     "audio": {
+      "text": "I’ve cooked for six people.",
+      "speaker": "leo"
+     },
+     "label": "Life experience (no time)"
+    },
+    {
+     "text": "I cooked on Saturday.",
+     "audio": {
+      "text": "I cooked on Saturday.",
+      "speaker": "leo"
+     },
+     "label": "One finished time"
+    }
+   ],
+   "note": "Leo starts with his news: **I’ve cooked…** As soon as you talk about **that one time** (Saturday), switch to the past: **cooked, made, went, did**.",
+   "check": {
+    "prompt": "Maya asks: “When did you do it?” What does Leo say?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "I cooked on Saturday.",
+      "correct": true,
+      "feedback": "Yes. **On Saturday** is a finished time, so Leo uses the past."
+     },
+     {
+      "text": "I’ve cooked on Saturday.",
+      "correct": false,
+      "feedback": "**On Saturday** is a finished time. Say **I cooked on Saturday.**"
+     },
+     {
+      "text": "I’ve cooked since Saturday.",
+      "correct": false,
+      "feedback": "**Since** is for something that continues until now. You’ll meet it in Lesson 4."
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L02-S06",
+   "type": "phrase_set",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Questions that keep a story going",
+   "phrases": [
+    {
+     "text": "When did you do it?",
+     "audio": {
+      "text": "When did you do it?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "What did you make?",
+     "audio": {
+      "text": "What did you make?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "How did it go?",
+     "audio": {
+      "text": "How did it go?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "What was it like?",
+     "audio": {
+      "text": "What was it like?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "text": "What happened next?",
+     "audio": {
+      "text": "What happened next?",
+      "speaker": "maya"
+     }
+    }
+   ],
+   "note": "After **did**, use the base verb: **What did you make?** (not made). **How did it go?** asks about the result. **What was it like?** asks how it felt."
+  },
+  {
+   "id": "B1-C04-L02-S07",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo has another story",
+   "context": "Leo is enjoying this. He keeps talking.",
+   "turn": {
+    "speaker": "leo",
+    "text": "I’ve cooked for my dad too.",
+    "audio": {
+     "text": "I’ve cooked for my dad too.",
+     "speaker": "leo"
+    }
+   },
+   "prompt": "Ask about that occasion.",
+   "options": [
+    {
+     "text": "Oh nice! When did you cook for him?",
+     "correct": true,
+     "feedback": "Good. **When did…?** moves the conversation to one occasion.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Last month, for his birthday. I made fish.",
+      "audio": {
+       "text": "Last month, for his birthday. I made fish.",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Oh nice! When have you cooked for him?",
+     "correct": false,
+     "feedback": "**When** asks about a finished time, so use **did**: **When did you cook for him?**",
+     "reply": {
+      "speaker": "leo",
+      "text": "Er… you mean when did I do it? Last month.",
+      "audio": {
+       "text": "Er… you mean when did I do it? Last month.",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Oh nice! What did you made?",
+     "correct": false,
+     "feedback": "After **did**, use the base verb: **What did you make?**"
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L02-S08",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "React, then ask",
+   "context": null,
+   "turn": {
+    "speaker": "leo",
+    "text": "It was a disaster. The fish was burnt!",
+    "audio": {
+     "text": "It was a disaster. The fish was burnt!",
+     "speaker": "leo"
+    }
+   },
+   "prompt": "React to Leo’s news and ask for more.",
+   "options": [
+    {
+     "text": "Oh no! What happened in the end?",
+     "correct": true,
+     "feedback": "Good reaction for bad news, and **What happened in the end?** invites the rest of the story.",
+     "reply": {
+      "speaker": "leo",
+      "text": "In the end, we ordered pizza. Dad loved it!",
+      "audio": {
+       "text": "In the end, we ordered pizza. Dad loved it!",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Wow, well done!",
+     "correct": false,
+     "feedback": "**Well done** is for good news. For a disaster, try **Oh no!** and ask what happened.",
+     "reply": {
+      "speaker": "leo",
+      "text": "Er… thanks? It was burnt!",
+      "audio": {
+       "text": "Er… thanks? It was burnt!",
+       "speaker": "leo"
+      }
+     }
+    },
+    {
+     "text": "Have you ever burnt fish?",
+     "correct": false,
+     "feedback": "He’s just told you he has! Now ask about **that** time: **What happened in the end?**",
+     "reply": {
+      "speaker": "leo",
+      "text": "Yes, that’s what I’m telling you!",
+      "audio": {
+       "text": "Yes, that’s what I’m telling you!",
+       "speaker": "leo"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L02-S09",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Tell it in order",
+   "explanation": "Small words help a listener follow a story: **At first** (the beginning), **Then** (what happened next), **In the end** (the result).",
+   "examples": [
+    {
+     "text": "At first, I was really nervous.",
+     "audio": {
+      "text": "At first, I was really nervous.",
+      "speaker": "leo"
+     },
+     "highlight": [
+      "At first"
+     ]
+    },
+    {
+     "text": "Then my brother ran to the shop.",
+     "audio": {
+      "text": "Then my brother ran to the shop.",
+      "speaker": "leo"
+     },
+     "highlight": [
+      "Then"
+     ]
+    },
+    {
+     "text": "In the end, it went really well.",
+     "audio": {
+      "text": "In the end, it went really well.",
+      "speaker": "leo"
+     },
+     "highlight": [
+      "In the end"
+     ]
+    }
+   ],
+   "check": null
+  },
+  {
+   "id": "B1-C04-L02-S10",
+   "type": "text_input",
+   "activity_type": "AT-10",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Leo texts his grandmother",
+   "prompt": "Leo’s message has a small mistake: “I have cooked your curry last Saturday!” Write it correctly.",
+   "stimulus": null,
+   "support": null,
+   "secondary_text": "Last Saturday is a finished time.",
+   "feedback_success": "Perfect. **I cooked your curry last Saturday!** His grandmother will be proud.",
+   "allow_retry": true,
+   "accepted": [
+    "I cooked your curry last Saturday",
+    "Last Saturday I cooked your curry"
+   ],
+   "near_misses": [
+    {
+     "pattern": "(I've|I have|Ive) cooked your curry last Saturday",
+     "feedback": "With **last Saturday**, use the past without have: **I cooked your curry last Saturday!**"
+    },
+    {
+     "pattern": "I cook your curry last Saturday",
+     "feedback": "It’s in the past: **I cooked your curry last Saturday!**"
+    },
+    {
+     "pattern": "I have cook your curry last Saturday",
+     "feedback": "Use the past and drop **have**: **I cooked your curry last Saturday!**"
+    }
+   ],
+   "feedback_no_match": "Use the past for a finished time: **I cooked your curry last Saturday!**"
+  },
+  {
+   "id": "B1-C04-L02-S11",
+   "type": "pronunciation",
+   "activity_type": "AT-26",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Sound interested",
+   "instruction": "Listen, then ask Maya’s question as if you really want to know.",
+   "model": {
+    "text": "So, how did it go?",
+    "audio": {
+     "text": "So, how did it go?",
+     "speaker": "maya"
+    }
+   },
+   "focus": {
+    "kind": "intonation",
+    "marked_text": "So, how did it **GO**?"
+   },
+   "tip": "Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.",
+   "record": true,
+   "feedback_clear": "Nice. You sound curious, and the question is clear.",
+   "accepted": [
+    "[So] how did it go?"
+   ],
+   "near_misses": [
+    {
+     "pattern": "[So] how it go?",
+     "feedback": "Keep **did**: **So, how did it go?**"
+    },
+    {
+     "pattern": "[So] how did it went?",
+     "feedback": "After **did**, say **go**: **So, how did it go?**"
+    }
+   ],
+   "feedback_no_match": "Try: **So, how did it go?**"
+  },
+  {
+   "id": "B1-C04-L02-S12",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Maya asks about your bread",
+   "situation": "Your facts: last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.",
+   "goal": "Answer Maya’s three questions about that weekend.",
+   "phrase_bank": [
+    "Yes, I have.",
+    "I baked it last weekend.",
+    "At first…",
+    "In the end…"
+   ],
+   "turns": [
+    {
+     "speaker": "maya",
+     "text": "How’s your challenge going? Have you baked any bread for people?",
+     "audio": {
+      "text": "How’s your challenge going? Have you baked any bread for people?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "say you have",
+      "required": true,
+      "accepted": [
+       "Yes I have.",
+       "Yes (I've|I have|Ive) baked (some|bread|a loaf|one)[ bread].",
+       "(I've|I have|Ive) baked (some|bread|a loaf|one)[ bread].",
+       "Yes I baked (some|bread|a loaf|one)[ bread] last weekend."
+      ],
+      "near_misses": [
+       {
+        "pattern": "Yes I did.",
+        "feedback": "Maya asked with **have**: **Yes, I have.**"
+       }
+      ],
+      "feedback_no_match": "You have: **Yes, I have.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Great! When did you bake it?",
+     "audio": {
+      "text": "Great! When did you bake it?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "give the finished time",
+      "required": true,
+      "accepted": [
+       "[I baked it] last weekend.",
+       "I baked (it|bread|some bread|a loaf) last weekend.",
+       "Last weekend for my family.",
+       "I baked (it|bread) for my family last weekend."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(I've|I have|Ive) baked (it|bread|some bread|a loaf) last weekend.",
+        "feedback": "With **last weekend**, use the past: **I baked it last weekend.**"
+       },
+       {
+        "pattern": "I bake (it|bread) last weekend.",
+        "feedback": "It’s finished, so use the past: **I baked it last weekend.**"
+       }
+      ],
+      "feedback_no_match": "Tell her when: **I baked it last weekend.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "And how did it go?",
+     "audio": {
+      "text": "And how did it go?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "tell the result",
+      "required": true,
+      "accepted": [
+       "At first it was (too hard|hard) but in the end (everyone|my family|they) loved it.",
+       "At first it was (too hard|hard).",
+       "[In the end] (everyone|my family|they) loved it.",
+       "It went (well|really well)",
+       "It went (well|really well) (everyone|my family) loved it."
+      ],
+      "near_misses": [
+       {
+        "pattern": "At first it is (too hard|hard) but in the end (everyone|my family|they) love it.",
+        "feedback": "It’s a past story: **At first it was too hard, but in the end everyone loved it.**"
+       },
+       {
+        "pattern": "It goes well.",
+        "feedback": "Talk about that weekend in the past: **It went well.**"
+       }
+      ],
+      "feedback_no_match": "Tell the story: **At first it was too hard, but in the end everyone loved it.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Ha! That’s a good start. Bring some next week!",
+     "audio": {
+      "text": "Ha! That’s a good start. Bring some next week!",
+      "speaker": "maya"
+     }
+    }
+   ],
+   "feedback_success": "You moved from your experience to that one weekend, and told it in order.",
+   "text_fallback": true,
+   "allow_retry": true
+  },
+  {
+   "id": "B1-C04-L02-S13",
+   "type": "open_response",
+   "activity_type": "AT-34",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "One evening, one story",
+   "prompt": "Think of something you’ve done: cooked for people, travelled alone, played a match, sung for someone… Tell the story of **one time** in three or four sentences.",
+   "situation": "Start with the experience, say when it happened, then what happened and how it ended.",
+   "support": {
+    "kind": "frame",
+    "text": "I’ve…\nI did it…\nAt first,…\nIn the end,…"
+   },
+   "allow_speech": true,
+   "watch_for": [
+    {
+     "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave a finished time (**yesterday**, **last…**, **…ago**, **on Saturday**). With a finished time, use the past: **I baked it last Sunday.**"
+    },
+    {
+     "pattern": "\\bdid\\s+(you|he|she|they|we|I)\\s+(\\w+ed|made|went|saw|ate|took|had)\\b",
+     "feedback": "After **did**, use the base verb: **What did you make?**, **Where did you go?**"
+    }
+   ],
+   "checklist": [
+    "I started with the experience (I’ve…).",
+    "I said when it happened, in the past.",
+    "I used At first… / In the end… (or Then…)."
+   ],
+   "model": {
+    "text": "I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.",
+    "audio": {
+     "text": "I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.",
+     "speaker": "amina"
+    }
+   },
+   "feedback_done": "Lovely. That’s a story people want to hear."
+  }
+ ]
 }

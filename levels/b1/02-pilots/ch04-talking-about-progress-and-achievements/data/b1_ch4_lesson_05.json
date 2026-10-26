@@ -1,177 +1,407 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L05",
-  "chapter_id": "B1-C04",
-  "position": 5,
-  "kind": "lesson",
-  "title": "Sharing a Progress Update",
-  "learner_promise": "Write an update connecting results, a dated example and the next step",
-  "micro_objective": "Write an update connecting results, a dated example and the next step",
-  "estimated_minutes": 18,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L05",
+ "chapter_id": "B1-C04",
+ "position": 5,
+ "kind": "lesson",
+ "title": "Sharing a Progress Update",
+ "learner_promise": "Read the group’s updates and write your own: now, one moment, next.",
+ "micro_objective": "Read and write a short progress update connecting current results (present perfect), a dated moment (past simple) and the next step",
+ "estimated_minutes": 12,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "update structure: now (so far) → one moment (past + time) → next (not yet / going to)"
   ],
-  "target_language": {
-    "core": [],
-    "exposure": []
-  },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map",
-    "Earlier development language in this chapter"
-  ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Write an update connecting results, a dated example and the next step",
-    "recap": [
-      "Use the information accurately",
-      "Explain your choice",
-      "Respond to new information"
-    ],
-    "next_preview": "Next: Comparing Our Progress",
-    "cta": "Continue"
-  },
-  "screens": [
-    {
-      "type": "lesson_opening",
-      "title": "Sharing a Progress Update",
-      "subtitle": "Write an update a teammate can act on.",
-      "id": "B1-C04-L05-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "notice",
-      "title": "A model update",
-      "explanation": "Hi Maya, we’ve prepared four interview questions so far. I wrote the first two yesterday and checked the other two this morning. We haven’t tested the recorder yet. I’ve known our volunteer speaker since March, and she is coming on Friday at two. Next, I’m going to test the recorder. Could you check the room?",
-      "note": "",
-      "id": "B1-C04-L05-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Which sentence gives a finished-time example?",
-      "options": [
-        {
-          "text": "I wrote the first two yesterday.",
-          "correct": true,
-          "feedback": "Yesterday is a finished time, so the update switches to past simple."
-        },
-        {
-          "text": "We’ve prepared four questions so far.",
-          "correct": false,
-          "feedback": "That gives a current total."
-        },
-        {
-          "text": "We haven’t tested the recorder yet.",
-          "correct": false,
-          "feedback": "That gives an unfinished step."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L05-S03",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "notice",
-      "title": "Organise for the reader",
-      "explanation": "Begin with the current result. Give a dated example when it helps explain the work. Name the unfinished step and who handles the next action. Use a continuing-state detail only when relevant; do not add for/since merely to fill a grammar checklist.",
-      "note": "",
-      "id": "B1-C04-L05-S04",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "Repair the time reference",
-      "prompt": "Rewrite: “I have checked the room yesterday.”",
-      "accepted": [
-        "I checked the room yesterday.",
-        "Yesterday I checked the room."
-      ],
-      "near_misses": [],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **I checked the room yesterday.**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "id": "B1-C04-L05-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "Draft a different project update",
-      "prompt": "Write a short message to Alex, using the new project log. Include result, a dated example, unfinished work and next action.",
-      "stimulus": {
-        "text": "Reading group: three books selected so far; you selected the first book on Monday; room not booked; you plan to contact the library tomorrow. The group started in June and still meets."
-      },
-      "secondary_text": "Self/teacher review: current result without a finished date; past simple for Monday; unfinished step with yet; clear next action; relevant duration/start if included. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "Hi Alex, we’ve selected three books so far. I selected the first one on Monday. We haven’t booked a room yet, so I’m going to contact the library tomorrow. Our group has met regularly since June.",
-      "review_criteria": [
-        "current result without a finished date",
-        "past simple for Monday",
-        "unfinished step with yet",
-        "clear next action",
-        "relevant duration/start if included"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L05-S06",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "Edit for accuracy and usefulness",
-      "prompt": "Revise your message after a partner asks one question. Keep the original and explain one change.",
-      "stimulus": {
-        "text": "Partner checks what is finished, what remains and who does what next."
-      },
-      "secondary_text": "Self/teacher review: no contradictory status; answer depends on the partner’s question; one specific revision reason. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "If the partner asks which room, add: I’m going to ask for the small room at the library. This makes the next step more concrete.",
-      "review_criteria": [
-        "no contradictory status",
-        "answer depends on the partner’s question",
-        "one specific revision reason"
-      ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L05-S07",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
-    }
+  "exposure": [
+   "good tears",
+   "No disasters!"
   ]
+ },
+ "recycled_language": [
+  "B1-C04-L02: past simple for one finished occasion",
+  "B1-C04-L03: so far / just / already / not yet",
+  "B1-C04-L04: for + length of time",
+  "A2-C20-L01: I’m going to… (plans)"
+ ],
+ "completion": {
+  "title": "Update posted!",
+  "ability": "You can write a short progress update: what you’ve done so far, one moment in the past, and what’s next.",
+  "recap": [
+   "Now: I’ve… so far.",
+   "One moment: On Tuesday I…",
+   "Next: I haven’t… yet."
+  ],
+  "next_preview": "Next: the night before Show & Share. Compare your progress with the group.",
+  "cta": "Continue to Lesson 6"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L05-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 5 · Week 5",
+   "title": "Sharing a Progress Update",
+   "subtitle": "One week to Show & Share. Read the group’s updates, then write your own.",
+   "image": {
+    "id": "b1-c04-l05-s01-hero",
+    "aspect": "3:2",
+    "brief": "A phone screen-style composition of a friendly group chat with small avatar circles for Maya, Tariq, Amina and Leo, abstract message bubbles without letters. No text in the image.",
+    "characters": [
+     "maya",
+     "tariq",
+     "amina",
+     "leo"
+    ]
+   },
+   "features": [
+    "Read real-life updates",
+    "Plan: now → one moment → next",
+    "Write your own update"
+   ]
+  },
+  {
+   "id": "B1-C04-L05-S02",
+   "type": "situation",
+   "activity_type": "AT-01",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Week 5 · The group chat",
+   "title": "Maya’s message",
+   "context": "Maya sends a message to the challenge group chat.",
+   "image": null,
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "One week to Show & Share! 🎉 Please post a quick update: what you’ve done so far, one moment from this week, and what’s next.",
+     "audio": {
+      "text": "One week to Show & Share! Please post a quick update: what you’ve done so far, one moment from this week, and what’s next.",
+      "speaker": "maya"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L05-S03",
+   "type": "dialogue",
+   "activity_type": "AT-21",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Two updates arrive",
+   "instruction": "Read or listen. What does each person still need to do?",
+   "listen_first": false,
+   "lines": [
+    {
+     "speaker": "tariq",
+     "text": "Week 5: I’ve run 4.5 km so far! On Tuesday I ran in the rain and didn’t stop once. I haven’t done the full 5K yet. Saturday is the day.",
+     "audio": {
+      "text": "Week 5: I’ve run 4.5 km so far! On Tuesday I ran in the rain and didn’t stop once. I haven’t done the full 5K yet. Saturday is the day.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "so far",
+      "On Tuesday I ran",
+      "haven’t done",
+      "yet"
+     ]
+    },
+    {
+     "speaker": "amina",
+     "text": "I’ve practised every day for five weeks. Yesterday I played my song for my sister, and she cried (good tears!). I haven’t learned the last part yet, so that’s my plan this week.",
+     "audio": {
+      "text": "I’ve practised every day for five weeks. Yesterday I played my song for my sister, and she cried (good tears!). I haven’t learned the last part yet, so that’s my plan this week.",
+      "speaker": "amina"
+     },
+     "highlight": [
+      "for five weeks",
+      "Yesterday I played",
+      "haven’t learned",
+      "yet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L05-S04",
+   "type": "choice",
+   "activity_type": "AT-21",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "What does Amina still need to do?",
+   "options": [
+    {
+     "text": "Learn the last part of her song",
+     "correct": true,
+     "feedback": "Yes. **I haven’t learned the last part yet.**"
+    },
+    {
+     "text": "Play the song for her sister",
+     "correct": false,
+     "feedback": "She did that **yesterday**. Her sister cried good tears."
+    },
+    {
+     "text": "Practise every day",
+     "correct": false,
+     "feedback": "She’s done that **for five weeks**, and she’ll keep going."
+    }
+   ],
+   "transcript_after": false
+  },
+  {
+   "id": "B1-C04-L05-S05",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "A good update has three parts",
+   "explanation": "1. **Now**: what you’ve done so far (**I’ve…**). 2. **One moment**: something that happened, with a time (**On Tuesday I…**, **Yesterday I…**). 3. **Next**: what isn’t done yet, and your plan (**I haven’t… yet.**, **Next, I’m going to…**).",
+   "examples": [
+    {
+     "text": "I’ve run 4.5 km so far!",
+     "audio": {
+      "text": "I’ve run 4.5 km so far!",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "so far"
+     ]
+    },
+    {
+     "text": "On Tuesday I ran in the rain.",
+     "audio": {
+      "text": "On Tuesday I ran in the rain.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "On Tuesday"
+     ]
+    },
+    {
+     "text": "I haven’t done the full 5K yet.",
+     "audio": {
+      "text": "I haven’t done the full 5K yet.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "yet"
+     ]
+    }
+   ],
+   "check": null
+  },
+  {
+   "id": "B1-C04-L05-S06",
+   "type": "reorder",
+   "activity_type": "AT-24",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Leo’s update is in the wrong order. Put it in the order of a good update: now → one moment → next.",
+   "mode": "turns",
+   "items": [
+    "Next week I’m going to try a dessert.",
+    "I’ve cooked for friends three times so far.",
+    "On Friday I made pasta for six people. No disasters!"
+   ],
+   "correct_orders": [
+    [
+     "I’ve cooked for friends three times so far.",
+     "On Friday I made pasta for six people. No disasters!",
+     "Next week I’m going to try a dessert."
+    ]
+   ],
+   "feedback_correct": "Clear and easy to follow: so far → Friday → next week.",
+   "feedback_incorrect": "Start with **now** (so far), then the **moment** (Friday), then **next**."
+  },
+  {
+   "id": "B1-C04-L05-S07",
+   "type": "text_input",
+   "activity_type": "AT-10",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "One small fix",
+   "prompt": "Leo’s first draft said: “I have made pasta on Friday.” Write it correctly.",
+   "stimulus": null,
+   "support": null,
+   "secondary_text": "On Friday is a finished time.",
+   "feedback_success": "Yes. **On Friday I made pasta.** A finished time takes the past.",
+   "allow_retry": true,
+   "accepted": [
+    "I made pasta on Friday.",
+    "On Friday I made pasta.",
+    "I made pasta for six people on Friday.",
+    "On Friday I made pasta for six people."
+   ],
+   "near_misses": [
+    {
+     "pattern": "(I've|I have|Ive) made pasta on Friday.",
+     "feedback": "With **on Friday**, use the past: **I made pasta on Friday.**"
+    },
+    {
+     "pattern": "I make pasta on Friday.",
+     "feedback": "Friday is over, so: **I made pasta on Friday.**"
+    }
+   ],
+   "feedback_no_match": "Use the past for Friday: **I made pasta on Friday.**"
+  },
+  {
+   "id": "B1-C04-L05-S08",
+   "type": "text_input",
+   "activity_type": "AT-32",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Start your update",
+   "prompt": "Write part 1 of your update: your bread so far. Your facts: you’ve baked six loaves.",
+   "stimulus": null,
+   "support": {
+    "kind": "frame",
+    "text": "I’ve baked… so far."
+   },
+   "secondary_text": null,
+   "feedback_success": "Good start. That’s where you are now.",
+   "allow_retry": true,
+   "accepted": [
+    "(I've|I have|Ive) baked (six|6) loaves so far",
+    "So far (I've|I have|Ive) baked (six|6) loaves",
+    "(I've|I have|Ive) baked (six|6) loaves of bread so far",
+    "(I've|I have|Ive) made (six|6) loaves so far"
+   ],
+   "near_misses": [
+    {
+     "pattern": "I baked (six|6) loaves so far",
+     "feedback": "With **so far**, use **I’ve**: **I’ve baked six loaves so far.**"
+    },
+    {
+     "pattern": "(I've|I have|Ive) baked (six|6) loafs so far",
+     "feedback": "The plural is **loaves**: **I’ve baked six loaves so far.**"
+    }
+   ],
+   "feedback_no_match": "Try: **I’ve baked six loaves so far.**"
+  },
+  {
+   "id": "B1-C04-L05-S09",
+   "type": "open_response",
+   "activity_type": "AT-34",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Post your update",
+   "prompt": "Now write your whole update for the group chat. Use your bread challenge, or your own challenge. Three parts: **now → one moment → next**.",
+   "situation": "Three or four sentences is perfect. Friendly, like a real message.",
+   "support": {
+    "kind": "frame",
+    "text": "I’ve… so far.\nOn… / Yesterday I…\nI haven’t… yet. Next, I’m going to…"
+   },
+   "allow_speech": false,
+   "watch_for": [
+    {
+     "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave a finished time (**yesterday**, **last…**, **…ago**, **on Saturday**). With a finished time, use the past: **I baked it last Sunday.**"
+    },
+    {
+     "pattern": "\\b(didn't|did not|didnt)\\s+\\w+\\s+(\\w+\\s+){0,3}yet\\b",
+     "feedback": "With **yet**, use **haven’t**: **I haven’t finished it yet.**"
+    },
+    {
+     "pattern": "\\bsince\\s+(\\w+\\s+)?(years?|months?|weeks?|days?|hours?)\\b",
+     "feedback": "A length of time takes **for**: **for three years**. Use **since** with a starting point: **since 2020**, **since March**."
+    }
+   ],
+   "checklist": [
+    "Now: I said what I’ve done so far.",
+    "One moment: I used the past with a time (yesterday, on Tuesday…).",
+    "Next: I said what isn’t done yet, or my plan."
+   ],
+   "model": {
+    "text": "Week 5: I’ve baked six loaves so far! On Sunday I made my first soft loaf, and my neighbour asked for the recipe. I haven’t tried a sweet bread yet, so that’s next.",
+    "audio": {
+     "text": "Week 5: I’ve baked six loaves so far! On Sunday I made my first soft loaf, and my neighbour asked for the recipe. I haven’t tried a sweet bread yet, so that’s next.",
+     "speaker": "leo"
+    }
+   },
+   "feedback_done": "Posted! Your group can see exactly where you are."
+  },
+  {
+   "id": "B1-C04-L05-S10",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Maya replies",
+   "context": "Maya reads your update and replies straight away.",
+   "turn": {
+    "speaker": "maya",
+    "text": "Love this! When did you bake your first soft loaf?",
+    "audio": {
+     "text": "Love this! When did you bake your first soft loaf?",
+     "speaker": "maya"
+    }
+   },
+   "prompt": "Reply to Maya.",
+   "options": [
+    {
+     "text": "On Sunday, and it was finally soft inside!",
+     "correct": true,
+     "feedback": "Yes. **On Sunday** is the finished time, and the story continues in the past.",
+     "reply": {
+      "speaker": "maya",
+      "text": "Finally! Bring one on Saturday, please!",
+      "audio": {
+       "text": "Finally! Bring one on Saturday, please!",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "I’ve baked it on Sunday.",
+     "correct": false,
+     "feedback": "**On Sunday** is finished: **I baked it on Sunday.**",
+     "reply": {
+      "speaker": "maya",
+      "text": "On Sunday? So you baked it on Sunday. Great!",
+      "audio": {
+       "text": "On Sunday? So you baked it on Sunday. Great!",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "Since Sunday.",
+     "correct": false,
+     "feedback": "**Since** is for something that is still continuing. The baking finished on Sunday: **On Sunday.**",
+     "reply": {
+      "speaker": "maya",
+      "text": "Since Sunday? You’ve been baking for days?!",
+      "audio": {
+       "text": "Since Sunday? You’ve been baking for days?!",
+       "speaker": "maya"
+      }
+     }
+    }
+   ]
+  }
+ ]
 }

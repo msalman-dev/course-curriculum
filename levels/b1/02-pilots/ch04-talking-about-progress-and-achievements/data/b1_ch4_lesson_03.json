@@ -1,341 +1,641 @@
 {
-  "schema_version": "lc-lesson/0.2",
-  "id": "B1-C04-L03",
-  "chapter_id": "B1-C04",
-  "position": 3,
-  "kind": "lesson",
-  "title": "What Have You Finished So Far?",
-  "learner_promise": "Explain completed and unfinished steps in a current project",
-  "micro_objective": "Explain completed and unfinished steps in a current project",
-  "estimated_minutes": 14,
-  "support_range": [
-    "S0",
-    "S3"
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C04-L03",
+ "chapter_id": "B1-C04",
+ "position": 3,
+ "kind": "lesson",
+ "title": "What Have You Finished So Far?",
+ "learner_promise": "Say what you’ve already done, just done and not done yet in a project.",
+ "micro_objective": "Explain completed and unfinished steps in a current project with already, just, yet and so far",
+ "estimated_minutes": 13,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "already / just + present perfect",
+   "Have you… yet? / I haven’t… yet / Not yet.",
+   "so far",
+   "make progress"
   ],
-  "target_language": {
-    "core": [
-      "already / yet / just",
-      "make progress / reach a goal / so far"
-    ],
-    "exposure": []
-  },
-  "recycled_language": [
-    "Actual A2 prerequisites recorded in the chapter evidence map",
-    "Earlier development language in this chapter"
+  "exposure": [
+   "proper (running shoes)",
+   "loaf / loaves"
+  ]
+ },
+ "recycled_language": [
+  "B1-C04-L01: present perfect and participles",
+  "B1-C04-L02: past simple with a finished time"
+ ],
+ "completion": {
+  "title": "Halfway there!",
+  "ability": "You can say what you’ve already done, just done and not done yet.",
+  "recap": [
+   "I’ve already…",
+   "I’ve just…",
+   "Have you… yet? / Not yet.",
+   "so far · make progress"
   ],
-  "completion": {
-    "title": "Practice completed",
-    "ability": "Explain completed and unfinished steps in a current project",
-    "recap": [
-      "already / yet / just",
-      "make progress / reach a goal / so far"
-    ],
-    "next_preview": "Next: How Long Have You Done It?",
-    "cta": "Continue"
+  "next_preview": "Next: Amina has had her guitar for twelve years. How long have you…?",
+  "cta": "Continue to Lesson 4"
+ },
+ "screens": [
+  {
+   "id": "B1-C04-L03-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 4 · Lesson 3 · Week 3",
+   "title": "What Have You Finished So Far?",
+   "subtitle": "Halfway through the challenge. Say what you’ve already done, what you’ve just done, and what you haven’t done yet.",
+   "image": {
+    "id": "b1-c04-l03-s01-hero",
+    "aspect": "3:2",
+    "brief": "Tariq stretching at a running track in very bright orange running shoes, Maya holding a stopwatch. No text in the image.",
+    "characters": [
+     "tariq",
+     "maya"
+    ]
+   },
+   "features": [
+    "already · just · yet",
+    "so far · make progress",
+    "Give a progress update"
+   ]
   },
-  "screens": [
+  {
+   "id": "B1-C04-L03-S02",
+   "type": "situation",
+   "activity_type": "AT-01",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Week 3 · At the running track",
+   "title": "How’s the training going?",
+   "context": "Maya meets Tariq after his run. He has a training app on his phone.",
+   "image": {
+    "id": "b1-c04-l03-s02-track",
+    "aspect": "3:2",
+    "brief": "Tariq showing Maya a running app with a progress line on his phone, both outdoors at a track. No text in the image.",
+    "characters": [
+     "tariq",
+     "maya"
+    ]
+   },
+   "lines": [
     {
-      "type": "lesson_opening",
-      "title": "What Have You Finished So Far?",
-      "subtitle": "Distinguish a completed result from a step still unfinished.",
-      "id": "B1-C04-L03-S01",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "How’s the training going?",
+     "audio": {
+      "text": "How’s the training going?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "dialogue",
-      "title": "A photo display in progress",
-      "instruction": "So far means up to now. Make progress means move towards completing a goal.",
-      "lines": [
-        {
-          "speaker": "maya",
-          "text": "How is the photo display going?",
-          "audio": {
-            "text": "How is the photo display going?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "We’ve already chosen six photos. I’ve just printed the labels.",
-          "audio": {
-            "text": "We’ve already chosen six photos. I’ve just printed the labels.",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "Have you put up the display yet?",
-          "audio": {
-            "text": "Have you put up the display yet?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "speaker": "alex",
-          "text": "No, we haven’t put it up yet. We need a table first.",
-          "audio": {
-            "text": "No, we haven’t put it up yet. We need a table first.",
-            "speaker": "alex"
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "You’ve made progress. The goal is a complete display, and you haven’t reached that goal yet.",
-          "audio": {
-            "text": "You’ve made progress. The goal is a complete display, and you haven’t reached that goal yet.",
-            "speaker": "maya"
-          }
-        }
-      ],
-      "id": "B1-C04-L03-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "tariq",
+     "text": "Good! I’ve already run three kilometres without stopping.",
+     "audio": {
+      "text": "Good! I’ve already run three kilometres without stopping.",
+      "speaker": "tariq"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L03-S03",
+   "type": "dialogue",
+   "activity_type": "AT-16",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Tariq’s progress",
+   "instruction": "Listen first. What hasn’t Tariq done yet?",
+   "listen_first": true,
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "Three kilometres! That’s great progress.",
+     "audio": {
+      "text": "Three kilometres! That’s great progress.",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "comparison",
-      "title": "Three different messages",
-      "items": [
-        {
-          "label": "Completed earlier than now",
-          "text": "We’ve already chosen the photos.",
-          "audio": {
-            "text": "We’ve already chosen the photos.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Very recently completed",
-          "text": "I’ve just printed the labels.",
-          "audio": {
-            "text": "I’ve just printed the labels.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "Expected step, still unfinished",
-          "text": "We haven’t put up the display yet.",
-          "audio": {
-            "text": "We haven’t put up the display yet.",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Already and just usually go between have/has and the participle. Yet usually goes at the end of a question or negative here. Have you finished yet? asks about an expected step. Just/ already do not require an exact number of minutes.",
-      "id": "B1-C04-L03-S03",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "tariq",
+     "text": "Thanks. I’ve run nine times so far.",
+     "audio": {
+      "text": "Thanks. I’ve run nine times so far.",
+      "speaker": "tariq"
+     }
     },
     {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Which step is still unfinished?",
-      "options": [
-        {
-          "text": "Putting up the display.",
-          "correct": true,
-          "feedback": "They haven’t put it up yet."
-        },
-        {
-          "text": "Choosing six photos.",
-          "correct": false,
-          "feedback": "They have already chosen them."
-        },
-        {
-          "text": "Printing the labels.",
-          "correct": false,
-          "feedback": "Alex has just printed them."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "id": "B1-C04-L03-S04",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Have you run five kilometres yet?",
+     "audio": {
+      "text": "Have you run five kilometres yet?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "Say not finished",
-      "prompt": "Facts: the team still needs to book a table. Write a negative progress sentence with We and yet.",
+     "speaker": "tariq",
+     "text": "No, not yet. I’ve only done four.",
+     "audio": {
+      "text": "No, not yet. I’ve only done four.",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "And have you bought proper running shoes yet?",
+     "audio": {
+      "text": "And have you bought proper running shoes yet?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "tariq",
+     "text": "Yes, I’ve just bought them. Look!",
+     "audio": {
+      "text": "Yes, I’ve just bought them. Look!",
+      "speaker": "tariq"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Wow. They’re very… orange.",
+     "audio": {
+      "text": "Wow. They’re very… orange.",
+      "speaker": "maya"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L03-S04",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "What hasn’t Tariq done yet?",
+   "options": [
+    {
+     "text": "Run five kilometres",
+     "correct": true,
+     "feedback": "Right. **No, not yet. I’ve only done four.**"
+    },
+    {
+     "text": "Buy running shoes",
+     "correct": false,
+     "feedback": "He’s **just** bought them, the very orange ones!"
+    },
+    {
+     "text": "Run without stopping",
+     "correct": false,
+     "feedback": "He’s **already** run three kilometres without stopping."
+    }
+   ],
+   "transcript_after": true
+  },
+  {
+   "id": "B1-C04-L03-S05",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "already · just · yet",
+   "explanation": "**already** = done, maybe sooner than expected. **just** = a very short time ago. **yet** = up to now, in questions and negatives, at the end. **Already** and **just** go between **have** and the verb.",
+   "examples": [
+    {
+     "text": "I’ve already run three kilometres.",
+     "audio": {
+      "text": "I’ve already run three kilometres.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "already"
+     ]
+    },
+    {
+     "text": "I’ve just bought them.",
+     "audio": {
+      "text": "I’ve just bought them.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "just"
+     ]
+    },
+    {
+     "text": "Have you run five kilometres yet?",
+     "audio": {
+      "text": "Have you run five kilometres yet?",
+      "speaker": "maya"
+     },
+     "highlight": [
+      "yet"
+     ]
+    },
+    {
+     "text": "No, not yet.",
+     "audio": {
+      "text": "No, not yet.",
+      "speaker": "tariq"
+     },
+     "highlight": [
+      "not yet"
+     ]
+    }
+   ],
+   "check": {
+    "prompt": "Tariq bought his shoes ten minutes ago. What does he say?",
+    "stimulus": null,
+    "options": [
+     {
+      "text": "I’ve just bought them.",
+      "correct": true,
+      "feedback": "Yes. Ten minutes ago is **just**."
+     },
+     {
+      "text": "I just have bought them.",
+      "correct": false,
+      "feedback": "**Just** goes between **have** and the verb: **I’ve just bought them.**"
+     },
+     {
+      "text": "I’ve bought them yet.",
+      "correct": false,
+      "feedback": "**Yet** is for questions and negatives: **Have you bought them yet?** / **I haven’t bought them yet.**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "B1-C04-L03-S06",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Talk about progress",
+   "target": {
+    "text": "so far",
+    "audio": {
+     "text": "so far",
+     "speaker": "narrator"
+    }
+   },
+   "meaning": "**Up to now.** The number can still grow.",
+   "example": {
+    "text": "I’ve run nine times so far.",
+    "audio": {
+     "text": "I’ve run nine times so far.",
+     "speaker": "tariq"
+    }
+   },
+   "note": "Maya says **That’s great progress.** You **make progress** when you get better or move closer to your goal: **You’ve made great progress!**"
+  },
+  {
+   "id": "B1-C04-L03-S07",
+   "type": "reply_choice",
+   "activity_type": "AT-13",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Maya asks about your bread",
+   "context": "Your facts: you’ve baked four loaves. None of them was soft inside. You’re still trying.",
+   "turn": {
+    "speaker": "maya",
+    "text": "How’s the bread going? Have you baked a really soft loaf yet?",
+    "audio": {
+     "text": "How’s the bread going? Have you baked a really soft loaf yet?",
+     "speaker": "maya"
+    }
+   },
+   "prompt": "What do you say?",
+   "options": [
+    {
+     "text": "Not yet, but I’ve made progress!",
+     "correct": true,
+     "feedback": "Honest and positive. **Not yet** + **I’ve made progress**.",
+     "reply": {
+      "speaker": "maya",
+      "text": "That’s the spirit. Four loaves already!",
+      "audio": {
+       "text": "That’s the spirit. Four loaves already!",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "No, I didn’t yet.",
+     "correct": false,
+     "feedback": "With **yet**, use **haven’t**: **No, I haven’t yet.** or just **Not yet.**",
+     "reply": {
+      "speaker": "maya",
+      "text": "You didn’t? Oh, you mean not yet.",
+      "audio": {
+       "text": "You didn’t? Oh, you mean not yet.",
+       "speaker": "maya"
+      }
+     }
+    },
+    {
+     "text": "Yes, I’ve already baked it.",
+     "correct": false,
+     "feedback": "None of your loaves was soft, so the answer is **not yet**.",
+     "reply": {
+      "speaker": "maya",
+      "text": "Really? I thought they were all a bit hard!",
+      "audio": {
+       "text": "Really? I thought they were all a bit hard!",
+       "speaker": "maya"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C04-L03-S08",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You have news! Tell Maya.",
+   "mode": "words",
+   "items": [
+    "my",
+    "taken",
+    "I’ve",
+    "oven.",
+    "loaf",
+    "out",
+    "best",
+    "just",
+    "the",
+    "of"
+   ],
+   "correct_orders": [
+    [
+     "I’ve",
+     "just",
+     "taken",
+     "my",
+     "best",
+     "loaf",
+     "out",
+     "of",
+     "the",
+     "oven."
+    ]
+   ],
+   "feedback_correct": "**I’ve just taken my best loaf out of the oven.** Just goes between I’ve and taken.",
+   "feedback_incorrect": "Start with **I’ve just taken**, then what: **my best loaf out of the oven.**"
+  },
+  {
+   "id": "B1-C04-L03-S09",
+   "type": "text_input",
+   "activity_type": "AT-09",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Tariq’s message to his sister",
+   "prompt": "Tariq’s app says: ✓ new shoes (10 minutes ago) ✓ 4 km ✗ 5 km. Write one sentence for him: the shoes, and the five kilometres.",
+   "stimulus": null,
+   "support": {
+    "kind": "keywords",
+    "text": "just · bought · but · haven’t · yet"
+   },
+   "secondary_text": null,
+   "feedback_success": "Great message. One sentence, two facts: just done and not done yet.",
+   "allow_retry": true,
+   "accepted": [
+    "(I've|I have|Ive) just bought (new|running|new running) shoes but I (haven't|have not|havent) run (five|5) (kilometres|km) yet.",
+    "(I've|I have|Ive) just bought (new|running|new running) shoes but I (haven't|have not|havent) done (five|5) (kilometres|km) yet.",
+    "(I've|I have|Ive) just bought (new|running|new running) shoes but not (five|5) (kilometres|km) yet."
+   ],
+   "near_misses": [
+    {
+     "pattern": "I just bought (new|running|new running) shoes but I (haven't|have not|havent) run (five|5) (kilometres|km) yet.",
+     "feedback": "Good! In British English we usually add have with just: **I’ve just bought new shoes, but I haven’t run five kilometres yet.**"
+    },
+    {
+     "pattern": "(I've|I have|Ive) just bought (new|running|new running) shoes but I (didn't|did not|didnt) run (five|5) (kilometres|km) yet.",
+     "feedback": "With **yet**, say **haven’t run**: **I’ve just bought new shoes, but I haven’t run five kilometres yet.**"
+    },
+    {
+     "pattern": "(I've|I have|Ive) just bought (new|running|new running) shoes but I (haven't|have not|havent) ran (five|5) (kilometres|km) yet.",
+     "feedback": "After **haven’t**, the form is **run**: **I’ve just bought new shoes, but I haven’t run five kilometres yet.**"
+    }
+   ],
+   "feedback_no_match": "One way: **I’ve just bought new shoes, but I haven’t run five kilometres yet.**"
+  },
+  {
+   "id": "B1-C04-L03-S10",
+   "type": "pronunciation",
+   "activity_type": "AT-26",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Short and light: I’ve, we’ve, she’s",
+   "instruction": "Listen and repeat. Keep the short form small, and stress the news.",
+   "model": {
+    "text": "We’ve already started, and she’s just finished.",
+    "audio": {
+     "text": "We’ve already started, and she’s just finished.",
+     "speaker": "maya"
+    }
+   },
+   "focus": {
+    "kind": "contraction",
+    "marked_text": "**We’ve** already **STARTED**, and **she’s** just **FINISHED**."
+   },
+   "tip": "**We’ve** and **she’s** are one quick sound each. Here **she’s** means **she has** because **finished** comes after it.",
+   "record": true,
+   "feedback_clear": "Clear. The listener hears what is already done and what’s just finished.",
+   "accepted": [
+    "(We've|We have) already started and (she's|she has) just finished."
+   ],
+   "near_misses": [
+    {
+     "pattern": "We already started and she just finished.",
+     "feedback": "Keep the short forms: **We’ve already started, and she’s just finished.**"
+    }
+   ],
+   "feedback_no_match": "Try: **We’ve already started, and she’s just finished.**"
+  },
+  {
+   "id": "B1-C04-L03-S11",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Getting ready for Show & Share",
+   "situation": "You’re helping Maya plan the Show & Share evening. Your facts: you booked the hall last week. You sent the invitations five minutes ago. You haven’t ordered the chairs.",
+   "goal": "Tell Maya what’s already done, what you’ve just done, and what isn’t done yet.",
+   "phrase_bank": [
+    "I’ve already…",
+    "I’ve just…",
+    "I haven’t… yet."
+   ],
+   "turns": [
+    {
+     "speaker": "maya",
+     "text": "So, have you booked the hall?",
+     "audio": {
+      "text": "So, have you booked the hall?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "report an earlier result",
+      "required": true,
       "accepted": [
-        "We (haven’t|have not) booked a table yet."
+       "Yes (I've|I have|Ive) already booked (it|the hall).",
+       "Yes I have",
+       "(I've|I have|Ive) already booked (it|the hall).",
+       "Yes I booked it last week."
       ],
       "near_misses": [
-        {
-          "pattern": "We haven’t book a table yet",
-          "feedback": "After haven’t, use **booked**."
-        }
+       {
+        "pattern": "Yes I already book (it|the hall).",
+        "feedback": "Use **have** + **booked**: **Yes, I’ve already booked it.**"
+       }
       ],
-      "feedback_success": "That wording fits this focused task.",
-      "feedback_no_match": "One model: **We haven’t booked a table yet.**. Other wording may be valid; compare meaning with the facts.",
-      "allow_retry": true,
-      "id": "B1-C04-L03-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "feedback_no_match": "It’s done: **Yes, I’ve already booked it.**"
+     }
     },
     {
-      "type": "choice",
-      "activity_type": "AT-13",
-      "prompt": "Which statement fits the log?",
-      "options": [
-        {
-          "text": "She has just sent the message.",
-          "correct": true,
-          "feedback": "The message was sent moments ago; just fits."
-        },
-        {
-          "text": "She hasn’t sent the message yet.",
-          "correct": false,
-          "feedback": "The log says it is sent."
-        },
-        {
-          "text": "She has never sent any message.",
-          "correct": false,
-          "feedback": "That contradicts the completed message."
-        }
-      ],
-      "transcript_after": false,
-      "max_replays": null,
-      "context_lines": [
-        "Project log: message sent a moment ago. Table not booked. Photos chosen earlier."
-      ],
-      "id": "B1-C04-L03-S06",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Brilliant. What about the invitations?",
+     "audio": {
+      "text": "Brilliant. What about the invitations?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "pronunciation",
-      "activity_type": "AT-26",
-      "title": "Hear the auxiliary and the result",
-      "instruction": "Listen and say the line. Listen back to your recording or ask a partner about the focus below.",
-      "model": {
-        "text": "She’s finished the labels, but we haven’t finished ours yet.",
-        "audio": {
-          "text": "She’s finished the labels, but we haven’t finished ours yet.",
-          "speaker": "narrator"
-        }
-      },
-      "focus": {
-        "kind": "intelligibility",
-        "marked_text": "She’s **FINISHED THE LABELS** | but we **HAVEN’T** finished ours **YET**."
-      },
-      "tip": "Here she’s means she has: finished the labels is a completed action. Compare She’s ready, where she’s means she is. Use the whole clause and context, not the word finished alone. Text matching cannot assess the sound.",
-      "record": true,
+     "learner": {
+      "move": "report a very recent result",
+      "required": true,
       "accepted": [
-        "She’s finished the labels, but we haven’t finished ours yet."
+       "(I've|I have|Ive) just sent them.",
+       "(I've|I have|Ive) just sent the invitations.",
+       "Yes (I've|I have|Ive) just sent them."
       ],
-      "near_misses": [],
-      "feedback_clear": "Wording practised. Text matching cannot judge the sound; review it yourself or with a partner.",
-      "feedback_no_match": "Practise the model, keeping the important information clear.",
-      "id": "B1-C04-L03-S07",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "near_misses": [
+       {
+        "pattern": "I just have sent them.",
+        "feedback": "**Just** goes after **I’ve**: **I’ve just sent them.**"
+       },
+       {
+        "pattern": "(I've|I have|Ive) just send them.",
+        "feedback": "After **I’ve just**, say **sent**: **I’ve just sent them.**"
+       }
+      ],
+      "feedback_no_match": "Five minutes ago: **I’ve just sent them.**"
+     }
     },
     {
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "title": "Give a new progress update",
-      "situation": "New facts: you have already sent invitations; you have just checked the room; you have not ordered food.",
-      "goal": "Report done, just done and not done.",
-      "turns": [
-        {
-          "speaker": "maya",
-          "text": "Have you sent the invitations?",
-          "audio": {
-            "text": "Have you sent the invitations?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "report an already completed step",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) already sent the invitations.",
-              "Yes (I have|I’ve) [already] sent them."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve already sent the invitations.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "maya",
-          "text": "And the room and food?",
-          "audio": {
-            "text": "And the room and food?",
-            "speaker": "maya"
-          }
-        },
-        {
-          "learner": {
-            "move": "contrast recent result and unfinished step",
-            "required": true,
-            "accepted": [
-              "(I have|I’ve) just checked the room [but|and] I (haven’t|have not) ordered [the] food yet."
-            ],
-            "near_misses": [],
-            "feedback_no_match": "One possible response: **I’ve just checked the room, but I haven’t ordered food yet.**. Clear alternatives may also work; these patterns are limited.",
-            "branches": []
-          }
-        }
-      ],
-      "phrase_bank": [],
-      "text_fallback": true,
-      "allow_retry": true,
-      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
-      "id": "B1-C04-L03-S08",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+     "speaker": "maya",
+     "text": "Perfect timing! And the chairs?",
+     "audio": {
+      "text": "Perfect timing! And the chairs?",
+      "speaker": "maya"
+     }
     },
     {
-      "type": "text_input",
-      "activity_type": "AT-33",
-      "title": "Write a useful status message",
-      "prompt": "Write three sentences for a teammate. Say what is done, what is not done, and whether you have reached the goal.",
-      "stimulus": {
-        "text": "New log: goal = ten labels ready; seven labels printed; three still need printing; room checked a moment ago."
-      },
-      "secondary_text": "Self/teacher review: seven done/three unfinished; just for the checked room; goal not reached yet; no invented finished date. No automatic analytic grade is available.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_success": "Keep your work for review.",
-      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
-      "model_answer": "We’ve printed seven labels so far, but we haven’t printed the last three yet. I’ve just checked the room. We’ve made progress, but we haven’t reached the goal yet.",
-      "review_criteria": [
-        "seven done/three unfinished",
-        "just for the checked room",
-        "goal not reached yet",
-        "no invented finished date"
+     "learner": {
+      "move": "report something not done yet",
+      "required": true,
+      "accepted": [
+       "I (haven't|have not|havent) ordered them yet.",
+       "I (haven't|have not|havent) ordered the chairs yet.",
+       "Not yet.",
+       "No not yet.",
+       "No I (haven't|have not|havent) ordered them yet."
       ],
-      "assessment_mode": "self_or_teacher_review_pending",
-      "allow_retry": true,
-      "text_fallback": true,
-      "id": "B1-C04-L03-S09",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson"
+      "near_misses": [
+       {
+        "pattern": "I (didn't|did not|didnt) order them yet.",
+        "feedback": "With **yet**, use **haven’t**: **I haven’t ordered them yet.**"
+       },
+       {
+        "pattern": "I (haven't|have not|havent) order them yet.",
+        "feedback": "After **haven’t**, say **ordered**: **I haven’t ordered them yet.**"
+       }
+      ],
+      "feedback_no_match": "Not done: **I haven’t ordered them yet.**"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "OK, no problem. We’ve made real progress today.",
+     "audio": {
+      "text": "OK, no problem. We’ve made real progress today.",
+      "speaker": "maya"
+     }
     }
-  ]
+   ],
+   "feedback_success": "Clear update: already, just and not yet, each in the right place.",
+   "text_fallback": true,
+   "allow_retry": true
+  },
+  {
+   "id": "B1-C04-L03-S12",
+   "type": "open_response",
+   "activity_type": "AT-35",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Your progress so far",
+   "prompt": "You’re three weeks into your challenge (real or imagined). What have you done so far? What have you just done? What haven’t you done yet?",
+   "situation": null,
+   "support": {
+    "kind": "frame",
+    "text": "So far, I’ve…\nI’ve just…\nI haven’t… yet."
+   },
+   "allow_speech": true,
+   "watch_for": [
+    {
+     "pattern": "\\b(didn't|did not|didnt)\\s+\\w+\\s+(\\w+\\s+){0,3}yet\\b",
+     "feedback": "With **yet**, use **haven’t**: **I haven’t finished it yet.**"
+    },
+    {
+     "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave a finished time (**yesterday**, **last…**, **…ago**, **on Saturday**). With a finished time, use the past: **I baked it last Sunday.**"
+    }
+   ],
+   "checklist": [
+    "I said what I’ve done so far.",
+    "I used already or just.",
+    "I said one thing I haven’t done yet."
+   ],
+   "model": {
+    "text": "So far, I’ve baked four loaves. I’ve just bought a better flour. I haven’t baked a soft loaf yet, but I’m getting closer.",
+    "audio": {
+     "text": "So far, I’ve baked four loaves. I’ve just bought a better flour. I haven’t baked a soft loaf yet, but I’m getting closer.",
+     "speaker": "leo"
+    }
+   },
+   "feedback_done": "That’s a real progress update. You can use this every week."
+  }
+ ]
 }
