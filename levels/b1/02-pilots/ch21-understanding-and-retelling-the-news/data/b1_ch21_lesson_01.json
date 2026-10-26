@@ -1,0 +1,241 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C21-L01",
+  "chapter_id": "B1-C21",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Separating the Facts from the Claim",
+  "learner_promise": "Identify confirmed details and uncertainty in a clear local report",
+  "micro_objective": "Identify confirmed details and uncertainty in a clear local report",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "headline / source / witness / confirmed / report / apparently",
+      "confirmed detail versus attributed unconfirmed claim"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Identify confirmed details and uncertainty in a clear local report",
+    "recap": [
+      "headline / source / witness / confirmed / report / apparently",
+      "confirmed detail versus attributed unconfirmed claim"
+    ],
+    "next_preview": "Next: Reporting What Someone Said",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Read Beyond the Headline",
+      "subtitle": "Keep a reported possibility separate from a confirmed event.",
+      "id": "B1-C21-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Two fictional local reports",
+      "explanation": "Report A — centre notice, Tuesday 12:00. Headline: “Courtyard reading room closes for one afternoon.” Staff confirm the room is closedTuesday 13:00–17:00 for a floor check. The library room remains open. Report B — interviewTuesday 12:15. Witness Jo says she saw staff carry a folded table out at 11:30. She thinks a new floor might be installed next week, but the centre has not confirmed that. These are invented reports, not current news.",
+      "note": "",
+      "id": "B1-C21-L01-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Name the evidence level",
+      "phrases": [
+        {
+          "text": "The source is the centre notice.",
+          "audio": {
+            "text": "The source is the centre notice.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "The afternoon closure is confirmed.",
+          "audio": {
+            "text": "The afternoon closure is confirmed.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "A witness describes what she saw.",
+          "audio": {
+            "text": "A witness describes what she saw.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Apparently, a new floor might be installed, but that is not confirmed.",
+          "audio": {
+            "text": "Apparently, a new floor might be installed, but that is not confirmed.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "The report does not give a reopening change beyond this afternoon.",
+          "audio": {
+            "text": "The report does not give a reopening change beyond this afternoon.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "A headline summarises a story and may omit limits. A source supplies the information; a witness describes an observation, which does not automatically prove an inferred cause. Confirmed means established by the stated source in this exercise. Apparently signals information presented as seeming true or reported; it does not mean proven or necessarily false.",
+      "id": "B1-C21-L01-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which detail is confirmed by the centre?",
+      "options": [
+        {
+          "text": "The courtyard room closesTuesday 13:00–17:00; the library room remains open.",
+          "correct": true,
+          "feedback": "The centre notice states both facts."
+        },
+        {
+          "text": "A new floor will definitely be installed next week.",
+          "correct": false,
+          "feedback": "That is the witness’s unconfirmed idea."
+        },
+        {
+          "text": "The whole centre is closed permanently.",
+          "correct": false,
+          "feedback": "The scope is one room for one afternoon."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C21-L01-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Name the source",
+      "prompt": "Complete: “According ___ the centre notice, the library room remains open.”",
+      "accepted": [
+        "to"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **to**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C21-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A new attributed claim",
+      "situation": "Fictional notice: garden gate closedFriday 09:00–12:00; side entrance open. Witness thinks the gate may be replaced next month; no confirmation.",
+      "goal": "Separate a confirmed fact from an uncertain idea.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What is definitely in the notice?",
+          "audio": {
+            "text": "What is definitely in the notice?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay confirmed scope",
+            "required": true,
+            "accepted": [
+              "The garden gate is closed on Friday from nine to twelve [and the side entrance is open]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The garden gate is closed on Friday from nine to twelve, and the side entrance is open.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Is replacement next month confirmed?",
+          "audio": {
+            "text": "Is replacement next month confirmed?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve uncertainty",
+            "required": true,
+            "accepted": [
+              "No a witness thinks it may happen but it is not confirmed."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, a witness thinks it may happen, but it is not confirmed.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C21-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write an evidence note",
+      "prompt": "List a source-confirmed fact, a witness observation and an unconfirmed inference from the two original reports.",
+      "stimulus": {
+        "text": "Do not replace the observation of a table with proof of a new floor."
+      },
+      "secondary_text": "Self/teacher review: source/closure scope; table observation distinct; next-week floor claim unconfirmed. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "The centre confirms the courtyard room closureTuesday 13:00–17:00 while the library room stays open. Jo says she saw staff move a folded table at 11:30. Her suggestion that a new floor might be installed next week remains unconfirmed.",
+      "review_criteria": [
+        "source/closure scope",
+        "table observation distinct",
+        "next-week floor claim unconfirmed"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C21-L01-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

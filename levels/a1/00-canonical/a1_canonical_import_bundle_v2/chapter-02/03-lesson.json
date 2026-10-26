@@ -16,10 +16,11 @@
     "core": [
       "Where do you live?",
       "What language do you speak?",
-      "And you?",
-      "Nice!"
+      "And you?"
     ],
-    "exposure": []
+    "exposure": [
+      "Nice!"
+    ]
   },
   "recycled_language": [
     "Where are you from?",
@@ -282,7 +283,11 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Leo asks, “Where do you live?” You answer, “I live in Cairo.” What can you say next to ask Leo the same question?",
+      "prompt": "Which phrase asks Leo the same question back?",
+      "context_lines": [
+        "Leo: “Where do you live?”",
+        "You: “I live in Cairo.”"
+      ],
       "options": [
         {
           "text": "And you?",
@@ -508,7 +513,7 @@
             "near_misses": [
               {
                 "pattern": "(I'm|I am) from {place}.",
-                "feedback": "Good answer. Now ask back: **And you?**"
+                "feedback": "Good answer. Now ask back too: **I'm from Egypt. And you?**"
               },
               {
                 "pattern": "{place}. And you?",
@@ -539,7 +544,7 @@
             "near_misses": [
               {
                 "pattern": "I live in {place}.",
-                "feedback": "Good answer. Now ask back: **And you?**"
+                "feedback": "Good answer. Now ask back too: **I live in Cairo. And you?**"
               },
               {
                 "pattern": "{place}. And you?",
@@ -570,7 +575,7 @@
             "near_misses": [
               {
                 "pattern": "I speak {language}.",
-                "feedback": "Good answer. Now ask back: **And you?**"
+                "feedback": "Good answer. Now ask back too: **I speak Arabic. And you?**"
               },
               {
                 "pattern": "{language}. And you?",

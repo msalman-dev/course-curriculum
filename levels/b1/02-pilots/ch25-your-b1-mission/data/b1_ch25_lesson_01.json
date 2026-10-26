@@ -1,0 +1,230 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C25-L01",
+  "chapter_id": "B1-C25",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Understanding the Project Brief",
+  "learner_promise": "Extract and relay the goal, deadline and exception from unfamiliar project information",
+  "micro_objective": "Extract and relay the goal, deadline and exception from unfamiliar project information",
+  "estimated_minutes": 18,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Extract and relay the goal, deadline and exception from unfamiliar project information",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Comparing the Available Plans",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Mission: Understand before Acting",
+      "subtitle": "Select and relay the project goal, deadline and exception.",
+      "id": "B1-C25-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Linked project brief: Neighbour Stories",
+      "explanation": "This fictional mission follows one small project through planning, a change, a talk and a written update. Goal: run a quiet reading hour and a craft hour for eight neighbours on Saturday. Each activity needs two helpers while running; they may run consecutively, with no setup gap in this practice case. Funds £36 include any upfront deposit. A new participant needs step-free access. No actual service, payment, personal document or message is involved.",
+      "note": "",
+      "id": "B1-C25-L01-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which volunteer action and exception match the briefing?",
+      "options": [
+        {
+          "text": "New helpers reply by Thursday 16:00; returning helpers who confirmed last month need not reply again.",
+          "correct": true,
+          "feedback": "It preserves the exact group and deadline."
+        },
+        {
+          "text": "Everyone can ignore the reply because printing is optional.",
+          "correct": false,
+          "feedback": "Printing and attendance reply are different conditions."
+        },
+        {
+          "text": "Only new helpers are forbidden from attending.",
+          "correct": false,
+          "feedback": "That reverses the purpose of the rule."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "According to organiser Noor’s fictional briefing, new helpers must reply by Thursday at four. Returning helpers who confirmed last month do not need to reply again. Everyone attending needs the final room and time update. Printing a paper invitation is optional. Please pass on the goal: both a reading hour and a craft hour for eight neighbours, with step-free access for the new participant.",
+          "speaker": "narrator"
+        }
+      },
+      "id": "B1-C25-L01-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Brief someone who missed Noor’s message",
+      "situation": "Maya is a new helper.",
+      "goal": "Relay action/deadline/exception and verify understanding.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Do I need to reply?",
+          "audio": {
+            "text": "Do I need to reply?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay relevant mission action",
+            "required": true,
+            "accepted": [
+              "Yes as a new helper you need to reply by Thursday at four."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Yes, as a new helper you need to reply by Thursday at four.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Does every returning helper reply again?",
+          "audio": {
+            "text": "Does every returning helper reply again?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve mission exception",
+            "required": true,
+            "accepted": [
+              "No returning helpers who confirmed last month do not need to reply again."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, returning helpers who confirmed last month do not need to reply again.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I think I understand.",
+          "audio": {
+            "text": "I think I understand.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "check recipient understanding",
+            "required": true,
+            "accepted": [
+              "Can you tell me what you need to do and by when?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Can you tell me what you need to do and by when?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C25-L01-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write the mission action note",
+      "prompt": "Write a short attributed note containing goal, constraints, reply rule and exception.",
+      "stimulus": {
+        "text": "Keep printing optional, not forbidden, and the reply action separate from the workshop itself."
+      },
+      "secondary_text": "Self/teacher review: Noor attributed; two activities/eight people; £36/upfront and step-free; Thursday 16:00 scoped reply; optional printing. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "According to Noor, the project needs a reading hour and a craft hour for eight people, within £36 including upfront costs and with step-free access. New helpers reply by Thursday 16:00; returning helpers who confirmed last month do not reply again. Everyone needs the final room/time update, while printing is optional.",
+      "review_criteria": [
+        "Noor attributed",
+        "two activities/eight people",
+        "£36/upfront and step-free",
+        "Thursday 16:00 scoped reply",
+        "optional printing"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C25-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Clarify before committing",
+      "prompt": "Ask a partner one relevant question about a missing cost/document or access detail in the brief. Partner must supply the missing source information before you relay it.",
+      "stimulus": {
+        "text": "Do not invent which documents a fictional venue accepts."
+      },
+      "secondary_text": "Self/teacher review: question targets real unknown; answer attributed; condition not assumed; recipient check. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. The next lesson supplies the venue offers; keep unresolved details open until then.",
+      "review_criteria": [
+        "question targets real unknown",
+        "answer attributed",
+        "condition not assumed",
+        "recipient check"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C25-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

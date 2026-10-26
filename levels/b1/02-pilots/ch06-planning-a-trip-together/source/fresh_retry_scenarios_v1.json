@@ -1,0 +1,98 @@
+{
+  "status": "Authored fresh review supplement; not implemented routing.",
+  "critical_retry": {
+    "id": "B1-C06-RETRY-01",
+    "failure_screen": "B1-C06-L07-S03",
+    "stimulus_audio": {
+      "text": "New planning needs: eighteen pounds total maximum, step-free, back by thirteen thirty. The garden costs sixteen pounds with transport and returns at thirteen twenty, step-free. The tower costs twelve pounds but has steps. The gallery costs nineteen pounds and returns at thirteen.",
+      "speaker": "narrator"
+    },
+    "question": "Which trip fits all the needs?",
+    "options": [
+      {
+        "text": "The £16 step-free garden, back 13:20.",
+        "correct": true,
+        "feedback": "Price, access and return all fit."
+      },
+      {
+        "text": "The £12 tower with steps.",
+        "correct": false,
+        "feedback": "Access fails."
+      },
+      {
+        "text": "The £19 gallery.",
+        "correct": false,
+        "feedback": "It is over the £18 budget."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C06-RETRY-02",
+    "fact_card": "New group: £20 each; step-free; back14:00. Workshop full. Exhibition £18 total, step-free, return13:40; tower£14 stairs. You can book tonight.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "The workshop is full. What is our fallback?",
+        "audio": {
+          "text": "The workshop is full. What is our fallback?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "suggest fallback",
+          "required": true,
+          "accepted": [
+            "If that is full we can visit the exhibition [instead]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **If that is full, we can visit the exhibition instead.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Why not the cheaper tower?",
+        "audio": {
+          "text": "Why not the cheaper tower?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "preserve access",
+          "required": true,
+          "accepted": [
+            "It (isn’t|is not) step-free.",
+            "The tower has steps."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The tower has steps.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Who can handle the new booking?",
+        "audio": {
+          "text": "Who can handle the new booking?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "offer task",
+          "required": true,
+          "accepted": [
+            "I’ll book (it|the exhibition) tonight.",
+            "I will book (it|the exhibition) tonight."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ll book it tonight.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus on the failed skill, then use new evidence. Keep replay/keywords/models separate from independent evidence; do not merge supported retries into independent mastery."
+}

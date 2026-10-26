@@ -1,0 +1,112 @@
+{
+  "status": "Authored supplement; production retry routing/delivery pending.",
+  "critical_retry": {
+    "id": "B1-C18-RETRY-01",
+    "failure_screen": "B1-C18-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional survey, twenty residents answered each time. Enough-light responses rose from eight to fourteen. Quiet-seating satisfaction fell from twelve to nine. The counts do not explain why the responses changed.",
+      "speaker": "narrator"
+    },
+    "question": "Which comparison is supported?",
+    "options": [
+      {
+        "text": "Light responses rose8→14; quiet-seating responses fell12→9.",
+        "correct": true,
+        "feedback": "Categories and directions are preserved."
+      },
+      {
+        "text": "Quiet seating rose8→14.",
+        "correct": false,
+        "feedback": "That is the light category."
+      },
+      {
+        "text": "The figures prove a new lamp caused all residents to be satisfied.",
+        "correct": false,
+        "feedback": "They do not establish cause or universal satisfaction."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C18-RETRY-02",
+    "fact_card": "New yard: quiet-seating responses12→9;£20 funds; chair loan£7; walkway must stay clear; corner fits three chairs for three confirmed people; rain possible, indoor room unconfirmed.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What need does the survey suggest we check?",
+        "audio": {
+          "text": "What need does the survey suggest we check?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "Quiet-seating satisfaction fell from twelve to nine."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Quiet-seating satisfaction fell from twelve to nine.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What could we try with twenty pounds?",
+        "audio": {
+          "text": "What could we try with twenty pounds?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "We could borrow chairs for seven pounds."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We could borrow chairs for seven pounds.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "The walkway must stay clear; the corner fits our three people.",
+        "audio": {
+          "text": "The walkway must stay clear; the corner fits our three people.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "We can use the corner and keep the walkway clear."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We can use the corner and keep the walkway clear.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What still needs checking?",
+        "audio": {
+          "text": "What still needs checking?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 4",
+          "required": true,
+          "accepted": [
+            "Rain is still a concern so we should check an indoor alternative."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Rain is still a concern so we should check an indoor alternative.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Target the failed skill using new facts; retain support-used evidence separately from independent transfer."
+}

@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and delivery pending.",
+  "critical_retry": {
+    "id": "B1-C12-RETRY-01",
+    "failure_screen": "B1-C12-L08-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional card, A costs six pounds monthly and twelve pounds to start. B costs fifteen pounds monthly with no setup charge. I have sixteen pounds for the first month. Cancellation terms are missing.",
+      "speaker": "narrator"
+    },
+    "question": "Which response follows the new source?",
+    "options": [
+      {
+        "text": "B fits: fifteen pounds; A needs eighteen pounds upfront.",
+        "correct": true,
+        "feedback": "This preserves the relevant source constraints."
+      },
+      {
+        "text": "A fits because only its six-pound monthly fee matters.",
+        "correct": false,
+        "feedback": "Its first-month total is eighteen."
+      },
+      {
+        "text": "Both offers fit the sixteen-pound budget.",
+        "correct": false,
+        "feedback": "A exceeds the stated first-month funds."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C12-RETRY-02",
+    "fact_card": "New offers: A £12 monthly plus £8 setup; B £17 no setup; funds £18 now; cancellation unknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please compare actual cost.",
+        "audio": {
+          "text": "Please compare actual cost.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "compare actual cost",
+          "required": true,
+          "accepted": [
+            "A costs twenty pounds upfront, but B costs seventeen."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **A costs twenty pounds upfront, but B costs seventeen.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please choose within constraint.",
+        "audio": {
+          "text": "Please choose within constraint.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "choose within constraint",
+          "required": true,
+          "accepted": [
+            "I would choose B because we have eighteen pounds."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I would choose B because we have eighteen pounds.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please ask missing term.",
+        "audio": {
+          "text": "Please ask missing term.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "ask missing term",
+          "required": true,
+          "accepted": [
+            "Could you confirm the cancellation terms for B?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Could you confirm the cancellation terms for B?**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice; no implemented routing or score merging claimed."
+}

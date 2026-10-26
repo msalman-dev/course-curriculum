@@ -1,0 +1,112 @@
+{
+  "status": "Authored supplement; routing and delivery unverified.",
+  "critical_retry": {
+    "id": "B1-C21-RETRY-01",
+    "failure_screen": "B1-C21-L06-S03",
+    "stimulus_audio": {
+      "text": "This new fictional staff notice confirms that the east reading corner closes on Wednesday from two to four. The west room stays open. A witness saw paint tins and thinks decorating might happen on Saturday, but staff have not confirmed that date.",
+      "speaker": "narrator"
+    },
+    "question": "What is confirmed and what is not?",
+    "options": [
+      {
+        "text": "East corner closesWednesday14:00–16:00; west room open; Saturday decorating unconfirmed.",
+        "correct": true,
+        "feedback": "The notice and witness claim stay distinct."
+      },
+      {
+        "text": "All rooms close permanently and Saturday decorating is definite.",
+        "correct": false,
+        "feedback": "That widens closure and turns a claim into fact."
+      },
+      {
+        "text": "The witness asked a question, so the staff answer is yes.",
+        "correct": false,
+        "feedback": "A question or inference supplies no confirmed answer."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C21-RETRY-02",
+    "fact_card": "New notice: Room8 closedMonday10:00–12:00; sessionsRoom2; witness thinks repairsFriday, unconfirmed. On Monday at the hall Sana told Omar “I am here today.” She asked “Is Room2 ready?” ReportTuesday from home; answer unknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What is confirmed?",
+        "audio": {
+          "text": "What is confirmed?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "Room eight is closed on Monday from ten to twelve and sessions move to Room two."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Room eight is closed on Monday from ten to twelve and sessions move to Room two.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Are Friday repairs definite?",
+        "audio": {
+          "text": "Are Friday repairs definite?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "No Friday repairs are a witness claim and not confirmed."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **No Friday repairs are a witness claim and not confirmed.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What did Sana tell Omar?",
+        "audio": {
+          "text": "What did Sana tell Omar?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Sana told Omar that she was at the hall on Monday."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Sana told Omar that she was at the hall on Monday.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What did she ask?",
+        "audio": {
+          "text": "What did she ask?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 4",
+          "required": true,
+          "accepted": [
+            "She asked whether Room two was ready and the answer is unknown."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **She asked whether Room two was ready and the answer is unknown.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Fresh facts after focused practice; do not claim implemented score merging or independent mastery from scripted matching."
+}

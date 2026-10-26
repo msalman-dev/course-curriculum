@@ -1,0 +1,444 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C06-L07",
+  "chapter_id": "B1-C06",
+  "position": 7,
+  "kind": "checkpoint",
+  "title": "A Trip for Different Priorities",
+  "learner_promise": "Agree on a new itinerary when one preferred activity becomes unavailable",
+  "micro_objective": "Agree on a new itinerary when one preferred activity becomes unavailable",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Agree on a new itinerary when one preferred activity becomes unavailable",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Sharing Food Traditions",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "A Trip for Different Priorities",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C06-L07-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which sentence makes a new offer during the conversation?",
+      "options": [
+        {
+          "text": "I’ll check the entrance tonight.",
+          "correct": true,
+          "feedback": "It volunteers a task and a reporting time."
+        },
+        {
+          "text": "We’re taking the booked bus at ten.",
+          "correct": false,
+          "feedback": "That states an existing arrangement."
+        },
+        {
+          "text": "I checked the entrance yesterday.",
+          "correct": false,
+          "feedback": "That states a completed event."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C06-L07-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which option meets all the essential needs?",
+      "options": [
+        {
+          "text": "The £19 garden trip, step-free, returning at 14:20.",
+          "correct": true,
+          "feedback": "£19 ≤ £22; step-free; return before 14:30."
+        },
+        {
+          "text": "The £15 tower trip, with steps, returning at 13:50.",
+          "correct": false,
+          "feedback": "The stairs violate the access requirement."
+        },
+        {
+          "text": "The £24 museum trip, step-free, returning at 14:10.",
+          "correct": false,
+          "feedback": "The total cost is above £22."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this new trip, the total budget is twenty-two pounds each, the route must be step-free, and everyone must return by fourteen thirty. The garden costs nineteen pounds including transport and returns at fourteen twenty. It is step-free. The tower costs fifteen pounds but has steps. The museum is step-free and returns at fourteen ten, but costs twenty-four pounds in total.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C06-L07-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "A comparison with evidence",
+      "prompt": "Complete: “The £19 garden trip is ___ (cheap) than the £24 museum trip.”",
+      "accepted": [
+        "cheaper"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **cheaper**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C06-L07-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "The session may be full. Which fallback uses the taught frame and preserves the plan?",
+      "options": [
+        {
+          "text": "If that is full, we can visit the free exhibition in the same building.",
+          "correct": true,
+          "feedback": "It supplies an available nearby alternative using the supported frame."
+        },
+        {
+          "text": "If that will full, we can visiting another city.",
+          "correct": false,
+          "feedback": "The form is wrong and the new city may break the constraints."
+        },
+        {
+          "text": "We can ignore the return deadline.",
+          "correct": false,
+          "feedback": "That drops an essential requirement."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C06-L07-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C06-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C06-L07-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A workshop becomes unavailable",
+      "scenario_id": "B1-C06-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C06-L07-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a different agreed itinerary",
+      "prompt": "Write a concise plan from the new card. Include a reason, responsibility and fallback.",
+      "stimulus": {
+        "text": "Budget £17 each; step-free; return by 13:00. Library art display £16 total with transport, step-free/seats, return 12:40. Guided talk may be full; self-guided display is available at the same time and price. Amal offers to reserve the talk tonight. Bus already booked."
+      },
+      "secondary_text": "Self/teacher review: £16 within £17; access and 12:40 return; booking status and owner; supported fallback preserves constraints. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "We’re taking the booked bus to the library art display and returning at 12:40. The £16 total is within our £17 budget, and the route is step-free with seats. Amal will reserve the talk tonight. If that is full, we can visit the display without a guide instead, at the same time and price.",
+      "review_criteria": [
+        "£16 within £17",
+        "access and 12:40 return",
+        "booking status and owner",
+        "supported fallback preserves constraints"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C06-L07-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Agree on an independent plan after a change",
+      "prompt": "Partner gives new preferences, a spending limit, an access requirement and a return deadline. One preferred activity becomes unavailable. Negotiate a different feasible plan and assign one task.",
+      "stimulus": {
+        "text": "Use three fresh listings. If no listing meets all essential needs, explain that and ask for a new option."
+      },
+      "secondary_text": "Self/teacher review: all constraints evaluated; compromise responds to actual preference; new unavailability handled; offer/arrangement distinction clear; accurate final itinerary. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No single fixed answer: preserve the actual budget, access and return requirements, or explicitly request a different option when none fits.",
+      "review_criteria": [
+        "all constraints evaluated",
+        "compromise responds to actual preference",
+        "new unavailability handled",
+        "offer/arrangement distinction clear",
+        "accurate final itinerary"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C06-L07-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C06-SC-01",
+      "title": "A workshop becomes unavailable",
+      "situation": "New fact card: budget £24 each including transport; step-free required; return by 15:00. Confirmed bus returns 14:30. Bookshop workshop is full. Same-building exhibition is £21 total, step-free, seats and available. Tower is £15 but has steps. You can offer to book the exhibition tonight.",
+      "learner_role": "A friend negotiating the revised day with Maya.",
+      "goal": "Choose a feasible alternative, justify the trade-off, retain transport and commit to a task.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "The bookshop workshop is full. What can we do?",
+          "audio": {
+            "text": "The bookshop workshop is full. What can we do?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "propose feasible fallback",
+            "required": true,
+            "accepted": [
+              "If that is full we can visit the exhibition [instead].",
+              "We can visit the exhibition [instead]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **If that is full, we can visit the exhibition instead.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The tower is cheaper. Why not choose that?",
+          "audio": {
+            "text": "The tower is cheaper. Why not choose that?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve access requirement",
+            "required": true,
+            "accepted": [
+              "[Although it is cheaper] (it|the tower) (isn’t|is not) step-free.",
+              "The tower has steps [and we need a step-free route]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The tower has steps, and we need a step-free route.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Does the exhibition fit our budget and return time?",
+          "audio": {
+            "text": "Does the exhibition fit our budget and return time?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm budget and return",
+            "required": true,
+            "accepted": [
+              "It costs (twenty one pounds|£21|21) [in total] [and] we (get back|return) at (14 30|14:30|two thirty)."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **It costs twenty-one pounds and we return at two thirty.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Who can handle the new booking?",
+          "audio": {
+            "text": "Who can handle the new booking?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "offer task and time",
+            "required": true,
+            "accepted": [
+              "I’ll book (it|the exhibition) tonight.",
+              "I will book (it|the exhibition) tonight."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ll book the exhibition tonight.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks. We’re keeping the same booked bus.",
+          "audio": {
+            "text": "Thanks. We’re keeping the same booked bus.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "propose feasible fallback",
+        "preserve access requirement",
+        "confirm budget and return",
+        "offer task and time"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C06-L07-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C06-L07-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C06-L07-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C06-L07-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C06-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C06-L07-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C06-L07-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "propose feasible fallback"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

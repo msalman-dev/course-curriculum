@@ -1,0 +1,495 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L02",
+  "chapter_id": "A1-C01",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking Someone's Name",
+  "learner_promise": "Learn to ask someone's name and respond naturally.",
+  "micro_objective": "Ask What's your name?, give a name, and respond with Nice to meet you.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "What's your name?",
+      "Nice to meet you."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Hello.",
+    "Hi.",
+    "I'm...",
+    "My name is..."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can ask someone's name and respond naturally.",
+    "recap": [
+      "What's your name?",
+      "I'm...",
+      "Nice to meet you."
+    ],
+    "next_preview": "Next: introduce a friend and finish a short conversation.",
+    "cta": "Continue to Lesson 3"
+  },
+  "screens": [
+    {
+      "id": "A1-C01-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 2",
+      "title": "Asking Someone's Name",
+      "subtitle": "Learn to ask someone's name and respond naturally.",
+      "image": {
+        "id": "a1-c01-l02-s01-hero",
+        "brief": "Maya and Leo standing in a bright learning-centre hallway, facing each other in a friendly first-meeting conversation. Maya looks curious and engaged; Leo is relaxed and smiling. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ],
+        "aspect": "3:2"
+      },
+      "features": [
+        "Ask a name",
+        "Listen and repeat",
+        "Try a short exchange"
+      ]
+    },
+    {
+      "id": "A1-C01-L02-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is the best reply?",
+      "stimulus": {
+        "audio": {
+          "text": "Hello.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "Hi.",
+          "correct": true,
+          "feedback": "Yes. **Hi** is a natural greeting."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "That gives a name. Start with a greeting here: **Hi.**"
+        },
+        {
+          "text": "My name is Leo.",
+          "correct": false,
+          "feedback": "That gives a name. A greeting fits this moment better: **Hi.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L02-S03",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A short conversation",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Hi. I'm Maya. What's your name?",
+          "audio": {
+            "text": "Hi. I'm Maya. What's your name?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "What's your name?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm Leo.",
+          "audio": {
+            "text": "I'm Leo.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "I'm Leo."
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Nice to meet you."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Nice to meet you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which line asks for a name?",
+      "options": [
+        {
+          "text": "What's your name?",
+          "correct": true,
+          "feedback": "Right. **What's your name?** asks for a name."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "This line gives a name. Look for the question."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "This is a friendly response after meeting someone. Look for the question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L02-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Useful question",
+      "target": {
+        "text": "What's your name?",
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Ask this when you want to know someone's name.",
+      "example": {
+        "text": "What's your name?",
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "maya"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c01-l02-s05-ask-name",
+        "brief": "Maya speaking to Leo in a friendly conversation, with open attentive body language. The image should suggest asking a simple question without using text or symbols. Use the approved Maya and Leo references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ],
+        "aspect": "1:1"
+      }
+    },
+    {
+      "id": "A1-C01-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the question out loud.",
+      "model": {
+        "text": "What's your name?",
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "maya"
+        }
+      },
+      "focus": {
+        "kind": "stress",
+        "marked_text": "What's your **NAME**?"
+      },
+      "tip": "Keep **What's your** light. Stress **name**.",
+      "record": true,
+      "accepted": [
+        "What's your name?",
+        "What is your name?"
+      ],
+      "feedback_clear": "Clear. Your question was easy to understand.",
+      "near_misses": [
+        {
+          "pattern": "What's name?",
+          "feedback": "Add **your**: **What's your name?**"
+        },
+        {
+          "pattern": "Your name?",
+          "feedback": "Use the full question: **What's your name?**"
+        }
+      ],
+      "feedback_no_match": "Try again: **What's your name?**"
+    },
+    {
+      "id": "A1-C01-L02-S07",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the best reply.",
+      "stimulus": {
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm Leo.",
+          "correct": true,
+          "feedback": "Yes. The question asks for your name."
+        },
+        {
+          "text": "Hello.",
+          "correct": false,
+          "feedback": "That's a greeting. Give a name here."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "That's useful after you know the person's name. Give a name first."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L02-S08",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Practise",
+      "label": "Friendly response",
+      "target": {
+        "text": "Nice to meet you.",
+        "audio": {
+          "text": "Nice to meet you.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Say this when you meet someone for the first time.",
+      "example": {
+        "text": "Nice to meet you.",
+        "audio": {
+          "text": "Nice to meet you.",
+          "speaker": "leo"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c01-l02-s08-nice-to-meet-you",
+        "brief": "Maya and Leo smiling after exchanging names, relaxed and friendly. The scene communicates a pleasant first meeting without handshakes being required and without any text. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ],
+        "aspect": "1:1"
+      }
+    },
+    {
+      "id": "A1-C01-L02-S09",
+      "type": "choice",
+      "activity_type": "AT-14",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Complete the conversation.",
+      "context_lines": [
+        "Maya: Hi. I'm Maya.",
+        "Maya: ___",
+        "Leo: I'm Leo."
+      ],
+      "options": [
+        {
+          "text": "What's your name?",
+          "correct": true,
+          "feedback": "Yes. Maya asks for Leo's name."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "That fits later. First, Maya needs to ask for the name."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "That gives a name. Maya needs to ask the question here."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L02-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask the name",
+      "situation": "You meet Leo.",
+      "partner": {
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask the person's name.",
+      "support": {
+        "kind": "keywords",
+        "text": "what's · your · name"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "What's your name?",
+        "What is your name?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Your name?",
+          "feedback": "Use the full question: **What's your name?**"
+        },
+        {
+          "pattern": "What's name?",
+          "feedback": "Add **your**: **What's your name?**"
+        }
+      ],
+      "feedback_success": "Good. You asked for the name.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "feedback_no_match": "Ask Leo: **What's your name?**"
+    },
+    {
+      "id": "A1-C01-L02-S11",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "situation": "Have a short first meeting with Maya.",
+      "goal": "Ask Maya's name and respond naturally.",
+      "phrase_bank": [
+        "What's your name?",
+        "Nice to meet you."
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Hi.",
+          "audio": {
+            "text": "Hi.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "greet and ask the name",
+            "required": true,
+            "accepted": [
+              "(Hi|Hello). What's your name?",
+              "What's your name?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "Good greeting. Now ask: **What's your name?**"
+              },
+              {
+                "pattern": "Your name?",
+                "feedback": "Use the full question: **What's your name?**"
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Ask Maya: **What's your name?**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'm Maya.",
+          "audio": {
+            "text": "I'm Maya.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond to the name",
+            "required": true,
+            "accepted": [
+              "Nice to meet you[, Maya]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "You already greeted Maya. Now say: **Nice to meet you.**"
+              },
+              {
+                "pattern": "(I'm|I am) {name}.",
+                "feedback": "Respond to Maya: **Nice to meet you.**"
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Respond to Maya: **Nice to meet you.**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You asked a name and responded naturally.",
+      "allow_retry": true,
+      "text_fallback": true
+    }
+  ]
+}

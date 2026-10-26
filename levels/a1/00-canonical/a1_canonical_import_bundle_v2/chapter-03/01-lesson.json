@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L01",
   "chapter_id": "A1-C03",
-  "position": 1,
+  "position": 2,
   "kind": "lesson",
   "title": "Saying Your Age",
   "learner_promise": "Learn to ask someone's age and say your age.",
@@ -37,7 +37,7 @@
       "I'm...",
       "teen and tens age numbers"
     ],
-    "next_preview": "Next: ask for and give a phone number.",
+    "next_preview": "Next: ask for and give the spelling of a name.",
     "cta": "Continue"
   },
   "screens": [
@@ -49,7 +49,7 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 1",
+      "eyebrow": "Chapter 3 · Lesson 2",
       "title": "Saying Your Age",
       "subtitle": "Ask someone's age and say your age clearly.",
       "image": {
@@ -195,22 +195,24 @@
       "critical": false,
       "cta": "Continue",
       "title": "Teen or tens?",
-      "left": {
-        "label": "13",
-        "text": "thirteen",
-        "audio": {
+      "items": [
+        {
+          "label": "13",
           "text": "thirteen",
-          "speaker": "narrator"
-        }
-      },
-      "right": {
-        "label": "30",
-        "text": "thirty",
-        "audio": {
+          "audio": {
+            "text": "thirteen",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "30",
           "text": "thirty",
-          "speaker": "narrator"
+          "audio": {
+            "text": "thirty",
+            "speaker": "narrator"
+          }
         }
-      },
+      ],
       "note": "For ages, listen carefully to **-teen** and **-ty**."
     },
     {
@@ -222,22 +224,24 @@
       "critical": false,
       "cta": "Continue",
       "title": "Build an age number",
-      "left": {
-        "label": "20 + 4",
-        "text": "24 — twenty-four",
-        "audio": {
-          "text": "twenty-four",
-          "speaker": "narrator"
+      "items": [
+        {
+          "label": "20 + 4",
+          "text": "24 — twenty-four",
+          "audio": {
+            "text": "twenty-four",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "30 + 5",
+          "text": "35 — thirty-five",
+          "audio": {
+            "text": "thirty-five",
+            "speaker": "narrator"
+          }
         }
-      },
-      "right": {
-        "label": "30 + 5",
-        "text": "35 — thirty-five",
-        "audio": {
-          "text": "thirty-five",
-          "speaker": "narrator"
-        }
-      },
+      ],
       "note": "Say the tens first, then the last number."
     },
     {
@@ -466,7 +470,7 @@
             "near_misses": [
               {
                 "pattern": "(I'm|I am) {age}.",
-                "feedback": "Good answer. Now ask back: **And you?**"
+                "feedback": "Good answer. Now ask back too: **I'm 25. And you?**"
               },
               {
                 "pattern": "{age}. And you?",

@@ -1,0 +1,78 @@
+{
+  "status": "Authored supplement; routing and production delivery pending.",
+  "critical_retry": {
+    "id": "B1-C09-RETRY-01",
+    "failure_screen": "B1-C09-L06-S03",
+    "stimulus_audio": {
+      "text": "In this new fictional centre, all staff must sign in. You do not have to print the checklist. Visitors may enter the store room only with the coordinator; staff may enter with a staff key. No one may take a key home.",
+      "speaker": "narrator"
+    },
+    "question": "Which summary preserves the scope?",
+    "options": [
+      {
+        "text": "Staff sign in; printed checklist optional; visitors need the coordinator for store-room entry.",
+        "correct": true,
+        "feedback": "All three facts match."
+      },
+      {
+        "text": "Printing is forbidden and visitors enter alone.",
+        "correct": false,
+        "feedback": "Neither claim matches."
+      },
+      {
+        "text": "No one needs to sign in.",
+        "correct": false,
+        "feedback": "Staff are required to sign in."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C09-RETRY-02",
+    "fact_card": "New rules: paper checklist optional; only Lina issues keys initially; you own the supply check. During exchange Sam gets temporary key-issuing permission; supply duty stays yours.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Must I print the checklist?",
+        "audio": {
+          "text": "Must I print the checklist?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "explain optional status",
+          "required": true,
+          "accepted": [
+            "No [you don’t have to] [it is optional].",
+            "You don’t have to print it."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **You don’t have to print it.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Only Lina could issue keys earlier. Sam has now received permission too. Who owns the supply check?",
+        "audio": {
+          "text": "Only Lina could issue keys earlier. Sam has now received permission too. Who owns the supply check?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "preserve responsibility after permission change",
+          "required": true,
+          "accepted": [
+            "I am [still] responsible for checking supplies [Sam is also allowed to issue keys].",
+            "I’m still responsible for checking supplies."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’m still responsible for checking supplies.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus the failed skill and present new evidence. Keep replay/keyword/model support distinct from independent evidence; do not claim implemented retry merging."
+}

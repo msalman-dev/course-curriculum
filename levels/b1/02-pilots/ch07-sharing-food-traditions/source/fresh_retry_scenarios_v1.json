@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and production delivery pending.",
+  "critical_retry": {
+    "id": "B1-C07-RETRY-01",
+    "failure_screen": "B1-C07-L06-S03",
+    "stimulus_audio": {
+      "text": "In this invented family, we used to make a carrot dish only for autumn visits. Now we make it on ordinary Mondays too. First we cook the carrots, then we add herbs. We serve it with bread, and it reminds me of my uncle.",
+      "speaker": "narrator"
+    },
+    "question": "What changed in this family?",
+    "options": [
+      {
+        "text": "The dish used to be for autumn visits; now it is also made on ordinary Mondays.",
+        "correct": true,
+        "feedback": "The occasion/frequency changed."
+      },
+      {
+        "text": "They no longer make the dish.",
+        "correct": false,
+        "feedback": "They still make it."
+      },
+      {
+        "text": "It is always served with rice.",
+        "correct": false,
+        "feedback": "The card says bread."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C07-RETRY-02",
+    "fact_card": "New card: homemade bean salad; used to be made for winter gatherings only; now Sunday lunches; mix cooked beans and vegetables; serve with bread; reminds you of a brother.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "When did you use to make it?",
+        "audio": {
+          "text": "When did you use to make it?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give past habit",
+          "required": true,
+          "accepted": [
+            "We used to make it [only] for winter gatherings."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We used to make it only for winter gatherings.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "And now?",
+        "audio": {
+          "text": "And now?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give current custom",
+          "required": true,
+          "accepted": [
+            "Now we make it for Sunday lunches."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Now we make it for Sunday lunches.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "How do you prepare it?",
+        "audio": {
+          "text": "How do you prepare it?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give process",
+          "required": true,
+          "accepted": [
+            "We mix cooked beans and vegetables [and serve it with bread]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We mix cooked beans and vegetables and serve it with bread.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus the failed skill and present new evidence. Keep replay/keyword/model support distinct from independent evidence; do not claim implemented retry merging."
+}

@@ -1,0 +1,116 @@
+{
+  "status": "Authored retry supplement;delivery/routing unimplemented.",
+  "critical_retry": {
+    "id": "B2-C03-RETRY-01",
+    "failure_screen": "B2-C03-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new current review,four of nine profiles are complete.The team began editing at one and is still editing at four,so three hours ofeffort have passed.The text has not been approved.The venue is confirmed.That does not mean the text is approved.",
+      "speaker": "narrator"
+    },
+    "question": "Which summary preserves the evidence?",
+    "options": [
+      {
+        "text": "Four of9 complete;three-hour continuing edit;approval pending;venue confirmed only.",
+        "correct": true,
+        "feedback": "Different statuses are kept separate."
+      },
+      {
+        "text": "All9 approved because work lastedthree hours.",
+        "correct": false,
+        "feedback": "Neither count nor approval follows."
+      },
+      {
+        "text": "Venue confirmation approves all text.",
+        "correct": false,
+        "feedback": "These are different decisions."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B2-C03-RETRY-02",
+    "fact_card": "Newproject:nowTuesday12:00,beganchecking10:00stillcontinues;5of8complete;photosunchecked;approvalpending;Samcanreviewremaining3Wednesday09:00–10:00.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: both meanings.",
+        "audio": {
+          "text": "Please explain: both meanings.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "both meanings",
+          "required": true,
+          "accepted": [
+            "We have completed five entries and have been checking for two hours."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We have completed five entries and have been checking for two hours.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: qualification.",
+        "audio": {
+          "text": "Please explain: qualification.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "qualification",
+          "required": true,
+          "accepted": [
+            "Approval is pending and the photos are not checked."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Approval is pending and the photos are not checked.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: state.",
+        "audio": {
+          "text": "Please explain: state.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "state",
+          "required": true,
+          "accepted": [
+            "I know the review time but that does not prove completion."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I know the review time but that does not prove completion.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: next step.",
+        "audio": {
+          "text": "Please explain: next step.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "next step",
+          "required": true,
+          "accepted": [
+            "Sam can review the remaining three on Wednesday from nine to ten."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Sam can review the remaining three on Wednesday from nine to ten.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New source evidence after focused practice;record support separately;do not claim implemented score merging."
+}

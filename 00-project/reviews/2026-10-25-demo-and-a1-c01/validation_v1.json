@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-25",
+  "status": "pass_for_bounded_demo_and_editorial_checks",
+  "snapshot": {
+    "chapters": 126,
+    "lesson_entries": 744,
+    "full_lessons": 303,
+    "screens": 2866
+  },
+  "chapter_lesson_counts_observed": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "renderer_screen_types": {
+    "lesson_opening": 247,
+    "situation": 61,
+    "language_card": 223,
+    "choice": 775,
+    "phrase_set": 11,
+    "notice": 122,
+    "text_input": 158,
+    "pronunciation": 167,
+    "speaking": 221,
+    "dialogue": 183,
+    "guided_exchange": 91,
+    "reorder": 156,
+    "ai_setup": 113,
+    "ai_conversation": 113,
+    "checkpoint_intro": 56,
+    "comparison": 169
+  },
+  "demo_pattern_checks": 12,
+  "browser_checks": [
+    "library/chapter/lesson rendering",
+    "choice wrong/correct/retry",
+    "typed near miss and model answer",
+    "sentence ordering",
+    "natural short introduction accepted",
+    "guided exchange completion",
+    "notes persist across reload and reopen exact screen",
+    "notes JSON export downloaded",
+    "search and outline-only view",
+    "4/7/8 lesson chapter lists",
+    "critical audio transcript concealed in demo"
+  ],
+  "limits": [
+    "not production matcher/schema/scorer/importer tests",
+    "not all screens/branches/variants exercised",
+    "mobile viewport and sound output quality unverified",
+    "not free-writing/pronunciation/CEFR evaluation"
+  ]
+}

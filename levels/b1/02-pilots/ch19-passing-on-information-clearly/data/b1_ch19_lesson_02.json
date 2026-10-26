@@ -1,0 +1,238 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C19-L02",
+  "chapter_id": "B1-C19",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Checking Before Passing It On",
+  "learner_promise": "Ask for clarification of an ambiguous detail instead of inventing certainty",
+  "micro_objective": "Ask for clarification of an ambiguous detail instead of inventing certainty",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Ask for clarification of an ambiguous detail instead of inventing certainty",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Making the Message Easier to Follow",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Resolve the Ambiguous Detail",
+      "subtitle": "An incomplete message is a reason to check, not guess.",
+      "id": "B1-C19-L02-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "An ambiguous update",
+      "explanation": "Event organiser: “Move the session to Room4 and send it by noon.” The original thread contains both a room-request form and a participant list. The phrase it could refer to either. No other source resolves it.",
+      "note": "",
+      "id": "B1-C19-L02-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "Ask about the referent",
+      "instruction": "Retrieve C02 indirect question order.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Could you tell me what you mean by it: the room-request form or the participant list?",
+          "audio": {
+            "text": "Could you tell me what you mean by it: the room-request form or the participant list?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The participant list. The room-request form is already complete.",
+          "audio": {
+            "text": "The participant list. The room-request form is already complete.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Let me check: I send the participant list by noon, and the session moves to Room4?",
+          "audio": {
+            "text": "Let me check: I send the participant list by noon, and the session moves to Room4?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes. The form is complete, but sending the list is still your next action.",
+          "audio": {
+            "text": "Yes. The form is complete, but sending the list is still your next action.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "id": "B1-C19-L02-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Before clarification, which conclusion is justified?",
+      "options": [
+        {
+          "text": "The item to send is unclear and needs checking.",
+          "correct": true,
+          "feedback": "Two possible referents appear in the thread."
+        },
+        {
+          "text": "It definitely means the form.",
+          "correct": false,
+          "feedback": "The source has not resolved the reference yet."
+        },
+        {
+          "text": "Noon must mean midnight.",
+          "correct": false,
+          "feedback": "That changes the stated time without evidence."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C19-L02-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep statement order in the embedded question",
+      "prompt": "Rewrite: “Could you tell me which list do you need?”",
+      "accepted": [
+        "Could you tell me which list you need?"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **Could you tell me which list you need?**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C19-L02-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A new ambiguity",
+      "situation": "New message: “Bring the copy on Friday.” Thread includes a receipt copy and an attendance-list copy. No referent or time is specified yet.",
+      "goal": "Ask the relevant question, then verify the answer.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What do you need to check?",
+          "audio": {
+            "text": "What do you need to check?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "target missing reference",
+            "required": true,
+            "accepted": [
+              "Do you mean the receipt copy or the attendance-list copy?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Do you mean the receipt copy or the attendance-list copy?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The attendance-list copy, before Friday at two.",
+          "audio": {
+            "text": "The attendance-list copy, before Friday at two.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "verify action and deadline",
+            "required": true,
+            "accepted": [
+              "So I need to bring the attendance-list copy before Friday at two [is that right]?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **So I need to bring the attendance-list copy before Friday at two. Is that right?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C19-L02-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Relay only after checking",
+      "prompt": "Write a follow-up after receiving the organiser’s clarification in the original dialogue.",
+      "stimulus": {
+        "text": "Keep completed form distinct from list still to send."
+      },
+      "secondary_text": "Self/teacher review: participant list identified; noon unchanged; Room4 preserved; form complete/list pending. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "The organiser clarified that it means the participant list. The room-request form is already complete. Please send the participant list by noon; the session is moving to Room4.",
+      "review_criteria": [
+        "participant list identified",
+        "noon unchanged",
+        "Room4 preserved",
+        "form complete/list pending"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L02-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

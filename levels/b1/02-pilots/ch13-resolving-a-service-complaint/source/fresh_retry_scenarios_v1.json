@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and delivery pending.",
+  "critical_retry": {
+    "id": "B1-C13-RETRY-01",
+    "failure_screen": "B1-C13-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional order, I need the microphone by Wednesday noon and can pay at most four pounds extra. A free Thursday replacement is too late. Tuesday afternoon delivery costs three pounds. Store credit will not provide a microphone in time.",
+      "speaker": "narrator"
+    },
+    "question": "Which response follows the new source?",
+    "options": [
+      {
+        "text": "Tuesday afternoon delivery for three pounds fits both constraints.",
+        "correct": true,
+        "feedback": "This preserves the relevant source constraints."
+      },
+      {
+        "text": "Free Thursday replacement.",
+        "correct": false,
+        "feedback": "Thursday is after Wednesday noon."
+      },
+      {
+        "text": "Store credit alone meets the working-microphone deadline.",
+        "correct": false,
+        "feedback": "It supplies no working item in time."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C13-RETRY-02",
+    "fact_card": "New order MC246: microphone still faulty after reconnecting; needed Wednesday noon; Tuesday delivery £3 within £4 limit; receipt before dispatch; return faulty item Friday.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain current problem.",
+        "audio": {
+          "text": "Please explain current problem.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "explain current problem",
+          "required": true,
+          "accepted": [
+            "The microphone is still not working after reconnecting it."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The microphone is still not working after reconnecting it.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please choose feasible remedy.",
+        "audio": {
+          "text": "Please choose feasible remedy.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "choose feasible remedy",
+          "required": true,
+          "accepted": [
+            "I would like the Tuesday replacement for three pounds."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I would like the Tuesday replacement for three pounds.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please confirm own actions.",
+        "audio": {
+          "text": "Please confirm own actions.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "confirm own actions",
+          "required": true,
+          "accepted": [
+            "I will send the receipt before dispatch and return the faulty item on Friday."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I will send the receipt before dispatch and return the faulty item on Friday.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice; no implemented routing or score merging claimed."
+}

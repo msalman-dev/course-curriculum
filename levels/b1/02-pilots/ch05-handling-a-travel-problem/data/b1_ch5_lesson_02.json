@@ -1,0 +1,355 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L02",
+  "chapter_id": "B1-C05",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking for a Workable Alternative",
+  "learner_promise": "Request a remedy while stating the arrival constraint",
+  "micro_objective": "Request a remedy while stating the arrival constraint",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Could you help me find…?",
+      "Would it be possible to…?",
+      "alternative route / replacement service / look into"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Request a remedy while stating the arrival constraint",
+    "recap": [
+      "Could you help me find…?",
+      "Would it be possible to…?",
+      "alternative route / replacement service / look into"
+    ],
+    "next_preview": "Next: Comparing the Options",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Asking for a Workable Alternative",
+      "subtitle": "State what the replacement needs to achieve.",
+      "id": "B1-C05-L02-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "A deadline matters",
+      "instruction": "A replacement service runs instead of the original service. An alternative route reaches the destination a different way.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Could you help me find an alternative route? I need to reach Harbour by six.",
+          "audio": {
+            "text": "Could you help me find an alternative route? I need to reach Harbour by six.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "There’s a replacement coach at five, arriving at seven.",
+          "audio": {
+            "text": "There’s a replacement coach at five, arriving at seven.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "That arrives too late. Would it be possible to change to a train?",
+          "audio": {
+            "text": "That arrives too late. Would it be possible to change to a train?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Let me look into it. That means I’m going to check the problem and the options.",
+          "audio": {
+            "text": "Let me look into it. That means I’m going to check the problem and the options.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Thank you. Does my ticket cover the train, or do I need a new ticket?",
+          "audio": {
+            "text": "Thank you. Does my ticket cover the train, or do I need a new ticket?",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C05-L02-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Ask without hiding the constraint",
+      "phrases": [
+        {
+          "text": "Could you help me find an alternative route?",
+          "audio": {
+            "text": "Could you help me find an alternative route?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "I need to arrive by six.",
+          "audio": {
+            "text": "I need to arrive by six.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Would it be possible to change to a train?",
+          "audio": {
+            "text": "Would it be possible to change to a train?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Could you look into the problem?",
+          "audio": {
+            "text": "Could you look into the problem?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Just to check, does this ticket cover the replacement?",
+          "audio": {
+            "text": "Just to check, does this ticket cover the replacement?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "By six means no later than six. Would it be possible to + base verb makes a tentative request; it does not mean the agent has agreed. Ask about validity/cost instead of assuming a ticket transfers.",
+      "id": "B1-C05-L02-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Why does the five o’clock coach fail the request?",
+      "options": [
+        {
+          "text": "It arrives at seven, after the six o’clock deadline.",
+          "correct": true,
+          "feedback": "Departure time alone does not decide whether a route works."
+        },
+        {
+          "text": "It leaves before six.",
+          "correct": false,
+          "feedback": "Leaving before six is not the problem; arriving after six is."
+        },
+        {
+          "text": "A replacement can never be used.",
+          "correct": false,
+          "feedback": "The scenario does not say that."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L02-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Make the request grammatical",
+      "prompt": "Complete: “Would it be possible ___ change to a train?”",
+      "accepted": [
+        "to"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **to**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C05-L02-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "The agent says “the next service”. You do not know which one. Which clarification helps?",
+      "options": [
+        {
+          "text": "Do you mean the train at four or the coach at five?",
+          "correct": true,
+          "feedback": "You identify the exact ambiguous service."
+        },
+        {
+          "text": "Can you repeat the whole story about my trip?",
+          "correct": false,
+          "feedback": "That does not target which service the agent means."
+        },
+        {
+          "text": "I agree to everything.",
+          "correct": false,
+          "feedback": "That accepts an unclear proposal."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L02-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "title": "Emphasise the constraint politely",
+      "instruction": "Listen and say the line. Listen back to your recording or ask a partner about the focus below.",
+      "model": {
+        "text": "I need to arrive by six, not leave at six.",
+        "audio": {
+          "text": "I need to arrive by six, not leave at six.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intelligibility",
+        "marked_text": "I need to **ARRIVE BY SIX** | not **LEAVE** at six."
+      },
+      "tip": "Contrast arrive and leave. A calm voice plus clear focus can make the problem understandable; typed wording does not establish tone.",
+      "record": true,
+      "accepted": [
+        "I need to arrive by six, not leave at six."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Wording practised. Text matching cannot judge the sound; review it yourself or with a partner.",
+      "feedback_no_match": "Practise the model, keeping the important information clear.",
+      "id": "B1-C05-L02-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Find out whether it works",
+      "situation": "Practice facts: deadline five; proposed bus arrives 5:40; train might arrive 4:50. Ticket validity not known.",
+      "goal": "Reject the late route and ask about the train and ticket.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "The bus arrives at five forty.",
+          "audio": {
+            "text": "The bus arrives at five forty.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state arrival constraint",
+            "required": true,
+            "accepted": [
+              "That (arrives|is) too late [I need to arrive by five].",
+              "I need to arrive by five [so that is too late]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **That arrives too late. I need to arrive by five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "A train arrives at four fifty.",
+          "audio": {
+            "text": "A train arrives at four fifty.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about ticket validity",
+            "required": true,
+            "accepted": [
+              "Does my ticket cover (the|that) train?",
+              "(Could|Can) I use my ticket on (the|that) train?",
+              "Would it be possible to use my ticket on (the|that) train?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Can I use my ticket on that train?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "In this practice booking, yes. No extra payment is needed.",
+          "audio": {
+            "text": "In this practice booking, yes. No extra payment is needed.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C05-L02-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Ask for a remedy in your own words",
+      "prompt": "Write two or three polite sentences: problem, arrival deadline and a specific request.",
+      "stimulus": {
+        "text": "New facts: cancelled connection; you need to reach Southport by 16:30; you want the agent to check a different route and ticket validity."
+      },
+      "secondary_text": "Self/teacher review: arrival deadline explicit; request rather than assumed entitlement; clarify ticket use. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "My connecting service was cancelled, and I need to reach Southport by 16:30. Could you help me find an alternative route? Could you check whether I can use my ticket on it?",
+      "review_criteria": [
+        "arrival deadline explicit",
+        "request rather than assumed entitlement",
+        "clarify ticket use"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L02-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-25",
+  "result": "pass",
+  "checks": {
+    "single_key_choices": 41,
+    "changed_or_new_active_lessons": 19,
+    "reorder_token_sets": 12,
+    "scoring_references_and_weights": 4,
+    "verified_manifest_files": 176
+  },
+  "active_full_lessons": 309,
+  "new_b1_lessons": 5,
+  "new_b1_screens": 54,
+  "new_a1_spelling_screens": 12,
+  "prerequisites_resolved": {
+    "A2-C13-L03": "Checking the Right Way",
+    "A2-C21-L04": "Checking the Result",
+    "A2-C22-L04": "Confirming a Change",
+    "B1-C01-L01": "Asking Questions That Start Real Conversations",
+    "B1-C01-L02": "Showing Interest and Asking More"
+  },
+  "c03_display_order": [
+    "A1-C03-L02",
+    "A1-C03-L01",
+    "A1-C03-L07",
+    "A1-C03-L03",
+    "A1-C03-L04",
+    "A1-C03-L05",
+    "A1-C03-L06"
+  ],
+  "originality": {
+    "comparison": "Exact new B1 input strings of at least twelve words against available Busuu card dataset text",
+    "strings_checked": 4,
+    "exact_matches": 0,
+    "limit": "No Busuu lesson bodies available; not a blanket originality guarantee."
+  },
+  "limits": [
+    "Static authored-data checks only; no live schema/import/matcher/scoring validation.",
+    "No course audio or pronunciation evaluation.",
+    "Retry delivery is not wired or tested.",
+    "Analytic writing/spoken-transfer evaluation requires human or valid evaluator."
+  ]
+}

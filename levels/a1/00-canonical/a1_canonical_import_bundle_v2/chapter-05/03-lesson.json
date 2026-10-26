@@ -169,6 +169,33 @@
       "note": "You can add more information after the short answer."
     },
     {
+      "type": "notice",
+      "title": "A charger or your charger?",
+      "explanation": "Do you have a charger? asks for any one charger. Do you have your charger? asks about the person’s own charger. Use a with one singular item: a phone, a bag, a charger. With my/your, do not add a: my phone, your keys. Keys and headphones are plural: Do you have your keys?",
+      "examples": [
+        {
+          "text": "Do you have a charger?",
+          "audio": {
+            "text": "Do you have a charger?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Do you have your keys?",
+          "audio": {
+            "text": "Do you have your keys?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "id": "A1-C05-L03-S08",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
       "id": "A1-C05-L03-S05",
       "type": "choice",
       "activity_type": "AT-16",
@@ -267,18 +294,13 @@
               "Yes, I do.",
               "No, I don't.",
               "Yes, I do. I have my keys.",
-              "No, I don't. I don't have my keys."
+              "No, I don't. I don't have my keys.",
+              "Yes.",
+              "No.",
+              "I have my keys.",
+              "I don’t have my keys."
             ],
-            "near_misses": [
-              {
-                "pattern": "Yes.",
-                "feedback": "Use the short answer: **Yes, I do.**"
-              },
-              {
-                "pattern": "No.",
-                "feedback": "Use the short answer: **No, I don't.**"
-              }
-            ],
+            "near_misses": [],
             "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
             "branches": []
           }

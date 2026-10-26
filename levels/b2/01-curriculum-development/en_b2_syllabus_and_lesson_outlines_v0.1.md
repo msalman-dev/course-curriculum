@@ -806,3 +806,14 @@ These are local learning/assessment targets. A course-completion score or a smal
 
 **Required delayed-retrieval priorities:** B2-C24-L03: P36; B2-C24-L06: P37.
 **Evidence limit:** The writing product and adaptive oral performance are planned artifacts, not already graded learner evidence. Full content, valid assessment and live checks remain pending.
+
+
+## Latest continuation — 26 October 2026: B2 C01–C04
+
+Added **27 full B2 lesson drafts /180 screens**: C01 six, C02 seven, C03 six, C04 eight. B2 now has **27 authored /125 outline-only lessons**, across24 planned chapters/152 entries. English totals: **481 full drafts /265 outlines /746 entries /126 chapters**, with **4,226 demo screens**. B1 remains157 full drafts; C1 has140 outlines. These are authoring drafts, not release approval.
+
+Next bounded production: **B2 C05–C08**, following the existing v0.1 progression and actual B1 handoff. C07 deliberately separates modal/perfect passive and causative/service negotiation: do not compress them into a single grammar lesson or require them in earlier learner models. Preserve C01–C04 originals and their evidence maps. B1 C21’s stable L07 remains third in teaching order.
+
+Read `00-project/reviews/2026-10-26-b2-c01-c04/batch_review_v1.md` from the root. Each new chapter has original full input/practice/output, actual B1 prerequisite records, lexical anchors, four fresh checkpoint/retry/reviewer packs in total, and honest independent-task criteria. Tag-tone and relative-boundary listening need recorded contours; script labels are explanations, not auditory evidence. Current-player schema/import/matching/scoring/support/transcripts/retry delivery and human/valid analytic evaluation remain pending. No recorded audio or website artwork generated; C04 includes one functional SVG reading sketch.
+
+Keep the separate A1/A2 and full English A1–C1 editorial/live review open, including name/form-writing, deeper C06/C09/C10–C12 and delayed-evidence carryforwards. B1 line-by-line editorial/workload/performance review remains open beyond its completed local coverage checks. German remains unfinished. C2 and website artwork stay deferred.

@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L06",
   "chapter_id": "A1-C03",
-  "position": 6,
+  "position": 7,
   "kind": "checkpoint",
   "title": "Checkpoint: Sharing Your Details",
   "learner_promise": "Show that you can use numbers and exchange basic personal details.",
@@ -49,7 +49,43 @@
       "cta": "Start checkpoint",
       "title": "Your Chapter 3 checkpoint",
       "subtitle": "Sharing Your Details",
-      "body": "First, check a few useful numbers and questions. Then complete a short conversation."
+      "body": "Use this invented practice profile: Adam; age 30; email adam@example.com; phone 082 316 750. First, check a few useful numbers and questions. Then complete a short conversation."
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which name do you hear spelled?",
+      "options": [
+        {
+          "text": "Nia",
+          "correct": true,
+          "feedback": "N-I-A spells Nia. The first letter is N."
+        },
+        {
+          "text": "Mia",
+          "correct": false,
+          "feedback": "Mia starts with M, but the speaker says N."
+        },
+        {
+          "text": "Nai",
+          "correct": false,
+          "feedback": "I comes before A."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "N, I, A",
+          "speaker": "mia"
+        }
+      },
+      "id": "A1-C03-L06-S20",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "authoring_note": "New unscored spelling transfer; legacy checkpoint component weights retained."
     },
     {
       "id": "A1-C03-L06-S02",
@@ -190,7 +226,8 @@
       "cta": "Start conversation",
       "title": "Conversation checkpoint",
       "scenario_id": "A1-C03-AI-02",
-      "useful_language": []
+      "useful_language": [],
+      "body": "Use this invented practice profile: Adam; age 30; email adam@example.com; phone 082 316 750. "
     },
     {
       "id": "A1-C03-L06-S07",
@@ -209,8 +246,8 @@
       "mode": "checkpoint",
       "band": "A1-Early",
       "title": "Personal details checkpoint",
-      "situation": "You are signing up for a class. Leo has the sign-up form and asks for your practice details.",
-      "learner_role": "You are a new student using practice details.",
+      "situation": "Use this invented practice profile: Adam; age 30; email adam@example.com; phone 082 316 750. Leo is completing a class sign-up form. He repeats the final phone digits incorrectly; correct them using the profile.",
+      "learner_role": "Adam, using the invented profile shown above.",
       "goal": "Give your name, email address, age and phone number. Correct Leo if he makes a mistake. Then ask Leo for his phone number.",
       "characters": [
         {
@@ -253,20 +290,11 @@
             "move": "give name",
             "required": true,
             "accepted": [
-              "[(Hi|Hello).] (I'm|I am) {name}.",
-              "[(Hi|Hello).] My name is {name}."
+              "[(Hi|Hello)] (I’m|I am|My name is|My name’s) Adam.",
+              "Adam."
             ],
-            "near_misses": [
-              {
-                "pattern": "{name}.",
-                "feedback": "Use a full introduction: **I'm Adam.**"
-              },
-              {
-                "pattern": "My name {name}.",
-                "feedback": "Add **is**: **My name is Adam.**"
-              }
-            ],
-            "feedback_no_match": "Say your name: **I'm Adam.**"
+            "near_misses": [],
+            "feedback_no_match": "Use the displayed practice profile: I’m Adam."
           }
         },
         {
@@ -283,22 +311,11 @@
             "move": "give email",
             "required": true,
             "accepted": [
-              "(It's|It is) {email}.",
-              "My email address is {email}.",
-              "My email is {email}.",
-              "{email}."
+              "[(It’s|It is|My email address is|My email is)] adam@example.com.",
+              "[(It’s|It is|My email address is|My email is)] adam at example dot com."
             ],
-            "near_misses": [
-              {
-                "pattern": "My email address {email}.",
-                "feedback": "Add **is**: **My email address is adam@mail.com.**"
-              },
-              {
-                "pattern": "My email {email}.",
-                "feedback": "Add **is**: **My email is adam@mail.com.**"
-              }
-            ],
-            "feedback_no_match": "Give a practice email: **It's adam@mail.com.**"
+            "near_misses": [],
+            "feedback_no_match": "Use the displayed practice profile: It’s adam at example dot com."
           }
         },
         {
@@ -315,26 +332,11 @@
             "move": "give age",
             "required": true,
             "accepted": [
-              "(I'm|I am) {age}.",
-              "(I'm|I am) {age} years old.",
-              "My age is {age}.",
-              "{age}."
+              "(I’m|I am) (30|thirty) [years old].",
+              "(30|thirty)."
             ],
-            "near_misses": [
-              {
-                "pattern": "I {age}.",
-                "feedback": "Add **am**: **I'm 30.**"
-              },
-              {
-                "pattern": "(I'm|I am) {age} year old.",
-                "feedback": "Use **years**: **I'm 30 years old.**"
-              },
-              {
-                "pattern": "I have {age} years[ old].",
-                "feedback": "In English, use **I'm** for age: **I'm 30.**"
-              }
-            ],
-            "feedback_no_match": "Say an age: **I'm 30.**"
+            "near_misses": [],
+            "feedback_no_match": "Use the displayed practice profile: I’m thirty."
           }
         },
         {
@@ -351,21 +353,10 @@
             "move": "give phone",
             "required": true,
             "accepted": [
-              "(It's|It is) {phone}.",
-              "My (phone number|number) is {phone}.",
-              "{phone}."
+              "[(It’s|It is|My phone number is|My number is)] (082316750|082 316 750|0 8 2 3 1 6 7 5 0|zero eight two three one six seven five zero|oh eight two three one six seven five oh)."
             ],
-            "near_misses": [
-              {
-                "pattern": "My phone number {phone}.",
-                "feedback": "Add **is**: **My phone number is 082 316 750.**"
-              },
-              {
-                "pattern": "My number {phone}.",
-                "feedback": "Add **is**: **My number is 082 316 750.**"
-              }
-            ],
-            "feedback_no_match": "Give a practice number: **It's 082 316 750.**"
+            "near_misses": [],
+            "feedback_no_match": "Use the displayed practice profile: It’s 082 316 750."
           }
         },
         {
@@ -382,35 +373,16 @@
             "move": "correct phone",
             "required": true,
             "accepted": [
-              "No, (it's|it is) {phone}.",
-              "No, my (phone number|number) is {phone}.",
-              "No. {phone}."
+              "No [(it’s|it is|my phone number is)] (082316750|082 316 750|0 8 2 3 1 6 7 5 0|zero eight two three one six seven five zero|oh eight two three one six seven five oh)."
             ],
-            "near_misses": [
-              {
-                "pattern": "[Yes,] (that's|that is) right.",
-                "feedback": "Leo's number is wrong. Correct it with your number: **No, it's 082 316 750.**"
-              },
-              {
-                "pattern": "Yes.",
-                "feedback": "Leo's number is wrong. Correct it with your number: **No, it's 082 316 750.**"
-              },
-              {
-                "pattern": "(It's|It is) {phone}.",
-                "feedback": "Good number. Start with **No**: **No, it's 082 316 750.**"
-              },
-              {
-                "pattern": "No.",
-                "feedback": "Add your number: **No, it's 082 316 750.**"
-              }
-            ],
-            "feedback_no_match": "Correct Leo with your number: **No, it's 082 316 750.**"
+            "near_misses": [],
+            "feedback_no_match": "Use the displayed practice profile: No, it’s 082 316 750."
           }
         },
         {
           "speaker": "leo",
           "move": "request learner question",
-          "text": "Good, {learner_name}.",
+          "text": "Good, Adam.",
           "audio": null
         },
         {
@@ -447,16 +419,8 @@
       ],
       "off_script": [
         {
-          "when": "learner gives extra correct Chapters 1 to 3 information",
-          "response": "accept the extra information and continue"
-        },
-        {
-          "when": "learner uses real-looking personal details",
-          "response": "accept them without commenting on whether they are real"
-        },
-        {
-          "when": "learner is silent or says something unrelated",
-          "response": "follow support ladder D10"
+          "when": "learner uses a different personal profile",
+          "response": "Remind learner this task uses the displayed invented Adam profile; do not claim Leo dynamically checked arbitrary digits."
         }
       ],
       "success_criteria": [

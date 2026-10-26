@@ -1,0 +1,247 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C09-L05",
+  "chapter_id": "B1-C09",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Helping a New Starter",
+  "learner_promise": "Clarify exceptions and check the colleague has understood the essential rules",
+  "micro_objective": "Clarify exceptions and check the colleague has understood the essential rules",
+  "estimated_minutes": 16,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Clarify exceptions and check the colleague has understood the essential rules",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: A Different First Shift",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Helping a New Starter",
+      "subtitle": "Clarify an exception and check what the listener understood.",
+      "id": "B1-C09-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "An exception is not a general permission",
+      "instruction": "Read how the people and circumstances restrict the rule.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Phones must stay silent at the visitor desk. Calls are allowed in the staff room during breaks.",
+          "audio": {
+            "text": "Phones must stay silent at the visitor desk. Calls are allowed in the staff room during breaks.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "So I can answer calls at the desk during a break?",
+          "audio": {
+            "text": "So I can answer calls at the desk during a break?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "No, the place still matters: in the staff room during a break, not at the desk.",
+          "audio": {
+            "text": "No, the place still matters: in the staff room during a break, not at the desk.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And who can change the booking list?",
+          "audio": {
+            "text": "And who can change the booking list?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Only the coordinator. Could you tell me where you should go for a call?",
+          "audio": {
+            "text": "Only the coordinator. Could you tell me where you should go for a call?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "To the staff room during my break.",
+          "audio": {
+            "text": "To the staff room during my break.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "id": "B1-C09-L05-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which action satisfies both conditions?",
+      "options": [
+        {
+          "text": "Make a call in the staff room during a break.",
+          "correct": true,
+          "feedback": "Both the place and the time restriction are met."
+        },
+        {
+          "text": "Make a call at the visitor desk during a break.",
+          "correct": false,
+          "feedback": "The place restriction still applies."
+        },
+        {
+          "text": "Make a call in the staff room while assigned to cover the desk.",
+          "correct": false,
+          "feedback": "The time/duty restriction still matters."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C09-L05-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Clarify a different exception",
+      "situation": "New rules: visitors may enter the workshop only with a staff member; staff may enter alone; coordinator issues keys; paper map optional.",
+      "goal": "Correct scope, explain key responsibility and check understanding.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "I’m a visitor, so I can enter the workshop alone, right?",
+          "audio": {
+            "text": "I’m a visitor, so I can enter the workshop alone, right?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct visitor permission",
+            "required": true,
+            "accepted": [
+              "No, visitors (must|have to) enter with a staff member.",
+              "Visitors are [only] allowed to enter with a staff member."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, visitors have to enter with a staff member.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Who gives out the keys?",
+          "audio": {
+            "text": "Who gives out the keys?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify responsibility",
+            "required": true,
+            "accepted": [
+              "The coordinator (issues|gives out) the keys.",
+              "[The] coordinator."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The coordinator issues the keys.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I don’t have to bring a paper map. Does that mean maps are banned?",
+          "audio": {
+            "text": "I don’t have to bring a paper map. Does that mean maps are banned?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "distinguish optional from forbidden",
+            "required": true,
+            "accepted": [
+              "No [it is optional].",
+              "No you can bring one [but you don’t have to]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, it is optional.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C09-L05-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Induct an unprepared colleague",
+      "prompt": "Partner creates a new rule sheet with a required action, optional item, prohibition and one limited exception. Explain it, answer a permission question and ask the colleague to retell the key rule.",
+      "stimulus": {
+        "text": "All facts belong to the fictional sheet; no real workplace-policy expertise is needed."
+      },
+      "secondary_text": "Self/teacher review: exception scoped accurately; permission/responsibility distinct; misunderstanding corrected; retell checks actual understanding. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. Compare the colleague’s final summary with the supplied rule sheet.",
+      "review_criteria": [
+        "exception scoped accurately",
+        "permission/responsibility distinct",
+        "misunderstanding corrected",
+        "retell checks actual understanding"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C09-L05-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

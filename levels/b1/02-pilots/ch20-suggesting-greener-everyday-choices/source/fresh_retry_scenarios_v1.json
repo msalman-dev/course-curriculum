@@ -1,0 +1,112 @@
+{
+  "status": "Authored supplement; routing and delivery unverified.",
+  "critical_retry": {
+    "id": "B1-C20-RETRY-01",
+    "failure_screen": "B1-C20-L07-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional repair desk, rain damaged the outdoor tray on Monday. Staff closed that tray, but the indoor folders were not damaged. An indoor shelf remains available. A separate power cut stopped the sign later, and the report does not give its cause.",
+      "speaker": "narrator"
+    },
+    "question": "Which retelling preserves the impact and uncertainty?",
+    "options": [
+      {
+        "text": "Outdoor tray damagedMonday; indoor folders unaffected; use available indoor shelf; power-cut cause unknown.",
+        "correct": true,
+        "feedback": "Affected item, time and limit all match."
+      },
+      {
+        "text": "All indoor folders were damaged by the power cut.",
+        "correct": false,
+        "feedback": "The folders were not damaged and no such cause is given."
+      },
+      {
+        "text": "The closed outdoor tray is confirmed reopened.",
+        "correct": false,
+        "feedback": "No reopening update is supplied."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C20-RETRY-02",
+    "fact_card": "New fictional club: outdoor bin damagedFriday; indoor rack loan£6 and sign£2 fit£12 funds; eight expected bundles fit ten-bundle rack; return helper not confirmed.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What happened?",
+        "audio": {
+          "text": "What happened?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "The outdoor bin was damaged on Friday."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The outdoor bin was damaged on Friday.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What can we do within twelve pounds?",
+        "audio": {
+          "text": "What can we do within twelve pounds?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "We can borrow the rack for six pounds and add a two-pound sign."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We can borrow the rack for six pounds and add a two-pound sign.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Will eight bundles fit?",
+        "audio": {
+          "text": "Will eight bundles fit?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Yes eight bundles fit the ten-bundle rack."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Yes eight bundles fit the ten-bundle rack.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What is still pending?",
+        "audio": {
+          "text": "What is still pending?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 4",
+          "required": true,
+          "accepted": [
+            "We need to confirm who will return the rack."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We need to confirm who will return the rack.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Fresh facts after focused practice; do not claim implemented score merging or independent mastery from scripted matching."
+}

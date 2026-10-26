@@ -1,0 +1,116 @@
+{
+  "status": "Authored supplement;delivery/routing pending.",
+  "critical_retry": {
+    "id": "B1-C25-RETRY-01",
+    "failure_screen": "B1-C25-L07-S03",
+    "stimulus_audio": {
+      "text": "Fresh parallel mission:five people need step-free access;upfront budget twenty-eight pounds. RoomK fee seventeen plus deposit seven has five step-free places. RoomL fee fifteen plus four has stairs only. A new confirmed update replaces Friday one-to-three with two-to-four, prices unchanged. Send the current list byTuesday noon unless already sent.",
+      "speaker": "narrator"
+    },
+    "question": "Which integrated plan fits?",
+    "options": [
+      {
+        "text": "RoomK£24 upfront,Friday14:00–16:00;listTuesday12:00 unless current one already sent.",
+        "correct": true,
+        "feedback": "Cost/access/time/exception match."
+      },
+      {
+        "text": "RoomL because price alone decides access.",
+        "correct": false,
+        "feedback": "Stairs-only fails the stated need."
+      },
+      {
+        "text": "Use old13:00 start and ignore deposit.",
+        "correct": false,
+        "feedback": "Both conflict with the sources."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C25-RETRY-02",
+    "fact_card": "New mission:RoomM£18+£6deposit within£27,step-free/fiveplaces;oldSaturday12:00–14:00;new13:00–15:00;Lina+Jo free12:00–15:00;Sam leaves14:00;two one-houractivities/twohelpers;IDacceptanceunknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: choose.",
+        "audio": {
+          "text": "Please explain: choose.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "choose",
+          "required": true,
+          "accepted": [
+            "Room M costs twenty-four pounds upfront and has step-free access."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Room M costs twenty-four pounds upfront and has step-free access.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: adapt.",
+        "audio": {
+          "text": "Please explain: adapt.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "adapt",
+          "required": true,
+          "accepted": [
+            "Lina and Jo can cover both hours from one to three."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Lina and Jo can cover both hours from one to three.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: unknown condition.",
+        "audio": {
+          "text": "Please explain: unknown condition.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "unknown condition",
+          "required": true,
+          "accepted": [
+            "We must check ID-copy acceptance before key collection."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We must check ID-copy acceptance before key collection.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: relay/check.",
+        "audio": {
+          "text": "Please explain: relay/check.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "relay/check",
+          "required": true,
+          "accepted": [
+            "I’ll send the revised time can you tell me who covers the later hour?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ll send the revised time can you tell me who covers the later hour?**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice;support and independent performance remain separate."
+}

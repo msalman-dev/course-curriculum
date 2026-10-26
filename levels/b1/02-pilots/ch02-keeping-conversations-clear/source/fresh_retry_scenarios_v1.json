@@ -1,0 +1,132 @@
+{
+  "status": "Authored review supplement; routing into the real player is not implemented or verified.",
+  "critical_retry": {
+    "id": "B1-C02-RETRY-01",
+    "source_failure": "B1-C02-L05-S03",
+    "stimulus": "This is Alex. About Monday: I mean Monday 1 June, not 25 May. Collect the empty boxes from the library desk after ten. Leave the name cards in the hall. Send me a message before you leave home.",
+    "question": "What is the corrected collection plan?",
+    "options": [
+      {
+        "text": "Message Alex before leaving home, then collect empty boxes from the library desk after ten on Monday 1 June.",
+        "correct": true,
+        "feedback": "Object, place, date, time and message order match."
+      },
+      {
+        "text": "Collect name cards from the hall after ten on 25 May, then message Alex.",
+        "correct": false,
+        "feedback": "Follow the corrected June date, empty boxes and message-before-leaving order."
+      },
+      {
+        "text": "Collect empty boxes from the library desk before ten on 1 June, then message Alex.",
+        "correct": false,
+        "feedback": "Collection is after ten; message Alex before leaving home."
+      }
+    ],
+    "critical": true
+  },
+  "conversation_retry": {
+    "id": "B1-C02-RETRY-02",
+    "source_failure": "essential conversation move missing",
+    "situation": "A new collection plan with a different object, place and time.",
+    "partner_private_facts": {
+      "object": "old posters",
+      "place": "library desk",
+      "date": "Tuesday 2 June",
+      "time": "after twelve"
+    },
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please collect them on Tuesday.",
+        "audio": {
+          "text": "Please collect them on Tuesday.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "ask which object",
+          "required": true,
+          "accepted": [
+            "(What|Which things) (should|can) I collect?",
+            "What do you mean by them?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One model: **What should I collect?**. Other clear wording can also work; these are limited practice patterns.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "The old posters, not the new ones.",
+        "audio": {
+          "text": "The old posters, not the new ones.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "ask where",
+          "required": true,
+          "accepted": [
+            "Where (can|should) I collect (them|the posters)?",
+            "Could you tell me where (they are|the posters are)?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One model: **Where can I collect them?**. Other clear wording can also work; these are limited practice patterns.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "At the library desk.",
+        "audio": {
+          "text": "At the library desk.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "ask exact date and time",
+          "required": true,
+          "accepted": [
+            "(Which|What) date and [what] time [do you mean]?",
+            "Could you tell me (the|which) date and [the] time?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One model: **Which date and time do you mean?**. Other clear wording can also work; these are limited practice patterns.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Tuesday 2 June, after twelve.",
+        "audio": {
+          "text": "Tuesday 2 June, after twelve.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "confirm all details",
+          "required": true,
+          "accepted": [
+            "[So] [I should] collect [the] old posters (at|from) the library desk after (twelve|12) on Tuesday (2|the second) June."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One model: **So I should collect the old posters from the library desk after twelve on Tuesday 2 June.**. Other clear wording can also work; these are limited practice patterns.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Exactly.",
+        "audio": {
+          "text": "Exactly.",
+          "speaker": "maya"
+        }
+      }
+    ]
+  },
+  "policy": "After a focus card, present the relevant fresh variant without earlier model answers. Keep independent, replay-only, keyword, frame/model and human-reviewed evidence separate. Do not merge supported answers into an independent pass."
+}

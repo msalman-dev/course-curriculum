@@ -3430,3 +3430,12 @@ Once approved and locked:
 The canonical syllabus defines **what the learner must be able to do**.
 
 Pilot lesson design will define **how the product teaches them to do it**.
+
+
+## Working revision — C02–C04, 25 October 2026
+
+English A1 remains reopened. C02 retains five lessons for origin, city/language, reciprocal questions, third-person reference and transfer; two prompts now specify the intended communicative task. C04 retains six lessons for distinct repair functions; its checkpoint uses an unfamiliar word rather than repeating a taught definition.
+
+C03 now has **seven lessons**, because name spelling needs explicit teaching before email/repair tasks. Display order is L02 numbers → L01 age → L07 name spelling → L03 phone → L04 email → L05 integration → L06 checkpoint. IDs remain stable; positions and the chapter lesson array define the sequence. The L02 number system no longer assumes the age-question grammar it is preparing learners for. The added spelling lesson provides an alphabet reference, focused M/N and E/I contrasts, short-name input/practice/correction, and a personal-name transfer task. The checkpoint uses a fixed invented profile so its scripted phone error is meaningful.
+
+The earlier import mirror had only five C03 lessons, omitting active L02. It is now synchronised to all seven by stable ID with an explicit migration record. Import order, matcher and live scoring remain unverified. See `00-project/reviews/2026-10-25-review-and-b1-c02/` from the curriculum root.

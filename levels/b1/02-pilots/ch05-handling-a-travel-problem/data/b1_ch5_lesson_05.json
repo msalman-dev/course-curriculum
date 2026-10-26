@@ -1,0 +1,219 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L05",
+  "chapter_id": "B1-C05",
+  "position": 5,
+  "kind": "lesson",
+  "title": "At the Replacement-Service Desk",
+  "learner_promise": "Evaluate an offered route and confirm the final arrangement",
+  "micro_objective": "Evaluate an offered route and confirm the final arrangement",
+  "estimated_minutes": 17,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Evaluate an offered route and confirm the final arrangement",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Getting There Despite a Change",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "At the Replacement-Service Desk",
+      "subtitle": "Reach an agreement that is both clear and feasible.",
+      "id": "B1-C05-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Your new booking card",
+      "explanation": "Booking LD315: cancelled coach to Hillport; required arrival by 17:00; extra budget £9. Offered coach arrives 17:25 for £0; train arrives 16:45 for £7. Train leaves from platform 2. The agent can transfer this booking to the train.",
+      "note": "",
+      "id": "B1-C05-L05-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "What must the traveller check before accepting?",
+      "options": [
+        {
+          "text": "Arrival deadline, extra cost, ticket transfer and departure place.",
+          "correct": true,
+          "feedback": "All four affect whether the offered remedy can be used."
+        },
+        {
+          "text": "Only the cheapest price.",
+          "correct": false,
+          "feedback": "A free route may arrive too late."
+        },
+        {
+          "text": "Only the number of passengers on the old coach.",
+          "correct": false,
+          "feedback": "That does not establish a usable replacement."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L05-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A usable replacement",
+      "situation": "Use the LD315 card. The agent initially repeats the wrong platform.",
+      "goal": "Explain the constraint, choose, check the error and confirm.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "The coach arrives at seventeen twenty-five.",
+          "audio": {
+            "text": "The coach arrives at seventeen twenty-five.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state why it fails",
+            "required": true,
+            "accepted": [
+              "That is too late [I need to arrive by (17 00|17:00|five)].",
+              "I need to arrive by (17 00|17:00|five)."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I need to arrive by five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The train arrives at sixteen forty-five for seven pounds extra.",
+          "audio": {
+            "text": "The train arrives at sixteen forty-five for seven pounds extra.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "request the feasible option",
+            "required": true,
+            "accepted": [
+              "Could I take (the|that) train [please]?",
+              "Would it be possible to (take|change to) (the|that) train?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Could I take that train, please?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes. Your ticket covers it. Go to platform three.",
+          "audio": {
+            "text": "Yes. Your ticket covers it. Go to platform three.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "clarify conflicting platform",
+            "required": true,
+            "accepted": [
+              "Do you mean platform two [not three]?",
+              "My (card|note) says platform two [is that right]?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Do you mean platform two, not three?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "You’re right: platform two. The extra payment is seven pounds.",
+          "audio": {
+            "text": "You’re right: platform two. The extra payment is seven pounds.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the replacement",
+            "required": true,
+            "accepted": [
+              "[So] [the] train [from platform two] arrives at (16 45|16:45|four forty five) [and costs seven pounds extra].",
+              "[So] platform two [and] seven pounds extra [arriving at four forty five]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **So the train from platform two arrives at four forty-five and costs seven pounds extra.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C05-L05-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Try a genuinely unprepared desk exchange",
+      "prompt": "With a partner, create a new arrival deadline and budget. The agent proposes two routes and changes one detail. Request a feasible remedy, clarify and confirm.",
+      "stimulus": {
+        "text": "Use fictional journeys and costs. The agent should not show the final answer before the traveller asks."
+      },
+      "secondary_text": "Self/teacher review: respond to the actual offer; budget/arrival both respected; clarify changed detail; confirm route/time/cost/ticket use. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No single script. The final agreement must fit the partner’s supplied constraints, or clearly state that no offered route fits.",
+      "review_criteria": [
+        "respond to the actual offer",
+        "budget/arrival both respected",
+        "clarify changed detail",
+        "confirm route/time/cost/ticket use"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L05-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

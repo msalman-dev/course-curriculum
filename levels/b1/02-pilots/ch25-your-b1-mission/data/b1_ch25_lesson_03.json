@@ -1,0 +1,251 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C25-L03",
+  "chapter_id": "B1-C25",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Handling the Change with the Team",
+  "learner_promise": "Clarify a disruption, suggest alternatives and agree on responsibilities",
+  "micro_objective": "Clarify a disruption, suggest alternatives and agree on responsibilities",
+  "estimated_minutes": 20,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Clarify a disruption, suggest alternatives and agree on responsibilities",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Explaining the Decision to Others",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Mission: Handle the Change",
+      "subtitle": "Clarify the new message, revise the schedule and assign the work.",
+      "id": "B1-C25-L03-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Initial team card",
+      "explanation": "Venue A is chosen at £34 upfront within £36. Original booking windowSaturday 14:00–16:00. Reading one hour, craft one hour, two helpers each; no gap needed. Maya and Alex available14:00–17:00. Sam available14:00–16:00. All three can work consecutive hours. An old invitation already names14:00; a revised one will be needed if time changes.",
+      "note": "",
+      "id": "B1-C25-L03-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which two details in the voice message require action or clarification?",
+      "options": [
+        {
+          "text": "The room window moves to 15:00–17:00, and it is unclear which list to send.",
+          "correct": true,
+          "feedback": "The schedule changes and it has two possible referents."
+        },
+        {
+          "text": "The fee automatically doubles and access disappears.",
+          "correct": false,
+          "feedback": "Neither change is stated."
+        },
+        {
+          "text": "The old14:00 start is still confirmed.",
+          "correct": false,
+          "feedback": "The message replaces the window."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Venue A update for this fictional mission: the room is now available Saturday from three to five, instead of two to four. The fee and deposit are unchanged. Please send it by Friday noon. The thread has both an equipment list and a participant list, so ask which list is meant before passing on that part.",
+          "speaker": "narrator"
+        }
+      },
+      "id": "B1-C25-L03-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Clarify and reallocate",
+      "situation": "Use the initial card and new message; Maya supplies the list clarification.",
+      "goal": "Resolve the ambiguity, fit both hours, and confirm responsibility.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What do you need to check in the message?",
+          "audio": {
+            "text": "What do you need to check in the message?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "clarify changing message",
+            "required": true,
+            "accepted": [
+              "Do you mean the equipment list or the participant list?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Do you mean the equipment list or the participant list?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The participant list, by Friday noon. Can both sessions still run?",
+          "audio": {
+            "text": "The participant list, by Friday noon. Can both sessions still run?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "revise feasible sequence",
+            "required": true,
+            "accepted": [
+              "Reading can run from three to four and craft from four to five."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Reading can run from three to four, and craft from four to five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Sam leaves at four. Who covers the later hour?",
+          "audio": {
+            "text": "Sam leaves at four. Who covers the later hour?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "adapt to actual availability",
+            "required": true,
+            "accepted": [
+              "Maya and Alex can cover craft from four to five [as well as reading]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Maya and Alex can cover craft from four to five as well as reading.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Who will send the list and update the invitation?",
+          "audio": {
+            "text": "Who will send the list and update the invitation?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "offer concrete responsibility",
+            "required": true,
+            "accepted": [
+              "I’ll send the participant list by Friday noon and update the invitation [to three to five]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ll send the participant list by Friday noon and update the invitation to three to five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C25-L03-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write the revised action list",
+      "prompt": "Record the new room window, session allocation, person/task/deadline and what stays unchanged.",
+      "stimulus": {
+        "text": "Maya and Alex work both hours. Preserve the fee/deposit/access; old invitation needs replacement."
+      },
+      "secondary_text": "Self/teacher review: 15:00–16:00 reading/16:00–17:00 craft; Maya/Alex both hours;Sam leaves16:00; participant listFriday 12:00; invitation revised; £34/access unchanged. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "The room window is nowSaturday 15:00–17:00. Reading runs15:00–16:00 and craft16:00–17:00; Maya and Alex cover both, since Sam leaves at 16:00. I’ll send the participant list by Friday noon and replace the old14:00 invitation. The £34 upfront total and step-free access are unchanged.",
+      "review_criteria": [
+        "15:00–16:00 reading/16:00–17:00 craft",
+        "Maya/Alex both hours;Sam leaves16:00",
+        "participant listFriday 12:00",
+        "invitation revised",
+        "£34/access unchanged"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C25-L03-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Handle a parallel service obstacle",
+      "prompt": "Partner gives a separate fictional projector offer: needed by Friday 15:00, extra fee≤£3; freeSaturday replacement orFriday 11:00 for £2. Reject the late offer and confirm the feasible remedy; then ask about one missing collection detail.",
+      "stimulus": {
+        "text": "Do not reopen the venue choice or invent a completed refund."
+      },
+      "secondary_text": "Self/teacher review: deadline/fee respected; reasoned refusal; Friday 11:00/£2 accepted; missing detail clarified. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. This separate remedy task checks transfer beyond the rehearsal’s room-change problem.",
+      "review_criteria": [
+        "deadline/fee respected",
+        "reasoned refusal",
+        "Friday 11:00/£2 accepted",
+        "missing detail clarified"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C25-L03-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

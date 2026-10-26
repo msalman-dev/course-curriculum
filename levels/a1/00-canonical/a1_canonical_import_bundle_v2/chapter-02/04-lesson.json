@@ -5,7 +5,7 @@
   "position": 4,
   "kind": "lesson",
   "title": "Talking About Another Person",
-  "learner_promise": "Learn to say where another person is from and say their nationality.",
+  "learner_promise": "Learn to say where another person is from and give a simple nationality.",
   "micro_objective": "Use he/she + is to give a simple origin or nationality fact about another person.",
   "estimated_minutes": 8,
   "support_range": [
@@ -17,12 +17,11 @@
       "He is from...",
       "She is from...",
       "He's...",
-      "She's..."
-    ],
-    "exposure": [
+      "She's...",
       "Egyptian",
       "Brazilian"
-    ]
+    ],
+    "exposure": []
   },
   "recycled_language": [
     "I'm from...",
@@ -32,7 +31,7 @@
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can give a simple fact about where another person is from or their nationality.",
+    "ability": "You can say where another person is from and give a simple nationality.",
     "recap": [
       "He is from...",
       "She is from...",
@@ -112,7 +111,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Which sentence talks about Maya?",
+      "prompt": "You are telling Leo about Maya. Which sentence fits?",
       "options": [
         {
           "text": "She is from Egypt.",
@@ -142,22 +141,24 @@
       "critical": false,
       "cta": "Continue",
       "title": "He or she?",
-      "left": {
-        "label": "Maya",
-        "text": "She is from Egypt.",
-        "audio": {
+      "items": [
+        {
+          "label": "Maya",
           "text": "She is from Egypt.",
-          "speaker": "narrator"
-        }
-      },
-      "right": {
-        "label": "Leo",
-        "text": "He is from Brazil.",
-        "audio": {
+          "audio": {
+            "text": "She is from Egypt.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Leo",
           "text": "He is from Brazil.",
-          "speaker": "narrator"
+          "audio": {
+            "text": "He is from Brazil.",
+            "speaker": "narrator"
+          }
         }
-      },
+      ],
       "note": "Use **she** for Maya and **he** for Leo."
     },
     {
@@ -371,7 +372,7 @@
       "title": "Talk about Leo",
       "situation": "Leo is from Brazil.",
       "partner": null,
-      "prompt": "Say Leo's nationality.",
+      "prompt": "Leo is from Brazil. Say the nationality.",
       "support": {
         "kind": "frame",
         "text": "He's ___."

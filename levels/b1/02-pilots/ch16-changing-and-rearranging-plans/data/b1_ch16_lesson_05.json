@@ -1,0 +1,411 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C16-L05",
+  "chapter_id": "B1-C16",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Rearranging a Different Event",
+  "learner_promise": "Respond to a new scheduling obstacle and confirm a feasible revised plan",
+  "micro_objective": "Respond to a new scheduling obstacle and confirm a feasible revised plan",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Respond to a new scheduling obstacle and confirm a feasible revised plan",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Comparing Customs Respectfully",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "Rearranging a Different Event",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C16-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which sentence is a preference rather than confirmed booking?",
+      "options": [
+        {
+          "text": "I’d rather meet on Friday.",
+          "correct": true,
+          "feedback": "It states what the speaker prefers."
+        },
+        {
+          "text": "Staff have confirmed Room5 for Friday 18:00.",
+          "correct": false,
+          "feedback": "That reports confirmation."
+        },
+        {
+          "text": "The meeting is booked for Friday 18:00.",
+          "correct": false,
+          "feedback": "That states a booking."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C16-L05-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which revised time fits both people and the room?",
+      "options": [
+        {
+          "text": "Saturday 14:00–15:00.",
+          "correct": true,
+          "feedback": "Both are available and the room is free."
+        },
+        {
+          "text": "Saturday 10:00–11:00.",
+          "correct": false,
+          "feedback": "Nora works until noon."
+        },
+        {
+          "text": "Sunday 15:00–16:00.",
+          "correct": false,
+          "feedback": "The room is occupied then."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this new club plan, Nora works on Saturday until noon. Sami must leave on Saturday at four. Both are free on Sunday afternoon, but the only room is occupied then. On Saturday the room is free from two to three. That is the available one-hour slot for both people.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C16-L05-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Prefer a base verb after rather",
+      "prompt": "Complete: “We’d rather ___ (meet) on Saturday.”",
+      "accepted": [
+        "meet"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **meet**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C16-L05-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Room availability has not been checked. Which confirmation is honest?",
+      "options": [
+        {
+          "text": "Saturday 14:00 works for us; I’ll check the room before confirming the booking.",
+          "correct": true,
+          "feedback": "The wording separates agreement on time from booking."
+        },
+        {
+          "text": "The room must be booked because we prefer it.",
+          "correct": false,
+          "feedback": "Preference does not establish a booking."
+        },
+        {
+          "text": "Nobody needs to know the new time.",
+          "correct": false,
+          "feedback": "The change needs clear communication."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C16-L05-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C16-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C16-L05-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A different event clash",
+      "scenario_id": "B1-C16-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C16-L05-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Confirm a fresh arrangement",
+      "prompt": "Write a revised invitation and name the outstanding action.",
+      "stimulus": {
+        "text": "Old Monday 18:00 replaced by Tuesday 17:00–18:00; both people agree; Room7 confirmed by staff; you cancel Monday, Lina brings materials; apologise for change."
+      },
+      "secondary_text": "Self/teacher review: old/new time clear; Room7 confirmed; cancel/material responsibility correct; appropriate apology. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Sorry for the change. We are now meeting Tuesday 17:00–18:00 in Room7 instead of Monday 18:00. Staff have confirmed the room. I’ll cancel Monday’s booking; Lina will bring the materials. Please reply if this causes a problem.",
+      "review_criteria": [
+        "old/new time clear",
+        "Room7 confirmed",
+        "cancel/material responsibility correct",
+        "appropriate apology"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C16-L05-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Rearrange without a script",
+      "prompt": "Partner supplies a new event, calendars and later restriction. Explain the change, negotiate, and confirm what is agreed versus pending.",
+      "stimulus": {
+        "text": "Use only supplied availability."
+      },
+      "secondary_text": "Self/teacher review: impact acknowledged; new restriction respected; feasible shared option or honest unresolved status; time/place/actions clear. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. Keep the final confirmation as a separate writing artifact.",
+      "review_criteria": [
+        "impact acknowledged",
+        "new restriction respected",
+        "feasible shared option or honest unresolved status",
+        "time/place/actions clear"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C16-L05-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C16-SC-01",
+      "title": "A different event clash",
+      "situation": "You arranged Thursday 17:00 practice; your new shift is16:00–18:00 Thursday. You and Maya are free Friday 18:00–19:00. Saturday 10:00–11:00 initially appears possible. Neither room checked. You can check a Friday room; Maya can bring the key.",
+      "learner_role": "The person requesting a change.",
+      "goal": "Explain/apologise, respond to a newly revealed Saturday clash, and keep booking tentative.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Why do we need to change Thursday?",
+          "audio": {
+            "text": "Why do we need to change Thursday?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain clash and acknowledge impact",
+            "required": true,
+            "accepted": [
+              "I’m sorry my shift is from four to six on Thursday so I can’t meet at five."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’m sorry, my shift is from four to six on Thursday, so I can’t meet at five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I’ve just learned I have to work on Saturday morning. Friday evening is still free.",
+          "audio": {
+            "text": "I’ve just learned I have to work on Saturday morning. Friday evening is still free.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "offer feasible alternative",
+            "required": true,
+            "accepted": [
+              "Could we move it to Friday from six to seven?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Could we move it to Friday from six to seven?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "That time works. Is a room booked?",
+          "audio": {
+            "text": "That time works. Is a room booked?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve pending status and task",
+            "required": true,
+            "accepted": [
+              "Not yet I’ll check the room [and confirm] [you can bring the key]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Not yet. I’ll check the room and confirm. You can bring the key.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "explain clash and acknowledge impact",
+        "offer feasible alternative",
+        "preserve pending status and task"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C16-L05-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C16-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C16-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C16-L05-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C16-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C16-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C16-L05-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "explain clash and acknowledge impact"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

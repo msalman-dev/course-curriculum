@@ -15,7 +15,7 @@
   "target_language": {
     "core": [],
     "exposure": [
-      "haven't recorded it yet"
+      "there is no recording"
     ]
   },
   "recycled_language": [
@@ -104,25 +104,25 @@
       "prompt": "Listen to Tariq. Which summary is accurate?",
       "stimulus": {
         "audio": {
-          "text": "I'm preparing a short interview with a retired coach about the local basketball team. I haven't recorded it yet because he was away this week. We plan to meet on Saturday.",
+          "text": "I'm preparing a short interview with a retired coach about the local basketball team. The coach was away this week, so there is no recording. We plan to meet on Saturday.",
           "speaker": "tariq"
         }
       },
       "options": [
         {
-          "text": "He plans to interview the coach on Saturday; he hasn't recorded it yet.",
+          "text": "He plans to interview the coach on Saturday; there is no recording.",
           "correct": true,
           "feedback": "Correct. You told a planned interview apart from a finished recording."
         },
         {
           "text": "He recorded the coach's interview last Saturday.",
           "correct": false,
-          "feedback": "The key words were **haven't recorded it yet** and **plan to meet**: the interview is still planned."
+          "feedback": "The key words were **there is no recording** and **plan to meet**: the interview is still planned."
         },
         {
           "text": "The coach refused to talk about the team.",
           "correct": false,
-          "feedback": "The coach was away, not refusing. Tariq **hasn't recorded it yet** and **plans to meet** on Saturday."
+          "feedback": "The coach was away, not refusing. Tariq **has no recording** and **plans to meet** on Saturday."
         }
       ],
       "transcript_after": true,
@@ -215,9 +215,71 @@
       "support_level": "S5",
       "scored": true,
       "critical": false,
-      "cta": "See results",
+      "cta": "Continue",
       "authoring_note": "Source: B1-C01-L07 S06 (B1 C01 pilot v0.1).",
       "scenario_id": "B1-C01-AI-02"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Independent follow-up message",
+      "prompt": "After a first conversation, write a short follow-up that refers to one detail, shares a related interest and asks a relevant next question.",
+      "stimulus": {
+        "text": "Fresh fictional conversation notes: Maya is new to the reading club, enjoys drawing and started last year. You enjoy illustrated stories. You would like to suggest meeting at the librarySaturday11:00, but no arrangement has been agreed."
+      },
+      "secondary_text": "Self/teacher review: one supplied detail used accurately; your related interest connected; relevant follow-up/invitation; suggestion not falsely confirmed; friendly opening/close. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hi Maya, it was nice talking at the reading club. You mentioned that you started drawing last year. I enjoy illustrated stories, so I’d like to hear what you like drawing. Would you like to meet at the library onSaturday at eleven? Let me know whether that works for you.",
+      "review_criteria": [
+        "one supplied detail used accurately",
+        "your related interest connected",
+        "relevant follow-up/invitation",
+        "suggestion not falsely confirmed",
+        "friendly opening/close"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C01-L07-S08",
+      "scored": false,
+      "critical": false,
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Independent first conversation",
+      "prompt": "Partner takes a new club-member role and supplies a new interest only after you ask an opening question. Maintain a conversation through reactions, relevant follow-ups, a short personal contribution and a natural close.",
+      "stimulus": {
+        "text": "Partner chooses a different hobby and reason from the earlier scripts. If a detail is unclear, ask instead of guessing. Review the recording or partner note; there is no automatic analytic grade."
+      },
+      "secondary_text": "Self/teacher review: relevant open question; follows new information; meaningful reaction; connected personal contribution; clarification if needed; natural close; support used recorded. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. Collect this performance separately from the scripted checkpoint, with human or valid analytic review.",
+      "review_criteria": [
+        "relevant open question",
+        "follows new information",
+        "meaningful reaction",
+        "connected personal contribution",
+        "clarification if needed",
+        "natural close",
+        "support used recorded"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C01-L07-S09",
+      "scored": false,
+      "critical": false,
+      "support_level": "S0",
+      "cta": "Finish lesson"
     }
   ],
   "ai_scenarios": [
@@ -226,7 +288,7 @@
       "mode": "checkpoint",
       "band": "B1-Early",
       "title": "Meet Tariq at the language exchange",
-      "situation": "A free public-library language exchange. Tariq is a new visitor who listens to community sports podcasts and is preparing his own short interview with a retired coach about the local basketball team. He hasn't recorded it yet. You have never met.",
+      "situation": "A free public-library language exchange. Tariq is a new visitor who listens to community sports podcasts and is preparing his own short interview with a retired coach about the local basketball team. There is no recording. You have never met.",
       "learner_role": "A visitor at the language exchange. Real or invented personal details are fine.",
       "goal": "Ask two relevant follow-up questions, react to Tariq's news, share something about yourself and close naturally when he has to go.",
       "characters": [
@@ -599,11 +661,12 @@
           "trigger": {
             "critical_screen": "B1-C01-L07-S03"
           },
-          "focus_card": "Planned vs finished: haven't recorded it yet + plan to meet = still planned.",
+          "focus_card": "Planned vs finished: there is no recording + plan to meet = still planned.",
           "retry": "micro",
           "cta": "Practise that skill"
         }
       ]
     }
-  }
+  },
+  "independent_evidence_note": "These two artifacts are separate from the historical five-component scripted score. Self/teacher or valid analytic review pending."
 }

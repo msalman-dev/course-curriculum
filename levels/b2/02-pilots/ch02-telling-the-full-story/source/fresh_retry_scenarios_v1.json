@@ -1,0 +1,116 @@
+{
+  "status": "Authored retry supplement;delivery/routing unimplemented.",
+  "critical_retry": {
+    "id": "B2-C02-RETRY-01",
+    "failure_screen": "B2-C02-L07-S03",
+    "stimulus_audio": {
+      "text": "For this new preparation case,the group started checking at seven thirty and continued until a scanner stopped at eight thirty.By then,nine of fifteen forms were complete.They were going to scan the rest,but used a handwritten list instead.The source does not identify the scanner problem’s cause.",
+      "speaker": "narrator"
+    },
+    "question": "Which account fits?",
+    "options": [
+      {
+        "text": "One hour ofprior checking;nine of15 complete;handwritten list replaced the scan.",
+        "correct": true,
+        "feedback": "Duration,result and changed intention are preserved."
+      },
+      {
+        "text": "One hour proves all15 forms were complete.",
+        "correct": false,
+        "feedback": "Six remained."
+      },
+      {
+        "text": "A named person deliberately broke the scanner.",
+        "correct": false,
+        "feedback": "No such cause is given."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B2-C02-RETRY-02",
+    "fact_card": "Newcase:NoorbookedhallMonday;Fridaycheckingbegan13:00;interrupted14:00;8of12complete;plannedrecordedintroductionreplacedbylive;opened14:20insteadof14:15;causeunknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: duration.",
+        "audio": {
+          "text": "Please explain: duration.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "duration",
+          "required": true,
+          "accepted": [
+            "They had been checking for an hour before the interruption."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **They had been checking for an hour before the interruption.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: result.",
+        "audio": {
+          "text": "Please explain: result.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "result",
+          "required": true,
+          "accepted": [
+            "Eight of twelve forms were complete and four remained."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Eight of twelve forms were complete and four remained.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: plan/result.",
+        "audio": {
+          "text": "Please explain: plan/result.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "plan/result",
+          "required": true,
+          "accepted": [
+            "They were going to use a recording but gave a live introduction and opened five minutes late."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **They were going to use a recording but gave a live introduction and opened five minutes late.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: limit.",
+        "audio": {
+          "text": "Please explain: limit.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "limit",
+          "required": true,
+          "accepted": [
+            "The source does not identify the cause."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The source does not identify the cause.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New source evidence after focused practice;record support separately;do not claim implemented score merging."
+}

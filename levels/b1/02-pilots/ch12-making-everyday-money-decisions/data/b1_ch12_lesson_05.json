@@ -1,0 +1,346 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C12-L05",
+  "chapter_id": "B1-C12",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Asking About the Documents I Need",
+  "learner_promise": "Ask a service desk which documents are required, clarify an alternative and confirm the next action",
+  "micro_objective": "Ask a service desk which documents are required, clarify an alternative and confirm the next action",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "proof of address / identification / form",
+      "clarify required document and accepted alternative"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Ask a service desk which documents are required, clarify an alternative and confirm the next action",
+    "recap": [
+      "proof of address / identification / form",
+      "clarify required document and accepted alternative"
+    ],
+    "next_preview": "Next: Writing a Decision Note",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Asking About the Documents I Need",
+      "subtitle": "Confirm the document requirement from the actual source.",
+      "id": "B1-C12-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "A fictional service desk",
+      "instruction": "Use invented document names and do not send personal documents.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Could you tell me which documents I need for this practice application?",
+          "audio": {
+            "text": "Could you tell me which documents I need for this practice application?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "An identification card and proof of address. A recent bill is accepted as proof of address.",
+          "audio": {
+            "text": "An identification card and proof of address. A recent bill is accepted as proof of address.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I don’t have a recent bill. Is another document accepted?",
+          "audio": {
+            "text": "I don’t have a recent bill. Is another document accepted?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "For this fictional service, a recent tenancy letter is accepted instead.",
+          "audio": {
+            "text": "For this fictional service, a recent tenancy letter is accepted instead.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Do I need to send the original?",
+          "audio": {
+            "text": "Do I need to send the original?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No. Bring copies of the identification and the accepted address document with the completed form to the desk on Tuesday.",
+          "audio": {
+            "text": "No. Bring copies of the identification and the accepted address document with the completed form to the desk on Tuesday.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "So, an identification copy, a recent tenancy letter as proof of address, and the completed form on Tuesday?",
+          "audio": {
+            "text": "So, an identification copy, a recent tenancy letter as proof of address, and the completed form on Tuesday?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Exactly.",
+          "audio": {
+            "text": "Exactly.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "id": "B1-C12-L05-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Target the missing requirement",
+      "phrases": [
+        {
+          "text": "Please fill in the form.",
+          "audio": {
+            "text": "Please fill in the form.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Which documents are required?",
+          "audio": {
+            "text": "Which documents are required?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "What counts as proof of address?",
+          "audio": {
+            "text": "What counts as proof of address?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Is another document accepted?",
+          "audio": {
+            "text": "Is another document accepted?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Do I need the original or a copy?",
+          "audio": {
+            "text": "Do I need the original or a copy?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Where should I bring the completed form?",
+          "audio": {
+            "text": "Where should I bring the completed form?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Identification confirms who the applicant is in this source. Proof of address is a document showing an address accepted by this fictional service. A form is a set of fields/questions to complete. Fill in a form means complete its fields. Requirements vary; only the stated alternatives apply to this task.",
+      "id": "B1-C12-L05-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "What is the accepted alternative to the bill in this source?",
+      "options": [
+        {
+          "text": "A recent tenancy letter.",
+          "correct": true,
+          "feedback": "The desk explicitly accepts it."
+        },
+        {
+          "text": "Any unrelated photo.",
+          "correct": false,
+          "feedback": "That alternative is not supplied."
+        },
+        {
+          "text": "Nothing, because proof of address is optional.",
+          "correct": false,
+          "feedback": "Proof of address is required here."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C12-L05-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Embedded-question order",
+      "prompt": "Rewrite: “Could you tell me which documents do I need?”",
+      "accepted": [
+        "Could you tell me which documents I need?"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **Could you tell me which documents I need?**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C12-L05-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which detail must be confirmed rather than assumed?",
+      "options": [
+        {
+          "text": "Whether an original or a copy is needed.",
+          "correct": true,
+          "feedback": "The caller asks and the desk specifies a copy."
+        },
+        {
+          "text": "That all services have identical rules.",
+          "correct": false,
+          "feedback": "The task supplies one fictional service’s rule."
+        },
+        {
+          "text": "That optional means forbidden.",
+          "correct": false,
+          "feedback": "That confuses the rule meanings."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C12-L05-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A different document enquiry",
+      "situation": "New fictional desk: identification plus a course-enrolment letter; copies accepted; completed form due Friday at two.",
+      "goal": "Ask requirement and confirm the next action.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What do you need to know?",
+          "audio": {
+            "text": "What do you need to know?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask document requirement",
+            "required": true,
+            "accepted": [
+              "Please fill in the form.",
+              "Which documents are required?",
+              "Could you tell me which documents I need?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Which documents are required?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Identification and a course-enrolment letter. Copies are accepted; bring the completed form before Friday at two.",
+          "audio": {
+            "text": "Identification and a course-enrolment letter. Copies are accepted; bring the completed form before Friday at two.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm action and deadline",
+            "required": true,
+            "accepted": [
+              "I need to bring copies [of identification and the course-enrolment letter] [with the completed form] before Friday at two."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I need to bring copies with the completed form before Friday at two.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C12-L05-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a plain service enquiry",
+      "prompt": "Write a short formal message asking which documents, whether copies are accepted and how to submit the form.",
+      "stimulus": {
+        "text": "Use a fictional application and invented details only. Do not assume a real institution follows these rules."
+      },
+      "secondary_text": "Self/teacher review: purpose explicit; specific questions not vague request; appropriate opening/close; no invented requirement. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hello, I’m writing about the practice course application. Could you tell me which documents are required, whether copies are accepted and where I should submit the completed form? Thank you for your help.",
+      "review_criteria": [
+        "purpose explicit",
+        "specific questions not vague request",
+        "appropriate opening/close",
+        "no invented requirement"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C12-L05-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "status": "Authored supplement; production retry routing/delivery pending.",
+  "critical_retry": {
+    "id": "B1-C16-RETRY-01",
+    "failure_screen": "B1-C16-L05-S03",
+    "stimulus_audio": {
+      "text": "For this new rehearsal, Lina works Friday until five and Omar must leave Friday at eight. Saturday is free for both, but no room is available then. On Friday, the room is available from six to seven. Staff have confirmed that slot.",
+      "speaker": "narrator"
+    },
+    "question": "Which one-hour slot is feasible and room-confirmed?",
+    "options": [
+      {
+        "text": "Friday18:00–19:00.",
+        "correct": true,
+        "feedback": "It meets both calendars and the room update."
+      },
+      {
+        "text": "Friday16:00–17:00.",
+        "correct": false,
+        "feedback": "Lina is working then."
+      },
+      {
+        "text": "Saturday18:00–19:00.",
+        "correct": false,
+        "feedback": "No room is available Saturday."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C16-RETRY-02",
+    "fact_card": "New event: old Monday16:00 conflicts with your new shift15:00–17:00. Both free Tuesday18:00–19:00; Wednesday initially possible. Room unchecked. Partner later reveals Wednesday unavailable.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Why change Monday?",
+        "audio": {
+          "text": "Why change Monday?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "I’m sorry my shift is from three to five so I can’t meet at four."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’m sorry my shift is from three to five so I can’t meet at four.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Wednesday is no longer possible, but Tuesday evening works.",
+        "audio": {
+          "text": "Wednesday is no longer possible, but Tuesday evening works.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "Could we move it to Tuesday from six to seven?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Could we move it to Tuesday from six to seven?**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Is the room booked?",
+        "audio": {
+          "text": "Is the room booked?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Not yet I’ll check and confirm the room."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Not yet I’ll check and confirm the room.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Target the failed skill using new facts; retain support-used evidence separately from independent transfer."
+}

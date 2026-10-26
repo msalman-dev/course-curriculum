@@ -1,0 +1,436 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C12-L08",
+  "chapter_id": "B1-C12",
+  "position": 8,
+  "kind": "checkpoint",
+  "title": "A New Spending Decision",
+  "learner_promise": "Justify an unfamiliar budget choice and explain an imagined alternative",
+  "micro_objective": "Justify an unfamiliar budget choice and explain an imagined alternative",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Justify an unfamiliar budget choice and explain an imagined alternative",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Resolving a Service Complaint",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "A New Spending Decision",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C12-L08-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which cost repeats each month?",
+      "options": [
+        {
+          "text": "The monthly fee.",
+          "correct": true,
+          "feedback": "It is recurring."
+        },
+        {
+          "text": "A one-off setup payment.",
+          "correct": false,
+          "feedback": "One-off means it happens once."
+        },
+        {
+          "text": "Every deposit automatically repeats monthly.",
+          "correct": false,
+          "feedback": "The supplied terms determine a deposit, and it is not automatically a monthly fee."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C12-L08-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which offer fits the stated first-month limit?",
+      "options": [
+        {
+          "text": "A: £11 monthly plus £4 setup = £15.",
+          "correct": true,
+          "feedback": "£15 is within the £17 limit."
+        },
+        {
+          "text": "B: £8 monthly plus £24 setup = £32.",
+          "correct": false,
+          "feedback": "£32 exceeds £17."
+        },
+        {
+          "text": "Both because each monthly fee is below £17.",
+          "correct": false,
+          "feedback": "That ignores setup cost."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this new practice choice, seventeen pounds is available in the first month. Offer A has an eleven-pound monthly fee and a four-pound one-off setup payment. Offer B has an eight-pound monthly fee and a twenty-four-pound setup payment. Both require the setup and first monthly fee at the start.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C12-L08-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "An imagined result",
+      "prompt": "Complete: “If I had more money, I ___ choose the longer course.”",
+      "accepted": [
+        "would"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **would**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C12-L08-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "A desk asks for proof of address, but you lack the named bill. What question targets the gap?",
+      "options": [
+        {
+          "text": "Is another document accepted as proof of address?",
+          "correct": true,
+          "feedback": "It checks a possible alternative instead of assuming one."
+        },
+        {
+          "text": "I will send any unrelated document without asking.",
+          "correct": false,
+          "feedback": "That assumes acceptance."
+        },
+        {
+          "text": "Optional always means forbidden.",
+          "correct": false,
+          "feedback": "That does not address the requirement."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C12-L08-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C12-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C12-L08-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A fresh practice-service decision",
+      "scenario_id": "B1-C12-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C12-L08-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a new decision and enquiry",
+      "prompt": "Use the new card to write a friendly decision note plus one plain formal question.",
+      "stimulus": {
+        "text": "A £9 monthly + £6 setup; B £13 monthly, no setup. First-month funds £14. Both leave cancellation terms unstated."
+      },
+      "secondary_text": "Self/teacher review: A £15 fails/B £13 fits; actual choice versus imagined alternative; missing term requested. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I’d choose B because £13 fits our £14 first-month limit. A costs £15 upfront. If I had more money now, I would compare A’s later monthly fee. Hello, could you confirm the cancellation terms for offer B? Thank you.",
+      "review_criteria": [
+        "A £15 fails/B £13 fits",
+        "actual choice versus imagined alternative",
+        "missing term requested"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C12-L08-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Defend a fresh choice",
+      "prompt": "Partner gives new fictional costs, constraints and one missing term. Compare, ask for clarification, justify a current choice and describe an imagined alternative.",
+      "stimulus": {
+        "text": "Use only the supplied source terms; no banking-product or legal knowledge is required."
+      },
+      "secondary_text": "Self/teacher review: cost scope accurate; conditional meaning appropriate; missing condition checked; alternative supported rather than asserted. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed answer: accept any option that is justified by the actual supplied conditions.",
+      "review_criteria": [
+        "cost scope accurate",
+        "conditional meaning appropriate",
+        "missing condition checked",
+        "alternative supported rather than asserted"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C12-L08-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C12-SC-01",
+      "title": "A fresh practice-service decision",
+      "situation": "New offers: A £14 monthly, £0 setup, six sessions. B £10 monthly plus £22 setup, ten sessions. Available first month £18. Neither offer states cancellation terms. You prefer more sessions but cannot assume extra money exists.",
+      "learner_role": "A learner comparing offers with Maya.",
+      "goal": "Give feasible choice, full cost evidence, imagined alternative and a needed enquiry.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Which offer can we afford in the first month?",
+          "audio": {
+            "text": "Which offer can we afford in the first month?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose feasible offer",
+            "required": true,
+            "accepted": [
+              "[Offer] A [fits].",
+              "We can afford [offer] A."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **We can afford offer A.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Why not B?",
+          "audio": {
+            "text": "Why not B?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "include the setup cost",
+            "required": true,
+            "accepted": [
+              "It costs (thirty two pounds|£32|32) in the first month.",
+              "Ten plus twenty two is thirty two [and we have only eighteen]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **It costs thirty-two pounds in the first month.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What would you do with more upfront money?",
+          "audio": {
+            "text": "What would you do with more upfront money?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give imagined alternative",
+            "required": true,
+            "accepted": [
+              "If I had more upfront money I would consider B.",
+              "I would consider B if I had more upfront money."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **If I had more upfront money, I would consider B.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What is the key missing term we should ask about?",
+          "audio": {
+            "text": "What is the key missing term we should ask about?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask cancellation question",
+            "required": true,
+            "accepted": [
+              "What are the cancellation terms?",
+              "Could you confirm how we can cancel?",
+              "Could you tell me the cancellation condition?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Could you confirm how we can cancel?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "choose feasible offer",
+        "include the setup cost",
+        "give imagined alternative",
+        "ask cancellation question"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C12-L08-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C12-L08-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C12-L08-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C12-L08-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C12-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C12-L08-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C12-L08-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "choose feasible offer"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

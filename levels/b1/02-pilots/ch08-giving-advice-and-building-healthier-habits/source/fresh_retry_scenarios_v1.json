@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and production delivery pending.",
+  "critical_retry": {
+    "id": "B1-C08-RETRY-01",
+    "failure_screen": "B1-C08-L07-S03",
+    "stimulus_audio": {
+      "text": "For this new routine, Thursday morning is busy and the library closes at five. I finish work at six. Thursday evening at home is free, and I want to read one page.",
+      "speaker": "narrator"
+    },
+    "question": "Which option fits?",
+    "options": [
+      {
+        "text": "Read one page at home on Thursday evening.",
+        "correct": true,
+        "feedback": "Both time and place are available."
+      },
+      {
+        "text": "Go to the library after six.",
+        "correct": false,
+        "feedback": "It closes at five."
+      },
+      {
+        "text": "Use the busy Thursday morning.",
+        "correct": false,
+        "feedback": "That slot is not available."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C08-RETRY-02",
+    "fact_card": "Initial practice: Friday lunch and evening free, mornings busy; first suggest Friday lunch. Partner then reveals a new lunch meeting and asks for an evening alternative.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What could I try at lunch on Friday?",
+        "audio": {
+          "text": "What could I try at lunch on Friday?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "suggest initial slot",
+          "required": true,
+          "accepted": [
+            "You could read one page at Friday lunch."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **You could read one page at Friday lunch.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "I now have a meeting then. Friday evening at home is still free.",
+        "audio": {
+          "text": "I now have a meeting then. Friday evening at home is still free.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "adapt to update",
+          "required": true,
+          "accepted": [
+            "You could read one page at home on Friday evening [instead]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **You could read one page at home on Friday evening instead.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "How should I report back?",
+        "audio": {
+          "text": "How should I report back?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "invite feedback",
+          "required": true,
+          "accepted": [
+            "Tell me (how it goes|whether the time works for you)."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Tell me how it goes.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus the failed skill and present new evidence. Keep replay/keyword/model support distinct from independent evidence; do not claim implemented retry merging."
+}

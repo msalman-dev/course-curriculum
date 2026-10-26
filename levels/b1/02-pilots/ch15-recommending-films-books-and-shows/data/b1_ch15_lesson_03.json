@@ -1,0 +1,275 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C15-L03",
+  "chapter_id": "B1-C15",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Matching a Recommendation to a Reader",
+  "learner_promise": "Recommend or qualify a recommendation for a person's stated tastes",
+  "micro_objective": "Recommend or qualify a recommendation for a person's stated tastes",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "I’d recommend it to",
+      "may not suit",
+      "audience fit and qualification"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Recommend or qualify a recommendation for a person's stated tastes",
+    "recap": [
+      "I’d recommend it to",
+      "may not suit",
+      "audience fit and qualification"
+    ],
+    "next_preview": "Next: Writing a Short Review",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Recommend for This Person",
+      "subtitle": "A good review can still describe the wrong choice for a particular reader.",
+      "id": "B1-C15-L03-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Two fictional choice cards",
+      "explanation": "Bridge Letters: 90-minute quiet film, clear dialogue, family relationships, no chase scenes. Red Signal: 45-minute episode, fast action, several loud chase scenes, little conversation. Reader: Dana wants clear dialogue to discuss with a study partner and dislikes loud action. Both cards are fictional, with no age-rating or availability claim.",
+      "note": "",
+      "id": "B1-C15-L03-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "A reasonable objection",
+      "instruction": "Notice experience, dated example and acknowledgement.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "I’ve watched both. I watched Bridge Letters last Saturday. I’d recommend it to Dana because the clear conversations suit her goal.",
+          "audio": {
+            "text": "I’ve watched both. I watched Bridge Letters last Saturday. I’d recommend it to Dana because the clear conversations suit her goal.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "To be fair, Red Signal is shorter. Dana has limited time.",
+          "audio": {
+            "text": "To be fair, Red Signal is shorter. Dana has limited time.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I see your point. But its loud action may not suit her taste. We could discuss one scene of Bridge Letters instead of requiring the whole film tonight.",
+          "audio": {
+            "text": "I see your point. But its loud action may not suit her taste. We could discuss one scene of Bridge Letters instead of requiring the whole film tonight.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C15-L03-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Match, then qualify",
+      "phrases": [
+        {
+          "text": "I’d recommend it to someone who enjoys quiet stories.",
+          "audio": {
+            "text": "I’d recommend it to someone who enjoys quiet stories.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "It may not suit viewers who prefer fast action.",
+          "audio": {
+            "text": "It may not suit viewers who prefer fast action.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "It is worth watching for its clear dialogue.",
+          "audio": {
+            "text": "It is worth watching for its clear dialogue.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "To be fair, the shorter episode takes less time.",
+          "audio": {
+            "text": "To be fair, the shorter episode takes less time.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Recommend it to names the recipient. A reason must connect a story feature to that person’s stated goal. Acknowledge a relevant objection without pretending every constraint has disappeared.",
+      "id": "B1-C15-L03-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which recommendation fits Dana’s stated priorities?",
+      "options": [
+        {
+          "text": "Bridge Letters for its clear dialogue, with a shorter scene as an option tonight.",
+          "correct": true,
+          "feedback": "It respects both the learning goal and time concern."
+        },
+        {
+          "text": "Red Signal solely because shorter must mean better.",
+          "correct": false,
+          "feedback": "It ignores her dislike of loud action and dialogue goal."
+        },
+        {
+          "text": "Any film is equally suitable regardless of her preferences.",
+          "correct": false,
+          "feedback": "The cards give relevant distinctions."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C15-L03-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Name the recipient",
+      "prompt": "Complete: “I’d recommend it ___ Dana.”",
+      "accepted": [
+        "to"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **to**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C15-L03-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A new audience",
+      "situation": "Practice cards: Paper Garden is a calm illustrated book about friendship; Station Race is a fast noisy show. Recipient likes illustrations and quiet stories.",
+      "goal": "Recommend with a reason, then respond to a shorter-format objection.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Which title fits the recipient?",
+          "audio": {
+            "text": "Which title fits the recipient?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "recommend with audience reason",
+            "required": true,
+            "accepted": [
+              "I’d recommend Paper Garden because the recipient likes illustrations and quiet stories."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’d recommend Paper Garden because the recipient likes illustrations and quiet stories.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Station Race is shorter.",
+          "audio": {
+            "text": "Station Race is shorter.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "acknowledge and qualify",
+            "required": true,
+            "accepted": [
+              "I see your point [but] the noisy show may not suit the recipient.",
+              "To be fair it is shorter but the noisy show may not suit the recipient."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **To be fair it is shorter, but the noisy show may not suit the recipient.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C15-L03-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a qualified recommendation",
+      "prompt": "Recommend a title to a new recipient using two relevant reasons and a qualification.",
+      "stimulus": {
+        "text": "Fictional cards: Small Harbour, short chapters, detailed drawings, quiet mystery; Fast Road, long chapters, fast action, no drawings. Recipient wants short illustrated reading but usually prefers action."
+      },
+      "secondary_text": "Self/teacher review: short chapters/drawings matched to needs; action preference acknowledged; no invented ending. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I’d recommend Small Harbour for its short chapters and detailed drawings. To be fair, its quiet mystery may not suit your usual preference for action, but it fits the reading format you requested.",
+      "review_criteria": [
+        "short chapters/drawings matched to needs",
+        "action preference acknowledged",
+        "no invented ending"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C15-L03-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

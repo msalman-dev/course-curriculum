@@ -1,0 +1,275 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C12-L04",
+  "chapter_id": "B1-C12",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking the Terms Before I Agree",
+  "learner_promise": "Compare a simple rental or phone-service offer using its recurring cost, deposit, included services and stated cancellation condition",
+  "micro_objective": "Compare a simple rental or phone-service offer using its recurring cost, deposit, included services and stated cancellation condition",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "deposit / included / monthly fee / cancel",
+      "read the stated cancellation condition"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Compare a simple rental or phone-service offer using its recurring cost, deposit, included services and stated cancellation condition",
+    "recap": [
+      "deposit / included / monthly fee / cancel",
+      "read the stated cancellation condition"
+    ],
+    "next_preview": "Next: Asking About the Documents I Need",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Checking the Terms Before I Agree",
+      "subtitle": "Read upfront cost, recurring cost and the stated condition together.",
+      "id": "B1-C12-L04-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Two fictional room-study offers",
+      "explanation": "Prices are for language practice, not real rental advice. A: £80 monthly; £30 deposit paid at the start; internet included; deposit returned after the key is returned; cancel by written message at least seven days before the next month starts. B: £70 monthly; £60 deposit; internet £15 monthly extra; deposit returned after key return; cancellation requires a message at least fourteen days before the next month. No other conditions are supplied.",
+      "note": "",
+      "id": "B1-C12-L04-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Names for the terms",
+      "phrases": [
+        {
+          "text": "What is included in the monthly fee?",
+          "audio": {
+            "text": "What is included in the monthly fee?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "How much is the deposit?",
+          "audio": {
+            "text": "How much is the deposit?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "When is the deposit returned?",
+          "audio": {
+            "text": "When is the deposit returned?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "How can I cancel?",
+          "audio": {
+            "text": "How can I cancel?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "In these offers a deposit is an upfront amount held under the stated return condition. Included means no separate charge for that named service. Cancel means end the arrangement under the supplied condition. Do not assume every deposit or real agreement has these terms.",
+      "id": "B1-C12-L04-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Including internet, which has the lower recurring monthly cost?",
+      "options": [
+        {
+          "text": "A: £80, compared with B’s £85.",
+          "correct": true,
+          "feedback": "B is £70 + £15 each month."
+        },
+        {
+          "text": "B: £70, because internet is free.",
+          "correct": false,
+          "feedback": "Internet is an extra £15 in B."
+        },
+        {
+          "text": "Both are £110 every month.",
+          "correct": false,
+          "feedback": "That confuses a deposit with the recurring charge."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C12-L04-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which cancellation condition belongs to A?",
+      "options": [
+        {
+          "text": "Written message at least seven days before the next month starts.",
+          "correct": true,
+          "feedback": "That is A’s stated notice condition."
+        },
+        {
+          "text": "No message is needed.",
+          "correct": false,
+          "feedback": "The offer requires a written message."
+        },
+        {
+          "text": "Any cancellation automatically returns every payment.",
+          "correct": false,
+          "feedback": "The source gives no such general promise."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C12-L04-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "A service inside the price",
+      "prompt": "Complete: “Internet is ___ in A’s monthly fee.”",
+      "accepted": [
+        "included"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **included**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C12-L04-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Ask before assuming",
+      "situation": "New fictional service: £11 monthly; £20 deposit; return after device return; cancellation by message ten days before next payment.",
+      "goal": "Ask about deposit return and cancellation.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What terms do you need to check?",
+          "audio": {
+            "text": "What terms do you need to check?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask deposit-return condition",
+            "required": true,
+            "accepted": [
+              "When is the deposit returned?",
+              "Could you tell me when the deposit is returned?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **When is the deposit returned?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "After you return the device.",
+          "audio": {
+            "text": "After you return the device.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask cancellation condition",
+            "required": true,
+            "accepted": [
+              "How can I cancel?",
+              "What is the cancellation condition?",
+              "Could you tell me how I can cancel?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **How can I cancel?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Send a message ten days before the next payment.",
+          "audio": {
+            "text": "Send a message ten days before the next payment.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C12-L04-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Compare the offers without inventing rights",
+      "prompt": "Write a short comparison of A and B including monthly-with-internet cost, first payment and one condition.",
+      "stimulus": {
+        "text": "Use only the terms on the card. A’s first payment = monthly fee plus deposit; B’s includes internet plus deposit."
+      },
+      "secondary_text": "Self/teacher review: A £80 recurring/£110 upfront; B £85 recurring/£145 upfront; cancellation and deposit terms not invented. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "A costs £80 a month with internet and £110 at the start including the deposit. B costs £85 monthly with internet and £145 at the start. A requires seven days’ written notice; B requires fourteen. Both cards return the deposit after key return.",
+      "review_criteria": [
+        "A £80 recurring/£110 upfront",
+        "B £85 recurring/£145 upfront",
+        "cancellation and deposit terms not invented"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C12-L04-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

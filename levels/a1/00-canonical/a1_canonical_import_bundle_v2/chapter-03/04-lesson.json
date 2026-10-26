@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L05",
   "chapter_id": "A1-C03",
-  "position": 4,
+  "position": 6,
   "kind": "lesson",
   "title": "Signing Up with Your Details",
   "learner_promise": "Put your name, age, phone number and email together in one short exchange.",
@@ -24,7 +24,9 @@
     "I'm...",
     "What's your phone number?",
     "It's...",
-    "What's your email address?"
+    "What's your email address?",
+    "Is that...?",
+    "Yes, that's right."
   ],
   "completion": {
     "title": "Nice work!",
@@ -47,7 +49,7 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 4",
+      "eyebrow": "Chapter 3 · Lesson 6",
       "title": "Signing Up with Your Details",
       "subtitle": "Put your personal details together in one conversation.",
       "image": {
@@ -298,7 +300,7 @@
       "title": "Signing up together",
       "situation": "You and Maya are joining a study group and adding practice details to a contact list.",
       "learner_role": "You are a new study-group member.",
-      "goal": "Give your name, age, practice phone number and practice email address, then ask Maya for her phone number.",
+      "goal": "Give your name, age and practice phone number, and confirm the number when Maya checks it. Then give your email address and ask Maya for her phone number.",
       "characters": [
         {
           "id": "maya",
@@ -316,6 +318,7 @@
         "I'm ... years old.",
         "What's your phone number?",
         "It's...",
+        "Yes, that's right.",
         "What's your email address?",
         "And you?"
       ],
@@ -408,6 +411,36 @@
             ],
             "feedback_no_match": "Give a practice number: **It's 071 405 286.**",
             "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "check phone",
+          "text": "Is that {learner_phone}?",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "confirm phone",
+            "required": true,
+            "accepted": [
+              "Yes, (that's|that is) right.",
+              "(That's|That is) right.",
+              "Yes, it is.",
+              "Yes, correct.",
+              "Yes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, (it's|it is) {phone}.",
+                "feedback": "Maya has your number right. Say: **Yes, that's right.**"
+              },
+              {
+                "pattern": "[Yes,] that right.",
+                "feedback": "Add **'s**: **Yes, that's right.**"
+              }
+            ],
+            "feedback_no_match": "Maya has your number right. Say: **Yes, that's right.**"
           }
         },
         {
@@ -516,6 +549,10 @@
           {
             "when": "phone turn did not match",
             "text": "Say the phone number after **It's...**"
+          },
+          {
+            "when": "confirmation turn did not match",
+            "text": "When a number is right, say **Yes, that's right.**"
           },
           {
             "when": "email turn did not match",

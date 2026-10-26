@@ -1,0 +1,468 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C02-L05",
+  "chapter_id": "B1-C02",
+  "position": 5,
+  "kind": "checkpoint",
+  "title": "Clearing Up a New Mix-up",
+  "learner_promise": "Clarify a new collection instruction and relay the corrected date, place and action.",
+  "micro_objective": "Clarify a new collection instruction and relay the corrected date, place and action.",
+  "estimated_minutes": 20,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A2-C13-L03: repair a misunderstanding",
+    "A2-C21-L04: report a failed attempt and ask the next step",
+    "A2-C22-L04: relay and confirm changed time/place details",
+    "B1-C01-L01/L02: relevant follow-up questions",
+    "Earlier B1-C02 development language"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Clarify a new collection instruction and relay the corrected date, place and action.",
+    "recap": [
+      "Clarify the detail",
+      "Confirm shared meaning",
+      "Relay the corrected information"
+    ],
+    "next_preview": "Next chapter: Telling a Memorable Story",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "A different collection problem",
+      "subtitle": "Clarify a new collection instruction and relay the corrected date, place and action.",
+      "body": "Use the clarification language you practised. The listening and conversation contain different facts. Ask for a detail rather than guessing. You may replay audio; opening hints or models is supported practice, not independent evidence.",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S01"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "You hear the sentence clearly, but do not know which boxes “them” refers to. Which question resolves that?",
+      "options": [
+        {
+          "text": "Do you mean the empty boxes or the full ones?",
+          "correct": true,
+          "feedback": "You identify the ambiguous reference."
+        },
+        {
+          "text": "Could you speak more loudly?",
+          "correct": false,
+          "feedback": "The sound is clear; the object is unclear."
+        },
+        {
+          "text": "Could you spell boxes?",
+          "correct": false,
+          "feedback": "Spelling does not identify which boxes."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which corrected plan does the message actually require?",
+      "options": [
+        {
+          "text": "Collect the name cards from the hall front desk after two on Friday 22 May; message Maya after collecting them.",
+          "correct": true,
+          "feedback": "All four facts match: name cards, hall desk, after two on 22 May, message afterwards."
+        },
+        {
+          "text": "Collect empty boxes from the office before two on Friday 22 May; message Maya first.",
+          "correct": false,
+          "feedback": "The speaker corrected both the object and the place, and said after collecting."
+        },
+        {
+          "text": "Collect name cards from the hall front desk after two on Friday 15 May; message Maya afterwards.",
+          "correct": false,
+          "feedback": "The message explicitly says 22 May, not 15 May."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "scored": true,
+      "critical": true,
+      "stimulus": {
+        "audio": {
+          "text": "Hi, it’s Maya. About Friday: I mean Friday 22 May, not this Friday. Please collect the name cards, not the empty boxes. They are at the front desk in the hall, not the office. Collect them after two, then send me a message.",
+          "speaker": "maya"
+        }
+      },
+      "support_level": "S0",
+      "cta": "Continue",
+      "id": "B1-C02-L05-S03"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "A specific request",
+      "prompt": "You know the day and the object. Ask where the name cards are, using Could you tell me…",
+      "accepted": [
+        "Could you tell me where the name cards are?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Could you tell me where are the name cards?",
+          "feedback": "Use statement order after the opening: **where the name cards are**."
+        }
+      ],
+      "feedback_success": "The response fits this bounded practice task.",
+      "feedback_no_match": "One model: **Could you tell me where the name cards are?**. Other wording may be valid; compare meaning with the model.",
+      "allow_retry": true,
+      "scored": true,
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S04"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Alex says “You need the full boxes, right?” You need empty boxes. Which reply corrects the detail calmly?",
+      "options": [
+        {
+          "text": "I meant the empty boxes, not the full ones.",
+          "correct": true,
+          "feedback": "It identifies exactly what needs correcting."
+        },
+        {
+          "text": "Yes, that is right.",
+          "correct": false,
+          "feedback": "That confirms the wrong object."
+        },
+        {
+          "text": "What time do the boxes arrive?",
+          "correct": false,
+          "feedback": "That asks about time but leaves the wrong object uncorrected."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S05"
+    },
+    {
+      "type": "ai_setup",
+      "title": "Confirm a new instruction",
+      "body": "This is scripted conversation practice. Alex gives a different collection plan. Ask for the exact day, clarify the object and place, then confirm the final action. Optional support is available; it changes the evidence from independent to supported.",
+      "scenario_id": "B1-C02-SC-01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S06"
+    },
+    {
+      "type": "ai_conversation",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "title": "The display-table mix-up",
+      "scenario_id": "B1-C02-SC-01",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S07"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Relay what you heard",
+      "prompt": "Write a clear message to another volunteer using the listening message from this checkpoint. Include what, where, when and the action after collection.",
+      "stimulus": {
+        "text": "Use the corrected facts from Maya’s audio. Listen again if needed. Do not use Alex’s different conversation facts."
+      },
+      "secondary_text": "Self/teacher review: name cards, not empty boxes; front desk in the hall; after two on Friday 22 May; send Maya a message after collection; clear enough to act on without the audio. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Response saved for review.",
+      "feedback_no_match": "Review your response using the criteria. A different valid answer need not match a model.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "model_answer": "Please collect the name cards from the hall front desk after two on Friday 22 May. Send Maya a message after collecting them.",
+      "assessment_mode": "self_or_teacher_review_pending",
+      "review_criteria": [
+        "name cards, not empty boxes",
+        "front desk in the hall",
+        "after two on Friday 22 May",
+        "send Maya a message after collection",
+        "clear enough to act on without the audio"
+      ],
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L05-S08"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Independent spoken transfer",
+      "prompt": "With a partner, resolve this new ambiguity without reading the previous conversation. Then summarise the final plan aloud.",
+      "stimulus": {
+        "text": "Partner card: You want the new posters collected on Monday 25 May after eleven from the library desk. First say “Please collect them on Monday.” Reveal the missing details only when asked. Learner card: Find out what, which Monday, where and when."
+      },
+      "secondary_text": "Self/teacher review: ask specific questions; respond to information actually given; confirm all essential details; partner can follow the final plan. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Response saved for review.",
+      "feedback_no_match": "Review your response using the criteria. A different valid answer need not match a model.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "model_answer": "One possible final summary: I should collect the new posters from the library desk after eleven on Monday 25 May.",
+      "assessment_mode": "self_or_teacher_review_pending",
+      "review_criteria": [
+        "ask specific questions",
+        "respond to information actually given",
+        "confirm all essential details",
+        "partner can follow the final plan"
+      ],
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "id": "B1-C02-L05-S09"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C02-SC-01",
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "title": "The display-table mix-up",
+      "situation": "Alex asks for some cards next Monday. You need the exact date and object. This plan is separate from Maya’s listening message.",
+      "learner_role": "A volunteer arranging a collection.",
+      "goal": "Establish the exact date, object and place; confirm the final plan.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A helpful volunteer who corrects a misunderstanding and gives concise answers."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Do you mean…?",
+        "Could you tell me…?",
+        "What do you mean by…?",
+        "Just to check…"
+      ],
+      "forbidden_topics": [],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Please collect the cards next Monday.",
+          "audio": {
+            "text": "Please collect the cards next Monday.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask which date",
+            "required": true,
+            "accepted": [
+              "(Which|What) date do you mean?",
+              "Do you mean Monday (18|the 18th|eighteenth) [May]?",
+              "Do you mean Monday (25|the 25th|twenty fifth) [May]?",
+              "Could you tell me (which|what) date you mean?",
+              "Which Monday [do you mean]?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **Which date do you mean?**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Monday 25 May, after eleven.",
+          "audio": {
+            "text": "Monday 25 May, after eleven.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask which cards",
+            "required": true,
+            "accepted": [
+              "(Which|What) cards [do you mean|should I collect]?",
+              "Do you mean [the] (name|old|new) cards?",
+              "Could you tell me which cards (you mean|I should collect)?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **Which cards should I collect?**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "The new name cards. Leave the old ones here.",
+          "audio": {
+            "text": "The new name cards. Leave the old ones here.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask the collection place",
+            "required": true,
+            "accepted": [
+              "(Where|Where exactly) (can|should) I collect (them|the cards|the new name cards)?",
+              "Could you tell me where I (can|should) collect (them|the cards|the new name cards)?",
+              "Are they (at|in) the (hall|office|library) [desk]?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **Could you tell me where I can collect them?**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "At the office desk, not the hall desk.",
+          "audio": {
+            "text": "At the office desk, not the hall desk.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the corrected plan",
+            "required": true,
+            "accepted": [
+              "[So] [I should] collect [the] new name cards (at|from) the office desk after (eleven|11) on Monday (25|the 25th|twenty fifth) May [right].",
+              "[Just to check] Monday (25|the 25th|twenty fifth) May after (eleven|11) [the] new name cards (at|from) the office desk [right]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **So I should collect the new name cards from the office desk after eleven on Monday 25 May.**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Exactly. Thanks for checking.",
+          "audio": {
+            "text": "Exactly. Thanks for checking.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "success_criteria": [
+        "asked for the exact date",
+        "clarified which cards",
+        "established the collection place",
+        "confirmed object, place, date and time"
+      ],
+      "not_required": [
+        "copying the model wording",
+        "spontaneous discourse beyond the scripted turns"
+      ],
+      "can_do_rubric": {
+        "3": "All four moves communicated without models; scripted practice evidence only.",
+        "2": "All four moves communicated with keyword support only.",
+        "1": "All moves completed with a frame/model or partner help.",
+        "0": "An essential fact remains unresolved."
+      },
+      "off_script": [
+        {
+          "when": "another clear relevant formulation",
+          "response": "accept during human review; widen bounded patterns after verified engine tests"
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C02-L05-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C02-L05-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C02-L05-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C02-L05-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C02-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C02-L05-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "You completed the repair practice",
+      "body": "Review the support used and the authentic spoken/written work separately. A scripted score alone does not establish independent B1 ability."
+    },
+    "not_yet": {
+      "title": "Practise the missing clarification skill",
+      "retry_targets": [
+        {
+          "when": "critical listening detail incorrect",
+          "trigger": {
+            "critical_screen": "B1-C02-L05-S03"
+          },
+          "focus_card": "Check object, place, exact date and before/after order.",
+          "retry": "micro",
+          "cta": "Practise that skill"
+        },
+        {
+          "when": "essential conversation detail unresolved",
+          "trigger": {
+            "learner_move": "confirm the corrected plan"
+          },
+          "focus_card": "Confirm object + place + date + time.",
+          "retry": "part",
+          "cta": "Practise that skill"
+        }
+      ]
+    }
+  }
+}

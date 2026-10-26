@@ -1,0 +1,198 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C13-L05",
+  "chapter_id": "B1-C13",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Working Toward an Agreement",
+  "learner_promise": "Respond to a service agent's questions and confirm a workable resolution",
+  "micro_objective": "Respond to a service agent's questions and confirm a workable resolution",
+  "estimated_minutes": 17,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Respond to a service agent's questions and confirm a workable resolution",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Resolving a Different Service Failure",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Working Toward an Agreement",
+      "subtitle": "Answer the agent’s questions and confirm an achievable outcome.",
+      "id": "B1-C13-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A new case card",
+      "explanation": "Order RS781; £28 speaker; faulty sound; receipt available. Needed by Saturday noon. Free replacement Monday fails. Friday 16:00 replacement costs £2 extra, within £3 limit. Agent needs the receipt before dispatch and says return the faulty item by Tuesday.",
+      "note": "",
+      "id": "B1-C13-L05-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "What needs confirmation beyond choosing the Friday option?",
+      "options": [
+        {
+          "text": "Receipt before dispatch and faulty-item return by Tuesday.",
+          "correct": true,
+          "feedback": "These are the agent’s stated next actions."
+        },
+        {
+          "text": "An unstated automatic refund for all purchases.",
+          "correct": false,
+          "feedback": "That is not supplied."
+        },
+        {
+          "text": "No action by the buyer.",
+          "correct": false,
+          "feedback": "The buyer must provide evidence and return the item."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C13-L05-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Negotiate the new case",
+      "situation": "Use the RS781 record.",
+      "goal": "Give evidence, reject the late option and confirm both parties’ actions.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Can you identify the order and evidence?",
+          "audio": {
+            "text": "Can you identify the order and evidence?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "identify order and receipt",
+            "required": true,
+            "accepted": [
+              "The order is RS781 [and] I have the receipt.",
+              "My order reference is RS781 [I have the receipt]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The order is RS781, and I have the receipt.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The free replacement arrives Monday.",
+          "audio": {
+            "text": "The free replacement arrives Monday.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "reject late remedy",
+            "required": true,
+            "accepted": [
+              "That is too late [I need it by Saturday noon].",
+              "I need it by Saturday noon [so Monday is too late]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I need it by Saturday noon, so Monday is too late.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Friday at four is two pounds extra. Send the receipt before dispatch and return the faulty item by Tuesday.",
+          "audio": {
+            "text": "Friday at four is two pounds extra. Send the receipt before dispatch and return the faulty item by Tuesday.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm practical outcome",
+            "required": true,
+            "accepted": [
+              "I accept the Friday replacement I’ll send the receipt before dispatch and return the faulty item by Tuesday.",
+              "Friday at four and two pounds extra I need to send the receipt before dispatch and return the faulty item by Tuesday."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I accept the Friday replacement. I’ll send the receipt before dispatch and return the faulty item by Tuesday.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C13-L05-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Reach agreement in a fresh case",
+      "prompt": "Partner provides an order record, evidence, a deadline and an initially unsuitable remedy. Respond to a new question, request a suitable option and confirm next actions.",
+      "stimulus": {
+        "text": "Use fictional terms; an outcome can be a clear request for another option if none supplied meets the constraint."
+      },
+      "secondary_text": "Self/teacher review: evidence accurate; actual reason for refusal; agent questions answered; final time/cost/actions confirmed. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. Both partners should be able to record the same agreed next step.",
+      "review_criteria": [
+        "evidence accurate",
+        "actual reason for refusal",
+        "agent questions answered",
+        "final time/cost/actions confirmed"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C13-L05-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

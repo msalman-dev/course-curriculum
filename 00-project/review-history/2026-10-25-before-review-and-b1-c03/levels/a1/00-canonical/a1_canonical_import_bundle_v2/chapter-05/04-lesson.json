@@ -1,0 +1,362 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C05-L04",
+  "chapter_id": "A1-C05",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking Who It Belongs To",
+  "learner_promise": "Learn to check whether an item is yours or someone else's.",
+  "micro_objective": "Use Is this your...?, mine, and yours to check ownership; understand a simple name + 's ownership example.",
+  "estimated_minutes": 7,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Is this your...?",
+      "Yes, it's mine.",
+      "No, it isn't.",
+      "It's yours."
+    ],
+    "exposure": [
+      "It's Maya's."
+    ]
+  },
+  "recycled_language": [
+    "phone",
+    "bag",
+    "wallet",
+    "keys",
+    "charger",
+    "headphones"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can check whether an item belongs to you or another person.",
+    "recap": [
+      "Is this your wallet?",
+      "Yes, it's mine.",
+      "It's yours."
+    ],
+    "next_preview": "Next: use this language when something is lost.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C05-L04-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 5 · Lesson 4",
+      "title": "Checking Who It Belongs To",
+      "subtitle": "Find out whether an item is yours or someone else's.",
+      "image": {
+        "id": "a1-c05-l04-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo looking at a wallet left on a shared table, unsure who owns it. Use approved character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Ask if an item belongs to someone",
+        "Say mine or yours",
+        "Understand a simple owner name"
+      ]
+    },
+    {
+      "id": "A1-C05-L04-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Is this your wallet?",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Is this your wallet?",
+          "audio": {
+            "text": "Is this your wallet?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Is this your wallet?"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, it's mine.",
+          "audio": {
+            "text": "Yes, it's mine.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "it's mine"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Here you are.",
+          "audio": {
+            "text": "Here you are.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C05-L04-S03",
+      "type": "comparison",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Mine or yours?",
+      "items": [
+        {
+          "label": "belongs to me",
+          "text": "It's mine.",
+          "audio": {
+            "text": "It's mine.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "belongs to you",
+          "text": "It's yours.",
+          "audio": {
+            "text": "It's yours.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "note": "Use **mine** for something that belongs to you. Use **yours** for something that belongs to the other person."
+    },
+    {
+      "id": "A1-C05-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Leo shows you your phone. What can he say?",
+      "options": [
+        {
+          "text": "It's yours.",
+          "correct": true,
+          "feedback": "Yes. **It's yours** means it belongs to you."
+        },
+        {
+          "text": "It's mine.",
+          "correct": false,
+          "feedback": "That would mean the phone belongs to Leo."
+        },
+        {
+          "text": "I don't have it.",
+          "correct": false,
+          "feedback": "That talks about having something, not ownership."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C05-L04-S05",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Not mine",
+      "instruction": "Listen to another short exchange.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Is this your charger?",
+          "audio": {
+            "text": "Is this your charger?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, it isn't.",
+          "audio": {
+            "text": "No, it isn't.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "No, it isn't."
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "It's Maya's.",
+          "audio": {
+            "text": "It's Maya's.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Maya's"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C05-L04-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Who does the charger belong to?",
+      "stimulus": {
+        "audio": {
+          "text": "It's Maya's.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Maya",
+          "correct": true,
+          "feedback": "Correct. **It's Maya's.**"
+        },
+        {
+          "text": "Alex",
+          "correct": false,
+          "feedback": "Alex says **It's Maya's.**"
+        },
+        {
+          "text": "Mia",
+          "correct": false,
+          "feedback": "Alex says **It's Maya's.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C05-L04-S07",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check an item",
+      "situation": "You find a phone next to Leo.",
+      "partner": {
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask if the phone belongs to Leo.",
+      "support": {
+        "kind": "frame",
+        "text": "Is this your ___?"
+      },
+      "secondary_text": null,
+      "accepted": [
+        "Is this your phone?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "This your phone?",
+          "feedback": "Add **Is**: **Is this your phone?**"
+        }
+      ],
+      "feedback_success": "Good. You checked who the phone belongs to.",
+      "feedback_no_match": "Ask: **Is this your phone?**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C05-L04-S08",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Is it yours?",
+      "situation": "Maya finds your wallet.",
+      "goal": "Answer an ownership question, then check a phone with Maya.",
+      "phrase_bank": [
+        "Yes, it's mine.",
+        "No, it isn't.",
+        "Is this your phone?"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Is this your wallet?",
+          "audio": {
+            "text": "Is this your wallet?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm ownership",
+            "required": true,
+            "accepted": [
+              "Yes, it's mine.",
+              "Yes. It's mine.",
+              "It's mine."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, it's yours.",
+                "feedback": "If it belongs to you, say **It's mine.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, it's mine.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask whether phone belongs to Maya",
+            "required": true,
+            "accepted": [
+              "Is this your phone?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "This your phone?",
+                "feedback": "Add **Is**: **Is this your phone?**"
+              }
+            ],
+            "feedback_no_match": "Ask: **Is this your phone?**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No, it isn't.",
+          "audio": {
+            "text": "No, it isn't.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "Great. You checked ownership and answered clearly.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

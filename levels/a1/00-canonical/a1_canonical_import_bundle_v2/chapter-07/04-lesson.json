@@ -166,6 +166,33 @@
       "max_replays": 1
     },
     {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Describe a different family member",
+      "prompt": "Practice family: Amal and Omar have the same brother, Karim. Karim has long hair. Write one sentence about their brother’s hair. Use their instead of repeating Amal and Omar.",
+      "accepted": [
+        "Their brother has long hair."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Their brother have long hair.",
+          "feedback": "One brother: use **has**."
+        },
+        {
+          "pattern": "There brother has long hair.",
+          "feedback": "Use **their** for the family relationship."
+        }
+      ],
+      "feedback_success": "You connected their to both people and used has for one brother.",
+      "feedback_no_match": "One possible sentence: **Their brother has long hair.**",
+      "allow_retry": true,
+      "id": "A1-C07-L04-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
       "id": "A1-C07-L04-S05",
       "type": "speaking",
       "activity_type": "AT-28",
@@ -188,8 +215,7 @@
       },
       "secondary_text": null,
       "accepted": [
-        "She's tall. She has long hair. She's wearing a white shirt.",
-        "She is tall. She has long hair. She is wearing a white shirt."
+        "(She’s|She is) tall. She has long hair. (She’s|She is) wearing a white shirt."
       ],
       "near_misses": [
         {
@@ -198,7 +224,7 @@
         }
       ],
       "feedback_success": "Good. You combined three clear clues.",
-      "feedback_no_match": "Say: **She's tall. She has long hair. She's wearing a white shirt.**",
+      "feedback_no_match": "Include height, hair and clothing. One possible description: **She is tall. She has long hair. She’s wearing a white shirt.**",
       "allow_retry": true,
       "text_fallback": true
     },

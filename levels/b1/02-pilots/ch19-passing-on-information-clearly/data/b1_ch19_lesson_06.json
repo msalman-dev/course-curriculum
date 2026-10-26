@@ -1,0 +1,433 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C19-L06",
+  "chapter_id": "B1-C19",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Passing On a New Set of Instructions",
+  "learner_promise": "Relay an unseen instruction including its exception without changing meaning",
+  "micro_objective": "Relay an unseen instruction including its exception without changing meaning",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Relay an unseen instruction including its exception without changing meaning",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Suggesting Greener Everyday Choices",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "Passing On a New Set of Instructions",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C19-L06-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which source phrase preserves attribution?",
+      "options": [
+        {
+          "text": "According to Noor’s notice…",
+          "correct": true,
+          "feedback": "It names where the information comes from."
+        },
+        {
+          "text": "I know this is true for every organisation…",
+          "correct": false,
+          "feedback": "That adds an unsupported universal claim."
+        },
+        {
+          "text": "Ignore which message supplied the detail…",
+          "correct": false,
+          "feedback": "Attribution helps check accuracy."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C19-L06-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which exception changes the action?",
+      "options": [
+        {
+          "text": "Members who already collected a current blue card need no new one; everyone else collects by Monday 15:00.",
+          "correct": true,
+          "feedback": "It preserves the group and deadline."
+        },
+        {
+          "text": "Everyone is exempt from collecting any card.",
+          "correct": false,
+          "feedback": "The exception is limited."
+        },
+        {
+          "text": "Current-card holders must collect two more cards by Tuesday.",
+          "correct": false,
+          "feedback": "Neither action nor deadline matches."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this new fictional event, everyone must collect a blue card by Monday at three, except members who already collected a current blue card this month. Those members do not need another. The briefing itself is Wednesday at eleven. Collecting the card and attending the briefing are different actions.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C19-L06-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep embedded question order",
+      "prompt": "Complete: “Could you tell me which card I ___?”",
+      "accepted": [
+        "need"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **need**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C19-L06-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "“Send it by four” could mean either of two lists. What should you do?",
+      "options": [
+        {
+          "text": "Ask which list is meant before passing on a definite instruction.",
+          "correct": true,
+          "feedback": "It resolves the relevant ambiguity."
+        },
+        {
+          "text": "Choose whichever list is shorter and call it confirmed.",
+          "correct": false,
+          "feedback": "That invents certainty."
+        },
+        {
+          "text": "Change four to five so checking is unnecessary.",
+          "correct": false,
+          "feedback": "That changes the deadline."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C19-L06-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C19-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C19-L06-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A different organiser’s message",
+      "scenario_id": "B1-C19-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C19-L06-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a new instruction update",
+      "prompt": "Relay action, deadline, exception and access with attribution.",
+      "stimulus": {
+        "text": "Fictional organiser Sam: new helpers send equipment list before Thursday 12:00; helpers who sent current list need not resend; Friday 17:00 Room8; use garden door while front door closed."
+      },
+      "secondary_text": "Self/teacher review: Sam named; action/deadline accurate; exception retained; meeting/access not confused. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "According to Sam, new helpers need to send the equipment list before Thursday noon. Helpers who already sent the current list do not need to resend it. The briefing is Friday 17:00 in Room8; use the garden door instead of the closed front door.",
+      "review_criteria": [
+        "Sam named",
+        "action/deadline accurate",
+        "exception retained",
+        "meeting/access not confused"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L06-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Relay unseen information",
+      "prompt": "Partner supplies a fresh message and later clarification. Relay three essential details including an exception and ask the recipient to state the next action.",
+      "stimulus": {
+        "text": "Acknowledge unresolved information until clarification arrives."
+      },
+      "secondary_text": "Self/teacher review: accuracy; exception scope; source retained; understanding checked. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script; compare recipient’s action note with the original source.",
+      "review_criteria": [
+        "accuracy",
+        "exception scope",
+        "source retained",
+        "understanding checked"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L06-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C19-SC-01",
+      "title": "A different organiser’s message",
+      "situation": "Fictional notice from Noor: new members collect a green pass by Wednesday 16:00; returning members with a valid green pass need no new one. Saturday meeting10:00, Room3. Use side door, not closed main door.",
+      "learner_role": "A member relaying Noor’s notice to Maya.",
+      "goal": "Relay action/deadline, exception and venue; repair a mistaken inference and check understanding.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "I’m new. What must I do?",
+          "audio": {
+            "text": "I’m new. What must I do?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay relevant action",
+            "required": true,
+            "accepted": [
+              "According to Noor you need to collect a green pass by Wednesday at four."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **According to Noor, you need to collect a green pass by Wednesday at four.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "So every returning member needs a new one too?",
+          "audio": {
+            "text": "So every returning member needs a new one too?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve exception",
+            "required": true,
+            "accepted": [
+              "No returning members with a valid green pass don’t need a new one."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, returning members with a valid green pass don’t need a new one.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Where is the Saturday meeting?",
+          "audio": {
+            "text": "Where is the Saturday meeting?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "relay venue and access",
+            "required": true,
+            "accepted": [
+              "Saturday at ten in Room three [use the side door not the main door]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Saturday at ten in Room three; use the side door, not the main door.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I think I have it.",
+          "audio": {
+            "text": "I think I have it.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "check understanding",
+            "required": true,
+            "accepted": [
+              "Could you tell me what you need to collect and by when?",
+              "Can you tell me which pass you will collect and by when?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Could you tell me what you need to collect and by when?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "relay relevant action",
+        "preserve exception",
+        "relay venue and access",
+        "check understanding"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C19-L06-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C19-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C19-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C19-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C19-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C19-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C19-L06-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "relay relevant action"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

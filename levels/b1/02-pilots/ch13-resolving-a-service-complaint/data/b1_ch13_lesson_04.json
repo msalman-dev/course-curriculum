@@ -1,0 +1,176 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C13-L04",
+  "chapter_id": "B1-C13",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Writing a Complaint That Can Be Resolved",
+  "learner_promise": "Write a connected complaint stating facts, impact, remedy and next step",
+  "micro_objective": "Write a connected complaint stating facts, impact, remedy and next step",
+  "estimated_minutes": 18,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Write a connected complaint stating facts, impact, remedy and next step",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Working Toward an Agreement",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Writing a Complaint That Can Be Resolved",
+      "subtitle": "Give facts, impact, a remedy request and the next action.",
+      "id": "B1-C13-L04-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A connected complaint",
+      "explanation": "Hello, I’m writing about order CL318. I bought a headset on Tuesday, and it arrived Thursday with a damaged cable. I’ve tried reconnecting it, but it is still not working. I need it for a Monday class. Could you arrange a replacement that arrives before Monday? I can send the receipt and a description of the damage. Please confirm the available option. Thank you.",
+      "note": "",
+      "id": "B1-C13-L04-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which detail explains the impact without inventing a cause?",
+      "options": [
+        {
+          "text": "The headset is needed for a Monday class.",
+          "correct": true,
+          "feedback": "That explains why the delivery timing matters."
+        },
+        {
+          "text": "The delivery driver deliberately caused the damage.",
+          "correct": false,
+          "feedback": "No evidence supplies that cause."
+        },
+        {
+          "text": "Every product from the company is faulty.",
+          "correct": false,
+          "feedback": "The message concerns one identified order."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C13-L04-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "When your own message caused the problem",
+      "explanation": "If you gave an incorrect delivery detail in a practice exchange, state it, apologise and offer a concrete correction: I sent the wrong room number. I’m sorry. I’ll send the correct number now. Please confirm it before delivery. Owning the error is different from blaming the service without evidence.",
+      "note": "",
+      "id": "B1-C13-L04-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Identify the same item",
+      "prompt": "Complete: “I bought a headset. ___ headset arrived with a damaged cable.”",
+      "accepted": [
+        "The"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **The**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C13-L04-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write from a new service record",
+      "prompt": "Write a concise complaint using the new facts.",
+      "stimulus": {
+        "text": "Order LT640: lamp bought Friday, delivered Monday; switch faulty; different socket tried; needed by Thursday evening; receipt available; ask which replacement can arrive in time."
+      },
+      "secondary_text": "Self/teacher review: facts/impact/request/action complete; dated past versus current result; specific item/reference; no invented guarantee. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hello, I’m writing about LT640. I bought the lamp on Friday and it arrived Monday, but the switch has not worked. I’ve tried another socket. I need a working lamp by Thursday evening. Could you confirm a replacement that can arrive in time? I can send the receipt. Thank you.",
+      "review_criteria": [
+        "facts/impact/request/action complete",
+        "dated past versus current result",
+        "specific item/reference",
+        "no invented guarantee"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C13-L04-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Correct a mistake you caused",
+      "prompt": "Write a short responsibility/apology message using this separate card.",
+      "stimulus": {
+        "text": "You sent room 24 instead of room 42 for a practice delivery; agent has not dispatched it yet. Give the correct number and ask for confirmation."
+      },
+      "secondary_text": "Self/teacher review: owns specific mistake; apology clear; concrete correction within writer’s control; confirmation requested. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I sent the wrong room number. I’m sorry: the correct room is 42, not 24. Please update the delivery details before dispatch and confirm the correction.",
+      "review_criteria": [
+        "owns specific mistake",
+        "apology clear",
+        "concrete correction within writer’s control",
+        "confirmation requested"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C13-L04-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

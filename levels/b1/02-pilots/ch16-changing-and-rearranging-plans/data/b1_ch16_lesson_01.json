@@ -1,0 +1,332 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C16-L01",
+  "chapter_id": "B1-C16",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Explaining What Has Changed",
+  "learner_promise": "Identify the constraint in a voicemail and explain its effect on an arrangement",
+  "micro_objective": "Identify the constraint in a voicemail and explain its effect on an arrangement",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "something has come up",
+      "reschedule / move it to",
+      "acknowledge impact, apologise, reason, repair"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Identify the constraint in a voicemail and explain its effect on an arrangement",
+    "recap": [
+      "something has come up",
+      "reschedule / move it to",
+      "acknowledge impact, apologise, reason, repair"
+    ],
+    "next_preview": "Next: Offering a Real Alternative",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Explain the Change and Its Effect",
+      "subtitle": "Say which arrangement is affected and offer a useful repair.",
+      "id": "B1-C16-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which part of the arrangement now conflicts?",
+      "options": [
+        {
+          "text": "Friday’s 18:00 club meeting conflicts with the new work shift.",
+          "correct": true,
+          "feedback": "The original meeting is during work."
+        },
+        {
+          "text": "Every evening is now impossible.",
+          "correct": false,
+          "feedback": "The caller offers other times."
+        },
+        {
+          "text": "The meeting has already been confirmed for Sunday.",
+          "correct": false,
+          "feedback": "Sunday is an offer only."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "Hi, it’s Alex. Something has come up: my work shift has moved to Friday, six until eight. We are meeting for the sports club at six on Friday, so I need to reschedule. I’m sorry for changing it after you booked the room. I can check another room for Saturday at eleven or Sunday at four. Please tell me which could work.",
+          "speaker": "narrator"
+        }
+      },
+      "id": "B1-C16-L01-S02",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Make the change usable",
+      "phrases": [
+        {
+          "text": "Something has come up.",
+          "audio": {
+            "text": "Something has come up.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "We are meeting at six, but I now have a work shift then.",
+          "audio": {
+            "text": "We are meeting at six, but I now have a work shift then.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "I’m sorry for changing the arrangement after you booked the room.",
+          "audio": {
+            "text": "I’m sorry for changing the arrangement after you booked the room.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Could we move it to Saturday at eleven?",
+          "audio": {
+            "text": "Could we move it to Saturday at eleven?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "I’ll check another room.",
+          "audio": {
+            "text": "I’ll check another room.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Something has come up means an unexpected matter has arisen; you can give an ordinary true reason, without inventing an emergency. Reschedule means arrange a different time. A present continuous arrangement, We are meeting, differs from a suggestion that has not been accepted. Acknowledge the other person’s effort and offer repair within your control.",
+      "id": "B1-C16-L01-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "An unsuitable first alternative",
+      "instruction": "Retrieve reasoned refusal from C13.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Saturday at eleven is not possible because I’m working until noon.",
+          "audio": {
+            "text": "Saturday at eleven is not possible because I’m working until noon.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I see. Would Sunday at four work?",
+          "audio": {
+            "text": "I see. Would Sunday at four work?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "That time could work, but the room is not confirmed.",
+          "audio": {
+            "text": "That time could work, but the room is not confirmed.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I’ll ask about the room and message you. It is a possible plan for now.",
+          "audio": {
+            "text": "I’ll ask about the room and message you. It is a possible plan for now.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C16-L01-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Name the change",
+      "prompt": "Complete: “Could we ___ it to Sunday at four?”",
+      "accepted": [
+        "move"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **move**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C16-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A new change to explain",
+      "situation": "You arranged Tuesday 17:00 practice; new work shift16:00–18:00. Partner already printed materials. You can check a Wednesday 18:00 room, not yet booked.",
+      "goal": "Acknowledge impact and offer a tentative repair.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Why do we need to change Tuesday?",
+          "audio": {
+            "text": "Why do we need to change Tuesday?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain actual clash",
+            "required": true,
+            "accepted": [
+              "My work shift is from four to six so I can’t meet at five on Tuesday."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **My work shift is from four to six, so I can’t meet at five on Tuesday.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I have already printed the materials.",
+          "audio": {
+            "text": "I have already printed the materials.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "acknowledge and offer repair",
+            "required": true,
+            "accepted": [
+              "I’m sorry for changing the plan after you printed the materials I’ll check a room for Wednesday at six."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’m sorry for changing the plan after you printed the materials. I’ll check a room for Wednesday at six.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Could we keep Tuesday at five instead?",
+          "audio": {
+            "text": "Could we keep Tuesday at five instead?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "reject the conflicting alternative",
+            "required": true,
+            "accepted": [
+              "That is not possible because I’m working then [could we try Wednesday at six if a room is available]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **That is not possible because I’m working then. Could we try Wednesday at six if a room is available?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C16-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Leave a different practice voicemail",
+      "prompt": "Explain the problem, reject an unsuitable replacement time with a reason, and suggest the workable option.",
+      "stimulus": {
+        "text": "Fictional presentation: Saturday11:00 room projector still not working; replacement arrives Monday. Partner cannot attend Monday18:00 but both free Tuesday18:00. Tuesday room not checked. Start I’m calling about and ask to check/confirm the room."
+      },
+      "secondary_text": "Self/teacher review: faulty equipment/current status precise; Monday alternative rejected for actual clash; Tuesday offered conditionally; phone purpose and useful next action. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I’m calling about our presentation. The projector is still not working, and its replacement arrives Monday. Monday at six does not work for you, so could we try Tuesday at six? I’ll check the room before confirming.",
+      "review_criteria": [
+        "faulty equipment/current status precise",
+        "Monday alternative rejected for actual clash",
+        "Tuesday offered conditionally",
+        "phone purpose and useful next action"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C16-L01-S07",
+      "cta": "Continue",
+      "critical": false,
+      "scored": false,
+      "support_level": "S0"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a change message",
+      "prompt": "Write a brief message explaining the original voicemail’s clash, acknowledging the booking and proposing a next step.",
+      "stimulus": {
+        "text": "Neither alternative is confirmed yet."
+      },
+      "secondary_text": "Self/teacher review: Friday 18:00/work18:00–20:00 accurate; acknowledgement/apology; repair offered; no false confirmation. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Something has come up: my shift is now Friday 18:00–20:00, so I can’t make our18:00 meeting. I’m sorry after you booked the room. Could Saturday 11:00 or Sunday 16:00 work? I’ll check another room once we choose a possible time.",
+      "review_criteria": [
+        "Friday 18:00/work18:00–20:00 accurate",
+        "acknowledgement/apology",
+        "repair offered",
+        "no false confirmation"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C16-L01-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -273,7 +273,7 @@
       "accepted": [
         "How are you?"
       ],
-      "feedback_clear": "Good. The question sounded clear and natural.",
+      "feedback_clear": "Wording practised. Listen back or ask a partner to check the sound focus; typed matching cannot assess pronunciation.",
       "near_misses": [
         {
           "pattern": "How you?",
@@ -360,24 +360,12 @@
             "move": "say how you feel",
             "required": true,
             "accepted": [
-              "I'm fine.",
-              "I am fine.",
-              "I'm happy.",
-              "I am happy.",
-              "I'm sad.",
-              "I am sad.",
-              "I'm tired.",
-              "I am tired.",
-              "I'm a little tired.",
-              "I'm very happy."
+              "(I’m|I am) fine.",
+              "(I’m|I am) [(a little|very)] (happy|sad|tired).",
+              "(Fine|Happy|Sad|Tired)."
             ],
-            "near_misses": [
-              {
-                "pattern": "Fine.",
-                "feedback": "Use a full answer: **I'm fine.**"
-              }
-            ],
-            "feedback_no_match": "Say: **I'm fine.**",
+            "near_misses": [],
+            "feedback_no_match": "Say a feeling using the words you have practised. For example: **I’m tired.**",
             "branches": []
           }
         },
@@ -386,7 +374,10 @@
             "move": "ask how Maya feels",
             "required": true,
             "accepted": [
-              "How are you?"
+              "How are you?",
+              "And you?",
+              "What about you?",
+              "How about you?"
             ],
             "near_misses": [
               {

@@ -1,5 +1,15 @@
 # Course completion and review standard
 
+## Owner learning-experience requirement — 27 October 2026
+
+Learning should feel smooth, varied and useful, with language taught through short contexts, examples, audio, exploration and supported use. Questions serve learning; do not turn every screen into a test. Keep help accessible, permit moving on, avoid repeated response counters, and separate a brief chapter checkpoint from ordinary learning. Judge engagement through owner/learner review, not screen or question counts. A1 provides useful patterns to refine, not a mechanically copied template or proof of whole-level quality.
+
+## Learning-quality acceptance — 27 October 2026 reset
+
+Before calling a lesson a full learning experience, review the actual learner route: a clear useful outcome; enough contextual input to understand and reuse; explicit form/meaning/use teaching where needed; varied meaningful practice with plausible distractors and targeted error feedback; retries and useful support; supported production followed by independent use; and retrieval in a changed context. Reject filler screens and repeated exercises that merely change names. Judge the teaching load rather than impose any screen, activity or lesson quota.
+
+Observe a learner trying a representative lesson before scaling a new authoring pattern. Local parsing, count, coverage and matcher tests do not establish engagement, useful learning, valid assessment or CEFR mastery. Earlier B1/B2 production claims must be read as file inventory until this deeper review is completed. Preserve honest evidence limits for scripted responses, TTS and independent writing/speech.
+
 These are local project quality criteria, not an external certification standard.
 
 ## Status ladder
@@ -41,3 +51,7 @@ Check progression across the previous and next levels. Explain deliberate overla
 ## Evidence reporting
 
 Record exact files/version, check date, check type, result and limits. Never relabel a historical report as a test performed now. Never claim browser, audio, importer, schema or matcher success from JSON parsing. Describe human decisions as proposed, approved or unresolved with their actual provenance.
+
+## Owner clarification — flexible chapter length, 25 October 2026
+
+Lesson count is decided separately for each chapter from its distinct communicative outcomes, prerequisite load, required input and practice, productive use, retrieval and transfer evidence. There is no fixed number, default quota, or mandatory one-of-each lesson-type formula. Split or merge when the learning need warrants it, with ID/reference migration recorded if required. The demo must render the actual lesson array length.

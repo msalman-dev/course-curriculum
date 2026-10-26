@@ -1,0 +1,417 @@
+{
+  "audience": [
+    {
+      "source": "B1-C15-L03",
+      "time": null,
+      "require": [
+        "clear dialogue"
+      ],
+      "avoid": [
+        "loud action"
+      ],
+      "options": {
+        "Bridge Letters": {
+          "minutes": 90,
+          "features": [
+            "clear dialogue",
+            "quiet plot"
+          ]
+        },
+        "Red Signal": {
+          "minutes": 45,
+          "features": [
+            "loud action"
+          ]
+        }
+      },
+      "expected": [
+        "Bridge Letters"
+      ]
+    },
+    {
+      "source": "B1-C15-L05-after-change",
+      "time": 40,
+      "require": [
+        "illustrations"
+      ],
+      "avoid": [],
+      "options": {
+        "Evening Map": {
+          "minutes": 20,
+          "features": [
+            "clear dialogue"
+          ]
+        },
+        "Drawn Streets": {
+          "minutes": 35,
+          "features": [
+            "illustrations",
+            "quiet plot"
+          ]
+        }
+      },
+      "expected": [
+        "Drawn Streets"
+      ]
+    },
+    {
+      "source": "B1-C15-L06-scenario-after-change",
+      "time": 35,
+      "require": [
+        "illustrations"
+      ],
+      "avoid": [],
+      "options": {
+        "Blue Door": {
+          "minutes": 25,
+          "features": [
+            "clear dialogue"
+          ]
+        },
+        "Market Sketches": {
+          "minutes": 30,
+          "features": [
+            "illustrations"
+          ]
+        }
+      },
+      "expected": [
+        "Market Sketches"
+      ]
+    },
+    {
+      "source": "B1-C15-retry",
+      "time": 20,
+      "require": [
+        "illustrations"
+      ],
+      "avoid": [],
+      "options": {
+        "Garden Lines": {
+          "minutes": 15,
+          "features": [
+            "illustrations"
+          ]
+        },
+        "Fast Station": {
+          "minutes": 10,
+          "features": [
+            "action"
+          ]
+        }
+      },
+      "expected": [
+        "Garden Lines"
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "source": "B1-C16-L02",
+      "slots": [
+        [
+          "Saturday11",
+          false
+        ],
+        [
+          "Sunday16",
+          true
+        ]
+      ],
+      "expected": [
+        "Sunday16"
+      ]
+    },
+    {
+      "source": "B1-C16-L04",
+      "slots": [
+        [
+          "Saturday10",
+          false
+        ],
+        [
+          "Saturday12",
+          true
+        ],
+        [
+          "Sunday12",
+          false
+        ]
+      ],
+      "expected": [
+        "Saturday12"
+      ]
+    },
+    {
+      "source": "B1-C16-L05-S03",
+      "slots": [
+        [
+          "Saturday10",
+          false
+        ],
+        [
+          "Saturday14",
+          true
+        ],
+        [
+          "Sunday15",
+          false
+        ]
+      ],
+      "expected": [
+        "Saturday14"
+      ]
+    }
+  ],
+  "intervals": [
+    {
+      "source": "B1-C16-L04",
+      "participants": [
+        [
+          11,
+          24
+        ],
+        [
+          0,
+          15
+        ]
+      ],
+      "room": [
+        12,
+        14
+      ],
+      "proposal": [
+        12,
+        14
+      ]
+    },
+    {
+      "source": "B1-C16-L05-S03",
+      "participants": [
+        [
+          12,
+          24
+        ],
+        [
+          0,
+          16
+        ]
+      ],
+      "room": [
+        14,
+        15
+      ],
+      "proposal": [
+        14,
+        15
+      ]
+    },
+    {
+      "source": "B1-C16-retry",
+      "participants": [
+        [
+          17,
+          24
+        ],
+        [
+          0,
+          20
+        ]
+      ],
+      "room": [
+        18,
+        19
+      ],
+      "proposal": [
+        18,
+        19
+      ]
+    }
+  ],
+  "survey": [
+    {
+      "source": "B1-C18-L01",
+      "categories": {
+        "access": [
+          12,
+          17
+        ],
+        "traffic": [
+          9,
+          6
+        ],
+        "seating": [
+          8,
+          14
+        ]
+      },
+      "directions": [
+        "rise",
+        "fall",
+        "rise"
+      ]
+    },
+    {
+      "source": "B1-C18-L04",
+      "categories": {
+        "light": [
+          5,
+          13
+        ],
+        "quiet_seating": [
+          7,
+          7
+        ]
+      },
+      "directions": [
+        "rise",
+        "same"
+      ]
+    },
+    {
+      "source": "B1-C18-L06-S03",
+      "categories": {
+        "access": [
+          11,
+          16
+        ],
+        "quiet_seating": [
+          10,
+          7
+        ]
+      },
+      "directions": [
+        "rise",
+        "fall"
+      ]
+    },
+    {
+      "source": "B1-C18-L06-scenario",
+      "categories": {
+        "light": [
+          6,
+          15
+        ],
+        "quiet_seating": [
+          8,
+          8
+        ]
+      },
+      "directions": [
+        "rise",
+        "same"
+      ]
+    },
+    {
+      "source": "B1-C18-L06-writing",
+      "categories": {
+        "access": [
+          9,
+          14
+        ],
+        "quiet_space": [
+          6,
+          6
+        ]
+      },
+      "directions": [
+        "rise",
+        "same"
+      ]
+    },
+    {
+      "source": "B1-C18-retry",
+      "categories": {
+        "light": [
+          8,
+          14
+        ],
+        "quiet_seating": [
+          12,
+          9
+        ]
+      },
+      "directions": [
+        "rise",
+        "fall"
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "source": "B1-C18-L03",
+      "funds": 40,
+      "cost": 25,
+      "unaffordable": 500
+    },
+    {
+      "source": "B1-C18-L03-exchange",
+      "funds": 30,
+      "cost": 10,
+      "unaffordable": 120
+    },
+    {
+      "source": "B1-C18-L04",
+      "funds": 35,
+      "cost": 20,
+      "unaffordable": 200
+    },
+    {
+      "source": "B1-C18-L06-scenario",
+      "funds": 30,
+      "cost": 12
+    },
+    {
+      "source": "B1-C18-L06-writing",
+      "funds": 25,
+      "cost": 8,
+      "unaffordable": 150
+    },
+    {
+      "source": "B1-C18-retry",
+      "funds": 20,
+      "cost": 7
+    }
+  ],
+  "capacity": [
+    {
+      "source": "B1-C18-L04",
+      "seats": 6,
+      "people": 8,
+      "ready": false
+    },
+    {
+      "source": "B1-C18-L05",
+      "seats": 6,
+      "people": 6,
+      "ready": true
+    },
+    {
+      "source": "B1-C18-L06-scenario",
+      "seats": 4,
+      "people": 4,
+      "ready": true
+    }
+  ],
+  "customs": [
+    {
+      "source": "B1-C17-L02",
+      "former": "seven",
+      "current": "six",
+      "familiar": true
+    },
+    {
+      "source": "B1-C17-L06-S03",
+      "former": "seven",
+      "current": "five",
+      "familiar": true
+    },
+    {
+      "source": "B1-C17-L05",
+      "old_time": 16,
+      "new_time": 17,
+      "visitor_work_end": 16.5,
+      "food_optional": true
+    }
+  ]
+}

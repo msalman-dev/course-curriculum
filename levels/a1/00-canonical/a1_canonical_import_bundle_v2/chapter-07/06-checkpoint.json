@@ -77,25 +77,25 @@
       "prompt": "Which complete description do you hear?",
       "stimulus": {
         "audio": {
-          "text": "She's tall. She has curly hair. She's wearing a blue shirt. She's friendly.",
+          "text": "She’s short. She has long hair. She’s wearing a red shirt. She’s quiet.",
           "speaker": "mia"
         }
       },
       "options": [
         {
-          "text": "tall · curly hair · blue shirt · friendly",
+          "text": "short · long hair · red shirt · quiet",
           "correct": true,
-          "feedback": "Correct. All four clues match."
+          "feedback": "All four new clues match."
         },
         {
-          "text": "short · long hair · red coat · quiet",
+          "text": "tall · long hair · red shirt · quiet",
           "correct": false,
-          "feedback": "Those clues do not match the audio."
+          "feedback": "The hair, clothes and personality match, but the speaker says short."
         },
         {
-          "text": "tall · short hair · black shoes · funny",
+          "text": "short · curly hair · blue coat · friendly",
           "correct": false,
-          "feedback": "The hair, clothing, and personality clues are different."
+          "feedback": "The height matches, but the other clues differ."
         }
       ],
       "transcript_after": true,
@@ -195,6 +195,32 @@
       "max_replays": 1
     },
     {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Introduce a family member in a new profile",
+      "prompt": "Different practice family: Lina has a father called Adil. Adil has short hair. Write one sentence saying whose father Adil is, using Lina’s.",
+      "accepted": [
+        "Adil is Lina’s father.",
+        "He is Lina’s father.",
+        "He’s Lina’s father.",
+        "This is Lina’s father."
+      ],
+      "near_misses": [
+        {
+          "pattern": "Adil is Lina father.",
+          "feedback": "Show the relationship with **Lina’s**."
+        }
+      ],
+      "feedback_success": "You used a name plus ’s to show the family relationship.",
+      "feedback_no_match": "One possible sentence: **Adil is Lina’s father.**",
+      "allow_retry": true,
+      "id": "A1-C07-L06-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
       "id": "A1-C07-L06-S06",
       "type": "ai_setup",
       "activity_type": null,
@@ -222,25 +248,25 @@
       "id": "A1-C07-AI-02",
       "mode": "checkpoint",
       "band": "A1-Early",
-      "title": "Describe Nina",
-      "situation": "Alex is looking for Nina in a group. Nina is tall, has curly hair, is wearing a blue shirt, and is friendly.",
-      "learner_role": "Give the four key clues so Alex can identify Nina.",
-      "goal": "Show that you can combine appearance, clothing, and personality details.",
+      "title": "Describe Ben from a new profile",
+      "situation": "New practice profile: Ben is short, has long hair and is wearing a white coat. You know Ben is kind because he helps people. Describe this profile; it is different from the listening description.",
+      "learner_role": "Give appearance/clothing clues to identify Ben, then describe the personality you know from his actions.",
+      "goal": "Give clear physical clues and one known personality detail. Personality is not something to infer from appearance.",
       "characters": [
         {
           "id": "alex",
-          "role": "A friend trying to find Nina."
+          "role": "A friend trying to find Ben."
         }
       ],
       "support_level": "S5",
       "allowed_language": [
-        "She's tall.",
-        "She is tall.",
-        "She has curly hair.",
-        "She's wearing a blue shirt.",
-        "She is wearing a blue shirt.",
-        "She's friendly.",
-        "She is friendly."
+        "He's short.",
+        "He is short.",
+        "He has long hair.",
+        "He's wearing a white coat.",
+        "He is wearing a white coat.",
+        "He's kind.",
+        "He is kind."
       ],
       "forbidden_topics": [
         "age guesses",
@@ -252,9 +278,9 @@
         {
           "speaker": "alex",
           "move": "ask height",
-          "text": "I'm looking for Nina. Is she tall or short?",
+          "text": "I’m looking for Ben. Is he tall or short?",
           "audio": {
-            "text": "I'm looking for Nina. Is she tall or short?",
+            "text": "I’m looking for Ben. Is he tall or short?",
             "speaker": "alex"
           }
         },
@@ -263,25 +289,21 @@
             "move": "describe height",
             "required": true,
             "accepted": [
-              "She's tall.",
-              "She is tall."
+              "He's short.",
+              "He is short.",
+              "Short."
             ],
-            "near_misses": [
-              {
-                "pattern": "Tall.",
-                "feedback": "Use the full sentence: **She's tall.**"
-              }
-            ],
-            "feedback_no_match": "Say: **She's tall.**",
+            "near_misses": [],
+            "feedback_no_match": "Say: **He's short.**",
             "branches": []
           }
         },
         {
           "speaker": "alex",
           "move": "ask hair",
-          "text": "What about her hair?",
+          "text": "What about his hair?",
           "audio": {
-            "text": "What about her hair?",
+            "text": "What about his hair?",
             "speaker": "alex"
           }
         },
@@ -290,24 +312,20 @@
             "move": "describe hair",
             "required": true,
             "accepted": [
-              "She has curly hair."
+              "He has long hair.",
+              "Long hair."
             ],
-            "near_misses": [
-              {
-                "pattern": "Curly hair.",
-                "feedback": "Use the full sentence: **She has curly hair.**"
-              }
-            ],
-            "feedback_no_match": "Say: **She has curly hair.**",
+            "near_misses": [],
+            "feedback_no_match": "Say: **He has long hair.**",
             "branches": []
           }
         },
         {
           "speaker": "alex",
           "move": "ask clothing",
-          "text": "What is she wearing?",
+          "text": "What is he wearing?",
           "audio": {
-            "text": "What is she wearing?",
+            "text": "What is he wearing?",
             "speaker": "alex"
           }
         },
@@ -316,25 +334,21 @@
             "move": "describe clothing",
             "required": true,
             "accepted": [
-              "She's wearing a blue shirt.",
-              "She is wearing a blue shirt."
+              "He's wearing a white coat.",
+              "He is wearing a white coat.",
+              "A white coat."
             ],
-            "near_misses": [
-              {
-                "pattern": "Blue shirt.",
-                "feedback": "Use the full sentence: **She's wearing a blue shirt.**"
-              }
-            ],
-            "feedback_no_match": "Say: **She's wearing a blue shirt.**",
+            "near_misses": [],
+            "feedback_no_match": "Say: **He's wearing a white coat.**",
             "branches": []
           }
         },
         {
           "speaker": "alex",
           "move": "ask personality",
-          "text": "Is she friendly or quiet?",
+          "text": "What is he like?",
           "audio": {
-            "text": "Is she friendly or quiet?",
+            "text": "What is he like?",
             "speaker": "alex"
           }
         },
@@ -343,25 +357,21 @@
             "move": "describe personality",
             "required": true,
             "accepted": [
-              "She's friendly.",
-              "She is friendly."
+              "He's kind.",
+              "He is kind.",
+              "Kind."
             ],
-            "near_misses": [
-              {
-                "pattern": "Friendly.",
-                "feedback": "Use the full sentence: **She's friendly.**"
-              }
-            ],
-            "feedback_no_match": "Say: **She's friendly.**",
+            "near_misses": [],
+            "feedback_no_match": "Say: **He's kind.**",
             "branches": []
           }
         },
         {
           "speaker": "alex",
           "move": "close",
-          "text": "Thanks. I can find her now.",
+          "text": "Thanks. I can find him now.",
           "audio": {
-            "text": "Thanks. I can find her now.",
+            "text": "Thanks. I can find him now.",
             "speaker": "alex"
           }
         }
@@ -395,24 +405,24 @@
       },
       "feedback_examples": {
         "strength": [
-          "You combined four clear details to identify Nina."
+          "You combined four clear details to identify Ben."
         ],
         "improvement": [
           {
             "when": "height failed",
-            "text": "Use **She's tall.**"
+            "text": "Use **He's short.**"
           },
           {
             "when": "hair failed",
-            "text": "Use **She has curly hair.**"
+            "text": "Use **He has long hair.**"
           },
           {
             "when": "clothing failed",
-            "text": "Use **She's wearing a blue shirt.**"
+            "text": "Use **He's wearing a white coat.**"
           },
           {
             "when": "personality failed",
-            "text": "Use **She's friendly.**"
+            "text": "Use **He's kind.**"
           }
         ]
       }
@@ -480,30 +490,45 @@
           "when": "can_do below 2 because the learner did not describe height",
           "focus_card": "She's tall.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe height"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not describe hair",
           "focus_card": "She has curly hair.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe hair"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not describe clothing",
           "focus_card": "She's wearing a blue shirt.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe clothing"
+          }
         },
         {
           "when": "can_do below 2 because the learner did not describe personality",
           "focus_card": "She's friendly.",
           "retry": "part",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "describe personality"
+          }
         },
         {
           "when": "critical listening item wrong",
           "retry": "micro",
-          "cta": "Try that part again"
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C07-L06-S02"
+          }
         }
       ]
     }

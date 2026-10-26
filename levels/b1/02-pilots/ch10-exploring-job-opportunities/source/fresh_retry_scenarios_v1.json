@@ -1,0 +1,97 @@
+{
+  "status": "Authored supplement; routing and production delivery pending.",
+  "critical_retry": {
+    "id": "B1-C10-RETRY-01",
+    "failure_screen": "B1-C10-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new practice candidate, Wednesday afternoon and Thursday evening are free. Friday morning is busy. Role A needs Wednesday afternoon work and required Friday morning training. Role B needs Wednesday afternoon work and required Thursday evening training.",
+      "speaker": "narrator"
+    },
+    "question": "Which role fits both availability conditions?",
+    "options": [
+      {
+        "text": "Role B.",
+        "correct": true,
+        "feedback": "Its shift and required training both fit."
+      },
+      {
+        "text": "Role A.",
+        "correct": false,
+        "feedback": "Its required Friday training conflicts."
+      },
+      {
+        "text": "Both, because training can be ignored.",
+        "correct": false,
+        "feedback": "Training is required."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C10-RETRY-02",
+    "fact_card": "New profile: helped at a library event in September; greeted visitors; available Wednesday shift; if training moves to Friday, need to check timetable.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What experience do you have?",
+        "audio": {
+          "text": "What experience do you have?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give experience",
+          "required": true,
+          "accepted": [
+            "(I have|I’ve) helped at a library event."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ve helped at a library event.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What did you do in September?",
+        "audio": {
+          "text": "What did you do in September?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give dated example",
+          "required": true,
+          "accepted": [
+            "I greeted visitors [in September].",
+            "In September I greeted visitors."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **In September I greeted visitors.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "If training moves to Friday, can you confirm?",
+        "audio": {
+          "text": "If training moves to Friday, can you confirm?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "state scheduling condition",
+          "required": true,
+          "accepted": [
+            "If training moves to Friday (I will|I’ll) check my timetable [before confirming]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **If training moves to Friday, I’ll check my timetable before confirming.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus the failed skill and present new evidence. Keep replay/keyword/model support distinct from independent evidence; do not claim implemented retry merging."
+}

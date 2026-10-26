@@ -1,0 +1,116 @@
+{
+  "status": "Authored retry supplement;delivery/routing unimplemented.",
+  "critical_retry": {
+    "id": "B2-C04-RETRY-01",
+    "failure_screen": "B2-C04-L08-S03",
+    "stimulus_audio": {
+      "text": "In these fresh prototype profiles,J has one green clip and was designed byLina.K has two yellow clips and was designed bySam.The requested stand is the onegreenclip versionLina designed.The labelledJ weighs two hundred grams;that is an added fact about the identified stand.No prices are supplied.",
+      "speaker": "narrator"
+    },
+    "question": "Which detail identifies the requested stand?",
+    "options": [
+      {
+        "text": "J:one green clip,designed byLina;weight adds a fact about labelledJ.",
+        "correct": true,
+        "feedback": "Identification and supplementary fact stay distinct."
+      },
+      {
+        "text": "K,the two-yellowclip standSam designed.",
+        "correct": false,
+        "feedback": "That is the other profile."
+      },
+      {
+        "text": "The missing price provesJ is cheaper.",
+        "correct": false,
+        "feedback": "No price comparison is possible."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B2-C04-RETRY-02",
+    "fact_card": "NewJ:Lina,onegreenclip,17cm/200g,cardset4/5;K:Sam,twoyellowclips,18cm/400g,separatecards,cardset2/5;Jlabelled;other-tasktests/priceunknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: identify.",
+        "audio": {
+          "text": "Please explain: identify.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "identify",
+          "required": true,
+          "accepted": [
+            "K is the stand Sam designed and it has two yellow clips."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **K is the stand Sam designed and it has two yellow clips.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: add detail.",
+        "audio": {
+          "text": "Please explain: add detail.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "add detail",
+          "required": true,
+          "accepted": [
+            "J which Lina designed has one green clip."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **J which Lina designed has one green clip.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: compare.",
+        "audio": {
+          "text": "Please explain: compare.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "compare",
+          "required": true,
+          "accepted": [
+            "J is much lighter at two hundred grams and K is slightly taller at eighteen centimetres versus seventeen."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **J is much lighter at two hundred grams and K is slightly taller at eighteen centimetres versus seventeen.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: limit.",
+        "audio": {
+          "text": "Please explain: limit.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "limit",
+          "required": true,
+          "accepted": [
+            "The trials tested card sets not the separate-card task so that wider claim needs checking."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The trials tested card sets not the separate-card task so that wider claim needs checking.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New source evidence after focused practice;record support separately;do not claim implemented score merging."
+}

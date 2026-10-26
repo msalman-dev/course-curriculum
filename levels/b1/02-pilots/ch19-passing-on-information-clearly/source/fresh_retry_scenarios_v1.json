@@ -1,0 +1,112 @@
+{
+  "status": "Authored supplement; routing and delivery unverified.",
+  "critical_retry": {
+    "id": "B1-C19-RETRY-01",
+    "failure_screen": "B1-C19-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional notice, first-time helpers must bring the current orange list by Tuesday at two. Helpers who already sent that current list do not need to bring another. The meeting is Thursday at five in Room9; use the west door while the front door is closed.",
+      "speaker": "narrator"
+    },
+    "question": "Which action and exception match?",
+    "options": [
+      {
+        "text": "First-time helpers bring the orange list byTuesday14:00; those who already sent it need no duplicate.",
+        "correct": true,
+        "feedback": "It keeps the correct action, time and exception."
+      },
+      {
+        "text": "Every helper can ignore the list.",
+        "correct": false,
+        "feedback": "Only current-list senders are exempt."
+      },
+      {
+        "text": "The meeting deadline and the list deadline are bothThursday17:00.",
+        "correct": false,
+        "feedback": "Tuesday14:00 is the list deadline."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C19-RETRY-02",
+    "fact_card": "Fresh notice from Sam: new readers collect a white card beforeFriday12:00; readers with a current white card need no duplicate; Saturday11:00 Room4; north door.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "I am new. What should I do?",
+        "audio": {
+          "text": "I am new. What should I do?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "According to Sam you need to collect a white card before Friday noon."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **According to Sam you need to collect a white card before Friday noon.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Does everyone need another?",
+        "audio": {
+          "text": "Does everyone need another?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "No readers with a current white card do not need a duplicate."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **No readers with a current white card do not need a duplicate.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Where is the meeting?",
+        "audio": {
+          "text": "Where is the meeting?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Saturday at eleven in Room four through the north door."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Saturday at eleven in Room four through the north door.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "I think I understand.",
+        "audio": {
+          "text": "I think I understand.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 4",
+          "required": true,
+          "accepted": [
+            "Can you tell me what you need to collect and by when?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Can you tell me what you need to collect and by when?**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Fresh facts after focused practice; do not claim implemented score merging or independent mastery from scripted matching."
+}

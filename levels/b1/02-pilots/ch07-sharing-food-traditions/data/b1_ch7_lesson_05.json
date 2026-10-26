@@ -1,0 +1,258 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C07-L05",
+  "chapter_id": "B1-C07",
+  "position": 5,
+  "kind": "lesson",
+  "title": "Sharing at a Community Meal",
+  "learner_promise": "Explain a dish and adapt the explanation after an unfamiliarity question",
+  "micro_objective": "Explain a dish and adapt the explanation after an unfamiliarity question",
+  "estimated_minutes": 16,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Explain a dish and adapt the explanation after an unfamiliarity question",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Introducing a Different Tradition",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Sharing at a Community Meal",
+      "subtitle": "Adapt your explanation to what a visitor does not know.",
+      "id": "B1-C07-L05-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "One word needs explaining",
+      "instruction": "Listen for a request that targets the unfamiliar word.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "This is my family’s homemade bean dish.",
+          "audio": {
+            "text": "This is my family’s homemade bean dish.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What do you mean by homemade?",
+          "audio": {
+            "text": "What do you mean by homemade?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "We make it at home instead of buying it ready-made.",
+          "audio": {
+            "text": "We make it at home instead of buying it ready-made.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Did you always make it this way?",
+          "audio": {
+            "text": "Did you always make it this way?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "We used to cook one large pot for celebrations. Now we make smaller amounts at weekends too.",
+          "audio": {
+            "text": "We used to cook one large pot for celebrations. Now we make smaller amounts at weekends too.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C07-L05-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which response actually explains homemade?",
+      "options": [
+        {
+          "text": "We make it at home instead of buying it ready-made.",
+          "correct": true,
+          "feedback": "It replaces the unfamiliar word with a simple explanation."
+        },
+        {
+          "text": "It is homemade because it is homemade.",
+          "correct": false,
+          "feedback": "That repeats the same unclear word."
+        },
+        {
+          "text": "It is the only correct national recipe.",
+          "correct": false,
+          "feedback": "That neither explains the word nor fits the family-specific claim."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C07-L05-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A visitor at a new table",
+      "situation": "Practice facts: homemade rice and beans; past = made only on birthdays; now = made on many weekends; serve with tomato salad.",
+      "goal": "Explain a term, contrast habits and answer a serving question.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What do you mean by homemade?",
+          "audio": {
+            "text": "What do you mean by homemade?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the term",
+            "required": true,
+            "accepted": [
+              "We make it at home [instead of buying it ready-made].",
+              "It means [we make it] at home."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **We make it at home instead of buying it ready-made.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "When did you use to eat it?",
+          "audio": {
+            "text": "When did you use to eat it?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state past occasion",
+            "required": true,
+            "accepted": [
+              "We used to eat it [only] on birthdays.",
+              "On birthdays."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **We used to eat it only on birthdays.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And now?",
+          "audio": {
+            "text": "And now?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state current custom",
+            "required": true,
+            "accepted": [
+              "Now we (make|eat) it on many weekends."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Now we eat it on many weekends.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What do you serve with it?",
+          "audio": {
+            "text": "What do you serve with it?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give accompaniment",
+            "required": true,
+            "accepted": [
+              "[We serve it with] tomato salad."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **We serve it with tomato salad.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C07-L05-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Explain to a real listener",
+      "prompt": "Choose an invented dish, prepare five keywords and speak to a partner who has not seen your card. Respond to one unprepared question and clarify one term.",
+      "stimulus": {
+        "text": "Include meaning, process and a past/current difference without reading a full script."
+      },
+      "secondary_text": "Self/teacher review: listener can identify the dish and custom; actual clarification addressed; past/current contrast accurate; process understandable. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No single answer: the partner should be able to retell the occasion, main steps and what changed.",
+      "review_criteria": [
+        "listener can identify the dish and custom",
+        "actual clarification addressed",
+        "past/current contrast accurate",
+        "process understandable"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C07-L05-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

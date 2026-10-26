@@ -1,0 +1,2236 @@
+{
+  "schema": "en-a2-curriculum-proposal/1.0",
+  "status": "WORKING REVISION v3.1 — OWNER REOPENED 2026-10-25 — NOT RE-LOCKED OR LIVE VALIDATED",
+  "baseline": "A1 Canonical Syllabus v1 locked, plus live implementation changes to be preserved in repository; A1-C28 Your A1 Mission supplies final A1 exit/entry evidence",
+  "source_priority": [
+    "original_a2_full_course_content_dataset.json",
+    "a1_canonical_syllabus_v1_locked.md (A1 boundary/prerequisites)",
+    "master_language_content_reference_dataset.json",
+    "cefr_original_content_reference_dataset.json",
+    "supporting structure references (coverage only)"
+  ],
+  "design_rules": [
+    "Communicative outcomes lead; grammar supports action.",
+    "A1 language is recycled and expanded, not retaught at the same objective.",
+    "Each chapter is ~5–6 lessons, mission 7; estimates subject to initial pilot.",
+    "Teaching → contextual input → Conversation Practice + possible writing → transfer checkpoint. Integration/checkpoint introduce zero new core language.",
+    "Use original A2 dataset as topic/coverage reference; original final examples, text, dialogs, questions.",
+    "No production JSON until proposed chapter map approved.",
+    "Validator, importer, matcher, retry and checkpoint implementation must inspect current live repo.",
+    "A2 short information mediation: learners relay an actionable detail from a simple notice/message (C14, C22, C27).",
+    "Checkpoints follow the attached per-chapter evidence plan; transfer, one critical scored item, and targeted retry remain the live-engine contract.",
+    "C22 60–90-word email is an authentic writing target, NOT automatically graded for coherence by simple answer matching; inspect live writing grading before claiming scored mastery.",
+    "A2 exchange length 8–12 turns means alternating brief cooperative turns with support, not B1-like uninterrupted sustained monologue."
+  ],
+  "chapters": [
+    {
+      "level": "A2",
+      "chapter_number": 1,
+      "id": "A2-C01",
+      "title": "Describing People and First Impressions",
+      "domain": "People & Identity",
+      "can_do_goal": "Describe someone’s character, give a first impression, and give a simple reason for it.",
+      "source_a2_draft_chapters": [
+        1
+      ],
+      "communicative_functions": "describe personality; give tentative impressions; support opinions with a reason",
+      "grammar_introduced_or_expanded": "look / seem + adjective (bounded); because / so for one reason",
+      "grammar_recycled": "A1 appearance and character adjectives; basic be + adjective",
+      "core_lexical_set": "friendly, shy, confident, patient, creative, polite, honest, generous; first impression",
+      "useful_chunks_and_collocations": "seems friendly; looks a little shy; I think ... because ...; at first",
+      "pronunciation_focus": "stress in longer personality adjectives and gentle uncertainty",
+      "original_scenario_brief": "Maya and Alex meet a new member of a volunteer group and revise a first impression after a brief conversation.",
+      "hard_prerequisites": "A1-C07 Describing People; A1-C26 short follow-ups",
+      "long_range_recycling": "C25 opinions; C27 mission",
+      "checkpoint_transfer_brief": "Describe a different person from a short audio and explain one impression; checkpoint not identical to practice.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Describing Someone's Personality",
+          "can_do": "Give two character traits with a real example",
+          "language_focus": "personality adjectives + be",
+          "input_practice_and_output": "Short audio profiles → select evidence → describe a friend",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Do They Seem Like?",
+          "can_do": "Explain an initial impression without certainty",
+          "language_focus": "look/seem + adjective; a little",
+          "input_practice_and_output": "Photo + first-meeting audio → notice contrast → spoken impression",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Explaining Your First Impression",
+          "can_do": "Give a brief reason for an opinion",
+          "language_focus": "because; so",
+          "input_practice_and_output": "Compare two classmates' impressions → pair speaking with reason",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Getting to Know Someone Better",
+          "can_do": "Revise or support an impression after talking",
+          "language_focus": "recycle adjectives, seems, because",
+          "input_practice_and_output": "Scripted Conversation Practice with changed evidence; write two linked sentences",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Describing a New Classmate",
+          "can_do": "Identify someone and give a reasoned impression",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint: new person, new clues, speaking and listening",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New volunteer's short voice profile plus an unfamiliar photo",
+        "critical_item_skill_and_stimulus": "Listening: identify a trait supported by an example, not a guessed appearance",
+        "observable_can_do": "Give two traits, a cautious impression and one reason",
+        "targeted_retry_focus": "Distinguish an observed behaviour from an unsupported guess",
+        "prerequisite_recycling": "A1-C07 Describing People; A1-C26 short follow-ups",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 2,
+      "id": "A2-C02",
+      "title": "Talking About Friends and Relationships",
+      "domain": "People & Identity",
+      "can_do_goal": "Explain who important people are, what you do together, and why you get on well or sometimes disagree.",
+      "source_a2_draft_chapters": [
+        2
+      ],
+      "communicative_functions": "describe relationships; refer back to people; explain shared activities and disagreements",
+      "grammar_introduced_or_expanded": "object pronouns; hers as a bounded ownership extension; mine/yours retrieved from actual A1-C05-L04; spend time + -ing",
+      "grammar_recycled": "A1 family, possessive adjectives, simple present, because; mine/yours from A1-C05-L04",
+      "core_lexical_set": "relative, cousin, neighbour, colleague, close friend, support, trust, argue, share",
+      "useful_chunks_and_collocations": "get on well with; spend time with; I can talk to her; we sometimes disagree",
+      "pronunciation_focus": "linking in help him / call her and stress for referents",
+      "original_scenario_brief": "Leo introduces a longtime friend in a message, then talks with Mia about what makes a supportive friendship.",
+      "hard_prerequisites": "A1-C06 Family; A1-C17 Free Time",
+      "long_range_recycling": "C23 social plans; C25 discussion; C27 mission",
+      "checkpoint_transfer_brief": "Describe a new relationship and resolve pronoun references in an unfamiliar mini-story.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "People Who Matter to Me",
+          "can_do": "Explain who a person is and how you know them",
+          "language_focus": "family/friend vocabulary; because; mine/yours encountered in meaningful labels (receptive)",
+          "input_practice_and_output": "Read short personal profiles → record a two-sentence description",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What We Do Together",
+          "can_do": "Talk about things you regularly share",
+          "language_focus": "spend time with; get on with; frequency; mine/yours bounded productive recycling",
+          "input_practice_and_output": "Listen to a pair discussing shared routines → personalised response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Talking About Him, Her and Them",
+          "can_do": "Refer to people clearly without repeating names",
+          "language_focus": "object pronouns him/her/them; hers in a short ownership contrast; no full pronoun table",
+          "input_practice_and_output": "Notice references in a chat → choose → short reorder → spoken use",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "When Friends Disagree",
+          "can_do": "Explain a small disagreement and suggest a positive response",
+          "language_focus": "argue, agree, support; but/because",
+          "input_practice_and_output": "Scripted Conversation Practice with a new friendship scenario",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Describing an Important Relationship",
+          "can_do": "Present a clear short account with reasons",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a different relationship and pronoun reference",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Unfamiliar friend/relative described in two exchanged messages",
+        "critical_item_skill_and_stimulus": "Reading: resolve who him/her/them/hers refers to",
+        "observable_can_do": "Describe the relationship, shared activity and disagreement with accurate references",
+        "targeted_retry_focus": "Repair a pronoun reference and give one supporting example",
+        "prerequisite_recycling": "A1-C06 Family; A1-C17 Free Time",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 3,
+      "id": "A2-C03",
+      "title": "Describing Habits and Changes",
+      "domain": "Home & Daily Life",
+      "can_do_goal": "Explain how often you do things and describe a small change you want to make to your routine.",
+      "source_a2_draft_chapters": [
+        3
+      ],
+      "communicative_functions": "describe habits and frequency; identify a problem; explain a manageable change",
+      "grammar_introduced_or_expanded": "frequency adverbs beyond A1; once/twice a week; usually/often placement",
+      "grammar_recycled": "A1 daily routine; days/time; simple present",
+      "core_lexical_set": "habit, routine, commute, screen time, exercise, relax, rarely, usually, once, twice; household chores (one or two familiar routine examples)",
+      "useful_chunks_and_collocations": "I usually ... but ...; twice a week; I want to ... more often",
+      "pronunciation_focus": "sentence stress to contrast usual and new habits",
+      "original_scenario_brief": "Alex compares his current routine with a planned evening-study routine and asks Maya for help making it realistic.",
+      "hard_prerequisites": "A1-C09 Day; A1-C10 Time; A1-C22 Plans",
+      "long_range_recycling": "C17 lifestyle advice; C19 work balance; C27 mission",
+      "checkpoint_transfer_brief": "Explain a different learner’s routine, give a reason for change, and personalise one realistic adjustment.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Explaining How Often I Do Things",
+          "can_do": "Give accurate frequency and routine detail",
+          "language_focus": "usually, rarely, once/twice a week",
+          "input_practice_and_output": "Short weekly calendar → listening → personalise",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "A Routine That Isn't Working",
+          "can_do": "Say what happens often and what the problem is",
+          "language_focus": "frequency placement; but/because",
+          "input_practice_and_output": "Read a diary entry including one household chore → notice stress → explain a routine problem",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Making a Small Change",
+          "can_do": "Explain how you want to improve your routine",
+          "language_focus": "more often, less often, want to",
+          "input_practice_and_output": "Compare before/after schedules → simple plan writing",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Finding a Better Balance",
+          "can_do": "Discuss a new routine and ask for one suggestion",
+          "language_focus": "recycle routines/frequency",
+          "input_practice_and_output": "Scripted Conversation Practice: agree on a change",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Explaining My New Routine",
+          "can_do": "Describe habit + change + reason in connected sentences",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with unseen schedule and short spoken plan",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Different person's weekly routine and new conflict on a timetable",
+        "critical_item_skill_and_stimulus": "Reading: locate frequency and the specific schedule conflict",
+        "observable_can_do": "Explain current habit, problem, one change and a reason",
+        "targeted_retry_focus": "Choose the correct frequency and realistic change",
+        "prerequisite_recycling": "A1-C09 Day; A1-C10 Time; A1-C22 Plans",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 4,
+      "id": "A2-C04",
+      "title": "Saying What's Happening Now",
+      "domain": "Home & Daily Life",
+      "can_do_goal": "Describe current actions, contrast them with usual habits, and clarify a simple misunderstanding.",
+      "source_a2_draft_chapters": [
+        4
+      ],
+      "communicative_functions": "describe action in progress; ask where someone is/what they are doing; distinguish now vs usually",
+      "grammar_introduced_or_expanded": "present continuous affirmative/negative/questions; contrast with present simple",
+      "grammar_recycled": "A1 present simple; everyday verbs; location; contractions",
+      "core_lexical_set": "working, waiting, studying, wearing, meeting, at the moment, right now, busy, available",
+      "useful_chunks_and_collocations": "What are you doing?; I'm waiting for ...; I usually ... but today I'm ...",
+      "pronunciation_focus": "-ing and weak forms in am/is/are; contractions",
+      "original_scenario_brief": "A group is coordinating a shared delivery, but everybody is doing something different at the moment.",
+      "hard_prerequisites": "A1-C09 Routines; A1-C13 Home; A1-C25 messages",
+      "long_range_recycling": "C21 tech problems; C23 changed plans; C27 mission",
+      "checkpoint_transfer_brief": "React to a changed live situation; distinguish habit from action-now in fresh contexts.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "What Are You Doing Right Now?",
+          "can_do": "Describe actions in progress",
+          "language_focus": "I'm/you're/he's + -ing",
+          "input_practice_and_output": "Illustrated live scenes → audio choice → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Where Is Everyone?",
+          "can_do": "Ask current-action questions and clarify locations",
+          "language_focus": "Are you ...?; What is ... doing?",
+          "input_practice_and_output": "Voice notes → question build → short responses",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Usually and Today",
+          "can_do": "Contrast a routine with what's happening now",
+          "language_focus": "present simple vs present continuous",
+          "input_practice_and_output": "Compare two diaries/photos → notice → reorder",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "A Change of Plan",
+          "can_do": "Respond when a person cannot do what they usually do",
+          "language_focus": "not ... at the moment; because",
+          "input_practice_and_output": "Listen to short arrangements changing → read messages → reply",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Finding Everyone",
+          "can_do": "Handle a short coordination conversation using now/usually",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with unexpected location change",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Explaining the Mix-up",
+          "can_do": "Identify a new misunderstanding and repair it",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with fresh pictures, listening, conversation",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Fresh group-chat coordination where one person's location changes",
+        "critical_item_skill_and_stimulus": "Listening: discriminate an action happening now from a usual habit",
+        "observable_can_do": "Explain where people are now and correct a mix-up",
+        "targeted_retry_focus": "Switch between usually and right now accurately",
+        "prerequisite_recycling": "A1-C09 Routines; A1-C13 Home; A1-C25 messages",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 5,
+      "id": "A2-C05",
+      "title": "Talking About Last Weekend",
+      "domain": "People & Everyday Life",
+      "can_do_goal": "Describe a past weekend in order, ask what happened, and give one or two extra details.",
+      "source_a2_draft_chapters": [
+        5
+      ],
+      "communicative_functions": "say when something happened; tell main events; ask past questions; react",
+      "grammar_introduced_or_expanded": "past simple regular/irregular; did/didn’t questions; ago; -ed endings",
+      "grammar_recycled": "A1-C24 simple past introductory past sequences; first/then/finally",
+      "core_lexical_set": "visited, stayed, met, bought, went, saw, watched, yesterday, last weekend, ago",
+      "useful_chunks_and_collocations": "What did you do?; I went ...; I didn't ...; two days ago",
+      "pronunciation_focus": "-ed endings /t d ɪd/ and did you linking",
+      "original_scenario_brief": "Mia hears three different accounts of a weekend away and asks follow-up questions to work out the sequence.",
+      "hard_prerequisites": "A1-C24 Yesterday; A1-C26 conversation follow-ups",
+      "long_range_recycling": "C06 life events; C15 travel stories; C27 mission",
+      "checkpoint_transfer_brief": "Tell a different weekend with true event order; independently ask and answer did-questions.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "What I Did on Saturday",
+          "can_do": "Describe a weekend event with irregular verbs",
+          "language_focus": "went/saw/met/bought/stayed",
+          "input_practice_and_output": "Picture timeline → listen → sequence → personal response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Happened Next?",
+          "can_do": "Connect events in a short past account",
+          "language_focus": "then, after that, finally; past simple",
+          "input_practice_and_output": "Reading: weekend text → reorder → tell a sequence",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Asking About Someone's Weekend",
+          "can_do": "Ask and answer past questions",
+          "language_focus": "did/didn't; what/where/who",
+          "input_practice_and_output": "Dialogue noticing → choice → question practice",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Saying What Didn't Happen",
+          "can_do": "Correct an assumption about your weekend",
+          "language_focus": "didn't + base verb; ago",
+          "input_practice_and_output": "Compare messages to audio → choose correction → write reply",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Catching Up on Monday",
+          "can_do": "Ask follow-ups and give two extra details",
+          "language_focus": "recycle questions/past/story words",
+          "input_practice_and_output": "Scripted Conversation Practice about a new weekend",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Sharing a Weekend Story",
+          "can_do": "Narrate a fresh 3–5 event timeline and handle a question",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a new calendar, audio, short writing",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "A new person's weekend voice message with a nonchronological detail",
+        "critical_item_skill_and_stimulus": "Listening: identify event order and one irregular past verb",
+        "observable_can_do": "Tell the events in order and answer a did-question with a detail",
+        "targeted_retry_focus": "Repair timeline and did/didn't forms",
+        "prerequisite_recycling": "A1-C24 Yesterday; A1-C26 conversation follow-ups",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 6,
+      "id": "A2-C06",
+      "title": "Talking About Life Events",
+      "domain": "People & Identity",
+      "can_do_goal": "Tell a simple story about important changes in your life or someone else’s life.",
+      "source_a2_draft_chapters": [
+        27
+      ],
+      "communicative_functions": "talk about past milestones; order events; ask for one detail; express a simple reaction",
+      "grammar_introduced_or_expanded": "past simple irregular extension; was/were born as chunk; before/after/when in simple sequence",
+      "grammar_recycled": "A2-C05 past simple; A1 family, places, time",
+      "core_lexical_set": "born, grew up, moved, started school, got a job, married, changed, memory, important",
+      "useful_chunks_and_collocations": "I was born in ...; I moved to ...; before that; after that; when I was ...",
+      "pronunciation_focus": "stress and pacing in multi-event past narratives",
+      "original_scenario_brief": "Maya records a short family-history interview and decides which three events to put on a timeline.",
+      "hard_prerequisites": "A2-C05 weekend storytelling; A1-C06 family; A1-C03 details",
+      "long_range_recycling": "C15 holiday experiences; C25 conversations; C27 mission",
+      "checkpoint_transfer_brief": "Tell events from a completely different timeline and ask a natural follow-up; do not require rare biographical verbs.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Important Moments",
+          "can_do": "Describe two significant events in the past",
+          "language_focus": "moved, started, changed, was born",
+          "input_practice_and_output": "Short timeline → audio → speak",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Before That and After That",
+          "can_do": "Sequence life changes clearly",
+          "language_focus": "before/after/when + simple clauses",
+          "input_practice_and_output": "Read an interview → reorder events → story practice",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Asking About Someone's Past",
+          "can_do": "Ask simple questions about past experiences",
+          "language_focus": "Where did ...?; When did ...?",
+          "input_practice_and_output": "Interview audio → build follow-ups → pair response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "A Story Worth Sharing",
+          "can_do": "Select the most important details and connect them",
+          "language_focus": "past simple + time phrases + reaction",
+          "input_practice_and_output": "Scripted Conversation Practice interviewing a person with a different history",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Sharing a Life Story",
+          "can_do": "Give a connected, short past account and answer two questions",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint based on a new life timeline",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Short unfamiliar life-history timeline and interview snippet",
+        "critical_item_skill_and_stimulus": "Reading: locate when a key life event happened",
+        "observable_can_do": "Tell three events and explain a simple change with a time link",
+        "targeted_retry_focus": "Repair past tense or sequence of the new events",
+        "prerequisite_recycling": "A2-C05 weekend storytelling; A1-C06 family; A1-C03 details",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 7,
+      "id": "A2-C07",
+      "title": "Explaining Food Choices and Quantities",
+      "domain": "Food & Eating",
+      "can_do_goal": "Explain food preferences and quantities so a group can choose a suitable meal.",
+      "source_a2_draft_chapters": [
+        6
+      ],
+      "communicative_functions": "ask about ingredients; explain dietary preferences; quantify food; agree on a meal",
+      "grammar_introduced_or_expanded": "count/noncount; some/any; much/many/a lot of; a few/a little (bounded)",
+      "grammar_recycled": "A1 food/ordering; basic preferences; there is/are",
+      "core_lexical_set": "fresh, spicy, healthy, vegetarian, snack, ingredient, portion, sugar, salt",
+      "useful_chunks_and_collocations": "How much ...?; How many ...?; a little ...; any ...?; too much sugar",
+      "pronunciation_focus": "chunking ingredient lists and stressing quantities",
+      "original_scenario_brief": "Leo and Mia plan a picnic with guests who eat different foods, then check a shopping list for missing ingredients.",
+      "hard_prerequisites": "A1-C11 Food; A1-C12 Café; A1-C19 Shopping",
+      "long_range_recycling": "C08 cooking; C09 restaurant; C17 wellbeing",
+      "checkpoint_transfer_brief": "Make a new lunch plan using a different ingredient list; understand/produce appropriate quantity expressions.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "What Can Everyone Eat?",
+          "can_do": "Explain preferences and food restrictions",
+          "language_focus": "vegetarian, spicy, not too ...",
+          "input_practice_and_output": "Read guest messages → choose foods → speak",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Do We Have?",
+          "can_do": "Say which foods are available",
+          "language_focus": "some/any with count/noncount; a lot of as a useful fixed quantity chunk",
+          "input_practice_and_output": "Kitchen picture → notice → short answers",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "How Much Do We Need?",
+          "can_do": "Ask for and give useful quantities",
+          "language_focus": "much/many for questions; a few/a little as bounded productive examples (not all combinations)",
+          "input_practice_and_output": "Audio shopping list → distinguish amount/count → practise just two contrasting a few/a little examples → personalised quantities",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Planning a Shared Lunch",
+          "can_do": "Negotiate a menu with quantity constraints",
+          "language_focus": "recycle chunks and quantifiers",
+          "input_practice_and_output": "Scripted Conversation Practice with a changed guest request",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Choosing Food for a Group",
+          "can_do": "Make and explain a meal choice",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a new pantry and two dietary needs",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New pantry photo, guest food notes and limited quantities",
+        "critical_item_skill_and_stimulus": "Reading: identify restriction and missing ingredient",
+        "observable_can_do": "Choose a feasible meal and explain amounts in context",
+        "targeted_retry_focus": "Distinguish countable from uncountable quantity in a useful question",
+        "prerequisite_recycling": "A1-C11 Food; A1-C12 Café; A1-C19 Shopping",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 8,
+      "id": "A2-C08",
+      "title": "Showing Someone How to Cook",
+      "domain": "Food & Eating",
+      "can_do_goal": "Explain a short recipe with clear steps and respond to simple questions about ingredients and order.",
+      "source_a2_draft_chapters": [
+        7
+      ],
+      "communicative_functions": "give step-by-step instructions; explain order; answer how long/how much",
+      "grammar_introduced_or_expanded": "imperatives and sequence words; after + -ing receptive / chunk only",
+      "grammar_recycled": "A2-C07 quantities; A1 food; first/then/finally",
+      "core_lexical_set": "cut, mix, boil, fry, bake, add, serve, pan, recipe, sauce",
+      "useful_chunks_and_collocations": "first, cut ...; then add ...; after that ...; cook for ... minutes",
+      "pronunciation_focus": "stress on actions in instructions and pauses between steps",
+      "original_scenario_brief": "Alex talks Mia through a quick meal over a voice call; they discover one missing ingredient and adapt the steps.",
+      "hard_prerequisites": "A2-C07 quantities; A1-C11 Food; A1-C10 Time",
+      "long_range_recycling": "C17 advice; C27 mission",
+      "checkpoint_transfer_brief": "Give instructions for a different simple dish with changed ingredient amounts and step order.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Getting the Ingredients Ready",
+          "can_do": "Name tools, ingredients and basic preparation actions",
+          "language_focus": "cut, mix, pan, add",
+          "input_practice_and_output": "Illustrated recipe → match actions → say instructions",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Explaining Each Step",
+          "can_do": "Sequence cooking actions so someone can follow",
+          "language_focus": "first/then/after that/finally",
+          "input_practice_and_output": "Recipe audio → order picture steps → spoken directions",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Checking the Timing",
+          "can_do": "Answer how long and how much while cooking",
+          "language_focus": "for five minutes; a little; some",
+          "input_practice_and_output": "Follow a cooking call → fill steps → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Cooking Together from a Distance",
+          "can_do": "Repair a misunderstanding and adapt a recipe",
+          "language_focus": "chunks recycled; simple alternatives",
+          "input_practice_and_output": "Scripted Conversation Practice with one missing ingredient",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Teaching a Simple Recipe",
+          "can_do": "Guide a new learner through a recipe",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint from a fresh picture recipe",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Different four-step recipe; one ingredient is unavailable",
+        "critical_item_skill_and_stimulus": "Listening: hear one corrected ingredient quantity",
+        "observable_can_do": "Give clear ordered instructions and adjust one step",
+        "targeted_retry_focus": "Correct a step order or ingredient instruction",
+        "prerequisite_recycling": "A2-C07 quantities; A1-C11 Food; A1-C10 Time",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 9,
+      "id": "A2-C09",
+      "title": "Ordering a Meal and Fixing Problems",
+      "domain": "Food & Eating",
+      "can_do_goal": "Order a meal, ask about options, and politely solve a simple restaurant problem.",
+      "source_a2_draft_chapters": [
+        8
+      ],
+      "communicative_functions": "ask about menu items; make polite requests; explain what's wrong; respond to solution",
+      "grammar_introduced_or_expanded": "would like; could/can for polite requests; too + adjective; enough",
+      "grammar_recycled": "A1-C12 basic café transaction; A2-C07 food quantities",
+      "core_lexical_set": "starter, main course, dessert, menu, reservation, bill, recommend, cold, missing",
+      "useful_chunks_and_collocations": "Could I have ...?; Is there any ...?; This is too cold; Could you change it?",
+      "pronunciation_focus": "polite request intonation and softening stress",
+      "original_scenario_brief": "A small birthday dinner starts with a confusing order; Maya politely clarifies the meal and asks to replace one wrong dish.",
+      "hard_prerequisites": "A2-C07 food; A1-C12 Café; A1-C22 Plans",
+      "long_range_recycling": "C16 accommodation complaints; C26 service problems; C27 mission",
+      "checkpoint_transfer_brief": "Solve an unexpected menu issue rather than replay a café script; critical detail is what the server can change.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Choosing from a Menu",
+          "can_do": "Ask about food options and ingredients",
+          "language_focus": "starter/main/dessert; could I ...?",
+          "input_practice_and_output": "Menu reading → listening → ask a question",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Making a Clear Order",
+          "can_do": "Order for two people with details",
+          "language_focus": "I'd like; with/without; anything else",
+          "input_practice_and_output": "Service dialogue → noticing → short guided response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "When Something Isn't Right",
+          "can_do": "Describe a polite, specific restaurant problem",
+          "language_focus": "too cold; missing; enough; sorry",
+          "input_practice_and_output": "Listening problem/solution → speaking fix",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "A Busy Restaurant",
+          "can_do": "Understand a changed order and a suggested alternative",
+          "language_focus": "restaurant vocabulary; would like",
+          "input_practice_and_output": "Short review/listening → identify what changed",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Sorting Out Dinner",
+          "can_do": "Negotiate an order and resolve one wrong item",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with one new complication",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Managing a Restaurant Problem",
+          "can_do": "Order and request a fair solution in new restaurant",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with new menu, missing item and spoken response",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New restaurant menu and changed order on a recorded service call",
+        "critical_item_skill_and_stimulus": "Listening: determine what item can actually be replaced",
+        "observable_can_do": "Order appropriately, describe wrong item and request a feasible solution",
+        "targeted_retry_focus": "Repair polite request and specific problem detail",
+        "prerequisite_recycling": "A2-C07 food; A1-C12 Café; A1-C22 Plans",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 10,
+      "id": "A2-C10",
+      "title": "Choosing Clothes and Handling Returns",
+      "domain": "Shopping & Money",
+      "can_do_goal": "Compare clothing options, try something on, and return or exchange an unsuitable item.",
+      "source_a2_draft_chapters": [
+        9
+      ],
+      "communicative_functions": "describe size/fit; compare simple options; ask for exchange or refund politely",
+      "grammar_introduced_or_expanded": "this/that/these/those; too/not ... enough; comparative introduction receptive",
+      "grammar_recycled": "A1-C19 shopping for size/colour and prices; A1-C27 problems",
+      "core_lexical_set": "size, fit, try on, receipt, exchange, return, tight, loose, comfortable, jacket",
+      "useful_chunks_and_collocations": "It's too small; Do you have a larger size?; I'd like to exchange this; I bought it yesterday",
+      "pronunciation_focus": "contrastive stress THIS one / THAT one and polite requests",
+      "original_scenario_brief": "Leo needs smart clothes for a meeting; he buys a shirt, later discovers the size is wrong, and returns it with a receipt.",
+      "hard_prerequisites": "A1-C19 Shopping; A2-C05 Past; A2-C09 requests",
+      "long_range_recycling": "C11 fuller comparison; C26 refunds and payment errors; C27 mission",
+      "checkpoint_transfer_brief": "Choose between two unseen items and complete a different exchange/return with proof of purchase.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Trying On Different Sizes",
+          "can_do": "Explain whether an item fits and ask for a new size",
+          "language_focus": "fit, too tight/loose, larger size",
+          "input_practice_and_output": "Photos and changing-room conversation → respond",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "This One or That One?",
+          "can_do": "Distinguish and choose clothing items clearly",
+          "language_focus": "this/that/these/those; contrastive stress",
+          "input_practice_and_output": "Comparison audio → choose → say preference",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "A Problem with My Purchase",
+          "can_do": "Explain what happened and request an exchange",
+          "language_focus": "bought, receipt, return/exchange",
+          "input_practice_and_output": "Read a receipt → model request → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "At the Returns Desk",
+          "can_do": "Negotiate a practical solution to a clothing problem",
+          "language_focus": "recycle polite requests + past",
+          "input_practice_and_output": "Listen → scripted Conversation Practice with a different item",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Choosing and Exchanging an Item",
+          "can_do": "Select the right item and solve a fresh return",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a new size chart and service exchange",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Different shop with changed size chart and dated receipt",
+        "critical_item_skill_and_stimulus": "Reading: retrieve correct purchase date or return condition",
+        "observable_can_do": "Compare fit, ask for exchange and refer to receipt",
+        "targeted_retry_focus": "Request suitable size using this/that correctly",
+        "prerequisite_recycling": "A1-C19 Shopping; A2-C05 Past; A2-C09 requests",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 11,
+      "id": "A2-C11",
+      "title": "Comparing Places and Things",
+      "domain": "Shopping & Money",
+      "can_do_goal": "Compare familiar options and give practical reasons for choosing one.",
+      "source_a2_draft_chapters": [
+        25
+      ],
+      "communicative_functions": "compare price, quality, size, speed and convenience; recommend an option",
+      "grammar_introduced_or_expanded": "comparatives -er/more; irregular better/worse; than; as ... as limited; bounded superlative decision chunks (the best, the cheapest; the most convenient receptive if load is high), not general formation",
+      "grammar_recycled": "A2-C10 comparison exposure; A1 descriptions, prices",
+      "core_lexical_set": "cheaper, more expensive, better, worse, faster, slower, quieter, similar, different",
+      "useful_chunks_and_collocations": "A is cheaper than B; This one is better for ...; not as ... as; the best option; the cheapest option; the most convenient (receptive if needed)",
+      "pronunciation_focus": "contrastive stress and intonation when choosing",
+      "original_scenario_brief": "Mia and Alex choose between two study cafés using prices, noise levels, travel time and available seating.",
+      "hard_prerequisites": "A2-C10 clothes; A1-C19 shopping; A1-C13 home",
+      "long_range_recycling": "C12 neighborhoods; C16 hotel options; C20 future choices",
+      "checkpoint_transfer_brief": "Make an independent choice between two new alternatives on a small fact sheet.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Saying How Things Are Different",
+          "can_do": "Compare two objects on one feature",
+          "language_focus": "bigger/smaller, cheaper, more expensive, than",
+          "input_practice_and_output": "Photo pairs → listen → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Which Option Is Better?",
+          "can_do": "Use irregular and long-form comparisons",
+          "language_focus": "better/worse; more/less; the best as a bounded decision chunk",
+          "input_practice_and_output": "Short review → compare two options → notice which is the best for a stated need",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Comparing Places",
+          "can_do": "Compare convenience and atmosphere",
+          "language_focus": "quieter, faster, not as ... as; the cheapest as a bounded decision chunk",
+          "input_practice_and_output": "Read two listings → explain one advantage",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Choosing Somewhere to Study",
+          "can_do": "Agree on the better option with a reason",
+          "language_focus": "recycle comparison set",
+          "input_practice_and_output": "Scripted Conversation Practice with changed priorities; use the best/the cheapest only when the evidence warrants it",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Making a Better Choice",
+          "can_do": "Compare fresh options and recommend the best choice for a stated need",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with new prices/qualities; accept taught bounded best/cheapest chunks or natural comparatives",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New study-place comparison with price, journey time and noise levels",
+        "critical_item_skill_and_stimulus": "Reading: identify price/feature that changes the best option",
+        "observable_can_do": "Compare two options and recommend a justified best choice",
+        "targeted_retry_focus": "Correct a comparative or unsupported recommendation",
+        "prerequisite_recycling": "A2-C10 clothes; A1-C19 shopping; A1-C13 home",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 12,
+      "id": "A2-C12",
+      "title": "Describing a Neighbourhood and Community",
+      "domain": "Home & Community",
+      "can_do_goal": "Describe what an area is like, explain a local problem, and suggest one practical improvement.",
+      "source_a2_draft_chapters": [
+        10,
+        30
+      ],
+      "communicative_functions": "describe a place in detail; contrast past/present local features; give an opinion and simple suggestion",
+      "grammar_introduced_or_expanded": "there is/are and there was/were; a lot of/not many; too/enough recycled; We could + familiar action as a bounded suggestion frame taught in L3 (no general modal expansion)",
+      "grammar_recycled": "A1-C13 home; A1-C14 town; A2-C11 comparing",
+      "core_lexical_set": "neighbourhood, crowded, quiet, noisy, safe, entrance, lift, park, library, traffic",
+      "useful_chunks_and_collocations": "There was ...; It's too noisy; We could + familiar action (taught in L3, recycled in L4)",
+      "pronunciation_focus": "weak forms of there is/are and stress on problem",
+      "original_scenario_brief": "Maya moves near a busy street, reads a neighbourhood message board and suggests a small improvement to a local shared space.",
+      "hard_prerequisites": "A1-C13 Home; A1-C14 Directions; A2-C11 Comparisons",
+      "long_range_recycling": "C13 directions; C20 goals; C27 mission",
+      "checkpoint_transfer_brief": "Use unseen place photos and resident messages to describe an area and recommend one change.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Describing My Area",
+          "can_do": "Give a richer description of streets, spaces and facilities",
+          "language_focus": "neighbourhood; there is/are; nearby",
+          "input_practice_and_output": "Map/photo → listening → connected description",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Was Here Before?",
+          "can_do": "Compare an area now and in the past",
+          "language_focus": "there was/were; but/now",
+          "input_practice_and_output": "Two short local notices → compare → write",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "A Problem in the Street",
+          "can_do": "Explain noise, traffic and crowding, then make one simple improvement suggestion",
+          "language_focus": "too noisy; not enough ...; a lot of; We could + familiar action (bounded frame, taught here)",
+          "input_practice_and_output": "Residents' messages → identify effects → model and controlled practice of one suggestion",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Making a Neighbourhood Better",
+          "can_do": "Suggest a small improvement and respond to another idea",
+          "language_focus": "recycle the L3 We could + familiar action frame; because",
+          "input_practice_and_output": "Scripted Conversation Practice with a different community issue",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Describing a Place to Live",
+          "can_do": "Describe a new area and propose a practical change",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a fresh neighbourhood photo/listing",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Unseen neighbourhood notice/photo with one new local concern",
+        "critical_item_skill_and_stimulus": "Reading: identify the current problem in the notice",
+        "observable_can_do": "Describe current and former features and suggest one practical change",
+        "targeted_retry_focus": "Explain effect and propose a feasible bounded 'We could' action",
+        "prerequisite_recycling": "A1-C13 Home; A1-C14 Directions; A2-C11 Comparisons",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 13,
+      "id": "A2-C13",
+      "title": "Giving Clear Directions When Plans Change",
+      "domain": "Travel & Transport",
+      "can_do_goal": "Explain a route with several steps and help someone when their original destination or route changes.",
+      "source_a2_draft_chapters": [
+        11
+      ],
+      "communicative_functions": "give multi-step directions; confirm landmarks; explain a changed route; repair misunderstanding",
+      "grammar_introduced_or_expanded": "sequenced imperatives; expanded place prepositions across from/between/opposite",
+      "grammar_recycled": "A1-C14 very simple directions; A2-C12 neighbourhood",
+      "core_lexical_set": "corner, traffic lights, square, entrance, opposite, across from, between, turn, cross",
+      "useful_chunks_and_collocations": "go past ...; it's opposite ...; turn after ...; let me check",
+      "pronunciation_focus": "chunking long directions; contrastive stress left/right",
+      "original_scenario_brief": "Alex gives a visitor walking directions, but a road is closed and they agree on a different route using landmarks.",
+      "hard_prerequisites": "A1-C14 Directions; A1-C04 Repair; A2-C12 Places",
+      "long_range_recycling": "C14 travel disruptions; C27 mission",
+      "checkpoint_transfer_brief": "Give an alternate 3-step route on a new map after a blocked street; test listening route accuracy.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Describing Useful Landmarks",
+          "can_do": "Identify places with more precise location language",
+          "language_focus": "opposite/across from/between",
+          "input_practice_and_output": "Map labels → audio location choice → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Giving Clear Steps",
+          "can_do": "Explain a route in order with landmarks",
+          "language_focus": "go past, turn after, then cross",
+          "input_practice_and_output": "Listen and trace → say directions",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Checking the Right Way",
+          "can_do": "Ask for confirmation and repair a wrong turn",
+          "language_focus": "Is that right?; Do you mean ...?",
+          "input_practice_and_output": "Short lost-tourist dialogue → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Finding Another Way",
+          "can_do": "Adapt a route when a street is closed",
+          "language_focus": "route steps; because; alternative",
+          "input_practice_and_output": "Scripted Conversation Practice with a new closure",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Guiding Someone Across Town",
+          "can_do": "Explain a changed route clearly",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint on a different map and blocked passage",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New street map after a normal road is closed",
+        "critical_item_skill_and_stimulus": "Listening: locate the new destination or blocked turn",
+        "observable_can_do": "Give a revised multi-step route and check understanding",
+        "targeted_retry_focus": "Correct direction/sequence and respond to misunderstanding",
+        "prerequisite_recycling": "A1-C14 Directions; A1-C04 Repair; A2-C12 Places",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 14,
+      "id": "A2-C14",
+      "title": "Taking Transport and Handling Delays",
+      "domain": "Travel & Transport",
+      "can_do_goal": "Read journey information, follow a route with changes, and respond to a delay or cancellation.",
+      "source_a2_draft_chapters": [
+        12
+      ],
+      "communicative_functions": "find transport details; describe route; explain a delay; ask what to do next; relay one actionable travel-update detail to a companion",
+      "grammar_introduced_or_expanded": "have to/don’t have to for journey obligations; can/can’t for rules",
+      "grammar_recycled": "A1-C15 simple transport, A2-C05 past, A2-C13 directions",
+      "core_lexical_set": "platform, timetable, fare, route, delay, cancelled, single/return ticket, change trains, get off",
+      "useful_chunks_and_collocations": "Which platform?; I have to change ...; It's delayed; How can I get there?; The train leaves at ... now; We need to change at ... (model as bounded familiar chunks)",
+      "pronunciation_focus": "stress and reductions in station announcements",
+      "original_scenario_brief": "Leo is travelling for an evening event; a delayed train makes him check a new route and inform a friend of the change.",
+      "hard_prerequisites": "A1-C15 Transport; A1-C10 Time; A2-C13 Directions",
+      "long_range_recycling": "C15 travel accounts; C16 hotel check-in; C27 mission",
+      "checkpoint_transfer_brief": "Interpret a new notice/timetable and independently choose the right replacement journey; relay the new departure or route to a companion without copying the notice word-for-word",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Finding the Right Service",
+          "can_do": "Read a timetable and identify train/bus details",
+          "language_focus": "platform, departure, return/single",
+          "input_practice_and_output": "Board/photo → listening → reading questions",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Explaining the Route",
+          "can_do": "Describe transfers and stops accurately",
+          "language_focus": "change trains; get on/off; have to",
+          "input_practice_and_output": "Journey map → reorder → spoken itinerary",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "When the Service Is Late",
+          "can_do": "Understand delay reasons and new times",
+          "language_focus": "delayed, cancelled; because/so",
+          "input_practice_and_output": "Announcements → critical listening → short message",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Changing My Journey",
+          "can_do": "Ask about a practical alternative, confirm it, and relay the new departure or route to a travel partner",
+          "language_focus": "can I ...?; have to ...?",
+          "input_practice_and_output": "Read an updated travel notice → choose an option → tell a companion the new time/route in 1–2 sentences",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Finding a New Way There",
+          "can_do": "Manage a delay, platform change and new connection",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with alternative journey",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Handling a Difficult Journey",
+          "can_do": "Manage a journey change and pass on a useful update",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint: unseen timetable/change announcement → speaking and brief message relaying a new departure or route",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Changed train platform/departure on a short station announcement",
+        "critical_item_skill_and_stimulus": "Listening: identify new time/platform, not the original",
+        "observable_can_do": "Confirm a replacement route and relay a changed detail to a companion",
+        "targeted_retry_focus": "Relay correct new time or route with a clear statement",
+        "prerequisite_recycling": "A1-C15 Transport; A1-C10 Time; A2-C13 Directions",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 15,
+      "id": "A2-C15",
+      "title": "Sharing Travel and Holiday Experiences",
+      "domain": "Travel & Transport",
+      "can_do_goal": "Tell what happened on a short trip, including a problem and how it ended.",
+      "source_a2_draft_chapters": [
+        13
+      ],
+      "communicative_functions": "describe experiences; sequence events; ask follow-up questions; explain cause/result",
+      "grammar_introduced_or_expanded": "past simple question expansion; because/so/but; although receptive",
+      "grammar_recycled": "A2-C05 weekend past; A2-C06 story sequence; A2-C14 transport",
+      "core_lexical_set": "journey, luggage, passport, flight, arrive, miss, delay, crowded, comfortable",
+      "useful_chunks_and_collocations": "At first ...; then ...; I missed ... because ...; in the end",
+      "pronunciation_focus": "intonation in follow-up questions and story chunking",
+      "original_scenario_brief": "Mia returns from a short seaside trip and explains how a late bus unexpectedly changed her day for the better.",
+      "hard_prerequisites": "A2-C05 Past; A2-C06 Life Events; A2-C14 Delays",
+      "long_range_recycling": "C22 written updates; C27 mission",
+      "checkpoint_transfer_brief": "Tell a new trip story with problem/cause/outcome and answer a follow-up, not just list events.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Describing a Trip",
+          "can_do": "Say where you went and how you travelled",
+          "language_focus": "went/arrived/stayed; journey/trip",
+          "input_practice_and_output": "Photo diary → describe route",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Went Wrong?",
+          "can_do": "Explain a travel difficulty and what caused it",
+          "language_focus": "missed/delayed; because/so",
+          "input_practice_and_output": "Audio travel story → identify cause/result",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "What Happened in the End?",
+          "can_do": "Sequence a resolution and one reaction",
+          "language_focus": "at first/then/in the end; but",
+          "input_practice_and_output": "Read a short blog → put events in order",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Asking About Someone's Holiday",
+          "can_do": "Ask useful past questions and react",
+          "language_focus": "what happened?; how was ...?",
+          "input_practice_and_output": "Listening interview → speaking follow-ups",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Telling My Holiday Story",
+          "can_do": "Recount a trip and deal with one unexpected question",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice about an unfamiliar trip",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Sharing a Trip with a Friend",
+          "can_do": "Tell a fresh 4-step travel story and make it understandable",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint on new timeline, comprehension and speaking",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "A different short holiday timeline with an unexpected problem",
+        "critical_item_skill_and_stimulus": "Listening: identify what happened before the solution",
+        "observable_can_do": "Describe the trip in past tense with a problem and an outcome",
+        "targeted_retry_focus": "Correct sequence and past form of action",
+        "prerequisite_recycling": "A2-C05 Past; A2-C06 Life Events; A2-C14 Delays",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 16,
+      "id": "A2-C16",
+      "title": "Booking a Stay and Reporting a Problem",
+      "domain": "Travel & Accommodation",
+      "can_do_goal": "Compare accommodation details, request a change, and explain a simple problem politely.",
+      "source_a2_draft_chapters": [
+        14
+      ],
+      "communicative_functions": "ask about room features; check booking conditions; describe a problem; request a practical fix",
+      "grammar_introduced_or_expanded": "would like / could; there is/are questions; should in service advice receptive",
+      "grammar_recycled": "A1-C23 basic check-in; A2-C11 comparisons; A2-C09 polite complaints",
+      "core_lexical_set": "reception, check in/out, single/double room, key card, towel, clean, noisy, Wi-Fi",
+      "useful_chunks_and_collocations": "I'd like a room with ...; There isn't any ...; Could I change ...?",
+      "pronunciation_focus": "polite problem intonation and key detail stress",
+      "original_scenario_brief": "Maya books two nights for a weekend course, but the room is different from the confirmation and she requests a fix.",
+      "hard_prerequisites": "A1-C23 Check-in; A2-C09 service problems; A2-C11 Comparison",
+      "long_range_recycling": "C26 service problems; C27 mission",
+      "checkpoint_transfer_brief": "Read a fresh booking note and solve a different room problem; avoid basic A1 check-in replay.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Choosing the Right Room",
+          "can_do": "Ask about useful accommodation features and compare",
+          "language_focus": "single/double, quiet, Wi-Fi, price",
+          "input_practice_and_output": "Listings → select a suitable room",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Confirming the Booking",
+          "can_do": "Check dates, room type and details",
+          "language_focus": "I'd like; Is there ...?; confirmation",
+          "input_practice_and_output": "Email/phone note → confirm details",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Explaining a Room Problem",
+          "can_do": "Give specific room issue and a polite request",
+          "language_focus": "too noisy; not clean; could you ...?",
+          "input_practice_and_output": "Complaint audio → response practice",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Getting the Room You Need",
+          "can_do": "Negotiate a different practical fix",
+          "language_focus": "recycle features/requests",
+          "input_practice_and_output": "Scripted Conversation Practice in a new hostel setting",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Resolving a Booking Problem",
+          "can_do": "Read a different booking and request the right solution",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with unseen room mismatch",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Fresh accommodation listing, reservation email and reception change",
+        "critical_item_skill_and_stimulus": "Reading: identify booking detail that differs",
+        "observable_can_do": "Explain mismatch, politely request change and confirm result",
+        "targeted_retry_focus": "Identify relevant reservation detail and feasible request",
+        "prerequisite_recycling": "A1-C23 Check-in; A2-C09 service problems; A2-C11 Comparison",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 17,
+      "id": "A2-C17",
+      "title": "Improving Your Lifestyle and Giving Advice",
+      "domain": "Health & Lifestyle",
+      "can_do_goal": "Explain an everyday problem and give simple, helpful advice with a reason.",
+      "source_a2_draft_chapters": [
+        15,
+        28
+      ],
+      "communicative_functions": "describe habits; explain feeling; give advice; react to advice",
+      "grammar_introduced_or_expanded": "should/shouldn’t; need to; why don’t you ...?; maybe",
+      "grammar_recycled": "A1-C08 feelings; A1-C21 problem; A2-C03 habits; A2-C12 too/enough",
+      "core_lexical_set": "tired, stress, exercise, healthy, unhealthy, rest, energy, worried, solution",
+      "useful_chunks_and_collocations": "You should ... because ...; Why don't you ...?; Maybe try ...",
+      "pronunciation_focus": "weak should; supportive intonation rather than orders",
+      "original_scenario_brief": "Leo feels exhausted before a busy week; Alex helps him make a practical rest-and-study plan rather than a long list of rules.",
+      "hard_prerequisites": "A2-C03 Habits; A1-C21 health needs; A2-C12 local problems",
+      "long_range_recycling": "C18 doctor; C19 work/study; C27 mission",
+      "checkpoint_transfer_brief": "Respond to a new everyday challenge with realistic advice and short reason, not generic memorised tips.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "What's Making You Tired?",
+          "can_do": "Describe habits and one current difficulty",
+          "language_focus": "tired, stressed, not enough rest",
+          "input_practice_and_output": "Read a short routine message → identify problem",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Giving Useful Advice",
+          "can_do": "Offer two short suggestions and reasons",
+          "language_focus": "should/shouldn't; because",
+          "input_practice_and_output": "Audio suggestions → notice → speak",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Offering a Different Idea",
+          "can_do": "Use a gentle alternative when advice isn't suitable",
+          "language_focus": "why don't you ...?; maybe",
+          "input_practice_and_output": "Paired replies → choice → tone",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Making a Healthy Change",
+          "can_do": "Discuss options for a manageable improvement",
+          "language_focus": "need to; recycle should",
+          "input_practice_and_output": "Read a simple plan → feedback",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Helping a Friend Feel Better",
+          "can_do": "Ask about a problem and offer personalised advice",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with a new constraint",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Finding a Practical Solution",
+          "can_do": "Explain a fresh problem and respond with reasoned advice",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with a new daily schedule",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New lifestyle diary and advice message from an acquaintance",
+        "critical_item_skill_and_stimulus": "Reading: identify main problem and stated constraint",
+        "observable_can_do": "Explain difficulty, give modest advice and reason",
+        "targeted_retry_focus": "Choose realistic should/need to advice without overclaiming",
+        "prerequisite_recycling": "A2-C03 Habits; A1-C21 health needs; A2-C12 local problems",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 18,
+      "id": "A2-C18",
+      "title": "Describing Symptoms and Getting Medical Help",
+      "domain": "Health & Body",
+      "can_do_goal": "Describe how long you have felt unwell, book suitable help, and follow simple advice.",
+      "source_a2_draft_chapters": [
+        16
+      ],
+      "communicative_functions": "explain symptoms and duration; make appointment; understand instructions; ask a follow-up",
+      "grammar_introduced_or_expanded": "have got / have; feel + adjective; for/since only as fixed duration chunks",
+      "grammar_recycled": "A1-C21 basic symptom/help; A2-C17 advice; A1 dates",
+      "core_lexical_set": "headache, stomachache, cough, fever, pain, symptom, medicine, pharmacy, appointment",
+      "useful_chunks_and_collocations": "I've had a headache for two days (chunk, not system); I feel dizzy; Do I need to ...?",
+      "pronunciation_focus": "symptom word stress and clarity on days/medicine",
+      "original_scenario_brief": "Alex calls a clinic after being unwell for two days and checks a medicine instruction and the appointment time.",
+      "hard_prerequisites": "A1-C21 What's Wrong; A2-C17 Advice; A1-C10 Time",
+      "long_range_recycling": "C22 practical email; C27 mission",
+      "checkpoint_transfer_brief": "Explain a different symptom/duration and choose the appropriate next step from a new instruction.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Describing How I Feel",
+          "can_do": "Give more detail than a basic A1 symptom",
+          "language_focus": "headache, cough, dizzy, fever",
+          "input_practice_and_output": "Symptom diagram → listening → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Explaining How Long",
+          "can_do": "State when a problem started or duration as a chunk",
+          "language_focus": "since Monday / for two days",
+          "input_practice_and_output": "Read clinic dialogue → notice → short response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Making an Appointment",
+          "can_do": "Ask for a convenient appointment and clarify the time",
+          "language_focus": "available, appointment, when can I ...?",
+          "input_practice_and_output": "Reception voicemail → phone practice",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Understanding Simple Instructions",
+          "can_do": "Check what to do and how often",
+          "language_focus": "take ... twice a day; rest; need to",
+          "input_practice_and_output": "Read short medicine directions → confirm",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Getting Help for a Health Problem",
+          "can_do": "Handle a different symptom and appointment",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with unseen symptom card and instructions",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Unfamiliar short symptom note and clinic response",
+        "critical_item_skill_and_stimulus": "Listening: capture symptom and timeframe",
+        "observable_can_do": "Report basic symptoms, arrange suitable help and repeat simple advice",
+        "targeted_retry_focus": "Correct timing or symptom detail; keep fixed present-perfect chunks bounded",
+        "prerequisite_recycling": "A1-C21 What's Wrong; A2-C17 Advice; A1-C10 Time",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 19,
+      "id": "A2-C19",
+      "title": "Managing Work and Study Responsibilities",
+      "domain": "Work & Study",
+      "can_do_goal": "Explain tasks, schedules and workplace rules, and negotiate a simple change to a plan.",
+      "source_a2_draft_chapters": [
+        17,
+        18
+      ],
+      "communicative_functions": "describe responsibilities; explain obligation; ask for changed deadline; clarify a rule",
+      "grammar_introduced_or_expanded": "have to / don’t have to; must/mustn’t for rules; future time phrases without productive going to until C20",
+      "grammar_recycled": "A1-C16 work/study identity; A2-C03 frequency; A2-C14 have to",
+      "core_lexical_set": "task, deadline, shift, meeting, project, schedule, course, exam, prepare, submit, team",
+      "useful_chunks_and_collocations": "I have to finish ...; I don't have to ...; We're not allowed to ...; Could we change ...?; You mustn't ... (= not allowed); You don't have to ... (= not necessary)",
+      "pronunciation_focus": "stress on obligation and days; must vs mustn't intelligibility",
+      "original_scenario_brief": "Mia is organising a community-project presentation while juggling shifts and studying; a deadline is moved and she updates the plan.",
+      "hard_prerequisites": "A1-C16 Work; A2-C14 Obligations; A2-C04 now vs usual",
+      "long_range_recycling": "C20 goals; C22 messages; C27 mission",
+      "checkpoint_transfer_brief": "Explain a different schedule, distinguish required/optional/prohibited tasks, and agree on one change.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Explaining What I Have to Do",
+          "can_do": "Describe two work/study responsibilities",
+          "language_focus": "have to/don't have to; deadline",
+          "input_practice_and_output": "Schedule reading → choose tasks → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Understanding the Rules",
+          "can_do": "Separate required, optional and forbidden actions",
+          "language_focus": "mustn't = not allowed vs don't have to = not necessary; must/can for rules",
+          "input_practice_and_output": "Workplace notices → distinguish prohibited from optional tasks → explain one consequence and check the rule",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Asking About a Deadline",
+          "can_do": "Ask for more time or a schedule change",
+          "language_focus": "could I ...?; prepare/submit",
+          "input_practice_and_output": "Read message chain → role response",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Planning the Next Week",
+          "can_do": "Explain a manageable study/work plan",
+          "language_focus": "have to; future time; want to",
+          "input_practice_and_output": "Timetable → short connected writing",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "When the Plan Changes",
+          "can_do": "Negotiate a shift or deadline adjustment",
+          "language_focus": "recycle obligation/request language",
+          "input_practice_and_output": "Scripted Conversation Practice with new constraints",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Managing a Busy Week",
+          "can_do": "Complete a new schedule and respond to a changed requirement",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with new work notice",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Different study/work notice with deadlines and prohibited actions",
+        "critical_item_skill_and_stimulus": "Reading: tell mustn't from don't have to in a rule",
+        "observable_can_do": "Explain required, optional and forbidden tasks and negotiate one change",
+        "targeted_retry_focus": "Distinguish forbidden versus unnecessary action",
+        "prerequisite_recycling": "A1-C16 Work; A2-C14 Obligations; A2-C04 now vs usual",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 20,
+      "id": "A2-C20",
+      "title": "Talking About Future Goals",
+      "domain": "Personal Development",
+      "can_do_goal": "Explain plans for the next few months, distinguish intentions from fixed arrangements, and describe simple steps.",
+      "source_a2_draft_chapters": [
+        26
+      ],
+      "communicative_functions": "express intentions; make short plans; ask others; give steps and reasons",
+      "grammar_introduced_or_expanded": "going to for intentions (productive); prediction from present evidence receptive only; present continuous for fixed arrangements; want/would like to",
+      "grammar_recycled": "A1-C22 making plans; A2-C04 present continuous; A2-C19 schedules",
+      "core_lexical_set": "goal, plan, hope, improve, save money, travel, start, continue, next month",
+      "useful_chunks_and_collocations": "I'm going to ...; I'm meeting ... on Friday; first I want to ...",
+      "pronunciation_focus": "natural but clear going to and time-stress",
+      "original_scenario_brief": "Maya and Leo plan personal learning goals; one goal needs a different timeline after a work schedule change.",
+      "hard_prerequisites": "A1-C22 Plans; A2-C04 present continuous; A2-C19 schedule",
+      "long_range_recycling": "C23 arrangements; C27 mission",
+      "checkpoint_transfer_brief": "Distinguish one intention from one confirmed arrangement and adapt a step after a time change.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Sharing My Next Goal",
+          "can_do": "Explain one realistic goal and why it matters",
+          "language_focus": "I'm going to ...; hope to ...",
+          "input_practice_and_output": "Goal notes → audio → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Making a Plan in Steps",
+          "can_do": "Describe actions needed for a short-term goal",
+          "language_focus": "first/then/after that; going to",
+          "input_practice_and_output": "Planning checklist → write 3-step intention; recognise one evidence-based prediction without requiring productive mastery",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "A Plan or an Arrangement?",
+          "can_do": "Distinguish general intention from a fixed appointment",
+          "language_focus": "going to vs I'm meeting ... on ...",
+          "input_practice_and_output": "Calendar and spoken plans → choice/reorder",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Making Plans That Work",
+          "can_do": "Adjust a goal to fit a new schedule",
+          "language_focus": "future time, obligations recycled",
+          "input_practice_and_output": "Scripted Conversation Practice with revised date",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Talking About My Goals",
+          "can_do": "Present a new three-step plan and confirmed arrangement",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with new calendar change",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Fresh calendar with conflict between planned goal and confirmed appointment",
+        "critical_item_skill_and_stimulus": "Reading: identify which meeting is already arranged",
+        "observable_can_do": "Describe future intention, an arrangement and one revised step",
+        "targeted_retry_focus": "Correct distinction between intention and fixed arrangement",
+        "prerequisite_recycling": "A1-C22 Plans; A2-C04 present continuous; A2-C19 schedule",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 21,
+      "id": "A2-C21",
+      "title": "Explaining Device and Internet Problems",
+      "domain": "Communication & Technology",
+      "can_do_goal": "Explain what is not working with a device or app and follow simple steps to solve it.",
+      "source_a2_draft_chapters": [
+        19
+      ],
+      "communicative_functions": "describe device use; explain a problem; understand troubleshooting; ask a clarifying question",
+      "grammar_introduced_or_expanded": "present continuous vs simple recycled; imperatives; have/has stopped as fixed chunk only",
+      "grammar_recycled": "A1-C27 simple problem; A2-C04 action now; A2-C17 advice",
+      "core_lexical_set": "device, app, screen, password, download, upload, online, notification, battery",
+      "useful_chunks_and_collocations": "The screen isn't working; it keeps ...; Have you tried ...? (chunk); can you check ...?",
+      "pronunciation_focus": "technology word stress and contrastive stress in troubleshooting",
+      "original_scenario_brief": "Leo cannot open an event ticket on his phone; Alex helps him check his connection and recover the confirmation message.",
+      "hard_prerequisites": "A1-C27 Problem; A2-C04 Now; A2-C17 Advice",
+      "long_range_recycling": "C22 email confirmation; C26 services; C27 mission",
+      "checkpoint_transfer_brief": "Solve an unrelated connectivity/app failure, follow new steps and report outcome, avoiding an A1 generic help script.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Explaining What Isn't Working",
+          "can_do": "Describe a device or app problem clearly",
+          "language_focus": "screen, battery, connection, not working",
+          "input_practice_and_output": "Support chat → match symptoms → say issue",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "What Happens When I Try?",
+          "can_do": "Explain a repeat problem and a current action",
+          "language_focus": "usually/now; keeps ...ing as chunk",
+          "input_practice_and_output": "Audio problem demo → notice → spoken details",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Trying Simple Fixes",
+          "can_do": "Follow and give short troubleshooting steps",
+          "language_focus": "check, restart, download, password",
+          "input_practice_and_output": "Instruction cards → ordered actions",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Checking the Result",
+          "can_do": "Tell someone whether the fix worked and ask what next",
+          "language_focus": "It works now; still doesn't ...; can you ...?",
+          "input_practice_and_output": "Read short support chat → write follow-up",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Helping with a Phone Problem",
+          "can_do": "Ask two questions and choose a next step",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with changed issue",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Sorting Out a Digital Problem",
+          "can_do": "Diagnose a new simple issue and report the fix",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint using new error message",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New familiar device failure and short help instructions",
+        "critical_item_skill_and_stimulus": "Listening: find which step succeeded/failed",
+        "observable_can_do": "Explain problem, follow steps and clarify a failed attempt",
+        "targeted_retry_focus": "Name accurate fault and next troubleshooting step",
+        "prerequisite_recycling": "A1-C27 Problem; A2-C04 Now; A2-C17 Advice",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 22,
+      "id": "A2-C22",
+      "title": "Writing Clear Messages and Emails",
+      "domain": "Communication & Technology",
+      "can_do_goal": "Write a connected everyday message or email that gives details, makes a request, and confirms arrangements.",
+      "source_a2_draft_chapters": [
+        20
+      ],
+      "communicative_functions": "state purpose; organise details; make a polite request; confirm or change; reply; express thanks or apology in a personal message; relay/confirm practical details from an incoming message",
+      "grammar_introduced_or_expanded": "simple email organisation; and/but/so/because; request and apology chunks",
+      "grammar_recycled": "A1-C25 simple messages; A2-C19 work; A2-C20 planning; A2-C21 tech",
+      "core_lexical_set": "subject, reply, attachment, send, receive, request, confirm, information, available",
+      "useful_chunks_and_collocations": "I'm writing about ...; Could you ...?; Thanks for your help; I'm sorry but; Thanks for ...; I'm sorry about ...; The new time is ...",
+      "pronunciation_focus": "spelling usernames, addresses and polite request rhythm",
+      "original_scenario_brief": "Mia needs to change a community-class booking; she exchanges two emails to confirm a new time and asks about what to bring.",
+      "hard_prerequisites": "A1-C25 Messages; A2-C19 work; A2-C20 plans",
+      "long_range_recycling": "C23 invitations; C26 payment queries; C27 mission",
+      "checkpoint_transfer_brief": "Write an original short functional email about a different situation with a clear purpose, details and closing; require changed detail relay plus an appropriate thanks/apology; long email receives genuine rubric feedback only if supported by the live engine",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Reading Messages for Action",
+          "can_do": "Find what a message asks you to do",
+          "language_focus": "subject, request, confirm; date/time",
+          "input_practice_and_output": "Two short emails → extract action/deadline",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Giving All the Important Details",
+          "can_do": "Write a connected message with reason and time",
+          "language_focus": "and/but/so/because",
+          "input_practice_and_output": "Notice good vs incomplete messages → write",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Making a Polite Request",
+          "can_do": "Make a polite request and write a short thank-you or apology response",
+          "language_focus": "Could you ...?; Thanks for ...",
+          "input_practice_and_output": "Short model email → revise request wording → write an original thank-you or apology message with a clear reason",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Confirming a Change",
+          "can_do": "Confirm a change and relay two essential details from an incoming message",
+          "language_focus": "I can ...; Sorry, I can't ...; instead",
+          "input_practice_and_output": "Read an updated appointment request → write a short reply passing on/confirming the new time and place",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Managing an Email Exchange",
+          "can_do": "Reply to a new request, give thanks or apology when appropriate, and confirm key details",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted message exchange with changed date/place; include one appropriate thank-you/apology variant",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Writing a Useful Everyday Email",
+          "can_do": "Produce a fresh 60–90 word email with three required points",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Fresh 60–90-word connected email as an authentic writing product; score separately verifiable content/actions only until repo supports valid long-form rubric grading",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Incoming message changes two appointment details and needs an answer",
+        "critical_item_skill_and_stimulus": "Reading: identify both changed date/time and location",
+        "observable_can_do": "Reply with purpose, practical details and thanks/apology; pass on two changed details; draft authentic 60–90-word email",
+        "targeted_retry_focus": "Correct missing detail, request purpose and polite closing; email fluency rubric requires engine check",
+        "prerequisite_recycling": "A1-C25 Messages; A2-C19 work; A2-C20 plans",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 23,
+      "id": "A2-C23",
+      "title": "Arranging and Changing Social Plans",
+      "domain": "Social Life",
+      "can_do_goal": "Invite someone, suggest alternatives, and settle a plan after a small change or refusal.",
+      "source_a2_draft_chapters": [
+        21
+      ],
+      "communicative_functions": "invite; accept/decline with reason; propose alternative; check final agreement",
+      "grammar_introduced_or_expanded": "would like to; let's; how about + -ing; going to/present continuous recycling",
+      "grammar_recycled": "A1-C22 simple invitation; A2-C20 future and arrangements",
+      "core_lexical_set": "invite, accept, decline, event, free, busy, maybe, another time, available",
+      "useful_chunks_and_collocations": "Would you like to ...?; How about meeting ...?; That works for me; Could we do ... instead?",
+      "pronunciation_focus": "warm invitation intonation; polite decline vs abrupt no",
+      "original_scenario_brief": "Maya and Mia organise a low-cost birthday meal; one friend cannot make the time and they negotiate a new plan.",
+      "hard_prerequisites": "A1-C22 Plans; A2-C20 Future; A2-C22 messages",
+      "long_range_recycling": "C24 borrowing and permission; C25 social opinions; C27 mission",
+      "checkpoint_transfer_brief": "Arrange an unfamiliar plan with an unexpected conflict and confirm the revised time/place.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Inviting Someone Naturally",
+          "can_do": "Invite a friend with context and a clear suggestion",
+          "language_focus": "Would you like to ...?; let's",
+          "input_practice_and_output": "Invitation audio → respond",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Saying Yes or No Politely",
+          "can_do": "Accept or decline and give a real reason",
+          "language_focus": "I'd love to, but ...; maybe another time",
+          "input_practice_and_output": "Match replies to contexts → speak",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Suggesting Another Time",
+          "can_do": "Offer useful alternatives without starting again",
+          "language_focus": "how about + -ing; instead",
+          "input_practice_and_output": "Diary clash → choice/reorder",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Checking We Have a Plan",
+          "can_do": "Confirm who/when/where after a change",
+          "language_focus": "so, we're meeting ...; at ...",
+          "input_practice_and_output": "Messages → missing detail → write",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Replanning an Event",
+          "can_do": "Negotiate a change and close with a clear agreement",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice with unexpected unavailability",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Making a Plan That Works",
+          "can_do": "Arrange a new event and handle a revised time",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with fresh calendar and speaking",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Fresh invitation message with another person unavailable at the agreed time",
+        "critical_item_skill_and_stimulus": "Listening: identify reason the plan changed",
+        "observable_can_do": "Invite, suggest an alternative and confirm time/place",
+        "targeted_retry_focus": "Repair alternative time or acceptance/refusal response",
+        "prerequisite_recycling": "A1-C22 Plans; A2-C20 Future; A2-C22 messages",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 24,
+      "id": "A2-C24",
+      "title": "Making Polite Requests and Asking Permission",
+      "domain": "Functional English",
+      "can_do_goal": "Make and respond to everyday requests, ask permission, and offer an alternative when needed.",
+      "source_a2_draft_chapters": [
+        22
+      ],
+      "communicative_functions": "request help; ask permission; agree/refuse politely; propose alternative",
+      "grammar_introduced_or_expanded": "can/could/may (may receptive); can I/could I; borrow/lend with object pronouns",
+      "grammar_recycled": "A1-C04 help requests; A1-C18 can; A2-C23 arrangements",
+      "core_lexical_set": "borrow, lend, favour, charger, permission, allowed, possible, sure, sorry",
+      "useful_chunks_and_collocations": "Could I borrow ...?; Could you lend me ...?; Is it OK if ...?; I'm sorry, I need it",
+      "pronunciation_focus": "polite intonation and stress on request details",
+      "original_scenario_brief": "Alex needs an item for a group project and must ask a classmate, then a staff member, using different levels of politeness.",
+      "hard_prerequisites": "A1-C04 Help; A1-C18 Ability; A2-C19 responsibility",
+      "long_range_recycling": "C26 service requests; C27 mission",
+      "checkpoint_transfer_brief": "Choose and perform an appropriate request with a new person/context and respond to a polite refusal.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Asking for a Small Favour",
+          "can_do": "Make a clear informal request",
+          "language_focus": "can/could you ...?; a favour",
+          "input_practice_and_output": "Mini-dialogues → choose natural request",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Borrowing or Lending?",
+          "can_do": "Ask for and offer objects clearly",
+          "language_focus": "borrow/lend; object pronouns",
+          "input_practice_and_output": "Illustrated exchanges → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Asking Permission",
+          "can_do": "Ask if an action is allowed in context",
+          "language_focus": "Can I ...?; Could I ...?; is it OK ...?",
+          "input_practice_and_output": "Read simple notices → request",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "When the Answer Is No",
+          "can_do": "Refuse kindly and suggest something else",
+          "language_focus": "Sorry, I can't; you can ... instead",
+          "input_practice_and_output": "Scripted Conversation Practice with changed permission constraint",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Making a Request That Works",
+          "can_do": "Ask, clarify and respond in a new setting",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with peer and formal service request",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 5,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Different public place/service context with a small refusal",
+        "critical_item_skill_and_stimulus": "Listening: identify permission condition and refusal reason",
+        "observable_can_do": "Ask politely, respond to refusal and propose an acceptable option",
+        "targeted_retry_focus": "Choose could/can request form appropriate to situation",
+        "prerequisite_recycling": "A1-C04 Help; A1-C18 Ability; A2-C19 responsibility",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 25,
+      "id": "A2-C25",
+      "title": "Talking About Hobbies and Entertainment",
+      "domain": "Leisure & Culture",
+      "can_do_goal": "Describe interests and media preferences, explain reactions, and make a simple recommendation.",
+      "source_a2_draft_chapters": [
+        23,
+        24
+      ],
+      "communicative_functions": "explain preferences; ask follow-ups; describe reaction; recommend a film/activity",
+      "grammar_introduced_or_expanded": "like/love/enjoy/hate + -ing; -ed/-ing feelings (bored/boring); because",
+      "grammar_recycled": "A1-C17 Free Time; A1-C26 conversation; A2-C01 opinions",
+      "core_lexical_set": "photography, gardening, painting, club, film, series, song, concert, boring, exciting",
+      "useful_chunks_and_collocations": "I enjoy ...ing; I was bored; it was boring; I'd recommend ... because ...",
+      "pronunciation_focus": "-ing rhythm and contrast of bored/boring; opinion intonation",
+      "original_scenario_brief": "Mia joins a local arts club and helps Leo choose a weekend screening by explaining what makes a film enjoyable.",
+      "hard_prerequisites": "A1-C17 Hobbies; A2-C01 Character impressions; A2-C23 social plans",
+      "long_range_recycling": "C27 mission; B1 reviews/extended opinions",
+      "checkpoint_transfer_brief": "Recommend one unfamiliar show/activity with a personal reason and interpret a different viewer's reaction.",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Talking About What I Enjoy",
+          "can_do": "Give more detail about hobbies and why you do them",
+          "language_focus": "enjoy/like/love + -ing",
+          "input_practice_and_output": "Club poster → questions → speak",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Choosing Something to Watch",
+          "can_do": "Describe film/music preferences more precisely",
+          "language_focus": "film, series, concert, genre (receptive)",
+          "input_practice_and_output": "Media descriptions → choose an option",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Explaining How It Made Me Feel",
+          "can_do": "Distinguish reaction and cause",
+          "language_focus": "bored/boring; excited/exciting",
+          "input_practice_and_output": "Opinion audio → classify → respond",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Reacting to a Different Opinion",
+          "can_do": "Agree/disagree gently and ask why",
+          "language_focus": "I think ...; but; because",
+          "input_practice_and_output": "Short dialogue → speaking and listening",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Recommending an Activity",
+          "can_do": "Give a recommendation matched to someone's interests",
+          "language_focus": "recycle preferences and opinion language",
+          "input_practice_and_output": "Scripted Conversation Practice with new tastes",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Helping a Friend Choose",
+          "can_do": "Compare two unfamiliar activities and justify one choice",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with unseen listings",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "Unfamiliar hobby recommendation and conflicting preferences",
+        "critical_item_skill_and_stimulus": "Reading: identify person's actual preference in a review",
+        "observable_can_do": "Explain own preference, ask a follow-up and recommend with a reason",
+        "targeted_retry_focus": "Repair preference or provide concrete supporting reason",
+        "prerequisite_recycling": "A1-C17 Hobbies; A2-C01 Character impressions; A2-C23 social plans",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 26,
+      "id": "A2-C26",
+      "title": "Solving Payment and Service Problems",
+      "domain": "Shopping & Services",
+      "can_do_goal": "Explain a payment or service mistake, give the relevant details, and ask for a fair solution politely.",
+      "source_a2_draft_chapters": [
+        29
+      ],
+      "communicative_functions": "describe problem; check transaction; apologise or correct; request a refund/replacement; confirm next step",
+      "grammar_introduced_or_expanded": "How much?; past simple for explanation; have to/need to; polite could",
+      "grammar_recycled": "A1-C19 purchase; A1-C27 problems; A2-C10 returns; A2-C24 requests",
+      "core_lexical_set": "cash, card, receipt, refund, account, ATM, service, customer, charge, payment",
+      "useful_chunks_and_collocations": "I paid by card; I was charged twice; Could you check?; I'd like a refund",
+      "pronunciation_focus": "prices and numbers under pressure; calm stress on error detail",
+      "original_scenario_brief": "Alex notices a double charge for a small purchase, checks the receipt and asks customer service to correct it.",
+      "hard_prerequisites": "A2-C10 Returns; A2-C24 Requests; A2-C22 Email; A1-C19 Shopping",
+      "long_range_recycling": "C27 mission; B1 complaints/rights",
+      "checkpoint_transfer_brief": "Resolve a different payment problem using a new receipt and one verification question; no new banking jargon; include a simple payment-method detail; do not require new specialised banking terms",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Checking What I Paid",
+          "can_do": "Choose a familiar payment method, recognise ATM/account information, and check a receipt",
+          "language_focus": "cash/card, ATM/account (simple recognition and choices); charge, total, receipt",
+          "input_practice_and_output": "Short cash/card/ATM or account prompt → make a routine payment choice → check a receipt for the key detail",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 2,
+          "title": "Explaining the Mistake",
+          "can_do": "State what happened and why it is wrong",
+          "language_focus": "paid, charged, wrong amount, yesterday",
+          "input_practice_and_output": "Audio service conversation → short explanation",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 3,
+          "title": "Requesting a Fair Solution",
+          "can_do": "Ask for a refund or correction politely",
+          "language_focus": "Could you check ...?; I'd like ...",
+          "input_practice_and_output": "Notice polite tone → speaking",
+          "internal_function": "communicative_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 4,
+          "title": "Confirming the Next Step",
+          "can_do": "Check when/how the correction will happen",
+          "language_focus": "when will ...? as chunk; need to",
+          "input_practice_and_output": "Read a short refund message → write response",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": true
+        },
+        {
+          "lesson_number": 5,
+          "title": "Talking to Customer Service",
+          "can_do": "Explain a new mistake and answer clarification",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Scripted Conversation Practice, alternate response branch",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Sorting Out a Payment",
+          "can_do": "Solve unseen charge/receipt problem and confirm the outcome",
+          "language_focus": "chapter recycle",
+          "input_practice_and_output": "Transfer checkpoint with new figures and message",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 6,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New receipt and account/ATM notice showing a payment mistake",
+        "critical_item_skill_and_stimulus": "Reading: identify payment method and incorrect total",
+        "observable_can_do": "Explain charge, request fair correction and confirm next action",
+        "targeted_retry_focus": "Distinguish amount paid from amount charged; give feasible request",
+        "prerequisite_recycling": "A2-C10 Returns; A2-C24 Requests; A2-C22 Email; A1-C19 Shopping",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    },
+    {
+      "level": "A2",
+      "chapter_number": 27,
+      "id": "A2-C27",
+      "title": "Your A2 Mission",
+      "domain": "Integrated Communication",
+      "can_do_goal": "Complete a connected sequence of everyday tasks with past, present and future details and limited support.",
+      "source_a2_draft_chapters": [
+        31
+      ],
+      "communicative_functions": "combine description, storytelling, arrangements, negotiation, service repair, messaging and follow-up; relay important details from short incoming notices or messages",
+      "grammar_introduced_or_expanded": "no new grammar; integrated A2 systems",
+      "grammar_recycled": "all A2 prerequisites and A1 survival language",
+      "core_lexical_set": "NO NEW CORE VOCABULARY; recycled high-value chunks across level",
+      "useful_chunks_and_collocations": "no new chunks; recycle taught language",
+      "pronunciation_focus": "connected speech, polite intonation, stress for correction",
+      "original_scenario_brief": "One original connected story: planning a weekend course → journey change → accommodation choice → social event → service issue → follow-up email → short account of the trip.",
+      "hard_prerequisites": "A2-C01–C26 and relevant A1 foundations",
+      "long_range_recycling": "A2 completion; B1 entry readiness",
+      "checkpoint_transfer_brief": "Multi-stage transfer mission with new situation details, not a replay of any chapter script. No new language or characters required; include one unseen practical notice or message with information that must be passed to another person",
+      "lessons": [
+        {
+          "lesson_number": 1,
+          "title": "Getting Ready for the Trip",
+          "can_do": "Explain plans, obligations and preferences",
+          "language_focus": "future goals, responsibilities, comparison",
+          "input_practice_and_output": "Integrated reading and spoken planning",
+          "internal_function": "communicative_development",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 2,
+          "title": "Finding Another Route",
+          "can_do": "React to an unexpected journey disruption and relay the changed route/time",
+          "language_focus": "transport, directions, repair",
+          "input_practice_and_output": "Fresh station announcement/map → identify the new time or route → explain it to a companion",
+          "internal_function": "communicative_development",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 3,
+          "title": "Checking the Booking",
+          "can_do": "Solve one accommodation mismatch politely",
+          "language_focus": "booking and requests",
+          "input_practice_and_output": "Read booking, scripted exchange",
+          "internal_function": "communicative_development",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 4,
+          "title": "Meeting New People",
+          "can_do": "Sustain a friendly exchange and make a changed plan",
+          "language_focus": "impressions, hobbies, social arrangements",
+          "input_practice_and_output": "Conversation Practice with follow-up",
+          "internal_function": "communicative_development",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 5,
+          "title": "Sorting Out a Problem",
+          "can_do": "Explain one purchase or device issue and request help",
+          "language_focus": "service + technology + advice",
+          "input_practice_and_output": "Audio problem plus written follow-up",
+          "internal_function": "contextual_input_and_skill_development",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 6,
+          "title": "Telling Someone How It Went",
+          "can_do": "Give a connected account and send a clear message",
+          "language_focus": "past stories, emails",
+          "input_practice_and_output": "Short voice account + 60–90 word message",
+          "internal_function": "integration_and_scripted_conversation",
+          "introduces_core_language": false
+        },
+        {
+          "lesson_number": 7,
+          "title": "Your A2 Final Challenge",
+          "can_do": "Complete a new multistage A2 mission, including relaying information from a notice or message",
+          "language_focus": "integrated recycled language only",
+          "input_practice_and_output": "Final checkpoint across new reading/listening details, spoken repair and a short message that relays one actionable update",
+          "internal_function": "checkpoint",
+          "introduces_core_language": false
+        }
+      ],
+      "lesson_count_provisional": 7,
+      "checkpoint_evidence_plan": {
+        "transfer_scenario": "New multistage travel/service day with changing notice and message",
+        "critical_item_skill_and_stimulus": "Listening + reading: identify one fresh actionable update",
+        "observable_can_do": "Plan, handle disruption, communicate details, narrate outcome and relay an update",
+        "targeted_retry_focus": "Retry only the failed information handoff or essential task, not the full memorised mission",
+        "prerequisite_recycling": "A2-C01–C26 and relevant A1 foundations",
+        "scoring_note": "Planning specification only: implement one critical item and five scored items using current live A1 architecture; verify supported skill/item kinds before JSON authoring."
+      }
+    }
+  ]
+}

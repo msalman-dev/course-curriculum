@@ -1,0 +1,290 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L03",
+  "chapter_id": "B1-C05",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Comparing the Options",
+  "learner_promise": "Explain why one proposed journey works and another does not",
+  "micro_objective": "Explain why one proposed journey works and another does not",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "although + contrasting clause",
+      "however between contrasting statements",
+      "compare routes against deadline and total extra cost"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Explain why one proposed journey works and another does not",
+    "recap": [
+      "although + contrasting clause",
+      "however between contrasting statements",
+      "compare routes against deadline and total extra cost"
+    ],
+    "next_preview": "Next: Recording What Was Agreed",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Comparing the Options",
+      "subtitle": "Choose a journey that meets the actual requirements.",
+      "id": "B1-C05-L03-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Three offered routes",
+      "explanation": "Practice requirement: arrive by 18:00; extra spending limit £12. A: direct replacement coach; leaves 16:00, arrives 18:20; £0 extra. B: train plus a short bus connection; leaves 15:30, arrives 17:40; £8 extra total. C: direct taxi; leaves 16:15, arrives 17:15; £35 extra total. All quoted arrival times include the connections.",
+      "note": "",
+      "id": "B1-C05-L03-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which route meets both limits?",
+      "options": [
+        {
+          "text": "B: train plus bus.",
+          "correct": true,
+          "feedback": "17:40 is before 18:00, and £8 is within £12."
+        },
+        {
+          "text": "A: replacement coach.",
+          "correct": false,
+          "feedback": "It is free but arrives after the deadline."
+        },
+        {
+          "text": "C: taxi.",
+          "correct": false,
+          "feedback": "It arrives early but costs £35, above the £12 limit."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L03-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "comparison",
+      "title": "Contrast two true facts",
+      "items": [
+        {
+          "label": "One linked sentence",
+          "text": "Although the coach is free, it arrives too late.",
+          "audio": {
+            "text": "Although the coach is free, it arrives too late.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Two statements",
+          "text": "The coach is free. However, it arrives too late.",
+          "audio": {
+            "text": "The coach is free. However, it arrives too late.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Although introduces a contrasting clause; do not add but as a second connector in this model. However links the contrasting point as a separate statement here. Neither word changes the facts or makes a late route feasible.",
+      "id": "B1-C05-L03-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Complete the reason",
+      "prompt": "Complete with although or however: “___ the train costs £8 extra, it arrives in time.”",
+      "accepted": [
+        "Although"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **Although**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C05-L03-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which explanation uses the evidence?",
+      "options": [
+        {
+          "text": "The train is more expensive than the coach, but it meets both limits.",
+          "correct": true,
+          "feedback": "The £8 train costs more than the £0 coach and still meets £12/18:00."
+        },
+        {
+          "text": "The taxi is the cheapest route.",
+          "correct": false,
+          "feedback": "The taxi is the most expensive offered route."
+        },
+        {
+          "text": "The coach arrives earlier than the train.",
+          "correct": false,
+          "feedback": "18:20 is later than 17:40."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L03-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "prompt": "Build the contrast.",
+      "mode": "words",
+      "items": [
+        "coach",
+        "is",
+        "free",
+        "it",
+        "arrives",
+        "late",
+        "Although",
+        "the"
+      ],
+      "correct_orders": [
+        [
+          "Although",
+          "the",
+          "coach",
+          "is",
+          "free",
+          "it",
+          "arrives",
+          "late"
+        ]
+      ],
+      "feedback_correct": "Although the coach is free it arrives late",
+      "feedback_incorrect": "Use: **Although the coach is free it arrives late**.",
+      "id": "B1-C05-L03-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Explain a trade-off",
+      "situation": "New route A arrives 16:10 for £0 extra. B arrives 15:40 for £6 extra. You must arrive by 16:00 and can spend £10.",
+      "goal": "Choose and justify one route.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Which route works for you?",
+          "audio": {
+            "text": "Which route works for you?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "choose route B",
+            "required": true,
+            "accepted": [
+              "[I can take] (route B|B|the second route)."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I can take route B.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Why that one?",
+          "audio": {
+            "text": "Why that one?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "justify against both constraints",
+            "required": true,
+            "accepted": [
+              "It arrives (in time|before four) and costs (six pounds|£6|6) [extra].",
+              "Although it costs (six pounds|£6|6) [extra] it arrives (in time|before four)."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **It arrives before four and costs six pounds extra.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C05-L03-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Recommend without overlooking a constraint",
+      "prompt": "Write a short message explaining why you choose B and reject A/C in the first route table. Use one contrast connector accurately.",
+      "stimulus": {
+        "text": "Your recipient has not seen the table. Include the arrival deadline and spending limit."
+      },
+      "secondary_text": "Self/teacher review: B reaches 17:40 for £8 extra; A fails arrival/C fails budget; although/however accurately used. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Although the coach is free, it arrives after our 18:00 deadline. The train-and-bus route arrives at 17:40 and costs £8 extra, within our £12 limit. The taxi is faster; however, its £35 cost is too high.",
+      "review_criteria": [
+        "B reaches 17:40 for £8 extra",
+        "A fails arrival/C fails budget",
+        "although/however accurately used"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L03-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

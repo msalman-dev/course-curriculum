@@ -1,0 +1,318 @@
+{
+  "money": [
+    {
+      "lesson": "B1-C12-L01",
+      "a": [
+        12,
+        0
+      ],
+      "b": [
+        8,
+        25
+      ],
+      "funds": 15,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L01-exchange",
+      "a": [
+        9,
+        6
+      ],
+      "b": [
+        13,
+        0
+      ],
+      "funds": 14,
+      "expected": [
+        "b"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L04",
+      "a": [
+        80,
+        30
+      ],
+      "b": [
+        85,
+        60
+      ],
+      "funds": 110,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L06-writing",
+      "a": [
+        13,
+        0
+      ],
+      "b": [
+        9,
+        18
+      ],
+      "funds": 16,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L07",
+      "a": [
+        14,
+        0
+      ],
+      "b": [
+        9,
+        20
+      ],
+      "funds": 18,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L08-S03",
+      "a": [
+        11,
+        4
+      ],
+      "b": [
+        8,
+        24
+      ],
+      "funds": 17,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L08-scenario",
+      "a": [
+        14,
+        0
+      ],
+      "b": [
+        10,
+        22
+      ],
+      "funds": 18,
+      "expected": [
+        "a"
+      ]
+    },
+    {
+      "lesson": "B1-C12-L08-writing",
+      "a": [
+        9,
+        6
+      ],
+      "b": [
+        13,
+        0
+      ],
+      "funds": 14,
+      "expected": [
+        "b"
+      ]
+    },
+    {
+      "lesson": "B1-C12-retry",
+      "a": [
+        6,
+        12
+      ],
+      "b": [
+        15,
+        0
+      ],
+      "funds": 16,
+      "expected": [
+        "b"
+      ]
+    }
+  ],
+  "remedies": [
+    {
+      "lesson": "B1-C13-L03",
+      "deadline": 137,
+      "limit": 5,
+      "options": [
+        [
+          192,
+          0
+        ],
+        [
+          112,
+          4
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "lesson": "B1-C13-L03-exchange",
+      "deadline": 60,
+      "limit": 4,
+      "options": [
+        [
+          72,
+          0
+        ],
+        [
+          39,
+          3
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "lesson": "B1-C13-L05",
+      "deadline": 156,
+      "limit": 3,
+      "options": [
+        [
+          192,
+          0
+        ],
+        [
+          136,
+          2
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "lesson": "B1-C13-L06-S03",
+      "deadline": 130,
+      "limit": 3,
+      "options": [
+        [
+          144,
+          0
+        ],
+        [
+          110,
+          2
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "lesson": "B1-C13-L06-scenario",
+      "deadline": 132,
+      "limit": 4,
+      "options": [
+        [
+          144,
+          0
+        ],
+        [
+          111,
+          3
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "lesson": "B1-C13-retry",
+      "deadline": 84,
+      "limit": 4,
+      "options": [
+        [
+          96,
+          0
+        ],
+        [
+          63,
+          3
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    }
+  ],
+  "thread_changes": [
+    {
+      "lesson": "B1-C14-L04",
+      "old": [
+        "10:45",
+        "Room 3"
+      ],
+      "new": [
+        "11:15",
+        "Room 8"
+      ],
+      "mute": [
+        "10:00",
+        "11:00"
+      ],
+      "preserve": "marked class changes"
+    },
+    {
+      "lesson": "B1-C14-L06-writing",
+      "old": [
+        "14:00",
+        "Room 2"
+      ],
+      "new": [
+        "14:30",
+        "Room 6"
+      ],
+      "mute": [
+        "13:00",
+        "14:00"
+      ],
+      "preserve": "marked class changes"
+    }
+  ],
+  "document_alternatives": {
+    "lesson": "B1-C12-L05",
+    "identification": "copy",
+    "address": [
+      "recent bill",
+      "recent tenancy letter"
+    ],
+    "form": "completed",
+    "day": "Tuesday"
+  },
+  "realistic_funds": [
+    [
+      8,
+      10,
+      16
+    ],
+    [
+      5,
+      12,
+      15
+    ],
+    [
+      7,
+      8,
+      14
+    ]
+  ],
+  "deposit_example": {
+    "a_recurring": 80,
+    "a_deposit": 30,
+    "a_initial": 110,
+    "b_recurring": 85,
+    "b_deposit": 60,
+    "b_initial": 145
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-27",
+  "revision": "B1-C04-L02 R3 supported story",
+  "assertions": 157,
+  "sample_screens": 14,
+  "checks": [
+    "All sample screens render in a simulated document with unlocked Continue and no response counter",
+    "Phrase reveal/close and audio controls; multiple story choices and independent text persistence",
+    "Own replies advance authored story without false grading; optional question builder, hint and retry",
+    "Voice-only repetition has no typing comparison; optional personal note restores saved text",
+    "Three-response supported exchange; six inspected A1 lessons still render; broad matcher retained"
+  ],
+  "limits": [
+    "Simulated document/event tests are not interactive browser layout, voice playback or accessibility validation.",
+    "Owner engagement/learning review pending. No production schema/import validation."
+  ],
+  "additional_checks": [
+    "Stable lesson/chapter IDs and counts",
+    "Other six readable Chapter 4 lessons unchanged",
+    "No A1 lesson files staged for modification",
+    "Rebuilt snapshot hashes match exact overlay/source inputs"
+  ],
+  "inventory_counts": {
+    "chapters": 126,
+    "lesson_entries": 746,
+    "full_lessons": 481,
+    "screens": 4231
+  }
+}

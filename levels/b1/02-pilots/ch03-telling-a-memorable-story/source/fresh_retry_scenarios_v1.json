@@ -1,0 +1,145 @@
+{
+  "status": "Authored supplement; runtime routing/delivery pending.",
+  "critical_retry": {
+    "id": "B1-C03-RETRY-01",
+    "source_failure": "B1-C03-L06-S03",
+    "stimulus": "On Tuesday I was carrying lunch to the table when a glass fell. I put the lunch down and picked up the glass. It wasn’t broken. In the end, we ate together.",
+    "question": "Which event interrupted the action in progress?",
+    "options": [
+      {
+        "text": "A glass fell while the speaker was carrying lunch.",
+        "correct": true,
+        "feedback": "Carrying lunch was in progress; the glass fell."
+      },
+      {
+        "text": "The speaker carried lunch after everyone finished eating.",
+        "correct": false,
+        "feedback": "That changes the sequence."
+      },
+      {
+        "text": "The library alarm rang while the speaker was reading.",
+        "correct": false,
+        "feedback": "That belongs to a different incident."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C03-RETRY-02",
+    "source_failure": "background/turning point/outcome unresolved",
+    "situation": "A new incident at home on Tuesday evening.",
+    "turns": [
+      {
+        "speaker": "alex",
+        "text": "What were you doing at home?",
+        "audio": {
+          "text": "What were you doing at home?",
+          "speaker": "alex"
+        }
+      },
+      {
+        "learner": {
+          "move": "give background",
+          "required": true,
+          "accepted": [
+            "I was making soup [at home]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I was making soup.**. Other clear wording may work; these practice patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "alex",
+        "text": "What happened?",
+        "audio": {
+          "text": "What happened?",
+          "speaker": "alex"
+        }
+      },
+      {
+        "learner": {
+          "move": "give turning point",
+          "required": true,
+          "accepted": [
+            "[I was making soup] when someone knocked at the door.",
+            "Someone knocked at the door [while I was making soup]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Someone knocked at the door while I was making soup.**. Other clear wording may work; these practice patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "alex",
+        "text": "Who was it?",
+        "audio": {
+          "text": "Who was it?",
+          "speaker": "alex"
+        }
+      },
+      {
+        "learner": {
+          "move": "answer follow-up",
+          "required": true,
+          "accepted": [
+            "[It was] my neighbour."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **It was my neighbour.**. Other clear wording may work; these practice patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "alex",
+        "text": "Did this happen on Thursday?",
+        "audio": {
+          "text": "Did this happen on Thursday?",
+          "speaker": "alex"
+        }
+      },
+      {
+        "learner": {
+          "move": "correct day",
+          "required": true,
+          "accepted": [
+            "No [I meant] Tuesday [not Thursday]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **No, I meant Tuesday, not Thursday.**. Other clear wording may work; these practice patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "alex",
+        "text": "How did it end?",
+        "audio": {
+          "text": "How did it end?",
+          "speaker": "alex"
+        }
+      },
+      {
+        "learner": {
+          "move": "give outcome",
+          "required": true,
+          "accepted": [
+            "[In the end] I gave my neighbour a key [and finished the soup].",
+            "I gave her a key and finished the soup."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **In the end I gave my neighbour a key and finished the soup.**. Other clear wording may work; these practice patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "alex",
+        "text": "I understand now.",
+        "audio": {
+          "text": "I understand now.",
+          "speaker": "alex"
+        }
+      }
+    ],
+    "learner_fact_card": "Tuesday evening; making soup; knock at door; neighbour needed a key; gave key; finished soup."
+  },
+  "policy": "Use a focus card for the failed skill, then a new stimulus. Replay/keyword/model-supported attempts stay distinct from independent evidence. Do not claim fresh-retry routing works until tested in the current player."
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L04",
+  "chapter_id": "B1-C05",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Recording What Was Agreed",
+  "learner_promise": "Write a concise service follow-up with the problem, evidence and agreed action",
+  "micro_objective": "Write a concise service follow-up with the problem, evidence and agreed action",
+  "estimated_minutes": 18,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Write a concise service follow-up with the problem, evidence and agreed action",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: At the Replacement-Service Desk",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Recording What Was Agreed",
+      "subtitle": "Write a record another person can check.",
+      "id": "B1-C05-L04-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A service follow-up",
+      "explanation": "Subject: booking RC208 — agreed replacement\nHello, my 13:00 coach from Elmford was cancelled. At the service desk, we agreed that I could use the 14:10 train to Baytown, arriving at 15:00, with no extra payment. The agent confirmed that my current ticket covers it. Please confirm these details in writing. Thank you.",
+      "note": "",
+      "id": "B1-C05-L04-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which detail is an agreed action, rather than the original problem?",
+      "options": [
+        {
+          "text": "Use the 14:10 train with the existing ticket and no extra payment.",
+          "correct": true,
+          "feedback": "That is the replacement arrangement."
+        },
+        {
+          "text": "The 13:00 coach was cancelled.",
+          "correct": false,
+          "feedback": "That explains the problem."
+        },
+        {
+          "text": "All future travel must be free.",
+          "correct": false,
+          "feedback": "The message makes no such claim."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L04-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Keep the record useful",
+      "explanation": "Include reference, original problem, offered/agreed remedy and exact service/time/cost. Ask for confirmation. Report what was actually agreed; do not invent a refund, guarantee or policy. A clear short follow-up is more useful than an angry account without identifiers.",
+      "note": "",
+      "id": "B1-C05-L04-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "A specific confirmation request",
+      "prompt": "Write a polite request starting Please confirm and naming the departure time 14:10.",
+      "accepted": [
+        "Please confirm the (14 10|14:10) departure [time].",
+        "Please confirm [that] the train (leaves|departs) at (14 10|14:10)."
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **Please confirm the 14:10 departure time.**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C05-L04-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Draft a new follow-up",
+      "prompt": "Write a concise service message using the new desk note.",
+      "stimulus": {
+        "text": "Booking PN681: 11:30 coach cancelled; agreed 12:20 replacement bus from stop D; arrival 13:15; current ticket accepted; £0 extra. Ask for written confirmation."
+      },
+      "secondary_text": "Self/teacher review: reference and original problem; exact replacement, stop and time; arrival/cost/validity accurate; polite confirmation request. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hello, regarding booking PN681, my 11:30 coach was cancelled. We agreed on the 12:20 replacement bus from stop D, arriving at 13:15. The agent said my current ticket is accepted with no extra payment. Please confirm these arrangements in writing.",
+      "review_criteria": [
+        "reference and original problem",
+        "exact replacement, stop and time",
+        "arrival/cost/validity accurate",
+        "polite confirmation request"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L04-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Check your record against the evidence",
+      "prompt": "A partner compares your draft with the desk note and asks about one unclear detail. Revise it.",
+      "stimulus": {
+        "text": "Keep both versions; identify which missing or inaccurate fact you corrected."
+      },
+      "secondary_text": "Self/teacher review: no invented agreement; revision answers the real query; reader can find the service. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "If stop D was missing, add it beside the 12:20 departure. Explain that the traveller needs it to find the bus.",
+      "review_criteria": [
+        "no invented agreement",
+        "revision answers the real query",
+        "reader can find the service"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L04-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -1029,3 +1029,7 @@ C14, C22 and C27 explicitly evidence relaying practical information; C11 covers 
 ## Revision batch 1 — actual prerequisite and listening updates
 
 A1 mine/yours are taught in A1-C05-L04, so A2 C02 retrieves them and extends to hers rather than claiming first introduction. A1 C24 has bounded did questions/short answers; A2 C05 expands beyond that. A2-C27-L07 now places the station audio stimulus directly on critical S04. Earlier S02 contains only the original journey plan, with no new departure/gate/arrival answers. Live transcript timing, replay and back-navigation remain unverified; do not relabel the changed data as live validated.
+
+## Owner clarification: chapter length
+
+Lesson count is decided separately for each chapter from its distinct communicative outcomes, prerequisite load, required input and practice, productive use, retrieval and transfer evidence. There is no fixed number, default quota, or mandatory one-of-each lesson-type formula. Split or merge when the learning need warrants it, with ID/reference migration recorded if required. The demo must render the actual lesson array length.

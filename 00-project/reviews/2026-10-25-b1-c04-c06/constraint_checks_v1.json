@@ -1,0 +1,377 @@
+{
+  "note": "Exact fictional source facts transcribed for arithmetic review; not live timetable information. Price scope is stated in each lesson.",
+  "sets": [
+    {
+      "source": "B1-C05-L03",
+      "deadline_minutes": 1080,
+      "max_extra_or_total_cost": 12,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "A",
+          "arrival_or_return_minutes": 1100,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "B",
+          "arrival_or_return_minutes": 1060,
+          "cost": 8,
+          "step_free": null
+        },
+        {
+          "id": "C",
+          "arrival_or_return_minutes": 1035,
+          "cost": 35,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "B"
+      ]
+    },
+    {
+      "source": "B1-C05-L03-exchange",
+      "deadline_minutes": 960,
+      "max_extra_or_total_cost": 10,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "A",
+          "arrival_or_return_minutes": 970,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "B",
+          "arrival_or_return_minutes": 940,
+          "cost": 6,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "B"
+      ]
+    },
+    {
+      "source": "B1-C05-L05",
+      "deadline_minutes": 1020,
+      "max_extra_or_total_cost": 9,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "coach",
+          "arrival_or_return_minutes": 1045,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "train",
+          "arrival_or_return_minutes": 1005,
+          "cost": 7,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "train"
+      ]
+    },
+    {
+      "source": "B1-C05-L06-S03",
+      "deadline_minutes": 1110,
+      "max_extra_or_total_cost": 8,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "coach",
+          "arrival_or_return_minutes": 1130,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "train",
+          "arrival_or_return_minutes": 1105,
+          "cost": 6,
+          "step_free": null
+        },
+        {
+          "id": "taxi",
+          "arrival_or_return_minutes": 1090,
+          "cost": 24,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "train"
+      ]
+    },
+    {
+      "source": "B1-C05-L06-conversation",
+      "deadline_minutes": 960,
+      "max_extra_or_total_cost": 10,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "coach",
+          "arrival_or_return_minutes": 980,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "train",
+          "arrival_or_return_minutes": 950,
+          "cost": 9,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "train"
+      ]
+    },
+    {
+      "source": "B1-C05-retry",
+      "deadline_minutes": 930,
+      "max_extra_or_total_cost": 7,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "bus",
+          "arrival_or_return_minutes": 940,
+          "cost": 0,
+          "step_free": null
+        },
+        {
+          "id": "train",
+          "arrival_or_return_minutes": 920,
+          "cost": 6,
+          "step_free": null
+        },
+        {
+          "id": "taxi",
+          "arrival_or_return_minutes": 910,
+          "cost": 20,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "train"
+      ]
+    },
+    {
+      "source": "B1-C06-L01-budget",
+      "deadline_minutes": null,
+      "max_extra_or_total_cost": 20,
+      "step_free_required": null,
+      "options": [
+        {
+          "id": "activity+transport",
+          "arrival_or_return_minutes": null,
+          "cost": 23,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": []
+    },
+    {
+      "source": "B1-C06-L02",
+      "deadline_minutes": 840,
+      "max_extra_or_total_cost": 20,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "A",
+          "arrival_or_return_minutes": 760,
+          "cost": 18,
+          "step_free": true
+        },
+        {
+          "id": "B",
+          "arrival_or_return_minutes": 825,
+          "cost": 25,
+          "step_free": true
+        },
+        {
+          "id": "C",
+          "arrival_or_return_minutes": 780,
+          "cost": 12,
+          "step_free": false
+        }
+      ],
+      "expected_feasible": [
+        "A"
+      ]
+    },
+    {
+      "source": "B1-C06-L02-writing",
+      "deadline_minutes": 840,
+      "max_extra_or_total_cost": 20,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "garden",
+          "arrival_or_return_minutes": 810,
+          "cost": 14,
+          "step_free": true
+        },
+        {
+          "id": "studio",
+          "arrival_or_return_minutes": 860,
+          "cost": 19,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "garden"
+      ]
+    },
+    {
+      "source": "B1-C06-L05-initial",
+      "deadline_minutes": 900,
+      "max_extra_or_total_cost": 22,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "garden",
+          "arrival_or_return_minutes": 850,
+          "cost": 20,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "garden"
+      ]
+    },
+    {
+      "source": "B1-C06-L05-revised",
+      "deadline_minutes": 900,
+      "max_extra_or_total_cost": 22,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "garden",
+          "arrival_or_return_minutes": 860,
+          "cost": 20,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "garden"
+      ]
+    },
+    {
+      "source": "B1-C06-L06-exchange",
+      "deadline_minutes": 840,
+      "max_extra_or_total_cost": 18,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "gallery+garden",
+          "arrival_or_return_minutes": 820,
+          "cost": 16,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "gallery+garden"
+      ]
+    },
+    {
+      "source": "B1-C06-L07-S03",
+      "deadline_minutes": 870,
+      "max_extra_or_total_cost": 22,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "garden",
+          "arrival_or_return_minutes": 860,
+          "cost": 19,
+          "step_free": true
+        },
+        {
+          "id": "tower",
+          "arrival_or_return_minutes": 830,
+          "cost": 15,
+          "step_free": false
+        },
+        {
+          "id": "museum",
+          "arrival_or_return_minutes": 850,
+          "cost": 24,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "garden"
+      ]
+    },
+    {
+      "source": "B1-C06-L07-conversation",
+      "deadline_minutes": 900,
+      "max_extra_or_total_cost": 24,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "exhibition",
+          "arrival_or_return_minutes": 870,
+          "cost": 21,
+          "step_free": true
+        },
+        {
+          "id": "tower",
+          "arrival_or_return_minutes": null,
+          "cost": 15,
+          "step_free": false
+        }
+      ],
+      "expected_feasible": [
+        "exhibition"
+      ]
+    },
+    {
+      "source": "B1-C06-L07-writing",
+      "deadline_minutes": 780,
+      "max_extra_or_total_cost": 17,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "display",
+          "arrival_or_return_minutes": 760,
+          "cost": 16,
+          "step_free": true
+        }
+      ],
+      "expected_feasible": [
+        "display"
+      ]
+    },
+    {
+      "source": "B1-C06-retry",
+      "deadline_minutes": 810,
+      "max_extra_or_total_cost": 18,
+      "step_free_required": true,
+      "options": [
+        {
+          "id": "garden",
+          "arrival_or_return_minutes": 800,
+          "cost": 16,
+          "step_free": true
+        },
+        {
+          "id": "tower",
+          "arrival_or_return_minutes": null,
+          "cost": 12,
+          "step_free": false
+        },
+        {
+          "id": "gallery",
+          "arrival_or_return_minutes": 780,
+          "cost": 19,
+          "step_free": null
+        }
+      ],
+      "expected_feasible": [
+        "garden"
+      ]
+    }
+  ]
+}

@@ -235,13 +235,10 @@
       },
       "secondary_text": "Use the name Leo.",
       "accepted": [
-        "This is my friend, Leo."
+        "This is my friend, Leo.",
+        "This is Leo."
       ],
       "near_misses": [
-        {
-          "pattern": "This is Leo.",
-          "feedback": "Add **my friend**: **This is my friend, Leo.**"
-        },
         {
           "pattern": "This my friend Leo.",
           "feedback": "Good meaning. Add **is**: **This is my friend, Leo.**"
@@ -251,7 +248,7 @@
           "feedback": "Use the name Leo: **This is my friend, Leo.**"
         }
       ],
-      "feedback_success": "Great. You introduced Leo.",
+      "feedback_success": "Good. You introduced Leo clearly.",
       "feedback_no_match": "Introduce Leo: **This is my friend, Leo.**",
       "allow_retry": true,
       "text_fallback": true
@@ -371,7 +368,8 @@
       "accepted": [
         "Goodbye.",
         "See you.",
-        "See you later."
+        "See you later.",
+        "Bye."
       ],
       "near_misses": [
         {
@@ -507,14 +505,10 @@
             "move": "respond to introduction",
             "required": true,
             "accepted": [
-              "Nice to meet you[, Leo]."
+              "Nice to meet you[, Leo].",
+              "(Hi|Hello)[, Leo]."
             ],
-            "near_misses": [
-              {
-                "pattern": "(Hi|Hello)[, Leo].",
-                "feedback": "Respond to Leo: **Nice to meet you.**"
-              }
-            ],
+            "near_misses": [],
             "feedback_no_match": "Respond to Leo: **Nice to meet you.**",
             "branches": [
               {
@@ -556,7 +550,7 @@
             "move": "close",
             "required": true,
             "accepted": [
-              "(Goodbye|See you|See you later)."
+              "(Goodbye|Bye|See you|See you later)."
             ],
             "near_misses": [
               {

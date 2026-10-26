@@ -1,0 +1,230 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C04-L06",
+  "chapter_id": "B1-C04",
+  "position": 6,
+  "kind": "lesson",
+  "title": "Comparing Our Progress",
+  "learner_promise": "Discuss progress and respond to questions that require a change in time reference",
+  "micro_objective": "Discuss progress and respond to questions that require a change in time reference",
+  "estimated_minutes": 16,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Discuss progress and respond to questions that require a change in time reference",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: A New Challenge Update",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Comparing Our Progress",
+      "subtitle": "Keep track of two people without mixing their results.",
+      "id": "B1-C04-L06-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "Same goal, different progress",
+      "instruction": "Listen for who has done what and when.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I’ve already finished my two posters. What about you?",
+          "audio": {
+            "text": "I’ve already finished my two posters. What about you?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I’ve finished one so far. I finished it yesterday, but I haven’t started the second yet.",
+          "audio": {
+            "text": "I’ve finished one so far. I finished it yesterday, but I haven’t started the second yet.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "How long have you worked on it?",
+          "audio": {
+            "text": "How long have you worked on it?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Since Monday. I’m going to stick with it and finish the second tomorrow.",
+          "audio": {
+            "text": "Since Monday. I’m going to stick with it and finish the second tomorrow.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C04-L06-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "What is true about Alex?",
+      "options": [
+        {
+          "text": "One poster is finished; the second is not started.",
+          "correct": true,
+          "feedback": "So far gives one completed result; not started yet gives the remaining step."
+        },
+        {
+          "text": "Both posters were finished yesterday.",
+          "correct": false,
+          "feedback": "Only one was finished yesterday."
+        },
+        {
+          "text": "He has given up the project.",
+          "correct": false,
+          "feedback": "He plans to continue."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C04-L06-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Two volunteers’ progress",
+      "situation": "Use new facts: you have checked six names; Maya has checked four. You checked the first three on Tuesday; three names still need checking.",
+      "goal": "Compare results, answer a dated follow-up and state remaining work.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "I’ve checked four names. What about you?",
+          "audio": {
+            "text": "I’ve checked four names. What about you?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give current total",
+            "required": true,
+            "accepted": [
+              "(I have|I’ve) checked six [names] [so far]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ve checked six names so far.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "When did you check the first three?",
+          "audio": {
+            "text": "When did you check the first three?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "switch to a dated event",
+            "required": true,
+            "accepted": [
+              "I checked (them|the first three) on Tuesday.",
+              "On Tuesday."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I checked them on Tuesday.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Have you finished all the names?",
+          "audio": {
+            "text": "Have you finished all the names?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state remaining work",
+            "required": true,
+            "accepted": [
+              "No [I (haven’t|have not)] [I still need to check three (names|more)].",
+              "I (haven’t|have not) checked the last three [names] yet."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I haven’t checked the last three names yet.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C04-L06-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Ask about the actual progress",
+      "prompt": "With a partner, choose two small projects. Exchange real or invented progress. Ask one unprepared when question and one how long question, then summarise the differences.",
+      "stimulus": {
+        "text": "Respond to the answer you actually hear. Use an imaginary project if preferred."
+      },
+      "secondary_text": "Self/teacher review: current totals remain assigned to the right person; tense changes with finished time; for/since meaningful; listener can identify unfinished steps. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "There is no fixed exchange. A useful summary might be: I’ve finished two pages; Lina has finished three. She finished her first page on Monday, and she has worked on the project since last week.",
+      "review_criteria": [
+        "current totals remain assigned to the right person",
+        "tense changes with finished time",
+        "for/since meaningful",
+        "listener can identify unfinished steps"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C04-L06-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

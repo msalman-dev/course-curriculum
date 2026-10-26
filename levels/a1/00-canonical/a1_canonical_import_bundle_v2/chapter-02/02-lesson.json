@@ -307,7 +307,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Where do you live?",
+      "title": "Say where you live",
       "situation": "Tell Maya where you live.",
       "partner": {
         "audio": {
@@ -347,7 +347,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "What language do you speak?",
+      "title": "Say a language you speak",
       "situation": "Tell Leo a language you speak.",
       "partner": {
         "audio": {
@@ -408,7 +408,8 @@
             "move": "say where you live",
             "required": true,
             "accepted": [
-              "I live in {place}."
+              "I live in {place}.",
+              "(I'm|I am) from {place}. I live in {place}."
             ],
             "near_misses": [
               {
@@ -452,8 +453,11 @@
         },
         {
           "speaker": "leo",
-          "text": "{learner_language}? Nice!",
-          "audio": null
+          "text": "Nice!",
+          "audio": {
+            "text": "Nice!",
+            "speaker": "leo"
+          }
         }
       ],
       "feedback_success": "Great. You said where you live and a language you speak.",

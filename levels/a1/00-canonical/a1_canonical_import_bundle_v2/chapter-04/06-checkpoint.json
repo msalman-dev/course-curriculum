@@ -197,7 +197,7 @@
       "mode": "checkpoint",
       "band": "A1-Early",
       "title": "Getting help checkpoint",
-      "situation": "Mia is helping you at a study desk. One instruction is too fast and one word is new.",
+      "situation": "Mia speaks quickly at a study desk. The word initial is new. Ask for repetition, ask what it means, then request help. Initial is an unknown-word stimulus, not required vocabulary to know before asking.",
       "learner_role": "You are a learner who needs communication help.",
       "goal": "Ask for repetition or slower English, ask about a new word, and ask for simple help.",
       "characters": [
@@ -229,9 +229,9 @@
         {
           "speaker": "mia",
           "move": "fast instruction",
-          "text": "Pleasewriteyoursurnamehere.",
+          "text": "Please write your initial here.",
           "audio": {
-            "text": "Please write your surname here.",
+            "text": "Please write your initial here.",
             "speaker": "mia"
           }
         },
@@ -258,9 +258,9 @@
         {
           "speaker": "mia",
           "move": "repeat",
-          "text": "Please write your surname here.",
+          "text": "Please write your initial here.",
           "audio": {
-            "text": "Please write your surname here.",
+            "text": "Please write your initial here.",
             "speaker": "mia"
           }
         },
@@ -269,25 +269,25 @@
             "move": "ask meaning",
             "required": true,
             "accepted": [
-              "What does surname mean?",
-              "Sorry, what does surname mean?"
+              "What does initial mean?",
+              "Sorry, what does initial mean?"
             ],
             "near_misses": [
               {
-                "pattern": "What surname mean?",
-                "feedback": "Add **does**: **What does surname mean?**"
+                "pattern": "What initial mean?",
+                "feedback": "Add **does**: **What does initial mean?**"
               }
             ],
-            "feedback_no_match": "Ask: **What does surname mean?**",
+            "feedback_no_match": "Ask: **What does initial mean?**",
             "branches": []
           }
         },
         {
           "speaker": "mia",
           "move": "explain",
-          "text": "It means family name.",
+          "text": "It means the first letter of your name.",
           "audio": {
-            "text": "It means family name.",
+            "text": "It means the first letter of your name.",
             "speaker": "mia"
           }
         },
@@ -333,11 +333,11 @@
       ],
       "success_criteria": [
         "learner asked for repetition or slower speech",
-        "learner asked what surname means",
+        "learner asked what initial means",
         "learner asked for simple help, writing, or spelling"
       ],
       "not_required": [
-        "spelling surname themselves"
+        "spelling initial themselves"
       ],
       "can_do_rubric": {
         "3": "all required turns matched with no support beyond replay",
@@ -424,24 +424,36 @@
       "retry_targets": [
         {
           "when": "can_do below 2 because the learner did not ask for repetition or slower speech",
+          "trigger": {
+            "learner_move": "ask for repetition or slower speech"
+          },
           "focus_card": "Can you say that again, please?",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not ask what surname means",
+          "trigger": {
+            "learner_move": "ask meaning"
+          },
           "focus_card": "What does surname mean?",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not ask for simple help",
+          "trigger": {
+            "learner_move": "ask for help"
+          },
           "focus_card": "Can you help me, please?",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "critical instruction-listening item wrong",
+          "trigger": {
+            "critical_screen": "A1-C04-L06-S02"
+          },
           "retry": "micro",
           "cta": "Try that part again"
         },

@@ -1,0 +1,105 @@
+# Project state
+
+Updated: 25 October 2026. Evidence root: this course-curriculum folder.
+
+## User intent
+
+Finish remaining English levels, then review all English courses from A1 to C1 chapter by chapter. Full lesson content is the intended deliverable. Support German as the second active language. Save sources, working instructions and progress so future chats do not restart. Website images are deferred.
+
+The user asked for a recommendation on whether to finish syllabuses first or full packages. The recommendation was: English B1–C1 design first, then full lesson production one level at a time, followed by A1–C1 review; apply the same process to German using its existing baseline. No claim of formal owner approval of a new syllabus is made.
+
+## Evidence-backed course status
+
+| Course | Curriculum | Full lesson files observed | Readiness |
+|---|---|---|---|
+| English A1 | Reopened working revision, 28 chapters | 147 lessons across 28 chapters | Batch 1 revises C06/C09/C16/C25; broader editorial/live review pending |
+| English A2 | Reopened working revision, 27 chapters | 149 lessons across 27 chapters | Batch 1 revises C27 assessed audio placement; broader editorial/live review pending |
+| English B1 | Reviewed design draft v0.4 | C01: 7 lessons | Not locked; 156 total provisional lesson outlines including the existing 7; source/progression design review complete |
+| English B2 | Initial design draft v0.1 | No full lessons | 24 chapters/152 outlines; source/boundary design checks complete, not locked or production-ready |
+| English C1 | Initial design draft v0.1 | No full lessons | 22 chapters/140 outlines; source/boundary design checks complete, not locked or production-ready |
+| English C2 | Deferred by owner | None found | Outside current A1–C1 scope |
+| German A1 | Locked syllabus | C01: 5 lessons | Historical review reports validation/dry-run; live import not established |
+| German A2–C1 | No syllabuses found | None found | Not started in this folder |
+
+Counts are from active pilot `data/` files, excluding archives, duplicated source copies and the A1 canonical import bundle. They are not deployment counts.
+
+## Initial recovery work — 24 October 2026
+
+- Inventoried 886 initial files with hashes; all JSON files parsed successfully.
+- Inspected the course structure, locked status documents, shared design conventions, B1 proposal/pilot report, German A1 review and source-dataset metadata.
+- Retrieved accessible records from three related project chats. Several assistant answers appeared as content-reference markers; their missing text was not inferred.
+- Established that German A1 already has a five-lesson pilot despite stale README wording.
+- Mapped all 25 proposed B1 chapter scopes to exact A2 lesson outline IDs and documented the increase in task demand.
+- Created 150 provisional B1 lesson outlines, preserving the existing seven C01 pilot titles. C02–C25 have objectives and language support; full content still needs authoring.
+- Resolved planning questions about C07/C17 overlap, C10/C14 merged scope, C19 source fidelity, present-perfect load and historical checkpoint-component discrepancies.
+- Created local source catalogs for B1/B2/C1 and an official-source register. No C2-specific source dataset was found locally.
+- Added project instructions, quality criteria, a work queue and chapter progress tracking.
+
+## What has not been done
+
+No new full lesson packages, images, audio, live app imports, deployments, current engine validation or browser play-tests were completed in this chat. B2 and C1 now have initial complete design drafts; all new full English lesson production and German A2–C1 remain unfinished. C2 is deferred for all languages. English B1 is not locked. The A1–C1 design/originality review is now recorded below; final full-content and live review remain unfinished.
+
+## Risks and decisions to retain
+
+- The historical engine cannot validly evaluate extended writing or spontaneous discourse using deterministic matching alone. C-level evidence needs a genuine assessment path; this is a platform limitation to track, not a reason to omit the learning task.
+- A2 C27 needs live verification that critical listening transcripts are hidden until the answer is submitted.
+- B1 C01's historical all-correct play-through does not cover failure/support/retry paths.
+- The B1 v0.2 primary standalone reference dataset is absent. Available master and blueprint records may support coverage; do not pretend the missing source was read.
+- A2 structured proposal metadata still says PROPOSED; its canonical locked wrapper governs status. Preserve historical source wording.
+- English A1/A2 are reopened: back up and log authorised improvements. German A1 remains locked; preserve its syllabus/pilot.
+
+## Exact next batch
+
+Review A1 C02–C04 in detail, then the remaining A1/A2 chapters. Use `demo/index.html` to inspect the actual content; rebuild it after edits. Determine chapter lengths independently from learning needs; there is no quota. Continue delayed retrieval and independent evidence checks for batch-1 changes. Production-player validation and B1 C01 fixes remain pending. C2 stays deferred.
+
+## B1 design-review batch — 24 October 2026
+
+Completed the authorised review: all 25 chapter scopes, all 423 supplied B1 source-catalog rows, the exact A2 prerequisites and visible B2 source boundaries. v0.4 has 156 provisional lesson outlines, six more than v0.3. Additions cover offers/commitments, telephone communication, lexical compensation, plain-language terms, document enquiries and a separate present-passive process lesson.
+
+Added a 40-feature teaching/practice/retrieval/transfer map, 25 selected lexical-family records, 25 chapter evidence plans, an outline ID crosswalk and nine B2 handoff requirements. Corrected the C21/C24 hidden prerequisite risk and made online interaction, word/sound work, note-taking, simple survey interpretation and apology/repair more explicit.
+
+Outcome: design-reviewed baseline suitable for B2 planning; not canonical, full content or production validation. Exact per-text vocabulary inventories, C01/C02 editorial/pilot checks, valid extended-performance assessment and actual B2 placements remain open. C01 critical listening includes a pre-C04 perfect chunk; review whether familiar temporal cues independently establish the answer.
+
+No existing C01 lesson data, locked A1/A2/German syllabuses or lesson packages were changed. No new full lessons, audio, images, imports or live play-tests were completed.
+
+## B2 initial design batch — 25 October 2026
+
+Created B2 v0.1: 24 chapters / 152 provisional lesson outlines. All chapters specify a distinct outcome, exact B1 prerequisite lessons, B2 progression/dependencies, original scenario, selected lexical candidates, pronunciation, input genres, written product, critical comprehension and fresh retry. Each outline has an input→practice→output specification.
+
+All 303 supplied B2 source records have chapter-scope dispositions with explicit limits for title-only records, metadata and advanced forms. All nine B1 handoff requirements have actual B2 placements; B1 earlier-past narrative returns at B2-C02-L01 before expansion. Added 37 feature pathways, 24 selected lexical families, eight exit-evidence dimensions and eight C1 handoff requirements.
+
+The design separates reference control from precise comparison in C04 and gives application writing a separate C16 lesson. C07 differentiates passive status, causative arrangements and multi-document remedies. Mixed past-condition/present-result reflection is bounded in C23, with immediate/transfer practice and final-mission retrieval.
+
+Outcome: initial complete B2 design draft ready for editorial and C1 continuity work, not canonical/full content or proficiency certification. Exact per-text lexical inventories, complete learner activities, valid extended-performance assessment, media and live checks remain open. No B1 course files, locked A1/A2/German content or existing pilots were changed.
+
+## C1 initial design batch — 25 October 2026
+
+Created C1 v0.1: 22 chapters / 140 provisional lesson outlines. Every chapter has exact B2 prerequisite lessons, a distinct increase in demand, backward-only C1 dependencies, original scenario, selected lexis, pronunciation, input genres, written product, critical comprehension and a fresh transfer/retry specification. Every lesson has input→practice→output.
+
+All 234 supplied C1 records have scope dispositions. The eight B2 handoff obligations have actual C1 outline placements; late B2 mixed-time control returns at C1-C02-L01 before extension. Added 40 feature pathways, 22 selected lexical families, eight exit-evidence dimensions and six explicit C2 handoff requirements.
+
+Meaningful distinctions include precise stance/ambiguity, clause/reference control, evidential reporting, demanding source/talk reconstruction, strategic negotiation, professional genres, live multi-party online register, supported nonliteral interpretation and creative/critical craft. Wider relatives have their own C06 lesson rather than being buried in noun groups. Late retrospective forms have immediate/transfer practice, C22-L06 retrieval and an early-C2 handoff.
+
+Outcome: initial C1 design suitable for editorial/C2 continuity work, not canonical, full content, evaluated learning or certification. Exact per-text lexical inventories, complete activities/feedback, valid extended-performance evaluation, media and live checks remain open. No previous English/German course files or existing pilots were changed.
+
+## Owner scope decision — 25 October 2026
+
+The user postponed C2 for all languages and set A1–C1 as the current scope. English and German remain the active languages; full lesson content and subsequent chapter-by-chapter review remain required. Earlier recommendations to develop C2 are superseded. No existing C1 or other curriculum files were changed by this scope update. C1 terminal-level consolidation must be checked before full production; preserved C2 handoffs do not imply a requirement to study C2.
+
+## English A1–C1 design/originality review — 25 October 2026
+
+Reviewed 126 chapter designs and 744 current lesson entries against 1,194 supplied Busuu card records. Static text/structure checks covered 303 existing lesson files (2,829 screens). Found eight distinct short exact title overlaps, all generic; no distinctive copied passage or adjacent exact lesson-title run was found. Full Busuu lesson bodies are unavailable, so no blanket originality guarantee is made. Chapter order and intended outcomes differ substantially. All chapter/lesson dispositions, optional title proposals and concrete OR-01–OR-10 actions are saved in `00-project/reviews/2026-10-25-a1-c1`.
+
+The review also identifies actual A1 teaching-map discrepancies, a profile-evidence check, A2 C27 listening-display risk, B1 C01 perfect-language dependence and misleading AI label, and missing extended-performance evaluation. C1 terminal-level plans contain internal retrieval; C2 need not be reopened. No curriculum or lesson files changed; full-content review/live validation remains pending.
+
+## Owner reopened A1/A2 and revision batch 1 — 25 October 2026
+
+The owner explicitly authorises changes to English A1/A2 chapters, lessons and content; previous locks are no longer a barrier to revision. Batch 1 changes 16 active lesson files: A1 C06 family reference/possession, C09 routine pronouns/negatives/questions, C16 third-person question/negative forms, C25 simple profile writing, and A2 C27 assessed audio placement. All lesson/chapter IDs remain stable, and 28/27 chapters plus 147/149 lessons are retained provisionally. No new full lessons were added. Historical originals are backed up; A1 canonical import mirrors/hash manifest are synchronised but not live validated.
+
+Current report: `00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`. Source review OR-02/OR-03 has concrete teaching/practice corrections; broader cumulative coverage and live checks remain open. OR-04 has a data fix, with transcript timing/back-navigation still a release gate. B1 C01 OR-05/OR-06 remain pending. Media generation, actual UI, matcher execution and new proficiency evidence were not completed.
+
+## HTML demo and A1 C01 detailed pass — 25 October 2026
+
+Delivered standalone `demo/index.html` with 126 chapters/744 entries, including 303 full lessons/2,866 screens and 441 outlines. Local notes/export and visual activities are available. Simplified answer comparison/browser speech are labelled; no production mastery or live AI claim is made. First detailed C01 pass revised L02 greeting instructions and L03 natural response acceptance, preserving all IDs, four lessons and scoring weights. A1 import mirrors/hash manifest are synchronised. Report: `00-project/reviews/2026-10-25-demo-and-a1-c01/review_report_v1.md`. Next: A1 C02–C04.
+
+The owner explicitly reiterates that chapter lesson counts must follow their actual learning needs. Current observed lengths of 4–8 are not a restriction, quota or permanent target. Earlier A2 ~5–6 planning guidance has been superseded. No claim of complete A1/A2 editorial or production validation is made.

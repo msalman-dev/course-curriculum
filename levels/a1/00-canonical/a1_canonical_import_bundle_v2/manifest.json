@@ -2,7 +2,7 @@
   "bundle_version": "a1-canonical-import/2.1-draft",
   "level": "A1",
   "chapter_count": 28,
-  "status": "revision-in-progress-2026-10-25; historical pre-import checks superseded for changed files; live validation pending",
+  "status": "revision-in-progress-2026-10-25; detailed C01–C08 corrections in progress; live validation pending",
   "chapters": [
     {
       "chapter_number": 1,
@@ -17,11 +17,11 @@
         },
         {
           "path": "chapter-01/02-lesson.json",
-          "sha256": "b3a2405d287ce0e46930f2b1f969b421258d929c08500a2718be30492b66b6eb"
+          "sha256": "a4e367bb32e4e92bf0f2ee3db38f1b207fe3dc4f2e22768af1bd19665d02f7b8"
         },
         {
           "path": "chapter-01/03-lesson.json",
-          "sha256": "fd761b02103c9ff6551e7c4e1ac2d12644da5ae42a4f6d45e0f28a559748f3d4"
+          "sha256": "aad6990ebcea99ca5ac3e779247f8e13adc4a09ff4ec04265e0ce005bb79ca3a"
         },
         {
           "path": "chapter-01/04-checkpoint.json",
@@ -48,27 +48,27 @@
       "files": [
         {
           "path": "chapter-02/01-lesson.json",
-          "sha256": "1271de32141b0b02793367d6e1525255873373204e2208474037b08a26f6fb3c"
+          "sha256": "e2982be188bb6ccbab8471bbdebc774c88fa4eac2780bf788eea41d598fa6b71"
         },
         {
           "path": "chapter-02/02-lesson.json",
-          "sha256": "9619de132cb429168a712a0276c71e35a10718f086126bed47e2dc59c67823c0"
+          "sha256": "aaceeab95a3901cdd9502e56707c7a1218db280ab5ab34c7ccfb75f344a8eef4"
         },
         {
           "path": "chapter-02/03-lesson.json",
-          "sha256": "d187240f118c28cb020c9a6eab51276585851fe3db540535b830b24ca0229391"
+          "sha256": "6d188674d1304866205d76ef3ec0ac5866e8177dd494fc54a24f714627925154"
         },
         {
           "path": "chapter-02/04-lesson.json",
-          "sha256": "486db4fcc6cbd5c92869eff37675908ec25b7c1cec28052a37a2b0ec942d0ab7"
+          "sha256": "9683b551b81b466e0a79b3030ba41a5622ec26e18987d8ec1ee7bc3da796e4f4"
         },
         {
           "path": "chapter-02/05-checkpoint.json",
-          "sha256": "093bfd3a8782a1e8fbffdca5ebb82f2d612aaf8acb21d1e14644cd19ddbbd117"
+          "sha256": "2e80db5671ee1f179dad3ddc54e76f3c822a5d83c69546a6c47cd5015990dad0"
         },
         {
           "path": "chapter-02/chapter.json",
-          "sha256": "3d5b76fd27d90955120803b6a693bdc3081ae2c58b7f278c0a65ea3e988b0106"
+          "sha256": "848e05a6373374a6622b85af7badecc66255b84b87cfb98367054a00c364bf8f"
         }
       ],
       "lesson_ids": [
@@ -83,36 +83,46 @@
       "chapter_number": 3,
       "chapter_id": "A1-C03",
       "title": "Sharing Your Details",
-      "source": "a1_ch3_merged_numbers_v3_batch.zip",
-      "lesson_count": 5,
+      "source": "Reopened active pilot, 2026-10-25 review: numbers reinstated, spelling added; historical merged snapshot backed up.",
+      "lesson_count": 7,
       "files": [
         {
+          "path": "chapter-03/06-numbers-L02.json",
+          "sha256": "cfd6c0eafd5a27a9727b984bacd696e8c62e655fda842ebf2b6aca84cbab8bc1"
+        },
+        {
           "path": "chapter-03/01-lesson.json",
-          "sha256": "52150067204b97448c7b8e95a6b96a3e08132cb0f9e9d3db72b4a07430207709"
+          "sha256": "3aeac9c3f679e13a428110451c684537b5f43a4b96efebe81ad572756ecbcd69"
+        },
+        {
+          "path": "chapter-03/07-spelling-L07.json",
+          "sha256": "975e23721df7f8c22effc6b0800fd8d5e75be985a12daa4b56d990c69da8d4b4"
         },
         {
           "path": "chapter-03/02-lesson.json",
-          "sha256": "e26dccf5ce801359fdf3ad821d91514f5c7553aadb905b9fba0dbf657a51aa38"
+          "sha256": "0c2f6b0f8796b422078b4e391345611b84d8fa96f2a3afa9f7f454bbef2e2499"
         },
         {
           "path": "chapter-03/03-lesson.json",
-          "sha256": "6c74d7d5b878dab7fdf46d0fedff997e1ed259f57db00408fd5aaddcfe27590a"
+          "sha256": "72d5398cdd8b4da318d33181c3bad722cdd89b6b7029fbb88f7d24ec5819aedb"
         },
         {
           "path": "chapter-03/04-lesson.json",
-          "sha256": "6c15d4175ac9cae0356f2f3bdd8c8fc160bbda830442038a4406217a8f9b5fd3"
+          "sha256": "f7d263df8897f56a997516f508256226a26eee19fb34abb2ecad502c6efd28d2"
         },
         {
           "path": "chapter-03/05-checkpoint.json",
-          "sha256": "d13a2bdcd85529213be506b873e1351308ee69c00be81d5ec3ccbc343f923433"
+          "sha256": "9762b0fdadfbed0272f80011c67deea80ff438acf54f8dd81452516c20ce8131"
         },
         {
           "path": "chapter-03/chapter.json",
-          "sha256": "5a868f04e7435a6f173a1237bf3c6e7c5179b3a1b5cebe778427b973226c8a6f"
+          "sha256": "fa0b3f271b3cc3f50ae0a3d715e520e6c97efe9e3ff2409c4f29cdfa51da9dbd"
         }
       ],
       "lesson_ids": [
+        "A1-C03-L02",
         "A1-C03-L01",
+        "A1-C03-L07",
         "A1-C03-L03",
         "A1-C03-L04",
         "A1-C03-L05",
@@ -128,11 +138,11 @@
       "files": [
         {
           "path": "chapter-04/01-lesson.json",
-          "sha256": "f57fe3cf915603764cf05c58608de86af707895128c6b1039ddb12d8f0f5e410"
+          "sha256": "32763a7d5d28e86ea0819337b04e4cc2e41e77bbdf7f6abe058e1674173a01ae"
         },
         {
           "path": "chapter-04/02-lesson.json",
-          "sha256": "b627496e2df4f583155e530394670b81bb912195ff6e033e165fdb18d2bc3072"
+          "sha256": "e3a35d9a3da559f55eff3292cf42bd13818b6401eb4be4c588d44916389e2934"
         },
         {
           "path": "chapter-04/03-lesson.json",
@@ -148,11 +158,11 @@
         },
         {
           "path": "chapter-04/06-checkpoint.json",
-          "sha256": "1e986f617dad59d5d35fb4d1e1e3df8c29315806bd7e03fedc7cf37530211aca"
+          "sha256": "992201973890e9bf39b9d800a9f95b1d627d73368e4415137b230bf560d062f2"
         },
         {
           "path": "chapter-04/chapter.json",
-          "sha256": "dd93495a8fd40501e55cd9d45ecf99025d99f26e7d1d32817f211669d4dccd3b"
+          "sha256": "f788390647579f52a91d79d3b68f4d21a7acab1681069dcf8fb9c227e9180772"
         }
       ],
       "lesson_ids": [
@@ -173,15 +183,15 @@
       "files": [
         {
           "path": "chapter-05/01-lesson.json",
-          "sha256": "99773c38229cf287f07b30fef270c38a46d686051502cf389e34529696c312f3"
+          "sha256": "c254390c63810c958e280f96839cb1c4a0257f332f65596eea4fbdaa05301a14"
         },
         {
           "path": "chapter-05/02-lesson.json",
-          "sha256": "4837534c26ff7baca11fc771c543a9a64305f6c98ba383d7df35246b2587d4a8"
+          "sha256": "4f008258d3337446c72f9e0fdb0784e3ba7b7843787d5a25a960ee00cc68132d"
         },
         {
           "path": "chapter-05/03-lesson.json",
-          "sha256": "bdb647ba752bc7d62ff417782029837bf94c010026ed232e08775af0c164ee18"
+          "sha256": "f6d3b1d930b8a0e700cd2dfb1b9de284219046f4a6dac697cb4bf46d278f3932"
         },
         {
           "path": "chapter-05/04-lesson.json",
@@ -189,15 +199,15 @@
         },
         {
           "path": "chapter-05/05-lesson.json",
-          "sha256": "138b662a4efbd2c605c311c41caa0f0bc42eae2605cb72d40581d632ddddebc3"
+          "sha256": "8cbf3d17bd01df67c20472daa2430c6b2e8e71807687394b42d7a615f6ceae4e"
         },
         {
           "path": "chapter-05/06-checkpoint.json",
-          "sha256": "be4bb86168e03c194a0e3a32f7271c4c60a3b2fd599026e4ccb1e23f500aaa03"
+          "sha256": "eee04c216b8407694562c2fcb3ddb41fb5192f2612b675c4db5b45455ae23996"
         },
         {
           "path": "chapter-05/chapter.json",
-          "sha256": "eb4b8807fb13e4f9b767554f9d7e635b340dbcabc8a4a00f64a5342b67e7da6f"
+          "sha256": "5e693bf3423e0a110da1ff1a1be9bbfc46b23ab40adfc4f3997c8c63f2e62c79"
         }
       ],
       "lesson_ids": [
@@ -263,19 +273,19 @@
       "files": [
         {
           "path": "chapter-07/01-lesson.json",
-          "sha256": "f08166dc7fa7069f90054f754a8f0574f67174acb47b44483d4811328df69999"
+          "sha256": "6582de10f847e4015a948e22c5c05030493ccd3b7911cc48165c0bde2560fef6"
         },
         {
           "path": "chapter-07/02-lesson.json",
-          "sha256": "0e07c606badad90814dc751a034e2ea2249f26180ecc1bece588f4a988fadc7d"
+          "sha256": "15815381208dcfe389ca0f1518afdbd021d77ba00aedf196afa761baa32b51ae"
         },
         {
           "path": "chapter-07/03-lesson.json",
-          "sha256": "a4f2aeba80d25904c768cae7b36ef24832872e0d8168c740f9e54c3434a99a41"
+          "sha256": "f16108a2673bb7afdb60049efe7be66bf54c04c16077e26c2d44f7792b5c01fa"
         },
         {
           "path": "chapter-07/04-lesson.json",
-          "sha256": "c6eb9f9888c222b6d13136f0e3dbec005a06db9f049de04f4e3592fbcb8dad01"
+          "sha256": "19b59105d51d87e0889bec89c0b16d3ab926e9c6140dd7ad8356d64dec399aa4"
         },
         {
           "path": "chapter-07/05-lesson.json",
@@ -283,11 +293,11 @@
         },
         {
           "path": "chapter-07/06-checkpoint.json",
-          "sha256": "b16e9262c4919b12bc1f7c0bd0388d186d6e8bfdcebde42fd23a1a31f7dea6d8"
+          "sha256": "b6fc8696a7709307371e295f5cd46a02c5fd3a560d860398c9c646b58bc05438"
         },
         {
           "path": "chapter-07/chapter.json",
-          "sha256": "f5248e2b77580824271c72060fb8621fd41d71131071d2b425f72f1c878748e1"
+          "sha256": "5106faa105c234d52d444dafaa38a0a448618dfbb9f0dbcdb897046334e32316"
         }
       ],
       "lesson_ids": [
@@ -308,23 +318,23 @@
       "files": [
         {
           "path": "chapter-08/01-lesson.json",
-          "sha256": "9bc3222d52a8f87f631585244fcfbcc4beea7d41fc26bf43fa189baf51cad776"
+          "sha256": "8e58897377b17027c1367c592f4f1a8e80aaf67e827655db188409f057af4073"
         },
         {
           "path": "chapter-08/02-lesson.json",
-          "sha256": "a08acba5b48c50e80c740bc7b756c18b1a86f43b12fb8cc1b43d8172bc8240be"
+          "sha256": "d064494facd1b4ff1d86a6050b0b9b313f63522fe3863a47de1c3dfcd5af187d"
         },
         {
           "path": "chapter-08/03-lesson.json",
-          "sha256": "2e1787176c69891138bd71b711ec4d334aef064233a2281f0ee0707447a6f6c7"
+          "sha256": "643812d77fff928919c467dee43b459781cc544aec51fcad66f3826c05c17db8"
         },
         {
           "path": "chapter-08/04-checkpoint.json",
-          "sha256": "1c339e021d00fb0ff5bacd0405070f8d25070b302d30bb306a3454c542992ead"
+          "sha256": "0a238affb427f973eb8cba4c97b0c48fc874cce956ab9edc7cb71f10dd488a7f"
         },
         {
           "path": "chapter-08/chapter.json",
-          "sha256": "ab6984c0aadcd5536796a4413aeaa9d93fa8cdf8aa87b32af37463216d75c547"
+          "sha256": "1931f26324ab17dec3bb157ca6138d1da16de706da4fd4413a090a187a3b2b69"
         }
       ],
       "lesson_ids": [

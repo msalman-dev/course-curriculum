@@ -1,0 +1,328 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C16-L02",
+  "chapter_id": "B1-C16",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Offering a Real Alternative",
+  "learner_promise": "Compare alternatives and express a preference without closing discussion",
+  "micro_objective": "Compare alternatives and express a preference without closing discussion",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "would rather + base",
+      "prefer + noun/-ing",
+      "might: possible, not confirmed",
+      "available instead"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Compare alternatives and express a preference without closing discussion",
+    "recap": [
+      "would rather + base",
+      "prefer + noun/-ing",
+      "might: possible, not confirmed",
+      "available instead"
+    ],
+    "next_preview": "Next: Confirming the Revised Plan",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "A Preference Is Not a Commitment",
+      "subtitle": "Offer alternatives that both people can actually attend.",
+      "id": "B1-C16-L02-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Availability card",
+      "explanation": "Saturday: Alex free10:00–12:00, Maya working until12:00. Sunday: both free16:00–18:00. Alex prefers morning; Maya prefers after lunch. Room B might be available Sunday 16:00, but staff have not confirmed it.",
+      "note": "",
+      "id": "B1-C16-L02-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "stimulus": {
+        "table": {
+          "caption": "Fictional shared calendar",
+          "headers": [
+            "Option",
+            "Alex",
+            "Maya",
+            "Room B"
+          ],
+          "rows": [
+            [
+              "Saturday11:00",
+              "Free",
+              "Working until12:00",
+              "Not checked"
+            ],
+            [
+              "Sunday16:00",
+              "Free",
+              "Free",
+              "Possible; not confirmed"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Different forms and certainty",
+      "items": [
+        {
+          "label": "Preference",
+          "text": "I’d rather meet in the morning. I prefer meeting after lunch.",
+          "audio": {
+            "text": "I’d rather meet in the morning. I prefer meeting after lunch.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Noun preference",
+          "text": "I prefer Sunday.",
+          "audio": {
+            "text": "I prefer Sunday.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Possibility",
+          "text": "Room B might be available on Sunday.",
+          "audio": {
+            "text": "Room B might be available on Sunday.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Conditional next step",
+          "text": "If the room is available, I’ll confirm the meeting.",
+          "audio": {
+            "text": "If the room is available, I’ll confirm the meeting.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Available instead",
+          "text": "Are you available on Sunday instead? Ask about the alternative slot, not an unspecified change.",
+          "audio": {
+            "text": "Are you available on Sunday instead?",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Would rather takes a base verb in this same-subject pattern: would rather meet, not would rather to meet. Prefer can take a noun or -ing. Might marks possibility, not a booking. A preference can be negotiated; a stated work clash is an actual availability constraint.",
+      "id": "B1-C16-L02-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which alternative fits both calendars?",
+      "options": [
+        {
+          "text": "Sunday 16:00, with the room still to be checked.",
+          "correct": true,
+          "feedback": "Both are free; room availability remains tentative."
+        },
+        {
+          "text": "Saturday 11:00 because Alex prefers morning.",
+          "correct": false,
+          "feedback": "Maya is working then."
+        },
+        {
+          "text": "Sunday is confirmed solely because the room might be free.",
+          "correct": false,
+          "feedback": "Might is not confirmation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C16-L02-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Use a base verb",
+      "prompt": "Complete: “I’d rather ___ (meet) after lunch.”",
+      "accepted": [
+        "meet"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **meet**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C16-L02-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep a possible status",
+      "prompt": "Complete with a possibility word: “The room ___ be available; we haven’t checked.”",
+      "accepted": [
+        "might",
+        "may",
+        "could"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **might**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C16-L02-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "title": "Keep the preference polite and clear",
+      "instruction": "Listen and say the line. Listen back to your recording or ask a partner about the focus below.",
+      "model": {
+        "text": "I’d rather meet on Sunday, but I can consider another time.",
+        "audio": {
+          "text": "I’d rather meet on Sunday, but I can consider another time.",
+          "speaker": "narrator"
+        }
+      },
+      "focus": {
+        "kind": "intelligibility",
+        "marked_text": "I’d rather **MEET ON SUNDAY** | but I can consider **ANOTHER TIME**."
+      },
+      "tip": "Link rather meet smoothly while keeping Sunday clear. Intonation can suggest flexibility; review the recording instead of trusting text matching.",
+      "record": true,
+      "accepted": [
+        "I’d rather meet on Sunday, but I can consider another time."
+      ],
+      "near_misses": [],
+      "feedback_clear": "Wording practised. Text matching cannot judge the sound; review it yourself or with a partner.",
+      "feedback_no_match": "Practise the model, keeping the important information clear.",
+      "id": "B1-C16-L02-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A different pair of calendars",
+      "situation": "Thursday: both free18:00–19:00. Friday: Alex working18:00–20:00, Maya free. You prefer Friday but Thursday works. Room not checked.",
+      "goal": "State preference, accept the feasible alternative and preserve uncertainty.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Which day would you prefer?",
+          "audio": {
+            "text": "Which day would you prefer?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state flexible preference",
+            "required": true,
+            "accepted": [
+              "I’d rather meet on Friday but Thursday works [too].",
+              "I prefer Friday but Thursday works [too]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’d rather meet on Friday, but Thursday works too.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Alex works on Friday. Can we try Thursday?",
+          "audio": {
+            "text": "Alex works on Friday. Can we try Thursday?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "accept with condition",
+            "required": true,
+            "accepted": [
+              "Yes if the room is available we can meet on Thursday at six."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Yes, if the room is available, we can meet on Thursday at six.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C16-L02-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Compare without overconfirming",
+      "prompt": "Write a two-option suggestion using the first calendar.",
+      "stimulus": {
+        "text": "Sunday fits both; Room B has not been checked."
+      },
+      "secondary_text": "Self/teacher review: preference versus clash distinct; would rather form accurate; might not treated as confirmed; useful next action. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I’d rather meet in the morning, but Saturday 11:00 conflicts with Maya’s work. Sunday 16:00 fits both calendars. Room B might be free, so I’ll check before confirming.",
+      "review_criteria": [
+        "preference versus clash distinct",
+        "would rather form accurate",
+        "might not treated as confirmed",
+        "useful next action"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C16-L02-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

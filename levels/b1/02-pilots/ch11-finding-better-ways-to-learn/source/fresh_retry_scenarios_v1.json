@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and delivery pending.",
+  "critical_retry": {
+    "id": "B1-C11-RETRY-01",
+    "failure_screen": "B1-C11-L07-S03",
+    "stimulus_audio": {
+      "text": "I can hear the word fine, but I choose the wrong meaning of bank. In this story it is the side of a river, not a place for money. I need to read the sentence before choosing.",
+      "speaker": "narrator"
+    },
+    "question": "Which response follows the new source?",
+    "options": [
+      {
+        "text": "Read the sentence to choose the relevant meaning.",
+        "correct": true,
+        "feedback": "This preserves the relevant source constraints."
+      },
+      {
+        "text": "Repeat the word louder without checking the sentence.",
+        "correct": false,
+        "feedback": "The difficulty is meaning, not hearing."
+      },
+      {
+        "text": "Choose the money meaning every time.",
+        "correct": false,
+        "feedback": "The river context needs the other sense."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C11-RETRY-02",
+    "fact_card": "New learner: forgets object names; can practise Wednesday lunch; review fresh objects on Saturday.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please describe obstacle.",
+        "audio": {
+          "text": "Please describe obstacle.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "describe obstacle",
+          "required": true,
+          "accepted": [
+            "I forget the names of objects."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I forget the names of objects.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please propose method.",
+        "audio": {
+          "text": "Please propose method.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "propose method",
+          "required": true,
+          "accepted": [
+            "I will describe the object when I forget its name."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I will describe the object when I forget its name.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please state purpose and review.",
+        "audio": {
+          "text": "Please state purpose and review.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "state purpose and review",
+          "required": true,
+          "accepted": [
+            "I will practise on Wednesday so that I can explain new objects on Saturday."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I will practise on Wednesday so that I can explain new objects on Saturday.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice; no implemented routing or score merging claimed."
+}

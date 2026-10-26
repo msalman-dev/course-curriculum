@@ -1,0 +1,291 @@
+{
+  "relay": [
+    {
+      "source": "B1-C19-L01",
+      "needs_action": [
+        "new"
+      ],
+      "exempt": [
+        "returning_current_confirmation"
+      ],
+      "action": "reply",
+      "deadline": "Thursday16:00",
+      "meeting": "Friday18:00"
+    },
+    {
+      "source": "B1-C19-L06-S03",
+      "needs_action": [
+        "no_current_blue_card"
+      ],
+      "exempt": [
+        "current_blue_card_collected_this_month"
+      ],
+      "action": "collect_blue_card",
+      "deadline": "Monday15:00",
+      "meeting": "Wednesday11:00"
+    }
+  ],
+  "passive_impacts": [
+    {
+      "source": "B1-C20-L02",
+      "affected": [
+        "storage room"
+      ],
+      "unaffected": [
+        "books"
+      ],
+      "cause": "flood",
+      "unknown_cause": "separate power cut"
+    },
+    {
+      "source": "B1-C20-L07-S03",
+      "affected": [
+        "outdoor folder store"
+      ],
+      "unaffected": [
+        "indoor books"
+      ],
+      "cause": "roof leak",
+      "unknown_cause": "separate power cut"
+    }
+  ],
+  "costs": [
+    {
+      "source": "B1-C20-L03",
+      "costs": [
+        5
+      ],
+      "funds": 18
+    },
+    {
+      "source": "B1-C20-L05",
+      "costs": [
+        10,
+        4
+      ],
+      "funds": 25
+    },
+    {
+      "source": "B1-C20-L07-scenario",
+      "costs": [
+        8,
+        3
+      ],
+      "funds": 15
+    },
+    {
+      "source": "B1-C20-L07-writing",
+      "costs": [
+        7,
+        2
+      ],
+      "funds": 18
+    },
+    {
+      "source": "B1-C22-L04",
+      "deposit": 12,
+      "is_recurring": false,
+      "return_after": "key returnTuesday"
+    }
+  ],
+  "return_times": [
+    {
+      "source": "B1-C20-L03",
+      "meeting_end": 17,
+      "return_by": 18,
+      "possible": true
+    },
+    {
+      "source": "B1-C20-L03-exchange",
+      "meeting_end": 18.5,
+      "return_by": 18,
+      "possible": false
+    },
+    {
+      "source": "B1-C20-L06-after-update",
+      "meeting_end": 16,
+      "return_by": 15,
+      "possible": false
+    }
+  ],
+  "capacity": [
+    {
+      "source": "B1-C20-L07-scenario",
+      "capacity": 12,
+      "demand": 10,
+      "fit": true
+    },
+    {
+      "source": "B1-C22-L02-trial",
+      "capacity": 4,
+      "demand": null,
+      "fit": null
+    }
+  ],
+  "copies": [
+    {
+      "source": "B1-C20-L04",
+      "attendees": 20,
+      "requests": 6,
+      "expected": 6
+    },
+    {
+      "source": "B1-C20-L04-exchange",
+      "attendees": 15,
+      "requests": 4,
+      "added": 2,
+      "expected": 6
+    }
+  ],
+  "reports": [
+    {
+      "source": "B1-C21-L01",
+      "confirmed": "courtyard roomTuesday13:00–17:00",
+      "claim": "new floor next week",
+      "claim_confirmed": false
+    },
+    {
+      "source": "B1-C21-L06-S03",
+      "confirmed": "Room3Friday10:00–12:00",
+      "claim": "Monday repairs",
+      "claim_confirmed": false
+    },
+    {
+      "source": "B1-C22-L04",
+      "confirmed": "Saturday15:00–16:00 Room3",
+      "question": "ID copy accepted?",
+      "answer_known": false
+    }
+  ],
+  "reference": [
+    {
+      "source": "B1-C21-L02",
+      "speaker": "Sana",
+      "recipient": "Alex",
+      "original_day": "Monday",
+      "report_day": "Tuesday",
+      "original_place": "hall",
+      "report_place": "library",
+      "reported_day": "Monday",
+      "reported_place": "hall"
+    }
+  ],
+  "allocations": [
+    {
+      "source": "B1-C22-L01-initial",
+      "available": 3,
+      "required_each": 2,
+      "simultaneous_tasks": 2,
+      "feasible": false
+    },
+    {
+      "source": "B1-C22-L06-S03",
+      "available": 2,
+      "required_each": 1,
+      "simultaneous_tasks": 3,
+      "feasible": false
+    }
+  ],
+  "helper_shifts": [
+    {
+      "source": "B1-C22-L05-after-update",
+      "availability": {
+        "Maya": [
+          14,
+          16
+        ],
+        "Alex": [
+          14,
+          16
+        ],
+        "Jo": [
+          14,
+          15
+        ]
+      },
+      "tasks": [
+        {
+          "time": [
+            14,
+            15
+          ],
+          "helpers": [
+            "Maya",
+            "Alex"
+          ],
+          "required": 2
+        },
+        {
+          "time": [
+            15,
+            16
+          ],
+          "helpers": [
+            "Maya",
+            "Alex"
+          ],
+          "required": 2
+        }
+      ]
+    },
+    {
+      "source": "B1-C22-L06-scenario-after-update",
+      "availability": {
+        "Noor": [
+          10,
+          12
+        ],
+        "Sam": [
+          10,
+          12
+        ],
+        "Lina": [
+          10,
+          11
+        ]
+      },
+      "tasks": [
+        {
+          "time": [
+            10,
+            11
+          ],
+          "helpers": [
+            "Noor",
+            "Sam"
+          ],
+          "required": 2
+        },
+        {
+          "time": [
+            11,
+            12
+          ],
+          "helpers": [
+            "Noor",
+            "Sam"
+          ],
+          "required": 2
+        }
+      ]
+    }
+  ],
+  "changeover": {
+    "source": "B1-C22-retry",
+    "window": [
+      0,
+      60
+    ],
+    "talks": [
+      [
+        0,
+        20
+      ],
+      [
+        25,
+        45
+      ]
+    ],
+    "required_gap": 5
+  }
+}

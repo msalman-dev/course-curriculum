@@ -210,15 +210,11 @@
       "title": "Conversation checkpoint",
       "situation": "You meet Alex. After the conversation, you give one simple fact about Mia.",
       "learner_role": "You are meeting Alex and sharing simple personal information.",
-      "goal": "Say where you're from, where you live, and a language you speak; ask Alex back; then give one fact about Mia.",
+      "goal": "Say where you're from, where you live, and a language you speak; ask the same question back; then give one fact about Mia.",
       "characters": [
         {
           "id": "alex",
           "role": "A new person. Friendly, clear, and brief."
-        },
-        {
-          "id": "mia",
-          "role": "A person in a short profile at the end of the task."
         }
       ],
       "support_level": "S5",
@@ -489,10 +485,10 @@
       "body": "You can exchange simple information about where people are from, live, and what languages they speak."
     },
     "passed": {
-      "title": "You can talk about where people are from",
+      "title": "You can share simple information about yourself and another person",
       "can_do_list": [
         "Share where you're from, where you live, and a language you speak",
-        "Ask another person back",
+        "Ask the same question back",
         "Give a simple fact about another person"
       ],
       "cta": "Continue",
@@ -503,30 +499,45 @@
       "retry_targets": [
         {
           "when": "can_do below 2 because the learner did not complete the origin and ask-back turn",
+          "trigger": {
+            "learner_move": "give origin and ask back"
+          },
           "focus_card": "I'm from... And you?",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not complete the city turn",
+          "trigger": {
+            "learner_move": "give city"
+          },
           "focus_card": "I live in...",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not complete the language turn",
+          "trigger": {
+            "learner_move": "give language"
+          },
           "focus_card": "I speak...",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "can_do below 2 because the learner did not complete the Mia fact",
+          "trigger": {
+            "learner_move": "give a fact about Mia"
+          },
           "focus_card": "She is from Egypt.",
           "retry": "part",
           "cta": "Try that part again"
         },
         {
           "when": "critical listening item wrong",
+          "trigger": {
+            "critical_screen": "A1-C02-L05-S02"
+          },
           "retry": "micro",
           "cta": "Try that part again"
         },

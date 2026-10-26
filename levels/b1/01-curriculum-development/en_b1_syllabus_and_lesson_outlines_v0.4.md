@@ -78,7 +78,7 @@ C01–C04: interaction, repair, narrative and time reference. C05–C10: evidenc
 | B1-C01-L02 | Showing Interest and Asking More | React appropriately to a partner's news, ask a relevant follow-up and adjust when the partner gives unexpected information. | Core: That sounds …; No way!; Really?; What happened next?; How did it go?; Actually, …; I didn't realise … / Exposure: What a relief!; That sounds frustrating. | development; introduce_or_extend |
 | B1-C01-L03 | Talking About Your Life These Days | Explain a usual routine, a current temporary activity and how an interest began, then ask a natural follow-up; A2 tenses used for a connected B1 update. | Core: These days, I'm …-ing; I usually …; At the moment …; I started … when …; What about you? / Exposure: help organise an event; It's different from my usual routine | development; introduce_or_extend |
 | B1-C01-L04 | Speaking Practice: Keeping a Conversation Going | Hold a short connected conversation using reactions, relevant follow-ups, a personal update and a natural ending, with support fading from frame to none; no new core language. | Core: none / Exposure: What made you choose that project? | integration; recycle_and_apply |
-| B1-C01-L05 | AI Conversation: Meeting Someone New | Carry a friendly conversation with an unfamiliar person: answer and return a question, ask relevant follow-ups, clarify one unfamiliar expression, share a connected detail and close politely; no new core language. | Core: none / Exposure: urban sketching; head over | integration; recycle_and_apply |
+| B1-C01-L05 | Conversation Practice: Meeting Someone New | Carry a friendly conversation with an unfamiliar person: answer and return a question, ask relevant follow-ups, clarify one unfamiliar expression, share a connected detail and close politely; no new core language. | Core: none / Exposure: urban sketching; head over | integration; recycle_and_apply |
 | B1-C01-L06 | Writing a Friendly Follow-Up Message | Write a short connected message after meeting someone: refer accurately to what they said, add a personal connection, ask a question that fits the timeline and close naturally. | Core: It was great talking to you; You mentioned …; I enjoyed hearing about …; By the way, …; How did … go?; Hope to see you … / Exposure: That reminded me of …; turn out | development; introduce_or_extend |
 | B1-C01-L07 | Checkpoint: Make a New Connection | Demonstrate the Chapter 1 can-do in a fresh transfer situation: a new person (Tariq), a new domain (community sports podcasts), a plan that may change and a partner who has to leave. | Core: none / Exposure: haven't recorded it yet | checkpoint; recycle_and_apply |
 
@@ -862,3 +862,63 @@ C01–C04: interaction, repair, narrative and time reference. C05–C10: evidenc
 **Fresh retry:** Parallel fresh mission plus targeted practice for the failed evidence.
 **Retrieval anchors (required delayed retrieval marked *; others are reinforcement candidates):** B1-C25-L01: F18, F19, F26, F35; B1-C25-L02: F12, F25, F29, F34; B1-C25-L03: F01, F04, F10, F13, F16, F17, F21, F27, F32, F38; B1-C25-L04: F05, F20, F23, F28, F31, F33, F39; B1-C25-L05: F03, F08, F11, F24, F30, F35, F37, F38; B1-C25-L06: F02, F06, F07, F09, F14, F36, F40*; B1-C25-L07: F40.
 **Authoring note:** Develop original stimuli, notice/practice sequences and output prompts appropriate to each lesson objective. The listed products and evidence are specifications, not completed activities or graded learner artifacts.
+
+
+## Full authoring progress — 25 October 2026
+
+All five B1 C02 lessons now have full authoring drafts in `../02-pilots/ch02-keeping-conversations-clear/`, including input, activities, feedback and transfer. This document remains a planning reference; the current draft activities are in the pilot data/source files. C01 scripted-label and critical-language corrections are recorded in `00-project/reviews/2026-10-25-review-and-b1-c02/` from the curriculum root. Current app/media/evaluator validation remains pending.
+
+
+## C03 full authoring — 25 October 2026
+
+All six C03 outcomes have full drafts in `../02-pilots/ch03-telling-a-memorable-story/` (62 screens). Actual A2 prerequisite fields verify that at first/in the end are retrieval; new narrative viewpoint, immediate sequencing, chunks and writing/listener tasks are detailed in the teaching/evidence map. The level still has 156 planned entries, of which C01–C03 now supply 18 authored drafts. Next is C04. Current app schema, audio, analytic assessment and retry delivery remain pending.
+
+
+## C04–C06 full authoring — 25 October 2026
+
+C04 (7 lessons), C05 (6), C06 (7) now have full drafts: 20 lessons / 165 screens. Counts follow distinct teaching demands. Current B1 totals: 38 authored C01–C06 lessons, 118 outline-only entries. Exact activities, keys, scripts, productive tasks and evidence maps are in the corresponding 02-pilots chapter folders. Combined batch evidence: `00-project/reviews/2026-10-25-b1-c04-c06/` from the root. Current player/media/analytic validation remains pending; next production C07–C10.
+
+
+## C07–C10 full authoring — 25 October 2026
+
+C07 (6 lessons), C08 (7), C09 (6) and C10 (6) now have full drafts: 25 lessons / 194 screens. Counts follow distinct communicative demands. B1 totals: 63 authored C01–C10 lessons, 93 outlines. Exact chapter content/keys/feedback and evidence maps are in the corresponding 02-pilots folders. Combined evidence: `00-project/reviews/2026-10-25-b1-c07-c10/` from the root. Next: C11–C14. Current-player/media/analytic validation remains pending.
+
+
+## Latest continuation — 26 October 2026: B1 C11–C14
+
+Added **27 full lesson drafts / 207 screens**: C11 seven, C12 eight, C13 six, C14 six. B1 C01–C14 now has **90 authored lessons / 66 outlines**. Active English totals: **387 full drafts / 358 outlines / 745 entries / 126 chapters**, with **3,567 demo screens**.
+
+Next bounded production batch: **B1 C15–C18**, with consolidated checks and one demo update. Preserve existing C01–C14 drafts. Then C19–C22 and C23–C25, followed by complete-level review. Keep A1/A2/end-to-end review queued separately: C03 first/last-name and full-form writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c11-c14/batch_review_v1.md` from the curriculum root. Actual A2 prerequisite records, instruction/practice/output links and concrete fresh retry supplements are saved inside each new chapter. Local checks passed; current-player import/schema/matching/scoring/transcript/retry delivery and authentic production assessment remain pending. One functional SVG class poster supports the linked-post reading task; no website artwork or recorded audio was generated. German remains next after English; all C2 and website images remain deferred.
+
+
+## Latest continuation — 26 October 2026: B1 C15–C18
+
+Added **23 full lesson drafts /171 screens**: C15 six, C16 five, C17 six, C18 six. B1 C01–C18 now has **113 authored lessons /43 outlines**. Active English totals: **410 full drafts /335 outlines /745 entries /126 chapters**, with **3,738 demo screens**.
+
+Next bounded production batch: **B1 C19–C22**, with consolidated checks and one demo delivery; then C23–C25 and complete-level review. Preserve C01–C18 drafts. Keep the separate A1/A2/end-to-end review carryforwards: C03 name/form-writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c15-c18/batch_review_v1.md` from the curriculum root. Each new chapter has complete readable content, actual A2 prerequisite records, teaching/practice/output links, selected lexical-item anchors and fresh retry supplements. Direct B1 prerequisites now include the earlier skills actually retrieved, without ID/count changes. Three accessible calendar/survey tables support the demo; critical listening transcripts/answers are not supplied as visible tables. Local data/helper checks passed; current-player import/schema/matching/scoring/transcript/retry delivery and analytic/human performance review remain pending. No recorded audio or website artwork generated. German follows English; C2 and website artwork remain deferred.
+
+
+## Latest continuation — 26 October 2026: B1 C19–C22
+
+Added **26 full lesson drafts /182 screens**: C19 six, C20 seven, C21 seven, C22 six. B1 C01–C22 now has **139 authored lessons /18 outlines**, from **157 planned entries**. Active English totals: **436 full drafts /310 outlines /746 entries /126 chapters**, with **3,920 demo screens**.
+
+C21 now separates statement/reference reporting from question reporting. New **B1-C21-L07** is third in teaching order; existing L01–L06 IDs and their outcomes are retained. The chapter order, progression/lexical schedules, tracker, demo and count metadata are reconciled. Data filenames follow teaching position, and lesson IDs remain the stable references. See the explicit change record in the batch review folder.
+
+Next bounded production batch: **B1 C23–C25**, followed by complete B1 review. Preserve C01–C22 drafts. Keep the separate A1/A2/end-to-end review: C03 name/form-writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25. B2/C1 full production and German remain unfinished; C2 and website artwork stay deferred.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c19-c22/batch_review_v1.md` from the curriculum root. Each chapter has full readable content, actual A2 prerequisite records, teaching/practice/output references, lexical anchors and fresh retry supplements. Local data/helper checks passed; current-player import/schema/matching/scoring/transcripts/retry delivery, audio and valid independent-performance evaluation remain pending. Three accessible development-source tables were added; critical listening answers are not shown as tables. No recorded audio or website artwork generated.
+
+
+## Latest continuation —26 October2026: B1 full drafting finished
+
+**All157 B1 lessons across25 chapters now have full authoring drafts.** Added C23–C25:18 lessons/124 screens (5/6/7 lessons). Whole-B1 review also added two separate independent C01 checkpoint artifacts, repaired C06/C08 model-pattern mismatches and fixed broad-pattern support in the local preview. B1 contains1,244 screens. Active English totals: **454 full drafts /292 outlines /746 entries /126 chapters**, with **4,046 demo screens**. B2 has152 outline-only lessons; C1 has140. Full drafting is not live/editorial release approval.
+
+The whole-B1 coverage/consistency check verifies157 files,25 checkpoints,40 feature paths, all selected lexical-schedule reference IDs and nine actual B2 handoff placements. It is a data/placement review plus focused editorial work, not a human approval of every sentence. Independent speaking/writing, pronunciation, audio, current-player schema/import/scoring/support/transcript and retry delivery remain pending.
+
+Next production: **B2 C01–C04 full content**, starting from the existing v0.1 design and verified B1→B2 handoff; preserve B1 drafts. Do not add advanced narrative/aspect/reporting before the planned baseline retrieval. B1 C21 teaching order remains L01,L02,L07,L03,L04,L05,L06. Keep the separate A1/A2 and full English A1–C1 editorial/live review open (C03 name/form-writing; deeper C06/C09/C10–C12; delayed evidence C06/C09/C16/C25). German full development remains unfinished. C2 and website artwork stay deferred.
+
+Read `00-project/reviews/2026-10-26-b1-complete-draft-review/whole_b1_review_v1.md` and `00-project/reviews/2026-10-26-b1-c23-c25/batch_review_v1.md` from the root. The final mission collects independent update, notes and reflection separately and has an authored fresh partner pack; no automated proficiency certification is claimed.

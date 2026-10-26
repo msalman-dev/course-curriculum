@@ -68,25 +68,25 @@
       "prompt": "How does Leo feel?",
       "stimulus": {
         "audio": {
-          "text": "I'm a little tired. I'm fine.",
+          "text": "I’m very tired. I’m thirsty.",
           "speaker": "leo"
         }
       },
       "options": [
         {
-          "text": "a little tired and fine",
+          "text": "very tired and thirsty",
           "correct": true,
-          "feedback": "Correct. Leo is **a little tired and fine**."
+          "feedback": "Very makes tired stronger; thirsty means wanting a drink."
         },
         {
-          "text": "very sad",
+          "text": "a little tired and hungry",
           "correct": false,
-          "feedback": "Leo says he is **a little tired and fine**."
+          "feedback": "The speaker says very tired and thirsty."
         },
         {
-          "text": "hungry",
+          "text": "very happy and thirsty",
           "correct": false,
-          "feedback": "Leo does not say he is hungry."
+          "feedback": "The speaker is tired, not happy."
         }
       ],
       "transcript_after": true,
@@ -158,28 +158,28 @@
       "scored": true,
       "critical": false,
       "cta": "Continue",
-      "prompt": "What does Maya say?",
+      "prompt": "Listen to Alex’s question and Maya’s reply. What does Maya mean?",
       "stimulus": {
         "audio": {
-          "text": "No, I'm not. I'm thirsty.",
+          "text": "Alex: Are you hungry? Maya: No, I’m not. I’m a little worried.",
           "speaker": "maya"
         }
       },
       "options": [
         {
-          "text": "She is not hungry; she is thirsty.",
+          "text": "She is not hungry; she is a little worried.",
           "correct": true,
-          "feedback": "Correct. She says **No, I'm not. I'm thirsty.**"
+          "feedback": "The question supplies hungry; No answers that question. Maya adds worried."
         },
         {
-          "text": "She is hungry.",
+          "text": "She is hungry and very happy.",
           "correct": false,
-          "feedback": "She says **No, I'm not** and then says she is thirsty."
+          "feedback": "No rejects hungry; worried is different from happy."
         },
         {
-          "text": "She is worried.",
+          "text": "She is not thirsty; she is tired.",
           "correct": false,
-          "feedback": "She says she is **thirsty**."
+          "feedback": "Alex asked hungry, and Maya said worried."
         }
       ],
       "transcript_after": true,
@@ -260,30 +260,12 @@
             "move": "say a feeling",
             "required": true,
             "accepted": [
-              "I'm fine.",
-              "I am fine.",
-              "I'm happy.",
-              "I am happy.",
-              "I'm sad.",
-              "I am sad.",
-              "I'm tired.",
-              "I am tired.",
-              "I'm hungry.",
-              "I am hungry.",
-              "I'm thirsty.",
-              "I am thirsty.",
-              "I'm worried.",
-              "I am worried.",
-              "I'm a little tired.",
-              "I'm very happy."
+              "(I’m|I am) fine.",
+              "(I’m|I am) [(a little|very)] (happy|sad|tired|hungry|thirsty|worried).",
+              "(Fine|Happy|Sad|Tired)."
             ],
-            "near_misses": [
-              {
-                "pattern": "Fine.",
-                "feedback": "Use a full answer: **I'm fine.**"
-              }
-            ],
-            "feedback_no_match": "Answer with a full sentence, for example: **I'm fine.**",
+            "near_misses": [],
+            "feedback_no_match": "Say a feeling using the words you have practised. For example: **I’m tired.**",
             "branches": []
           }
         },
@@ -292,7 +274,10 @@
             "move": "ask how Mia feels",
             "required": true,
             "accepted": [
-              "How are you?"
+              "How are you?",
+              "And you?",
+              "What about you?",
+              "How about you?"
             ],
             "near_misses": [
               {
@@ -351,7 +336,7 @@
         }
       ],
       "success_criteria": [
-        "learner said how they feel with a full sentence",
+        "learner said how they feel with an appropriate feeling response",
         "learner asked How are you?",
         "learner asked Are you okay?"
       ],

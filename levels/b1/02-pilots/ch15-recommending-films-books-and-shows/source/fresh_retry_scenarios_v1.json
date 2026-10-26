@@ -1,0 +1,93 @@
+{
+  "status": "Authored supplement; production retry routing/delivery pending.",
+  "critical_retry": {
+    "id": "B1-C15-RETRY-01",
+    "failure_screen": "B1-C15-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new reader, clear drawings are essential and there are twenty minutes available. Garden Lines is a fifteen-minute illustrated reading with a quiet plot. Fast Station is a ten-minute spoken action story with no drawings. The endings are not supplied.",
+      "speaker": "narrator"
+    },
+    "question": "Which title fits both the drawing requirement and time?",
+    "options": [
+      {
+        "text": "Garden Lines.",
+        "correct": true,
+        "feedback": "It has illustrations and fits twenty minutes."
+      },
+      {
+        "text": "Fast Station.",
+        "correct": false,
+        "feedback": "It has no drawings."
+      },
+      {
+        "text": "Neither, because fifteen minutes exceeds twenty.",
+        "correct": false,
+        "feedback": "Fifteen is within the limit."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C15-RETRY-02",
+    "fact_card": "New cards: Ink Street is a20-minute clear-dialogue show, no pictures; Leaf Pages is a25-minute illustrated reading. Reader initially wants clear dialogue; later needs illustrations. Thirty minutes available.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "I need clear dialogue. What would you suggest?",
+        "audio": {
+          "text": "I need clear dialogue. What would you suggest?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "I’d recommend Ink Street because it has clear dialogue."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’d recommend Ink Street because it has clear dialogue.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "I now need illustrations too. Thirty minutes are available.",
+        "audio": {
+          "text": "I now need illustrations too. Thirty minutes are available.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "Then I’d recommend Leaf Pages because it has illustrations and fits thirty minutes."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Then I’d recommend Leaf Pages because it has illustrations and fits thirty minutes.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Isn’t that longer?",
+        "audio": {
+          "text": "Isn’t that longer?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Yes but twenty-five minutes is within the thirty-minute limit."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Yes but twenty-five minutes is within the thirty-minute limit.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Target the failed skill using new facts; retain support-used evidence separately from independent transfer."
+}

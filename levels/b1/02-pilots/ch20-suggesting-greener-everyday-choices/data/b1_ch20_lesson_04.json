@@ -1,0 +1,230 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C20-L04",
+  "chapter_id": "B1-C20",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Explaining Likely Effects",
+  "learner_promise": "Connect a realistic action with a probable result",
+  "micro_objective": "Connect a realistic action with a probable result",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Connect a realistic action with a probable result",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Writing a Local Action Proposal",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Connect the Action to a Likely Result",
+      "subtitle": "State the condition instead of guaranteeing an unsupported outcome.",
+      "id": "B1-C20-L04-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A small fictional trial",
+      "explanation": "Club note: ordinary printed agendas are no longer required; a digital agenda is available. A few visitors still need paper copies. Twenty people attend; six request paper; one copy each. The team can ask people before printing. They cannot assume everyone can use a digital agenda.",
+      "note": "",
+      "id": "B1-C20-L04-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "comparison",
+      "title": "Use the condition already taught",
+      "items": [
+        {
+          "label": "Realistic action/result",
+          "text": "If we ask who needs paper, we can print the requested copies.",
+          "audio": {
+            "text": "If we ask who needs paper, we can print the requested copies.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Specific source arithmetic",
+          "text": "If six people request one copy each, we will need six copies.",
+          "audio": {
+            "text": "If six people request one copy each, we will need six copies.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Limit",
+          "text": "We might need more if another visitor joins; the final number is not guaranteed yet.",
+          "audio": {
+            "text": "We might need more if another visitor joins; the final number is not guaranteed yet.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Retrieve C10 if + present with will/can/might. Link the proposed action to a result the facts support. The model does not promise that digital access works for everyone or that the trial will remove all waste.",
+      "id": "B1-C20-L04-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which plan fits the current requests?",
+      "options": [
+        {
+          "text": "Prepare six requested copies and check for changes before printing.",
+          "correct": true,
+          "feedback": "It matches current needs without treating them as final forever."
+        },
+        {
+          "text": "Print none because every visitor must have digital access.",
+          "correct": false,
+          "feedback": "Six people requested paper."
+        },
+        {
+          "text": "Print forty because no one has stated a quantity.",
+          "correct": false,
+          "feedback": "The card gives twenty attendees and six requests."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C20-L04-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep the realistic condition form",
+      "prompt": "Complete: “If another visitor ___ (join), we may need one more copy.”",
+      "accepted": [
+        "joins"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **joins**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C20-L04-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A fresh quantity update",
+      "situation": "New event:15 participants, four initially need one paper copy. Partner then adds two paper-copy requests; no other changes.",
+      "goal": "Explain a conditional result and adjust to the update.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "How many copies if only four people need one each?",
+          "audio": {
+            "text": "How many copies if only four people need one each?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state conditional result",
+            "required": true,
+            "accepted": [
+              "If four people need one each we will need four copies."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **If four people need one each, we will need four copies.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Two more participants now request paper.",
+          "audio": {
+            "text": "Two more participants now request paper.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "update count",
+            "required": true,
+            "accepted": [
+              "Then we need six copies [if there are no other changes]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Then we need six copies if there are no other changes.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C20-L04-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Predict without overpromising",
+      "prompt": "Write a practical message from the first agenda card, with one realistic if-condition and a limit.",
+      "stimulus": {
+        "text": "Some participants need paper; do not remove their access."
+      },
+      "secondary_text": "Self/teacher review: six current copies; if present/result form; new-request possibility; no universal savings claim. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "If six people still need one paper copy each, we will prepare six copies. We can offer the digital agenda to others, but we should check new requests before printing. The final count might change.",
+      "review_criteria": [
+        "six current copies",
+        "if present/result form",
+        "new-request possibility",
+        "no universal savings claim"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C20-L04-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -135,7 +135,7 @@
           }
         }
       ],
-      "note": "Use **don't have** when the thing is not with you."
+      "note": "Here we are checking what is with you today. Say I don’t have my charger with me if it is at home. Have can also mean own: a charger at home can still belong to you."
     },
     {
       "id": "A1-C05-L02-S04",
@@ -180,15 +180,15 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Your charger is at home. Which sentence fits?",
+      "prompt": "You are in class. Your charger is at home, not with you. Which sentence fits this bag-check situation?",
       "options": [
         {
-          "text": "I don't have my charger.",
+          "text": "I don’t have my charger with me.",
           "correct": true,
-          "feedback": "Yes. The charger is not with you."
+          "feedback": "Right. It is not with you now; this does not mean you do not own a charger."
         },
         {
-          "text": "I have my charger.",
+          "text": "I have my charger with me.",
           "correct": false,
           "feedback": "If it is at home, say **I don't have my charger.**"
         },
@@ -266,45 +266,25 @@
             "move": "say one item present and a different item absent",
             "required": true,
             "accepted": [
-              "I have my phone. I don't have my bag.",
-              "I have my phone. I don't have my wallet.",
-              "I have my phone. I don't have my keys.",
-              "I have my phone. I don't have my charger.",
-              "I have my phone. I don't have my headphones.",
-              "I have my bag. I don't have my phone.",
-              "I have my bag. I don't have my wallet.",
-              "I have my bag. I don't have my keys.",
-              "I have my bag. I don't have my charger.",
-              "I have my bag. I don't have my headphones.",
-              "I have my wallet. I don't have my phone.",
-              "I have my wallet. I don't have my bag.",
-              "I have my wallet. I don't have my keys.",
-              "I have my wallet. I don't have my charger.",
-              "I have my wallet. I don't have my headphones.",
-              "I have my keys. I don't have my phone.",
-              "I have my keys. I don't have my bag.",
-              "I have my keys. I don't have my wallet.",
-              "I have my keys. I don't have my charger.",
-              "I have my keys. I don't have my headphones.",
-              "I have my charger. I don't have my phone.",
-              "I have my charger. I don't have my bag.",
-              "I have my charger. I don't have my wallet.",
-              "I have my charger. I don't have my keys.",
-              "I have my charger. I don't have my headphones.",
-              "I have my headphones. I don't have my phone.",
-              "I have my headphones. I don't have my bag.",
-              "I have my headphones. I don't have my wallet.",
-              "I have my headphones. I don't have my keys.",
-              "I have my headphones. I don't have my charger."
+              "I have my phone. I don't have my (bag|wallet|keys|charger|headphones).",
+              "I have my bag. I don't have my (phone|wallet|keys|charger|headphones).",
+              "I have my wallet. I don't have my (phone|bag|keys|charger|headphones).",
+              "I have my keys. I don't have my (phone|bag|wallet|charger|headphones).",
+              "I have my charger. I don't have my (phone|bag|wallet|keys|headphones).",
+              "I have my headphones. I don't have my (phone|bag|wallet|keys|charger)."
             ],
             "near_misses": [
               {
-                "pattern": "I have my phone.",
+                "pattern": "I have my (phone|bag|wallet|keys|charger|headphones).",
                 "feedback": "Good. Now say both: **I have my phone. I don't have my charger.**"
               },
               {
-                "pattern": "I don't have my charger.",
+                "pattern": "I don't have my (phone|bag|wallet|keys|charger|headphones).",
                 "feedback": "Good. Now say both: **I have my phone. I don't have my charger.**"
+              },
+              {
+                "pattern": "I have my (phone|bag|wallet|keys|charger|headphones). I don't have my (phone|bag|wallet|keys|charger|headphones).",
+                "feedback": "Use two different things: **I have my phone. I don't have my charger.**"
               }
             ],
             "feedback_no_match": "Say both parts, for example: **I have my phone. I don't have my charger.**",

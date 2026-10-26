@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-27",
+  "lesson_id": "B1-C04-L02",
+  "screens": 19,
+  "grouped_items": 35,
+  "scripted_learner_responses": 6,
+  "answer_probes": 85,
+  "assertions": 314,
+  "checks": [
+    "positive and wrong choices; all answer models; targeted near misses; unknown wording is not marked correct",
+    "all 19 screens render in a simulated document",
+    "grouped choice, gap and ordering success; hint/model/retry state; Continue guard; transcript after attempts",
+    "first writing version, revision and self-review persistence",
+    "six learner conversation responses; nested restart; broad-pattern fallback"
+  ],
+  "limitations": [
+    "Simulated document/event tests, not browser layout or accessibility validation.",
+    "Browser voice playback not tested. No production runtime/import validation.",
+    "Owner learning-quality feedback pending. Independent writing/speech not automatically graded."
+  ],
+  "additional_checks": [
+    "Unique rebuilt screen IDs; stable lesson ID/position",
+    "Other six readable chapter lessons unchanged",
+    "Actual prerequisite lesson IDs exist",
+    "Snapshot hash matches every overlay/source input",
+    "481 draft files, 265 outlines, 746 entries; inventory only"
+  ],
+  "snapshot_counts": {
+    "chapters": 126,
+    "lesson_entries": 746,
+    "full_lessons": 481,
+    "screens": 4236
+  }
+}

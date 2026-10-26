@@ -1,0 +1,93 @@
+{
+  "status": "Authored supplement; production retry routing/delivery pending.",
+  "critical_retry": {
+    "id": "B1-C17-RETRY-01",
+    "failure_screen": "B1-C17-L06-S03",
+    "stimulus_audio": {
+      "text": "In this new household, we used to read after dinner, but now we read before dinner. I am used to reading before dinner because we have done that for a year. Other households follow different routines, and visitors may just listen.",
+      "speaker": "narrator"
+    },
+    "question": "Which interpretation preserves meaning and scope?",
+    "options": [
+      {
+        "text": "After dinner was the former habit; before dinner feels familiar now; visitors need not read.",
+        "correct": true,
+        "feedback": "All three details match."
+      },
+      {
+        "text": "Before dinner happened only once and still feels unfamiliar.",
+        "correct": false,
+        "feedback": "The routine has lasted a year and feels familiar."
+      },
+      {
+        "text": "Every household requires visitors to read after dinner.",
+        "correct": false,
+        "feedback": "That reverses time and invents a universal duty."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C17-RETRY-02",
+    "fact_card": "New household: Friday17:00 tea; formerly every visitor brought a story; now listening welcome, stories optional. You are familiar with welcoming listeners. Neighbours may differ.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Must every visitor bring a story?",
+        "audio": {
+          "text": "Must every visitor bring a story?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "We used to ask visitors to bring a story but it is optional now."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We used to ask visitors to bring a story but it is optional now.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Is welcoming listeners unfamiliar to you?",
+        "audio": {
+          "text": "Is welcoming listeners unfamiliar to you?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "No I’m used to welcoming listeners."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **No I’m used to welcoming listeners.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "I’m a new visitor.",
+        "audio": {
+          "text": "I’m a new visitor.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "What would be useful for you to know before joining?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **What would be useful for you to know before joining?**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Target the failed skill using new facts; retain support-used evidence separately from independent transfer."
+}

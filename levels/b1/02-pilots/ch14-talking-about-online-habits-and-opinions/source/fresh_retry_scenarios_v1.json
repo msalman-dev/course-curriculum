@@ -1,0 +1,96 @@
+{
+  "status": "Authored supplement; routing and delivery pending.",
+  "critical_retry": {
+    "id": "B1-C14-RETRY-01",
+    "failure_screen": "B1-C14-L06-S03",
+    "stimulus_audio": {
+      "text": "Eva wants ordinary chat muted from three to four because it interrupted her reading twice yesterday. Karim needs the marked deadline update to remain visible. Neither learner asks to delete the group.",
+      "speaker": "narrator"
+    },
+    "question": "Which response follows the new source?",
+    "options": [
+      {
+        "text": "Mute ordinary chat during reading, keeping marked deadline updates visible.",
+        "correct": true,
+        "feedback": "This preserves the relevant source constraints."
+      },
+      {
+        "text": "Delete all messages permanently.",
+        "correct": false,
+        "feedback": "Neither contributor asks that."
+      },
+      {
+        "text": "Keep every ordinary chat alert on during reading.",
+        "correct": false,
+        "feedback": "That ignores Eva’s bounded preference."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C14-RETRY-02",
+    "fact_card": "New thread: Eva reads 15:00–16:00; Karim links dated poster: meeting16:30 Room9 replaces16:00 Room4; keep marked changes visible.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please acknowledge concern.",
+        "audio": {
+          "text": "Please acknowledge concern.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "acknowledge concern",
+          "required": true,
+          "accepted": [
+            "I see your point about keeping marked updates visible."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I see your point about keeping marked updates visible.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please relay linked change.",
+        "audio": {
+          "text": "Please relay linked change.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "relay linked change",
+          "required": true,
+          "accepted": [
+            "The meeting is at sixteen thirty in Room nine, not sixteen in Room four."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The meeting is at sixteen thirty in Room nine, not sixteen in Room four.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please clarify scope.",
+        "audio": {
+          "text": "Please clarify scope.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "clarify scope",
+          "required": true,
+          "accepted": [
+            "I mean muting ordinary chat during reading, not all updates."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I mean muting ordinary chat during reading, not all updates.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice; no implemented routing or score merging claimed."
+}

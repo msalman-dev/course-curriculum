@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L03",
   "chapter_id": "A1-C03",
-  "position": 2,
+  "position": 4,
   "kind": "lesson",
   "title": "Giving Your Phone Number",
   "learner_promise": "Learn to ask for a phone number and give one clearly.",
@@ -16,7 +16,10 @@
     "core": [
       "What's your phone number?",
       "What is your phone number?",
-      "It's..."
+      "It's...",
+      "Is that...?",
+      "Yes, that's right.",
+      "No, it's..."
     ],
     "exposure": [
       "oh for zero in phone numbers"
@@ -37,11 +40,12 @@
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can ask for and give a phone number.",
+    "ability": "You can ask for, give and check a phone number.",
     "recap": [
       "What's your phone number?",
       "It's...",
-      "Say phone numbers digit by digit"
+      "Say phone numbers digit by digit",
+      "Is that...? · Yes, that's right. · No, it's..."
     ],
     "next_preview": "Next: share an email address.",
     "cta": "Continue"
@@ -55,7 +59,7 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 2",
+      "eyebrow": "Chapter 3 · Lesson 4",
       "title": "Giving Your Phone Number",
       "subtitle": "Ask for a phone number and say one clearly.",
       "image": {
@@ -396,6 +400,238 @@
       "text_fallback": true
     },
     {
+      "id": "A1-C03-L03-S10A",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check the number",
+      "instruction": "Leo writes down Maya's number. Listen.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Is that 079 318 624?",
+          "audio": {
+            "text": "Is that zero seven nine, three one eight, six two four?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Is that"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "No, it's 079 318 642.",
+          "audio": {
+            "text": "No, it's zero seven nine, three one eight, six four two.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "No, it's"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Is that 079 318 642?",
+          "audio": {
+            "text": "Is that zero seven nine, three one eight, six four two?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Is that"
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Yes, that's right."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L03-S10B",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check a number",
+      "explanation": "Ask **Is that...?** to check a number. If it is right, say **Yes, that's right.** If it is wrong, say **No, it's...** and the right number.",
+      "examples": [
+        {
+          "text": "Is that 079 318 624?",
+          "audio": {
+            "text": "Is that zero seven nine, three one eight, six two four?",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Is that"
+          ]
+        },
+        {
+          "text": "No, it's 079 318 642.",
+          "audio": {
+            "text": "No, it's zero seven nine, three one eight, six four two.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "No, it's"
+          ]
+        },
+        {
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Yes, that's right."
+          ]
+        }
+      ],
+      "check": {
+        "prompt": "Maya's number is 079 318 642. Listen to Leo. What does Maya say?",
+        "stimulus": {
+          "audio": {
+            "text": "Is that zero seven nine, three one eight, six two four?",
+            "speaker": "leo"
+          }
+        },
+        "options": [
+          {
+            "text": "Yes, that's right.",
+            "correct": false,
+            "feedback": "Leo says 079 318 624. That is wrong, so Maya says No, it's 079 318 642."
+          },
+          {
+            "text": "No, it's 079 318 642.",
+            "correct": true,
+            "feedback": "Yes. Leo's number is wrong, so Maya corrects it."
+          },
+          {
+            "text": "It's 079 318 624.",
+            "correct": false,
+            "feedback": "That is Leo's mistake. Maya says No, it's 079 318 642."
+          }
+        ]
+      },
+      "image": null
+    },
+    {
+      "id": "A1-C03-L03-S10C",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check your number",
+      "situation": "Your practice number is 075 264 913. Leo writes it down.",
+      "goal": "Correct Leo's mistake. Then say the number is right.",
+      "phrase_bank": [
+        "No, it's...",
+        "Yes, that's right."
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Is that 075 264 931?",
+          "audio": {
+            "text": "Is that zero seven five, two six four, nine three one?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct the number",
+            "required": true,
+            "accepted": [
+              "No, (it's|it is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
+              "No, my (phone number|number) is (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
+              "No. (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Yes,] (that's|that is) right.",
+                "feedback": "Leo's number is wrong. Correct it: **No, it's 075 264 913.**"
+              },
+              {
+                "pattern": "Yes.",
+                "feedback": "Leo's number is wrong. Correct it: **No, it's 075 264 913.**"
+              },
+              {
+                "pattern": "(It's|It is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
+                "feedback": "Good number. Start with **No**: **No, it's 075 264 913.**"
+              },
+              {
+                "pattern": "No, (it's|it is) (075 264 931|075264931|075-264-931|zero seven five two six four nine three one|oh seven five two six four nine three one).",
+                "feedback": "That's Leo's mistake. Say your number: **No, it's 075 264 913.**"
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Add the right number: **No, it's 075 264 913.**"
+              }
+            ],
+            "feedback_no_match": "Correct Leo: **No, it's 075 264 913.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Is that 075 264 913?",
+          "audio": {
+            "text": "Is that zero seven five, two six four, nine one three?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the number",
+            "required": true,
+            "accepted": [
+              "Yes, (that's|that is) right.",
+              "(That's|That is) right.",
+              "Yes, it is.",
+              "Yes, correct.",
+              "Yes."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, (it's|it is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
+                "feedback": "Leo has the right number now. Say: **Yes, that's right.**"
+              },
+              {
+                "pattern": "[Yes,] that right.",
+                "feedback": "Add **'s**: **Yes, that's right.**"
+              }
+            ],
+            "feedback_no_match": "Say: **Yes, that's right.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Good.",
+          "audio": {
+            "text": "Good.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "feedback_success": "Great. You corrected a mistake and checked the number.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
       "id": "A1-C03-L03-S11",
       "type": "guided_exchange",
       "activity_type": "AT-30",
@@ -433,7 +669,7 @@
             "near_misses": [
               {
                 "pattern": "(It's|It is) {phone}.",
-                "feedback": "Good. Now ask Leo: **And you?**"
+                "feedback": "Good. Now ask Leo too: **It's 071 405 286. And you?**"
               },
               {
                 "pattern": "{phone}. And you?",

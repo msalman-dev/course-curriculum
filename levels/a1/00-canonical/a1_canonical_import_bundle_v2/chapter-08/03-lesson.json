@@ -243,28 +243,12 @@
             "move": "say own or imaginary feeling",
             "required": true,
             "accepted": [
-              "I'm fine.",
-              "I am fine.",
-              "I'm happy.",
-              "I am happy.",
-              "I'm sad.",
-              "I am sad.",
-              "I'm tired.",
-              "I am tired.",
-              "I'm a little tired.",
-              "I'm very happy.",
-              "I'm hungry.",
-              "I'm thirsty.",
-              "I'm worried.",
-              "I'm a little worried."
+              "(I’m|I am) fine.",
+              "(I’m|I am) [(a little|very)] (happy|sad|tired|hungry|thirsty|worried).",
+              "(Fine|Happy|Sad|Tired)."
             ],
-            "near_misses": [
-              {
-                "pattern": "Fine.",
-                "feedback": "Use a full answer: **I'm fine.**"
-              }
-            ],
-            "feedback_no_match": "Answer with a full sentence, for example: **I'm fine.**",
+            "near_misses": [],
+            "feedback_no_match": "Say a feeling using the words you have practised. For example: **I’m tired.**",
             "branches": []
           }
         },
@@ -291,7 +275,7 @@
       "success_criteria": [
         "learner asked How are you?",
         "learner asked one simple Are you...? follow-up",
-        "learner answered how they feel with a full sentence"
+        "learner answered how they feel with an appropriate feeling response"
       ],
       "not_required": [
         "real personal feelings",

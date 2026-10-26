@@ -1,0 +1,112 @@
+{
+  "status": "Authored supplement; routing and delivery unverified.",
+  "critical_retry": {
+    "id": "B1-C22-RETRY-01",
+    "failure_screen": "B1-C22-L06-S03",
+    "stimulus_audio": {
+      "text": "For this new fictional workshop, two talks need a projector at the same time, but only one projector is available. Each talk takes twenty minutes, and a five-minute changeover is required. The room and speaker can stay from ten until eleven, so one talk can follow the other within that hour.",
+      "speaker": "narrator"
+    },
+    "question": "Which plan fits the resource and changeover?",
+    "options": [
+      {
+        "text": "First talk10:00–10:20, changeover10:20–10:25, second10:25–10:45.",
+        "correct": true,
+        "feedback": "One projector suffices and the five-minute gap is kept."
+      },
+      {
+        "text": "Both talks10:00–10:20 with one projector.",
+        "correct": false,
+        "feedback": "That needs the same resource in two places at once."
+      },
+      {
+        "text": "Two twenty-minute talks plus five-minute changeover cannot fit one hour.",
+        "correct": false,
+        "feedback": "The total is forty-five minutes."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C22-RETRY-02",
+    "fact_card": "Fresh event: deskA09:00–10:00, deskB10:00–11:00; two helpers each. Lina, Noor, Sam initially free09:00–11:00. InitialA=Lina+Noor,B=Noor+Sam. Sam later leaves10:00; Lina/Noor remain. Consecutive hours allowed.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What was the initial allocation?",
+        "audio": {
+          "text": "What was the initial allocation?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 1",
+          "required": true,
+          "accepted": [
+            "Lina and Noor cover desk A and Noor and Sam cover desk B."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Lina and Noor cover desk A and Noor and Sam cover desk B.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Sam now leaves at ten. The others remain free until eleven.",
+        "audio": {
+          "text": "Sam now leaves at ten. The others remain free until eleven.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 2",
+          "required": true,
+          "accepted": [
+            "Then Lina and Noor can cover desk B from ten to eleven too."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Then Lina and Noor can cover desk B from ten to eleven too.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "What trade-off remains?",
+        "audio": {
+          "text": "What trade-off remains?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 3",
+          "required": true,
+          "accepted": [
+            "Lina and Noor work both hours without a break."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Lina and Noor work both hours without a break.**. Clear alternatives may work."
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Who will pass on the change?",
+        "audio": {
+          "text": "Who will pass on the change?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "retry move 4",
+          "required": true,
+          "accepted": [
+            "I’ll send the revised plan to the team and ask them to confirm."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ll send the revised plan to the team and ask them to confirm.**. Clear alternatives may work."
+        }
+      }
+    ]
+  },
+  "policy": "Fresh facts after focused practice; do not claim implemented score merging or independent mastery from scripted matching."
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C19-L04",
+  "chapter_id": "B1-C19",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Writing an Accurate Update",
+  "learner_promise": "Relay a message with attribution and no added unsupported detail",
+  "micro_objective": "Relay a message with attribution and no added unsupported detail",
+  "estimated_minutes": 18,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Relay a message with attribution and no added unsupported detail",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Briefing Someone Who Missed the Message",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Write What Is Known and What Is Pending",
+      "subtitle": "Pass on the update without widening the promise.",
+      "id": "B1-C19-L04-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Thread with an attached service card",
+      "explanation": "Lina: We need to reschedule the workshop to Friday 18:00. Sam: The new room is booked, but I haven’t sent the invitations yet. Attached fictional service card: room fee £12; identification copy required before key collection; printing a paper invitation optional. No cancellation terms supplied. Noor, replying to Lina: I can fill in the form. Which identification copies are accepted? Lina: I’ll ask the desk; that is not confirmed. Everyone attending needs the update; no one should use the superseded Tuesday time.",
+      "note": "",
+      "id": "B1-C19-L04-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "stimulus": {
+        "table": {
+          "caption": "Attached fictional service card",
+          "headers": [
+            "Condition",
+            "Source detail"
+          ],
+          "rows": [
+            [
+              "Room fee",
+              "£12"
+            ],
+            [
+              "Before key collection",
+              "Identification copy required; accepted types not confirmed"
+            ],
+            [
+              "Paper invitation",
+              "Optional"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which status summary is accurate?",
+      "options": [
+        {
+          "text": "Room booked; invitations not yet sent; acceptable ID copies still need checking.",
+          "correct": true,
+          "feedback": "It separates complete, pending and unknown."
+        },
+        {
+          "text": "All invitations sent and all document types accepted.",
+          "correct": false,
+          "feedback": "Neither is established."
+        },
+        {
+          "text": "Printing optional means paper invitations are prohibited.",
+          "correct": false,
+          "feedback": "That confuses optional with forbidden."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C19-L04-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A useful update structure",
+      "explanation": "Name the source and the changed time, distinguish completed actions from outstanding ones, preserve the document condition and ask the person responsible about missing details. Reply to the actual contributor rather than everyone with an unrelated answer.",
+      "note": "",
+      "id": "B1-C19-L04-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Reply to Noor with an attributed update",
+      "prompt": "Use the thread and attached card. Give a supported example of what is complete, what remains and what to check.",
+      "stimulus": {
+        "text": "Do not invent accepted documents or cancellation terms."
+      },
+      "secondary_text": "Self/teacher review: Noor addressed; Friday 18:00 replacesTuesday; room complete/invitations pending; £12/ID-copy condition preserved; Lina checking accepted copies. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Noor, according to Lina’s update, the workshop is moving to Friday 18:00 instead of Tuesday. Sam has booked the room but hasn’t sent invitations yet. The card says the fee is £12 and an identification copy is required before key collection. Lina is checking which copies are accepted. Printing a paper invitation is optional.",
+      "review_criteria": [
+        "Noor addressed",
+        "Friday 18:00 replacesTuesday",
+        "room complete/invitations pending",
+        "£12/ID-copy condition preserved",
+        "Lina checking accepted copies"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L04-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Relay a different message",
+      "prompt": "Write a short update from a fresh thread.",
+      "stimulus": {
+        "text": "Alex: Saturday 14:00 instead of Friday; deposit £15, not a monthly fee; receipt available; accepted address-document alternative unknown. Maya: room requested, not confirmed. You offer to ask which proof of address is accepted."
+      },
+      "secondary_text": "Self/teacher review: source/time accurate; deposit not recurring fee; room still pending; missing condition questioned. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "According to Alex, the meeting is now Saturday 14:00 instead of Friday. The card lists a £15 deposit, not a monthly fee, and a receipt is available. Maya has requested the room but it is not confirmed. I’ll ask which proof of address is accepted.",
+      "review_criteria": [
+        "source/time accurate",
+        "deposit not recurring fee",
+        "room still pending",
+        "missing condition questioned"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L04-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

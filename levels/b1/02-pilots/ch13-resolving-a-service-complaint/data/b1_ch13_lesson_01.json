@@ -1,0 +1,300 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C13-L01",
+  "chapter_id": "B1-C13",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Putting the Evidence in Order",
+  "learner_promise": "Distinguish the purchase event from the continuing service problem",
+  "micro_objective": "Distinguish the purchase event from the continuing service problem",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "faulty / receipt",
+      "purchase event versus continuing problem",
+      "charge twice recycled"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Distinguish the purchase event from the continuing service problem",
+    "recap": [
+      "faulty / receipt",
+      "purchase event versus continuing problem",
+      "charge twice recycled"
+    ],
+    "next_preview": "Next: Asking for the Remedy I Need",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Putting the Evidence in Order",
+      "subtitle": "Separate what happened at purchase from what is still wrong.",
+      "id": "B1-C13-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "A fictional order record",
+      "explanation": "Order PL402: desk lamp, £24, bought online on Monday 5 May, delivered Wednesday 7 May. Receipt shows one £24 payment. The lamp’s switch does not work; the buyer tried a different socket and it still does not work. Shop card: “Practice guarantee: faulty lamps reported within 30 days with a receipt can be replaced.” A guarantee here is the promise actually printed on this invented card.",
+      "note": "",
+      "id": "B1-C13-L01-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "Evidence before a remedy",
+      "instruction": "Listen for the dated event and the current result.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "I bought this lamp on Monday 5 May. It arrived on Wednesday, but the switch has not worked.",
+          "audio": {
+            "text": "I bought this lamp on Monday 5 May. It arrived on Wednesday, but the switch has not worked.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What have you tried?",
+          "audio": {
+            "text": "What have you tried?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I’ve tried a different socket, but it is still not working. Here is the receipt for order PL402.",
+          "audio": {
+            "text": "I’ve tried a different socket, but it is still not working. Here is the receipt for order PL402.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks. That identifies the order and the problem.",
+          "audio": {
+            "text": "Thanks. That identifies the order and the problem.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "id": "B1-C13-L01-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "comparison",
+      "title": "Different time meanings",
+      "items": [
+        {
+          "label": "Finished purchase",
+          "text": "I bought it on Monday 5 May.",
+          "audio": {
+            "text": "I bought it on Monday 5 May.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Current problem/result",
+          "text": "The switch has not worked. I’ve tried another socket.",
+          "audio": {
+            "text": "The switch has not worked. I’ve tried another socket.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Evidence of payment",
+          "text": "The receipt shows one £24 payment.",
+          "audio": {
+            "text": "The receipt shows one £24 payment.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Faulty means not working correctly. Use past simple for the dated purchase and present perfect for attempts/current results without a finished date. Do not turn one recorded payment into a claim of being charged twice.",
+      "id": "B1-C13-L01-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which claim is supported by this record?",
+      "options": [
+        {
+          "text": "The lamp is faulty and the buyer has tried another socket.",
+          "correct": true,
+          "feedback": "Both are stated."
+        },
+        {
+          "text": "The buyer was charged twice.",
+          "correct": false,
+          "feedback": "The receipt shows one payment."
+        },
+        {
+          "text": "The shop promised every buyer an unconditional refund forever.",
+          "correct": false,
+          "feedback": "The guarantee card contains a specific replacement condition only."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C13-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Use the finished purchase date",
+      "prompt": "Rewrite: “I have bought it on Monday 5 May.”",
+      "accepted": [
+        "I bought it on Monday 5 May.",
+        "On Monday 5 May I bought it."
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **I bought it on Monday 5 May.**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C13-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A different record",
+      "situation": "New card: headphones bought Tuesday for £18; receipt shows two £18 payments for one order; left side still not working after reconnecting.",
+      "goal": "State a dated fact and a precise current problem.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What happened with the purchase?",
+          "audio": {
+            "text": "What happened with the purchase?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give purchase fact",
+            "required": true,
+            "accepted": [
+              "I bought the headphones on Tuesday [for eighteen pounds]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I bought the headphones on Tuesday.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What is wrong now?",
+          "audio": {
+            "text": "What is wrong now?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give continuing problem",
+            "required": true,
+            "accepted": [
+              "The left side is still not working [after reconnecting].",
+              "(I have|I’ve) reconnected them but the left side is still not working."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The left side is still not working.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "And the receipt?",
+          "audio": {
+            "text": "And the receipt?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "state payment evidence",
+            "required": true,
+            "accepted": [
+              "It shows two eighteen-pound payments [for one order].",
+              "I was charged twice [for one order]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **It shows two eighteen-pound payments for one order.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C13-L01-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Prepare a factual complaint summary",
+      "prompt": "Write the issue, dated purchase, attempts and evidence using the first lamp card.",
+      "stimulus": {
+        "text": "Keep unknown causes unknown; do not invent another payment or an unstated remedy promise."
+      },
+      "secondary_text": "Self/teacher review: dated event/current result distinct; receipt/reference accurate; only supported facts. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I bought lamp PL402 for £24 on Monday 5 May. It arrived on Wednesday, but the switch has not worked. I’ve tried another socket and it is still not working. The receipt shows one payment.",
+      "review_criteria": [
+        "dated event/current result distinct",
+        "receipt/reference accurate",
+        "only supported facts"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C13-L01-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

@@ -1,6 +1,79 @@
 # Project state
 
-Updated: 25 October 2026. Evidence root: this course-curriculum folder.
+## Current direction — supported learning flow, 27 October 2026
+
+The owner rejected the 19-screen/35-item B1 sample as too exam-like. Do not use that revision as the approved benchmark. They prefer the smoother A1 approach, while explicitly noting A1 still needs modifications. Six A1 lessons were inspected (C01 L01/L02, C07 L01/L02, C15 L01/L02): short scene, useful phrase/meaning/example/audio, supported practice and personal use. This is a sample review, not whole-A1 approval.
+
+B1-C04-L02 now has a **third revision, pending owner feedback**: Leo’s story, tap-to-explore language, conversational choices with authored continuations, one optional question builder, listening/repeating, a short supported exchange and an optional personal story. Fourteen moments describe the current design, not a quota. Practice counters and compulsory checking have been removed from the demo; Continue is available. Free replies save and advance the authored story without a fake language grade. Audio is browser TTS, and these interactions are demo extensions, not a validated production contract.
+
+Next: collect feedback on this smoother version, revise as needed, then rebuild the remaining Chapter 4 lessons into a coherent journey: open an experience → develop one occasion → talk about current results → duration → connected updates and conversation → a brief chapter transfer task. Reassess chapter structure and counts from actual learning needs. Keep low-pressure retrieval within learning; reserve assessment framing for explicit checkpoints. Do not replace teaching with more questions, renamed test buttons or passive filler. A1/A2 still require chapter-by-chapter improvement; preserve the useful existing structure while reviewing it. **Bulk B2/C1 production remains paused.** English/German A1–C1 is still the goal; C2 and images remain deferred. Know/own/believe is still an open L04 review obligation.
+
+See `00-project/reviews/2026-10-27-learning-flow/review.md`. This direction supersedes earlier benchmark and batch instructions below; those are historical.
+
+## Current priority — owner learning-quality reset, 27 October 2026
+
+The owner rejected the thin B1 learning experience. Pause bulk lesson production, including B2 C05–C08. Earlier production counts are asset inventory, not teaching-quality completion. Many B1/B2 drafts need substantial rework; A1/A2 still need the deeper pedagogical review. Do not extrapolate a successful local file/matcher check into an effective lesson.
+
+B1-C04-L02 **What Happened That Time?** has been rebuilt as the first benchmark and is pending owner review in `demo/index.html#B1-C04-L02`. It contains 19 purposeful screens, 35 grouped practice items, a six-response supported exchange, an independent conversation and revision checklist. These counts describe the sample, not a quota or quality proof. The stable lesson ID remains; new screen IDs intentionally separate new progress from the old draft.
+
+Next: let the owner test this sample and collect concrete feedback on challenge, teaching, practice, feedback and engagement; revise it before scaling. Then rebuild the rest of B1 Chapter 4 and review the chapter as a whole. Do not treat silence or a previous “let’s go” as approval of this exact benchmark. Independent work may continue on chapter coverage/gaps without resuming bulk authoring. Know/own/believe state-meaning teaching was removed from L02 as off-topic; it remains an explicit **open coverage obligation for the L04 review**, not completed coverage. Retain the A1/A2 and English A1–C1 review, German and existing carryforwards. C2 and artwork remain deferred.
+
+The new `practice_set` and `production_task` components are local demo extensions. They are not verified production importer schema. Current checks cover data, matching, feedback and simulated event flows; no successful browser playback, real-player import or learner-performance validation is claimed. Audio is browser TTS; writing and speech are not automatically graded.
+
+Details: `00-project/reviews/2026-10-27-b1-lesson-rebuild/review.md`. This current direction supersedes older “next production batch” statements below, which remain historical.
+
+## Latest continuation — 26 October 2026: B2 C01–C04
+
+Added **27 full B2 lesson drafts /180 screens**: C01 six, C02 seven, C03 six, C04 eight. B2 now has **27 authored /125 outline-only lessons**, across24 planned chapters/152 entries. English totals: **481 full drafts /265 outlines /746 entries /126 chapters**, with **4,226 demo screens**. B1 remains157 full drafts; C1 has140 outlines. These are authoring drafts, not release approval.
+
+Next bounded production: **B2 C05–C08**, following the existing v0.1 progression and actual B1 handoff. C07 deliberately separates modal/perfect passive and causative/service negotiation: do not compress them into a single grammar lesson or require them in earlier learner models. Preserve C01–C04 originals and their evidence maps. B1 C21’s stable L07 remains third in teaching order.
+
+Read `00-project/reviews/2026-10-26-b2-c01-c04/batch_review_v1.md` from the root. Each new chapter has original full input/practice/output, actual B1 prerequisite records, lexical anchors, four fresh checkpoint/retry/reviewer packs in total, and honest independent-task criteria. Tag-tone and relative-boundary listening need recorded contours; script labels are explanations, not auditory evidence. Current-player schema/import/matching/scoring/support/transcripts/retry delivery and human/valid analytic evaluation remain pending. No recorded audio or website artwork generated; C04 includes one functional SVG reading sketch.
+
+Keep the separate A1/A2 and full English A1–C1 editorial/live review open, including name/form-writing, deeper C06/C09/C10–C12 and delayed-evidence carryforwards. B1 line-by-line editorial/workload/performance review remains open beyond its completed local coverage checks. German remains unfinished. C2 and website artwork stay deferred.
+
+
+## Earlier continuation —26 October2026: B1 full drafting finished
+
+**All157 B1 lessons across25 chapters now have full authoring drafts.** Added C23–C25:18 lessons/124 screens (5/6/7 lessons). Whole-B1 review also added two separate independent C01 checkpoint artifacts, repaired C06/C08 model-pattern mismatches and fixed broad-pattern support in the local preview. B1 contains1,244 screens. Active English totals: **454 full drafts /292 outlines /746 entries /126 chapters**, with **4,046 demo screens**. B2 has152 outline-only lessons; C1 has140. Full drafting is not live/editorial release approval.
+
+The whole-B1 coverage/consistency check verifies157 files,25 checkpoints,40 feature paths, all selected lexical-schedule reference IDs and nine actual B2 handoff placements. It is a data/placement review plus focused editorial work, not a human approval of every sentence. Independent speaking/writing, pronunciation, audio, current-player schema/import/scoring/support/transcript and retry delivery remain pending.
+
+Next production: **B2 C01–C04 full content**, starting from the existing v0.1 design and verified B1→B2 handoff; preserve B1 drafts. Do not add advanced narrative/aspect/reporting before the planned baseline retrieval. B1 C21 teaching order remains L01,L02,L07,L03,L04,L05,L06. Keep the separate A1/A2 and full English A1–C1 editorial/live review open (C03 name/form-writing; deeper C06/C09/C10–C12; delayed evidence C06/C09/C16/C25). German full development remains unfinished. C2 and website artwork stay deferred.
+
+Read `00-project/reviews/2026-10-26-b1-complete-draft-review/whole_b1_review_v1.md` and `00-project/reviews/2026-10-26-b1-c23-c25/batch_review_v1.md` from the root. The final mission collects independent update, notes and reflection separately and has an authored fresh partner pack; no automated proficiency certification is claimed.
+
+
+## Earlier continuation — 26 October 2026: B1 C19–C22
+
+Added **26 full lesson drafts /182 screens**: C19 six, C20 seven, C21 seven, C22 six. B1 C01–C22 now has **139 authored lessons /18 outlines**, from **157 planned entries**. Active English totals: **436 full drafts /310 outlines /746 entries /126 chapters**, with **3,920 demo screens**.
+
+C21 now separates statement/reference reporting from question reporting. New **B1-C21-L07** is third in teaching order; existing L01–L06 IDs and their outcomes are retained. The chapter order, progression/lexical schedules, tracker, demo and count metadata are reconciled. Data filenames follow teaching position, and lesson IDs remain the stable references. See the explicit change record in the batch review folder.
+
+Next bounded production batch: **B1 C23–C25**, followed by complete B1 review. Preserve C01–C22 drafts. Keep the separate A1/A2/end-to-end review: C03 name/form-writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25. B2/C1 full production and German remain unfinished; C2 and website artwork stay deferred.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c19-c22/batch_review_v1.md` from the curriculum root. Each chapter has full readable content, actual A2 prerequisite records, teaching/practice/output references, lexical anchors and fresh retry supplements. Local data/helper checks passed; current-player import/schema/matching/scoring/transcripts/retry delivery, audio and valid independent-performance evaluation remain pending. Three accessible development-source tables were added; critical listening answers are not shown as tables. No recorded audio or website artwork generated.
+
+
+## Earlier continuation — 26 October 2026: B1 C15–C18
+
+Added **23 full lesson drafts /171 screens**: C15 six, C16 five, C17 six, C18 six. B1 C01–C18 now has **113 authored lessons /43 outlines**. Active English totals: **410 full drafts /335 outlines /745 entries /126 chapters**, with **3,738 demo screens**.
+
+Next bounded production batch: **B1 C19–C22**, with consolidated checks and one demo delivery; then C23–C25 and complete-level review. Preserve C01–C18 drafts. Keep the separate A1/A2/end-to-end review carryforwards: C03 name/form-writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c15-c18/batch_review_v1.md` from the curriculum root. Each new chapter has complete readable content, actual A2 prerequisite records, teaching/practice/output links, selected lexical-item anchors and fresh retry supplements. Direct B1 prerequisites now include the earlier skills actually retrieved, without ID/count changes. Three accessible calendar/survey tables support the demo; critical listening transcripts/answers are not supplied as visible tables. Local data/helper checks passed; current-player import/schema/matching/scoring/transcript/retry delivery and analytic/human performance review remain pending. No recorded audio or website artwork generated. German follows English; C2 and website artwork remain deferred.
+
+
+## Earlier continuation — 26 October 2026: B1 C11–C14
+
+Added **27 full lesson drafts / 207 screens**: C11 seven, C12 eight, C13 six, C14 six. B1 C01–C14 now has **90 authored lessons / 66 outlines**. Active English totals: **387 full drafts / 358 outlines / 745 entries / 126 chapters**, with **3,567 demo screens**.
+
+Next bounded production batch: **B1 C15–C18**, with consolidated checks and one demo update. Preserve existing C01–C14 drafts. Then C19–C22 and C23–C25, followed by complete-level review. Keep A1/A2/end-to-end review queued separately: C03 first/last-name and full-form writing alignment; deeper C06, then C09/C10–C12; delayed evidence for C06/C09/C16/C25.
+
+Evidence: `00-project/reviews/2026-10-26-b1-c11-c14/batch_review_v1.md` from the curriculum root. Actual A2 prerequisite records, instruction/practice/output links and concrete fresh retry supplements are saved inside each new chapter. Local checks passed; current-player import/schema/matching/scoring/transcript/retry delivery and authentic production assessment remain pending. One functional SVG class poster supports the linked-post reading task; no website artwork or recorded audio was generated. German remains next after English; all C2 and website images remain deferred.
+
+
+Updated: 26 October 2026. Evidence root: this course-curriculum folder.
 
 ## User intent
 
@@ -12,10 +85,10 @@ The user asked for a recommendation on whether to finish syllabuses first or ful
 
 | Course | Curriculum | Full lesson files observed | Readiness |
 |---|---|---|---|
-| English A1 | Reopened working revision, 28 chapters | 147 lessons across 28 chapters | Batch 1 revises C06/C09/C16/C25; broader editorial/live review pending |
+| English A1 | Reopened working revision, 28 chapters | 148 lessons across 28 chapters | Batch 1 revises C06/C09/C16/C25; broader editorial/live review pending |
 | English A2 | Reopened working revision, 27 chapters | 149 lessons across 27 chapters | Batch 1 revises C27 assessed audio placement; broader editorial/live review pending |
-| English B1 | Reviewed design draft v0.4 | C01: 7 lessons | Not locked; 156 total provisional lesson outlines including the existing 7; source/progression design review complete |
-| English B2 | Initial design draft v0.1 | No full lessons | 24 chapters/152 outlines; source/boundary design checks complete, not locked or production-ready |
+| English B1 | Reviewed design draft v0.4 | C01–C25: 157 full lesson drafts | Not locked; 157 planned entries, all fully drafted; local whole-level coverage/consistency checks complete; editorial/performance/live gates pending; source/progression design review complete |
+| English B2 | Initial design draft v0.1 | C01–C04:27 full lesson drafts | 24 chapters/152 outlines; source/boundary design checks complete, not locked or production-ready |
 | English C1 | Initial design draft v0.1 | No full lessons | 22 chapters/140 outlines; source/boundary design checks complete, not locked or production-ready |
 | English C2 | Deferred by owner | None found | Outside current A1–C1 scope |
 | German A1 | Locked syllabus | C01: 5 lessons | Historical review reports validation/dry-run; live import not established |
@@ -50,7 +123,7 @@ No new full lesson packages, images, audio, live app imports, deployments, curre
 
 ## Exact next batch
 
-Check later retrieval and checkpoint coverage for batch-1 A1 forms/profile, then continue the deeper A1/A2 chapter-by-chapter review from A1 C01. Improve structure/content where evidence supports it, with stable IDs where practical. B1 C01 fixes OR-05/OR-06 remain pending before the B1 C02 pilot. Live UI/matcher/audio validation remains unavailable here. C2 stays deferred.
+**B2 C05–C08 full production**, with combined checks and one demo delivery. Preserve C01–C04 drafts. Follow actual B1 handoff and B2 progression; C07 passive/causative loads remain separate. Keep editorial/live/media/independent-performance gates open. A1/A2 review and German remain unfinished; C2/artwork deferred.
 
 ## B1 design-review batch — 24 October 2026
 
@@ -97,3 +170,49 @@ The review also identifies actual A1 teaching-map discrepancies, a profile-evide
 The owner explicitly authorises changes to English A1/A2 chapters, lessons and content; previous locks are no longer a barrier to revision. Batch 1 changes 16 active lesson files: A1 C06 family reference/possession, C09 routine pronouns/negatives/questions, C16 third-person question/negative forms, C25 simple profile writing, and A2 C27 assessed audio placement. All lesson/chapter IDs remain stable, and 28/27 chapters plus 147/149 lessons are retained provisionally. No new full lessons were added. Historical originals are backed up; A1 canonical import mirrors/hash manifest are synchronised but not live validated.
 
 Current report: `00-project/revisions/2026-10-25-a1-a2-batch1/revision_report_v1.md`. Source review OR-02/OR-03 has concrete teaching/practice corrections; broader cumulative coverage and live checks remain open. OR-04 has a data fix, with transcript timing/back-navigation still a release gate. B1 C01 OR-05/OR-06 remain pending. Media generation, actual UI, matcher execution and new proficiency evidence were not completed.
+
+## HTML demo and A1 C01 detailed pass — 25 October 2026
+
+Delivered standalone `demo/index.html` with 126 chapters/744 entries, including 303 full lessons/2,866 screens and 441 outlines. Local notes/export and visual activities are available. Simplified answer comparison/browser speech are labelled; no production mastery or live AI claim is made. First detailed C01 pass revised L02 greeting instructions and L03 natural response acceptance, preserving all IDs, four lessons and scoring weights. A1 import mirrors/hash manifest are synchronised. Report: `00-project/reviews/2026-10-25-demo-and-a1-c01/review_report_v1.md`. Next: A1 C02–C04.
+
+The owner explicitly reiterates that chapter lesson counts must follow their actual learning needs. Current observed lengths of 4–8 are not a restriction, quota or permanent target. Earlier A2 ~5–6 planning guidance has been superseded. No claim of complete A1/A2 editorial or production validation is made.
+
+
+## Earlier batch — A1 C02–C04 and B1 C02, 25 October 2026
+
+This section supersedes earlier “no new full lessons” statements, which describe historical batches. Six full lesson files were added: A1 C03 name spelling and all five B1 C02 lessons. Total active English full lessons: **309** (A1 148, A2 149, B1 12). English A1–C1 now has **745 entries** in 126 chapters; 436 remain outlines. B2/C1 full production is still unstarted.
+
+A1 C02–C04 received a first detailed pass; 11 existing active lessons were revised and the spelling lesson added. C03 now has seven lessons with numbers before age, and explicit spelling before phone/email. IDs are stable and display positions recorded. The stale five-lesson C03 import mirror was reconciled to seven. Clear-prompt, bounded-phone-profile, natural-email-question, readable-text and fresh-word repair fixes are recorded. Broader workload/learner/audio/live review remains open.
+
+B1 C02 has 54 full authored screens, original input, activities/keys/feedback, authentic writing/spoken transfer, pronunciation, scripted interaction, a fresh checkpoint and separately authored retry variants. Runtime shape is a draft; current app schema, analytic evaluator and retry delivery remain pending. C01 OR-05/OR-06 received narrow data/label corrections; the rest of C01 still needs editorial/failure-path review.
+
+Report: `reviews/2026-10-25-review-and-b1-c02/review_report_v1.md`. Local validation and ID/order map are beside it. Static checks and six demo-helper probes passed. The rebuilt HTML contains 2,933 screens. Browser verification of the new local file was blocked by browser URL policy; do not present older screenshot/UI evidence as this version’s validation.
+
+
+## Earlier batch — A1 C05/C07/C08 and B1 C03, 25 October 2026
+
+Six new B1 C03 full drafts (62 screens) are saved, bringing English to **315 authored full files / 745 total lesson entries / 430 outline-only entries**. B1 has 18 authored lessons across C01–C03; 138 B1 entries remain outlines. A1/A2 remain 148/149 full files; B2/C1 full production is still unstarted. Earlier “no new lessons” and totals in historical sections describe their own batches.
+
+Read `reviews/2026-10-25-review-and-b1-c03/review_report_v1.md` and its validation/evidence maps. Sixteen A1 C05/C07/C08 lessons received a first detailed pass, with 14 active lesson revisions and six supplemental screens. Counts remain 6/6/4, for their learning demands. Changed possession context, article support, word meaning/colour samples, natural variants, fresh checkpoint facts and the missing hunger question; added later controlled C06 reference/has/possessive tasks. All A1 original IDs and scoring definitions/weights are preserved; mirrors/hashes synchronised.
+
+Static checks passed for keys, tokens, references, prerequisites, all 176 A1 bundle hashes and snapshot input hashes; 44 new B1 patterns compiled and 16 targeted demo-helper probes passed. No exact twelve-word overlap was found in the available Busuu card records for the compared authored inputs. This is not full-body originality certification or live/learner validation.
+
+The current demo contains **3,001 screens**. No new browser play-test was performed following the earlier local-file policy block; no bypass attempted. Colour samples work through authored local-demo code and need production renderer verification. Current app matching/scoring/retry/transcripts, analytic performance evaluation, course recordings and visual assets remain pending. Next: B1 C04 plus A1 C06/C09 detailed review, then C10–C12.
+
+
+## Earlier batch — larger B1 C04–C06 production batch
+
+Owner accepted larger production batches with concise combined reporting and one demo delivery. Added **20 full lesson drafts / 165 screens**: C04 seven, C05 six, C06 seven. B1 now has **38 authored lessons in C01–C06**, with 118 outline-only entries. Total active English full files: **335** (A1 148, A2 149, B1 38); 410 outlines remain across 745 entries. B2/C1 full production remains unstarted.
+
+Report: `reviews/2026-10-25-b1-c04-c06/batch_review_v1.md`. Original inputs, keys/feedback, writing, pronunciation, scripted practice, fresh checkpoints and retry supplements are in each chapter’s data/source folders. Sixteen cost/time/access constraint sets, three scoring/reference sets, 14 actual A2 prerequisites, originality filters, 115 demo-pattern compilations and 20 wording probes passed. Current demo has 3,166 screens. These are local content/data checks, not production or learner validation.
+
+No A1/A2 or German lesson content changed in this batch. Broader A1/A2 review remains required, with its existing carryforwards; it was not mixed into this production batch. Next: B1 C07–C10 full content and consolidated review. Media, live app schema/import/evaluation/scoring/retry/transcript validation remain pending; images and all C2 remain deferred.
+
+
+## Latest status — B1 C07–C10 production batch
+
+Added **25 full drafts / 194 screens**: C07 six lessons, C08 seven, C09 six, C10 six. B1 now has **63 authored lessons in C01–C10**, with 93 outlines left. Active English totals: **360 full files** (A1 148, A2 149, B1 63), **385 outline-only entries**, 745 entries in 126 chapters. B2/C1 full production remains unstarted.
+
+Report: `reviews/2026-10-25-b1-c07-c10/batch_review_v1.md`. Each chapter has original full input/activities/keys/feedback, pronunciation, writing, scripted practice, fresh checkpoint, independent transfer and authored retry variants. Combined checks passed for data/references, 17 semantic cases, 16 prerequisite placements, originality filtering, 145 pattern compilations and 22 actual-pattern probes. These are local authoring/data checks, not production or observed learner evidence.
+
+Current demo contains **3,360 screens**. No A1/A2 or German lesson content changed. Next production: **B1 C11–C14**, with concise combined review and one demo delivery. Earlier A1/A2/end-to-end review remains required; app schema/import/evaluation/scoring/retry/transcripts, recordings and visuals remain pending. Images and all C2 remain deferred.

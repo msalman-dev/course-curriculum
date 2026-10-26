@@ -217,9 +217,9 @@
       "mode": "checkpoint",
       "band": "A1-Early",
       "title": "Lost item checkpoint",
-      "situation": "You cannot find your phone. Alex helps you check the items on a table.",
+      "situation": "After a class at a different desk, your phone is missing. Alex checks a bag and then shows you a phone. For this practice, the phone shown is yours.",
       "learner_role": "You are looking for your phone.",
-      "goal": "Say what is missing, answer a possession question, and identify whether a phone is yours.",
+      "goal": "Say what is missing, answer a possession question, ask about the phone and identify it as yours.",
       "characters": [
         {
           "id": "alex",
@@ -292,28 +292,37 @@
               "Yes, I do.",
               "Yes, I do. I have my bag.",
               "No, I don't.",
-              "No, I don't. I don't have my bag."
+              "No, I don't. I don't have my bag.",
+              "Yes.",
+              "No.",
+              "I have my bag.",
+              "I don’t have my bag."
             ],
-            "near_misses": [
-              {
-                "pattern": "Yes.",
-                "feedback": "Use **Yes, I do.**"
-              },
-              {
-                "pattern": "No.",
-                "feedback": "Use **No, I don't.**"
-              }
-            ],
+            "near_misses": [],
             "feedback_no_match": "Answer: **Yes, I do.** or **No, I don't.**",
+            "branches": []
+          }
+        },
+        {
+          "learner": {
+            "move": "ask whether Alex has the phone",
+            "required": true,
+            "accepted": [
+              "Do you have my phone?",
+              "Do you have the phone?",
+              "Have you got my phone?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "Ask **Do you have my phone?**",
             "branches": []
           }
         },
         {
           "speaker": "alex",
           "move": "show phone",
-          "text": "Look. Is this your phone?",
+          "text": "Yes. Look. Is this your phone?",
           "audio": {
-            "text": "Look. Is this your phone?",
+            "text": "Yes. Look. Is this your phone?",
             "speaker": "alex"
           }
         },
@@ -359,6 +368,7 @@
       "success_criteria": [
         "learner said the phone was missing",
         "learner answered a possession question",
+        "learner asked whether Alex has the phone",
         "learner identified the phone as theirs"
       ],
       "not_required": [

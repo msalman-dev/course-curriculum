@@ -1,0 +1,196 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C21-L03",
+  "chapter_id": "B1-C21",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Combining Two Clear Accounts",
+  "learner_promise": "Retell compatible information and flag a detail that is not confirmed",
+  "micro_objective": "Retell compatible information and flag a detail that is not confirmed",
+  "estimated_minutes": 17,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Retell compatible information and flag a detail that is not confirmed",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next: Writing a Neutral News Summary",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Combine What the Sources Actually Support",
+      "subtitle": "Retell the impact, retain uncertainty and check understanding.",
+      "id": "B1-C21-L03-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "Two new compatible sources",
+      "explanation": "Fictional centre notice Wednesday 10:00: the folder store was damaged by a leak on Tuesday. Staff closed it; indoor tray open for collection. Coordinator Lina’s Wednesday 10:15 voice note: “Clean folders are collected at the indoor tray. The outdoor store may reopen Friday, but that is not confirmed. Please use the indoor tray until an update.”",
+      "note": "",
+      "id": "B1-C21-L03-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which combined account preserves both sources?",
+      "options": [
+        {
+          "text": "Outdoor store damaged/closed; indoor collection continues; Friday reopening remains unconfirmed.",
+          "correct": true,
+          "feedback": "The sources agree on current action and uncertainty."
+        },
+        {
+          "text": "All collection has stopped until Friday.",
+          "correct": false,
+          "feedback": "The indoor tray is open."
+        },
+        {
+          "text": "Friday reopening is guaranteed.",
+          "correct": false,
+          "feedback": "Lina explicitly says it is not confirmed."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C21-L03-S03",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Brief a recipient from both sources",
+      "situation": "Use the two centre sources.",
+      "goal": "Explain the past impact and current process, retain uncertainty and check the action.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What happened and what do we do now?",
+          "audio": {
+            "text": "What happened and what do we do now?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "combine impact and current process",
+            "required": true,
+            "accepted": [
+              "The store was damaged on Tuesday [and closed] clean folders are collected at the indoor tray.",
+              "The store was damaged on Tuesday so use the indoor tray for clean-folder collection."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **The store was damaged on Tuesday, so use the indoor tray for clean-folder collection.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "So we should definitely return outdoors on Friday?",
+          "audio": {
+            "text": "So we should definitely return outdoors on Friday?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct certainty",
+            "required": true,
+            "accepted": [
+              "No Friday reopening is not confirmed [according to Lina]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, Friday reopening is not confirmed according to Lina.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I want to make sure I understood.",
+          "audio": {
+            "text": "I want to make sure I understood.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "check recipient action",
+            "required": true,
+            "accepted": [
+              "Can you tell me which tray you will use until the next update?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Can you tell me which tray you will use until the next update?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C21-L03-S04",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write the combined update",
+      "prompt": "Write a neutral note using both original sources, then add an understanding-check question.",
+      "stimulus": {
+        "text": "Active alternatives may express the process/impact equally accurately."
+      },
+      "secondary_text": "Self/teacher review: Tuesday damage versus current collection; sources attributed; Friday uncertain; recipient action check. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "According to the centre notice, the outdoor store was damaged on Tuesday and is closed. Lina’s update says clean folders are collected at the indoor tray. Friday reopening is possible but not confirmed. Which tray will you use until the next update?",
+      "review_criteria": [
+        "Tuesday damage versus current collection",
+        "sources attributed",
+        "Friday uncertain",
+        "recipient action check"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C21-L03-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

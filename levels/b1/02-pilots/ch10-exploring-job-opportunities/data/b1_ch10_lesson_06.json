@@ -1,0 +1,458 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C10-L06",
+  "chapter_id": "B1-C10",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "An Interview for a New Opportunity",
+  "learner_promise": "Respond to an unfamiliar interview question and explain a scheduling condition",
+  "micro_objective": "Respond to an unfamiliar interview question and explain a scheduling condition",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Respond to an unfamiliar interview question and explain a scheduling condition",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Finding Better Ways to Learn",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "An Interview for a New Opportunity",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C10-L06-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which word is the noun in an application message?",
+      "options": [
+        {
+          "text": "application",
+          "correct": true,
+          "feedback": "Send an application: noun."
+        },
+        {
+          "text": "apply",
+          "correct": false,
+          "feedback": "Apply is a verb."
+        },
+        {
+          "text": "experienced",
+          "correct": false,
+          "feedback": "Experienced is an adjective."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C10-L06-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which role fits the stated availability, including the required training?",
+      "options": [
+        {
+          "text": "Role B: Tuesday shift and Monday evening training.",
+          "correct": true,
+          "feedback": "Both fit the candidate’s available periods."
+        },
+        {
+          "text": "Role A: Saturday shift with required Friday morning training.",
+          "correct": false,
+          "feedback": "Friday morning conflicts with the candidate’s class."
+        },
+        {
+          "text": "Both, because training is optional.",
+          "correct": false,
+          "feedback": "The recording states that training is required."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this fictional candidate, Saturday morning and Tuesday afternoon are free. Monday evening is also free, but Friday morning is occupied by class. Role A has a Saturday morning shift and required training on Friday morning. Role B has a Tuesday afternoon shift and required training on Monday evening.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C10-L06-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "A realistic future condition",
+      "prompt": "Complete: “If the training time ___ (change), I’ll check my timetable.”",
+      "accepted": [
+        "changes"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **changes**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C10-L06-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "The interviewer asks for a dated example. Which reply fits?",
+      "options": [
+        {
+          "text": "Last June I organised materials for a workshop.",
+          "correct": true,
+          "feedback": "Past simple gives a specific relevant example."
+        },
+        {
+          "text": "I have organised materials last June.",
+          "correct": false,
+          "feedback": "Last June calls for past simple here."
+        },
+        {
+          "text": "I have sent my application although it is only a draft.",
+          "correct": false,
+          "feedback": "That confuses preparation and sending, and does not answer the example question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C10-L06-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C10-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C10-L06-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A new visitor-centre opportunity",
+      "scenario_id": "B1-C10-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C10-L06-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Apply from fresh facts",
+      "prompt": "Write a short practice application using this new role and profile.",
+      "stimulus": {
+        "text": "Role: library-event helper, Thursday 16:00–19:00; induction Wednesday 18:00–19:00 required; welcome visitors and organise chairs. Profile: available both times; helped at a reading event last August, welcomed visitors and arranged chairs."
+      },
+      "secondary_text": "Self/teacher review: specific role/evidence; dated example accurate; shift and induction both confirmed; polite close. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hello, I’d like to apply for the Thursday library-event role. I’ve helped at a reading event before. Last August I welcomed visitors and arranged chairs. I’m available for Thursday 16:00–19:00 and the required Wednesday 18:00–19:00 induction. Thank you for considering my application.",
+      "review_criteria": [
+        "specific role/evidence",
+        "dated example accurate",
+        "shift and induction both confirmed",
+        "polite close"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C10-L06-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Interview for an unseen opportunity",
+      "prompt": "Partner supplies a fresh role advert and practice profile. Give evidence, answer one unprepared follow-up and handle a changed training time. Ask one relevant question.",
+      "stimulus": {
+        "text": "Do not use real personal data or send an application; this is a fictional language task."
+      },
+      "secondary_text": "Self/teacher review: experience and dated example distinct; new follow-up actually answered; availability includes training; will/might/can matches certainty; no invented qualification. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed script. The interviewer should be able to identify the relevant example and the condition that affects availability.",
+      "review_criteria": [
+        "experience and dated example distinct",
+        "new follow-up actually answered",
+        "availability includes training",
+        "will/might/can matches certainty",
+        "no invented qualification"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C10-L06-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C10-SC-01",
+      "title": "A new visitor-centre opportunity",
+      "situation": "New profile: you have helped at community events; in July you greeted visitors and sorted leaflets. Role: Friday 15:00–18:00; required training Thursday 17:00–18:00. You are available for those times. If training moves to Wednesday, you need to check your class timetable before confirming.",
+      "learner_role": "An applicant speaking to Maya in a fictional interview.",
+      "goal": "Give relevant evidence, answer a new detail question, explain the scheduling condition and ask about the role.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What relevant experience do you have?",
+          "audio": {
+            "text": "What relevant experience do you have?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give general experience",
+            "required": true,
+            "accepted": [
+              "(I have|I’ve) helped at community events."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’ve helped at community events.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What did you do in July?",
+          "audio": {
+            "text": "What did you do in July?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give dated evidence",
+            "required": true,
+            "accepted": [
+              "In July I greeted visitors and sorted leaflets.",
+              "I greeted visitors and sorted leaflets in July."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **In July I greeted visitors and sorted leaflets.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "If a visitor asks about a room you do not know, what can you do?",
+          "audio": {
+            "text": "If a visitor asks about a room you do not know, what can you do?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "respond to practical follow-up",
+            "required": true,
+            "accepted": [
+              "I can ask the coordinator [instead of guessing].",
+              "I can check the room information [with the coordinator]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I can ask the coordinator instead of guessing.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Training might move to Wednesday. Can you confirm that day?",
+          "audio": {
+            "text": "Training might move to Wednesday. Can you confirm that day?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain scheduling condition",
+            "required": true,
+            "accepted": [
+              "If training moves to Wednesday (I will|I’ll) check my class timetable [before confirming].",
+              "If it moves to Wednesday I need to check my class timetable [before confirming]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **If training moves to Wednesday, I’ll check my class timetable before confirming.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What would you like to ask about the role?",
+          "audio": {
+            "text": "What would you like to ask about the role?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask relevant role question",
+            "required": true,
+            "accepted": [
+              "Who is responsible for (the visitor information|showing new helpers the rooms|the leaflets)?",
+              "What training do new helpers get?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **What training do new helpers get?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "give general experience",
+        "give dated evidence",
+        "respond to practical follow-up",
+        "explain scheduling condition",
+        "ask relevant role question"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C10-L06-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C10-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C10-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C10-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C10-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C10-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C10-L06-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "give general experience"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

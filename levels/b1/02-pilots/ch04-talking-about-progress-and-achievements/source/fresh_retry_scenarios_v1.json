@@ -1,0 +1,116 @@
+{
+  "status": "Authored fresh review supplement; not implemented routing.",
+  "critical_retry": {
+    "id": "B1-C04-RETRY-01",
+    "failure_screen": "B1-C04-L07-S03",
+    "stimulus_audio": {
+      "text": "For our new display we’ve made five cards so far. I made two yesterday. We haven’t made the last card yet. I’ve just checked the five finished cards.",
+      "speaker": "narrator"
+    },
+    "question": "Which summary matches?",
+    "options": [
+      {
+        "text": "Five cards done, one not done, the finished cards just checked.",
+        "correct": true,
+        "feedback": "The message gives all three facts."
+      },
+      {
+        "text": "Six cards finished yesterday.",
+        "correct": false,
+        "feedback": "Five are done; yesterday refers to two."
+      },
+      {
+        "text": "No card is checked.",
+        "correct": false,
+        "feedback": "The finished cards have just been checked."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C04-RETRY-02",
+    "fact_card": "New log: four photos chosen; first two chosen on Monday; labels not printed; known partner since July.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What have you finished?",
+        "audio": {
+          "text": "What have you finished?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give result",
+          "required": true,
+          "accepted": [
+            "(I have|I’ve) chosen four photos."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ve chosen four photos.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "When did you choose the first two?",
+        "audio": {
+          "text": "When did you choose the first two?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give dated example",
+          "required": true,
+          "accepted": [
+            "I chose (them|the first two) on Monday."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I chose them on Monday.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Have you printed the labels?",
+        "audio": {
+          "text": "Have you printed the labels?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give unfinished step",
+          "required": true,
+          "accepted": [
+            "I (haven’t|have not) printed the labels yet."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I haven’t printed the labels yet.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "How long have you known your partner?",
+        "audio": {
+          "text": "How long have you known your partner?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give starting point",
+          "required": true,
+          "accepted": [
+            "(I have|I’ve) known (my partner|them|her|him) since July."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I’ve known my partner since July.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus on the failed skill, then use new evidence. Keep replay/keywords/models separate from independent evidence; do not merge supported retries into independent mastery."
+}

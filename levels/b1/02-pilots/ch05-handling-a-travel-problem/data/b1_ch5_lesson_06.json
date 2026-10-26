@@ -1,0 +1,455 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L06",
+  "chapter_id": "B1-C05",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Getting There Despite a Change",
+  "learner_promise": "Secure a feasible route after a new transport constraint",
+  "micro_objective": "Secure a feasible route after a new transport constraint",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Secure a feasible route after a new transport constraint",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Planning a Trip Together",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "Getting There Despite a Change",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C05-L06-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which gives the agent an identifier they can check?",
+      "options": [
+        {
+          "text": "My booking reference is ER704.",
+          "correct": true,
+          "feedback": "The reference identifies a booking."
+        },
+        {
+          "text": "My journey was annoying.",
+          "correct": false,
+          "feedback": "That does not identify the booking."
+        },
+        {
+          "text": "I like travelling.",
+          "correct": false,
+          "feedback": "That does not identify the affected journey."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C05-L06-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which replacement meets both stated limits?",
+      "options": [
+        {
+          "text": "The train: arrives 18:25, £6 extra.",
+          "correct": true,
+          "feedback": "18:25 is no later than 18:30, and £6 is within £8."
+        },
+        {
+          "text": "The coach: arrives 18:50, £0 extra.",
+          "correct": false,
+          "feedback": "It exceeds the arrival deadline."
+        },
+        {
+          "text": "The taxi: arrives 18:10, £24 extra.",
+          "correct": false,
+          "feedback": "It exceeds the extra-spending limit."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this practice booking, you must arrive by eighteen thirty and can spend at most eight pounds extra. The replacement coach arrives at eighteen fifty with no extra payment. The train arrives at eighteen twenty-five and costs six pounds extra. A taxi arrives at eighteen ten and costs twenty-four pounds extra.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C05-L06-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Contrast two true facts",
+      "prompt": "Combine with Although: “The coach is free. It arrives too late.”",
+      "accepted": [
+        "Although the coach is free it arrives too late."
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **Although the coach is free, it arrives too late.**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C05-L06-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "The agent says “the bus is included”, but you do not know whether your old ticket works. Which response checks that point?",
+      "options": [
+        {
+          "text": "Just to check, can I use my current ticket on that bus?",
+          "correct": true,
+          "feedback": "It targets ticket validity."
+        },
+        {
+          "text": "I assume every service is free.",
+          "correct": false,
+          "feedback": "That assumes a policy not supplied."
+        },
+        {
+          "text": "What hobbies do you have?",
+          "correct": false,
+          "feedback": "That does not resolve the travel problem."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C05-L06-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C05-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C05-L06-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A new connection problem",
+      "scenario_id": "B1-C05-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C05-L06-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Record another agreement",
+      "prompt": "Write a service follow-up from these new facts.",
+      "stimulus": {
+        "text": "Booking BR517: morning coach cancelled; agreed replacement train 13:40 from platform 6, arrival 14:35; current ticket accepted; £4 extra; agent asked traveller to confirm acceptance by message."
+      },
+      "secondary_text": "Self/teacher review: reference/problem; all replacement facts accurate; acceptance explicit; no invented terms. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Hello, I accept the replacement for booking BR517 after my morning coach was cancelled: the 13:40 train from platform 6, arriving at 14:35. I understand my current ticket is accepted and the extra cost is £4. Please confirm.",
+      "review_criteria": [
+        "reference/problem",
+        "all replacement facts accurate",
+        "acceptance explicit",
+        "no invented terms"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L06-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Obtain a new feasible route",
+      "prompt": "Partner supplies a different cancelled journey, deadline, spending limit and two offers. Explain the problem, ask for an alternative and confirm. If neither fits, request another option rather than accepting an impossible one.",
+      "stimulus": {
+        "text": "Do not reuse the train and taxi figures from the listening."
+      },
+      "secondary_text": "Self/teacher review: arrival and cost evaluated together; evidence-based remedy request; new ambiguity clarified; final facts can be relayed accurately. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "No fixed answer: the outcome depends on the new route table. A valid outcome can be a clear request for another option when neither supplied route works.",
+      "review_criteria": [
+        "arrival and cost evaluated together",
+        "evidence-based remedy request",
+        "new ambiguity clarified",
+        "final facts can be relayed accurately"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L06-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C05-SC-01",
+      "title": "A new connection problem",
+      "situation": "Booking MA906. You need to reach Greenport by 16:00 and can pay £10 extra. Your first train was delayed. A coach arrives 16:20 for £0 extra; a train arrives 15:50 for £9 extra. The train is from platform 4; ticket validity needs confirmation.",
+      "learner_role": "A traveller asking Maya at the service desk.",
+      "goal": "State the constraints, reject the late route, request the feasible replacement and confirm details.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "How can I help?",
+          "audio": {
+            "text": "How can I help?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain deadline and budget",
+            "required": true,
+            "accepted": [
+              "I need to (reach Greenport|arrive) by (16 00|16:00|four) [and] I can (pay|spend) (ten pounds|£10|10) extra."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I need to reach Greenport by four, and I can pay ten pounds extra.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The coach arrives at sixteen twenty with no extra charge.",
+          "audio": {
+            "text": "The coach arrives at sixteen twenty with no extra charge.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "reject the late route",
+            "required": true,
+            "accepted": [
+              "That (is|arrives) too late [I need to arrive by four]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **That arrives too late.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "A train arrives at fifteen fifty for nine pounds extra.",
+          "audio": {
+            "text": "A train arrives at fifteen fifty for nine pounds extra.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "request the feasible replacement",
+            "required": true,
+            "accepted": [
+              "Could I take (the|that) train [please]?",
+              "Would it be possible to change to (the|that) train?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Could I take that train, please?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, from platform four.",
+          "audio": {
+            "text": "Yes, from platform four.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "check ticket validity",
+            "required": true,
+            "accepted": [
+              "(Can|Could) I use my [current] ticket [on (the|that) train]?",
+              "Does my [current] ticket cover (it|the train)?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Can I use my current ticket on that train?**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes. You only need to pay the nine-pound difference.",
+          "audio": {
+            "text": "Yes. You only need to pay the nine-pound difference.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm the essential details",
+            "required": true,
+            "accepted": [
+              "[So] [the] train [from] platform four [arriving at] (15 50|15:50|three fifty) [and] nine pounds extra."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **So, the train from platform four, arriving at 15:50, and nine pounds extra.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "explain deadline and budget",
+        "reject the late route",
+        "request the feasible replacement",
+        "check ticket validity",
+        "confirm the essential details"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C05-L06-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C05-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C05-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C05-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C05-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C05-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C05-L06-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "explain deadline and budget"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

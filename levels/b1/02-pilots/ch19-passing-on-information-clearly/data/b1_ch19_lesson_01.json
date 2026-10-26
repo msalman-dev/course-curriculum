@@ -1,0 +1,241 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C19-L01",
+  "chapter_id": "B1-C19",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Finding the Details Someone Needs",
+  "learner_promise": "Select the required action, deadline and exception in a clear message",
+  "micro_objective": "Select the required action, deadline and exception in a clear message",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "pass on / according to / key point / exception",
+      "action, deadline and scoped exception"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Select the required action, deadline and exception in a clear message",
+    "recap": [
+      "pass on / according to / key point / exception",
+      "action, deadline and scoped exception"
+    ],
+    "next_preview": "Next: Checking Before Passing It On",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Select What the Recipient Needs",
+      "subtitle": "Keep the required action, deadline and exception together.",
+      "id": "B1-C19-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "What must a new volunteer do?",
+      "options": [
+        {
+          "text": "Send an attendance reply by Thursday 16:00; only returning volunteers are exempt.",
+          "correct": true,
+          "feedback": "The exemption applies to returning volunteers, not new ones."
+        },
+        {
+          "text": "Every volunteer can ignore the reply deadline.",
+          "correct": false,
+          "feedback": "Only one group is exempt."
+        },
+        {
+          "text": "Send a payment by Friday 16:00.",
+          "correct": false,
+          "feedback": "The briefing requests a reply, not a payment, and names Thursday."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "This is a fictional community briefing. New volunteers must reply to Lina by Thursday at four to confirm attendance. Returning volunteers who confirmed last month do not need to reply again. The briefing is Friday at six in Room2. The kitchen entrance is closed, so use the main door. Please pass on the reply requirement to anyone who missed this message.",
+          "speaker": "narrator"
+        }
+      },
+      "id": "B1-C19-L01-S02",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "notice",
+      "title": "The written follow-up",
+      "explanation": "Organiser Lina’s notice: New volunteers reply by Thursday 16:00. Exception: returning volunteers who confirmed last month do not reply again. Friday briefing18:00, Room2; use main door instead of kitchen entrance. These are invented event rules, not requirements of a real organisation.",
+      "note": "",
+      "id": "B1-C19-L01-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Select and attribute",
+      "phrases": [
+        {
+          "text": "According to Lina’s notice, new volunteers must reply by Thursday at four.",
+          "audio": {
+            "text": "According to Lina’s notice, new volunteers must reply by Thursday at four.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "The key point is the reply requirement.",
+          "audio": {
+            "text": "The key point is the reply requirement.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "There is an exception for returning volunteers who already confirmed.",
+          "audio": {
+            "text": "There is an exception for returning volunteers who already confirmed.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "I’ll pass on the update.",
+          "audio": {
+            "text": "I’ll pass on the update.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Pass on means relay information to another person. According to identifies a source. Key point means the most relevant information for this recipient. An exception limits a rule to a group or situation; keep who qualifies attached to the action.",
+      "id": "B1-C19-L01-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Attribute the instruction",
+      "prompt": "Complete: “According ___ Lina’s notice, new volunteers must reply.”",
+      "accepted": [
+        "to"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **to**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C19-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "A different recipient",
+      "situation": "New fictional notice: first-time readers collect a badge before Tuesday 17:00. Returning readers with a current badge do not need another. Maya is attending for the first time.",
+      "goal": "Pass on the action/deadline and explain the exception.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Do I need to collect something?",
+          "audio": {
+            "text": "Do I need to collect something?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give relevant action",
+            "required": true,
+            "accepted": [
+              "Yes you need to collect a badge before Tuesday at five."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Yes, you need to collect a badge before Tuesday at five.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Does everyone need a new badge?",
+          "audio": {
+            "text": "Does everyone need a new badge?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "preserve exception",
+            "required": true,
+            "accepted": [
+              "No returning readers with a current badge don’t need another."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **No, returning readers with a current badge don’t need another.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C19-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Write a recipient-specific note",
+      "prompt": "Write a short action note to a new volunteer from Lina’s briefing. Include the exception so it is not widened.",
+      "stimulus": {
+        "text": "Do not invent a fee or change the deadline."
+      },
+      "secondary_text": "Self/teacher review: source named; new-volunteer action/deadline accurate; exception scoped; meeting place/entrance useful. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "According to Lina’s notice, new volunteers must reply by Thursday 16:00. Returning volunteers who confirmed last month do not reply again. The briefing is Friday 18:00 in Room2; use the main door instead of the kitchen entrance.",
+      "review_criteria": [
+        "source named",
+        "new-volunteer action/deadline accurate",
+        "exception scoped",
+        "meeting place/entrance useful"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C19-L01-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

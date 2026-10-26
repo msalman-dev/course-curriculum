@@ -1,0 +1,116 @@
+{
+  "status": "Authored supplement;delivery/routing pending.",
+  "critical_retry": {
+    "id": "B1-C23-RETRY-01",
+    "failure_screen": "B1-C23-L05-S03",
+    "stimulus_audio": {
+      "text": "For a fresh fictional welcome, new members need to collect a card byWednesday noon at the east desk and ask Jo if the name is unclear. They already know the building history. Keep the short talk about those actions.",
+      "speaker": "narrator"
+    },
+    "question": "Which outline fits?",
+    "options": [
+      {
+        "text": "East desk;Wednesday12:00;ask Jo about unclear name;one relevant example.",
+        "correct": true,
+        "feedback": "It selects the audience’s needed actions."
+      },
+      {
+        "text": "Only the history they already received.",
+        "correct": false,
+        "feedback": "That misses the purpose."
+      },
+      {
+        "text": "Claim every name is correct without checking.",
+        "correct": false,
+        "feedback": "The source includes a clarification action."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C23-RETRY-02",
+    "fact_card": "New talk:clean forms collectedFriday in trayF;unclearlabel→Noor;F2/F7 look similar;replacementdateunknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: introduce.",
+        "audio": {
+          "text": "Please explain: introduce.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "introduce",
+          "required": true,
+          "accepted": [
+            "Today I’ll explain how new volunteers use tray F."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Today I’ll explain how new volunteers use tray F.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: main points.",
+        "audio": {
+          "text": "Please explain: main points.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "main points",
+          "required": true,
+          "accepted": [
+            "First collect forms on Friday next check unclear labels with Noor for example F2 and F7 look similar."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **First collect forms on Friday next check unclear labels with Noor for example F2 and F7 look similar.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: conclusion.",
+        "audio": {
+          "text": "Please explain: conclusion.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "conclusion",
+          "required": true,
+          "accepted": [
+            "To sum up use tray F and check unclear labels any questions?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **To sum up use tray F and check unclear labels any questions?**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: new question.",
+        "audio": {
+          "text": "Please explain: new question.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "new question",
+          "required": true,
+          "accepted": [
+            "The source does not give a replacement date."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The source does not give a replacement date.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice;support and independent performance remain separate."
+}

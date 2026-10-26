@@ -1,0 +1,116 @@
+{
+  "status": "Authored supplement;delivery/routing pending.",
+  "critical_retry": {
+    "id": "B1-C24-RETRY-01",
+    "failure_screen": "B1-C24-L06-S03",
+    "stimulus_audio": {
+      "text": "In this new timeline, Lina sent the corrected route at seven thirty. Omar arrived at eight thirty with old notes, read the correction at eight forty and changed the notes at eight fifty. Visitors used the corrected route at nine. The corrected route existed before Omar arrived.",
+      "speaker": "narrator"
+    },
+    "question": "Which event was earlier than arrival?",
+    "options": [
+      {
+        "text": "Lina had sent the route correction at07:30.",
+        "correct": true,
+        "feedback": "It predates08:30 arrival."
+      },
+      {
+        "text": "Omar had read the correction at08:40 before08:30.",
+        "correct": false,
+        "feedback": "That reverses the order."
+      },
+      {
+        "text": "Visitors had arrived before the correction existed.",
+        "correct": false,
+        "feedback": "They arrived at09:00."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C24-RETRY-02",
+    "fact_card": "New card:Tuesday08:00 Sam bookedRoom4;09:00 Jo arrived expectingRoom2;09:10 readconfirmation;10:00 groupusedRoom4;reasonforchangeunknown.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: earlier fact.",
+        "audio": {
+          "text": "Please explain: earlier fact.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "earlier fact",
+          "required": true,
+          "accepted": [
+            "Sam had booked Room four before Jo arrived."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Sam had booked Room four before Jo arrived.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: later decision/result.",
+        "audio": {
+          "text": "Please explain: later decision/result.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "later decision/result",
+          "required": true,
+          "accepted": [
+            "Jo followed the confirmation and the group used Room four at ten."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Jo followed the confirmation and the group used Room four at ten.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: unknown cause.",
+        "audio": {
+          "text": "Please explain: unknown cause.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "unknown cause",
+          "required": true,
+          "accepted": [
+            "The source does not give the reason for the room change."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The source does not give the reason for the room change.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: lesson.",
+        "audio": {
+          "text": "Please explain: lesson.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "lesson",
+          "required": true,
+          "accepted": [
+            "We should check the confirmed room before preparing notes."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **We should check the confirmed room before preparing notes.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New evidence after focused practice;support and independent performance remain separate."
+}

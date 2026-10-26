@@ -1,0 +1,116 @@
+{
+  "status": "Authored fresh review supplement; not implemented routing.",
+  "critical_retry": {
+    "id": "B1-C05-RETRY-01",
+    "failure_screen": "B1-C05-L06-S03",
+    "stimulus_audio": {
+      "text": "New limits: arrive by fifteen thirty, at most seven pounds extra. The bus arrives at fifteen forty for no extra payment. The train arrives at fifteen twenty for six pounds extra. The taxi arrives at fifteen ten for twenty pounds extra.",
+      "speaker": "narrator"
+    },
+    "question": "Which offered route meets both limits?",
+    "options": [
+      {
+        "text": "The train at £6 extra, arriving 15:20.",
+        "correct": true,
+        "feedback": "Both arrival and cost fit."
+      },
+      {
+        "text": "The free bus arriving 15:40.",
+        "correct": false,
+        "feedback": "It is late."
+      },
+      {
+        "text": "The taxi at £20 extra.",
+        "correct": false,
+        "feedback": "It is over budget."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B1-C05-RETRY-02",
+    "fact_card": "New booking JQ118: arrive by 14:00; £8 extra maximum; coach arrives14:15 for£0; train arrives13:50 for£7; ticket accepted; platform1.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "What time do you need to arrive?",
+        "audio": {
+          "text": "What time do you need to arrive?",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "give deadline",
+          "required": true,
+          "accepted": [
+            "I need to arrive by (14 00|14:00|two)."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **I need to arrive by two.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "The coach arrives at fourteen fifteen.",
+        "audio": {
+          "text": "The coach arrives at fourteen fifteen.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "reject late option",
+          "required": true,
+          "accepted": [
+            "That (is|arrives) too late."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **That arrives too late.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "The train arrives at thirteen fifty for seven pounds extra.",
+        "audio": {
+          "text": "The train arrives at thirteen fifty for seven pounds extra.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "request train",
+          "required": true,
+          "accepted": [
+            "Could I take (the|that) train [please]?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Could I take that train, please?**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Yes. Your ticket is accepted. It leaves from platform one.",
+        "audio": {
+          "text": "Yes. Your ticket is accepted. It leaves from platform one.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "confirm new arrangement",
+          "required": true,
+          "accepted": [
+            "[So] platform one [and] seven pounds extra [arriving at thirteen fifty]."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **So, platform one and seven pounds extra, arriving at thirteen fifty.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "Focus on the failed skill, then use new evidence. Keep replay/keywords/models separate from independent evidence; do not merge supported retries into independent mastery."
+}

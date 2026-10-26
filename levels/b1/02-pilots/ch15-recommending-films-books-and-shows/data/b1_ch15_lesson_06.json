@@ -1,0 +1,411 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C15-L06",
+  "chapter_id": "B1-C15",
+  "position": 6,
+  "kind": "checkpoint",
+  "title": "Recommending an Unfamiliar Story",
+  "learner_promise": "Give a fresh spoiler-free recommendation supported by two relevant reasons",
+  "micro_objective": "Give a fresh spoiler-free recommendation supported by two relevant reasons",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Actual A2 prerequisites recorded in the chapter evidence map",
+    "Earlier development language in this chapter"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Give a fresh spoiler-free recommendation supported by two relevant reasons",
+    "recap": [
+      "Use the information accurately",
+      "Explain your choice",
+      "Respond to new information"
+    ],
+    "next_preview": "Next chapter: Changing and Rearranging Plans",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "checkpoint_intro",
+      "title": "Recommending an Unfamiliar Story",
+      "body": "Use a new set of facts. The listening, conversation and written transfer use different situations. Hints/models create supported practice, not independent mastery.",
+      "id": "B1-C15-L06-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which phrase describes a person’s reaction?",
+      "options": [
+        {
+          "text": "I was surprised by the final conversation.",
+          "correct": true,
+          "feedback": "Surprised describes the reaction."
+        },
+        {
+          "text": "The conversation was surprising.",
+          "correct": false,
+          "feedback": "That describes its effect."
+        },
+        {
+          "text": "The plot follows a missing letter.",
+          "correct": false,
+          "feedback": "That states premise, not reaction."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C15-L06-S02",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-16",
+      "prompt": "Which title best fits the listener’s stated needs?",
+      "options": [
+        {
+          "text": "Window Notes: short illustrated reading with a quiet plot.",
+          "correct": true,
+          "feedback": "It has both required features."
+        },
+        {
+          "text": "Night Road: short loud action with no pictures.",
+          "correct": false,
+          "feedback": "Short alone does not meet the illustration/quiet requirements."
+        },
+        {
+          "text": "Either, because the listener asked only for any short title.",
+          "correct": false,
+          "feedback": "The listener gave more than one need."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "stimulus": {
+        "audio": {
+          "text": "For this new practice club, I need pictures to help me follow a story and I prefer a quiet plot. Window Notes is a short illustrated reading about neighbours. Night Road is a short action episode with loud scenes and no pictures. Both fit our half-hour slot.",
+          "speaker": "narrator"
+        }
+      },
+      "scored": true,
+      "critical": true,
+      "id": "B1-C15-L06-S03",
+      "support_level": "S0",
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep the activity form",
+      "prompt": "Complete: “The episode is worth ___ (watch).”",
+      "accepted": [
+        "watching"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **watching**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "scored": true,
+      "id": "B1-C15-L06-S04",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Which response respects an unknown ending?",
+      "options": [
+        {
+          "text": "It follows a difficult choice, but I won’t invent or reveal how it ends.",
+          "correct": true,
+          "feedback": "It keeps the summary within the supplied brief."
+        },
+        {
+          "text": "The card omits the ending, so I can claim everyone dies.",
+          "correct": false,
+          "feedback": "That invents a major event."
+        },
+        {
+          "text": "A review must retell every event.",
+          "correct": false,
+          "feedback": "A recommendation can select only premise/conflict."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "scored": true,
+      "id": "B1-C15-L06-S05",
+      "support_level": "S0",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_setup",
+      "title": "A new situation",
+      "scenario_id": "B1-C15-SC-01",
+      "body": "Scripted conversation practice. Review the fact card before starting. Independent speaking has its own task and review criteria.",
+      "id": "B1-C15-L06-S06",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "ai_conversation",
+      "title": "A fresh story for a reader",
+      "scenario_id": "B1-C15-SC-01",
+      "activity_type": "AT-31",
+      "support_level": "S5",
+      "scored": true,
+      "id": "B1-C15-L06-S07",
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Review a different story for a reader",
+      "prompt": "Write a spoiler-free recommendation with two reasons and one limitation.",
+      "stimulus": {
+        "text": "Fictional Open Window: 60-page illustrated book, clear language, slow plot about two friends choosing whether to reopen a club; ending unknown. Reader wants illustrations and easy-to-follow speech but usually enjoys fast action."
+      },
+      "secondary_text": "Self/teacher review: premise concise; two source-grounded fit reasons; slow-plot limitation; no ending invented. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I’d recommend Open Window for its illustrations and clear language. It follows two friends who disagree about reopening a club. Its slow plot may not suit your usual action preference, but its format fits your current reading goal. I would leave the ending for you to discover.",
+      "review_criteria": [
+        "premise concise",
+        "two source-grounded fit reasons",
+        "slow-plot limitation",
+        "no ending invented"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C15-L06-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Recommend from an unseen brief",
+      "prompt": "Partner gives a new story brief and audience; later changes one preference. Summarise, recommend with two reasons, and respond.",
+      "stimulus": {
+        "text": "No fixed script or automatic judgement of quality."
+      },
+      "secondary_text": "Self/teacher review: premise without spoilers; reasons fit recipient; new preference addressed; qualification clear. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "Record the final recommendation and what evidence supports it.",
+      "review_criteria": [
+        "premise without spoilers",
+        "reasons fit recipient",
+        "new preference addressed",
+        "qualification clear"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C15-L06-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "B1-C15-SC-01",
+      "title": "A fresh story for a reader",
+      "situation": "Fictional cards: Blue Door is a 25-minute quiet show with clear dialogue but no pictures. Market Sketches is a 30-minute illustrated reading with quiet plot. Reader initially wants short dialogue practice; has 35 minutes. Ending of each unknown.",
+      "learner_role": "A club member recommending to Maya.",
+      "goal": "Give an initial reason, adapt to a newly revealed illustration need, and acknowledge duration.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "I want a short show with clear dialogue. What do you suggest?",
+          "audio": {
+            "text": "I want a short show with clear dialogue. What do you suggest?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "initial recommendation",
+            "required": true,
+            "accepted": [
+              "I’d recommend Blue Door because it has clear dialogue [and takes twenty-five minutes]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I’d recommend Blue Door because it has clear dialogue and takes twenty-five minutes.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I now need illustrations to follow the story. I still have thirty-five minutes.",
+          "audio": {
+            "text": "I now need illustrations to follow the story. I still have thirty-five minutes.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "adapt to new requirement",
+            "required": true,
+            "accepted": [
+              "Then I’d recommend Market Sketches because it has illustrations [and takes thirty minutes]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **Then I’d recommend Market Sketches because it has illustrations and takes thirty minutes.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "But it is longer.",
+          "audio": {
+            "text": "But it is longer.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "qualify with time evidence",
+            "required": true,
+            "accepted": [
+              "I see your point but thirty minutes still fits your thirty-five-minute limit."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I see your point, but thirty minutes still fits your thirty-five-minute limit.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "mode": "checkpoint",
+      "band": "B1-Early",
+      "support_level": "S5",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "A helpful interlocutor who asks relevant questions and supplies the authored complication."
+        }
+      ],
+      "allowed_language": [
+        "Chapter development language"
+      ],
+      "forbidden_topics": [],
+      "success_criteria": [
+        "initial recommendation",
+        "adapt to new requirement",
+        "qualify with time evidence"
+      ],
+      "not_required": [
+        "one exact model wording",
+        "automatic proficiency certification"
+      ],
+      "can_do_rubric": {
+        "3": "Essential facts/moves communicated without models; bounded scripted evidence only.",
+        "2": "All essential moves communicated with keyword support at most.",
+        "1": "Completed using frames/models or partner help.",
+        "0": "An essential fact or decision remains unresolved."
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "B1-C15-L06-S02"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "B1-C15-L06-S03"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_in_use",
+        "screens": [
+          "B1-C15-L06-S04"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "context_response",
+        "screens": [
+          "B1-C15-L06-S05"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "B1-C15-SC-01",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "B1-C15-L06-S03"
+      ]
+    }
+  },
+  "results": {
+    "passed": {
+      "title": "Checkpoint practice completed",
+      "body": "Review support used and independent work separately. Scripted matching alone does not certify the chapter outcome."
+    },
+    "not_yet": {
+      "title": "Practise the missing skill",
+      "retry_targets": [
+        {
+          "when": "critical comprehension wrong",
+          "trigger": {
+            "critical_screen": "B1-C15-L06-S03"
+          },
+          "focus_card": "Return to the evidence and identify the constraint or time relationship.",
+          "retry": "micro",
+          "cta": "Practise this skill"
+        },
+        {
+          "when": "an essential conversation move is unresolved",
+          "trigger": {
+            "learner_move": "initial recommendation"
+          },
+          "focus_card": "Use the facts, respond to the new information, then confirm.",
+          "retry": "part",
+          "cta": "Practise this skill"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,119 @@
+# Work queue
+
+Last updated: 25 October 2026. Checkboxes describe evidence, not intentions.
+
+## 1. Stabilise English B1–C1 design
+
+- [x] Recover the available files and establish level status.
+- [x] Map the B1 proposal against exact locked A2 lesson outlines.
+- [x] Expand all 25 B1 chapters to a 150-lesson provisional outline, preserving C01.
+- [x] Review B1 design coverage against all 423 supplied source rows; revise to v0.4 (156 outlines), with explicit gaps, scope decisions and evidence limits. Full-text lexical checks remain for authoring.
+- [x] Build the B1 40-feature introduction/practice/retrieval/transfer matrix and selected lexical-family schedule. All nine B2 handoff requirements now have actual B2 v0.1 outline placements; teaching, delivery and learner evidence remain pending.
+- [x] Draft B2 v0.1: 24 chapters/152 outlines, eight exit-evidence dimensions, chapter-specific skills, 37 feature pathways and 24 selected lexical families. Full texts and exhaustive lexical inventories remain authoring work.
+- [x] Audit B1→B2 against exact B1 v0.4 lesson IDs, assign all nine predecessor obligations and account for all 303 supplied B2 source rows with evidence limits. Reconcile if B1 changes before lock.
+- [x] Draft C1 v0.1: 22 chapters/140 outlines; account for 234 source rows; assign all eight B2 obligations; build 40 pathways, 22 selected lexical families and eight exit-evidence dimensions. Full texts/evaluation remain pending.
+- [x] Review C1 as the active terminal level: inspect C2-H01–H06 and ensure essential C1 consolidation and exit evidence are completed within C1. Preserve genuinely C2-specific extensions for later.
+- [x] Review English A1–C1 design/progression/originality; record 126 chapter and 744 title dispositions plus 303-file static scan in `reviews/2026-10-25-a1-c1`. Full editorial/live approval remains pending.
+- [x] Apply first A1 teaching-map/profile corrections and the A2 C27 pre-answer transcript data fix (batch 1); sync A1 import mirrors, retain backups and record validation limits.
+- [ ] Verify delayed retrieval and independent checkpoint evidence for revised A1 skills; deeper A1/A2 content, chapter-structure and workload review remains open.
+- [ ] Live-test revised A2 listening rendering/replay/back-navigation and revised A1 screens/matchers. OR-04 is data-corrected, not release-closed.
+- [x] Apply B1 C01 critical-language/scripted-label corrections (OR-05/OR-06). Optional remaining generic-title refinements are secondary.
+- [ ] Implement authorised corrections, collect missing evidence and prepare a concrete owner-review package for actual revised versions. Keep drafts labelled until approval is recorded.
+
+B2 design must extend productive aspect, narrative control, speculation, reported viewpoints, conditional reasoning, argument, evidence, negotiation, data explanation and source synthesis. C1 must develop flexible discourse, implicit stance, register, precision and complex mediation. These are design directions, not finished chapter maps or a prescribed CEFR grammar list.
+
+## 2. Produce full English lessons, level by level
+
+- [ ] Verify the current live content schema, evaluator, scorer, audio and UI constraints in the application repository when it is available.
+- [ ] Editorially review the existing B1 C01 package, preserving useful material.
+- [x] Author all five B1 C02 full-content drafts, including input, activities, keys/feedback, pronunciation, writing, scripted practice, fresh checkpoint and review (54 screens). Media/current-runtime/analytic evaluation gates remain open.
+- [ ] Test success, near miss, wrong answer, support ladder, critical failure and targeted retry. Compare learner experience with C01.
+- [x] Author B1 C03–C06 full drafts; C04–C06 delivered as one owner-requested batch. Live/media/analytic gates remain pending.
+- [ ] Produce B1 C07–C10; C11–C14; C15–C18; C19–C22; C23–C25 as larger batches, with combined essential/editorial checks and one demo delivery. Preserve existing C01–C06 content.
+- [ ] Review the B1 complete level and exit evidence.
+- [ ] Pilot B2; produce all B2 chapter packages; review its complete level.
+- [ ] Pilot C1; produce all C1 chapter packages; review its complete level.
+
+A complete package includes chapter and lesson JSON against the verified runtime contract, human-readable previews, original texts/dialogues/audio scripts, activities and keys, natural variants/near misses, communicative production, pronunciation, conversation practice, fresh transfer checkpoint, retry routing, authoring review and an evidence-based validation report. Do not substitute generic screen templates for authored content.
+
+## 3. Review English from the beginning
+
+- [ ] A1, each chapter and its final mission.
+- [ ] A2, each chapter and its final mission; prioritise known C27 listening-evidence risk during live QA.
+- [ ] B1, B2 and C1, each chapter and exit mission.
+- [ ] Audit every level boundary, prerequisites, cumulative vocabulary/chunks, grammar, pronunciation, reading/listening genres, writing, speaking, mediation, online interaction and independent transfer.
+- [ ] Resolve unnecessary repetition, unprepared assessed language, missing outcomes, inconsistent answers and invalid assessment claims. English A1/A2 changes are authorised; record backed-up revisions and any ID migration. German A1 remains locked.
+- [ ] Produce final readiness and remaining-risk reports with exact evidence.
+
+## 4. German
+
+- [ ] Review the locked German A1 syllabus, source basis, platform-readiness checklist and existing five-lesson C01 pilot.
+- [ ] Add official German-oriented coverage and lexical references with provenance (Council of Europe, Goethe-Institut, telc or other suitable primary providers).
+- [ ] Audit German A1 outcomes before expanding; retain appropriate du/Sie, case/gender/article learning, word order, verb frames, pronunciation and spelling support.
+- [ ] Draft German A2–C1 progression and lesson outlines in German-specific terms; resolve boundaries before full production.
+- [ ] Calibrate German A1 C06 pilot where still useful, then finish A1 and produce A2–C1 packages level by level.
+- [ ] Review German A1–C1 from the beginning using the same evidence standard.
+
+English-first is the working recommendation. If the user prefers interleaving German, adjust the queue without duplicating existing work.
+
+## 5. Deferred website images
+
+- [ ] Inventory existing artwork and character references.
+- [ ] Stabilise cast, visual style, IDs, aspect ratios, accessibility text and per-screen briefs after lesson content is stable.
+- [ ] Generate a small reviewed image batch, then remaining assets with consistent references and filenames.
+
+Do not generate images during curriculum work merely to fill missing asset paths.
+
+## 6. Deferred C2 — all languages
+
+Owner decision, 25 October 2026: focus on A1–C1. C2 source work, design, full content and review are postponed until explicitly reopened. Preserve existing C1→C2 handoff files as future references, not active tasks.
+
+## Current owner authorisation — 25 October 2026
+
+English A1/A2 are open for direct revision, including chapter/lesson/content changes. Do not request routine approval again. A1 C01 first detailed pass is complete; continue at A1 C02–C04 while tracking batch-1 carryforwards. Retain the 28/27 chapter structure provisionally; neither optimality nor a need for wholesale replacement has been established.
+
+## Visual review — delivered 25 October 2026
+
+- [x] Create the standalone `demo/index.html` from actual A1–C1 course files: initially 303 full lessons playable, 441 outlines labelled; current snapshot below.
+- [x] First detailed A1 C01 editorial pass: retain four lessons, clarify greeting task and accept natural introduction/response variants.
+- [x] Record explicit no-fixed-lesson-count rule; remove current A2 ~5–6 recommendation.
+- [x] First detailed A1 C02–C04 editorial pass and backed-up corrections; C03 adds spelling and orders numbers before age. C03 now has seven lessons; learner/media/live validation pending.
+- [x] First detailed A1 C05/C07/C08 pass and corrections, with later controlled C06 family-reference tasks. Learner/media/live and broader cumulative review remain open.
+- [ ] Next review C06’s remaining detailed alignment and C09, then C10–C12; retain C03 form/name-vocabulary and delayed-evidence carryforwards.
+- [ ] Rebuild demo after every course edit; inspect/export owner review notes when provided.
+- [ ] Continue production-player schema, matcher, audio, transcript, scoring and retry validation when app access is available; demo tests do not close those gates.
+
+
+## Immediate continuation after review/B1 C02 batch
+
+- [x] Save six new full lessons: A1 C03-L07 and B1 C02-L01–L05. Total English full files 309; outline-only entries 436.
+- [x] Reconcile A1 C03 stale import mirror and persist stable-ID/display-order migration.
+- [x] Rebuild demo: 126 chapters, 745 entries, 309 full lessons, 2,933 screens. Recent changes includes this batch.
+- [x] Author all six B1 C03 full drafts (62 screens), including writing/revision, listener follow-up, new checkpoint and retry variants. Current-runtime/evaluation/media gates remain pending.
+- [x] First detailed A1 C05/C07/C08 pass; new C07 their/has/name-possessive tasks provide later controlled practice. This does not close broader delayed/independent evidence.
+- [ ] Browser-test the new snapshot when local-file access is available; this attempt was blocked by browser URL policy. Current checks are static/data/demo-helper only.
+- [ ] Validate C03 order in the real importer, revised phone profile matching, new spelling audio, fresh repair checkpoint and B1 C02 scoring/retry delivery when current application access is available.
+
+Latest evidence: `reviews/2026-10-25-review-and-b1-c02/review_report_v1.md`. Do not treat authored retries or self-reviewed writing as functioning automatic evaluation. B2/C1 and German remain on the queue; images/C2 stay deferred.
+
+
+## Immediate continuation after B1 C03 / A1 C05-C08 batch
+
+- [x] Save six full B1 C03 drafts, original inputs/activities/keys/feedback, narrative writing/revision, independent spoken transfer and authored retries.
+- [x] Review all 16 A1 C05/C07/C08 lessons; revise 14; retain counts 6/6/4; synchronise mirrors; preserve IDs/scoring weights.
+- [x] Rebuild demo to 315 full lesson drafts, 430 outlines and 3,001 screens. Local data/pattern checks passed; new browser/playback QA remains pending.
+- [ ] **Next authoring: B1 C04 — Talking About Progress and Achievements**, then C05–C06. Reassess its seven outlined lessons by the actual present-perfect/contrast/duration/update load.
+- [ ] **Next review: A1 C06 remaining detailed alignment and C09**, then C10–C12. Include the earlier C03 name/form-writing carryforward and delayed/independent evidence across C06/C09/C16/C25.
+- [ ] Validate revised C05 additional question, C07 fresh profiles/colour-reference rendering and C08 audible antecedent, plus B1 C03 scoring/support/retry and analytic evaluation, in the actual app when available.
+
+Latest report: `reviews/2026-10-25-review-and-b1-c03/review_report_v1.md`. No current browser test was claimed after the prior file-URL block. German, B2/C1 production and all remaining A1/A2 review stay on the queue; images and all C2 stay deferred.
+
+
+## Current batch workflow and next work
+
+- [x] B1 C04–C06: 20 full drafts, 165 screens, combined editorial/essential checks, new checkpoint/retry content and refreshed demo. Report: `reviews/2026-10-25-b1-c04-c06/batch_review_v1.md`.
+- [ ] **Next production: B1 C07–C10**, then the remaining chapter groups above. Keep reporting concise and refresh the demo once per delivered batch.
+- [ ] Consolidate editorial review across produced B1 chapters, including live/media/analytic evidence when available; drafts do not imply release approval.
+- [ ] Retain the separate A1/A2 and end-to-end English review, including prior C03/C06/C09/C16/C25 carryforwards. Do not silently drop this work or resume it inside every production batch.
+
+Current counts: 335 full English lesson drafts / 410 outlines; B1 38 authored / 118 outlines. German remains queued. Images and C2 stay deferred.

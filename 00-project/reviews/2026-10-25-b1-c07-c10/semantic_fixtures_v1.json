@@ -1,0 +1,261 @@
+{
+  "routine_choices": [
+    {
+      "source": "B1-C08-L03",
+      "free": [
+        "evening_home"
+      ],
+      "busy": [
+        "morning",
+        "lunch"
+      ],
+      "closed": [
+        "library_after_work"
+      ],
+      "expected": "evening_home"
+    },
+    {
+      "source": "B1-C08-L06",
+      "free": [
+        "friday_evening_home"
+      ],
+      "busy": [
+        "friday_morning"
+      ],
+      "closed": [
+        "saturday_library"
+      ],
+      "expected": "friday_evening_home"
+    },
+    {
+      "source": "B1-C08-L07-S03",
+      "free": [
+        "wednesday_evening_home"
+      ],
+      "busy": [
+        "wednesday_morning",
+        "wednesday_lunch"
+      ],
+      "closed": [
+        "library_after_seven"
+      ],
+      "expected": "wednesday_evening_home"
+    },
+    {
+      "source": "B1-C08-retry",
+      "free": [
+        "thursday_evening_home"
+      ],
+      "busy": [
+        "thursday_morning"
+      ],
+      "closed": [
+        "library_after_six"
+      ],
+      "expected": "thursday_evening_home"
+    }
+  ],
+  "role_availability": [
+    {
+      "source": "B1-C10-L01",
+      "available": [
+        {
+          "day": "Fri",
+          "start": 1020,
+          "end": 1140
+        },
+        {
+          "day": "Sat",
+          "start": 540,
+          "end": 840
+        }
+      ],
+      "roles": [
+        {
+          "id": "A",
+          "shift": {
+            "day": "Sat",
+            "start": 540,
+            "end": 780
+          },
+          "training": {
+            "day": "Fri",
+            "start": 1020,
+            "end": 1080
+          }
+        },
+        {
+          "id": "B",
+          "shift": {
+            "day": "Sun",
+            "start": 600,
+            "end": 840
+          },
+          "training": {
+            "day": "Sat",
+            "start": 600,
+            "end": 720
+          }
+        }
+      ],
+      "expected": [
+        "A"
+      ]
+    },
+    {
+      "source": "B1-C10-L06-S03",
+      "available": [
+        "sat_morning",
+        "tue_afternoon",
+        "mon_evening"
+      ],
+      "roles": [
+        {
+          "id": "A",
+          "shift": "sat_morning",
+          "training": "fri_morning"
+        },
+        {
+          "id": "B",
+          "shift": "tue_afternoon",
+          "training": "mon_evening"
+        }
+      ],
+      "expected": [
+        "B"
+      ]
+    },
+    {
+      "source": "B1-C10-retry",
+      "available": [
+        "wed_afternoon",
+        "thu_evening"
+      ],
+      "roles": [
+        {
+          "id": "A",
+          "shift": "wed_afternoon",
+          "training": "fri_morning"
+        },
+        {
+          "id": "B",
+          "shift": "wed_afternoon",
+          "training": "thu_evening"
+        }
+      ],
+      "expected": [
+        "B"
+      ]
+    }
+  ],
+  "rule_scope": [
+    {
+      "source": "B1-C09-L01",
+      "action": "bring_paper_notebook",
+      "required": false,
+      "forbidden": false,
+      "expected": "optional"
+    },
+    {
+      "source": "B1-C09-L01",
+      "action": "sign_in",
+      "required": true,
+      "forbidden": false,
+      "expected": "required"
+    },
+    {
+      "source": "B1-C09-L01",
+      "action": "leave_desk_unattended",
+      "required": false,
+      "forbidden": true,
+      "expected": "forbidden"
+    },
+    {
+      "source": "B1-C09-L05",
+      "allowed_calls": [
+        {
+          "place": "staff_room",
+          "time": "break"
+        }
+      ],
+      "options": [
+        {
+          "id": "A",
+          "place": "staff_room",
+          "time": "break"
+        },
+        {
+          "id": "B",
+          "place": "visitor_desk",
+          "time": "break"
+        },
+        {
+          "id": "C",
+          "place": "staff_room",
+          "time": "on_duty"
+        }
+      ],
+      "expected": [
+        "A"
+      ]
+    },
+    {
+      "source": "B1-C09-L06-S03",
+      "staff_alone": true,
+      "visitor_alone": false,
+      "visitor_with_staff": true,
+      "printed_guide_required": false,
+      "expected": "visitors_with_staff_guide_optional"
+    }
+  ],
+  "time_messages": [
+    {
+      "source": "B1-C08-L04",
+      "session": "Thursday 18:15",
+      "not_session": "Thursday 18:50",
+      "confirm_before": "Wednesday 16:00"
+    },
+    {
+      "source": "B1-C08-L04-exchange",
+      "session": "Tuesday 17:30",
+      "confirm_before": "Monday 12:00"
+    }
+  ],
+  "process_and_habit": [
+    {
+      "source": "B1-C07-L03",
+      "stages": [
+        {
+          "item": "vegetables",
+          "minutes": 20
+        },
+        {
+          "item": "cooked_beans",
+          "minutes": 5
+        }
+      ],
+      "beans_added_after_minutes": 20,
+      "total_minutes": 25
+    },
+    {
+      "source": "B1-C07-L06-S03",
+      "past_occasion": "winter_only",
+      "current_occasion": "all_year",
+      "served_with": "rice"
+    }
+  ],
+  "changed_permissions": [
+    {
+      "source": "B1-C09-L06-conversation",
+      "before_allowed": [
+        "Noor"
+      ],
+      "after_allowed": [
+        "Noor",
+        "Maya"
+      ],
+      "responsible_labels_before": "learner",
+      "responsible_labels_after": "learner"
+    }
+  ]
+}

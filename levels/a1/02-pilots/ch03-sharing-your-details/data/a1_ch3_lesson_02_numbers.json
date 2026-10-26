@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L02",
   "chapter_id": "A1-C03",
-  "position": 2,
+  "position": 1,
   "kind": "lesson",
   "title": "Using Numbers for Personal Details",
   "learner_promise": "Use numbers naturally when you give simple personal details.",
@@ -26,9 +26,8 @@
     ]
   },
   "recycled_language": [
-    "How old are you?",
-    "I'm...",
-    "I'm ... years old."
+    "I'm… and My name is… from A1-C01",
+    "Single names and simple confirmation from A1-C02"
   ],
   "completion": {
     "title": "Nice work!",
@@ -39,7 +38,7 @@
       "build two-digit numbers",
       "say an age clearly"
     ],
-    "next_preview": "Next: ask for and give a phone number.",
+    "next_preview": "Next: ask and say someone’s age.",
     "cta": "Continue"
   },
   "screens": [
@@ -51,7 +50,7 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 2",
+      "eyebrow": "Chapter 3 · Lesson 1",
       "title": "Using Numbers for Personal Details",
       "subtitle": "Use numbers for ages and phone-number digits.",
       "image": {
@@ -78,51 +77,39 @@
       "critical": false,
       "cta": "Continue",
       "title": "Numbers on a sign-up form",
-      "instruction": "Listen to Maya check Leo's details.",
+      "instruction": "Listen to the numbers. You will learn the full age question in the next lesson.",
       "lines": [
         {
           "speaker": "maya",
-          "text": "You're 24, right?",
+          "text": "24 — twenty-four.",
           "audio": {
-            "text": "You're twenty-four, right?",
+            "text": "24 — twenty-four.",
             "speaker": "maya"
-          },
-          "highlight": [
-            "24"
-          ]
+          }
         },
         {
           "speaker": "leo",
-          "text": "Yes, I'm 24.",
+          "text": "Twenty-four.",
           "audio": {
-            "text": "Yes, I'm twenty-four.",
+            "text": "Twenty-four.",
             "speaker": "leo"
-          },
-          "highlight": [
-            "24"
-          ]
+          }
         },
         {
           "speaker": "maya",
-          "text": "And your phone number starts 0-7-4?",
+          "text": "0-7-4 — zero seven four.",
           "audio": {
-            "text": "And your phone number starts zero seven four?",
+            "text": "0-7-4 — zero seven four.",
             "speaker": "maya"
-          },
-          "highlight": [
-            "0-7-4"
-          ]
+          }
         },
         {
           "speaker": "leo",
-          "text": "Yes. Zero seven four.",
+          "text": "Zero seven four.",
           "audio": {
-            "text": "Yes. Zero seven four.",
+            "text": "Zero seven four.",
             "speaker": "leo"
-          },
-          "highlight": [
-            "Zero seven four"
-          ]
+          }
         }
       ]
     },
@@ -134,10 +121,10 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "How old is Leo?",
+      "prompt": "Which number do you hear?",
       "stimulus": {
         "audio": {
-          "text": "Yes, I'm twenty-four.",
+          "text": "twenty-four",
           "speaker": "leo"
         }
       },
@@ -145,7 +132,7 @@
         {
           "text": "24",
           "correct": true,
-          "feedback": "Correct. Leo says he is **24**."
+          "feedback": "Correct. The number is **24**."
         },
         {
           "text": "42",
@@ -155,7 +142,7 @@
         {
           "text": "14",
           "correct": false,
-          "feedback": "Leo says **twenty-four = 24**."
+          "feedback": "You heard **twenty-four = 24**."
         }
       ],
       "transcript_after": true,
@@ -611,7 +598,7 @@
         "14 40",
         "fourteen and forty"
       ],
-      "feedback_clear": "Good. Fourteen and forty sounded different.",
+      "feedback_clear": "Wording practised. Listen back for a clear contrast; typed answers cannot demonstrate pronunciation.",
       "near_misses": [
         {
           "pattern": "(fourteen fourteen|14 14)",
@@ -632,46 +619,33 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Say an age from a form",
-      "situation": "Maya is checking a form. The age is 37.",
+      "title": "Say the complete number",
+      "situation": "The number on a practice form is 37.",
       "partner": {
         "audio": {
-          "text": "How old is he?",
+          "text": "Please say this number.",
           "speaker": "maya"
         }
       },
-      "prompt": "Say his age.",
+      "prompt": "Say 37 as one complete number, not two separate digits.",
       "support": {
         "kind": "frame",
-        "text": "He's ___."
+        "text": "thirty-___"
       },
       "secondary_text": "Say the complete number.",
       "accepted": [
-        "(He's|He is) (thirty-seven|thirty seven|37).",
-        "(He's|He is) (thirty-seven|thirty seven|37) years old.",
-        "(Thirty-seven|thirty seven|37).",
-        "(Thirty-seven|thirty seven|37) years old."
+        "thirty-seven",
+        "thirty seven",
+        "37"
       ],
       "near_misses": [
         {
-          "pattern": "[(He's|He is)] (three seven|three-seven|3 7)[ years old].",
-          "feedback": "For an age, say one number: **thirty-seven**."
-        },
-        {
-          "pattern": "[(He's|He is)] (thirty|30)[ years old].",
-          "feedback": "Add the last number. Say the whole age: **He's thirty-seven.**"
-        },
-        {
-          "pattern": "[(He's|He is)] (seven thirty|7 30).",
-          "feedback": "Say the tens first. The whole age is **thirty-seven**."
-        },
-        {
-          "pattern": "(He's|He is) (thirty-seven|thirty seven|37) year old.",
-          "feedback": "Use **years**: **He's thirty-seven years old.**"
+          "pattern": "three seven",
+          "feedback": "Say one complete number: **thirty-seven**."
         }
       ],
-      "feedback_success": "Good. You said the complete age number.",
-      "feedback_no_match": "Say his age: **He's thirty-seven.**",
+      "feedback_success": "You practised thirty-seven.",
+      "feedback_no_match": "Say **thirty-seven**.",
       "allow_retry": true,
       "text_fallback": true
     },
@@ -683,53 +657,38 @@
       "scored": false,
       "critical": false,
       "cta": "Finish lesson",
-      "title": "Use numbers in your details",
-      "situation": "Maya checks two simple details with you. Use your real age or choose one. For the phone digits, use 0-7-4.",
-      "goal": "Say an age and a short phone-number sequence clearly.",
+      "title": "Two ways to use numbers",
+      "situation": "Maya shows you 58 as one complete number, then 0-7-4 as separate phone digits.",
+      "goal": "Say a two-digit number and a sequence of separate digits.",
       "phrase_bank": [
-        "I'm 25.",
-        "I'm 25 years old.",
+        "Fifty-eight.",
         "Zero seven four."
       ],
       "turns": [
         {
           "speaker": "maya",
-          "text": "How old are you?",
+          "text": "Please say the complete number: 58.",
           "audio": {
-            "text": "How old are you?",
+            "text": "Please say the complete number: 58.",
             "speaker": "maya"
           }
         },
         {
           "learner": {
-            "move": "say age",
+            "move": "say the complete number 58",
             "required": true,
             "accepted": [
-              "(I'm|I am) {age}.",
-              "(I'm|I am) {age} years old.",
-              "{age}.",
-              "I'm {age}.",
-              "My age is {age}."
+              "fifty-eight",
+              "fifty eight",
+              "58"
             ],
             "near_misses": [
               {
-                "pattern": "I {age}.",
-                "feedback": "Add **am**: **I'm 25.**"
-              },
-              {
-                "pattern": "(I'm|I am) {age} year old.",
-                "feedback": "Use **years**: **I'm 25 years old.**"
-              },
-              {
-                "pattern": "I have {age} years[ old].",
-                "feedback": "In English, use **I'm** for age: **I'm 25.**"
-              },
-              {
-                "pattern": "(years old|I am years old)",
-                "feedback": "Add the age number. Say a complete answer, for example: **I'm 25 years old.**"
+                "pattern": "five eight",
+                "feedback": "For one complete number, say **fifty-eight**."
               }
             ],
-            "feedback_no_match": "Say a complete age answer, for example: **I'm 25.**",
+            "feedback_no_match": "Say **fifty-eight**.",
             "branches": []
           }
         },
@@ -767,7 +726,7 @@
           }
         }
       ],
-      "feedback_success": "Great. You used numbers for two real personal details.",
+      "feedback_success": "You practised a complete number and separate digits.",
       "text_fallback": true,
       "allow_retry": true
     }

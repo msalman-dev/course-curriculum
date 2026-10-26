@@ -1,0 +1,116 @@
+{
+  "status": "Authored retry supplement;delivery/routing unimplemented.",
+  "critical_retry": {
+    "id": "B2-C01-RETRY-01",
+    "failure_screen": "B2-C01-L06-S03",
+    "stimulus_audio": {
+      "text": "In this fresh shared-room discussion,Lina proposes a ten-day trial with reading before four and discussion four to five.Sam says he can support that only if the main entrance is confirmed open through five.Noor agrees only if paper comments count alongside online comments.No entrance confirmation has arrived yet.",
+      "speaker": "narrator"
+    },
+    "question": "Which summary preserves the reservations?",
+    "options": [
+      {
+        "text": "A trial is proposed;Sam’s entry condition is unresolved;Noor requires both comment channels.",
+        "correct": true,
+        "feedback": "View,condition and status remain distinct."
+      },
+      {
+        "text": "All three approve unrestricted meetings permanently.",
+        "correct": false,
+        "feedback": "Neither scope nor agreement is supported."
+      },
+      {
+        "text": "Sam only objects to the notice colour.",
+        "correct": false,
+        "feedback": "He needs entry confirmation."
+      }
+    ]
+  },
+  "conversation_retry": {
+    "id": "B2-C01-RETRY-02",
+    "fact_card": "Newgroup:Lina supportsone-weektrial;Sam needsquiet14:00–15:00protected;Noorwantsbothcommentchannels;entrythrough16:00confirmed.",
+    "turns": [
+      {
+        "speaker": "maya",
+        "text": "Please explain: clarify.",
+        "audio": {
+          "text": "Please explain: clarify.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "clarify",
+          "required": true,
+          "accepted": [
+            "Does the concern refer to the timetable or the comment method?"
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Does the concern refer to the timetable or the comment method?**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: qualify.",
+        "audio": {
+          "text": "Please explain: qualify.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "qualify",
+          "required": true,
+          "accepted": [
+            "Sam supports the trial only if the quiet period is protected."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Sam supports the trial only if the quiet period is protected.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: yield.",
+        "audio": {
+          "text": "Please explain: yield.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "yield",
+          "required": true,
+          "accepted": [
+            "Go ahead Noor then we can return to the notice."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **Go ahead Noor then we can return to the notice.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      },
+      {
+        "speaker": "maya",
+        "text": "Please explain: summarise.",
+        "audio": {
+          "text": "Please explain: summarise.",
+          "speaker": "maya"
+        }
+      },
+      {
+        "learner": {
+          "move": "summarise",
+          "required": true,
+          "accepted": [
+            "The one-week trial has protected quiet time confirmed entry and both comment channels not permanent approval."
+          ],
+          "near_misses": [],
+          "feedback_no_match": "One possible response: **The one-week trial has protected quiet time confirmed entry and both comment channels not permanent approval.**. Clear alternatives may also work; these patterns are limited.",
+          "branches": []
+        }
+      }
+    ]
+  },
+  "policy": "New source evidence after focused practice;record support separately;do not claim implemented score merging."
+}

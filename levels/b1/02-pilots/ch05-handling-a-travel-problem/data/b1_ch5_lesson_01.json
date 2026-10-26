@@ -1,0 +1,355 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C05-L01",
+  "chapter_id": "B1-C05",
+  "position": 1,
+  "kind": "lesson",
+  "title": "Explaining the Disruption",
+  "learner_promise": "Give the sequence and evidence needed to explain a missed connection",
+  "micro_objective": "Give the sequence and evidence needed to explain a missed connection",
+  "estimated_minutes": 14,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "miss a connection",
+      "booking reference",
+      "a/an first mention → the identified service"
+    ],
+    "exposure": [
+      "boarding pass; fictional transport names",
+      "The coach was cancelled: familiar service-status chunk; no general passive system required"
+    ]
+  },
+  "recycled_language": [
+    "B1-C03-L01/L02/L03: background, completed event and outcome",
+    "A2-C14-L03/L04 and A2-C15-L02: disruption, alternative and because/so"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Give the sequence and evidence needed to explain a missed connection",
+    "recap": [
+      "miss a connection",
+      "booking reference",
+      "a/an first mention → the identified service"
+    ],
+    "next_preview": "Next: Asking for a Workable Alternative",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Explaining the Disruption",
+      "subtitle": "Give an agent the problem and the evidence they need.",
+      "id": "B1-C05-L01-S01",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "dialogue",
+      "title": "A connection you could not catch",
+      "instruction": "All services and policies in this chapter are fictional practice information. A connection is the next service in a journey.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "I was travelling from Northgate to Harbour via Riverford. My first coach arrived at 14:20 instead of 13:40.",
+          "audio": {
+            "text": "I was travelling from Northgate to Harbour via Riverford. My first coach arrived at 14:20 instead of 13:40.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What happened to your connection?",
+          "audio": {
+            "text": "What happened to your connection?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "The Harbour coach left at 14:00, so I missed the connection. My booking reference is NB472.",
+          "audio": {
+            "text": "The Harbour coach left at 14:00, so I missed the connection. My booking reference is NB472.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks. Can I see the ticket?",
+          "audio": {
+            "text": "Thanks. Can I see the ticket?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Yes. I bought a ticket for the full journey. The ticket shows both coaches.",
+          "audio": {
+            "text": "Yes. I bought a ticket for the full journey. The ticket shows both coaches.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "id": "B1-C05-L01-S02",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "phrase_set",
+      "title": "Give useful evidence",
+      "phrases": [
+        {
+          "text": "I missed my connection.",
+          "audio": {
+            "text": "I missed my connection.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "My first coach arrived late.",
+          "audio": {
+            "text": "My first coach arrived late.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "My booking reference is NB472.",
+          "audio": {
+            "text": "My booking reference is NB472.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "The ticket shows both services.",
+          "audio": {
+            "text": "The ticket shows both services.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "A booking reference identifies a reservation. Arrive late describes reaching a place after the expected time. A boarding pass is a document used to get on a plane; here the coach document is called a ticket.",
+      "id": "B1-C05-L01-S03",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "comparison",
+      "title": "Help the listener identify the noun",
+      "items": [
+        {
+          "label": "First mention",
+          "text": "I bought a ticket.",
+          "audio": {
+            "text": "I bought a ticket.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Identified item",
+          "text": "The ticket shows both coaches.",
+          "audio": {
+            "text": "The ticket shows both coaches.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "label": "Before a vowel sound",
+          "text": "An agent checked the ticket.",
+          "audio": {
+            "text": "An agent checked the ticket.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "A/an introduces one item not yet identified; the refers back to the identified item. A/an depends on the following sound, not just a written letter. This is a limited reference pattern, not the entire English article system.",
+      "id": "B1-C05-L01-S04",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Why did Alex miss the connection?",
+      "options": [
+        {
+          "text": "The first coach arrived after the connecting coach left.",
+          "correct": true,
+          "feedback": "Arrival 14:20 came after departure 14:00."
+        },
+        {
+          "text": "He booked only the first coach.",
+          "correct": false,
+          "feedback": "The ticket shows both coaches."
+        },
+        {
+          "text": "The Harbour coach waited until 14:30.",
+          "correct": false,
+          "feedback": "It left at 14:00."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "id": "B1-C05-L01-S05",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Identify the same document",
+      "prompt": "Complete with a or the: “I bought a ticket online. ___ ticket shows two services.”",
+      "accepted": [
+        "The"
+      ],
+      "near_misses": [],
+      "feedback_success": "That wording fits this focused task.",
+      "feedback_no_match": "One model: **The**. Other wording may be valid; compare meaning with the facts.",
+      "allow_retry": true,
+      "id": "B1-C05-L01-S06",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "prompt": "Explain background and disruption.",
+      "mode": "words",
+      "items": [
+        "waiting",
+        "when",
+        "the",
+        "coach",
+        "was",
+        "cancelled",
+        "I",
+        "was"
+      ],
+      "correct_orders": [
+        [
+          "I",
+          "was",
+          "waiting",
+          "when",
+          "the",
+          "coach",
+          "was",
+          "cancelled"
+        ]
+      ],
+      "feedback_correct": "I was waiting when the coach was cancelled",
+      "feedback_incorrect": "Use: **I was waiting when the coach was cancelled**.",
+      "id": "B1-C05-L01-S07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Explain a different delay",
+      "situation": "New record: Lakeside service scheduled to arrive 15:10; actual arrival 15:50; connection left 15:30; booking KX803.",
+      "goal": "Explain cause and result, then give the reference.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What happened to your journey?",
+          "audio": {
+            "text": "What happened to your journey?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "explain the missed connection",
+            "required": true,
+            "accepted": [
+              "My first (coach|service) arrived at (15 50|15:50|three fifty) [so|and] I missed (my|the) connection.",
+              "I missed (my|the) connection because my first (coach|service) arrived late."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **I missed my connection because my first coach arrived late.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "What is your booking reference?",
+          "audio": {
+            "text": "What is your booking reference?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give booking reference",
+            "required": true,
+            "accepted": [
+              "[My booking reference is] KX803."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One possible response: **My booking reference is KX803.**. Clear alternatives may also work; these patterns are limited.",
+            "branches": []
+          }
+        }
+      ],
+      "phrase_bank": [],
+      "text_fallback": true,
+      "allow_retry": true,
+      "feedback_success": "Scripted practice completed. Review the support used separately from independent performance.",
+      "id": "B1-C05-L01-S08",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Tell the disruption clearly",
+      "prompt": "Say a short account for an agent. Include what you were doing, what changed, and the evidence.",
+      "stimulus": {
+        "text": "New facts: waiting at Westport; service cancelled at 12:30; connecting bus at Hilltown was at 13:10; ticket reference WT609. You do not know the cause of cancellation."
+      },
+      "secondary_text": "Self/teacher review: background and event from Chapter 3; connection explained; reference included; no invented cause or entitlement. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Keep your work for review.",
+      "feedback_no_match": "Compare your response with the criteria and possible response. A valid alternative need not match a fixed model.",
+      "model_answer": "I was waiting at Westport when the service was cancelled at 12:30. I missed my connecting bus at Hilltown at 13:10. My booking reference is WT609. Could you check the booking?",
+      "review_criteria": [
+        "background and event from Chapter 3",
+        "connection explained",
+        "reference included",
+        "no invented cause or entitlement"
+      ],
+      "assessment_mode": "self_or_teacher_review_pending",
+      "allow_retry": true,
+      "text_fallback": true,
+      "id": "B1-C05-L01-S09",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson"
+    }
+  ]
+}

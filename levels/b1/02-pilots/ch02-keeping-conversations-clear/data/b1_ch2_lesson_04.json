@@ -1,0 +1,353 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "B1-C02-L04",
+  "chapter_id": "B1-C02",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Checking We Understand Each Other",
+  "learner_promise": "Resolve a misunderstanding, confirm the plan and pass on a clear message.",
+  "micro_objective": "Resolve a misunderstanding, confirm the plan and pass on a clear message.",
+  "estimated_minutes": 16,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A2-C13-L03: repair a misunderstanding",
+    "A2-C21-L04: report a failed attempt and ask the next step",
+    "A2-C22-L04: relay and confirm changed time/place details",
+    "B1-C01-L01/L02: relevant follow-up questions",
+    "Earlier B1-C02 development language"
+  ],
+  "completion": {
+    "title": "Practice completed",
+    "ability": "Resolve a misunderstanding, confirm the plan and pass on a clear message.",
+    "recap": [
+      "Clarify the detail",
+      "Confirm shared meaning",
+      "Relay the corrected information"
+    ],
+    "next_preview": "Next: Clearing Up a New Mix-up",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "type": "lesson_opening",
+      "title": "Checking We Understand Each Other",
+      "subtitle": "Resolve a misunderstanding, confirm the plan and pass on a clear message.",
+      "features": [
+        "Listen and notice the problem",
+        "Practise a useful response",
+        "Use it in a new exchange"
+      ],
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S01"
+    },
+    {
+      "type": "dialogue",
+      "title": "A chat needs one more question",
+      "instruction": "Read the short chat. Collection = picking something up, as in Lesson 1.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "Please collect them after the meeting on Thursday 14 May.",
+          "audio": {
+            "text": "Please collect them after the meeting on Thursday 14 May.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Do you mean the cards or the boxes?",
+          "audio": {
+            "text": "Do you mean the cards or the boxes?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "The empty boxes.",
+          "audio": {
+            "text": "The empty boxes.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Could you tell me when the meeting ends?",
+          "audio": {
+            "text": "Could you tell me when the meeting ends?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "At four. The boxes are at the office desk.",
+          "audio": {
+            "text": "At four. The boxes are at the office desk.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "So, empty boxes from the office desk after four on Thursday 14 May. Is that right?",
+          "audio": {
+            "text": "So, empty boxes from the office desk after four on Thursday 14 May. Is that right?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Exactly.",
+          "audio": {
+            "text": "Exactly.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S02"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "What is now confirmed?",
+      "options": [
+        {
+          "text": "Empty boxes, office desk, after four on Thursday 14 May.",
+          "correct": true,
+          "feedback": "The final summary includes object, place, time and date."
+        },
+        {
+          "text": "Name cards, hall desk, before four on Thursday.",
+          "correct": false,
+          "feedback": "Those are different details. Follow Maya’s corrections."
+        },
+        {
+          "text": "Empty boxes, office desk, before the meeting.",
+          "correct": false,
+          "feedback": "Maya said after the meeting, which ends at four."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S03"
+    },
+    {
+      "type": "choice",
+      "activity_type": "AT-13",
+      "prompt": "Maya adds “Alex has the key.” Which follow-up connects to this new information?",
+      "options": [
+        {
+          "text": "Where can I find Alex?",
+          "correct": true,
+          "feedback": "You need Alex to get the key and collect the boxes."
+        },
+        {
+          "text": "What kinds of music do you enjoy?",
+          "correct": false,
+          "feedback": "That changes the topic and does not help collect the boxes."
+        },
+        {
+          "text": "Do you mean Thursday 14 May?",
+          "correct": false,
+          "feedback": "The date is already confirmed; the key is the new issue."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S04"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "title": "Keep the word order",
+      "prompt": "Ask Maya where the key is. Begin Could you tell me…",
+      "accepted": [
+        "Could you tell me where the key is?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Could you tell me where is the key?",
+          "feedback": "Use **where the key is** after the request opening."
+        }
+      ],
+      "feedback_success": "The response fits this bounded practice task.",
+      "feedback_no_match": "One model: **Could you tell me where the key is?**. Other wording may be valid; compare meaning with the model.",
+      "allow_retry": true,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S05"
+    },
+    {
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "title": "Repair a plan with two problems",
+      "situation": "At a community hall, Alex thinks you want old name cards before lunch. The task is new name cards after lunch.",
+      "goal": "Correct the object, ask for the exact time, and confirm the plan.",
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "I can bring the old name cards before lunch.",
+          "audio": {
+            "text": "I can bring the old name cards before lunch.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct the object",
+            "required": true,
+            "accepted": [
+              "[Thanks] [but] I meant [the] new name cards [not the old (ones|cards)].",
+              "[No] [we|I] need [the] new name cards [not the old (ones|cards)]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **I meant the new name cards, not the old ones.**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Right, the new cards. Maya says after lunch.",
+          "audio": {
+            "text": "Right, the new cards. Maya says after lunch.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask for the exact time",
+            "required": true,
+            "accepted": [
+              "Could you tell me (what time|when) I should (bring|collect) them?",
+              "(What time|When) (should|can) I (bring|collect) them?",
+              "What time does lunch (end|finish)?"
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **Could you tell me what time I should bring them?**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Lunch ends at one. Please bring the cards at one thirty.",
+          "audio": {
+            "text": "Lunch ends at one. Please bring the cards at one thirty.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm action and time",
+            "required": true,
+            "accepted": [
+              "[So] [I should] bring [the] new [name] cards at (one thirty|1 30|1:30) [after lunch].",
+              "[Just to check] [the] new [name] cards at (one thirty|1 30|1:30) [right]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "One model: **So I should bring the new name cards at one thirty.**. Other clear wording can also work; these are limited practice patterns.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "That’s right. Thanks.",
+          "audio": {
+            "text": "That’s right. Thanks.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "Exchange completed with the available support. This is practice evidence, not proof of spontaneous speaking.",
+      "text_fallback": true,
+      "allow_retry": true,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S06"
+    },
+    {
+      "type": "text_input",
+      "activity_type": "AT-33",
+      "title": "Pass on the corrected plan",
+      "prompt": "Write a two- or three-sentence message to Maya so she can collect the boxes without reading the whole chat.",
+      "stimulus": {
+        "text": "Confirmed facts from the first chat: Thursday 14 May; after four; empty boxes; office desk. New fact: Alex has the key."
+      },
+      "secondary_text": "Self/teacher review: preserve date and after-four timing; name empty boxes and office desk; include who has the key; avoid vague them/there without clear reference. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Response saved for review.",
+      "feedback_no_match": "Review your response using the criteria. A different valid answer need not match a model.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "model_answer": "Please collect the empty boxes from the office desk after four on Thursday 14 May. Alex has the key.",
+      "assessment_mode": "self_or_teacher_review_pending",
+      "review_criteria": [
+        "preserve date and after-four timing",
+        "name empty boxes and office desk",
+        "include who has the key",
+        "avoid vague them/there without clear reference"
+      ],
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "id": "B1-C02-L04-S07"
+    },
+    {
+      "type": "speaking",
+      "activity_type": "AT-35",
+      "title": "Handle your own misunderstanding",
+      "prompt": "Say a short exchange aloud with a partner, then swap roles. Start with an unclear date or object, ask a specific question, respond with a correction, and confirm the final plan.",
+      "stimulus": {
+        "text": "Choose a new plan: collect books on Monday or Tuesday; old books or new books; library desk or office. Do not copy an earlier dialogue."
+      },
+      "secondary_text": "Self/teacher review: identify the ambiguous detail; follow the partner’s actual answer; make the final meaning clear; use repair rather than abandoning the exchange. No automatic analytic grade is available.",
+      "accepted": [],
+      "near_misses": [],
+      "feedback_success": "Response saved for review.",
+      "feedback_no_match": "Review your response using the criteria. A different valid answer need not match a model.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "model_answer": "A: Bring the books on Tuesday. B: Do you mean the new books? A: No, the old ones, please. B: Just to check, the old books on Tuesday? A: That’s right.",
+      "assessment_mode": "self_or_teacher_review_pending",
+      "review_criteria": [
+        "identify the ambiguous detail",
+        "follow the partner’s actual answer",
+        "make the final meaning clear",
+        "use repair rather than abandoning the exchange"
+      ],
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "id": "B1-C02-L04-S08"
+    }
+  ]
+}

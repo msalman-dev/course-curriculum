@@ -71,7 +71,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "What is the best reply?",
+      "prompt": "Choose a greeting to say back.",
       "stimulus": {
         "audio": {
           "text": "Hello.",
@@ -87,12 +87,12 @@
         {
           "text": "I'm Leo.",
           "correct": false,
-          "feedback": "That gives a name. Start with a greeting here: **Hi.**"
+          "feedback": "This gives a name. For this task, choose a greeting such as Hi."
         },
         {
           "text": "My name is Leo.",
           "correct": false,
-          "feedback": "That gives a name. A greeting fits this moment better: **Hi.**"
+          "feedback": "This gives a name. For this task, choose a greeting such as Hi."
         }
       ],
       "transcript_after": true,
@@ -216,7 +216,7 @@
           "maya",
           "leo"
         ],
-        "aspect": "3:2"
+        "aspect": "1:1"
       }
     },
     {
@@ -257,7 +257,7 @@
           "feedback": "Use the full question: **What's your name?**"
         }
       ],
-      "feedback_no_match": "Say: **What's your name?**"
+      "feedback_no_match": "Try again: **What's your name?**"
     },
     {
       "id": "A1-C01-L02-S07",
@@ -326,7 +326,7 @@
           "maya",
           "leo"
         ],
-        "aspect": "3:2"
+        "aspect": "1:1"
       }
     },
     {
@@ -402,7 +402,7 @@
       "feedback_success": "Good. You asked for the name.",
       "allow_retry": true,
       "text_fallback": true,
-      "feedback_no_match": "Ask: **What's your name?**"
+      "feedback_no_match": "Ask Leo: **What's your name?**"
     },
     {
       "id": "A1-C01-L02-S11",
@@ -421,6 +421,7 @@
       "turns": [
         {
           "speaker": "maya",
+          "text": "Hi.",
           "audio": {
             "text": "Hi.",
             "speaker": "maya"
@@ -445,11 +446,12 @@
               }
             ],
             "branches": [],
-            "feedback_no_match": "Say: **Hi. What's your name?**"
+            "feedback_no_match": "Ask Maya: **What's your name?**"
           }
         },
         {
           "speaker": "maya",
+          "text": "I'm Maya.",
           "audio": {
             "text": "I'm Maya.",
             "speaker": "maya"
@@ -460,7 +462,7 @@
             "move": "respond to the name",
             "required": true,
             "accepted": [
-              "Nice to meet you."
+              "Nice to meet you[, Maya]."
             ],
             "near_misses": [
               {
@@ -469,15 +471,16 @@
               },
               {
                 "pattern": "(I'm|I am) {name}.",
-                "feedback": "Maya gave her name. Respond with: **Nice to meet you.**"
+                "feedback": "Respond to Maya: **Nice to meet you.**"
               }
             ],
             "branches": [],
-            "feedback_no_match": "Say: **Nice to meet you.**"
+            "feedback_no_match": "Respond to Maya: **Nice to meet you.**"
           }
         },
         {
           "speaker": "maya",
+          "text": "Nice to meet you.",
           "audio": {
             "text": "Nice to meet you.",
             "speaker": "maya"
