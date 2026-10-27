@@ -40,7 +40,7 @@ The build needs the LanguaCinema repo; set `LANGUACINEMA_ROOT` if it isn't at `/
 
 ## Limits
 
-- **Audio:** the browser's voice, with a stable voice and pitch per character. The app voices lines with server-side edge-tts instead. Neural audio can be added by pre-generating clips into `demo/audio/` with a `manifest.json` that maps `"<speaker>|normal|<text>"` to a clip file; the build then embeds them. This has not been run, because it sends lesson text to Microsoft's TTS service.
+- **Audio:** the browser's voice, with a stable voice and pitch per character. The app voices lines with server-side edge-tts instead. The owner decided (27 Oct 2026) not to generate audio for the preview; the build's optional `demo/audio/manifest.json` hook stays unused.
 - **Speech recognition:** the browser's (Chrome/Edge), as in the app. Typing always works.
 - **No server:** nothing syncs. Finished lessons, notes and the chosen level or language are stored in this browser only.
 - **Validator counts:** these report import readiness, not teaching quality.

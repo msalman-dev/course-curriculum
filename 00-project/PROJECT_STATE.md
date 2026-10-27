@@ -26,11 +26,14 @@ The validator figures are technical import checks only. There is no learner evid
 - **Preview rebuilt** (`demo/`) on the real app player components, with three proposed screen types: `reply_choice`, `open_response` and `dialogue.listen_first`. The old ChatGPT workbench is in `backups/2026-10-27-legacy-demo-workbench/`.
 - **State files consolidated** (this file, START_HERE, WORK_QUEUE, AGENTS.md).
 
-## Open decisions for the owner
+## Owner decisions (27 Oct 2026)
 
-1. Feedback on B1-C04 R4: story, pace, difficulty, practice, correction, personal tasks, checkpoint.
-2. Whether to add the proposed screen types and the matcher contraction fix to the app.
-3. Permission to generate real course voices with the app's edge-tts for the preview. It sends lesson lines to Microsoft's TTS service.
+- New screen types may be added freely in the demo. The owner will port them, and the matcher contraction fix, to the app after all lessons are finished. Don't change the app until then.
+- No generated audio: the preview uses the browser voice for every chapter. 226 B1-C04 lines were voiced once via edge-tts before this instruction arrived; all the files were deleted and never embedded.
+
+## Waiting on the owner
+
+- Feedback on B1-C04 R4 after testing the demo: story, pace, difficulty, practice, correction, personal tasks, checkpoint.
 
 ## Known blockers and risks
 

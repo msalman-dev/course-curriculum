@@ -51,7 +51,8 @@ These are not a template, but each lesson should do these things:
 - **Keep A1 in sync.** A1 has pilot data and a canonical import bundle that currently differ in 68 ids, in both directions. Reconcile them field by field, never by blind copy.
 - **Rebuild the preview after content changes:** `node demo/build_preview.mjs --as-of YYYY-MM-DD`.
 - **Update the records after each substantive batch:** `00-project/PROJECT_STATE.md` and `WORK_QUEUE.md`. Keep them short and current; move superseded detail to `00-project/history/`.
-- Continue reversible, authorised work without repeated confirmation. Ask before outward-facing actions, such as generating TTS through an external service.
+- Continue reversible, authorised work without repeated confirmation. Ask before outward-facing actions.
+- **Owner decisions (27 Oct 2026):** add new screen types freely in the demo; the owner ports them to the app after all lessons are finished, so don't change the app before then. Don't generate audio files; the preview uses the browser voice for all chapters.
 
 ## Resume here
 

@@ -104,5 +104,4 @@ No B1 or B2 lesson could be imported. Earlier “local checks passed” reports 
 1. **Owner review.** The owner plays B1-C04 in `demo/index.html` and leaves notes in the reviewer drawer (export JSON); revise from that feedback.
 2. **Scale only after approval.** Apply the approved pattern to B1 C01–C03 (C01 has a good base), then C05 onward, one chapter at a time, each validated with `tools/validate_with_app.ts`.
 3. **A1/A2 in parallel.** Make them validator-clean, then reconcile the A1 bundle, then fix the quiz tails and missions.
-4. **Decide** whether to adopt the proposed screen types and the contraction fix in the app.
-5. **Optional:** generate real course voices with the app's edge-tts for the preview. This sends lesson lines to Microsoft's TTS service, as the app's import does; it needs the owner's OK.
+4. **Owner decisions (27 Oct).** New screen types stay demo-only for now, and the app is updated after all lessons are finished. No generated audio: the preview keeps the browser voice for all chapters.
