@@ -213,7 +213,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "already · just · yet",
-   "explanation": "**already** = done, maybe sooner than expected. **just** = a very short time ago. **yet** = up to now, in questions and negatives, at the end. **Already** and **just** go between **have** and the verb.",
+   "explanation": "**Already**: done, maybe sooner than expected. **Just**: a very short time ago. Both go after **have**. **Yet**: in questions and negatives, at the end.",
    "examples": [
     {
      "text": "I’ve already run three kilometres.",
@@ -257,23 +257,28 @@
     }
    ],
    "check": {
-    "prompt": "Tariq bought his shoes ten minutes ago. What does he say?",
-    "stimulus": null,
+    "prompt": "Amina stopped practising a minute ago. Listen to Leo’s question. What does Amina say?",
+    "stimulus": {
+     "audio": {
+      "text": "Have you finished practising?",
+      "speaker": "leo"
+     }
+    },
     "options": [
      {
-      "text": "I’ve just bought them.",
+      "text": "Yes, I’ve just finished.",
       "correct": true,
-      "feedback": "Yes. Ten minutes ago is **just**."
+      "feedback": "Yes. A minute ago is **just**, and it goes after **I’ve**."
      },
      {
-      "text": "I just have bought them.",
+      "text": "Yes, I just have finished.",
       "correct": false,
-      "feedback": "**Just** goes between **have** and the verb: **I’ve just bought them.**"
+      "feedback": "**Just** goes after **have**: **I’ve just finished.**"
      },
      {
-      "text": "I’ve bought them yet.",
+      "text": "Yes, I’ve finished yet.",
       "correct": false,
-      "feedback": "**Yet** is for questions and negatives: **Have you bought them yet?** / **I haven’t bought them yet.**"
+      "feedback": "**Yet** is for questions and negatives. For a minute ago, use **just**."
      }
     ]
    }
@@ -424,7 +429,7 @@
     "text": "just · bought · but · haven’t · yet"
    },
    "secondary_text": null,
-   "feedback_success": "Great message. One sentence, two facts: just done and not done yet.",
+   "feedback_success": "**Just** for ten minutes ago, and **haven’t… yet** for what isn’t done.",
    "allow_retry": true,
    "accepted": [
     "(I've|I have|Ive) just bought (new|running|new running) shoes but I (haven't|have not|havent) run (five|5) (kilometres|km) yet.",
@@ -491,7 +496,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Getting ready for Show & Share",
-   "situation": "You’re helping Maya plan the Show & Share evening. Your facts: you booked the hall last week. You sent the invitations five minutes ago. You haven’t ordered the chairs.",
+   "situation": "You’re helping Maya plan Show & Share. You booked the hall last week. You sent the invitations five minutes ago. You haven’t ordered the chairs.",
    "goal": "Tell Maya what’s already done, what you’ve just done, and what isn’t done yet.",
    "phrase_bank": [
     "I’ve already…",
@@ -515,7 +520,9 @@
        "Yes (I've|I have|Ive) already booked (it|the hall).",
        "Yes I have",
        "(I've|I have|Ive) already booked (it|the hall).",
-       "Yes I booked it last week."
+       "Yes I booked it last week.",
+       "Yes already.",
+       "Yes I have already."
       ],
       "near_misses": [
        {
@@ -523,7 +530,10 @@
         "feedback": "Use **have** + **booked**: **Yes, I’ve already booked it.**"
        }
       ],
-      "feedback_no_match": "It’s done: **Yes, I’ve already booked it.**"
+      "feedback_no_match": "It’s done: **Yes, I’ve already booked it.**",
+      "phrases": [
+       "Yes, I’ve already…"
+      ]
      }
     },
     {
@@ -553,7 +563,10 @@
         "feedback": "After **I’ve just**, say **sent**: **I’ve just sent them.**"
        }
       ],
-      "feedback_no_match": "Five minutes ago: **I’ve just sent them.**"
+      "feedback_no_match": "Five minutes ago: **I’ve just sent them.**",
+      "phrases": [
+       "I’ve just…"
+      ]
      }
     },
     {
@@ -585,7 +598,11 @@
         "feedback": "After **haven’t**, say **ordered**: **I haven’t ordered them yet.**"
        }
       ],
-      "feedback_no_match": "Not done: **I haven’t ordered them yet.**"
+      "feedback_no_match": "Not done: **I haven’t ordered them yet.**",
+      "phrases": [
+       "I haven’t… yet.",
+       "Not yet."
+      ]
      }
     },
     {

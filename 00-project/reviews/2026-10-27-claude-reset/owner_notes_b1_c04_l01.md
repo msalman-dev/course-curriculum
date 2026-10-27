@@ -44,3 +44,27 @@ Source: `notes/languacinema-review-notes-2026-10-27.json` (9 notes, written with
 - Playthrough: all 78 screens of the chapter played in headless Chrome. Screenshots are in `screenshots/playthrough/`.
 
 None of this is learner evidence.
+
+## Extended to L02–L07 (28 Oct 2026, owner request)
+
+The owner judged L01 right and asked for the same notes to be applied to matching screens and cases in all of Chapter 4.
+
+- **Quick checks that showed their own answer** now play audio and apply the rule to a new situation: L02-S05 (visited last Sunday), L03-S05 (just finished), L04-S05 (since 2020), L04-S06 (I've had it) and L06-S06 (Amina's audio). This also gives each of these lessons a listening item with the text hidden, like L01-S10A.
+- **Phrase lists with the explanation underneath** became short teaching screens with the explanation first and at most four examples: L02-S06, L04-S07, L06-S04 (down from seven phrases to four).
+- **Hints shown before an attempt** were removed: L02-S10 and L05-S07 (the "finished time" hint is now in the feedback). Success feedback on the L02–L05 completion tasks now restates the rule briefly.
+- **Conversations** L02-S12, L03-S11, L04-S11 and L06-S08 have:
+  - per-turn phrase help;
+  - more natural answers accepted ("Yes, for my family", "Yes, already", "Yes, in week two", "Yes, but I stuck with it");
+  - shorter setups.
+  - L06 no longer uses an untaught past perfect.
+- **Already applied everywhere through the components:**
+  - finished-conversation state for reply choices;
+  - completed fill-in sentences;
+  - finished word-order sentence with audio;
+  - honest notes on speaking versus typing;
+  - the neutral "Saved · not graded" open response with "what worked";
+  - audio button labels;
+  - stress marking in bold only.
+- **L07 (checkpoint) unchanged:** scored items keep single-attempt rules.
+
+Checks: app validator 0 errors, 0 warnings; 28 proposed parts checked; 200 answer tests; preview built and smoke-tested; all 78 screens played. These are technical checks only.

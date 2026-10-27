@@ -175,65 +175,57 @@
   },
   {
    "id": "B1-C04-L06-S04",
-   "type": "phrase_set",
-   "activity_type": "AT-02",
+   "type": "notice",
+   "activity_type": "AT-11",
    "support_level": null,
    "scored": false,
    "critical": false,
    "cta": "Continue",
    "title": "React like a friend",
-   "phrases": [
+   "explanation": "React first, then ask for more. To agree, say **Me too** after a positive sentence and **Me neither** after a negative one.",
+   "examples": [
     {
-     "text": "That’s amazing!",
+     "text": "That’s amazing! How long did it take?",
      "audio": {
-      "text": "That’s amazing!",
+      "text": "That’s amazing! How long did it take?",
       "speaker": "amina"
-     }
-    },
-    {
-     "text": "Well done!",
-     "audio": {
-      "text": "Well done!",
-      "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "That’s amazing!"
+     ]
     },
     {
      "text": "Oh no! What happened?",
      "audio": {
       "text": "Oh no! What happened?",
       "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "Oh no!"
+     ]
     },
     {
-     "text": "Don’t give up!",
+     "text": "Me too! I’ve finished mine.",
      "audio": {
-      "text": "Don’t give up!",
-      "speaker": "maya"
-     }
-    },
-    {
-     "text": "Me too.",
-     "audio": {
-      "text": "Me too.",
+      "text": "Me too! I’ve finished mine.",
       "speaker": "leo"
-     }
+     },
+     "highlight": [
+      "Me too"
+     ]
     },
     {
-     "text": "Me neither.",
+     "text": "Me neither! I haven’t made mine yet.",
      "audio": {
-      "text": "Me neither.",
+      "text": "Me neither! I haven’t made mine yet.",
       "speaker": "leo"
-     }
-    },
-    {
-     "text": "How about you?",
-     "audio": {
-      "text": "How about you?",
-      "speaker": "tariq"
-     }
+     },
+     "highlight": [
+      "Me neither"
+     ]
     }
    ],
-   "note": "Use **Me too** after a positive sentence (I’ve finished. → Me too.) and **Me neither** after a negative one (I haven’t finished. → Me neither.)."
+   "check": null
   },
   {
    "id": "B1-C04-L06-S05",
@@ -305,7 +297,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Conversations change time",
-   "explanation": "Good conversations move between times. **Experience/now** (I’ve…) → **one moment** (I did… on Saturday) → **still true** (for… / since…) → **next** (I’m going to…). Your question decides the time.",
+   "explanation": "Follow the question. **Up to now**: I’ve… · **One finished time**: I did… · **Still true**: for / since · **Next**: I’m going to…",
    "examples": [
     {
      "text": "Have you done the 5K yet?",
@@ -340,8 +332,13 @@
     }
    ],
    "check": {
-    "prompt": "Amina says: “I’ve played my song for my family.” You want to know about that time. What do you ask?",
-    "stimulus": null,
+    "prompt": "Listen to Amina. You want to know about that time. What do you ask?",
+    "stimulus": {
+     "audio": {
+      "text": "I’ve played my song for my family.",
+      "speaker": "amina"
+     }
+    },
     "options": [
      {
       "text": "When did you play it for them?",
@@ -431,7 +428,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Maya asks about your six weeks",
-   "situation": "Your facts: six weeks ago you had never baked properly. You’ve baked eight loaves so far. Your best loaf was last Sunday. You nearly gave up in week two. Tomorrow you’re bringing bread to Show & Share.",
+   "situation": "Six weeks ago, you couldn’t bake bread. You’ve baked eight loaves so far. Your best loaf was last Sunday. You nearly gave up in week two. Tomorrow you’re bringing bread to Show & Share.",
    "goal": "Tell Maya your story. Change the time when the question changes.",
    "phrase_bank": [
     "so far",
@@ -467,7 +464,10 @@
         "feedback": "The plural is **loaves**: **I’ve baked eight loaves so far.**"
        }
       ],
-      "feedback_no_match": "Give the total: **I’ve baked eight loaves so far.**"
+      "feedback_no_match": "Give the total: **I’ve baked eight loaves so far.**",
+      "phrases": [
+       "I’ve baked… so far."
+      ]
      }
     },
     {
@@ -499,7 +499,11 @@
         "feedback": "Just say the day: **The one from last Sunday.**"
        }
       ],
-      "feedback_no_match": "Name the moment: **I baked my best loaf last Sunday.**"
+      "feedback_no_match": "Name the moment: **I baked my best loaf last Sunday.**",
+      "phrases": [
+       "The one from last…",
+       "I baked it last…"
+      ]
      }
     },
     {
@@ -518,7 +522,9 @@
        "Yes in week (two|2) but I stuck with it.",
        "Yes I nearly gave up in week (two|2)",
        "Yes I nearly gave up but I (didn't|did not|didnt).",
-       "Yes but I kept going."
+       "Yes but I kept going.",
+       "Yes but I stuck with it.",
+       "Yes but I (didn't|did not|didnt) give up."
       ],
       "near_misses": [
        {
@@ -526,7 +532,11 @@
         "feedback": "Week two is finished: **Yes, in week two, but I stuck with it.**"
        }
       ],
-      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**"
+      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**",
+      "phrases": [
+       "I nearly gave up in…",
+       "I stuck with it."
+      ]
      }
     },
     {
@@ -556,7 +566,10 @@
         "feedback": "Good. For a plan you’ve already made, try **I’m going to bring some bread.**"
        }
       ],
-      "feedback_no_match": "Your plan: **I’m going to bring some bread.**"
+      "feedback_no_match": "Your plan: **I’m going to bring some bread.**",
+      "phrases": [
+       "I’m going to…"
+      ]
      }
     },
     {

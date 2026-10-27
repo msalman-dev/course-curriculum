@@ -247,76 +247,88 @@
      "label": "One finished time"
     }
    ],
-   "note": "Leo starts with his news: **I’ve cooked…** As soon as you talk about **that one time** (Saturday), switch to the past: **cooked, made, went, did**.",
+   "note": "Start with the news: **I’ve cooked…** Once you talk about **one finished time**, switch to the past.",
    "check": {
-    "prompt": "Maya asks: “When did you do it?” What does Leo say?",
-    "stimulus": null,
+    "prompt": "Leo visited his grandmother last Sunday. Listen to Maya’s question. What does Leo say?",
+    "stimulus": {
+     "audio": {
+      "text": "When did you visit your grandmother?",
+      "speaker": "maya"
+     }
+    },
     "options": [
      {
-      "text": "I cooked on Saturday.",
+      "text": "I visited her last Sunday.",
       "correct": true,
-      "feedback": "Yes. **On Saturday** is a finished time, so Leo uses the past."
+      "feedback": "Yes. **Last Sunday** is a finished time, so the past: **visited**."
      },
      {
-      "text": "I’ve cooked on Saturday.",
+      "text": "I’ve visited her last Sunday.",
       "correct": false,
-      "feedback": "**On Saturday** is a finished time. Say **I cooked on Saturday.**"
+      "feedback": "**Last Sunday** is finished, so don’t use **have**: **I visited her.**"
      },
      {
-      "text": "I’ve cooked since Saturday.",
+      "text": "I’ve visited her since Sunday.",
       "correct": false,
-      "feedback": "**Since** is for something that continues until now. You’ll meet it in Lesson 4."
+      "feedback": "**Since** is for something that continues until now. A visit on Sunday is finished."
      }
     ]
    }
   },
   {
    "id": "B1-C04-L02-S06",
-   "type": "phrase_set",
-   "activity_type": "AT-02",
+   "type": "notice",
+   "activity_type": "AT-11",
    "support_level": null,
    "scored": false,
    "critical": false,
    "cta": "Continue",
    "title": "Questions that keep a story going",
-   "phrases": [
+   "explanation": "Ask about **one time** with **did** + the base verb: **make**, not made. **How did it go?** asks about the result. **What was it like?** asks how it felt.",
+   "examples": [
     {
      "text": "When did you do it?",
      "audio": {
       "text": "When did you do it?",
       "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "did"
+     ]
     },
     {
      "text": "What did you make?",
      "audio": {
       "text": "What did you make?",
       "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "did",
+      "make"
+     ]
     },
     {
      "text": "How did it go?",
      "audio": {
       "text": "How did it go?",
       "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "How did it go?"
+     ]
     },
     {
      "text": "What was it like?",
      "audio": {
       "text": "What was it like?",
       "speaker": "maya"
-     }
-    },
-    {
-     "text": "What happened next?",
-     "audio": {
-      "text": "What happened next?",
-      "speaker": "maya"
-     }
+     },
+     "highlight": [
+      "What was it like?"
+     ]
     }
    ],
-   "note": "After **did**, use the base verb: **What did you make?** (not made). **How did it go?** asks about the result. **What was it like?** asks how it felt."
+   "check": null
   },
   {
    "id": "B1-C04-L02-S07",
@@ -488,8 +500,8 @@
    "prompt": "Leo’s message has a small mistake: “I have cooked your curry last Saturday!” Write it correctly.",
    "stimulus": null,
    "support": null,
-   "secondary_text": "Last Saturday is a finished time.",
-   "feedback_success": "Perfect. **I cooked your curry last Saturday!** His grandmother will be proud.",
+   "secondary_text": null,
+   "feedback_success": "**Last Saturday** is a finished time, so the past: **I cooked**, with no **have**.",
    "allow_retry": true,
    "accepted": [
     "I cooked your curry last Saturday",
@@ -559,7 +571,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Maya asks about your bread",
-   "situation": "Your facts: last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.",
+   "situation": "Last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.",
    "goal": "Answer Maya’s three questions about that weekend.",
    "phrase_bank": [
     "Yes, I have.",
@@ -584,7 +596,10 @@
        "Yes I have.",
        "Yes (I've|I have|Ive) baked (some|bread|a loaf|one)[ bread].",
        "(I've|I have|Ive) baked (some|bread|a loaf|one)[ bread].",
-       "Yes I baked (some|bread|a loaf|one)[ bread] last weekend."
+       "Yes I baked (some|bread|a loaf|one)[ bread] last weekend.",
+       "Yes for my family.",
+       "Yes I have for my family.",
+       "I have actually."
       ],
       "near_misses": [
        {
@@ -592,7 +607,11 @@
         "feedback": "Maya asked with **have**: **Yes, I have.**"
        }
       ],
-      "feedback_no_match": "You have: **Yes, I have.**"
+      "feedback_no_match": "You have: **Yes, I have.**",
+      "phrases": [
+       "Yes, I have.",
+       "Yes, for my family."
+      ]
      }
     },
     {
@@ -623,7 +642,10 @@
         "feedback": "It’s finished, so use the past: **I baked it last weekend.**"
        }
       ],
-      "feedback_no_match": "Tell her when: **I baked it last weekend.**"
+      "feedback_no_match": "Tell her when: **I baked it last weekend.**",
+      "phrases": [
+       "I baked it last…"
+      ]
      }
     },
     {
@@ -643,7 +665,8 @@
        "At first it was (too hard|hard).",
        "[In the end] (everyone|my family|they) loved it.",
        "It went (well|really well)",
-       "It went (well|really well) (everyone|my family) loved it."
+       "It went (well|really well) (everyone|my family) loved it.",
+       "It was (too hard|hard) at first but in the end (everyone|my family|they) loved it."
       ],
       "near_misses": [
        {
@@ -655,7 +678,11 @@
         "feedback": "Talk about that weekend in the past: **It went well.**"
        }
       ],
-      "feedback_no_match": "Tell the story: **At first it was too hard, but in the end everyone loved it.**"
+      "feedback_no_match": "Tell the story: **At first it was too hard, but in the end everyone loved it.**",
+      "phrases": [
+       "At first…",
+       "In the end…"
+      ]
      }
     },
     {

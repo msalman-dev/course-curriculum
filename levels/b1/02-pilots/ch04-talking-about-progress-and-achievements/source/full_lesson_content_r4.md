@@ -196,22 +196,21 @@ _Move from an experience to the story of one evening, and keep the conversation 
 **S05 · comparison** — Any time in your life, or that one time?
    - Life experience (no time): I’ve cooked for six people.
    - One finished time: I cooked on Saturday.
-   check: Maya asks: “When did you do it?” What does Leo say?
-   - ✓ I cooked on Saturday.  
-     _Yes. **On Saturday** is a finished time, so Leo uses the past._
-   - ✗ I’ve cooked on Saturday.  
-     _**On Saturday** is a finished time. Say **I cooked on Saturday.**_
-   - ✗ I’ve cooked since Saturday.  
-     _**Since** is for something that continues until now. You’ll meet it in Lesson 4._
-   note: Leo starts with his news: **I’ve cooked…** As soon as you talk about **that one time** (Saturday), switch to the past: **cooked, made, went, did**.
+   check: Leo visited his grandmother last Sunday. Listen to Maya’s question. What does Leo say?
+   - ✓ I visited her last Sunday.  
+     _Yes. **Last Sunday** is a finished time, so the past: **visited**._
+   - ✗ I’ve visited her last Sunday.  
+     _**Last Sunday** is finished, so don’t use **have**: **I visited her.**_
+   - ✗ I’ve visited her since Sunday.  
+     _**Since** is for something that continues until now. A visit on Sunday is finished._
+   note: Start with the news: **I’ve cooked…** Once you talk about **one finished time**, switch to the past.
 
-**S06 · phrase_set** — Questions that keep a story going
+**S06 · notice** — Questions that keep a story going
+   explanation: Ask about **one time** with **did** + the base verb: **make**, not made. **How did it go?** asks about the result. **What was it like?** asks how it felt.
    - When did you do it?
    - What did you make?
    - How did it go?
    - What was it like?
-   - What happened next?
-   note: After **did**, use the base verb: **What did you make?** (not made). **How did it go?** asks about the result. **What was it like?** asks how it felt.
 
 **S07 · reply_choice** — Leo has another story
    context: Leo is enjoying this. He keeps talking.
@@ -259,7 +258,7 @@ _Move from an experience to the story of one evening, and keep the conversation 
    tip: Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.
 
 **S12 · guided_exchange** — Maya asks about your bread
-   situation: Your facts: last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.
+   situation: Last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.
    goal: Answer Maya’s three questions about that weekend.
    - Maya: How’s your challenge going? Have you baked any bread for people?
    - **You** (say you have): accepts e.g. `Yes I have.`  
@@ -327,18 +326,18 @@ _Say what you’ve already done, just done and not done yet in a project._
      _He’s **already** run three kilometres without stopping._
 
 **S05 · notice** — already · just · yet
-   explanation: **already** = done, maybe sooner than expected. **just** = a very short time ago. **yet** = up to now, in questions and negatives, at the end. **Already** and **just** go between **have** and the verb.
+   explanation: **Already**: done, maybe sooner than expected. **Just**: a very short time ago. Both go after **have**. **Yet**: in questions and negatives, at the end.
    - I’ve already run three kilometres.
    - I’ve just bought them.
    - Have you run five kilometres yet?
    - No, not yet.
-   check: Tariq bought his shoes ten minutes ago. What does he say?
-   - ✓ I’ve just bought them.  
-     _Yes. Ten minutes ago is **just**._
-   - ✗ I just have bought them.  
-     _**Just** goes between **have** and the verb: **I’ve just bought them.**_
-   - ✗ I’ve bought them yet.  
-     _**Yet** is for questions and negatives: **Have you bought them yet?** / **I haven’t bought them yet.**_
+   check: Amina stopped practising a minute ago. Listen to Leo’s question. What does Amina say?
+   - ✓ Yes, I’ve just finished.  
+     _Yes. A minute ago is **just**, and it goes after **I’ve**._
+   - ✗ Yes, I just have finished.  
+     _**Just** goes after **have**: **I’ve just finished.**_
+   - ✗ Yes, I’ve finished yet.  
+     _**Yet** is for questions and negatives. For a minute ago, use **just**._
 
 **S06 · language_card**
    meaning: **Up to now.** The number can still grow.
@@ -388,7 +387,7 @@ _Say what you’ve already done, just done and not done yet in a project._
    tip: **We’ve** and **she’s** are one quick sound each. Here **she’s** means **she has** because **finished** comes after it.
 
 **S11 · guided_exchange** — Getting ready for Show & Share
-   situation: You’re helping Maya plan the Show & Share evening. Your facts: you booked the hall last week. You sent the invitations five minutes ago. You haven’t ordered the chairs.
+   situation: You’re helping Maya plan Show & Share. You booked the hall last week. You sent the invitations five minutes ago. You haven’t ordered the chairs.
    goal: Tell Maya what’s already done, what you’ve just done, and what isn’t done yet.
    - Maya: So, have you booked the hall?
    - **You** (report an earlier result): accepts e.g. `Yes (I've|I have|Ive) already booked (it|the hall).`  
@@ -458,34 +457,34 @@ _Say how long something has been true, and keep state verbs simple._
 **S05 · comparison** — for or since?
    - for + a length of time: I’ve practised for four weeks.
    - since + a starting point: I’ve known her since March.
-   check: Amina got her guitar twelve years ago. She still has it. Which sentence is right?
-   - ✓ She’s had it for twelve years.  
-     _Yes. Twelve years is a length of time, so **for**._
-   - ✗ She’s had it since twelve years.  
-     _Twelve years is a length, not a starting point: **for twelve years**._
-   - ✗ She has it for twelve years.  
-     _For time up to now, use **has had**: **She’s had it for twelve years.**_
+   check: Tariq got his bike in 2020 and still has it. Listen to Leo’s question. How does Tariq start his answer?
+   - ✓ Since 2020.  
+     _Yes. **2020** is a starting point, so **since**._
+   - ✗ For 2020.  
+     _**For** needs a length of time, like **for six years**. 2020 is a starting point: **since 2020**._
+   - ✗ Since six years.  
+     _Six years is a length of time: **for six years**. Or use the start: **since 2020**._
    note: Both are about something that **started in the past and is still true now**. Ask about it with **How long have you…?**
 
 **S06 · notice** — Know, have, believe: no -ing
-   explanation: Some verbs describe a **state**, not an action: **know**, **have** (= own), **own**, **believe**, **like**, **be**. They usually stay simple, even for a long time up to now.
+   explanation: **Know**, **have** (= own), **own** and **believe** describe states, not actions. Don’t use **-ing** with them, even for a long time.
    - I’ve known Leo since the first week.
    - I’ve owned this bike since 2020.
    - She’s always believed in me.
-   check: You want to ask Leo about his friendship with Maya. Which question is right?
-   - ✓ How long have you known Maya?  
-     _Yes. **Know** is a state: **have known**._
-   - ✗ How long are you knowing Maya?  
-     _**Know** doesn’t take -ing. Ask: **How long have you known Maya?**_
-   - ✗ How long do you know Maya?  
-     _**Do you know** is about now only. For the time up to now: **How long have you known Maya?**_
+   check: You’ve had your phone for two years. Listen to Leo’s question. What do you say?
+   - ✓ I’ve had it for two years.  
+     _Yes. **Have** (= own) is a state: **I’ve had it**, with no -ing._
+   - ✗ I’m having it for two years.  
+     _**Have** (= own) doesn’t take -ing. For time up to now: **I’ve had it for two years.**_
+   - ✗ I have it for two years.  
+     _**I have it** is about now only. For time up to now: **I’ve had it for two years.**_
 
-**S07 · phrase_set** — Keep going, or stop?
+**S07 · notice** — Keep going, or stop?
+   explanation: **Give up**: stop trying. **Stick with** something: keep doing it, even when it’s hard.
    - Stick with it!
    - Don’t give up.
    - I gave up for years.
    - I’ve kept going.
-   note: **Give up** = stop trying. **Stick with** something = keep doing it, even when it’s hard.
 
 **S08 · reply_choice** — Leo is curious
    context: Your facts: you met Maya at the sign-up evening, four weeks ago.
@@ -516,7 +515,7 @@ _Say how long something has been true, and keep state verbs simple._
    tip: Give **long** and **known** a little more weight. **Have you** is quick and soft, and **her** joins on to **known**.
 
 **S11 · guided_exchange** — Amina asks you
-   situation: Your facts: you’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.
+   situation: You’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.
    goal: Answer with for or since, and say how you stuck with your challenge.
    - Amina: How long have you lived here?
    - **You** (give a length of time): accepts e.g. `[(I've|I have|Ive) lived here] for (three|3) years.`  
@@ -663,15 +662,12 @@ _Catch up with friends, react to their news and tell your six-week story._
    - ✗ Nobody  
      _Listen again to Tariq. He has some big news._
 
-**S04 · phrase_set** — React like a friend
-   - That’s amazing!
-   - Well done!
+**S04 · notice** — React like a friend
+   explanation: React first, then ask for more. To agree, say **Me too** after a positive sentence and **Me neither** after a negative one.
+   - That’s amazing! How long did it take?
    - Oh no! What happened?
-   - Don’t give up!
-   - Me too.
-   - Me neither.
-   - How about you?
-   note: Use **Me too** after a positive sentence (I’ve finished. → Me too.) and **Me neither** after a negative one (I haven’t finished. → Me neither.).
+   - Me too! I’ve finished mine.
+   - Me neither! I haven’t made mine yet.
 
 **S05 · reply_choice** — Leo’s dessert
    context: You haven’t baked your sweet bread yet either.
@@ -688,11 +684,11 @@ _Catch up with friends, react to their news and tell your six-week story._
      → Leo: “Er… I said I haven’t made it.”
 
 **S06 · notice** — Conversations change time
-   explanation: Good conversations move between times. **Experience/now** (I’ve…) → **one moment** (I did… on Saturday) → **still true** (for… / since…) → **next** (I’m going to…). Your question decides the time.
+   explanation: Follow the question. **Up to now**: I’ve… · **One finished time**: I did… · **Still true**: for / since · **Next**: I’m going to…
    - Have you done the 5K yet?
    - I ran five kilometres on Saturday.
    - I’ve played it every night since then.
-   check: Amina says: “I’ve played my song for my family.” You want to know about that time. What do you ask?
+   check: Listen to Amina. You want to know about that time. What do you ask?
    - ✓ When did you play it for them?  
      _Yes. You’re asking about one occasion, so **did**._
    - ✗ When have you played it for them?  
@@ -715,7 +711,7 @@ _Catch up with friends, react to their news and tell your six-week story._
      → Amina: “Give up? It went really well!”
 
 **S08 · guided_exchange** — Maya asks about your six weeks
-   situation: Your facts: six weeks ago you had never baked properly. You’ve baked eight loaves so far. Your best loaf was last Sunday. You nearly gave up in week two. Tomorrow you’re bringing bread to Show & Share.
+   situation: Six weeks ago, you couldn’t bake bread. You’ve baked eight loaves so far. Your best loaf was last Sunday. You nearly gave up in week two. Tomorrow you’re bringing bread to Show & Share.
    goal: Tell Maya your story. Change the time when the question changes.
    - Maya: So, how many loaves have you baked?
    - **You** (give the total so far): accepts e.g. `(I've|I have|Ive) baked (eight|8) [loaves] [so far].`  

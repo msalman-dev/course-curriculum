@@ -242,23 +242,28 @@
    ],
    "note": "Both are about something that **started in the past and is still true now**. Ask about it with **How long have you…?**",
    "check": {
-    "prompt": "Amina got her guitar twelve years ago. She still has it. Which sentence is right?",
-    "stimulus": null,
+    "prompt": "Tariq got his bike in 2020 and still has it. Listen to Leo’s question. How does Tariq start his answer?",
+    "stimulus": {
+     "audio": {
+      "text": "How long have you had your bike?",
+      "speaker": "leo"
+     }
+    },
     "options": [
      {
-      "text": "She’s had it for twelve years.",
+      "text": "Since 2020.",
       "correct": true,
-      "feedback": "Yes. Twelve years is a length of time, so **for**."
+      "feedback": "Yes. **2020** is a starting point, so **since**."
      },
      {
-      "text": "She’s had it since twelve years.",
+      "text": "For 2020.",
       "correct": false,
-      "feedback": "Twelve years is a length, not a starting point: **for twelve years**."
+      "feedback": "**For** needs a length of time, like **for six years**. 2020 is a starting point: **since 2020**."
      },
      {
-      "text": "She has it for twelve years.",
+      "text": "Since six years.",
       "correct": false,
-      "feedback": "For time up to now, use **has had**: **She’s had it for twelve years.**"
+      "feedback": "Six years is a length of time: **for six years**. Or use the start: **since 2020**."
      }
     ]
    }
@@ -272,7 +277,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Know, have, believe: no -ing",
-   "explanation": "Some verbs describe a **state**, not an action: **know**, **have** (= own), **own**, **believe**, **like**, **be**. They usually stay simple, even for a long time up to now.",
+   "explanation": "**Know**, **have** (= own), **own** and **believe** describe states, not actions. Don’t use **-ing** with them, even for a long time.",
    "examples": [
     {
      "text": "I’ve known Leo since the first week.",
@@ -306,67 +311,85 @@
     }
    ],
    "check": {
-    "prompt": "You want to ask Leo about his friendship with Maya. Which question is right?",
-    "stimulus": null,
+    "prompt": "You’ve had your phone for two years. Listen to Leo’s question. What do you say?",
+    "stimulus": {
+     "audio": {
+      "text": "That phone looks old! How long have you had it?",
+      "speaker": "leo"
+     }
+    },
     "options": [
      {
-      "text": "How long have you known Maya?",
+      "text": "I’ve had it for two years.",
       "correct": true,
-      "feedback": "Yes. **Know** is a state: **have known**."
+      "feedback": "Yes. **Have** (= own) is a state: **I’ve had it**, with no -ing."
      },
      {
-      "text": "How long are you knowing Maya?",
+      "text": "I’m having it for two years.",
       "correct": false,
-      "feedback": "**Know** doesn’t take -ing. Ask: **How long have you known Maya?**"
+      "feedback": "**Have** (= own) doesn’t take -ing. For time up to now: **I’ve had it for two years.**"
      },
      {
-      "text": "How long do you know Maya?",
+      "text": "I have it for two years.",
       "correct": false,
-      "feedback": "**Do you know** is about now only. For the time up to now: **How long have you known Maya?**"
+      "feedback": "**I have it** is about now only. For time up to now: **I’ve had it for two years.**"
      }
     ]
    }
   },
   {
    "id": "B1-C04-L04-S07",
-   "type": "phrase_set",
-   "activity_type": "AT-02",
+   "type": "notice",
+   "activity_type": "AT-11",
    "support_level": null,
    "scored": false,
    "critical": false,
    "cta": "Continue",
    "title": "Keep going, or stop?",
-   "phrases": [
+   "explanation": "**Give up**: stop trying. **Stick with** something: keep doing it, even when it’s hard.",
+   "examples": [
     {
      "text": "Stick with it!",
      "audio": {
       "text": "Stick with it!",
       "speaker": "leo"
-     }
+     },
+     "highlight": [
+      "Stick with"
+     ]
     },
     {
      "text": "Don’t give up.",
      "audio": {
       "text": "Don’t give up.",
       "speaker": "leo"
-     }
+     },
+     "highlight": [
+      "give up"
+     ]
     },
     {
      "text": "I gave up for years.",
      "audio": {
       "text": "I gave up for years.",
       "speaker": "amina"
-     }
+     },
+     "highlight": [
+      "gave up"
+     ]
     },
     {
      "text": "I’ve kept going.",
      "audio": {
       "text": "I’ve kept going.",
       "speaker": "amina"
-     }
+     },
+     "highlight": [
+      "kept going"
+     ]
     }
    ],
-   "note": "**Give up** = stop trying. **Stick with** something = keep doing it, even when it’s hard."
+   "check": null
   },
   {
    "id": "B1-C04-L04-S08",
@@ -445,7 +468,7 @@
     "text": "She’s had…"
    },
    "secondary_text": null,
-   "feedback_success": "Exactly. **She’s had her guitar for twelve years.**",
+   "feedback_success": "**Has had** + **for** a length of time: she still has the guitar.",
    "allow_retry": true,
    "accepted": [
     "(she's|she has) had (it|her guitar|the guitar|this guitar) for (twelve|12) years.",
@@ -515,7 +538,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Amina asks you",
-   "situation": "Your facts: you’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.",
+   "situation": "You’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.",
    "goal": "Answer with for or since, and say how you stuck with your challenge.",
    "phrase_bank": [
     "for three years",
@@ -554,7 +577,10 @@
         "feedback": "Say: **I’ve lived here for three years.**"
        }
       ],
-      "feedback_no_match": "Give the length: **I’ve lived here for three years.**"
+      "feedback_no_match": "Give the length: **I’ve lived here for three years.**",
+      "phrases": [
+       "for… years"
+      ]
      }
     },
     {
@@ -587,7 +613,11 @@
         "feedback": "**Know** doesn’t take -ing: **I’ve known him since week one.**"
        }
       ],
-      "feedback_no_match": "Give the start: **I’ve known him since week one.**"
+      "feedback_no_match": "Give the start: **I’ve known him since week one.**",
+      "phrases": [
+       "since week one",
+       "for four weeks"
+      ]
      }
     },
     {
@@ -607,7 +637,9 @@
        "Yes I nearly gave up but I stuck with it.",
        "Yes but I stuck with it.",
        "Yes but I (didn't|did not|didnt) give up.",
-       "Yes I nearly gave up in week (two|2) but I kept (going|baking)."
+       "Yes I nearly gave up in week (two|2) but I kept (going|baking).",
+       "Yes in week (two|2).",
+       "Yes I nearly gave up."
       ],
       "near_misses": [
        {
@@ -619,7 +651,11 @@
         "feedback": "After **didn’t**, say **give up**: **Yes, but I didn’t give up.**"
        }
       ],
-      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**"
+      "feedback_no_match": "Tell her: **Yes, in week two, but I stuck with it.**",
+      "phrases": [
+       "I nearly gave up, but…",
+       "I stuck with it."
+      ]
      }
     },
     {

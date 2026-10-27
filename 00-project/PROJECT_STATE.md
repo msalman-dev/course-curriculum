@@ -19,13 +19,13 @@ The validator figures are technical import checks only. There is no learner evid
 
 - **Audit** of real lessons, the app contract and the old demo: `reviews/2026-10-27-claude-reset/review.md`, with raw evidence in `audit_findings_raw.md`.
 - **B1-C04 “The Six-Week Challenge” rebuilt:** 7 lessons, 78 screens, one story.
-  - App validator: 0 errors, 0 warnings. 192 answer tests pass through the app matcher.
+  - App validator: 0 errors, 0 warnings. 200 answer tests pass through the app matcher.
   - Know/own/believe obligation closed in L04.
   - Chapter renamed from “Talking About Progress and Achievements” (near-match to a Busuu title); IDs kept.
   - Backup: `backups/2026-10-27-b1-c04-before-r4/`.
 - **Preview rebuilt** (`demo/`) on the real app player components, with three proposed screen types: `reply_choice`, `open_response` and `dialogue.listen_first`. The old ChatGPT workbench is in `backups/2026-10-27-legacy-demo-workbench/`.
 - **State files consolidated** (this file, START_HERE, WORK_QUEUE, AGENTS.md).
-- **Owner review notes on L01 handled** (`notes/languacinema-review-notes-2026-10-27.json`): L01 is now 15 screens, with new S07A and S10A and unchanged IDs otherwise. New `word_forms` type, completed states, honest speech/typing notes, and a neutral open-response state. See `reviews/2026-10-27-claude-reset/owner_notes_b1_c04_l01.md`.
+- **Owner review notes on L01 handled** (`notes/languacinema-review-notes-2026-10-27.json`): L01 is now 15 screens, with new S07A and S10A and unchanged IDs otherwise. New `word_forms` type, completed states, honest speech/typing notes, and a neutral open-response state. See `reviews/2026-10-27-claude-reset/owner_notes_b1_c04_l01.md`. On 28 Oct the owner said L01 is right, and the same fixes were applied to matching screens in L02–L06. 200 answer tests pass.
 
 ## Owner decisions (27 Oct 2026)
 
