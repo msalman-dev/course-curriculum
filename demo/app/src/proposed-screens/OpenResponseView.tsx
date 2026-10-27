@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { Check, Mic, Square } from 'lucide-react';
+import { Check, Mic, Save, Square } from 'lucide-react';
 import { useSpeechRecognition } from '@/hooks/useSpeechRecognition';
 import { speechLocaleFor } from '@/lib/course/contentLanguage';
 import { cn } from '@/lib/utils';
@@ -19,9 +19,11 @@ const matchesTip = (pattern: string, answer: string): boolean => {
 
 /**
  * Open response (proposed). The learner says or writes something of their own; there is no
- * single right answer, so nothing is marked wrong. After "Done" they see what they wrote,
- * targeted tips for common slips (watch_for), an encouraging note, an optional self-check and an
- * example to compare with. The screen never blocks: the first submission unlocks Continue.
+ * single right answer, so nothing is marked wrong or right. After "Done" the answer is saved and
+ * the learner sees: what they wrote; what worked (look_for, rule-based noticing); tips for common
+ * slips (watch_for); a neutral "saved, not graded" note; a self-check with a count; and an example
+ * to compare with, only when asked. Editing and resubmitting recomputes the notes. The screen never
+ * blocks: the first submission unlocks Continue. It never shows a success state for submitting.
  */
 export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
   const t = useTranslations('lesson.answer');
@@ -32,12 +34,18 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
   const [submitted, setSubmitted] = useState<string | null>(null);
   const [checked, setChecked] = useState<Record<number, boolean>>({});
   const [showModel, setShowModel] = useState(false);
+  const [spoke, setSpoke] = useState(false);
   const resolved = useRef(false);
 
   const tips = useMemo(
     () => (submitted ? screen.watch_for.filter((tip) => matchesTip(tip.pattern, submitted)) : []),
     [submitted, screen.watch_for]
   );
+  const worked = useMemo(
+    () => (submitted ? (screen.look_for ?? []).filter((rule) => matchesTip(rule.pattern, submitted)) : []),
+    [submitted, screen.look_for]
+  );
+  const checkedCount = Object.values(checked).filter(Boolean).length;
 
   const submit = () => {
     const answer = draft.trim();
@@ -51,7 +59,11 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
 
   const toggleMic = () => {
     if (speech.listening) speech.stop();
-    else speech.start((text) => setDraft((d) => (d.trim() ? `${d.trim()} ${text}` : text)));
+    else
+      speech.start((text) => {
+        setSpoke(true);
+        setDraft((d) => (d.trim() ? `${d.trim()} ${text}` : text));
+      });
   };
 
   return (
@@ -126,14 +138,39 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
           <Card dir="ltr" className="whitespace-pre-line text-lg text-slate-900">
             {submitted}
           </Card>
+          {/* Saved, not graded: neutral, never the green "correct" state. */}
+          <div dir="auto" role="status" className="flex items-start gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-slate-700">
+            <Save className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" aria-hidden />
+            <div>
+              <p className="font-semibold">{tp('savedNotGraded')}</p>
+              <p>
+                <RichText text={screen.feedback_done} />
+              </p>
+              {spoke && <p className="mt-1 text-sm text-slate-500">{tp('speechWordsOnly')}</p>}
+            </div>
+          </div>
+          {worked.length > 0 && (
+            <Card className="space-y-2 border-emerald-200 bg-emerald-50/60">
+              <p className="text-sm font-semibold text-emerald-800">{tp('whatWorked')}</p>
+              <ul className="space-y-1">
+                {worked.map((rule) => (
+                  <li key={rule.pattern} dir="auto" className="flex items-start gap-2 text-emerald-950">
+                    <Check className="mt-1 h-4 w-4 shrink-0 text-emerald-600" aria-hidden />
+                    <RichText text={rule.feedback} />
+                  </li>
+                ))}
+              </ul>
+            </Card>
+          )}
           {tips.map((tip) => (
             <Feedback key={tip.pattern} tone="retry" message={tip.feedback} />
           ))}
-          <Feedback tone="correct" message={screen.feedback_done} />
 
           {screen.checklist.length > 0 && (
             <Card className="space-y-2">
-              <p className="text-sm font-semibold text-slate-500">{tp('checkYourself')}</p>
+              <p className="text-sm font-semibold text-slate-500">
+                {tp('checkYourself')} · {tp('checkedCount', { done: checkedCount, total: screen.checklist.length })}
+              </p>
               {screen.checklist.map((item, i) => (
                 <label key={i} dir="auto" className="flex cursor-pointer items-start gap-3 text-slate-800">
                   <input
@@ -172,6 +209,7 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
               onClick={() => {
                 setDraft(submitted);
                 setSubmitted(null);
+                setShowModel(false);
               }}
               className="rounded-2xl px-4 py-2.5 font-semibold text-slate-600 hover:bg-slate-100"
             >

@@ -33,9 +33,9 @@
   "ability": "You can ask about life experiences and say what you have and haven’t done.",
   "recap": [
    "Have you ever…?",
-   "Yes, I have. / No, I haven’t.",
+   "Yes, I have. / No, I haven’t. / Yes, he has.",
    "I’ve never…",
-   "tried, made, seen, done, been"
+   "tried, cooked · seen, done"
   ],
   "next_preview": "Next: Leo cooks his first dinner, and you ask him how it went.",
   "cta": "Continue to Lesson 2"
@@ -240,8 +240,8 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "Short answers keep “have”",
-   "explanation": "Answer a **have** question with **have**: **Yes, I have.** / **No, I haven’t.** To say “not at any time”, use **I’ve never…**",
+   "title": "Short answers: have or has",
+   "explanation": "Answer a **have** question with **have**, not **did**. For **he**, **she** or a name, use **has**.",
    "examples": [
     {
      "text": "Yes, I have.",
@@ -262,94 +262,145 @@
      "highlight": [
       "haven’t"
      ]
-    },
-    {
-     "text": "I’ve never played on a stage.",
-     "audio": {
-      "text": "I’ve never played on a stage.",
-      "speaker": "amina"
-     },
-     "highlight": [
-      "I’ve never"
-     ]
     }
    ],
    "check": {
-    "prompt": "Tariq asks Leo: “Have you ever cooked for six people?” Leo hasn’t. What does Leo say?",
-    "stimulus": null,
+    "prompt": "Listen to Maya’s question. Tariq ran 5K once. What’s the short answer?",
+    "stimulus": {
+     "audio": {
+      "text": "Has Tariq ever run five kilometres?",
+      "speaker": "maya"
+     }
+    },
     "options": [
      {
-      "text": "No, I haven’t.",
+      "text": "Yes, he has.",
       "correct": true,
-      "feedback": "Right. A **have** question gets a **have** answer."
+      "feedback": "Right. **Has** question, **has** answer."
      },
      {
-      "text": "No, I didn’t.",
+      "text": "Yes, he did.",
       "correct": false,
-      "feedback": "**Didn’t** answers a **did** question. Tariq asked with **have**."
+      "feedback": "**Did** answers a **did** question. Maya asked with **has**."
      },
      {
-      "text": "No, I haven’t never.",
+      "text": "Yes, he have.",
       "correct": false,
-      "feedback": "**Never** already means “not ever”. Say **No, I haven’t.** or **I’ve never cooked for six people.**"
+      "feedback": "With **he**, use **has**: he has, she has, Tariq has."
      }
     ]
    }
   },
   {
    "id": "B1-C04-L01-S07",
-   "type": "phrase_set",
+   "type": "word_forms",
+   "activity_type": "AT-11",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Have + past participle",
+   "intro": "After **have** or **has**, use the **past participle**. Some verbs just add **-ed**. Others change.",
+   "columns": [
+    "base",
+    "past",
+    "past participle"
+   ],
+   "groups": [
+    {
+     "label": "Regular: add -ed",
+     "rows": [
+      {
+       "forms": [
+        "try",
+        "tried",
+        "tried"
+       ],
+       "example": {
+        "text": "I’ve tried yoga.",
+        "audio": {
+         "text": "I’ve tried yoga.",
+         "speaker": "leo"
+        }
+       }
+      },
+      {
+       "forms": [
+        "cook",
+        "cooked",
+        "cooked"
+       ],
+       "example": {
+        "text": "I’ve cooked for my family.",
+        "audio": {
+         "text": "I’ve cooked for my family.",
+         "speaker": "leo"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "label": "Irregular: learn them",
+     "rows": [
+      {
+       "forms": [
+        "see",
+        "saw",
+        "seen"
+       ],
+       "example": {
+        "text": "I’ve seen that film.",
+        "audio": {
+         "text": "I’ve seen that film.",
+         "speaker": "tariq"
+        }
+       }
+      },
+      {
+       "forms": [
+        "do",
+        "did",
+        "done"
+       ],
+       "example": {
+        "text": "I’ve done a 5K race.",
+        "audio": {
+         "text": "I’ve done a 5K race.",
+         "speaker": "tariq"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "note": "You’ll meet more irregular ones as you go: **make → made**, **be → been**."
+  },
+  {
+   "id": "B1-C04-L01-S07A",
+   "type": "language_card",
    "activity_type": "AT-02",
    "support_level": null,
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "After “have”: the -ed form, and some special ones",
-   "phrases": [
-    {
-     "text": "I’ve tried it.",
-     "audio": {
-      "text": "I’ve tried it.",
-      "speaker": "leo"
-     }
-    },
-    {
-     "text": "I’ve cooked for friends.",
-     "audio": {
-      "text": "I’ve cooked for friends.",
-      "speaker": "leo"
-     }
-    },
-    {
-     "text": "I’ve made bread.",
-     "audio": {
-      "text": "I’ve made bread.",
-      "speaker": "maya"
-     }
-    },
-    {
-     "text": "I’ve seen that film.",
-     "audio": {
-      "text": "I’ve seen that film.",
-      "speaker": "tariq"
-     }
-    },
-    {
-     "text": "I’ve done a 5K race.",
-     "audio": {
-      "text": "I’ve done a 5K race.",
-      "speaker": "tariq"
-     }
-    },
-    {
-     "text": "I’ve been to Scotland.",
-     "audio": {
-      "text": "I’ve been to Scotland.",
-      "speaker": "amina"
-     }
+   "label": "Say what you haven’t done",
+   "target": {
+    "text": "I’ve never…",
+    "audio": {
+     "text": "I’ve never…",
+     "speaker": "narrator"
     }
-   ],
-   "note": "Most verbs use the same **-ed** form as the past: tried, cooked. Some change: make → **made**, see → **seen**, do → **done**, be → **been**. Learn them as you meet them."
+   },
+   "meaning": "**Not at any time in my life.** Use the past participle after it.",
+   "example": {
+    "text": "I’ve never been on a stage.",
+    "audio": {
+     "text": "I’ve never been on a stage.",
+     "speaker": "amina"
+    }
+   },
+   "note": "**Never** already means “not ever”, so don’t add **not**: I’ve never tried it."
   },
   {
    "id": "B1-C04-L01-S08",
@@ -372,40 +423,40 @@
    "prompt": "What do you say?",
    "options": [
     {
-     "text": "Yes, I have, once.",
+     "text": "Yes, I have. I tried it last year.",
      "correct": true,
-     "feedback": "Natural. **Yes, I have** answers the **have** question.",
+     "feedback": "**Yes, I have** answers the experience question. **Last year** is a finished time, so the next sentence uses the past: **I tried**.",
      "reply": {
       "speaker": "maya",
-      "text": "Once? Great. This time you can bake a really good loaf.",
+      "text": "Oh nice, so you know the basics. Six weeks from now, you’ll be a real baker!",
       "audio": {
-       "text": "Once? Great. This time you can bake a really good loaf.",
+       "text": "Oh nice, so you know the basics. Six weeks from now, you’ll be a real baker!",
        "speaker": "maya"
       }
      }
     },
     {
-     "text": "Yes, I did, once.",
+     "text": "Yes, I did. I tried it last year.",
      "correct": false,
-     "feedback": "Maya asked with **have**, so answer with **have**: **Yes, I have.**",
+     "feedback": "Maya asked with **have**, so start with **Yes, I have.**",
      "reply": {
       "speaker": "maya",
-      "text": "Sorry? Oh, you mean you have. OK!",
+      "text": "Did…? Oh, you mean you have. OK!",
       "audio": {
-       "text": "Sorry? Oh, you mean you have. OK!",
+       "text": "Did…? Oh, you mean you have. OK!",
        "speaker": "maya"
       }
      }
     },
     {
-     "text": "No, I’ve never bake.",
+     "text": "No, I’ve never tried it.",
      "correct": false,
-     "feedback": "Two things: you **have** tried it, and after **I’ve** the verb is **baked**.",
+     "feedback": "But you **have** tried it, once last year. Start with **Yes, I have.**",
      "reply": {
       "speaker": "maya",
-      "text": "Never? I thought you tried it last year…",
+      "text": "Never? I thought you tried it last year!",
       "audio": {
-       "text": "Never? I thought you tried it last year…",
+       "text": "Never? I thought you tried it last year!",
        "speaker": "maya"
       }
      }
@@ -420,15 +471,15 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "Leo’s sign-up card",
-   "prompt": "Leo writes his challenge on the card. Complete it: “I’ve never ___ for friends.” (cook)",
+   "title": "Leo’s challenge card",
+   "prompt": "Leo is filling in his card for the challenge. Complete it with the right form of **cook**.",
    "stimulus": null,
    "support": {
     "kind": "frame",
     "text": "I’ve never ___ for friends."
    },
    "secondary_text": null,
-   "feedback_success": "Yes. **I’ve never cooked for friends.** That’s Leo’s challenge.",
+   "feedback_success": "**cook → cooked.** After **have**, use the past participle. Cook is regular, so add **-ed**.",
    "allow_retry": true,
    "accepted": [
     "cooked",
@@ -437,18 +488,18 @@
    "near_misses": [
     {
      "pattern": "cook",
-     "feedback": "After **I’ve never**, use the -ed form: **cooked**."
+     "feedback": "After **I’ve never**, use the past participle. Cook is regular: add **-ed**."
     },
     {
      "pattern": "cooking",
-     "feedback": "After **I’ve never**, use **cooked**."
+     "feedback": "Not the **-ing** form here. After **have**, use the past participle: add **-ed**."
     },
     {
-     "pattern": "(cookt|coocked|cokked)",
-     "feedback": "Nearly. The spelling is **cooked**."
+     "pattern": "(cookt|coocked|cokked|cookd)",
+     "feedback": "Nearly! Check the spelling: cook + **-ed**."
     }
    ],
-   "feedback_no_match": "Use the -ed form after **I’ve never**: **I’ve never cooked for friends.**"
+   "feedback_no_match": "After **have**, use the past participle: **I’ve never cooked for friends.**"
   },
   {
    "id": "B1-C04-L01-S10",
@@ -458,7 +509,7 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "You want to ask Amina about the stage. Build your question.",
+   "prompt": "Amina says she only plays the guitar at home. Find out if she’s ever been brave enough to play for people.",
    "mode": "words",
    "items": [
     "played",
@@ -480,8 +531,46 @@
      "stage?"
     ]
    ],
-   "feedback_correct": "**Have you ever played on a stage?** Have, then you, then ever, then the -ed form.",
-   "feedback_incorrect": "Start with **Have you ever**, then the verb: **played on a stage?**"
+   "audio": {
+    "text": "Have you ever played on a stage?",
+    "speaker": "narrator"
+   },
+   "feedback_correct": "**Have + you + ever + past participle.** Listen to the whole question.",
+   "feedback_incorrect": "Start with **Have**. **Ever** goes just before the past participle."
+  },
+  {
+   "id": "B1-C04-L01-S10A",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Listen to Amina’s answer. Who has played on a stage?",
+   "stimulus": {
+    "audio": {
+     "text": "No, I haven’t. But my sister has. She sings in a band.",
+     "speaker": "amina"
+    }
+   },
+   "options": [
+    {
+     "text": "Amina’s sister",
+     "correct": true,
+     "feedback": "Yes. **But my sister has.** She sings in a band."
+    },
+    {
+     "text": "Amina",
+     "correct": false,
+     "feedback": "Amina says **No, I haven’t.** Listen for **But my sister has.**"
+    },
+    {
+     "text": "Nobody",
+     "correct": false,
+     "feedback": "Someone has. Listen for **But my sister has.**"
+    }
+   ],
+   "transcript_after": true
   },
   {
    "id": "B1-C04-L01-S11",
@@ -491,8 +580,8 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "Say it like a question you mean",
-   "instruction": "Listen, then ask the question out loud. Say **have you** quickly and lightly, and stress the activity.",
+   "title": "Make your question sound natural",
+   "instruction": "Listen first, then ask the question out loud.",
    "model": {
     "text": "Have you ever played on a stage?",
     "audio": {
@@ -502,18 +591,18 @@
    },
    "focus": {
     "kind": "weak_forms",
-    "marked_text": "Have_you ever **PLAYED** on a **STAGE**?"
+    "marked_text": "Have you ever **played** on a **stage**?"
    },
-   "tip": "**Have you** sounds short and soft, like “havya”. The important words, **played** and **stage**, are strong.",
+   "tip": "**Have you** is quick and soft, joined together. Give **played** and **stage** a little more weight.",
    "record": true,
-   "feedback_clear": "Clear question. The listener knows exactly what you’re asking.",
+   "feedback_clear": "That’s the question.",
    "accepted": [
     "Have you ever played on a stage?"
    ],
    "near_misses": [
     {
      "pattern": "Have you ever play on a stage?",
-     "feedback": "Say the -ed ending: **Have you ever played on a stage?**"
+     "feedback": "Say the past participle: **Have you ever played on a stage?**"
     },
     {
      "pattern": "Did you ever play on a stage?",
@@ -531,8 +620,8 @@
    "critical": false,
    "cta": "Continue",
    "title": "Getting to know Tariq",
-   "situation": "Tariq sits next to you. Your facts: you’ve baked bread once. You’ve never run five kilometres.",
-   "goal": "Answer Tariq’s two questions, then ask him one.",
+   "situation": "Tariq sits next to you. You’ve baked bread once. You’ve never run five kilometres.",
+   "goal": "Answer Tariq, then ask him a question.",
    "phrase_bank": [
     "Yes, I have.",
     "No, I haven’t.",
@@ -542,9 +631,9 @@
    "turns": [
     {
      "speaker": "tariq",
-     "text": "Hi! Have you ever baked bread?",
+     "text": "So, have you ever baked bread?",
      "audio": {
-      "text": "Hi! Have you ever baked bread?",
+      "text": "So, have you ever baked bread?",
       "speaker": "tariq"
      }
     },
@@ -555,7 +644,12 @@
       "accepted": [
        "Yes (I've|I have|Ive) baked (it|bread) once.",
        "Yes I have[, once].",
-       "(I've|I have|Ive) baked (it|bread) once."
+       "(I've|I have|Ive) baked (it|bread) once.",
+       "I have actually.",
+       "Actually I have.",
+       "Yes once.",
+       "Once yes.",
+       "Yes I have actually."
       ],
       "near_misses": [
        {
@@ -567,14 +661,18 @@
         "feedback": "After **I’ve**, say **baked**: **Yes, I’ve baked it once.**"
        }
       ],
-      "feedback_no_match": "You’ve baked bread once: **Yes, I have.**"
+      "feedback_no_match": "You’ve baked bread once: **Yes, I have.**",
+      "phrases": [
+       "Yes, I have.",
+       "Yes, once."
+      ]
      }
     },
     {
      "speaker": "tariq",
-     "text": "Nice. Have you ever run five kilometres?",
+     "text": "Oh nice! What about running? Have you ever run five kilometres?",
      "audio": {
-      "text": "Nice. Have you ever run five kilometres?",
+      "text": "Oh nice! What about running? Have you ever run five kilometres?",
       "speaker": "tariq"
      }
     },
@@ -586,7 +684,9 @@
        "No I (haven't|have not|havent).",
        "(I've|I have|Ive) never run (five|5) (kilometres|km).",
        "No (I've|I have|Ive) never (run (five|5) (kilometres|km)|done it).",
-       "No never."
+       "No never.",
+       "Never.",
+       "No not yet."
       ],
       "near_misses": [
        {
@@ -602,14 +702,18 @@
         "feedback": "Use one negative: **No, I haven’t.**"
        }
       ],
-      "feedback_no_match": "You’ve never done it: **No, I haven’t.**"
+      "feedback_no_match": "You’ve never done it: **No, I haven’t.**",
+      "phrases": [
+       "No, I haven’t.",
+       "I’ve never…"
+      ]
      }
     },
     {
      "speaker": "tariq",
-     "text": "Me neither, really. Your turn: ask me something!",
+     "text": "Me neither, to be honest. OK, your turn. What do you want to know?",
      "audio": {
-      "text": "Me neither, really. Your turn: ask me something!",
+      "text": "Me neither, to be honest. OK, your turn. What do you want to know?",
       "speaker": "tariq"
      }
     },
@@ -632,7 +736,11 @@
         "feedback": "Start the question with **Have**: **Have you ever tried yoga?**"
        }
       ],
-      "feedback_no_match": "Ask about any experience: **Have you ever tried yoga?**"
+      "feedback_no_match": "Ask about any experience: **Have you ever tried yoga?**",
+      "phrases": [
+       "Have you ever tried…?",
+       "Have you ever been to…?"
+      ]
      }
     },
     {
@@ -644,7 +752,7 @@
      }
     }
    ],
-   "feedback_success": "You answered with have and haven’t, and asked your own question.",
+   "feedback_success": "You answered with have and haven’t, and asked a question of your own.",
    "text_fallback": true,
    "allow_retry": true
   },
@@ -657,11 +765,11 @@
    "critical": false,
    "cta": "Finish lesson",
    "title": "Your challenge",
-   "prompt": "Choose something you’ve never done and would like to learn in six weeks. Tell Maya what it is, and something similar you **have** tried.",
-   "situation": "It can be real or imagined: cooking, a sport, an instrument, a language, drawing…",
+   "prompt": "Tell Maya your challenge: something you’ve **never** done, something close to it you **have** tried, and what you’d like to do by week six.",
+   "situation": "Real or imagined: cooking, a sport, music, a language, drawing…",
    "support": {
     "kind": "frame",
-    "text": "I’ve never…\nI’ve tried…\nI’d like to…"
+    "text": "I’ve never…\nI’ve tried…\nBy week six, I’d like to…"
    },
    "allow_speech": true,
    "watch_for": [
@@ -671,26 +779,41 @@
     },
     {
      "pattern": "\\b(have|'ve)\\s+never\\s+(go|do|see|make|be|eat|take|write|run|swim|sing|cook|try|play|bake|draw)\\b(?!\\w)",
-     "feedback": "After **I’ve never**, use the -ed form or the special form: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**"
+     "feedback": "After **I’ve never**, use the past participle: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**"
     },
     {
      "pattern": "\\bI\\s+(have|'ve)\\s+(went|did|saw|ate|took|wrote|sang|swam|ran)\\b",
-     "feedback": "After **I’ve**, use the special form: **gone/been, done, seen, eaten, taken, written, sung, swum, run**."
+     "feedback": "After **I’ve**, use the past participle: **been, done, seen, eaten, taken, written, sung, swum, run**."
+    }
+   ],
+   "look_for": [
+    {
+     "pattern": "\\b(I've|I’ve|I have)\\s+never\\s+\\w+",
+     "feedback": "You said what you’ve never done with **I’ve never…**"
+    },
+    {
+     "pattern": "\\b(I've|I’ve|I have)\\s+(tried|done|made|played|cooked|baked|been|seen|learned|learnt|taken|sung)\\b",
+     "feedback": "You described a related experience with **I’ve + past participle**."
+    },
+    {
+     "pattern": "\\b(I'd|I’d|I would)\\s+like\\s+to\\b|\\bI\\s+want\\s+to\\b",
+     "feedback": "You said what you’d like to do next."
     }
    ],
    "checklist": [
-    "I said one thing I’ve never done.",
-    "I said one thing I have tried.",
-    "I used the -ed form (or a special form) after have."
+    "I said something I’ve never done.",
+    "I said something close to it that I have tried.",
+    "I said what I’d like to do by week six.",
+    "After have, I used the past participle (tried, been, made…)."
    ],
    "model": {
-    "text": "I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.",
+    "text": "I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.",
     "audio": {
-     "text": "I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.",
+     "text": "I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.",
      "speaker": "amina"
     }
    },
-   "feedback_done": "Thanks for sharing. That’s your challenge for the next six weeks."
+   "feedback_done": "Use the self-check below, or compare with an example. You can edit your answer."
   }
  ]
 }

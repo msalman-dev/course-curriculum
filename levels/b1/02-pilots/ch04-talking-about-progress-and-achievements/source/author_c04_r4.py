@@ -97,12 +97,14 @@ def turn(speaker, text):
     return {'speaker': speaker, 'text': text, 'audio': A(speaker, text)}
 
 
-def learner(move, accepted, near_misses, no_match, required=True, branches=None):
+def learner(move, accepted, near_misses, no_match, required=True, branches=None, phrases=None):
     d = {'move': move, 'required': required, 'accepted': [P(a) for a in accepted],
          'near_misses': [{'pattern': P(p), 'feedback': f} for p, f in near_misses],
          'feedback_no_match': no_match}
     if branches:
         d['branches'] = branches
+    if phrases:  # proposed field: phrase help shown for this turn only
+        d['phrases'] = phrases
     return {'learner': d}
 
 
@@ -115,9 +117,11 @@ class Lesson:
     def __init__(self, lid):
         self.lid, self.n, self.screens = lid, 0, []
 
-    def add(self, type_, at=None, sl=None, cta='Continue', scored=False, critical=False, **fields):
-        self.n += 1
-        sid = f'{self.lid}-S{self.n:02}'
+    def add(self, type_, at=None, sl=None, cta='Continue', scored=False, critical=False, inserted=None, **fields):
+        # inserted='A' adds a screen after the current one without renumbering later screens (S07A).
+        if inserted is None:
+            self.n += 1
+        sid = f'{self.lid}-S{self.n:02}{inserted or ""}'
         s = {'id': sid, 'type': type_, 'activity_type': at, 'support_level': sl,
              'scored': scored, 'critical': critical, 'cta': cta}
         for k, v in fields.items():
@@ -168,6 +172,18 @@ TIP_NEVER_NOT = {
     'feedback': '**Never** already means “not ever”, so you don’t need **not**: **I’ve never tried it.**',
 }
 
+# "What worked" rules for open responses (rule-based noticing; never a grade).
+LOOK_EXPERIENCE = {'pattern': r"\b(I've|I’ve|I have)\s+(never\s+)?(\w+ed|been|done|made|seen|sung|run|had|taken|eaten|written|swum)\b",
+                   'feedback': 'You talked about experience with **I’ve + past participle**.'}
+LOOK_FINISHED_TIME = {'pattern': r"\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\b",
+                      'feedback': 'You gave one moment a finished time (**yesterday**, **last…**, **on…**).'}
+LOOK_SEQUENCE = {'pattern': r"\b(at first|in the end|then)\b", 'feedback': 'You told it in order with **At first… / Then… / In the end…**'}
+LOOK_SO_FAR = {'pattern': r"\b(so far|already|just)\b", 'feedback': 'You said where you are now with **so far**, **already** or **just**.'}
+LOOK_NOT_YET = {'pattern': r"\b(haven't|haven’t|have not)\b[^.!?]*\byet\b|\bnot yet\b", 'feedback': 'You said what isn’t done with **haven’t… yet**.'}
+LOOK_DURATION = {'pattern': r"\bfor\s+(\w+\s+)?(years?|months?|weeks?|days?)\b|\bsince\s+\w+", 'feedback': 'You said how long with **for** or **since**.'}
+LOOK_STATE = {'pattern': r"\b(I've|I’ve|I have)\s+(known|had|lived|owned)\b", 'feedback': 'You used **have known / had / lived** for something still true.'}
+LOOK_NEXT = {'pattern': r"\b(going to|next|tomorrow|I'd like to|I’d like to)\b", 'feedback': 'You said what comes next.'}
+
 CAST_NOTE = 'Six-Week Challenge'
 
 
@@ -204,87 +220,114 @@ def l01():
           meaning='Ask if something has happened **at any time in someone’s life**. You don’t say when.',
           example=T('Have you ever run five kilometres?', 'maya'),
           note='**Ever** means “at any time up to now”. The answer is about the person’s life so far.')
-    x.add('notice', at='AT-11', sl='S1', title='Short answers keep “have”',
-          explanation='Answer a **have** question with **have**: **Yes, I have.** / **No, I haven’t.** To say “not at any time”, use **I’ve never…**',
-          examples=[T('Yes, I have.', 'tariq', highlight=['have']), T('No, I haven’t.', 'amina', highlight=['haven’t']),
-                    T('I’ve never played on a stage.', 'amina', highlight=['I’ve never'])],
-          check={'prompt': 'Tariq asks Leo: “Have you ever cooked for six people?” Leo hasn’t. What does Leo say?', 'stimulus': None,
-                 'options': [opt('No, I haven’t.', True, 'Right. A **have** question gets a **have** answer.'),
-                             opt('No, I didn’t.', False, '**Didn’t** answers a **did** question. Tariq asked with **have**.'),
-                             opt('No, I haven’t never.', False, '**Never** already means “not ever”. Say **No, I haven’t.** or **I’ve never cooked for six people.**')]})
-    x.add('phrase_set', at='AT-02', title='After “have”: the -ed form, and some special ones',
-          phrases=[T('I’ve tried it.', 'leo'), T('I’ve cooked for friends.', 'leo'), T('I’ve made bread.', 'maya'),
-                   T('I’ve seen that film.', 'tariq'), T('I’ve done a 5K race.', 'tariq'), T('I’ve been to Scotland.', 'amina')],
-          note='Most verbs use the same **-ed** form as the past: tried, cooked. Some change: make → **made**, see → **seen**, do → **done**, be → **been**. Learn them as you meet them.')
+    # S06 — short answers only (I've never moves to S07A). The quick check applies the rule to a new
+    # subject (he/has) heard as audio, so the answer is not shown on the screen.
+    x.add('notice', at='AT-11', sl='S1', title='Short answers: have or has',
+          explanation='Answer a **have** question with **have**, not **did**. For **he**, **she** or a name, use **has**.',
+          examples=[T('Yes, I have.', 'tariq', highlight=['have']), T('No, I haven’t.', 'amina', highlight=['haven’t'])],
+          check={'prompt': 'Listen to Maya’s question. Tariq ran 5K once. What’s the short answer?',
+                 'stimulus': {'audio': A('maya', 'Has Tariq ever run five kilometres?')},
+                 'options': [opt('Yes, he has.', True, 'Right. **Has** question, **has** answer.'),
+                             opt('Yes, he did.', False, '**Did** answers a **did** question. Maya asked with **has**.'),
+                             opt('Yes, he have.', False, 'With **he**, use **has**: he has, she has, Tariq has.')]})
+    # S07 — grouped regular/irregular participles, explanation first.
+    x.add('word_forms', at='AT-11', title='Have + past participle',
+          intro='After **have** or **has**, use the **past participle**. Some verbs just add **-ed**. Others change.',
+          columns=['base', 'past', 'past participle'],
+          groups=[{'label': 'Regular: add -ed', 'rows': [
+                      {'forms': ['try', 'tried', 'tried'], 'example': T('I’ve tried yoga.', 'leo')},
+                      {'forms': ['cook', 'cooked', 'cooked'], 'example': T('I’ve cooked for my family.', 'leo')}]},
+                  {'label': 'Irregular: learn them', 'rows': [
+                      {'forms': ['see', 'saw', 'seen'], 'example': T('I’ve seen that film.', 'tariq')},
+                      {'forms': ['do', 'did', 'done'], 'example': T('I’ve done a 5K race.', 'tariq')}]}],
+          note='You’ll meet more irregular ones as you go: **make → made**, **be → been**.')
+    # S07A — I've never… as its own step.
+    x.add('language_card', at='AT-02', inserted='A', label='Say what you haven’t done',
+          target=T('I’ve never…'),
+          meaning='**Not at any time in my life.** Use the past participle after it.',
+          example=T('I’ve never been on a stage.', 'amina'),
+          note='**Never** already means “not ever”, so don’t add **not**: I’ve never tried it.')
     x.add('reply_choice', at='AT-13', sl='S1', title='Maya turns to you', context='Your challenge is baking bread. You tried it once, last year.',
           turn=turn('maya', 'So, have you ever baked bread?'), prompt='What do you say?',
-          options=[opt('Yes, I have, once.', True, 'Natural. **Yes, I have** answers the **have** question.',
-                       ('maya', 'Once? Great. This time you can bake a really good loaf.')),
-                   opt('Yes, I did, once.', False, 'Maya asked with **have**, so answer with **have**: **Yes, I have.**',
-                       ('maya', 'Sorry? Oh, you mean you have. OK!')),
-                   opt('No, I’ve never bake.', False, 'Two things: you **have** tried it, and after **I’ve** the verb is **baked**.',
-                       ('maya', 'Never? I thought you tried it last year…'))])
-    x.add('text_input', at='AT-07', sl='S2', title='Leo’s sign-up card',
-          prompt='Leo writes his challenge on the card. Complete it: “I’ve never ___ for friends.” (cook)',
+          options=[opt('Yes, I have. I tried it last year.', True, '**Yes, I have** answers the experience question. **Last year** is a finished time, so the next sentence uses the past: **I tried**.',
+                       ('maya', 'Oh nice, so you know the basics. Six weeks from now, you’ll be a real baker!')),
+                   opt('Yes, I did. I tried it last year.', False, 'Maya asked with **have**, so start with **Yes, I have.**',
+                       ('maya', 'Did…? Oh, you mean you have. OK!')),
+                   opt('No, I’ve never tried it.', False, 'But you **have** tried it, once last year. Start with **Yes, I have.**',
+                       ('maya', 'Never? I thought you tried it last year!'))])
+    x.add('text_input', at='AT-07', sl='S2', title='Leo’s challenge card',
+          prompt='Leo is filling in his card for the challenge. Complete it with the right form of **cook**.',
           stimulus=None, support={'kind': 'frame', 'text': 'I’ve never ___ for friends.'}, secondary_text=None,
-          feedback_success='Yes. **I’ve never cooked for friends.** That’s Leo’s challenge.', allow_retry=True,
+          feedback_success='**cook → cooked.** After **have**, use the past participle. Cook is regular, so add **-ed**.', allow_retry=True,
           **answer(['cooked', "<I've> never cooked for friends."],
-                   [('cook', 'After **I’ve never**, use the -ed form: **cooked**.'), ('cooking', 'After **I’ve never**, use **cooked**.'),
-                    ('(cookt|coocked|cokked)', 'Nearly. The spelling is **cooked**.')],
-                   'Use the -ed form after **I’ve never**: **I’ve never cooked for friends.**'))
-    x.add('reorder', at='AT-08', sl='S2', prompt='You want to ask Amina about the stage. Build your question.', mode='words',
+                   [('cook', 'After **I’ve never**, use the past participle. Cook is regular: add **-ed**.'),
+                    ('cooking', 'Not the **-ing** form here. After **have**, use the past participle: add **-ed**.'),
+                    ('(cookt|coocked|cokked|cookd)', 'Nearly! Check the spelling: cook + **-ed**.')],
+                   'After **have**, use the past participle: **I’ve never cooked for friends.**'))
+    x.add('reorder', at='AT-08', sl='S2', prompt='Amina says she only plays the guitar at home. Find out if she’s ever been brave enough to play for people.', mode='words',
           items=['played', 'ever', 'you', 'a', 'Have', 'stage?', 'on'],
           correct_orders=[['Have', 'you', 'ever', 'played', 'on', 'a', 'stage?']],
-          feedback_correct='**Have you ever played on a stage?** Have, then you, then ever, then the -ed form.',
-          feedback_incorrect='Start with **Have you ever**, then the verb: **played on a stage?**')
-    x.add('pronunciation', at='AT-26', sl='S1', title='Say it like a question you mean',
-          instruction='Listen, then ask the question out loud. Say **have you** quickly and lightly, and stress the activity.',
+          audio=A('narrator', 'Have you ever played on a stage?'),
+          feedback_correct='**Have + you + ever + past participle.** Listen to the whole question.',
+          feedback_incorrect='Start with **Have**. **Ever** goes just before the past participle.')
+    # S10A — real listening: the transcript appears only after answering.
+    x.add('choice', at='AT-16', sl='S1', inserted='A', prompt='Listen to Amina’s answer. Who has played on a stage?',
+          stimulus={'audio': A('amina', 'No, I haven’t. But my sister has. She sings in a band.')},
+          options=[opt('Amina’s sister', True, 'Yes. **But my sister has.** She sings in a band.'),
+                   opt('Amina', False, 'Amina says **No, I haven’t.** Listen for **But my sister has.**'),
+                   opt('Nobody', False, 'Someone has. Listen for **But my sister has.**')],
+          transcript_after=True)
+    x.add('pronunciation', at='AT-26', sl='S1', title='Make your question sound natural',
+          instruction='Listen first, then ask the question out loud.',
           model=T('Have you ever played on a stage?', 'maya'),
-          focus={'kind': 'weak_forms', 'marked_text': 'Have_you ever **PLAYED** on a **STAGE**?'},
-          tip='**Have you** sounds short and soft, like “havya”. The important words, **played** and **stage**, are strong.',
-          record=True, feedback_clear='Clear question. The listener knows exactly what you’re asking.',
-          **answer(['Have you ever played on a stage?'], [('Have you ever play on a stage?', 'Say the -ed ending: **Have you ever played on a stage?**'),
+          focus={'kind': 'weak_forms', 'marked_text': 'Have you ever **played** on a **stage**?'},
+          tip='**Have you** is quick and soft, joined together. Give **played** and **stage** a little more weight.',
+          record=True, feedback_clear='That’s the question.',
+          **answer(['Have you ever played on a stage?'], [('Have you ever play on a stage?', 'Say the past participle: **Have you ever played on a stage?**'),
                                                           ('Did you ever play on a stage?', 'Start with **Have**: **Have you ever played on a stage?**')],
                    'Try the whole question: **Have you ever played on a stage?**'))
     x.add('guided_exchange', at='AT-30', sl='S2', title='Getting to know Tariq',
-          situation='Tariq sits next to you. Your facts: you’ve baked bread once. You’ve never run five kilometres.',
-          goal='Answer Tariq’s two questions, then ask him one.',
+          situation='Tariq sits next to you. You’ve baked bread once. You’ve never run five kilometres.',
+          goal='Answer Tariq, then ask him a question.',
           phrase_bank=['Yes, I have.', 'No, I haven’t.', 'I’ve never…', 'Have you ever…?'],
-          turns=[turn('tariq', 'Hi! Have you ever baked bread?'),
-                 learner('say you have', ['Yes[,] <I\'ve> baked (it|bread) once.', 'Yes[,] I have[, once].', '<I\'ve> baked (it|bread) once.'],
+          turns=[turn('tariq', 'So, have you ever baked bread?'),
+                 learner('say you have', ['Yes[,] <I\'ve> baked (it|bread) once.', 'Yes[,] I have[, once].', '<I\'ve> baked (it|bread) once.',
+                                          'I have[,] actually.', 'Actually[,] I have.', 'Yes[,] once.', 'Once[,] yes.', 'Yes[,] I have[,] actually.'],
                          [('Yes[,] I did[, once].', 'Tariq asked with **have**: **Yes, I have.**'),
                           ('Yes[,] <I\'ve> bake (it|bread)[ once].', 'After **I’ve**, say **baked**: **Yes, I’ve baked it once.**')],
-                         'You’ve baked bread once: **Yes, I have.**'),
-                 turn('tariq', 'Nice. Have you ever run five kilometres?'),
-                 learner('say you never have', ['No[,] I <haven\'t>.', '<I\'ve> never run (five|5) (kilometres|km).', 'No[,] <I\'ve> never (run (five|5) (kilometres|km)|done it).', 'No[,] never.'],
+                         'You’ve baked bread once: **Yes, I have.**', phrases=['Yes, I have.', 'Yes, once.']),
+                 turn('tariq', 'Oh nice! What about running? Have you ever run five kilometres?'),
+                 learner('say you never have', ['No[,] I <haven\'t>.', '<I\'ve> never run (five|5) (kilometres|km).', 'No[,] <I\'ve> never (run (five|5) (kilometres|km)|done it).', 'No[,] never.', 'Never.', 'No[,] not yet.'],
                          [('No[,] I <didn\'t>.', 'He asked with **have**: **No, I haven’t.**'),
                           ('<I\'ve> never (ran|runned) (five|5) (kilometres|km).', 'After **I’ve never**, the form is **run**: **I’ve never run five kilometres.**'),
                           ('No[,] I <haven\'t> never.', 'Use one negative: **No, I haven’t.**')],
-                         'You’ve never done it: **No, I haven’t.**'),
-                 turn('tariq', 'Me neither, really. Your turn: ask me something!'),
-                 learner('ask about his experience', ['Have you ever (tried|baked|cooked|played|been|seen|made|done|run|sung|eaten|visited|swum|ridden|driven) [a|an|the] {name}[?]',
+                         'You’ve never done it: **No, I haven’t.**', phrases=['No, I haven’t.', 'I’ve never…']),
+                 turn('tariq', 'Me neither, to be honest. OK, your turn. What do you want to know?'),
+                 learner('ask about his experience', ['Have you ever (tried|baked|cooked|played|been|seen|made|done|run|sung|eaten|visited|swum|ridden|driven) [(a|an|the)] {name}[?]',
                                                       'Have you ever (tried|baked|cooked|played|sung|swum|travelled|danced|painted|run)[ alone| abroad| in public]?',
                                                       'Have you ever (been|travelled|gone) to {place}[?]'],
                          [('Did you ever {name}[?]', 'For life experience, start with **Have you ever…?** **Have you ever tried yoga?**'),
                           ('You have ever {name}[?]', 'Start the question with **Have**: **Have you ever tried yoga?**')],
-                         'Ask about any experience: **Have you ever tried yoga?**',
-                         branches=None),
+                         'Ask about any experience: **Have you ever tried yoga?**', phrases=['Have you ever tried…?', 'Have you ever been to…?']),
                  turn('tariq', 'Hmm, no, I haven’t! Maybe that’s my next challenge.')],
-          feedback_success='You answered with have and haven’t, and asked your own question.', text_fallback=True, allow_retry=True)
+          feedback_success='You answered with have and haven’t, and asked a question of your own.', text_fallback=True, allow_retry=True)
     x.add('open_response', at='AT-35', sl='S3', cta='Finish lesson', title='Your challenge',
-          prompt='Choose something you’ve never done and would like to learn in six weeks. Tell Maya what it is, and something similar you **have** tried.',
-          situation='It can be real or imagined: cooking, a sport, an instrument, a language, drawing…',
-          support={'kind': 'frame', 'text': 'I’ve never…\nI’ve tried…\nI’d like to…'}, allow_speech=True,
+          prompt='Tell Maya your challenge: something you’ve **never** done, something close to it you **have** tried, and what you’d like to do by week six.',
+          situation='Real or imagined: cooking, a sport, music, a language, drawing…',
+          support={'kind': 'frame', 'text': 'I’ve never…\nI’ve tried…\nBy week six, I’d like to…'}, allow_speech=True,
           watch_for=[TIP_NEVER_NOT,
                      {'pattern': r"\b(have|'ve)\s+never\s+(go|do|see|make|be|eat|take|write|run|swim|sing|cook|try|play|bake|draw)\b(?!\w)",
-                      'feedback': 'After **I’ve never**, use the -ed form or the special form: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**'},
+                      'feedback': 'After **I’ve never**, use the past participle: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**'},
                      {'pattern': r"\bI\s+(have|'ve)\s+(went|did|saw|ate|took|wrote|sang|swam|ran)\b",
-                      'feedback': 'After **I’ve**, use the special form: **gone/been, done, seen, eaten, taken, written, sung, swum, run**.'}],
-          checklist=['I said one thing I’ve never done.', 'I said one thing I have tried.', 'I used the -ed form (or a special form) after have.'],
-          model=T('I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.', 'amina'),
-          feedback_done='Thanks for sharing. That’s your challenge for the next six weeks.')
+                      'feedback': 'After **I’ve**, use the past participle: **been, done, seen, eaten, taken, written, sung, swum, run**.'}],
+          look_for=[{'pattern': r"\b(I've|I’ve|I have)\s+never\s+\w+", 'feedback': 'You said what you’ve never done with **I’ve never…**'},
+                    {'pattern': r"\b(I've|I’ve|I have)\s+(tried|done|made|played|cooked|baked|been|seen|learned|learnt|taken|sung)\b", 'feedback': 'You described a related experience with **I’ve + past participle**.'},
+                    {'pattern': r"\b(I'd|I’d|I would)\s+like\s+to\b|\bI\s+want\s+to\b", 'feedback': 'You said what you’d like to do next.'}],
+          checklist=['I said something I’ve never done.', 'I said something close to it that I have tried.', 'I said what I’d like to do by week six.', 'After have, I used the past participle (tried, been, made…).'],
+          model=T('I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.', 'amina'),
+          feedback_done='Use the self-check below, or compare with an example. You can edit your answer.')
     completion = {'title': 'Welcome to the challenge!', 'ability': 'You can ask about life experiences and say what you have and haven’t done.',
-                  'recap': ['Have you ever…?', 'Yes, I have. / No, I haven’t.', 'I’ve never…', 'tried, made, seen, done, been'],
+                  'recap': ['Have you ever…?', 'Yes, I have. / No, I haven’t. / Yes, he has.', 'I’ve never…', 'tried, cooked · seen, done'],
                   'next_preview': 'Next: Leo cooks his first dinner, and you ask him how it went.', 'cta': 'Continue to Lesson 2'}
     return lesson_doc('B1-C04-L01', 1, 'Have You Ever Tried It?', 'Ask people about their life experiences and say what you’ve never done.',
                       'Ask and answer about life experience without a finished time: Have you ever…? / Yes, I have / No, I haven’t / I’ve never…',
@@ -364,9 +407,9 @@ def l02():
     x.add('pronunciation', at='AT-26', sl='S1', title='Sound interested',
           instruction='Listen, then ask Maya’s question as if you really want to know.',
           model=T('So, how did it go?', 'maya'),
-          focus={'kind': 'intonation', 'marked_text': 'So, how did it **GO**?'},
+          focus={'kind': 'intonation', 'marked_text': 'So, how did it **go**?'},
           tip='Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.',
-          record=True, feedback_clear='Nice. You sound curious, and the question is clear.',
+          record=True, feedback_clear='That’s the question.',
           **answer(['[So] how did it go?'], [('[So] how it go?', 'Keep **did**: **So, how did it go?**'), ('[So] how did it went?', 'After **did**, say **go**: **So, how did it go?**')],
                    'Try: **So, how did it go?**'))
     x.add('guided_exchange', at='AT-30', sl='S2', title='Maya asks about your bread',
@@ -392,12 +435,13 @@ def l02():
           prompt='Think of something you’ve done: cooked for people, travelled alone, played a match, sung for someone… Tell the story of **one time** in three or four sentences.',
           situation='Start with the experience, say when it happened, then what happened and how it ended.',
           support={'kind': 'frame', 'text': 'I’ve…\nI did it…\nAt first,…\nIn the end,…'}, allow_speech=True,
+          look_for=[LOOK_EXPERIENCE, LOOK_FINISHED_TIME, LOOK_SEQUENCE],
           watch_for=[TIP_FINISHED_TIME,
                      {'pattern': r"\bdid\s+(you|he|she|they|we|I)\s+(\w+ed|made|went|saw|ate|took|had)\b",
                       'feedback': 'After **did**, use the base verb: **What did you make?**, **Where did you go?**'}],
           checklist=['I started with the experience (I’ve…).', 'I said when it happened, in the past.', 'I used At first… / In the end… (or Then…).'],
           model=T('I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.', 'amina'),
-          feedback_done='Lovely. That’s a story people want to hear.')
+          feedback_done='Read it back: does it start with the experience and then tell one time? Compare with an example if you like.')
     completion = {'title': 'Nice storytelling!', 'ability': 'You can move from an experience to the story of one occasion, and ask good follow-up questions.',
                   'recap': ['I’ve cooked for six people. → I cooked on Saturday.', 'When did you…? What did you…?', 'How did it go? What was it like?', 'At first… Then… In the end…'],
                   'next_preview': 'Next: halfway through the challenge. What has Tariq done so far?', 'cta': 'Continue to Lesson 3'}
@@ -458,8 +502,9 @@ def l03():
     x.add('reorder', at='AT-08', sl='S2', prompt='You have news! Tell Maya.', mode='words',
           items=['my', 'taken', 'I’ve', 'oven.', 'loaf', 'out', 'best', 'just', 'the', 'of'],
           correct_orders=[['I’ve', 'just', 'taken', 'my', 'best', 'loaf', 'out', 'of', 'the', 'oven.']],
-          feedback_correct='**I’ve just taken my best loaf out of the oven.** Just goes between I’ve and taken.',
-          feedback_incorrect='Start with **I’ve just taken**, then what: **my best loaf out of the oven.**')
+          feedback_correct='**Just** goes between **I’ve** and the past participle. Listen to your news.',
+          feedback_incorrect='Start with **I’ve**. Where does **just** go? Then say what you took, and where from.',
+          audio=A('narrator', 'I’ve just taken my best loaf out of the oven.'))
     x.add('text_input', at='AT-09', sl='S2', title='Tariq’s message to his sister',
           prompt='Tariq’s app says: ✓ new shoes (10 minutes ago) ✓ 4 km ✗ 5 km. Write one sentence for him: the shoes, and the five kilometres.',
           stimulus=None, support={'kind': 'keywords', 'text': 'just · bought · but · haven’t · yet'}, secondary_text=None,
@@ -474,9 +519,9 @@ def l03():
     x.add('pronunciation', at='AT-26', sl='S1', title='Short and light: I’ve, we’ve, she’s',
           instruction='Listen and repeat. Keep the short form small, and stress the news.',
           model=T('We’ve already started, and she’s just finished.', 'maya'),
-          focus={'kind': 'contraction', 'marked_text': '**We’ve** already **STARTED**, and **she’s** just **FINISHED**.'},
+          focus={'kind': 'contraction', 'marked_text': 'We’ve already **started**, and she’s just **finished**.'},
           tip='**We’ve** and **she’s** are one quick sound each. Here **she’s** means **she has** because **finished** comes after it.',
-          record=True, feedback_clear='Clear. The listener hears what is already done and what’s just finished.',
+          record=True, feedback_clear='That’s the sentence.',
           **answer(["(We've|We have) already started[,] and (she's|she has) just finished."],
                    [('We already started[,] and she just finished.', 'Keep the short forms: **We’ve already started, and she’s just finished.**')],
                    'Try: **We’ve already started, and she’s just finished.**'))
@@ -500,10 +545,11 @@ def l03():
     x.add('open_response', at='AT-35', sl='S3', cta='Finish lesson', title='Your progress so far',
           prompt='You’re three weeks into your challenge (real or imagined). What have you done so far? What have you just done? What haven’t you done yet?',
           situation=None, support={'kind': 'frame', 'text': 'So far, I’ve…\nI’ve just…\nI haven’t… yet.'}, allow_speech=True,
+          look_for=[LOOK_SO_FAR, LOOK_NOT_YET],
           watch_for=[TIP_DIDNT_YET, TIP_FINISHED_TIME],
           checklist=['I said what I’ve done so far.', 'I used already or just.', 'I said one thing I haven’t done yet.'],
           model=T('So far, I’ve baked four loaves. I’ve just bought a better flour. I haven’t baked a soft loaf yet, but I’m getting closer.', 'leo'),
-          feedback_done='That’s a real progress update. You can use this every week.')
+          feedback_done='Check it: so far, just, and not yet. You can use this shape every week.')
     completion = {'title': 'Halfway there!', 'ability': 'You can say what you’ve already done, just done and not done yet.',
                   'recap': ['I’ve already…', 'I’ve just…', 'Have you… yet? / Not yet.', 'so far · make progress'],
                   'next_preview': 'Next: Amina has had her guitar for twelve years. How long have you…?', 'cta': 'Continue to Lesson 4'}
@@ -581,9 +627,9 @@ def l04():
     x.add('pronunciation', at='AT-26', sl='S1', title='How long have you known her?',
           instruction='Listen and repeat. Say the question as one smooth group.',
           model=T('How long have you known her?', 'leo'),
-          focus={'kind': 'weak_forms', 'marked_text': 'How **LONG** have_you **KNOWN** her?'},
-          tip='Stress **long** and **known**. **Have you** is quick and soft, and **her** is light: “knownher”.',
-          record=True, feedback_clear='Smooth and clear.',
+          focus={'kind': 'weak_forms', 'marked_text': 'How **long** have you **known** her?'},
+          tip='Give **long** and **known** a little more weight. **Have you** is quick and soft, and **her** joins on to **known**.',
+          record=True, feedback_clear='That’s the question.',
           **answer(['How long have you known her?'], [('How long do you know her?', 'Use **have you known**: **How long have you known her?**'),
                                                        ('How long have you know her?', 'Say **known**: **How long have you known her?**')],
                    'Try: **How long have you known her?**'))
@@ -612,12 +658,13 @@ def l04():
     x.add('open_response', at='AT-35', sl='S3', cta='Finish lesson', title='Something you’ve had for a long time',
           prompt='Tell us about something that is still true: a thing you’ve had, a person you’ve known, a place you’ve lived, or a hobby you’ve stuck with. Say how long, and one memory of when it started.',
           situation=None, support={'kind': 'frame', 'text': 'I’ve had / known / lived… for… / since…\nI got it / met them / moved there…'}, allow_speech=True,
+          look_for=[LOOK_DURATION, LOOK_STATE],
           watch_for=[TIP_SINCE_LENGTH, TIP_STATE_ING,
                      {'pattern': r"\bI\s+(know|live|own)\b(\s+\w+){0,3}\s+(for|since)\b|\bI\s+have\s+(a|an|this|my|the|it|these)\b(\s+\w+){0,3}\s+(for|since)\b",
                       'feedback': 'For time up to now, use **have** + the past participle: **I’ve known her for ten years.**, **I’ve lived here since 2019.**'}],
           checklist=['I said how long, with for or since.', 'I used have + known / had / lived (no -ing for know or have).', 'I added one memory in the past.'],
           model=T('I’ve known my best friend Sara since primary school. We met on the first day, when she gave me her pencil. I’ve had the pencil for twenty years!', 'amina'),
-          feedback_done='What a nice story to share.')
+          feedback_done='Check how long, for or since, and one memory from the past.')
     completion = {'title': 'Keep going!', 'ability': 'You can say how long something has been true, with for and since, and use know, have and believe without -ing.',
                   'recap': ['How long have you…?', 'for four weeks · since March', 'I’ve known her / I’ve had it (no -ing)', 'stick with it · give up'],
                   'next_preview': 'Next: one week to go. Write your update for the group chat.', 'cta': 'Continue to Lesson 5'}
@@ -678,10 +725,11 @@ def l05():
           prompt='Now write your whole update for the group chat. Use your bread challenge, or your own challenge. Three parts: **now → one moment → next**.',
           situation='Three or four sentences is perfect. Friendly, like a real message.',
           support={'kind': 'frame', 'text': 'I’ve… so far.\nOn… / Yesterday I…\nI haven’t… yet. Next, I’m going to…'}, allow_speech=False,
+          look_for=[LOOK_SO_FAR, LOOK_FINISHED_TIME, LOOK_NOT_YET, LOOK_NEXT],
           watch_for=[TIP_FINISHED_TIME, TIP_DIDNT_YET, TIP_SINCE_LENGTH],
           checklist=['Now: I said what I’ve done so far.', 'One moment: I used the past with a time (yesterday, on Tuesday…).', 'Next: I said what isn’t done yet, or my plan.'],
           model=T('Week 5: I’ve baked six loaves so far! On Sunday I made my first soft loaf, and my neighbour asked for the recipe. I haven’t tried a sweet bread yet, so that’s next.', 'leo'),
-          feedback_done='Posted! Your group can see exactly where you are.')
+          feedback_done='Before you post, check the three parts: now, one moment, next.')
     x.add('reply_choice', at='AT-13', sl='S1', cta='Finish lesson', title='Maya replies', context='Maya reads your update and replies straight away.',
           turn=turn('maya', 'Love this! When did you bake your first soft loaf?'), prompt='Reply to Maya.',
           options=[opt('On Sunday, and it was finally soft inside!', True, 'Yes. **On Sunday** is the finished time, and the story continues in the past.',
@@ -778,10 +826,11 @@ def l06():
           prompt='Tomorrow is Show & Share. Practise telling a friend about your six weeks: what you’ve done so far, one moment you remember, how long you’ve kept going, and what’s next.',
           situation='Say it out loud if you can. You can use your bread story or your own challenge.',
           support={'kind': 'keywords', 'text': 'so far · already · last… / on… · for / since · not yet · going to'}, allow_speech=True,
+          look_for=[LOOK_EXPERIENCE, LOOK_FINISHED_TIME, LOOK_DURATION, LOOK_NEXT],
           watch_for=[TIP_FINISHED_TIME, TIP_SINCE_LENGTH, TIP_DIDNT_YET, TIP_STATE_ING],
           checklist=['I said what I’ve done so far.', 'I told one moment in the past, with a time.', 'I said how long, with for or since.', 'I said what’s next.'],
           model=T('Six weeks ago, I was scared of the stage. I’ve practised every day for six weeks, and I’ve learned the whole song. On Wednesday I played it for my teacher, and she smiled the whole time. I haven’t played for a big group yet. Tomorrow is the day!', 'amina'),
-          feedback_done='Ready for tomorrow. You’ve got a real story to tell.')
+          feedback_done='Try telling it again without reading. Use the self-check to see what to add.')
     completion = {'title': 'Ready for Show & Share!', 'ability': 'You can compare progress in a conversation, react to news and change time when the question changes.',
                   'recap': ['That’s amazing! · Oh no! · Don’t give up!', 'Me too. / Me neither.', 'Have you… yet? → I did it on…', 'How long did it take? / How long have you…?'],
                   'next_preview': 'Next: Show & Share. A reporter wants to hear your story.', 'cta': 'Continue to the checkpoint'}

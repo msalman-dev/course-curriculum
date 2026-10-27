@@ -8,7 +8,7 @@ The learner follows one guided challenge (baking bread) and uses their own real 
 
 | Lesson | Week | Learning need | Screens |
 |---|---|---|---|
-| L01 Have You Ever Tried It? | 1 | life experience: Have you ever…? / I’ve never… | 13 |
+| L01 Have You Ever Tried It? | 1 | life experience: Have you ever…? / I’ve never… | 15 |
 | L02 What Happened That Time? | 2 | from experience to one occasion in the past | 13 |
 | L03 What Have You Finished So Far? | 3 | already / just / yet / so far | 12 |
 | L04 How Long Have You Done It? | 4 | for / since; know, have, own, believe without -ing | 12 |
@@ -17,11 +17,11 @@ The learner follows one guided challenge (baking bread) and uses their own real 
 | L07 Show & Share: Chapter 4 Checkpoint | 6 | transfer with a new person and new facts | 7 |
 
 Files:
-- `data/` — lesson JSON (source of truth). Uses the app’s `lc-lesson/0.2` shape plus two proposed screen types (`reply_choice`, `open_response`) and one proposed field (`dialogue.listen_first`); see `demo/app/src/proposed-screens/README.md`.
+- `data/` — lesson JSON (source of truth). Uses the app’s `lc-lesson/0.2` shape plus proposed types and fields listed in `tools/proposed_lc_extensions.ts`; see `demo/app/src/proposed-screens/README.md`.
 - `source/full_lesson_content_r4.md` — readable script, generated from `data/` by `source/render_lesson_script.py`.
 - `source/teaching_and_evidence_map_r4.json` — prerequisites, where each item is introduced, practised, retrieved and transferred, and what is not evidenced.
 - `source/answer_tests_r4.json` — natural learner answers checked against the app’s real matcher.
-- `source/author_c04_r4.py` — the helper that wrote the first R4 draft; edit the JSON directly from now on.
+- `source/author_c04_r4.py` — writes `data/` and is kept in sync with it. Edit the script and rerun it, then rerun `render_lesson_script.py`. It overwrites `data/`, so don't hand-edit the JSON unless you stop using the script.
 
 Check (technical only): from the LanguaCinema `server/` folder run
 `TS_NODE_PROJECT=$PWD/tsconfig.json npx ts-node --transpile-only <curriculum>/tools/validate_with_app.ts <this folder>/data --tests <this folder>/source/answer_tests_r4.json`.

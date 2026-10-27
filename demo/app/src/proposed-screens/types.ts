@@ -45,9 +45,22 @@ export interface OpenResponseScreen extends ScreenBase {
   support: { kind: 'frame' | 'keywords'; text: string } | null;
   allow_speech: boolean;
   watch_for: { pattern: string; feedback: string }[];
+  /** What worked: shown when the learner's text matches (rule-based noticing, never a grade). */
+  look_for?: { pattern: string; feedback: string }[];
   checklist: string[];
   model: { text: string; audio: LcAudio };
   feedback_done: string;
+}
+
+/** Related word forms in groups (e.g. base → past → participle), each row with an example. */
+export interface WordFormsScreen extends ScreenBase {
+  type: 'word_forms';
+  title: string;
+  intro: string | null;
+  /** Column names; the last column is the form being taught. */
+  columns: string[];
+  groups: { label: string; rows: { forms: string[]; example: { text: string; audio: LcAudio } }[] }[];
+  note: string | null;
 }
 
 export interface RecapScreen extends ScreenBase {
@@ -63,4 +76,5 @@ export type PreviewScreenPayload =
   | Exclude<LessonScreenPayload, { type: 'recap' }>
   | ReplyChoiceScreen
   | OpenResponseScreen
+  | WordFormsScreen
   | RecapScreen;

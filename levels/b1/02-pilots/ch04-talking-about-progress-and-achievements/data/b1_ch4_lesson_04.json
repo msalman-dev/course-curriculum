@@ -486,11 +486,11 @@
    },
    "focus": {
     "kind": "weak_forms",
-    "marked_text": "How **LONG** have_you **KNOWN** her?"
+    "marked_text": "How **long** have you **known** her?"
    },
-   "tip": "Stress **long** and **known**. **Have you** is quick and soft, and **her** is light: “knownher”.",
+   "tip": "Give **long** and **known** a little more weight. **Have you** is quick and soft, and **her** joins on to **known**.",
    "record": true,
-   "feedback_clear": "Smooth and clear.",
+   "feedback_clear": "That’s the question.",
    "accepted": [
     "How long have you known her?"
    ],
@@ -651,6 +651,16 @@
     "text": "I’ve had / known / lived… for… / since…\nI got it / met them / moved there…"
    },
    "allow_speech": true,
+   "look_for": [
+    {
+     "pattern": "\\bfor\\s+(\\w+\\s+)?(years?|months?|weeks?|days?)\\b|\\bsince\\s+\\w+",
+     "feedback": "You said how long with **for** or **since**."
+    },
+    {
+     "pattern": "\\b(I've|I’ve|I have)\\s+(known|had|lived|owned)\\b",
+     "feedback": "You used **have known / had / lived** for something still true."
+    }
+   ],
    "watch_for": [
     {
      "pattern": "\\bsince\\s+(\\w+\\s+)?(years?|months?|weeks?|days?|hours?)\\b",
@@ -677,7 +687,7 @@
      "speaker": "amina"
     }
    },
-   "feedback_done": "What a nice story to share."
+   "feedback_done": "Check how long, for or since, and one memory from the past."
   }
  ]
 }

@@ -401,8 +401,12 @@
      "oven."
     ]
    ],
-   "feedback_correct": "**I’ve just taken my best loaf out of the oven.** Just goes between I’ve and taken.",
-   "feedback_incorrect": "Start with **I’ve just taken**, then what: **my best loaf out of the oven.**"
+   "feedback_correct": "**Just** goes between **I’ve** and the past participle. Listen to your news.",
+   "feedback_incorrect": "Start with **I’ve**. Where does **just** go? Then say what you took, and where from.",
+   "audio": {
+    "text": "I’ve just taken my best loaf out of the oven.",
+    "speaker": "narrator"
+   }
   },
   {
    "id": "B1-C04-L03-S09",
@@ -462,11 +466,11 @@
    },
    "focus": {
     "kind": "contraction",
-    "marked_text": "**We’ve** already **STARTED**, and **she’s** just **FINISHED**."
+    "marked_text": "We’ve already **started**, and she’s just **finished**."
    },
    "tip": "**We’ve** and **she’s** are one quick sound each. Here **she’s** means **she has** because **finished** comes after it.",
    "record": true,
-   "feedback_clear": "Clear. The listener hears what is already done and what’s just finished.",
+   "feedback_clear": "That’s the sentence.",
    "accepted": [
     "(We've|We have) already started and (she's|she has) just finished."
    ],
@@ -613,6 +617,16 @@
     "text": "So far, I’ve…\nI’ve just…\nI haven’t… yet."
    },
    "allow_speech": true,
+   "look_for": [
+    {
+     "pattern": "\\b(so far|already|just)\\b",
+     "feedback": "You said where you are now with **so far**, **already** or **just**."
+    },
+    {
+     "pattern": "\\b(haven't|haven’t|have not)\\b[^.!?]*\\byet\\b|\\bnot yet\\b",
+     "feedback": "You said what isn’t done with **haven’t… yet**."
+    }
+   ],
    "watch_for": [
     {
      "pattern": "\\b(didn't|did not|didnt)\\s+\\w+\\s+(\\w+\\s+){0,3}yet\\b",
@@ -635,7 +649,7 @@
      "speaker": "leo"
     }
    },
-   "feedback_done": "That’s a real progress update. You can use this every week."
+   "feedback_done": "Check it: so far, just, and not yet. You can use this shape every week."
   }
  ]
 }

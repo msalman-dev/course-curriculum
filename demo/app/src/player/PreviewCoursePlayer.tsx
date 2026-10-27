@@ -4,7 +4,10 @@
 //   2. ScreenView renders the proposed screen types (reply_choice, open_response, recap, and the
 //      dialogue listen_first flag) from ../proposed-screens;
 //   3. needsAnswer knows the two proposed answer screens;
-//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage.
+//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage;
+//   5. word_forms (proposed type) and preview forks of the answer, reorder and guided-exchange
+//      screens with proposed behaviour (completed states, honest assessment-mode notes, per-turn
+//      phrase help); see ../proposed-screens/README.md.
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -30,13 +33,10 @@ import type {
 } from '@/types/course';
 import { LessonAudioProvider } from '@/components/course-player/LessonAudio';
 import { CompletionView } from '@/components/course-player/CompletionView';
-import { AnswerScreen } from '@/components/course-player/screens/AnswerScreen';
 import { ChapterCompleteView, CheckpointIntroView, CheckpointResultView } from '@/components/course-player/screens/CheckpointScreens';
 import { ChoiceBlock } from '@/components/course-player/screens/ChoiceBlock';
 import { AiConversationView, AiSetupView } from '@/components/course-player/screens/ConversationScreens';
 import { DialogueView } from '@/components/course-player/screens/DialogueView';
-import { GuidedExchangeView } from '@/components/course-player/screens/GuidedExchangeView';
-import { ReorderView } from '@/components/course-player/screens/ReorderView';
 import {
   ComparisonView,
   LanguageCardView,
@@ -50,6 +50,10 @@ import {
 import { ListenFirstDialogueView } from '../proposed-screens/ListenFirstDialogueView';
 import { OpenResponseView } from '../proposed-screens/OpenResponseView';
 import { RecapView } from '../proposed-screens/RecapView';
+import { WordFormsView } from '../proposed-screens/WordFormsView';
+import { AnswerScreenPlus } from '../proposed-screens/AnswerScreenPlus';
+import { ReorderPlus } from '../proposed-screens/ReorderPlus';
+import { GuidedExchangePlus } from '../proposed-screens/GuidedExchangePlus';
 import { ReplyChoiceView } from '../proposed-screens/ReplyChoiceView';
 import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
 
@@ -389,14 +393,17 @@ const ScreenView: React.FC<{
     case 'speaking':
     case 'text_input':
     case 'pronunciation':
-      return <AnswerScreen screen={screen} onResolved={onResolved} />;
+      // PREVIEW: fork with fill-in completion and honest speaking/typing notes.
+      return <AnswerScreenPlus screen={screen} onResolved={onResolved} />;
     case 'dialogue':
       // PREVIEW: listen_first variant; falls back to the app's DialogueView.
       return 'listen_first' in screen && screen.listen_first ? <ListenFirstDialogueView screen={screen as ListenFirstDialogueScreen} /> : <DialogueView screen={screen} />;
     case 'guided_exchange':
-      return <GuidedExchangeView screen={screen} onResolved={onResolved} />;
+      // PREVIEW: fork with a collapsible "Your details" panel and per-turn phrase help.
+      return <GuidedExchangePlus screen={screen} onResolved={onResolved} />;
     case 'reorder':
-      return <ReorderView screen={screen} singleAttempt={assessment && screen.scored} onResolved={onResolved} />;
+      // PREVIEW: fork that shows the finished sentence (and optional audio) once it's right.
+      return <ReorderPlus screen={screen} singleAttempt={assessment && screen.scored} onResolved={onResolved} />;
     case 'ai_setup':
       return <AiSetupView screen={screen} scenario={scenarios.get(screen.scenario_id)} />;
     case 'ai_conversation':
@@ -420,6 +427,8 @@ const ScreenView: React.FC<{
       return <OpenResponseView screen={screen} onResolved={onResolved} />;
     case 'recap':
       return <RecapView screen={screen} />;
+    case 'word_forms':
+      return <WordFormsView screen={screen} />;
     default:
       return <PendingScreenView screen={screen as unknown as PendingScreen} />;
   }

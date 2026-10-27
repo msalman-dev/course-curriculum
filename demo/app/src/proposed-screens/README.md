@@ -1,6 +1,6 @@
 # Proposed screen types
 
-The preview renders three additions to `lc-lesson/0.2` that the LanguaCinema app does not have yet, plus `recap`. The validator already accepts `recap`, but the player doesn't render it. Each addition follows the app's lesson UI rules: one thing per screen, exactly one way forward, and "Not yet" never auto-advances.
+The preview renders additions to `lc-lesson/0.2` that the LanguaCinema app does not have yet: new screen types (`reply_choice`, `open_response`, `word_forms`), new optional fields (`dialogue.listen_first`, `reorder.audio`, `learner.phrases`, `open_response.look_for`), player behaviour changes for existing screens (below), plus `recap`. The canonical definition the checkers use is `tools/proposed_lc_extensions.ts` in the curriculum repo. The validator already accepts `recap`, but the player doesn't render it. Each addition follows the app's lesson UI rules: one thing per screen, exactly one way forward, and "Not yet" never auto-advances.
 
 To port one into the app:
 
@@ -53,14 +53,16 @@ Personal speaking or writing with no single right answer, so nothing is marked w
 | `support` | `{ kind: 'frame' \| 'keywords', text }` \| null | `\n` starts a new line in the frame. |
 | `allow_speech` | boolean | Adds a mic button that appends what was said to the text. |
 | `watch_for` | `{ pattern, feedback }[]` | `pattern` is a case-insensitive regular expression for a common slip. A matching answer shows `feedback` as a tip. |
-| `checklist` | string[] (0–5) | A self-check the learner can tick. The app doesn't record it. |
+| `look_for` | `{ pattern, feedback }[]` (optional) | What worked: a matching answer lists `feedback` under "What worked". Rule-based noticing, never a grade. Each pattern should match the model answer. |
+| `checklist` | string[] (0–5) | A self-check the learner can tick, with a running count. The app doesn't record it. |
 | `model` | `{ text, audio }` | Shown under "Compare with an example". |
-| `feedback_done` | string | Encouragement shown after every submission. |
+| `feedback_done` | string | A neutral next-step note shown under "Saved · not graded". Don't write praise here: nothing was evaluated. |
 
 **Behaviour**
 - The first submission unlocks Continue; the screen never blocks.
-- After submitting, the learner sees in order: what they wrote, any tips, `feedback_done`, the checklist and the example button.
-- "Edit my answer" reopens the text box.
+- After submitting, the learner sees in order: what they wrote, a neutral "Saved · not graded" note with `feedback_done`, "What worked" (`look_for` matches), tips (`watch_for` matches), the checklist with a count, and the example button. Submitting never shows the green success state.
+- If the mic was used, a note says the recognised words were kept but pronunciation isn't scored.
+- "Edit my answer" reopens the text box; resubmitting recomputes the notes.
 
 **Validator sketch:**
 
@@ -70,6 +72,7 @@ open_response: {
   support: Joi.object({ kind: Joi.string().valid('frame', 'keywords').required(), text: text.required() }).allow(null),
   allow_speech: Joi.boolean().required(),
   watch_for: Joi.array().items(Joi.object({ pattern: text.required(), feedback: text.required() })).required(),
+  look_for: Joi.array().items(Joi.object({ pattern: text.required(), feedback: text.required() })),
   checklist: Joi.array().items(text).max(5).required(),
   model: textWithAudio.required(),
   feedback_done: text.required(),
@@ -83,6 +86,37 @@ Semantics: every `pattern` must compile with `new RegExp(pattern, 'iu')`.
 An optional boolean on the existing `dialogue` screen. The words stay hidden behind placeholder bars until the learner has played the whole conversation once, or taps "Show the words". From then on, the app's normal `DialogueView` is shown. Single lines can still be played while the words are hidden. The screen never blocks.
 
 **Validator:** add `listen_first: Joi.boolean()` to `SCREEN_FIELDS.dialogue`.
+
+## `word_forms`: related forms, grouped
+
+For teaching form patterns, such as regular and irregular past participles. It's presentation only and never blocks Continue.
+
+| Field | Type | Notes |
+|---|---|---|
+| `title` | string | |
+| `intro` | string \| null | A short explanation, shown above the groups. |
+| `columns` | string[] (2–3) | Column names, e.g. `base`, `past`, `past participle`. The last column is the form being taught, and it is highlighted. |
+| `groups` | `{ label, rows: { forms[], example: { text, audio } }[] }[]` | 1–3 groups of 1–4 rows. `forms` has one entry per column. The example highlights the taught form and has normal and slow audio. |
+| `note` | string \| null | Shown under the groups. |
+
+**Validator sketch:** `word_forms: { title: text.required(), intro: nullableText, columns: Joi.array().items(text).min(2).max(3).required(), groups: Joi.array().items(Joi.object({ label: text.required(), rows: Joi.array().items(Joi.object({ forms: Joi.array().items(text).min(2).max(3).required(), example: textWithAudio.required() })).min(1).max(4).required() })).min(1).max(3).required(), note: nullableText }`. Semantics: each row's `forms` length equals `columns` length.
+
+## New optional fields on existing screens
+
+- **`reorder.audio`** (`{ text, speaker }`): read the finished sentence aloud after it's solved. Its text should read the first correct order.
+- **`guided_exchange` `turns[].learner.phrases`** (`string[]`): phrase help for that turn only, shown as hideable chips in the "Your turn" box. If any turn has them, the screen-wide `phrase_bank` isn't shown.
+
+## Player behaviour changes (no schema change)
+
+These are preview forks of app components, marked `PREVIEW` in their files.
+
+- **`reply_choice` completed state** (`ReplyChoiceView`): when a fitting reply is picked, the prompt and options collapse. Focus moves to the explanation.
+- **Fill-in completion** (`AnswerScreenPlus`): for `text_input`/`speaking` with a `support` frame containing `___`, an accepted answer is shown inside the completed frame, highlighted, instead of "You wrote …".
+- **Honest assessment mode** (`AnswerScreenPlus`, `ScriptedConversationPlus`): speaking and pronunciation screens say what was checked. Typed answers say pronunciation wasn't checked. Spoken answers say only the recognised words were checked. `onAttempt(via, accepted)` lets the app store the mode. The app should never record pronunciation or speaking mastery from typed input.
+- **Reorder completed state** (`ReorderPlus`): the finished sentence replaces the tiles, with `reorder.audio` if present.
+- **Guided exchange setup** (`GuidedExchangePlus`): the situation and goal sit in a "Your details" panel that collapses after the first reply.
+- **Audio buttons**: the normal and slow (snail) buttons get hover labels ("Play", "Play slowly") from the app's existing strings.
+- **Content convention:** don't use `_` link marks or capitals in `focus.marked_text`. The player shows `_` literally; mark stress with `**bold**`.
 
 ## `recap`
 

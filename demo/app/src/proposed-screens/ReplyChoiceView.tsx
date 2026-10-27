@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { OptionButton, type OptionVisualState } from '@/components/course-player/primitives';
 import { AudioButton } from '@/components/course-player/LessonAudio';
@@ -35,6 +35,10 @@ const CharacterBubble: React.FC<{ line: CharacterLine }> = ({ line }) => {
  * the character reacts. A reply that doesn't fit gets a natural reaction plus a short coaching
  * note, and the learner picks again (it stays marked, like ChoiceBlock). The first fitting reply
  * resolves the screen; more than one reply may fit, each with its own continuation.
+ *
+ * Completed state: once a fitting reply is picked, the prompt and options collapse and the screen
+ * reads as a finished conversation (line → your reply → their answer) with one short explanation.
+ * Focus moves to that explanation so keyboard and screen-reader users aren't left on a removed button.
  */
 export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
   const t = useTranslations('lesson.player');
@@ -45,6 +49,11 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
   const done = picks.some((i) => options[i]?.correct);
   const lastIndex = picks.length ? (picks[picks.length - 1] as number) : null;
   const last = lastIndex === null ? undefined : options[lastIndex];
+  const feedbackRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (done) feedbackRef.current?.focus();
+  }, [done]);
 
   useEffect(() => {
     void play(screen.turn.audio);
@@ -60,10 +69,7 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
     if (option.correct) onResolved(picks.length === 0);
   };
 
-  const stateOf = (index: number): OptionVisualState => {
-    if (picks.includes(index)) return options[index]?.correct ? 'correct' : 'incorrect';
-    return done ? 'muted' : 'idle';
-  };
+  const stateOf = (index: number): OptionVisualState => (picks.includes(index) ? 'incorrect' : 'idle');
 
   return (
     <div className="space-y-5">
@@ -87,18 +93,26 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
         {last?.reply && <CharacterBubble key={lastIndex} line={last.reply} />}
       </ol>
 
-      {last && <Feedback tone={last.correct ? 'correct' : 'retry'} message={last.feedback} />}
+      {last && (
+        <div ref={feedbackRef} tabIndex={-1} className="outline-none">
+          <Feedback tone={last.correct ? 'correct' : 'retry'} message={last.feedback} />
+        </div>
+      )}
 
-      <p dir="auto" className="text-lg font-semibold text-slate-900">
-        <RichText text={screen.prompt} />
-      </p>
-      <div className="space-y-3" role="group" aria-label={t('answerOptions')}>
-        {options.map((option, i) => (
-          <OptionButton key={i} state={stateOf(i)} onClick={() => pick(i)} disabled={done || picks.includes(i)}>
-            <span dir="ltr">{option.text}</span>
-          </OptionButton>
-        ))}
-      </div>
+      {!done && (
+        <>
+          <p dir="auto" className="text-lg font-semibold text-slate-900">
+            <RichText text={screen.prompt} />
+          </p>
+          <div className="space-y-3" role="group" aria-label={t('answerOptions')}>
+            {options.map((option, i) => (
+              <OptionButton key={i} state={stateOf(i)} onClick={() => pick(i)} disabled={picks.includes(i)}>
+                <span dir="ltr">{option.text}</span>
+              </OptionButton>
+            ))}
+          </div>
+        </>
+      )}
     </div>
   );
 };

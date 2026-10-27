@@ -588,6 +588,24 @@
     "text": "so far · already · last… / on… · for / since · not yet · going to"
    },
    "allow_speech": true,
+   "look_for": [
+    {
+     "pattern": "\\b(I've|I’ve|I have)\\s+(never\\s+)?(\\w+ed|been|done|made|seen|sung|run|had|taken|eaten|written|swum)\\b",
+     "feedback": "You talked about experience with **I’ve + past participle**."
+    },
+    {
+     "pattern": "\\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave one moment a finished time (**yesterday**, **last…**, **on…**)."
+    },
+    {
+     "pattern": "\\bfor\\s+(\\w+\\s+)?(years?|months?|weeks?|days?)\\b|\\bsince\\s+\\w+",
+     "feedback": "You said how long with **for** or **since**."
+    },
+    {
+     "pattern": "\\b(going to|next|tomorrow|I'd like to|I’d like to)\\b",
+     "feedback": "You said what comes next."
+    }
+   ],
    "watch_for": [
     {
      "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
@@ -619,7 +637,7 @@
      "speaker": "amina"
     }
    },
-   "feedback_done": "Ready for tomorrow. You’ve got a real story to tell."
+   "feedback_done": "Try telling it again without reading. Use the self-check to see what to add."
   }
  ]
 }

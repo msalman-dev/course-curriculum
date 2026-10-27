@@ -1,0 +1,46 @@
+# Owner review notes on B1-C04-L01: what was done (27 Oct 2026)
+
+Source: `notes/languacinema-review-notes-2026-10-27.json` (9 notes, written with ChatGPT). Each request was checked against the lesson, the app contract and the owner's own instructions. Changes:
+- **Content:** `levels/b1/02-pilots/ch04-talking-about-progress-and-achievements/` (via `source/author_c04_r4.py`).
+- **Preview:** `demo/app/src/proposed-screens/`. Specs are in its `README.md`.
+
+## Implemented
+
+| Note | Change |
+|---|---|
+| S06 | Split into two steps: short answers only (**have/has**, not did), and **I’ve never…** as its own card (new S07A). The quick check now uses audio only: Maya asks *“Has Tariq ever run five kilometres?”* and the learner applies the rule to **he → has**. The answer is no longer shown on the screen. The explanation is two sentences. |
+| S07 | New `word_forms` screen: “Have + past participle”, explanation first, then two regular rows (try, cook) and two irregular rows (see, do) as base → past → participle, with the participle highlighted and an example with audio. Made and been are left for later screens. The normal and slow audio buttons now have hover labels. |
+| S08 | The correct reply is now “Yes, I have. I tried it last year.”, and Maya's follow-up is more natural. The completed state collapses the options and prompt, so the screen reads as a finished conversation with one explanation. Wrong replies don't continue the story. |
+| S09 | The instruction no longer repeats the sentence. After a correct answer, the frame shows the completed sentence with the word highlighted. Feedback: “cook → cooked. After have, use the past participle. Cook is regular, so add -ed.” Wrong answers get a hint, not the answer; the hint is the -ed rule. |
+| S10 | The prompt is a reason to ask, not a grammar instruction. After solving, the finished sentence replaces the tiles and can be played. Feedback is “Have + you + ever + past participle”. A wrong order gets a word-order hint instead of the solution. |
+| Lesson | Added S10A, a real listening item: Amina's answer is audio only and the transcript appears after answering. The lesson now goes: scene → listen → teach → quick check → participles → never → reply → complete → build → listen → say → converse → personal task. |
+| S11 | New title. Stress is marked with bold only, with no underscores or capitals. The tip is more flexible, without “havya”. Feedback no longer claims to judge sound. A typed answer says pronunciation wasn't checked; a spoken one says only the words were checked. |
+| S12 | The setup collapses into “Your details” after the first reply. Phrase help is per turn and can be hidden. More valid answers are accepted (“I have, actually”, “Yes, once”, “Once, yes”, “Never”, “No, not yet”). Tariq's lines read as conversation. If all replies were typed, the screen says speaking wasn't checked. |
+| S13 | Shorter task. The checklist covers never done, related tried, goal for week six and the participle. There is no green success state: the screen shows “Saved · not graded”, then **What worked** (new rule-based `look_for`), tips, a self-check count, and the example only on request. Editing recomputes the notes. |
+
+**Applied to similar screens in L02–L06, so the chapter stays consistent:**
+- Pronunciation stress marks are bold only.
+- Feedback no longer claims to hear tone or clarity.
+- Open-response notes are neutral, with what-worked rules.
+- The L03 word-order task has hints and audio.
+- Completed states for reply choices, fill-ins and word order apply everywhere through the components.
+
+## Not done, and why
+
+- **"Don't introduce unsupported screen types":** this conflicts with the owner's direct instruction to add whatever the demo needs and port it to the app later. The new types and fields are kept but not silent. They are listed in the reviewer panel, specified in `demo/app/src/proposed-screens/README.md`, and checked by `tools/proposed_lc_extensions.ts`.
+- **Storing speech vs typed vs skip in progress:** the preview has no progress backend. The components report the mode (`onAttempt`), and the README tells the app never to record speaking mastery from typed input.
+- **AI evaluation of open responses:** no evaluator exists, so the screen only notices rule-based patterns and never grades.
+- **Arabic translations of lesson content:** the lessons don't contain any. The interface is localised (English/Arabic) and the new interface strings have Arabic versions.
+- **"Meaningful checkpoint" at the end of every lesson:** each lesson ends with a personal production task instead. Explicit assessment stays in the chapter checkpoint (L07), as the owner asked.
+- **Mic permission/focus handling and auto-scroll:** these come from the app's own components, unchanged.
+- **A task summary after the conversation:** the learner turns' move names are internal labels, not learner text. The existing success line does that job.
+
+## Checks
+
+- App validator: 0 errors, 0 warnings for all of B1-C04.
+- Proposed parts: 24 checked.
+- Answer tests: 192 through the app matcher.
+- Preview: build OK; smoke test with no console errors.
+- Playthrough: all 78 screens of the chapter played in headless Chrome. Screenshots are in `screenshots/playthrough/`.
+
+None of this is learner evidence.

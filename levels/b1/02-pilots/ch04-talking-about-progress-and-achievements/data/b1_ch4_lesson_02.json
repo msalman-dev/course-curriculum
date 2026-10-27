@@ -530,11 +530,11 @@
    },
    "focus": {
     "kind": "intonation",
-    "marked_text": "So, how did it **GO**?"
+    "marked_text": "So, how did it **go**?"
    },
    "tip": "Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.",
    "record": true,
-   "feedback_clear": "Nice. You sound curious, and the question is clear.",
+   "feedback_clear": "That’s the question.",
    "accepted": [
     "[So] how did it go?"
    ],
@@ -687,6 +687,20 @@
     "text": "I’ve…\nI did it…\nAt first,…\nIn the end,…"
    },
    "allow_speech": true,
+   "look_for": [
+    {
+     "pattern": "\\b(I've|I’ve|I have)\\s+(never\\s+)?(\\w+ed|been|done|made|seen|sung|run|had|taken|eaten|written|swum)\\b",
+     "feedback": "You talked about experience with **I’ve + past participle**."
+    },
+    {
+     "pattern": "\\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave one moment a finished time (**yesterday**, **last…**, **on…**)."
+    },
+    {
+     "pattern": "\\b(at first|in the end|then)\\b",
+     "feedback": "You told it in order with **At first… / Then… / In the end…**"
+    }
+   ],
    "watch_for": [
     {
      "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
@@ -709,7 +723,7 @@
      "speaker": "amina"
     }
    },
-   "feedback_done": "Lovely. That’s a story people want to hear."
+   "feedback_done": "Read it back: does it start with the experience and then tell one time? Compare with an example if you like."
   }
  ]
 }

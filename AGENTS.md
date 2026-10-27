@@ -27,7 +27,7 @@ Consolidated 27 Oct 2026. Earlier stacked instructions are preserved verbatim in
   - Pipeline: `docs/content-pipeline.md`.
 - **Validate every chapter you touch with the app's own validator:**
   `cd <app>/server && TS_NODE_PROJECT=$PWD/tsconfig.json npx ts-node --transpile-only <curriculum>/tools/validate_with_app.ts <chapter>/data [--tests <answer tests>]`.
-- **Screen types:** new types are allowed when the learning needs them; the owner said so explicitly. Specify them for the player (`demo/app/src/proposed-screens/README.md`) and keep everything else valid. The current proposals are `reply_choice`, `open_response` and `dialogue.listen_first`.
+- **Screen types:** new types are allowed when the learning needs them; the owner said so explicitly. Specify them for the player (`demo/app/src/proposed-screens/README.md`) and keep everything else valid. The canonical list is `tools/proposed_lc_extensions.ts`: types `reply_choice`, `open_response`, `word_forms`; fields `dialogue.listen_first`, `reorder.audio`, `learner.phrases`, `open_response.look_for`.
 - **Contractions:** the app matcher does not expand I've / haven't / hasn't / didn't. List both forms in patterns until the app adds them.
 - **Don't edit the app repo** unless asked. Don't import into its database, deploy, or contact anyone.
 - **Don't run old builders over current files:** `ChatGPT/.../curriculum_work/build_update.py` and the old batch installers.

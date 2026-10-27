@@ -110,6 +110,9 @@ export const AudioButton: React.FC<{
   const dims = { sm: 'h-9 w-9', md: 'h-12 w-12', lg: 'h-16 w-16' }[size];
   const icon = { sm: 'h-4 w-4', md: 'h-5 w-5', lg: 'h-7 w-7' }[size];
 
+  // "Play slowly: {text}" without the text → "Play slowly".
+  const buttonName = (key: 'play' | 'playSlowly') => t(key, { text: '' }).replace(/[:\s]+$/, '');
+
   const renderButton = (slow: boolean) => {
     const key = audioKey(audio, slow);
     const loading = loadingKey === key;
@@ -119,6 +122,8 @@ export const AudioButton: React.FC<{
         type="button"
         onClick={() => void play(audio, slow)}
         aria-label={slow ? t('playSlowly', { text: label ?? audio.text }) : t('play', { text: label ?? audio.text })}
+        // PREVIEW: a hover/long-press label so the normal and slow (snail) buttons are told apart.
+        title={buttonName(slow ? 'playSlowly' : 'play')}
         className={cn(
           'relative grid shrink-0 place-items-center rounded-full transition',
           'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2',

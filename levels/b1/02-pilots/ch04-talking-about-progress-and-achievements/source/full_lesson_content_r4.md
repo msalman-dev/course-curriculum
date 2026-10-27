@@ -6,7 +6,7 @@ Generated from `data/*.json` by `source/render_lesson_script.py`. Edit the JSON,
 
 **Learner goal:** Tell people what you’ve done in your life, how a challenge is going, how long you’ve kept at it and what’s next.
 
-## B1-C04-L01 · Have You Ever Tried It? (lesson, ~12 min, 13 screens)
+## B1-C04-L01 · Have You Ever Tried It? (lesson, ~12 min, 15 screens)
 
 _Ask people about their life experiences and say what you’ve never done._
 
@@ -50,52 +50,51 @@ _Ask people about their life experiences and say what you’ve never done._
    example: Have you ever run five kilometres?
    note: **Ever** means “at any time up to now”. The answer is about the person’s life so far.
 
-**S06 · notice** — Short answers keep “have”
-   explanation: Answer a **have** question with **have**: **Yes, I have.** / **No, I haven’t.** To say “not at any time”, use **I’ve never…**
+**S06 · notice** — Short answers: have or has
+   explanation: Answer a **have** question with **have**, not **did**. For **he**, **she** or a name, use **has**.
    - Yes, I have.
    - No, I haven’t.
-   - I’ve never played on a stage.
-   check: Tariq asks Leo: “Have you ever cooked for six people?” Leo hasn’t. What does Leo say?
-   - ✓ No, I haven’t.  
-     _Right. A **have** question gets a **have** answer._
-   - ✗ No, I didn’t.  
-     _**Didn’t** answers a **did** question. Tariq asked with **have**._
-   - ✗ No, I haven’t never.  
-     _**Never** already means “not ever”. Say **No, I haven’t.** or **I’ve never cooked for six people.**_
+   check: Listen to Maya’s question. Tariq ran 5K once. What’s the short answer?
+   - ✓ Yes, he has.  
+     _Right. **Has** question, **has** answer._
+   - ✗ Yes, he did.  
+     _**Did** answers a **did** question. Maya asked with **has**._
+   - ✗ Yes, he have.  
+     _With **he**, use **has**: he has, she has, Tariq has._
 
-**S07 · phrase_set** — After “have”: the -ed form, and some special ones
-   - I’ve tried it.
-   - I’ve cooked for friends.
-   - I’ve made bread.
-   - I’ve seen that film.
-   - I’ve done a 5K race.
-   - I’ve been to Scotland.
-   note: Most verbs use the same **-ed** form as the past: tried, cooked. Some change: make → **made**, see → **seen**, do → **done**, be → **been**. Learn them as you meet them.
+**S07 · word_forms** — Have + past participle
+   note: You’ll meet more irregular ones as you go: **make → made**, **be → been**.
+
+**07A · language_card**
+   meaning: **Not at any time in my life.** Use the past participle after it.
+   target: **I’ve never…**
+   example: I’ve never been on a stage.
+   note: **Never** already means “not ever”, so don’t add **not**: I’ve never tried it.
 
 **S08 · reply_choice** — Maya turns to you
    context: Your challenge is baking bread. You tried it once, last year.
    prompt: What do you say?
    Maya: “So, have you ever baked bread?”
-   - ✓ Yes, I have, once.  
-     _Natural. **Yes, I have** answers the **have** question._
-     → Maya: “Once? Great. This time you can bake a really good loaf.”
-   - ✗ Yes, I did, once.  
-     _Maya asked with **have**, so answer with **have**: **Yes, I have.**_
-     → Maya: “Sorry? Oh, you mean you have. OK!”
-   - ✗ No, I’ve never bake.  
-     _Two things: you **have** tried it, and after **I’ve** the verb is **baked**._
-     → Maya: “Never? I thought you tried it last year…”
+   - ✓ Yes, I have. I tried it last year.  
+     _**Yes, I have** answers the experience question. **Last year** is a finished time, so the next sentence uses the past: **I tried**._
+     → Maya: “Oh nice, so you know the basics. Six weeks from now, you’ll be a real baker!”
+   - ✗ Yes, I did. I tried it last year.  
+     _Maya asked with **have**, so start with **Yes, I have.**_
+     → Maya: “Did…? Oh, you mean you have. OK!”
+   - ✗ No, I’ve never tried it.  
+     _But you **have** tried it, once last year. Start with **Yes, I have.**_
+     → Maya: “Never? I thought you tried it last year!”
 
-**S09 · text_input** — Leo’s sign-up card
-   prompt: Leo writes his challenge on the card. Complete it: “I’ve never ___ for friends.” (cook)
+**S09 · text_input** — Leo’s challenge card
+   prompt: Leo is filling in his card for the challenge. Complete it with the right form of **cook**.
    support: I’ve never ___ for friends.
-   accepts e.g. `cooked`; no match → _Use the -ed form after **I’ve never**: **I’ve never cooked for friends.**_
-   near miss `cook` → _After **I’ve never**, use the -ed form: **cooked**._
-   near miss `cooking` → _After **I’ve never**, use **cooked**._
-   near miss `(cookt|coocked|cokked)` → _Nearly. The spelling is **cooked**._
+   accepts e.g. `cooked`; no match → _After **have**, use the past participle: **I’ve never cooked for friends.**_
+   near miss `cook` → _After **I’ve never**, use the past participle. Cook is regular: add **-ed**._
+   near miss `cooking` → _Not the **-ing** form here. After **have**, use the past participle: add **-ed**._
+   near miss `(cookt|coocked|cokked|cookd)` → _Nearly! Check the spelling: cook + **-ed**._
 
 **S10 · reorder**
-   prompt: You want to ask Amina about the stage. Build your question.
+   prompt: Amina says she only plays the guitar at home. Find out if she’s ever been brave enough to play for people.
    - played
    - ever
    - you
@@ -104,27 +103,37 @@ _Ask people about their life experiences and say what you’ve never done._
    - stage?
    - on
 
-**S11 · pronunciation** — Say it like a question you mean
-   instruction: Listen, then ask the question out loud. Say **have you** quickly and lightly, and stress the activity.
+**10A · choice**
+   prompt: Listen to Amina’s answer. Who has played on a stage?
+   audio (Amina): No, I haven’t. But my sister has. She sings in a band.
+   - ✓ Amina’s sister  
+     _Yes. **But my sister has.** She sings in a band._
+   - ✗ Amina  
+     _Amina says **No, I haven’t.** Listen for **But my sister has.**_
+   - ✗ Nobody  
+     _Someone has. Listen for **But my sister has.**_
+
+**S11 · pronunciation** — Make your question sound natural
+   instruction: Listen first, then ask the question out loud.
    model: Have you ever played on a stage?
-   focus (weak_forms): Have_you ever **PLAYED** on a **STAGE**?
-   tip: **Have you** sounds short and soft, like “havya”. The important words, **played** and **stage**, are strong.
+   focus (weak_forms): Have you ever **played** on a **stage**?
+   tip: **Have you** is quick and soft, joined together. Give **played** and **stage** a little more weight.
 
 **S12 · guided_exchange** — Getting to know Tariq
-   situation: Tariq sits next to you. Your facts: you’ve baked bread once. You’ve never run five kilometres.
-   goal: Answer Tariq’s two questions, then ask him one.
-   - Tariq: Hi! Have you ever baked bread?
+   situation: Tariq sits next to you. You’ve baked bread once. You’ve never run five kilometres.
+   goal: Answer Tariq, then ask him a question.
+   - Tariq: So, have you ever baked bread?
    - **You** (say you have): accepts e.g. `Yes (I've|I have|Ive) baked (it|bread) once.`  
      no match → _You’ve baked bread once: **Yes, I have.**_
      near miss `Yes I did[, once].` → _Tariq asked with **have**: **Yes, I have.**_
      near miss `Yes (I've|I have|Ive) bake (it|bread)[ once].` → _After **I’ve**, say **baked**: **Yes, I’ve baked it once.**_
-   - Tariq: Nice. Have you ever run five kilometres?
+   - Tariq: Oh nice! What about running? Have you ever run five kilometres?
    - **You** (say you never have): accepts e.g. `No I (haven't|have not|havent).`  
      no match → _You’ve never done it: **No, I haven’t.**_
      near miss `No I (didn't|did not|didnt).` → _He asked with **have**: **No, I haven’t.**_
      near miss `(I've|I have|Ive) never (ran|runned) (five|5) (kilometres|km).` → _After **I’ve never**, the form is **run**: **I’ve never run five kilometres.**_
      near miss `No I (haven't|have not|havent) never.` → _Use one negative: **No, I haven’t.**_
-   - Tariq: Me neither, really. Your turn: ask me something!
+   - Tariq: Me neither, to be honest. OK, your turn. What do you want to know?
    - **You** (ask about his experience): accepts e.g. `Have you ever (tried|baked|cooked|played|been|seen|made|done|run|sung|eaten|visited|swum|ridden|driven) [(a|an|the)] {name}`  
      no match → _Ask about any experience: **Have you ever tried yoga?**_
      near miss `Did you ever {name}` → _For life experience, start with **Have you ever…?** **Have you ever tried yoga?**_
@@ -132,16 +141,17 @@ _Ask people about their life experiences and say what you’ve never done._
    - Tariq: Hmm, no, I haven’t! Maybe that’s my next challenge.
 
 **S13 · open_response** — Your challenge
-   situation: It can be real or imagined: cooking, a sport, an instrument, a language, drawing…
-   prompt: Choose something you’ve never done and would like to learn in six weeks. Tell Maya what it is, and something similar you **have** tried.
-   model: I’ve never played the piano. I’ve tried the keyboard on my phone, and I really liked it. I’d like to play one song by week six.
-   support: I’ve never… / I’ve tried… / I’d like to…
+   situation: Real or imagined: cooking, a sport, music, a language, drawing…
+   prompt: Tell Maya your challenge: something you’ve **never** done, something close to it you **have** tried, and what you’d like to do by week six.
+   model: I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.
+   support: I’ve never… / I’ve tried… / By week six, I’d like to…
    tip if it appears: _**Never** already means “not ever”, so you don’t need **not**: **I’ve never tried it.**_
-   tip if it appears: _After **I’ve never**, use the -ed form or the special form: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**_
-   tip if it appears: _After **I’ve**, use the special form: **gone/been, done, seen, eaten, taken, written, sung, swum, run**._
-   ☐ I said one thing I’ve never done.
-   ☐ I said one thing I have tried.
-   ☐ I used the -ed form (or a special form) after have.
+   tip if it appears: _After **I’ve never**, use the past participle: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**_
+   tip if it appears: _After **I’ve**, use the past participle: **been, done, seen, eaten, taken, written, sung, swum, run**._
+   ☐ I said something I’ve never done.
+   ☐ I said something close to it that I have tried.
+   ☐ I said what I’d like to do by week six.
+   ☐ After have, I used the past participle (tried, been, made…).
 
 ## B1-C04-L02 · What Happened That Time? (lesson, ~14 min, 13 screens)
 
@@ -245,7 +255,7 @@ _Move from an experience to the story of one evening, and keep the conversation 
 **S11 · pronunciation** — Sound interested
    instruction: Listen, then ask Maya’s question as if you really want to know.
    model: So, how did it go?
-   focus (intonation): So, how did it **GO**?
+   focus (intonation): So, how did it **go**?
    tip: Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.
 
 **S12 · guided_exchange** — Maya asks about your bread
@@ -374,7 +384,7 @@ _Say what you’ve already done, just done and not done yet in a project._
 **S10 · pronunciation** — Short and light: I’ve, we’ve, she’s
    instruction: Listen and repeat. Keep the short form small, and stress the news.
    model: We’ve already started, and she’s just finished.
-   focus (contraction): **We’ve** already **STARTED**, and **she’s** just **FINISHED**.
+   focus (contraction): We’ve already **started**, and she’s just **finished**.
    tip: **We’ve** and **she’s** are one quick sound each. Here **she’s** means **she has** because **finished** comes after it.
 
 **S11 · guided_exchange** — Getting ready for Show & Share
@@ -502,8 +512,8 @@ _Say how long something has been true, and keep state verbs simple._
 **S10 · pronunciation** — How long have you known her?
    instruction: Listen and repeat. Say the question as one smooth group.
    model: How long have you known her?
-   focus (weak_forms): How **LONG** have_you **KNOWN** her?
-   tip: Stress **long** and **known**. **Have you** is quick and soft, and **her** is light: “knownher”.
+   focus (weak_forms): How **long** have you **known** her?
+   tip: Give **long** and **known** a little more weight. **Have you** is quick and soft, and **her** joins on to **known**.
 
 **S11 · guided_exchange** — Amina asks you
    situation: Your facts: you’ve lived in this town for three years. You met Leo in week one. In week two you nearly gave up, but you kept baking.

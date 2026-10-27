@@ -1,34 +1,386 @@
 {
-  "B1-C04-L01-S09": {"accept": ["cooked", "I've never cooked for friends.", "I have never cooked for friends"], "near": ["cook", "cooking"]},
-  "B1-C04-L01-S11": {"accept": ["Have you ever played on a stage?", "have you ever played on a stage"], "near": ["Have you ever play on a stage?", "Did you ever play on a stage?"]},
-  "B1-C04-L01-S12#1": {"accept": ["Yes, I have.", "Yes I have, once.", "Yes, I've baked it once.", "I have baked bread once", "yes i have"], "near": ["Yes, I did.", "Yes, I've bake it once."]},
-  "B1-C04-L01-S12#3": {"accept": ["No, I haven't.", "No I havent", "No, I have not.", "I've never run five kilometres.", "No, I've never done it.", "No, never.", "I have never run 5 km"], "near": ["No, I didn't.", "I've never ran five kilometres.", "No, I haven't never."]},
-  "B1-C04-L01-S12#5": {"accept": ["Have you ever tried yoga?", "Have you ever baked bread?", "Have you ever been to Paris?", "Have you ever sung in public?", "Have you ever travelled alone?", "Have you ever played tennis?"], "near": ["Did you ever try yoga?", "You have ever tried yoga?"]},
-  "B1-C04-L02-S10": {"accept": ["I cooked your curry last Saturday!", "I cooked your curry last Saturday", "Last Saturday, I cooked your curry!"], "near": ["I have cooked your curry last Saturday!", "I've cooked your curry last Saturday", "I cook your curry last Saturday", "I have cook your curry last Saturday"]},
-  "B1-C04-L02-S11": {"accept": ["So, how did it go?", "How did it go?"], "near": ["How did it went?", "So how it go?"]},
-  "B1-C04-L02-S12#1": {"accept": ["Yes, I have.", "Yes, I've baked some bread.", "Yes, I baked a loaf last weekend.", "I have baked bread"], "near": ["Yes, I did."]},
-  "B1-C04-L02-S12#3": {"accept": ["Last weekend.", "I baked it last weekend.", "I baked bread for my family last weekend.", "Last weekend, for my family."], "near": ["I've baked it last weekend.", "I have baked bread last weekend", "I bake it last weekend."]},
-  "B1-C04-L02-S12#5": {"accept": ["At first it was too hard, but in the end everyone loved it.", "At first it was hard but in the end my family loved it", "It went well.", "In the end everyone loved it.", "It went really well, my family loved it."], "near": ["At first it is too hard, but in the end everyone love it.", "It goes well."]},
-  "B1-C04-L03-S09": {"accept": ["I've just bought new shoes, but I haven't run five kilometres yet.", "I have just bought running shoes but I have not run 5 km yet", "I've just bought new shoes, but not five kilometres yet."], "near": ["I just bought new shoes, but I haven't run five kilometres yet.", "I've just bought new shoes, but I didn't run five kilometres yet.", "I've just bought new shoes but I haven't ran five kilometres yet"]},
-  "B1-C04-L03-S10": {"accept": ["We've already started, and she's just finished.", "We have already started and she has just finished"], "near": ["We already started, and she just finished."]},
-  "B1-C04-L03-S11#1": {"accept": ["Yes, I've already booked it.", "Yes, I have.", "I have already booked the hall.", "Yes, I booked it last week."], "near": ["Yes, I already book it."]},
-  "B1-C04-L03-S11#3": {"accept": ["I've just sent them.", "Yes, I've just sent them.", "I have just sent the invitations."], "near": ["I just have sent them.", "I've just send them."]},
-  "B1-C04-L03-S11#5": {"accept": ["I haven't ordered them yet.", "Not yet.", "No, not yet.", "No, I haven't ordered them yet.", "I have not ordered the chairs yet"], "near": ["I didn't order them yet.", "I haven't order them yet."]},
-  "B1-C04-L04-S09": {"accept": ["She's had her guitar for twelve years.", "She has had it for 12 years.", "Amina has had her guitar for twelve years."], "near": ["She's had her guitar since twelve years.", "She has her guitar for twelve years.", "She's having it for twelve years."]},
-  "B1-C04-L04-S10": {"accept": ["How long have you known her?"], "near": ["How long do you know her?", "How long have you know her?"]},
-  "B1-C04-L04-S11#1": {"accept": ["For three years.", "I've lived here for three years.", "I have lived in this town for 3 years."], "near": ["Since three years.", "I live here for three years.", "I am living here for three years."]},
-  "B1-C04-L04-S11#3": {"accept": ["Since week one.", "I've known him since the first week.", "I have known Leo since the sign-up evening.", "For four weeks.", "I've known him for four weeks."], "near": ["Since four weeks.", "I know him since week one.", "I am knowing him since week one."]},
-  "B1-C04-L04-S11#5": {"accept": ["Yes, in week two, but I stuck with it.", "Yes, I nearly gave up, but I stuck with it.", "Yes, but I didn't give up.", "Yes, but I stuck with it."], "near": ["Yes, but I stick with it.", "Yes, but I didn't gave up."]},
-  "B1-C04-L05-S07": {"accept": ["I made pasta on Friday.", "On Friday, I made pasta.", "I made pasta for six people on Friday."], "near": ["I have made pasta on Friday.", "I've made pasta on Friday.", "I make pasta on Friday."]},
-  "B1-C04-L05-S08": {"accept": ["I've baked six loaves so far.", "I have baked 6 loaves so far!", "So far, I've baked six loaves."], "near": ["I baked six loaves so far.", "I've baked six loafs so far."]},
-  "B1-C04-L06-S08#1": {"accept": ["I've baked eight loaves so far.", "Eight so far.", "I have baked 8 loaves.", "So far, I've baked eight."], "near": ["I baked eight loaves so far.", "I've baked eight loafs so far."]},
-  "B1-C04-L06-S08#3": {"accept": ["The one from last Sunday.", "I baked my best loaf last Sunday.", "Last Sunday.", "My best loaf was the one from last Sunday."], "near": ["I've baked my best loaf last Sunday."]},
-  "B1-C04-L06-S08#5": {"accept": ["Yes, in week two, but I stuck with it.", "Yes, I nearly gave up in week 2.", "Yes, but I kept going."], "near": ["Yes, in week two, but I stick with it."]},
-  "B1-C04-L06-S08#7": {"accept": ["I'm going to bring some bread.", "I'm going to bring bread to Show and Share.", "Tomorrow I'm going to bring some bread.", "I'm bringing bread tomorrow."], "near": ["I bring some bread tomorrow.", "I will bring some bread tomorrow."]},
-  "B1-C04-L07-S05": {"accept": ["Tariq ran five kilometres last Saturday.", "He ran 5 km last Saturday.", "Last Saturday, Tariq ran five kilometres."], "near": ["Tariq has ran five kilometres last Saturday.", "Tariq run five kilometres last Saturday."]},
-  "B1-C04-AI-01#3": {"accept": ["I've baked ten loaves.", "Ten loaves so far.", "I have baked 10 loaves in six weeks.", "So far, I've baked ten loaves."], "near": ["I baked ten loaves so far.", "I've baked ten loafs."]},
-  "B1-C04-AI-01#5": {"accept": ["Yes, I baked it this afternoon.", "This afternoon.", "Yes, I baked the bread this afternoon for everyone."], "near": ["Yes, I've baked it this afternoon.", "I bake it this afternoon."]},
-  "B1-C04-AI-01#7": {"accept": ["For six weeks.", "I've known her for six weeks.", "I've known her since the start of the challenge.", "Since the sign-up evening."], "near": ["Since six weeks.", "I know her for six weeks.", "I am knowing her for six weeks."]},
-  "B1-C04-AI-01#9": {"accept": ["No, not yet.", "Not yet.", "No, I haven't tried it yet.", "I haven't tried sourdough yet."], "near": ["No, I didn't try it yet.", "No, I haven't try it yet."]},
-  "B1-C04-AI-01#11": {"accept": ["I'm going to take a baking class next month.", "Next month, I'm going to take a baking class.", "I'm taking a baking class next month."], "near": ["I take a baking class next month.", "I will take a baking class."]}
+ "B1-C04-L01-S09": {
+  "accept": [
+   "cooked",
+   "I've never cooked for friends.",
+   "I have never cooked for friends"
+  ],
+  "near": [
+   "cook",
+   "cooking",
+   "cookd"
+  ]
+ },
+ "B1-C04-L01-S11": {
+  "accept": [
+   "Have you ever played on a stage?",
+   "have you ever played on a stage"
+  ],
+  "near": [
+   "Have you ever play on a stage?",
+   "Did you ever play on a stage?"
+  ]
+ },
+ "B1-C04-L01-S12#1": {
+  "accept": [
+   "Yes, I have.",
+   "Yes I have, once.",
+   "Yes, I've baked it once.",
+   "I have baked bread once",
+   "yes i have",
+   "I have, actually.",
+   "Yes, once.",
+   "Once, yes.",
+   "Actually, I have."
+  ],
+  "near": [
+   "Yes, I did.",
+   "Yes, I've bake it once."
+  ]
+ },
+ "B1-C04-L01-S12#3": {
+  "accept": [
+   "No, I haven't.",
+   "No I havent",
+   "No, I have not.",
+   "I've never run five kilometres.",
+   "No, I've never done it.",
+   "No, never.",
+   "I have never run 5 km",
+   "Never.",
+   "No, not yet."
+  ],
+  "near": [
+   "No, I didn't.",
+   "I've never ran five kilometres.",
+   "No, I haven't never."
+  ]
+ },
+ "B1-C04-L01-S12#5": {
+  "accept": [
+   "Have you ever tried yoga?",
+   "Have you ever baked bread?",
+   "Have you ever been to Paris?",
+   "Have you ever sung in public?",
+   "Have you ever travelled alone?",
+   "Have you ever played tennis?"
+  ],
+  "near": [
+   "Did you ever try yoga?",
+   "You have ever tried yoga?"
+  ]
+ },
+ "B1-C04-L02-S10": {
+  "accept": [
+   "I cooked your curry last Saturday!",
+   "I cooked your curry last Saturday",
+   "Last Saturday, I cooked your curry!"
+  ],
+  "near": [
+   "I have cooked your curry last Saturday!",
+   "I've cooked your curry last Saturday",
+   "I cook your curry last Saturday",
+   "I have cook your curry last Saturday"
+  ]
+ },
+ "B1-C04-L02-S11": {
+  "accept": [
+   "So, how did it go?",
+   "How did it go?"
+  ],
+  "near": [
+   "How did it went?",
+   "So how it go?"
+  ]
+ },
+ "B1-C04-L02-S12#1": {
+  "accept": [
+   "Yes, I have.",
+   "Yes, I've baked some bread.",
+   "Yes, I baked a loaf last weekend.",
+   "I have baked bread"
+  ],
+  "near": [
+   "Yes, I did."
+  ]
+ },
+ "B1-C04-L02-S12#3": {
+  "accept": [
+   "Last weekend.",
+   "I baked it last weekend.",
+   "I baked bread for my family last weekend.",
+   "Last weekend, for my family."
+  ],
+  "near": [
+   "I've baked it last weekend.",
+   "I have baked bread last weekend",
+   "I bake it last weekend."
+  ]
+ },
+ "B1-C04-L02-S12#5": {
+  "accept": [
+   "At first it was too hard, but in the end everyone loved it.",
+   "At first it was hard but in the end my family loved it",
+   "It went well.",
+   "In the end everyone loved it.",
+   "It went really well, my family loved it."
+  ],
+  "near": [
+   "At first it is too hard, but in the end everyone love it.",
+   "It goes well."
+  ]
+ },
+ "B1-C04-L03-S09": {
+  "accept": [
+   "I've just bought new shoes, but I haven't run five kilometres yet.",
+   "I have just bought running shoes but I have not run 5 km yet",
+   "I've just bought new shoes, but not five kilometres yet."
+  ],
+  "near": [
+   "I just bought new shoes, but I haven't run five kilometres yet.",
+   "I've just bought new shoes, but I didn't run five kilometres yet.",
+   "I've just bought new shoes but I haven't ran five kilometres yet"
+  ]
+ },
+ "B1-C04-L03-S10": {
+  "accept": [
+   "We've already started, and she's just finished.",
+   "We have already started and she has just finished"
+  ],
+  "near": [
+   "We already started, and she just finished."
+  ]
+ },
+ "B1-C04-L03-S11#1": {
+  "accept": [
+   "Yes, I've already booked it.",
+   "Yes, I have.",
+   "I have already booked the hall.",
+   "Yes, I booked it last week."
+  ],
+  "near": [
+   "Yes, I already book it."
+  ]
+ },
+ "B1-C04-L03-S11#3": {
+  "accept": [
+   "I've just sent them.",
+   "Yes, I've just sent them.",
+   "I have just sent the invitations."
+  ],
+  "near": [
+   "I just have sent them.",
+   "I've just send them."
+  ]
+ },
+ "B1-C04-L03-S11#5": {
+  "accept": [
+   "I haven't ordered them yet.",
+   "Not yet.",
+   "No, not yet.",
+   "No, I haven't ordered them yet.",
+   "I have not ordered the chairs yet"
+  ],
+  "near": [
+   "I didn't order them yet.",
+   "I haven't order them yet."
+  ]
+ },
+ "B1-C04-L04-S09": {
+  "accept": [
+   "She's had her guitar for twelve years.",
+   "She has had it for 12 years.",
+   "Amina has had her guitar for twelve years."
+  ],
+  "near": [
+   "She's had her guitar since twelve years.",
+   "She has her guitar for twelve years.",
+   "She's having it for twelve years."
+  ]
+ },
+ "B1-C04-L04-S10": {
+  "accept": [
+   "How long have you known her?"
+  ],
+  "near": [
+   "How long do you know her?",
+   "How long have you know her?"
+  ]
+ },
+ "B1-C04-L04-S11#1": {
+  "accept": [
+   "For three years.",
+   "I've lived here for three years.",
+   "I have lived in this town for 3 years."
+  ],
+  "near": [
+   "Since three years.",
+   "I live here for three years.",
+   "I am living here for three years."
+  ]
+ },
+ "B1-C04-L04-S11#3": {
+  "accept": [
+   "Since week one.",
+   "I've known him since the first week.",
+   "I have known Leo since the sign-up evening.",
+   "For four weeks.",
+   "I've known him for four weeks."
+  ],
+  "near": [
+   "Since four weeks.",
+   "I know him since week one.",
+   "I am knowing him since week one."
+  ]
+ },
+ "B1-C04-L04-S11#5": {
+  "accept": [
+   "Yes, in week two, but I stuck with it.",
+   "Yes, I nearly gave up, but I stuck with it.",
+   "Yes, but I didn't give up.",
+   "Yes, but I stuck with it."
+  ],
+  "near": [
+   "Yes, but I stick with it.",
+   "Yes, but I didn't gave up."
+  ]
+ },
+ "B1-C04-L05-S07": {
+  "accept": [
+   "I made pasta on Friday.",
+   "On Friday, I made pasta.",
+   "I made pasta for six people on Friday."
+  ],
+  "near": [
+   "I have made pasta on Friday.",
+   "I've made pasta on Friday.",
+   "I make pasta on Friday."
+  ]
+ },
+ "B1-C04-L05-S08": {
+  "accept": [
+   "I've baked six loaves so far.",
+   "I have baked 6 loaves so far!",
+   "So far, I've baked six loaves."
+  ],
+  "near": [
+   "I baked six loaves so far.",
+   "I've baked six loafs so far."
+  ]
+ },
+ "B1-C04-L06-S08#1": {
+  "accept": [
+   "I've baked eight loaves so far.",
+   "Eight so far.",
+   "I have baked 8 loaves.",
+   "So far, I've baked eight."
+  ],
+  "near": [
+   "I baked eight loaves so far.",
+   "I've baked eight loafs so far."
+  ]
+ },
+ "B1-C04-L06-S08#3": {
+  "accept": [
+   "The one from last Sunday.",
+   "I baked my best loaf last Sunday.",
+   "Last Sunday.",
+   "My best loaf was the one from last Sunday."
+  ],
+  "near": [
+   "I've baked my best loaf last Sunday."
+  ]
+ },
+ "B1-C04-L06-S08#5": {
+  "accept": [
+   "Yes, in week two, but I stuck with it.",
+   "Yes, I nearly gave up in week 2.",
+   "Yes, but I kept going."
+  ],
+  "near": [
+   "Yes, in week two, but I stick with it."
+  ]
+ },
+ "B1-C04-L06-S08#7": {
+  "accept": [
+   "I'm going to bring some bread.",
+   "I'm going to bring bread to Show and Share.",
+   "Tomorrow I'm going to bring some bread.",
+   "I'm bringing bread tomorrow."
+  ],
+  "near": [
+   "I bring some bread tomorrow.",
+   "I will bring some bread tomorrow."
+  ]
+ },
+ "B1-C04-L07-S05": {
+  "accept": [
+   "Tariq ran five kilometres last Saturday.",
+   "He ran 5 km last Saturday.",
+   "Last Saturday, Tariq ran five kilometres."
+  ],
+  "near": [
+   "Tariq has ran five kilometres last Saturday.",
+   "Tariq run five kilometres last Saturday."
+  ]
+ },
+ "B1-C04-AI-01#3": {
+  "accept": [
+   "I've baked ten loaves.",
+   "Ten loaves so far.",
+   "I have baked 10 loaves in six weeks.",
+   "So far, I've baked ten loaves."
+  ],
+  "near": [
+   "I baked ten loaves so far.",
+   "I've baked ten loafs."
+  ]
+ },
+ "B1-C04-AI-01#5": {
+  "accept": [
+   "Yes, I baked it this afternoon.",
+   "This afternoon.",
+   "Yes, I baked the bread this afternoon for everyone."
+  ],
+  "near": [
+   "Yes, I've baked it this afternoon.",
+   "I bake it this afternoon."
+  ]
+ },
+ "B1-C04-AI-01#7": {
+  "accept": [
+   "For six weeks.",
+   "I've known her for six weeks.",
+   "I've known her since the start of the challenge.",
+   "Since the sign-up evening."
+  ],
+  "near": [
+   "Since six weeks.",
+   "I know her for six weeks.",
+   "I am knowing her for six weeks."
+  ]
+ },
+ "B1-C04-AI-01#9": {
+  "accept": [
+   "No, not yet.",
+   "Not yet.",
+   "No, I haven't tried it yet.",
+   "I haven't tried sourdough yet."
+  ],
+  "near": [
+   "No, I didn't try it yet.",
+   "No, I haven't try it yet."
+  ]
+ },
+ "B1-C04-AI-01#11": {
+  "accept": [
+   "I'm going to take a baking class next month.",
+   "Next month, I'm going to take a baking class.",
+   "I'm taking a baking class next month."
+  ],
+  "near": [
+   "I take a baking class next month.",
+   "I will take a baking class."
+  ]
+ }
 }

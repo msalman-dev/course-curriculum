@@ -314,6 +314,24 @@
     "text": "I’ve… so far.\nOn… / Yesterday I…\nI haven’t… yet. Next, I’m going to…"
    },
    "allow_speech": false,
+   "look_for": [
+    {
+     "pattern": "\\b(so far|already|just)\\b",
+     "feedback": "You said where you are now with **so far**, **already** or **just**."
+    },
+    {
+     "pattern": "\\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
+     "feedback": "You gave one moment a finished time (**yesterday**, **last…**, **on…**)."
+    },
+    {
+     "pattern": "\\b(haven't|haven’t|have not)\\b[^.!?]*\\byet\\b|\\bnot yet\\b",
+     "feedback": "You said what isn’t done with **haven’t… yet**."
+    },
+    {
+     "pattern": "\\b(going to|next|tomorrow|I'd like to|I’d like to)\\b",
+     "feedback": "You said what comes next."
+    }
+   ],
    "watch_for": [
     {
      "pattern": "\\b(have|has|'ve|'s)\\s+(\\w+\\s+){0,3}?(\\w+ed|made|done|been|seen|run|had|gone|taken|eaten|written|sung|played)\\b[^.!?]*\\b(yesterday|ago|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
@@ -340,7 +358,7 @@
      "speaker": "leo"
     }
    },
-   "feedback_done": "Posted! Your group can see exactly where you are."
+   "feedback_done": "Before you post, check the three parts: now, one moment, next."
   },
   {
    "id": "B1-C04-L05-S10",
