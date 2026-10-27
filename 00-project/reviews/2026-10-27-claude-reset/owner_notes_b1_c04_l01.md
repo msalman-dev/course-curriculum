@@ -68,3 +68,33 @@ The owner judged L01 right and asked for the same notes to be applied to matchin
 - **L07 (checkpoint) unchanged:** scored items keep single-attempt rules.
 
 Checks: app validator 0 errors, 0 warnings; 28 proposed parts checked; 200 answer tests; preview built and smoke-tested; all 78 screens played. These are technical checks only.
+
+## L02 notes (28 Oct 2026, `notes/languacinema-review-notes-2026-10-28.json`)
+
+The export repeats the L01 notes; only the 10 notes on L02 were new.
+
+**Implemented**
+- **S05:** labels "Life experience" / "A specific past time"; clearer note; the untaught "since" distractor replaced with a wrong-tense one.
+- **S06:** each question labelled (When / Details / The result / How it felt) with the new `notice.examples[].label`, linked to Maya's questions in Leo's story. It keeps four questions; "What happened next?" is practised in S08.
+- **S07:** the task is now unambiguous ("Find out when he cooked for his dad"), and the feedback links to Leo's "last month".
+- **S08:** context says it's dinner for his dad; better feedback that separates "correct English but wrong here" from wrong grammar.
+- **S09:** one coherent mini-story (nervous → no rice → everyone asked for more), labelled Beginning / Next / The result.
+- **S10:** the error is now "I have made your curry…", which practises irregular *made*. Near misses give hints, not the full answer, and the success feedback states the rule.
+- **S11:** natural tip wording; feedback "That's the right question."
+- **S12:**
+  - "The bread came out too hard" is now unambiguous;
+  - "difficult" is accepted;
+  - no phrase help on the last turn (less support as the conversation goes on);
+  - a natural closing line;
+  - feedback that names the skills shown.
+- **S13:**
+  - Shorter task.
+  - The checklist is about communication (the listener knows the experience, when, what happened in order, how it ended).
+  - **"What worked" is now "Spotted in your answer"**, and every look_for message in the chapter says only what was detected ("You used **At first**, **Then** or **In the end**."). It no longer claims a coherent story.
+
+**Skipped**
+- **S04 three-state reveal:** the player has no "show the answer" button. Lessons retry until correct, and the app already records first-try correctness.
+- **S10 "Need a hint?" control:** the up-front hint was removed in the previous round; targeted hints now come with wrong answers.
+- **The repeated typed-vs-spoken tracking requests:** already handled.
+
+Checks: app validator 0 errors, 0 warnings; 30 proposed parts checked; 204 answer tests; preview type-check, build, smoke and full 78-screen playthrough pass.

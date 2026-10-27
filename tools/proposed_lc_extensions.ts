@@ -4,7 +4,7 @@
  * the app will get them when the owner ports them after the lessons are finished.
  *
  *   new screen types   reply_choice, open_response, word_forms
- *   new optional fields dialogue.listen_first, reorder.audio,
+ *   new optional fields dialogue.listen_first, reorder.audio, notice.examples[].label,
  *                       guided_exchange turns[].learner.phrases, open_response.look_for
  *
  * stripProposed() returns a copy the app's validator accepts (proposed screens removed, proposed
@@ -29,6 +29,10 @@ export function stripProposed(lesson: Rec): { lesson: Rec; removed: string[] } {
     if (copy.type === 'dialogue' && 'listen_first' in copy) {
       delete copy.listen_first;
       removed.push(`${s.id} dialogue.listen_first`);
+    }
+    if (copy.type === 'notice' && Array.isArray(copy.examples) && copy.examples.some((e: Rec) => 'label' in e)) {
+      copy.examples = copy.examples.map(({ label: _drop, ...e }: Rec) => e);
+      removed.push(`${s.id} notice.examples.label`);
     }
     if (copy.type === 'reorder' && 'audio' in copy) {
       delete copy.audio;
@@ -118,6 +122,11 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
         if (r.forms?.length !== s.columns?.length) problems.push(`${s.id}.groups[${gi}].rows[${ri}]: forms must match columns`);
         speakerOk(r.example?.audio?.speaker, `${s.id}.groups[${gi}].rows[${ri}].example`);
       }));
+    }
+    if (s.type === 'notice') {
+      s.examples?.forEach((e: Rec, ei: number) => {
+        if ('label' in e && !(typeof e.label === 'string' && e.label.trim())) problems.push(`${s.id}.examples[${ei}].label must be a non-empty string`);
+      });
     }
     if (s.type === 'dialogue' && 'listen_first' in s && typeof s.listen_first !== 'boolean') problems.push(`${s.id}: listen_first must be boolean`);
     if (s.type === 'reorder' && s.audio) {

@@ -236,7 +236,7 @@
       "text": "I’ve cooked for six people.",
       "speaker": "leo"
      },
-     "label": "Life experience (no time)"
+     "label": "Life experience"
     },
     {
      "text": "I cooked on Saturday.",
@@ -244,10 +244,10 @@
       "text": "I cooked on Saturday.",
       "speaker": "leo"
      },
-     "label": "One finished time"
+     "label": "A specific past time"
     }
    ],
-   "note": "Start with the news: **I’ve cooked…** Once you talk about **one finished time**, switch to the past.",
+   "note": "Talk about **life experience** without saying when: **I’ve cooked…** Once you say **when** or tell about **one specific time**, use the past: **I cooked…**",
    "check": {
     "prompt": "Leo visited his grandmother last Sunday. Listen to Maya’s question. What does Leo say?",
     "stimulus": {
@@ -268,9 +268,9 @@
       "feedback": "**Last Sunday** is finished, so don’t use **have**: **I visited her.**"
      },
      {
-      "text": "I’ve visited her since Sunday.",
+      "text": "I visit her last Sunday.",
       "correct": false,
-      "feedback": "**Since** is for something that continues until now. A visit on Sunday is finished."
+      "feedback": "**Last Sunday** is in the past, so the verb is past too: **I visited her.**"
      }
     ]
    }
@@ -284,7 +284,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Questions that keep a story going",
-   "explanation": "Ask about **one time** with **did** + the base verb: **make**, not made. **How did it go?** asks about the result. **What was it like?** asks how it felt.",
+   "explanation": "These are the questions Maya used to get Leo’s story. After **did**, use the base verb: **What did you make?** (not made).",
    "examples": [
     {
      "text": "When did you do it?",
@@ -294,7 +294,8 @@
      },
      "highlight": [
       "did"
-     ]
+     ],
+     "label": "When"
     },
     {
      "text": "What did you make?",
@@ -305,7 +306,8 @@
      "highlight": [
       "did",
       "make"
-     ]
+     ],
+     "label": "Details"
     },
     {
      "text": "How did it go?",
@@ -315,7 +317,8 @@
      },
      "highlight": [
       "How did it go?"
-     ]
+     ],
+     "label": "The result"
     },
     {
      "text": "What was it like?",
@@ -325,7 +328,8 @@
      },
      "highlight": [
       "What was it like?"
-     ]
+     ],
+     "label": "How it felt"
     }
    ],
    "check": null
@@ -339,7 +343,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Leo has another story",
-   "context": "Leo is enjoying this. He keeps talking.",
+   "context": "Leo mentions another time he cooked.",
    "turn": {
     "speaker": "leo",
     "text": "I’ve cooked for my dad too.",
@@ -348,12 +352,12 @@
      "speaker": "leo"
     }
    },
-   "prompt": "Ask about that occasion.",
+   "prompt": "Find out when he cooked for his dad.",
    "options": [
     {
      "text": "Oh nice! When did you cook for him?",
      "correct": true,
-     "feedback": "Good. **When did…?** moves the conversation to one occasion.",
+     "feedback": "**When did you…?** asks when one past event happened, and Leo answers with a time: **last month**.",
      "reply": {
       "speaker": "leo",
       "text": "Last month, for his birthday. I made fish.",
@@ -392,7 +396,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "React, then ask",
-   "context": null,
+   "context": "Leo tells you how dinner for his dad went.",
    "turn": {
     "speaker": "leo",
     "text": "It was a disaster. The fish was burnt!",
@@ -406,7 +410,7 @@
     {
      "text": "Oh no! What happened in the end?",
      "correct": true,
-     "feedback": "Good reaction for bad news, and **What happened in the end?** invites the rest of the story.",
+     "feedback": "**Oh no!** shows you care, and **What happened in the end?** asks Leo to finish his story.",
      "reply": {
       "speaker": "leo",
       "text": "In the end, we ordered pizza. Dad loved it!",
@@ -432,7 +436,7 @@
     {
      "text": "Have you ever burnt fish?",
      "correct": false,
-     "feedback": "He’s just told you he has! Now ask about **that** time: **What happened in the end?**",
+     "feedback": "Correct English, but he’s just told you he has! Ask about **that** time: **What happened in the end?**",
      "reply": {
       "speaker": "leo",
       "text": "Yes, that’s what I’m telling you!",
@@ -453,7 +457,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Tell it in order",
-   "explanation": "Small words help a listener follow a story: **At first** (the beginning), **Then** (what happened next), **In the end** (the result).",
+   "explanation": "These help people follow your story from beginning to end: **At first** for how it started, **Then** for what happened next, **In the end** for the result.",
    "examples": [
     {
      "text": "At first, I was really nervous.",
@@ -463,27 +467,30 @@
      },
      "highlight": [
       "At first"
-     ]
+     ],
+     "label": "Beginning"
     },
     {
-     "text": "Then my brother ran to the shop.",
+     "text": "Then I opened the cupboard, and there was no rice!",
      "audio": {
-      "text": "Then my brother ran to the shop.",
+      "text": "Then I opened the cupboard, and there was no rice!",
       "speaker": "leo"
      },
      "highlight": [
       "Then"
-     ]
+     ],
+     "label": "Next"
     },
     {
-     "text": "In the end, it went really well.",
+     "text": "In the end, everyone asked for more.",
      "audio": {
-      "text": "In the end, it went really well.",
+      "text": "In the end, everyone asked for more.",
       "speaker": "leo"
      },
      "highlight": [
       "In the end"
-     ]
+     ],
+     "label": "The result"
     }
    ],
    "check": null
@@ -497,31 +504,36 @@
    "critical": false,
    "cta": "Continue",
    "title": "Leo texts his grandmother",
-   "prompt": "Leo’s message has a small mistake: “I have cooked your curry last Saturday!” Write it correctly.",
+   "prompt": "Leo’s message has a small mistake: “I have made your curry last Saturday!” Write it correctly.",
    "stimulus": null,
    "support": null,
    "secondary_text": null,
-   "feedback_success": "**Last Saturday** is a finished time, so the past: **I cooked**, with no **have**.",
+   "feedback_success": "Use the past simple because **last Saturday** is a specific finished time: **made**, with no **have**.",
    "allow_retry": true,
    "accepted": [
-    "I cooked your curry last Saturday",
-    "Last Saturday I cooked your curry"
+    "I made your curry last Saturday",
+    "Last Saturday I made your curry",
+    "I cooked your curry last Saturday"
    ],
    "near_misses": [
     {
-     "pattern": "(I've|I have|Ive) cooked your curry last Saturday",
-     "feedback": "With **last Saturday**, use the past without have: **I cooked your curry last Saturday!**"
+     "pattern": "(I've|I have|Ive) made your curry last Saturday",
+     "feedback": "Look at **last Saturday**. Does it say when? Then you don’t need **have**."
     },
     {
-     "pattern": "I cook your curry last Saturday",
-     "feedback": "It’s in the past: **I cooked your curry last Saturday!**"
+     "pattern": "I make your curry last Saturday",
+     "feedback": "Last Saturday is over, so the verb is past. What’s the past of **make**?"
     },
     {
-     "pattern": "I have cook your curry last Saturday",
-     "feedback": "Use the past and drop **have**: **I cooked your curry last Saturday!**"
+     "pattern": "I maked your curry last Saturday",
+     "feedback": "**Make** is irregular. Its past is **made**."
+    },
+    {
+     "pattern": "I have make your curry last Saturday",
+     "feedback": "Drop **have**, and use the past of **make**."
     }
    ],
-   "feedback_no_match": "Use the past for a finished time: **I cooked your curry last Saturday!**"
+   "feedback_no_match": "A finished time takes the past simple: **I made your curry last Saturday!**"
   },
   {
    "id": "B1-C04-L02-S11",
@@ -544,9 +556,9 @@
     "kind": "intonation",
     "marked_text": "So, how did it **go**?"
    },
-   "tip": "Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.",
+   "tip": "Give **go** more weight and let your voice fall at the end. Say **how did it** quickly and lightly, as one group.",
    "record": true,
-   "feedback_clear": "That’s the question.",
+   "feedback_clear": "That’s the right question.",
    "accepted": [
     "[So] how did it go?"
    ],
@@ -571,7 +583,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Maya asks about your bread",
-   "situation": "Last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.",
+   "situation": "Last weekend you baked bread for your family. At first the bread came out too hard, but in the end everyone loved it.",
    "goal": "Answer Maya’s three questions about that weekend.",
    "phrase_bank": [
     "Yes, I have.",
@@ -661,8 +673,8 @@
       "move": "tell the result",
       "required": true,
       "accepted": [
-       "At first it was (too hard|hard) but in the end (everyone|my family|they) loved it.",
-       "At first it was (too hard|hard).",
+       "At first [(it|the bread)] was (too hard|hard|difficult) but in the end (everyone|my family|they) loved it.",
+       "At first [(it|the bread)] was (too hard|hard|difficult).",
        "[In the end] (everyone|my family|they) loved it.",
        "It went (well|really well)",
        "It went (well|really well) (everyone|my family) loved it.",
@@ -678,23 +690,19 @@
         "feedback": "Talk about that weekend in the past: **It went well.**"
        }
       ],
-      "feedback_no_match": "Tell the story: **At first it was too hard, but in the end everyone loved it.**",
-      "phrases": [
-       "At first…",
-       "In the end…"
-      ]
+      "feedback_no_match": "Tell the story: **At first the bread was too hard, but in the end everyone loved it.**"
      }
     },
     {
      "speaker": "maya",
-     "text": "Ha! That’s a good start. Bring some next week!",
+     "text": "That sounds like a success! You’ll have to bring some next week.",
      "audio": {
-      "text": "Ha! That’s a good start. Bring some next week!",
+      "text": "That sounds like a success! You’ll have to bring some next week.",
       "speaker": "maya"
      }
     }
    ],
-   "feedback_success": "You moved from your experience to that one weekend, and told it in order.",
+   "feedback_success": "You answered about an experience, gave a specific past time and told what happened in order.",
    "text_fallback": true,
    "allow_retry": true
   },
@@ -707,8 +715,8 @@
    "critical": false,
    "cta": "Finish lesson",
    "title": "One evening, one story",
-   "prompt": "Think of something you’ve done: cooked for people, travelled alone, played a match, sung for someone… Tell the story of **one time** in three or four sentences.",
-   "situation": "Start with the experience, say when it happened, then what happened and how it ended.",
+   "prompt": "Tell the story of **one time** you did something: say what the experience was, when it happened, what happened, and how it ended.",
+   "situation": null,
    "support": {
     "kind": "frame",
     "text": "I’ve…\nI did it…\nAt first,…\nIn the end,…"
@@ -717,15 +725,15 @@
    "look_for": [
     {
      "pattern": "\\b(I've|I’ve|I have)\\s+(never\\s+)?(\\w+ed|been|done|made|seen|sung|run|had|taken|eaten|written|swum)\\b",
-     "feedback": "You talked about experience with **I’ve + past participle**."
+     "feedback": "You used **I’ve + past participle**."
     },
     {
      "pattern": "\\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
-     "feedback": "You gave one moment a finished time (**yesterday**, **last…**, **on…**)."
+     "feedback": "You used a finished time (**yesterday**, **last…**, **on…**)."
     },
     {
      "pattern": "\\b(at first|in the end|then)\\b",
-     "feedback": "You told it in order with **At first… / Then… / In the end…**"
+     "feedback": "You used **At first**, **Then** or **In the end**."
     }
    ],
    "watch_for": [
@@ -739,9 +747,10 @@
     }
    ],
    "checklist": [
-    "I started with the experience (I’ve…).",
-    "I said when it happened, in the past.",
-    "I used At first… / In the end… (or Then…)."
+    "A listener knows what the experience was.",
+    "I said when it happened.",
+    "I told what happened, in order.",
+    "I said how it ended."
    ],
    "model": {
     "text": "I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.",

@@ -690,11 +690,11 @@
    "look_for": [
     {
      "pattern": "\\bfor\\s+(\\w+\\s+)?(years?|months?|weeks?|days?)\\b|\\bsince\\s+\\w+",
-     "feedback": "You said how long with **for** or **since**."
+     "feedback": "You used **for** or **since**."
     },
     {
      "pattern": "\\b(I've|I’ve|I have)\\s+(known|had|lived|owned)\\b",
-     "feedback": "You used **have known / had / lived** for something still true."
+     "feedback": "You used **have known**, **had** or **lived**."
     }
    ],
    "watch_for": [

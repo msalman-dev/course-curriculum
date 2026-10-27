@@ -194,30 +194,30 @@ _Move from an experience to the story of one evening, and keep the conversation 
      _They **ate** an hour late, because Leo’s brother went to the shop for rice._
 
 **S05 · comparison** — Any time in your life, or that one time?
-   - Life experience (no time): I’ve cooked for six people.
-   - One finished time: I cooked on Saturday.
+   - Life experience: I’ve cooked for six people.
+   - A specific past time: I cooked on Saturday.
    check: Leo visited his grandmother last Sunday. Listen to Maya’s question. What does Leo say?
    - ✓ I visited her last Sunday.  
      _Yes. **Last Sunday** is a finished time, so the past: **visited**._
    - ✗ I’ve visited her last Sunday.  
      _**Last Sunday** is finished, so don’t use **have**: **I visited her.**_
-   - ✗ I’ve visited her since Sunday.  
-     _**Since** is for something that continues until now. A visit on Sunday is finished._
-   note: Start with the news: **I’ve cooked…** Once you talk about **one finished time**, switch to the past.
+   - ✗ I visit her last Sunday.  
+     _**Last Sunday** is in the past, so the verb is past too: **I visited her.**_
+   note: Talk about **life experience** without saying when: **I’ve cooked…** Once you say **when** or tell about **one specific time**, use the past: **I cooked…**
 
 **S06 · notice** — Questions that keep a story going
-   explanation: Ask about **one time** with **did** + the base verb: **make**, not made. **How did it go?** asks about the result. **What was it like?** asks how it felt.
-   - When did you do it?
-   - What did you make?
-   - How did it go?
-   - What was it like?
+   explanation: These are the questions Maya used to get Leo’s story. After **did**, use the base verb: **What did you make?** (not made).
+   - When: When did you do it?
+   - Details: What did you make?
+   - The result: How did it go?
+   - How it felt: What was it like?
 
 **S07 · reply_choice** — Leo has another story
-   context: Leo is enjoying this. He keeps talking.
-   prompt: Ask about that occasion.
+   context: Leo mentions another time he cooked.
+   prompt: Find out when he cooked for his dad.
    Leo: “I’ve cooked for my dad too.”
    - ✓ Oh nice! When did you cook for him?  
-     _Good. **When did…?** moves the conversation to one occasion._
+     _**When did you…?** asks when one past event happened, and Leo answers with a time: **last month**._
      → Leo: “Last month, for his birthday. I made fish.”
    - ✗ Oh nice! When have you cooked for him?  
      _**When** asks about a finished time, so use **did**: **When did you cook for him?**_
@@ -226,39 +226,41 @@ _Move from an experience to the story of one evening, and keep the conversation 
      _After **did**, use the base verb: **What did you make?**_
 
 **S08 · reply_choice** — React, then ask
+   context: Leo tells you how dinner for his dad went.
    prompt: React to Leo’s news and ask for more.
    Leo: “It was a disaster. The fish was burnt!”
    - ✓ Oh no! What happened in the end?  
-     _Good reaction for bad news, and **What happened in the end?** invites the rest of the story._
+     _**Oh no!** shows you care, and **What happened in the end?** asks Leo to finish his story._
      → Leo: “In the end, we ordered pizza. Dad loved it!”
    - ✗ Wow, well done!  
      _**Well done** is for good news. For a disaster, try **Oh no!** and ask what happened._
      → Leo: “Er… thanks? It was burnt!”
    - ✗ Have you ever burnt fish?  
-     _He’s just told you he has! Now ask about **that** time: **What happened in the end?**_
+     _Correct English, but he’s just told you he has! Ask about **that** time: **What happened in the end?**_
      → Leo: “Yes, that’s what I’m telling you!”
 
 **S09 · notice** — Tell it in order
-   explanation: Small words help a listener follow a story: **At first** (the beginning), **Then** (what happened next), **In the end** (the result).
-   - At first, I was really nervous.
-   - Then my brother ran to the shop.
-   - In the end, it went really well.
+   explanation: These help people follow your story from beginning to end: **At first** for how it started, **Then** for what happened next, **In the end** for the result.
+   - Beginning: At first, I was really nervous.
+   - Next: Then I opened the cupboard, and there was no rice!
+   - The result: In the end, everyone asked for more.
 
 **S10 · text_input** — Leo texts his grandmother
-   prompt: Leo’s message has a small mistake: “I have cooked your curry last Saturday!” Write it correctly.
-   accepts e.g. `I cooked your curry last Saturday`; no match → _Use the past for a finished time: **I cooked your curry last Saturday!**_
-   near miss `(I've|I have|Ive) cooked your curry last Saturday` → _With **last Saturday**, use the past without have: **I cooked your curry last Saturday!**_
-   near miss `I cook your curry last Saturday` → _It’s in the past: **I cooked your curry last Saturday!**_
-   near miss `I have cook your curry last Saturday` → _Use the past and drop **have**: **I cooked your curry last Saturday!**_
+   prompt: Leo’s message has a small mistake: “I have made your curry last Saturday!” Write it correctly.
+   accepts e.g. `I made your curry last Saturday`; no match → _A finished time takes the past simple: **I made your curry last Saturday!**_
+   near miss `(I've|I have|Ive) made your curry last Saturday` → _Look at **last Saturday**. Does it say when? Then you don’t need **have**._
+   near miss `I make your curry last Saturday` → _Last Saturday is over, so the verb is past. What’s the past of **make**?_
+   near miss `I maked your curry last Saturday` → _**Make** is irregular. Its past is **made**._
+   near miss `I have make your curry last Saturday` → _Drop **have**, and use the past of **make**._
 
 **S11 · pronunciation** — Sound interested
    instruction: Listen, then ask Maya’s question as if you really want to know.
    model: So, how did it go?
    focus (intonation): So, how did it **go**?
-   tip: Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.
+   tip: Give **go** more weight and let your voice fall at the end. Say **how did it** quickly and lightly, as one group.
 
 **S12 · guided_exchange** — Maya asks about your bread
-   situation: Last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.
+   situation: Last weekend you baked bread for your family. At first the bread came out too hard, but in the end everyone loved it.
    goal: Answer Maya’s three questions about that weekend.
    - Maya: How’s your challenge going? Have you baked any bread for people?
    - **You** (say you have): accepts e.g. `Yes I have.`  
@@ -270,22 +272,22 @@ _Move from an experience to the story of one evening, and keep the conversation 
      near miss `(I've|I have|Ive) baked (it|bread|some bread|a loaf) last weekend.` → _With **last weekend**, use the past: **I baked it last weekend.**_
      near miss `I bake (it|bread) last weekend.` → _It’s finished, so use the past: **I baked it last weekend.**_
    - Maya: And how did it go?
-   - **You** (tell the result): accepts e.g. `At first it was (too hard|hard) but in the end (everyone|my family|they) loved it.`  
-     no match → _Tell the story: **At first it was too hard, but in the end everyone loved it.**_
+   - **You** (tell the result): accepts e.g. `At first [(it|the bread)] was (too hard|hard|difficult) but in the end (everyone|my family|they) loved it.`  
+     no match → _Tell the story: **At first the bread was too hard, but in the end everyone loved it.**_
      near miss `At first it is (too hard|hard) but in the end (everyone|my family|they) love it.` → _It’s a past story: **At first it was too hard, but in the end everyone loved it.**_
      near miss `It goes well.` → _Talk about that weekend in the past: **It went well.**_
-   - Maya: Ha! That’s a good start. Bring some next week!
+   - Maya: That sounds like a success! You’ll have to bring some next week.
 
 **S13 · open_response** — One evening, one story
-   situation: Start with the experience, say when it happened, then what happened and how it ended.
-   prompt: Think of something you’ve done: cooked for people, travelled alone, played a match, sung for someone… Tell the story of **one time** in three or four sentences.
+   prompt: Tell the story of **one time** you did something: say what the experience was, when it happened, what happened, and how it ended.
    model: I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.
    support: I’ve… / I did it… / At first,… / In the end,…
    tip if it appears: _You gave a finished time (**yesterday**, **last…**, **…ago**, **on Saturday**). With a finished time, use the past: **I baked it last Sunday.**_
    tip if it appears: _After **did**, use the base verb: **What did you make?**, **Where did you go?**_
-   ☐ I started with the experience (I’ve…).
-   ☐ I said when it happened, in the past.
-   ☐ I used At first… / In the end… (or Then…).
+   ☐ A listener knows what the experience was.
+   ☐ I said when it happened.
+   ☐ I told what happened, in order.
+   ☐ I said how it ended.
 
 ## B1-C04-L03 · What Have You Finished So Far? (lesson, ~13 min, 12 screens)
 

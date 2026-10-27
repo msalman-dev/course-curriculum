@@ -174,15 +174,15 @@ TIP_NEVER_NOT = {
 
 # "What worked" rules for open responses (rule-based noticing; never a grade).
 LOOK_EXPERIENCE = {'pattern': r"\b(I've|I’ve|I have)\s+(never\s+)?(\w+ed|been|done|made|seen|sung|run|had|taken|eaten|written|swum)\b",
-                   'feedback': 'You talked about experience with **I’ve + past participle**.'}
+                   'feedback': 'You used **I’ve + past participle**.'}
 LOOK_FINISHED_TIME = {'pattern': r"\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\b",
-                      'feedback': 'You gave one moment a finished time (**yesterday**, **last…**, **on…**).'}
-LOOK_SEQUENCE = {'pattern': r"\b(at first|in the end|then)\b", 'feedback': 'You told it in order with **At first… / Then… / In the end…**'}
-LOOK_SO_FAR = {'pattern': r"\b(so far|already|just)\b", 'feedback': 'You said where you are now with **so far**, **already** or **just**.'}
-LOOK_NOT_YET = {'pattern': r"\b(haven't|haven’t|have not)\b[^.!?]*\byet\b|\bnot yet\b", 'feedback': 'You said what isn’t done with **haven’t… yet**.'}
-LOOK_DURATION = {'pattern': r"\bfor\s+(\w+\s+)?(years?|months?|weeks?|days?)\b|\bsince\s+\w+", 'feedback': 'You said how long with **for** or **since**.'}
-LOOK_STATE = {'pattern': r"\b(I've|I’ve|I have)\s+(known|had|lived|owned)\b", 'feedback': 'You used **have known / had / lived** for something still true.'}
-LOOK_NEXT = {'pattern': r"\b(going to|next|tomorrow|I'd like to|I’d like to)\b", 'feedback': 'You said what comes next.'}
+                      'feedback': 'You used a finished time (**yesterday**, **last…**, **on…**).'}
+LOOK_SEQUENCE = {'pattern': r"\b(at first|in the end|then)\b", 'feedback': 'You used **At first**, **Then** or **In the end**.'}
+LOOK_SO_FAR = {'pattern': r"\b(so far|already|just)\b", 'feedback': 'You used **so far**, **already** or **just**.'}
+LOOK_NOT_YET = {'pattern': r"\b(haven't|haven’t|have not)\b[^.!?]*\byet\b|\bnot yet\b", 'feedback': 'You used **haven’t… yet**.'}
+LOOK_DURATION = {'pattern': r"\bfor\s+(\w+\s+)?(years?|months?|weeks?|days?)\b|\bsince\s+\w+", 'feedback': 'You used **for** or **since**.'}
+LOOK_STATE = {'pattern': r"\b(I've|I’ve|I have)\s+(known|had|lived|owned)\b", 'feedback': 'You used **have known**, **had** or **lived**.'}
+LOOK_NEXT = {'pattern': r"\b(going to|next|tomorrow|I'd like to|I’d like to)\b", 'feedback': 'You used **going to**, **next** or **I’d like to**.'}
 
 CAST_NOTE = 'Six-Week Challenge'
 
@@ -320,9 +320,9 @@ def l01():
                       'feedback': 'After **I’ve never**, use the past participle: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**'},
                      {'pattern': r"\bI\s+(have|'ve)\s+(went|did|saw|ate|took|wrote|sang|swam|ran)\b",
                       'feedback': 'After **I’ve**, use the past participle: **been, done, seen, eaten, taken, written, sung, swum, run**.'}],
-          look_for=[{'pattern': r"\b(I've|I’ve|I have)\s+never\s+\w+", 'feedback': 'You said what you’ve never done with **I’ve never…**'},
-                    {'pattern': r"\b(I've|I’ve|I have)\s+(tried|done|made|played|cooked|baked|been|seen|learned|learnt|taken|sung)\b", 'feedback': 'You described a related experience with **I’ve + past participle**.'},
-                    {'pattern': r"\b(I'd|I’d|I would)\s+like\s+to\b|\bI\s+want\s+to\b", 'feedback': 'You said what you’d like to do next.'}],
+          look_for=[{'pattern': r"\b(I've|I’ve|I have)\s+never\s+\w+", 'feedback': 'You used **I’ve never…**'},
+                    {'pattern': r"\b(I've|I’ve|I have)\s+(tried|done|made|played|cooked|baked|been|seen|learned|learnt|taken|sung)\b", 'feedback': 'You used **I’ve + past participle**.'},
+                    {'pattern': r"\b(I'd|I’d|I would)\s+like\s+to\b|\bI\s+want\s+to\b", 'feedback': 'You used **I’d like to** or **I want to**.'}],
           checklist=['I said something I’ve never done.', 'I said something close to it that I have tried.', 'I said what I’d like to do by week six.', 'After have, I used the past participle (tried, been, made…).'],
           model=T('I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.', 'amina'),
           feedback_done='Use the self-check below, or compare with an example. You can edit your answer.')
@@ -367,56 +367,57 @@ def l02():
                    opt('His friends arrived an hour late.', False, 'They **ate** an hour late, because Leo’s brother went to the shop for rice.')],
           transcript_after=True)
     x.add('comparison', at='AT-11', sl='S1', title='Any time in your life, or that one time?',
-          items=[T('I’ve cooked for six people.', 'leo', label='Life experience (no time)'), T('I cooked on Saturday.', 'leo', label='One finished time')],
-          note='Start with the news: **I’ve cooked…** Once you talk about **one finished time**, switch to the past.',
+          items=[T('I’ve cooked for six people.', 'leo', label='Life experience'), T('I cooked on Saturday.', 'leo', label='A specific past time')],
+          note='Talk about **life experience** without saying when: **I’ve cooked…** Once you say **when** or tell about **one specific time**, use the past: **I cooked…**',
           check={'prompt': 'Leo visited his grandmother last Sunday. Listen to Maya’s question. What does Leo say?',
                  'stimulus': {'audio': A('maya', 'When did you visit your grandmother?')},
                  'options': [opt('I visited her last Sunday.', True, 'Yes. **Last Sunday** is a finished time, so the past: **visited**.'),
                              opt('I’ve visited her last Sunday.', False, '**Last Sunday** is finished, so don’t use **have**: **I visited her.**'),
-                             opt('I’ve visited her since Sunday.', False, '**Since** is for something that continues until now. A visit on Sunday is finished.')]})
+                             opt('I visit her last Sunday.', False, '**Last Sunday** is in the past, so the verb is past too: **I visited her.**')]})
     x.add('notice', at='AT-11', title='Questions that keep a story going',
-          explanation='Ask about **one time** with **did** + the base verb: **make**, not made. **How did it go?** asks about the result. **What was it like?** asks how it felt.',
-          examples=[T('When did you do it?', 'maya', highlight=['did']), T('What did you make?', 'maya', highlight=['did', 'make']),
-                    T('How did it go?', 'maya', highlight=['How did it go?']), T('What was it like?', 'maya', highlight=['What was it like?'])],
+          explanation='These are the questions Maya used to get Leo’s story. After **did**, use the base verb: **What did you make?** (not made).',
+          examples=[T('When did you do it?', 'maya', highlight=['did'], label='When'), T('What did you make?', 'maya', highlight=['did', 'make'], label='Details'),
+                    T('How did it go?', 'maya', highlight=['How did it go?'], label='The result'), T('What was it like?', 'maya', highlight=['What was it like?'], label='How it felt')],
           check=None)
-    x.add('reply_choice', at='AT-13', sl='S1', title='Leo has another story', context='Leo is enjoying this. He keeps talking.',
-          turn=turn('leo', 'I’ve cooked for my dad too.'), prompt='Ask about that occasion.',
-          options=[opt('Oh nice! When did you cook for him?', True, 'Good. **When did…?** moves the conversation to one occasion.',
+    x.add('reply_choice', at='AT-13', sl='S1', title='Leo has another story', context='Leo mentions another time he cooked.',
+          turn=turn('leo', 'I’ve cooked for my dad too.'), prompt='Find out when he cooked for his dad.',
+          options=[opt('Oh nice! When did you cook for him?', True, '**When did you…?** asks when one past event happened, and Leo answers with a time: **last month**.',
                        ('leo', 'Last month, for his birthday. I made fish.')),
                    opt('Oh nice! When have you cooked for him?', False, '**When** asks about a finished time, so use **did**: **When did you cook for him?**',
                        ('leo', 'Er… you mean when did I do it? Last month.')),
                    opt('Oh nice! What did you made?', False, 'After **did**, use the base verb: **What did you make?**')])
-    x.add('reply_choice', at='AT-13', sl='S1', title='React, then ask', context=None,
+    x.add('reply_choice', at='AT-13', sl='S1', title='React, then ask', context='Leo tells you how dinner for his dad went.',
           turn=turn('leo', 'It was a disaster. The fish was burnt!'), prompt='React to Leo’s news and ask for more.',
-          options=[opt('Oh no! What happened in the end?', True, 'Good reaction for bad news, and **What happened in the end?** invites the rest of the story.',
+          options=[opt('Oh no! What happened in the end?', True, '**Oh no!** shows you care, and **What happened in the end?** asks Leo to finish his story.',
                        ('leo', 'In the end, we ordered pizza. Dad loved it!')),
                    opt('Wow, well done!', False, '**Well done** is for good news. For a disaster, try **Oh no!** and ask what happened.',
                        ('leo', 'Er… thanks? It was burnt!')),
-                   opt('Have you ever burnt fish?', False, 'He’s just told you he has! Now ask about **that** time: **What happened in the end?**',
+                   opt('Have you ever burnt fish?', False, 'Correct English, but he’s just told you he has! Ask about **that** time: **What happened in the end?**',
                        ('leo', 'Yes, that’s what I’m telling you!'))])
-    x.add('notice', at='AT-11', sl='S1', title='Tell it in order', explanation='Small words help a listener follow a story: **At first** (the beginning), **Then** (what happened next), **In the end** (the result).',
-          examples=[T('At first, I was really nervous.', 'leo', highlight=['At first']), T('Then my brother ran to the shop.', 'leo', highlight=['Then']),
-                    T('In the end, it went really well.', 'leo', highlight=['In the end'])],
+    x.add('notice', at='AT-11', sl='S1', title='Tell it in order', explanation='These help people follow your story from beginning to end: **At first** for how it started, **Then** for what happened next, **In the end** for the result.',
+          examples=[T('At first, I was really nervous.', 'leo', highlight=['At first'], label='Beginning'), T('Then I opened the cupboard, and there was no rice!', 'leo', highlight=['Then'], label='Next'),
+                    T('In the end, everyone asked for more.', 'leo', highlight=['In the end'], label='The result')],
           check=None)
     x.add('text_input', at='AT-10', sl='S2', title='Leo texts his grandmother',
-          prompt='Leo’s message has a small mistake: “I have cooked your curry last Saturday!” Write it correctly.',
+          prompt='Leo’s message has a small mistake: “I have made your curry last Saturday!” Write it correctly.',
           stimulus=None, support=None, secondary_text=None,
-          feedback_success='**Last Saturday** is a finished time, so the past: **I cooked**, with no **have**.', allow_retry=True,
-          **answer(['I cooked your curry last Saturday[!]', 'Last Saturday[,] I cooked your curry[!]'],
-                   [("<I've> cooked your curry last Saturday[!]", 'With **last Saturday**, use the past without have: **I cooked your curry last Saturday!**'),
-                    ('I cook your curry last Saturday[!]', 'It’s in the past: **I cooked your curry last Saturday!**'),
-                    ('I have cook your curry last Saturday[!]', 'Use the past and drop **have**: **I cooked your curry last Saturday!**')],
-                   'Use the past for a finished time: **I cooked your curry last Saturday!**'))
+          feedback_success='Use the past simple because **last Saturday** is a specific finished time: **made**, with no **have**.', allow_retry=True,
+          **answer(['I made your curry last Saturday[!]', 'Last Saturday[,] I made your curry[!]', 'I cooked your curry last Saturday[!]'],
+                   [("<I've> made your curry last Saturday[!]", 'Look at **last Saturday**. Does it say when? Then you don’t need **have**.'),
+                    ('I make your curry last Saturday[!]', 'Last Saturday is over, so the verb is past. What’s the past of **make**?'),
+                    ('I maked your curry last Saturday[!]', '**Make** is irregular. Its past is **made**.'),
+                    ('I have make your curry last Saturday[!]', 'Drop **have**, and use the past of **make**.')],
+                   'A finished time takes the past simple: **I made your curry last Saturday!**'))
     x.add('pronunciation', at='AT-26', sl='S1', title='Sound interested',
           instruction='Listen, then ask Maya’s question as if you really want to know.',
           model=T('So, how did it go?', 'maya'),
           focus={'kind': 'intonation', 'marked_text': 'So, how did it **go**?'},
-          tip='Put the stress on **go** and let your voice fall at the end. **How did it** is quick and light.',
-          record=True, feedback_clear='That’s the question.',
+          tip='Give **go** more weight and let your voice fall at the end. Say **how did it** quickly and lightly, as one group.',
+          record=True, feedback_clear='That’s the right question.',
           **answer(['[So] how did it go?'], [('[So] how it go?', 'Keep **did**: **So, how did it go?**'), ('[So] how did it went?', 'After **did**, say **go**: **So, how did it go?**')],
                    'Try: **So, how did it go?**'))
     x.add('guided_exchange', at='AT-30', sl='S2', title='Maya asks about your bread',
-          situation='Last weekend you baked bread for your family. At first it was too hard, but in the end everyone loved it.',
+          situation='Last weekend you baked bread for your family. At first the bread came out too hard, but in the end everyone loved it.',
           goal='Answer Maya’s three questions about that weekend.',
           phrase_bank=['Yes, I have.', 'I baked it last weekend.', 'At first…', 'In the end…'],
           turns=[turn('maya', 'How’s your challenge going? Have you baked any bread for people?'),
@@ -429,22 +430,22 @@ def l02():
                           ('I bake (it|bread) last weekend.', 'It’s finished, so use the past: **I baked it last weekend.**')],
                          'Tell her when: **I baked it last weekend.**', phrases=['I baked it last…']),
                  turn('maya', 'And how did it go?'),
-                 learner('tell the result', ['At first it was (too hard|hard)[,] but in the end (everyone|my family|they) loved it.', 'At first it was (too hard|hard).', '[In the end] (everyone|my family|they) loved it.', 'It went (well|really well)[.]', 'It went (well|really well)[,] (everyone|my family) loved it.',
+                 learner('tell the result', ['At first [(it|the bread)] was (too hard|hard|difficult)[,] but in the end (everyone|my family|they) loved it.', 'At first [(it|the bread)] was (too hard|hard|difficult).', '[In the end] (everyone|my family|they) loved it.', 'It went (well|really well)[.]', 'It went (well|really well)[,] (everyone|my family) loved it.',
                                              'It was (too hard|hard) at first[,] but in the end (everyone|my family|they) loved it.'],
                          [('At first it is (too hard|hard)[,] but in the end (everyone|my family|they) love it.', 'It’s a past story: **At first it was too hard, but in the end everyone loved it.**'),
                           ('It goes well.', 'Talk about that weekend in the past: **It went well.**')],
-                         'Tell the story: **At first it was too hard, but in the end everyone loved it.**', phrases=['At first…', 'In the end…']),
-                 turn('maya', 'Ha! That’s a good start. Bring some next week!')],
-          feedback_success='You moved from your experience to that one weekend, and told it in order.', text_fallback=True, allow_retry=True)
+                         'Tell the story: **At first the bread was too hard, but in the end everyone loved it.**'),
+                 turn('maya', 'That sounds like a success! You’ll have to bring some next week.')],
+          feedback_success='You answered about an experience, gave a specific past time and told what happened in order.', text_fallback=True, allow_retry=True)
     x.add('open_response', at='AT-34', sl='S3', cta='Finish lesson', title='One evening, one story',
-          prompt='Think of something you’ve done: cooked for people, travelled alone, played a match, sung for someone… Tell the story of **one time** in three or four sentences.',
-          situation='Start with the experience, say when it happened, then what happened and how it ended.',
+          prompt='Tell the story of **one time** you did something: say what the experience was, when it happened, what happened, and how it ended.',
+          situation=None,
           support={'kind': 'frame', 'text': 'I’ve…\nI did it…\nAt first,…\nIn the end,…'}, allow_speech=True,
           look_for=[LOOK_EXPERIENCE, LOOK_FINISHED_TIME, LOOK_SEQUENCE],
           watch_for=[TIP_FINISHED_TIME,
                      {'pattern': r"\bdid\s+(you|he|she|they|we|I)\s+(\w+ed|made|went|saw|ate|took|had)\b",
                       'feedback': 'After **did**, use the base verb: **What did you make?**, **Where did you go?**'}],
-          checklist=['I started with the experience (I’ve…).', 'I said when it happened, in the past.', 'I used At first… / In the end… (or Then…).'],
+          checklist=['A listener knows what the experience was.', 'I said when it happened.', 'I told what happened, in order.', 'I said how it ended.'],
           model=T('I’ve sung in public. I sang at my friend’s birthday last month. At first, my hands were shaking. In the end, everyone joined in.', 'amina'),
           feedback_done='Read it back: does it start with the experience and then tell one time? Compare with an example if you like.')
     completion = {'title': 'Nice storytelling!', 'ability': 'You can move from an experience to the story of one occasion, and ask good follow-up questions.',

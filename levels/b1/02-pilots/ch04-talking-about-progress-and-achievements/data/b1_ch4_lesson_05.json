@@ -317,19 +317,19 @@
    "look_for": [
     {
      "pattern": "\\b(so far|already|just)\\b",
-     "feedback": "You said where you are now with **so far**, **already** or **just**."
+     "feedback": "You used **so far**, **already** or **just**."
     },
     {
      "pattern": "\\b(yesterday|last (night|week|weekend|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday)|ago|on (monday|tuesday|wednesday|thursday|friday|saturday|sunday))\\b",
-     "feedback": "You gave one moment a finished time (**yesterday**, **last…**, **on…**)."
+     "feedback": "You used a finished time (**yesterday**, **last…**, **on…**)."
     },
     {
      "pattern": "\\b(haven't|haven’t|have not)\\b[^.!?]*\\byet\\b|\\bnot yet\\b",
-     "feedback": "You said what isn’t done with **haven’t… yet**."
+     "feedback": "You used **haven’t… yet**."
     },
     {
      "pattern": "\\b(going to|next|tomorrow|I'd like to|I’d like to)\\b",
-     "feedback": "You said what comes next."
+     "feedback": "You used **going to**, **next** or **I’d like to**."
     }
    ],
    "watch_for": [

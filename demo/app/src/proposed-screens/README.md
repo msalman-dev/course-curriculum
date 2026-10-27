@@ -53,14 +53,14 @@ Personal speaking or writing with no single right answer, so nothing is marked w
 | `support` | `{ kind: 'frame' \| 'keywords', text }` \| null | `\n` starts a new line in the frame. |
 | `allow_speech` | boolean | Adds a mic button that appends what was said to the text. |
 | `watch_for` | `{ pattern, feedback }[]` | `pattern` is a case-insensitive regular expression for a common slip. A matching answer shows `feedback` as a tip. |
-| `look_for` | `{ pattern, feedback }[]` (optional) | What worked: a matching answer lists `feedback` under "What worked". Rule-based noticing, never a grade. Each pattern should match the model answer. |
+| `look_for` | `{ pattern, feedback }[]` (optional) | Language spotted: a matching answer lists `feedback` under "Spotted in your answer". It detects phrases only. Write it as "You used **…**", never as a judgement such as "you told it in order". Each pattern should match the model answer. |
 | `checklist` | string[] (0–5) | A self-check the learner can tick, with a running count. The app doesn't record it. |
 | `model` | `{ text, audio }` | Shown under "Compare with an example". |
 | `feedback_done` | string | A neutral next-step note shown under "Saved · not graded". Don't write praise here: nothing was evaluated. |
 
 **Behaviour**
 - The first submission unlocks Continue; the screen never blocks.
-- After submitting, the learner sees in order: what they wrote, a neutral "Saved · not graded" note with `feedback_done`, "What worked" (`look_for` matches), tips (`watch_for` matches), the checklist with a count, and the example button. Submitting never shows the green success state.
+- After submitting, the learner sees in order: what they wrote, a neutral "Saved · not graded" note with `feedback_done`, "Spotted in your answer" (`look_for` matches), tips (`watch_for` matches), the checklist with a count, and the example button. Submitting never shows the green success state.
 - If the mic was used, a note says the recognised words were kept but pronunciation isn't scored.
 - "Edit my answer" reopens the text box; resubmitting recomputes the notes.
 
@@ -103,6 +103,7 @@ For teaching form patterns, such as regular and irregular past participles. It's
 
 ## New optional fields on existing screens
 
+- **`notice.examples[].label`** (string): a short tag above an example saying what it's for ("When", "Beginning"). Rendered by `NoticePlus`.
 - **`reorder.audio`** (`{ text, speaker }`): read the finished sentence aloud after it's solved. Its text should read the first correct order.
 - **`guided_exchange` `turns[].learner.phrases`** (`string[]`): phrase help for that turn only, shown as hideable chips in the "Your turn" box. If any turn has them, the screen-wide `phrase_bank` isn't shown.
 

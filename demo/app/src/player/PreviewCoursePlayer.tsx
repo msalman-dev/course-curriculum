@@ -41,7 +41,6 @@ import {
   ComparisonView,
   LanguageCardView,
   LessonOpeningView,
-  NoticeView,
   PendingScreenView,
   PhraseSetView,
   SituationView,
@@ -54,6 +53,7 @@ import { WordFormsView } from '../proposed-screens/WordFormsView';
 import { AnswerScreenPlus } from '../proposed-screens/AnswerScreenPlus';
 import { ReorderPlus } from '../proposed-screens/ReorderPlus';
 import { GuidedExchangePlus } from '../proposed-screens/GuidedExchangePlus';
+import { NoticePlus, type NoticePlusScreen } from '../proposed-screens/NoticePlus';
 import { ReplyChoiceView } from '../proposed-screens/ReplyChoiceView';
 import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
 
@@ -374,7 +374,8 @@ const ScreenView: React.FC<{
     case 'phrase_set':
       return <PhraseSetView screen={screen} />;
     case 'notice':
-      return <NoticeView screen={screen} onResolved={onResolved} />;
+      // PREVIEW: fork with optional example labels.
+      return <NoticePlus screen={screen as NoticePlusScreen} onResolved={onResolved} />;
     case 'comparison':
       return <ComparisonView screen={screen} onResolved={onResolved} />;
     case 'choice':
