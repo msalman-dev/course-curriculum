@@ -23,7 +23,7 @@ const LessonRow: React.FC<{ lesson: LessonEntry }> = ({ lesson }) => {
       <div className="flex items-center gap-3 sm:gap-4">
         <div className="flex-shrink-0">
           {finished ? (
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-green-500">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-success">
               <CheckCircle2 className="h-5 w-5 text-white" />
             </div>
           ) : locked ? (
@@ -31,8 +31,8 @@ const LessonRow: React.FC<{ lesson: LessonEntry }> = ({ lesson }) => {
               <Lock className="h-5 w-5 text-foreground/40" />
             </div>
           ) : lesson.kind === 'checkpoint' ? (
-            <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-amber-300 bg-amber-50">
-              <ClipboardCheck className="h-5 w-5 text-amber-600" />
+            <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-warning/35 bg-warning/5">
+              <ClipboardCheck className="h-5 w-5 text-warning-ink" />
             </div>
           ) : (
             <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-muted">
@@ -59,8 +59,8 @@ const LessonRow: React.FC<{ lesson: LessonEntry }> = ({ lesson }) => {
                   </span>
                 )}
                 <span className="flex items-center gap-2">
-                  <Headphones className="h-4 w-4 text-green-600" aria-label={t('lesson.hasAudio')} />
-                  <Mic className="h-4 w-4 text-blue-600" aria-hidden />
+                  <Headphones className="h-4 w-4 text-success" aria-label={t('lesson.hasAudio')} />
+                  <Mic className="h-4 w-4 text-primary" aria-hidden />
                 </span>
               </>
             )}
@@ -72,7 +72,7 @@ const LessonRow: React.FC<{ lesson: LessonEntry }> = ({ lesson }) => {
           )}
         </div>
         <div className="flex-shrink-0">
-          <Button size="sm" disabled={locked} onClick={() => go(`/${lesson.id}`)} className={finished ? 'bg-green-600 hover:bg-green-700' : ''}>
+          <Button size="sm" disabled={locked} onClick={() => go(`/${lesson.id}`)} className={finished ? 'bg-success hover:bg-success/90' : ''}>
             {locked ? tp('comingSoon') : finished ? t('lesson.review') : t('lesson.start')}
           </Button>
         </div>

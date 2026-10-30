@@ -50,7 +50,7 @@ export const AnswerScreenPlus: React.FC<{
 }> = ({ screen, onResolved, onAttempt }) => {
   const t = useTranslations('lesson.answer');
   const tp = useTranslations('lessonPreview');
-  const { play } = useLessonAudio();
+  const { play, autoplay } = useLessonAudio();
   const speakerName = useSpeakerName();
   const listenOnly = screen.type === 'pronunciation' && !screen.record;
   const language = runtimeLanguageOf(screen.id);
@@ -66,8 +66,8 @@ export const AnswerScreenPlus: React.FC<{
 
   useEffect(() => {
     if (listenOnly) resolve(true);
-    if (screen.type === 'speaking' && screen.partner) void play(screen.partner.audio);
-    if (screen.type === 'text_input' && screen.stimulus?.audio) void play(screen.stimulus.audio);
+    if (autoplay && screen.type === 'speaking' && screen.partner) void play(screen.partner.audio);
+    if (autoplay && screen.type === 'text_input' && screen.stimulus?.audio) void play(screen.stimulus.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -107,60 +107,60 @@ export const AnswerScreenPlus: React.FC<{
 
       {screen.type === 'pronunciation' ? (
         <>
-          <p dir="auto" className="text-slate-600">
+          <p dir="auto" className="text-muted-foreground">
             <RichText text={screen.instruction} />
           </p>
           <Card className="flex flex-col items-center gap-4 py-8 text-center">
-            <p dir="ltr" className="text-3xl font-bold tracking-tight text-slate-900">
-              <RichText text={screen.focus.marked_text} className="[&_strong]:text-blue-600" />
+            <p data-content="" className="text-3xl font-bold tracking-tight text-foreground">
+              <RichText text={screen.focus.marked_text} className="[&_strong]:text-primary" />
             </p>
             <AudioButton audio={screen.model.audio} size="lg" showSlow label={screen.model.text} />
           </Card>
-          <p dir="auto" className="flex items-start gap-2 rounded-2xl bg-violet-50 px-4 py-3 text-violet-900">
+          <p dir="auto" className="flex items-start gap-2 rounded-2xl bg-primary/5 px-4 py-3 text-primary">
             <Sparkles className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
             <RichText text={screen.tip} />
           </p>
         </>
       ) : (
         <>
-          {screen.type === 'speaking' && screen.situation && <p dir="auto" className="text-slate-600">{screen.situation}</p>}
+          {screen.type === 'speaking' && screen.situation && <p dir="auto" className="text-muted-foreground">{screen.situation}</p>}
           {screen.type === 'speaking' && screen.partner && (
             <Card className="flex items-center gap-4">
               <AudioButton audio={screen.partner.audio} label={t('says', { name: speakerName(screen.partner.audio.speaker) })} />
-              <div dir="ltr" className="min-w-0">
-                <p className="text-sm font-medium text-slate-500">{speakerName(screen.partner.audio.speaker)}</p>
-                <p className="text-lg font-semibold text-slate-900">“{screen.partner.audio.text}”</p>
+              <div data-content="" className="min-w-0">
+                <p className="text-sm font-medium text-muted-foreground">{speakerName(screen.partner.audio.speaker)}</p>
+                <p className="text-lg font-semibold text-foreground">“{screen.partner.audio.text}”</p>
               </div>
             </Card>
           )}
           {screen.type === 'text_input' && screen.stimulus?.audio && (
             <Card className="flex items-center gap-4">
               <AudioButton audio={screen.stimulus.audio} size="lg" showSlow label={t('theAudio')} />
-              <p className="text-sm font-medium text-slate-500">{t('listenThenType')}</p>
+              <p className="text-sm font-medium text-muted-foreground">{t('listenThenType')}</p>
             </Card>
           )}
-          <p dir="auto" className="text-lg font-semibold text-slate-900">
+          <p dir="auto" className="text-lg font-semibold text-foreground">
             <RichText text={screen.prompt} />
           </p>
           {screen.support?.text && (
-            <div dir="ltr">
+            <div data-content="">
               {/* PREVIEW: the frame shows completed once the answer is accepted. */}
               {filled ? (
-                <p className="inline-flex rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-lg font-medium text-emerald-950">
+                <p className="inline-flex rounded-xl border border-success/30 bg-success/10 px-4 py-2 text-lg font-medium text-foreground">
                   <span>
                     {filled.before}
-                    <strong className="rounded bg-emerald-200/70 px-1 font-bold text-emerald-900">{filled.filled}</strong>
+                    <strong className="rounded bg-success/20 px-1 font-bold text-foreground">{filled.filled}</strong>
                     {filled.after}
                   </span>
                 </p>
               ) : (
-                <p className="inline-flex rounded-xl border border-dashed border-blue-200 bg-blue-50 px-4 py-2 text-lg font-medium text-blue-900">
+                <p className="inline-flex rounded-xl border border-dashed border-primary/25 bg-primary/5 px-4 py-2 text-lg font-medium text-primary">
                   {screen.support.text}
                 </p>
               )}
             </div>
           )}
-          {screen.secondary_text && <p dir="auto" className="text-sm text-slate-500">{screen.secondary_text}</p>}
+          {screen.secondary_text && <p dir="auto" className="text-sm text-muted-foreground">{screen.secondary_text}</p>}
         </>
       )}
 
@@ -179,19 +179,19 @@ export const AnswerScreenPlus: React.FC<{
       {attempt && (
         <div className="space-y-3">
           {!filled && (
-            <p className="text-sm text-slate-500">
+            <p className="text-sm text-muted-foreground">
               {attempt.via === 'speech' ? t('youSaid') : t('youWrote')}{' '}
-              <bdi dir="auto" className="font-medium text-slate-700">“{attempt.answer}”</bdi>
+              <bdi dir="auto" className="font-medium text-foreground/80">“{attempt.answer}”</bdi>
             </p>
           )}
           <Feedback tone={accepted ? 'correct' : 'retry'} message={feedbackMessage}>
             {!accepted && (
-              <button type="button" onClick={() => setAttempt(null)} className="mt-2 block text-sm font-semibold text-amber-800 underline underline-offset-2">
+              <button type="button" onClick={() => setAttempt(null)} className="mt-2 block text-sm font-semibold text-warning-ink underline underline-offset-2">
                 {t('tryAgain')}
               </button>
             )}
           </Feedback>
-          {modeNote && <p dir="auto" className="text-sm text-slate-500">{modeNote}</p>}
+          {modeNote && <p dir="auto" className="text-sm text-muted-foreground">{modeNote}</p>}
         </div>
       )}
     </div>

@@ -1,60 +1,13 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* The app's own design system (tokens, dark theme, motion, text size, utilities), imported from the
+   LanguaCinema repo so the preview can't drift from the app. */
+@import '@/app/globals.css';
 
-/* Design tokens copied from the app's web/src/app/globals.css. */
-@layer base {
-  :root {
-    --radius: 0.625rem;
-    --font-latin: 'Inter';
-    --font-arabic: 'IBM Plex Sans Arabic';
+/* The app sets these through next/font; the preview loads the same families from Google Fonts. */
+:root {
+  --font-latin: 'Inter';
+  --font-arabic: 'IBM Plex Sans Arabic';
+}
 
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
-    --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 221 83% 53%;
-
-    --primary: 221 83% 53%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96%;
-    --secondary-foreground: 222 47% 11%;
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 42%;
-    --accent: 210 40% 96%;
-    --accent-foreground: 222 47% 11%;
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 210 40% 98%;
-    --success: 152 69% 31%;
-    --success-foreground: 0 0% 100%;
-    --warning: 38 92% 50%;
-    --warning-foreground: 26 83% 14%;
-
-    --cinema: 224 47% 9%;
-    --cinema-foreground: 210 40% 98%;
-  }
-
-  html {
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  :lang(ar) body {
-    line-height: 1.7;
-  }
-
-  :focus-visible {
-    outline: 2px solid hsl(var(--ring));
-    outline-offset: 2px;
-  }
-
-  * {
-    @apply border-border;
-  }
-
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-feature-settings: "rlig" 1, "calt" 1;
-  }
+body {
+  @apply font-sans antialiased;
 }

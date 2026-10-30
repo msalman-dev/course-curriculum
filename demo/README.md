@@ -46,3 +46,14 @@ The build needs the LanguaCinema repo; set `LANGUACINEMA_ROOT` if it isn't at `/
 - **Validator counts:** these report import readiness, not teaching quality.
 - **Proposed screen types:** the real validator rejects them until they are added to the app. The review panel lists them separately from content errors.
 - **Smoke test:** checks rendering and basic flows in headless Chrome, with speech stubbed. It is not a learner test.
+
+## Keeping the preview in step with the app
+
+The preview renders lessons with the app's own components, so app changes reach it on the next build. Two things are copies and need re-syncing when the app's player changes:
+
+- `app/src/player/PreviewCoursePlayer.tsx` is a fork of the app's `CoursePlayer.tsx`; every preview change is marked `PREVIEW`.
+- The forks in `app/src/proposed-screens/*Plus.tsx` and `ScriptedConversationPlus.tsx` copy app screens and add proposed behaviour.
+
+The styles are not copies. `app/src/index.css` imports the app's `globals.css` (tokens, dark theme, motion, text size), and `app/tailwind.config.js` extends the app's `tailwind.config.mjs`. The app's providers are the real ones; `main.tsx` wraps everything in `ExperienceProvider` (sounds, haptics, confetti, preferences).
+
+Last re-sync: 31 Oct 2026, after the app's redesign (design tokens and dark theme, lesson streak and sounds, autoplay setting). The pre-sync copies are in `00-project/backups/2026-10-31-preview-before-app-redesign-sync/`.

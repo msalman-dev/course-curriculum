@@ -22,9 +22,9 @@ const CharacterBubble: React.FC<{ line: CharacterLine }> = ({ line }) => {
   return (
     <li className="flex items-end gap-2">
       <AudioButton audio={line.audio} size="sm" label={`${speakerName(line.speaker)}: ${line.text}`} />
-      <div className="max-w-[80%] rounded-2xl rounded-es-md border border-slate-200 bg-white px-4 py-2.5 shadow-sm">
-        <p dir="ltr" className="text-xs font-semibold text-slate-500">{speakerName(line.speaker)}</p>
-        <p dir="ltr" className="text-lg text-slate-900">{line.text}</p>
+      <div className="max-w-[80%] rounded-2xl rounded-es-md border border-border bg-card px-4 py-2.5 shadow-sm">
+        <p data-content="" className="text-xs font-semibold text-muted-foreground">{speakerName(line.speaker)}</p>
+        <p data-content="" className="text-lg text-foreground">{line.text}</p>
       </div>
     </li>
   );
@@ -43,7 +43,7 @@ const CharacterBubble: React.FC<{ line: CharacterLine }> = ({ line }) => {
 export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
   const t = useTranslations('lesson.player');
   const tp = useTranslations('lessonPreview');
-  const { play } = useLessonAudio();
+  const { play, autoplay } = useLessonAudio();
   const [options] = useState(() => shuffled(screen.options));
   const [picks, setPicks] = useState<number[]>([]);
   const done = picks.some((i) => options[i]?.correct);
@@ -56,7 +56,8 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
   }, [done]);
 
   useEffect(() => {
-    void play(screen.turn.audio);
+    // The character's line plays on open only if the learner's autoplay setting is on, as in the app.
+    if (autoplay) void play(screen.turn.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -75,7 +76,7 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
     <div className="space-y-5">
       {screen.title && <ScreenTitle>{screen.title}</ScreenTitle>}
       {screen.context && (
-        <p dir="auto" className="text-lg text-slate-600">
+        <p dir="auto" className="text-lg text-muted-foreground">
           <RichText text={screen.context} />
         </p>
       )}
@@ -84,7 +85,7 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
         <CharacterBubble line={screen.turn} />
         {last && (
           <li className="flex justify-end">
-            <p dir="ltr" className="max-w-[80%] rounded-2xl rounded-ee-md bg-blue-600 px-4 py-2.5 text-lg text-white">
+            <p data-content="" className="max-w-[80%] rounded-2xl rounded-ee-md bg-primary px-4 py-2.5 text-lg text-white">
               <span className="sr-only">{tp('yourReply')}: </span>
               {last.text}
             </p>
@@ -101,13 +102,13 @@ export const ReplyChoiceView: React.FC<{ screen: ReplyChoiceScreen; onResolved: 
 
       {!done && (
         <>
-          <p dir="auto" className="text-lg font-semibold text-slate-900">
+          <p dir="auto" className="text-lg font-semibold text-foreground">
             <RichText text={screen.prompt} />
           </p>
           <div className="space-y-3" role="group" aria-label={t('answerOptions')}>
             {options.map((option, i) => (
               <OptionButton key={i} state={stateOf(i)} onClick={() => pick(i)} disabled={picks.includes(i)}>
-                <span dir="ltr">{option.text}</span>
+                <span data-content="">{option.text}</span>
               </OptionButton>
             ))}
           </div>

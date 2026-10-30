@@ -24,6 +24,7 @@ The validator figures are technical import checks only. There is no learner evid
   - Chapter renamed from “Talking About Progress and Achievements” (near-match to a Busuu title); IDs kept.
   - Backup: `backups/2026-10-27-b1-c04-before-r4/`.
 - **Preview rebuilt** (`demo/`) on the real app player components, with three proposed screen types: `reply_choice`, `open_response` and `dialogue.listen_first`. The old ChatGPT workbench is in `backups/2026-10-27-legacy-demo-workbench/`.
+- **Preview re-synced with the app's redesign (31 Oct).** It now uses the app's ExperienceProvider, its new player, and its tokens and dark theme. This fixed the `useExperience must be used within ExperienceProvider` crash. See `demo/README.md` § Keeping the preview in step with the app.
 - **State files consolidated** (this file, START_HERE, WORK_QUEUE, AGENTS.md).
 - **Owner review notes on L01 handled** (`notes/languacinema-review-notes-2026-10-27.json`): L01 is now 15 screens, with new S07A and S10A and unchanged IDs otherwise. New `word_forms` type, completed states, honest speech/typing notes, and a neutral open-response state. See `reviews/2026-10-27-claude-reset/owner_notes_b1_c04_l01.md`. On 28 Oct the owner said L01 is right, and the same fixes were applied to matching screens in L02–L06. 200 answer tests pass. Then the L02 notes (28 Oct) were applied, with redundant ones skipped. New proposed field `notice.examples[].label`; open-response "spotted" messages now say only what was detected.
 

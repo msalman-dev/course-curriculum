@@ -1,18 +1,19 @@
-// PREVIEW FORK of LanguaCinema web/src/components/course-player/CoursePlayer.tsx.
-// Kept as close to the app's file as possible. Changes, all marked "PREVIEW":
+// PREVIEW FORK of LanguaCinema web/src/components/course-player/CoursePlayer.tsx (re-forked 31 Oct 2026
+// after the app's redesign). Kept as close to the app's file as possible. Changes, all marked "PREVIEW":
 //   1. imports point at the app's course-player through the @/ alias;
-//   2. ScreenView renders the proposed screen types (reply_choice, open_response, recap, and the
-//      dialogue listen_first flag) from ../proposed-screens;
-//   3. needsAnswer knows the two proposed answer screens;
-//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage;
-//   5. word_forms (proposed type) and preview forks of the answer, reorder and guided-exchange
-//      screens with proposed behaviour (completed states, honest assessment-mode notes, per-turn
-//      phrase help); see ../proposed-screens/README.md.
+//   2. ScreenView renders the proposed screen types and preview forks from ../proposed-screens
+//      (reply_choice, open_response, word_forms, recap, dialogue.listen_first; forks of the notice,
+//      answer, reorder and guided-exchange screens); see ../proposed-screens/README.md;
+//   3. needsAnswer knows the proposed answer screens;
+//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage.
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { X } from 'lucide-react';
+import { Flame, X } from 'lucide-react';
+import { useFeedback } from '@/contexts/ExperienceContext';
+import { cn } from '@/lib/utils';
+import type { SessionResult } from '@/types/progress';
 import {
   mergeRetryTurns,
   scoreCheckpoint,
@@ -28,10 +29,13 @@ import type {
   LearnerDetails,
   LessonCompletion,
   LessonScreenDoc,
-  PendingScreen,
+  LessonScreenPayload,
   RetryTarget,
 } from '@/types/course';
 import { LessonAudioProvider } from '@/components/course-player/LessonAudio';
+import { LessonStreakContext } from '@/components/course-player/lessonSession';
+import { runtimeLanguageOf } from '@/lib/course/contentLanguage';
+import { textDirection } from '@/lib/languages';
 import { CompletionView } from '@/components/course-player/CompletionView';
 import { ChapterCompleteView, CheckpointIntroView, CheckpointResultView } from '@/components/course-player/screens/CheckpointScreens';
 import { ChoiceBlock } from '@/components/course-player/screens/ChoiceBlock';
@@ -45,17 +49,21 @@ import {
   PhraseSetView,
   SituationView,
 } from '@/components/course-player/screens/TeachingScreens';
-// PREVIEW: proposed screen types (see ../proposed-screens/README.md).
+// PREVIEW: proposed screen types and forks (see ../proposed-screens/README.md).
 import { ListenFirstDialogueView } from '../proposed-screens/ListenFirstDialogueView';
 import { OpenResponseView } from '../proposed-screens/OpenResponseView';
 import { RecapView } from '../proposed-screens/RecapView';
+import { ReplyChoiceView } from '../proposed-screens/ReplyChoiceView';
 import { WordFormsView } from '../proposed-screens/WordFormsView';
 import { AnswerScreenPlus } from '../proposed-screens/AnswerScreenPlus';
 import { ReorderPlus } from '../proposed-screens/ReorderPlus';
 import { GuidedExchangePlus } from '../proposed-screens/GuidedExchangePlus';
 import { NoticePlus, type NoticePlusScreen } from '../proposed-screens/NoticePlus';
-import { ReplyChoiceView } from '../proposed-screens/ReplyChoiceView';
 import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
+
+// PREVIEW: the summary type is the app's own (CompletionView imports it from there).
+import type { LessonSummary } from '@/components/course-player/CoursePlayer';
+export type { LessonSummary };
 
 /** Screens that wait for an answer before Continue unlocks. */
 const needsAnswer = (screen: PreviewScreenPayload | undefined, scenarios: Map<string, LcScenario>): boolean =>
@@ -103,14 +111,24 @@ export const PreviewCoursePlayer: React.FC<{
   chapterCompletion?: ChapterCompletion | null;
   /** Called once per screen when the learner moves past it. `firstTryCorrect` is null for screens without an answer. */
   onReview: (item: StoryLessonItem, firstTryCorrect: boolean | null) => void;
-  onFinish: (timeSpentSec: number) => void;
+  /**
+   * Called once when the last screen is done, with the time and the first-try score; the
+   * returned result (XP, streak) is shown on the completion screen.
+   */
+  onFinish: (summary: LessonSummary) => Promise<SessionResult | null> | void;
+  /** Called when the learner leaves before the end, so the time still counts. */
+  onLeave?: (summary: LessonSummary) => void;
   /** Called with every checkpoint result, including after a retry (the latest result replaces the earlier one). */
   onCheckpointResult?: (result: CheckpointResult) => void;
   onExit: () => void;
+  /** The final call to action (lesson done, checkpoint passed, chapter done): on to what's next. Defaults to onExit. */
+  onContinue?: () => void;
   /** PREVIEW: the screen on stage changed (null outside the screens). */
   onScreenChange?: (screenId: string | null) => void;
-}> = ({ items, completion, scenarios, kind, scoring, results, chapterCompletion, onReview, onFinish, onCheckpointResult, onExit, onScreenChange }) => {
+}> = ({ items, completion, scenarios, kind, scoring, results, chapterCompletion, onReview, onFinish, onLeave, onCheckpointResult, onExit, onContinue, onScreenChange }) => {
+  const goOn = onContinue ?? onExit;
   const t = useTranslations('lesson.player');
+  const feedback = useFeedback();
   const isCheckpoint = kind === 'checkpoint' && !!scoring;
   const [index, setIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>({ kind: 'screens' });
@@ -118,6 +136,11 @@ export const PreviewCoursePlayer: React.FC<{
   const [answers, setAnswers] = useState<Record<string, boolean>>({});
   const [conversation, setConversation] = useState<{ turns: TurnReport[]; learner: LearnerDetails } | null>(null);
   const [result, setResult] = useState<CheckpointResult | null>(null);
+  // First-try answers in a row, and the outcome of the screen on stage (tints the button).
+  const [streak, setStreak] = useState(0);
+  const [lastOutcome, setLastOutcome] = useState<boolean | null>(null);
+  const [session, setSession] = useState<{ summary: LessonSummary; reward: SessionResult | null } | null>(null);
+  const finished = useRef(false);
   const startedAt = useRef(0);
   useEffect(() => {
     startedAt.current = Date.now();
@@ -155,7 +178,34 @@ export const PreviewCoursePlayer: React.FC<{
   const markAnswered = (firstTryCorrect: boolean) => {
     if (!stageItem) return;
     const id = stageItem._id;
+    if (id in answers) return;
     setAnswers((a) => (id in a ? a : { ...a, [id]: firstTryCorrect }));
+    setStreak((n) => (firstTryCorrect ? n + 1 : 0));
+    setLastOutcome(firstTryCorrect);
+  };
+
+  const summaryNow = (passed?: boolean): LessonSummary => {
+    const values = Object.values(answers);
+    return {
+      timeSpentSec: Math.round((Date.now() - startedAt.current) / 1000),
+      correct: values.filter(Boolean).length,
+      total: values.length,
+      passed,
+    };
+  };
+
+  /** Reports the finished lesson once; keeps the reward for the completion screen. */
+  const finish = (passed?: boolean) => {
+    if (finished.current) return;
+    finished.current = true;
+    const summary = summaryNow(passed);
+    setSession({ summary, reward: null });
+    void Promise.resolve(onFinish(summary)).then((reward) => reward && setSession({ summary, reward }));
+  };
+
+  const exit = () => {
+    if (!finished.current && Object.keys(answers).length + index > 0) onLeave?.(summaryNow());
+    onExit();
   };
 
   const recordConversation = (turns: TurnReport[], learner: LearnerDetails) => {
@@ -166,8 +216,8 @@ export const PreviewCoursePlayer: React.FC<{
     );
   };
 
-  const showResult = () => {
-    if (!scoring) return;
+  const showResult = (): CheckpointResult | null => {
+    if (!scoring) return null;
     const scoredItems: Record<string, boolean> = {};
     for (const it of items) {
       const payload = payloadOf(it);
@@ -177,6 +227,9 @@ export const PreviewCoursePlayer: React.FC<{
     setResult(next);
     setPhase({ kind: 'result' });
     onCheckpointResult?.(next);
+    if (next.state === 'not_yet') feedback.reveal();
+    else feedback.celebrate({ confetti: next.state === 'mastered', sound: next.state === 'mastered' ? 'celebrate' : 'complete' });
+    return next;
   };
 
   const retryTarget = useMemo((): RetryTarget | null => {
@@ -231,12 +284,14 @@ export const PreviewCoursePlayer: React.FC<{
     switch (phase.kind) {
       case 'finished':
       case 'chapter_complete':
-        onExit();
+        goOn();
         return;
       case 'result':
         if (result?.state === 'not_yet') retry();
-        else if (chapterCompletion) setPhase({ kind: 'chapter_complete' });
-        else onExit();
+        else if (chapterCompletion) {
+          setPhase({ kind: 'chapter_complete' });
+          feedback.celebrate();
+        } else goOn();
         break;
       case 'retry':
         showResult();
@@ -244,12 +299,16 @@ export const PreviewCoursePlayer: React.FC<{
       case 'screens': {
         const item = items[index];
         if (item) onReview(item, needsAnswer(payloadOf(item), scenarioById) ? (answers[item._id] ?? false) : null);
+        setLastOutcome(null);
         if (index < items.length - 1) {
           setIndex(index + 1);
+        } else if (isCheckpoint) {
+          const scored = showResult();
+          finish(!!scored && scored.state !== 'not_yet');
         } else {
-          onFinish(Math.round((Date.now() - startedAt.current) / 1000));
-          if (isCheckpoint) showResult();
-          else setPhase({ kind: 'finished' });
+          finish();
+          setPhase({ kind: 'finished' });
+          feedback.celebrate({ sound: 'complete' });
         }
         break;
       }
@@ -273,6 +332,24 @@ export const PreviewCoursePlayer: React.FC<{
     }
   })();
 
+  // Enter is the one way forward too (not while typing or on another button).
+  const nextRef = useRef(next);
+  nextRef.current = next;
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Enter' || e.repeat || e.isComposing) return;
+      const el = e.target as HTMLElement;
+      if (el.closest('input, textarea, select, button, a, [contenteditable="true"]')) return;
+      if (waitingRef.current) return;
+      e.preventDefault();
+      nextRef.current();
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+  const waitingRef = useRef(waiting);
+  waitingRef.current = waiting;
+
   const progress = phase.kind === 'screens' ? Math.round((index / Math.max(items.length, 1)) * 100) : 100;
   const scenarioForStrength = (() => {
     const screen = payloadOf(conversationItem);
@@ -280,42 +357,62 @@ export const PreviewCoursePlayer: React.FC<{
   })();
 
   return (
-    <div className="flex min-h-dvh flex-col bg-[#F8FAFE] text-slate-900">
-      <header className="sticky top-0 z-20 bg-[#F8FAFE]/90 backdrop-blur">
+    <div
+      className="flex min-h-dvh flex-col bg-background text-foreground"
+      // The course's language decides which way its lines read (see [data-content] in globals.css).
+      style={{ '--content-direction': textDirection(runtimeLanguageOf(payloadOf(items[0])?.id)) === 'rtl' ? 'rtl' : 'ltr' } as React.CSSProperties}
+    >
+      <header className="sticky top-0 z-20 bg-background/90 backdrop-blur">
         <div className="mx-auto flex w-full max-w-xl items-center gap-3 px-5 py-4">
           <button
             type="button"
-            onClick={onExit}
+            onClick={exit}
             aria-label={t('exit')}
-            className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-slate-500 transition hover:bg-slate-200/60 hover:text-slate-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-full text-muted-foreground transition hover:bg-muted/60 hover:text-foreground/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
           >
             <X className="h-5 w-5" aria-hidden />
           </button>
           <div
-            className="h-2.5 flex-1 overflow-hidden rounded-full bg-slate-200"
+            className="h-2.5 flex-1 overflow-hidden rounded-full bg-muted"
             role="progressbar"
             aria-label={t('progress')}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={progress}
           >
-            <div className="h-full rounded-full bg-blue-600 transition-[width] duration-500" style={{ width: `${progress}%` }} />
+            <div
+              className={cn('h-full rounded-full transition-[width,background-color] duration-500 ease-out', streak >= 3 ? 'bg-streak' : 'bg-primary')}
+              style={{ width: `${progress}%` }}
+            />
           </div>
+          {streak >= 3 && (
+            <span
+              key={streak}
+              className="inline-flex shrink-0 animate-bounce-in items-center gap-1 rounded-full bg-streak/10 px-2.5 py-1 text-sm font-bold tabular-nums text-streak"
+              title={t('inARow', { count: streak })}
+            >
+              <Flame className="h-4 w-4 fill-streak/30" aria-hidden />
+              {streak}
+              <span className="sr-only">{t('inARow', { count: streak })}</span>
+            </span>
+          )}
         </div>
       </header>
 
+      <LessonStreakContext.Provider value={streak}>
       <main className="mx-auto w-full max-w-xl flex-1 px-5 pb-8 pt-2">
-        {phase.kind === 'finished' && <CompletionView completion={completion} />}
+        {phase.kind === 'finished' && <CompletionView completion={completion} summary={session?.summary ?? null} reward={session?.reward ?? null} />}
         {phase.kind === 'result' && result && (
           <CheckpointResultView
             result={result}
             results={results}
             retryTarget={retryTarget}
             strength={result.canDo >= 2 ? (scenarioForStrength?.feedback_examples?.strength[0] ?? null) : null}
-            onSecondary={onExit}
+            onSecondary={exit}
+            reward={session?.reward ?? null}
           />
         )}
-        {phase.kind === 'chapter_complete' && chapterCompletion && <ChapterCompleteView completion={chapterCompletion} onSecondary={onExit} />}
+        {phase.kind === 'chapter_complete' && chapterCompletion && <ChapterCompleteView completion={chapterCompletion} onSecondary={exit} />}
         {(phase.kind === 'screens' || phase.kind === 'retry') && stageItem && (
           <LessonAudioProvider
             key={phase.kind === 'retry' ? `retry-${phase.attempt}-${stageItem._id}` : stageItem._id}
@@ -333,9 +430,10 @@ export const PreviewCoursePlayer: React.FC<{
           </LessonAudioProvider>
         )}
       </main>
+      </LessonStreakContext.Provider>
 
       <footer
-        className="sticky bottom-0 z-20 border-t border-slate-200/70 bg-white/90 backdrop-blur"
+        className="sticky bottom-0 z-20 border-t border-border/70 bg-background/90 backdrop-blur"
         style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
       >
         <div className="mx-auto w-full max-w-xl px-5 py-4">
@@ -343,7 +441,12 @@ export const PreviewCoursePlayer: React.FC<{
             type="button"
             onClick={next}
             disabled={waiting}
-            className="h-14 w-full rounded-2xl bg-blue-600 text-lg font-semibold text-white shadow-md shadow-blue-600/20 transition hover:bg-blue-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2 disabled:bg-slate-200 disabled:text-slate-400 disabled:shadow-none"
+            className={cn(
+              'h-14 w-full rounded-2xl text-lg font-semibold shadow-md transition-[background-color,transform,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98] disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none',
+              lastOutcome === true && phase.kind === 'screens'
+                ? 'animate-pop bg-success text-success-foreground shadow-success/25 hover:bg-success/90'
+                : 'bg-primary text-primary-foreground shadow-primary/20 hover:bg-primary/90'
+            )}
           >
             <span dir="auto">{ctaLabel}</span>
           </button>
@@ -426,11 +529,11 @@ const ScreenView: React.FC<{
       return <ReplyChoiceView screen={screen} onResolved={onResolved} />;
     case 'open_response':
       return <OpenResponseView screen={screen} onResolved={onResolved} />;
-    case 'recap':
-      return <RecapView screen={screen} />;
     case 'word_forms':
       return <WordFormsView screen={screen} />;
+    case 'recap':
+      return <RecapView screen={screen} />;
     default:
-      return <PendingScreenView screen={screen as unknown as PendingScreen} />;
+      return <PendingScreenView screen={screen as Parameters<typeof PendingScreenView>[0]['screen']} />;
   }
 };

@@ -207,9 +207,9 @@ export const ScriptedConversationPlus: React.FC<{
           entry.kind === 'character' ? (
             <li key={i} className="flex items-end gap-2">
               <AudioButton audio={entry.audio} size="sm" label={`${speakerName(entry.speaker)}: ${entry.text}`} />
-              <div className="max-w-[80%] rounded-2xl rounded-es-md border border-slate-200 bg-white px-4 py-2.5 shadow-sm">
-                <p dir="ltr" className="text-xs font-semibold text-slate-500">{speakerName(entry.speaker)}</p>
-                <p dir="ltr" className="text-lg text-slate-900">{entry.text}</p>
+              <div className="max-w-[80%] rounded-2xl rounded-es-md border border-border bg-card px-4 py-2.5 shadow-sm">
+                <p data-content="" className="text-xs font-semibold text-muted-foreground">{speakerName(entry.speaker)}</p>
+                <p data-content="" className="text-lg text-foreground">{entry.text}</p>
               </div>
             </li>
           ) : (
@@ -218,7 +218,7 @@ export const ScriptedConversationPlus: React.FC<{
                 dir="auto"
                 className={cn(
                   'max-w-[80%] rounded-2xl rounded-ee-md px-4 py-2.5 text-lg',
-                  entry.skipped ? 'border border-dashed border-blue-300 bg-blue-50 text-blue-800' : 'bg-blue-600 text-white'
+                  entry.skipped ? 'border border-dashed border-primary/35 bg-primary/5 text-primary' : 'bg-primary text-white'
                 )}
               >
                 <span className="sr-only">{t('conversation.you')} </span>
@@ -230,13 +230,13 @@ export const ScriptedConversationPlus: React.FC<{
       </ol>
 
       {currentTurn && (
-        <div className="space-y-3 rounded-3xl border border-slate-200/80 bg-white p-4 shadow-sm">
-          <p className="text-sm font-semibold text-slate-500">{t('conversation.yourTurn')}</p>
+        <div className="space-y-3 rounded-3xl border border-border/80 bg-card p-4 shadow-sm">
+          <p className="text-sm font-semibold text-muted-foreground">{t('conversation.yourTurn')}</p>
           {/* PREVIEW: phrase help for this turn only. */}
           {(currentTurn.learner as { phrases?: string[] }).phrases?.length ? (
             <div className="space-y-2">
               {showPhrases && <PhraseChips phrases={(currentTurn.learner as { phrases?: string[] }).phrases} />}
-              <button type="button" onClick={() => setShowPhrases((v) => !v)} className="text-sm font-medium text-blue-600 hover:underline">
+              <button type="button" onClick={() => setShowPhrases((v) => !v)} className="text-sm font-medium text-primary hover:underline">
                 {showPhrases ? tp('hidePhrases') : tp('showPhrases')}
               </button>
             </div>
@@ -244,13 +244,13 @@ export const ScriptedConversationPlus: React.FC<{
           <AnswerInput key={`${entries.length}-${misses}`} inputId={inputId} contentId={contentId} allowSpeech allowTyping={allowTyping} onSubmit={submit} />
           {hint && (
             <>
-              <p className="text-sm text-slate-500">
+              <p className="text-sm text-muted-foreground">
                 {hint.via === 'speech' ? t('answer.youSaid') : t('answer.youWrote')}{' '}
-                <bdi dir="auto" className="font-medium text-slate-700">“{hint.answer}”</bdi>
+                <bdi dir="auto" className="font-medium text-foreground/80">“{hint.answer}”</bdi>
               </p>
               <Feedback tone="retry" message={hint.message}>
                 {misses >= missesBeforeSkip && (
-                  <button type="button" onClick={skip} className="mt-2 block text-sm font-semibold text-amber-800 underline underline-offset-2">
+                  <button type="button" onClick={skip} className="mt-2 block text-sm font-semibold text-warning-ink underline underline-offset-2">
                     {t('conversation.skipLine')}
                   </button>
                 )}
@@ -261,7 +261,7 @@ export const ScriptedConversationPlus: React.FC<{
       )}
 
       {done && <Feedback tone="correct" message={successMessage} />}
-      {done && vias.current.length > 0 && vias.current.every((v) => v === 'typing') && <p dir="auto" className="text-sm text-slate-500">{tp('typedConversation')}</p>}
+      {done && vias.current.length > 0 && vias.current.every((v) => v === 'typing') && <p dir="auto" className="text-sm text-muted-foreground">{tp('typedConversation')}</p>}
       {/* Scroll anchor. Its bottom margin keeps the newest line clear of the sticky CTA bar:
           bar height (5.5rem) + spacing (2.5rem) + the device's bottom safe area. */}
       <div ref={bottom} style={{ scrollMarginBottom: 'calc(8rem + env(safe-area-inset-bottom, 0px))' }} aria-hidden />

@@ -34,26 +34,26 @@ export const ListenFirstDialogueView: React.FC<{ screen: ListenFirstDialogueScre
   return (
     <div className="space-y-5">
       <ScreenTitle>{screen.title}</ScreenTitle>
-      {screen.instruction && <p dir="auto" className="text-lg text-slate-600">{screen.instruction}</p>}
+      {screen.instruction && <p dir="auto" className="text-lg text-muted-foreground">{screen.instruction}</p>}
       <LessonImage image={screen.image} />
-      <div className="rounded-3xl border border-slate-200/80 bg-white p-5 shadow-sm space-y-4">
+      <div className="rounded-3xl border border-border/80 bg-card p-5 shadow-sm space-y-4">
         <div className="flex flex-wrap items-center gap-2">
           <button
             type="button"
             onClick={() => void playAll()}
-            className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-3 py-1.5 text-sm font-semibold text-blue-700 transition hover:bg-blue-100"
+            className="inline-flex items-center gap-1.5 rounded-full bg-primary/5 px-3 py-1.5 text-sm font-semibold text-primary transition hover:bg-primary/10"
           >
             <Play className="h-4 w-4" aria-hidden /> {t('playConversation')}
           </button>
           <button
             type="button"
             onClick={() => setRevealed(true)}
-            className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-slate-500 transition hover:bg-slate-100"
+            className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-semibold text-muted-foreground transition hover:bg-muted"
           >
             <Eye className="h-4 w-4" aria-hidden /> {tp('showWords')}
           </button>
         </div>
-        <p dir="auto" className="flex items-start gap-2 text-sm text-slate-500">
+        <p dir="auto" className="flex items-start gap-2 text-sm text-muted-foreground">
           <Headphones className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /> {tp('listenFirst')}
         </p>
         <ol className="space-y-3">
@@ -68,14 +68,14 @@ export const ListenFirstDialogueView: React.FC<{ screen: ListenFirstDialogueScre
                 <div
                   className={cn(
                     'w-[70%] max-w-[80%] rounded-2xl px-4 py-2.5 transition',
-                    otherSide ? 'rounded-ee-md bg-slate-100' : 'rounded-es-md bg-blue-50',
-                    active && 'ring-2 ring-blue-400'
+                    otherSide ? 'rounded-ee-md bg-muted' : 'rounded-es-md bg-primary/5',
+                    active && 'ring-2 ring-primary/50'
                   )}
                 >
-                  <p dir="ltr" className="text-xs font-semibold text-slate-500">{speakerName(line.speaker)}</p>
+                  <p data-content="" className="text-xs font-semibold text-muted-foreground">{speakerName(line.speaker)}</p>
                   <div aria-label={tp('hiddenLine')} className="mt-2 space-y-1.5 py-1">
-                    <span className="block h-2.5 rounded-full bg-slate-300/70" style={{ width: `${width}%` }} />
-                    {line.text.length > 45 && <span className="block h-2.5 w-2/5 rounded-full bg-slate-300/70" />}
+                    <span className="block h-2.5 rounded-full bg-muted-foreground/30" style={{ width: `${width}%` }} />
+                    {line.text.length > 45 && <span className="block h-2.5 w-2/5 rounded-full bg-muted-foreground/30" />}
                   </div>
                 </div>
               </li>

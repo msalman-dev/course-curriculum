@@ -71,7 +71,7 @@ async function playScreen(lesson, s, n) {
   } else if (s.type === 'reorder') {
     // The word bank is the last left-to-right group; click the chip whose text is exactly the item.
     for (const item of s.correct_orders[0]) {
-      const bank = page.locator('main div[dir="ltr"]').last();
+      const bank = page.locator('main div[data-content], main div[dir="ltr"]').last();
       await bank.locator('button').filter({ hasText: new RegExp(`^${item.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`) }).first().click();
     }
     await page.getByRole('button', { name: 'Check' }).click();

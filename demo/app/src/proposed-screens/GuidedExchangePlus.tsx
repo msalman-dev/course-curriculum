@@ -19,7 +19,7 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
   return (
     <div className="space-y-5">
       <ScreenTitle>{screen.title || t('practiceTitle')}</ScreenTitle>
-      <div className="rounded-2xl bg-blue-50 text-blue-900">
+      <div className="rounded-2xl bg-primary/5 text-primary">
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}

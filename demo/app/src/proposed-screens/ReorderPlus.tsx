@@ -56,9 +56,9 @@ export const ReorderPlus: React.FC<{
       disabled={locked}
       aria-label={inAnswer ? t('removeItem', { item: screen.items[i] ?? '' }) : t('addItem', { item: screen.items[i] ?? '' })}
       className={cn(
-        'rounded-xl border-2 px-3.5 py-2 text-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400',
+        'rounded-xl border-2 px-3.5 py-2 text-lg font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
         turns && 'w-full text-start',
-        inAnswer ? 'border-blue-300 bg-blue-50 text-blue-900 hover:border-blue-400' : 'border-slate-200 bg-white text-slate-800 shadow-sm hover:border-blue-300'
+        inAnswer ? 'border-primary/35 bg-primary/5 text-primary hover:border-primary/50' : 'border-border bg-card text-foreground shadow-sm hover:border-primary/35'
       )}
     >
       {screen.items[i]}
@@ -69,38 +69,38 @@ export const ReorderPlus: React.FC<{
 
   return (
     <div className="space-y-5">
-      <p dir="auto" className="text-lg font-semibold text-slate-900">
+      <p dir="auto" className="text-lg font-semibold text-foreground">
         <RichText text={screen.prompt} />
       </p>
 
       {/* PREVIEW: the finished sentence replaces the tiles once it's right. */}
       {solved ? (
-        <Card dir="ltr" className="flex items-center gap-3 border-emerald-200 bg-emerald-50">
+        <Card data-content="" className="flex items-center gap-3 border-success/30 bg-success/10">
           {screen.audio && <AudioButton audio={screen.audio} size="sm" showSlow label={screen.audio.text} />}
           {turns ? (
-            <ol className="space-y-1 text-lg text-emerald-950">
+            <ol className="space-y-1 text-lg text-foreground">
               {finished.map((line, k) => (
                 <li key={k}>{line}</li>
               ))}
             </ol>
           ) : (
-            <p className="text-xl font-semibold text-emerald-950">{joinWords(finished)}</p>
+            <p className="text-xl font-semibold text-foreground">{joinWords(finished)}</p>
           )}
         </Card>
       ) : (
         <div
           aria-label={t('yourAnswer')}
-          dir="ltr"
+          data-content=""
           className={cn(
             'flex min-h-[4.5rem] flex-wrap content-start gap-2 rounded-2xl border-2 border-dashed p-3',
             turns && 'flex-col',
-            result === 'incorrect' ? 'border-amber-300 bg-amber-50/40' : 'border-slate-300 bg-white/60'
+            result === 'incorrect' ? 'border-warning/35 bg-warning/5' : 'border-input bg-card/60'
           )}
         >
           {placed.length ? (
             placed.map((i) => chip(i, true))
           ) : (
-            <p dir="auto" className="w-full self-center px-1 text-start text-slate-400">
+            <p dir="auto" className="w-full self-center px-1 text-start text-muted-foreground/80">
               {turns ? t('tapLines') : t('tapWords')}
             </p>
           )}
@@ -109,7 +109,7 @@ export const ReorderPlus: React.FC<{
 
       {!locked && (
         <>
-          <div aria-label={t('wordBank')} dir="ltr" className={cn('flex flex-wrap gap-2', turns && 'flex-col')}>
+          <div aria-label={t('wordBank')} data-content="" className={cn('flex flex-wrap gap-2', turns && 'flex-col')}>
             {screen.items.map((_, i) => (placed.includes(i) ? null : chip(i, false)))}
           </div>
           <div className="flex gap-2">
@@ -117,7 +117,7 @@ export const ReorderPlus: React.FC<{
               type="button"
               onClick={check}
               disabled={placed.length !== screen.items.length}
-              className="rounded-2xl bg-slate-900 px-5 py-2.5 font-semibold text-white transition hover:bg-slate-800 disabled:bg-slate-200 disabled:text-slate-400"
+              className="rounded-2xl bg-cinema px-5 py-2.5 font-semibold text-white transition hover:bg-cinema disabled:bg-muted disabled:text-muted-foreground/80"
             >
               {t('check')}
             </button>
@@ -128,7 +128,7 @@ export const ReorderPlus: React.FC<{
                   setPlaced([]);
                   setResult(null);
                 }}
-                className="rounded-2xl px-4 py-2.5 font-semibold text-slate-600 hover:bg-slate-100"
+                className="rounded-2xl px-4 py-2.5 font-semibold text-muted-foreground hover:bg-muted"
               >
                 {t('clear')}
               </button>

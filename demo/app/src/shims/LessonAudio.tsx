@@ -2,6 +2,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Loader2, Snail, Volume2 } from 'lucide-react';
+import { useExperience } from '@/contexts/ExperienceContext';
 import { cn } from '@/lib/utils';
 import type { LcAudio } from '@/types/course';
 import { audioKey, LessonAudioContext, useLessonAudio } from '@/components/course-player/lessonAudioContext';
@@ -59,6 +60,8 @@ export const LessonAudioProvider: React.FC<React.PropsWithChildren<{ screenDocId
   const requestRef = useRef(0);
   const [playingKey, setPlayingKey] = useState<string | null>(null);
   const [loadingKey] = useState<string | null>(null);
+  // The learner's "play lines automatically" setting, as in the app.
+  const autoplay = useExperience().prefs.autoplayAudio;
 
   useEffect(
     () => () => {
@@ -94,7 +97,7 @@ export const LessonAudioProvider: React.FC<React.PropsWithChildren<{ screenDocId
     return completed && request === requestRef.current;
   }, []);
 
-  return <LessonAudioContext.Provider value={{ play, playingKey, loadingKey }}>{children}</LessonAudioContext.Provider>;
+  return <LessonAudioContext.Provider value={{ play, playingKey, loadingKey, autoplay }}>{children}</LessonAudioContext.Provider>;
 };
 
 // Markup and classes copied from the app's AudioButton, so the buttons look and behave the same.
@@ -126,12 +129,12 @@ export const AudioButton: React.FC<{
         title={buttonName(slow ? 'playSlowly' : 'play')}
         className={cn(
           'relative grid shrink-0 place-items-center rounded-full transition',
-          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-2',
+          'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2',
           slow
-            ? 'h-9 w-9 border border-slate-200 bg-white text-slate-500 hover:border-blue-300 hover:text-blue-600'
-            : cn(dims, 'bg-blue-600 text-white shadow-md shadow-blue-600/25 hover:bg-blue-700'),
-          playing && !slow && 'ring-4 ring-blue-200',
-          playing && slow && 'border-blue-400 text-blue-600'
+            ? 'h-9 w-9 border border-border bg-card text-muted-foreground hover:border-primary/35 hover:text-primary'
+            : cn(dims, 'bg-primary text-white shadow-md shadow-primary/25 hover:bg-primary/90'),
+          playing && !slow && 'ring-4 ring-primary/25',
+          playing && slow && 'border-primary/50 text-primary'
         )}
       >
         {loading ? (
