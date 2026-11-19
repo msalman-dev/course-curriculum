@@ -18,7 +18,7 @@ The earlier reviewer workbench is archived in `../00-project/backups/2026-10-27-
   - the lesson and screen IDs and the screen type;
   - what the app's content validator says about the lesson;
   - the screen data;
-  - notes per screen and per lesson. Notes are saved in this browser only; use Export notes to keep them.
+  - notes per screen and per lesson. Notes are saved in this browser only. Inside a lesson, **Export this lesson’s notes** saves just that lesson (its lesson note and screen notes, with each screen’s number, type and title); **Export all notes** saves everything.
 
 ## Rebuild
 

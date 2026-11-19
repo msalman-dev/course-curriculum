@@ -32,17 +32,38 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null }> 
     force((n) => n + 1);
   };
 
-  const exportNotes = () => {
-    const blob = new Blob(
-      [JSON.stringify({ exported: new Date().toISOString(), snapshot: COURSE.generated, fingerprint: COURSE.fingerprint, notes: store.get().notes }, null, 2)],
-      { type: 'application/json' }
-    );
+  const download = (data: unknown, name: string) => {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `languacinema-review-notes-${COURSE.generated}.json`;
+    a.download = name;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  const meta = () => ({ exported: new Date().toISOString(), snapshot: COURSE.generated, fingerprint: COURSE.fingerprint });
+
+  const exportNotes = () => download({ ...meta(), notes: store.get().notes }, `languacinema-review-notes-${COURSE.generated}.json`);
+
+  // This lesson only: the lesson note and its screen notes, in screen order, each with its screen's
+  // position and type, so the notes can be matched to the lesson file without guessing.
+  const lessonNoteKeys = lesson
+    ? [lesson.id, ...lesson.screens.map((s: any) => s.id)].filter((key: string) => notes[key]?.trim())
+    : [];
+  const exportLessonNotes = () => {
+    if (!lesson) return;
+    const all = store.get().notes;
+    download(
+      {
+        ...meta(),
+        lesson: { id: lesson.id, title: lesson.title, screens: lesson.screens.length },
+        lesson_note: all[lesson.id] ?? null,
+        screen_notes: lesson.screens
+          .map((s: any, i: number) => ({ screen: s.id, position: i + 1, type: s.type, title: s.title ?? s.prompt ?? null, note: all[s.id] }))
+          .filter((n: any) => n.note?.trim()),
+      },
+      `languacinema-review-notes-${lesson.id}-${COURSE.generated}.json`
+    );
   };
 
   const noteField = (key: string, label: string) => (
@@ -162,12 +183,25 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null }> 
             )}
 
             <div className="mt-4 flex flex-wrap items-center gap-3">
+              {lesson && (
+                <button
+                  type="button"
+                  onClick={exportLessonNotes}
+                  disabled={!lessonNoteKeys.length}
+                  className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90 disabled:bg-muted disabled:text-muted-foreground"
+                >
+                  <Download className="h-4 w-4" aria-hidden /> {t('exportLessonNotes')} ({lessonNoteKeys.length})
+                </button>
+              )}
               <button
                 type="button"
                 onClick={exportNotes}
-                className="inline-flex items-center gap-2 rounded-xl bg-cinema px-4 py-2 text-sm font-semibold text-white hover:bg-cinema"
+                className={cn(
+                  'inline-flex items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold',
+                  lesson ? 'border border-border text-foreground/80 hover:bg-muted' : 'bg-cinema text-white hover:bg-cinema'
+                )}
               >
-                <Download className="h-4 w-4" aria-hidden /> {t('exportNotes')} ({Object.keys(notes).length})
+                <Download className="h-4 w-4" aria-hidden /> {lesson ? t('exportAllNotes') : t('exportNotes')} ({Object.keys(notes).length})
               </button>
               <span className="text-xs text-muted-foreground">{store.available() ? t('notesSaved') : t('storageOff')}</span>
             </div>
