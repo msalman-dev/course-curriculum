@@ -22,9 +22,10 @@ Consolidated 27 Oct 2026. Earlier stacked instructions are preserved verbatim in
 ## The app contract is the real contract
 
 - **The app:** `/home/mahmoud/Documents/In-Progress/LanguaCinema`.
-  - Player: `web/src/components/course-player/`.
-  - Validator: `server/src/modules/course-content/lcContent.validate.ts`.
-  - Pipeline: `docs/content-pipeline.md`.
+  - Validator for our files: `server/src/modules/course-content/lcContent.validate.ts` (`lc-lesson/0.2`).
+  - **Since 13 Nov 2026 the app plays lessons with its new learning engine.** `npm run content:convert` (`server/src/scripts/content/convert.lib.ts`) converts our `lc-lesson/0.2` files into its `lc-lesson/1` format; see `docs/plans/card-architecture/`. Our authoring format stays `lc-lesson/0.2`.
+  - The preview still uses the app's previous course player, pinned with `demo/tools/pin_app_web.sh` (commit 2fa540f). Moving it to the engine is an open owner decision.
+- **Authoring kit:** `00-project/authoring/` has the format, every screen type with real examples, and ChatGPT prompts. Import outside lessons with `node tools/import_lesson.mjs` (it validates first). Make review packs with `node demo/app/scripts/review_pack.mjs <id>`.
 - **Validate every chapter you touch with the app's own validator:**
   `cd <app>/server && TS_NODE_PROJECT=$PWD/tsconfig.json npx ts-node --transpile-only <curriculum>/tools/validate_with_app.ts <chapter>/data [--tests <answer tests>]`.
 - **Screen types:** new types are allowed when the learning needs them; the owner said so explicitly. Specify them for the player (`demo/app/src/proposed-screens/README.md`) and keep everything else valid. The canonical list is `tools/proposed_lc_extensions.ts`: types `reply_choice`, `open_response`, `word_forms`; fields `dialogue.listen_first`, `reorder.audio`, `notice.examples[].label`, `learner.phrases`, `open_response.look_for`.

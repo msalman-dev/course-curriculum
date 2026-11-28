@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
@@ -10,20 +14,81 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "react-jsx",
-    "types": ["vite/client"],
+    "types": [
+      "vite/client"
+    ],
     "baseUrl": ".",
     "paths": {
-      "next-intl": ["./src/shims/next-intl.tsx"],
-      "@/lib/api": ["./src/shims/api.ts"],
-      "@/components/course-player/LessonAudio": ["./src/shims/LessonAudio.tsx"],
-      "@/*": ["../../../In-Progress/LanguaCinema/web/src/*"],
-      "react": ["./node_modules/@types/react"],
-      "react/*": ["./node_modules/@types/react/*"],
-      "lucide-react": ["./node_modules/lucide-react"],
-      "clsx": ["./node_modules/clsx"],
-      "tailwind-merge": ["./node_modules/tailwind-merge"],
-      "class-variance-authority": ["./node_modules/class-variance-authority"]
+      "next-intl": [
+        "./src/shims/next-intl.tsx"
+      ],
+      "@/lib/api": [
+        "./src/shims/api.ts"
+      ],
+      "@/components/course-player/LessonAudio": [
+        "./src/shims/LessonAudio.tsx"
+      ],
+      "@/*": [
+        "../vendor/languacinema-web/src/*"
+      ],
+      "react": [
+        "./node_modules/@types/react"
+      ],
+      "react/*": [
+        "./node_modules/@types/react/*"
+      ],
+      "lucide-react": [
+        "./node_modules/lucide-react"
+      ],
+      "clsx": [
+        "./node_modules/clsx"
+      ],
+      "tailwind-merge": [
+        "./node_modules/tailwind-merge"
+      ],
+      "class-variance-authority": [
+        "./node_modules/class-variance-authority"
+      ],
+      "@languacinema/learning": [
+        "../vendor/languacinema-web/packages/learning/src/index.ts"
+      ],
+      "@languacinema/learning/answer-pattern": [
+        "../vendor/languacinema-web/packages/learning/src/shared/answerPattern.ts"
+      ],
+      "@languacinema/learning/content-language": [
+        "../vendor/languacinema-web/packages/learning/src/shared/contentLanguage.ts"
+      ],
+      "@languacinema/learning/checkpoint-scoring": [
+        "../vendor/languacinema-web/packages/learning/src/shared/checkpointScoring.ts"
+      ],
+      "@languacinema/learning/staged-lesson": [
+        "../vendor/languacinema-web/packages/learning/src/shared/stagedLesson.ts"
+      ],
+      "@languacinema/learning/language-availability": [
+        "../vendor/languacinema-web/packages/learning/src/shared/languageAvailability.ts"
+      ],
+      "@languacinema/learning/contracts": [
+        "../vendor/languacinema-web/packages/learning/src/contracts.ts"
+      ],
+      "@languacinema/learning/registry": [
+        "../vendor/languacinema-web/packages/learning/src/registry/index.ts"
+      ],
+      "@languacinema/learning/content": [
+        "../vendor/languacinema-web/packages/learning/src/content/index.ts"
+      ],
+      "@languacinema/learning/evaluation": [
+        "../vendor/languacinema-web/packages/learning/src/evaluation/index.ts"
+      ],
+      "@languacinema/learning/languages": [
+        "../vendor/languacinema-web/packages/learning/src/languages/index.ts"
+      ],
+      "@languacinema/learning/scheduling": [
+        "../vendor/languacinema-web/packages/learning/src/scheduling/config.ts"
+      ]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx"]
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ]
 }

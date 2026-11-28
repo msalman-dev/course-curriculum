@@ -48,7 +48,7 @@ export const LessonRoute: React.FC<{
           onScreenChange={onScreenChange}
         />
       </CastNamesProvider>
-      <ReviewDrawer lesson={lesson} screenId={screenId} />
+      <ReviewDrawer lesson={lesson} screenId={screenId} characters={characters} />
     </>
   );
 };

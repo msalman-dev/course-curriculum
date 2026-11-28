@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, type Plugin } from 'vite';
@@ -11,8 +12,22 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 //   @/lib/api        → src/shims/api.ts (never reached by the player; guards against network code)
 
 const here = path.dirname(fileURLToPath(import.meta.url));
-export const WEB = path.resolve(process.env.LANGUACINEMA_WEB ?? '/home/mahmoud/Documents/In-Progress/LanguaCinema/web');
+// The app's web source: the pinned snapshot in demo/vendor/languacinema-web (demo/tools/pin_app_web.sh)
+// when present, because the live app replaced this course player with its learning engine (Nov 2026).
+const PINNED = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../vendor/languacinema-web');
+export const WEB = path.resolve(process.env.LANGUACINEMA_WEB ?? (fs.existsSync(PINNED) ? PINNED : '/home/mahmoud/Documents/In-Progress/LanguaCinema/web'));
 const local = (p: string) => path.resolve(here, p);
+
+// @languacinema/learning/<subpath> → the shared package's source in the snapshot, from its own exports map.
+const LEARNING = path.join(WEB, 'packages/learning');
+const learningAliases = fs.existsSync(path.join(LEARNING, 'package.json'))
+  ? Object.entries(JSON.parse(fs.readFileSync(path.join(LEARNING, 'package.json'), 'utf8')).exports as Record<string, string | { default?: string }>)
+      .filter(([sub]) => sub !== './package.json')
+      .map(([sub, target]) => ({
+        find: new RegExp(`^@languacinema/learning${sub === '.' ? '' : sub.slice(1).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`),
+        replacement: path.join(LEARNING, typeof target === 'string' ? target : (target.default ?? '')),
+      }))
+  : [];
 const mod = (name: string) => path.resolve(here, 'node_modules', name);
 
 /** Redirects every import of course-player/LessonAudio (relative or aliased) to the shim. */
@@ -32,6 +47,7 @@ export default defineConfig({
   plugins: [lessonAudioShim(), react(), viteSingleFile()],
   resolve: {
     alias: [
+      ...learningAliases,
       { find: /^next-intl$/, replacement: local('src/shims/next-intl.tsx') },
       { find: /^@\/lib\/api$/, replacement: local('src/shims/api.ts') },
       { find: /^@\/components\/course-player\/LessonAudio$/, replacement: local('src/shims/LessonAudio.tsx') },

@@ -28,6 +28,13 @@ The validator figures are technical import checks only. There is no learner evid
 - **State files consolidated** (this file, START_HERE, WORK_QUEUE, AGENTS.md).
 - **Owner review notes on L01 handled** (`notes/languacinema-review-notes-2026-10-27.json`): L01 is now 15 screens, with new S07A and S10A and unchanged IDs otherwise. New `word_forms` type, completed states, honest speech/typing notes, and a neutral open-response state. See `reviews/2026-10-27-claude-reset/owner_notes_b1_c04_l01.md`. On 28 Oct the owner said L01 is right, and the same fixes were applied to matching screens in L02–L06. 200 answer tests pass. Then the L02 notes (28 Oct) were applied, with redundant ones skipped. New proposed field `notice.examples[].label`; open-response "spotted" messages now say only what was detected.
 
+## Latest (27 Nov 2026)
+
+- **The app moved to a new learning engine (13 Nov).** It converts our `lc-lesson/0.2` files to its `lc-lesson/1` with `npm run content:convert`; the old course player is gone. The preview is pinned to the app's last old-player commit (2fa540f) so it keeps building.
+- **Authoring kit** (`00-project/authoring/`): the lesson format, `SCREEN_TYPES.md` (generated, real examples), and ChatGPT prompts to create, review and revise lessons and to propose new screen types.
+- **Tools:** `tools/import_lesson.mjs` imports outside lessons and validates first. `demo/app/scripts/review_pack.mjs` makes a PDF, Markdown and screenshots per lesson or chapter. The reviewer panel has a "Download lesson content" button.
+- **Open decision for the owner:** keep reviewing in the pinned preview, or move the preview onto the new engine, which needs converted lessons and engine-side activities for the proposed screen types.
+
 ## Owner decisions (27 Oct 2026)
 
 - New screen types may be added freely in the demo. The owner will port them, and the matcher contraction fix, to the app after all lessons are finished. Don't change the app until then.

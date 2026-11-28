@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { AlertTriangle, CheckCircle2, ClipboardList, Download, FlaskConical, X } from 'lucide-react';
+import { AlertTriangle, CheckCircle2, ClipboardList, Download, FileText, FlaskConical, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { COURSE, VALIDATION } from '../data';
 import { useLocaleSwitch } from './locale';
 import { store } from './storage';
+import { renderLesson } from './lessonScript.mjs';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -12,7 +13,7 @@ import { store } from './storage';
  * Reviewer tools, kept out of the learner flow behind one small button: what is on screen, what
  * the app's content validator says about this lesson, the screen data and per-screen notes.
  */
-export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null }> = ({ lesson, screenId }) => {
+export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null; characters?: { id: string; name?: string }[] }> = ({ lesson, screenId, characters = [] }) => {
   const t = useTranslations('preview');
   const [open, setOpen] = useState(false);
   const [, force] = useState(0);
@@ -42,6 +43,18 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null }> 
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   const meta = () => ({ exported: new Date().toISOString(), snapshot: COURSE.generated, fingerprint: COURSE.fingerprint });
+
+  // The lesson as a readable script (screens, options, feedback, answers), for sending to a reviewer.
+  const downloadLessonContent = () => {
+    if (!lesson) return;
+    const blob = new Blob([renderLesson(lesson, characters)], { type: 'text/markdown' });
+    const href = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = href;
+    a.download = `${lesson.id}-content.md`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(href), 1000);
+  };
 
   const exportNotes = () => download({ ...meta(), notes: store.get().notes }, `languacinema-review-notes-${COURSE.generated}.json`);
 
@@ -205,6 +218,19 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null }> 
               </button>
               <span className="text-xs text-muted-foreground">{store.available() ? t('notesSaved') : t('storageOff')}</span>
             </div>
+
+            {lesson && (
+              <div className="mt-3">
+                <button
+                  type="button"
+                  onClick={downloadLessonContent}
+                  className="inline-flex items-center gap-2 rounded-xl border border-border px-4 py-2 text-sm font-semibold text-foreground/80 hover:bg-muted"
+                >
+                  <FileText className="h-4 w-4" aria-hidden /> {t('downloadLessonContent')}
+                </button>
+                <p className="mt-1 text-xs text-muted-foreground">{t('downloadLessonContentHint')}</p>
+              </div>
+            )}
 
             {screen && (
               <details className="mt-5">

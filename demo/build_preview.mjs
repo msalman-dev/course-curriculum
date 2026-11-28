@@ -22,6 +22,10 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const APP = path.join(HERE, 'app');
 const LC = path.resolve(process.env.LANGUACINEMA_ROOT ?? '/home/mahmoud/Documents/In-Progress/LanguaCinema');
+// The web source the preview renders with: the pinned snapshot (demo/tools/pin_app_web.sh) when
+// present, otherwise the live app. The validator always runs from the live app's server.
+const PINNED = path.join(path.dirname(new URL(import.meta.url).pathname), 'vendor/languacinema-web');
+const WEB = path.resolve(process.env.LANGUACINEMA_WEB ?? (fs.existsSync(PINNED) ? PINNED : path.join(LC, 'web')));
 const args = process.argv.slice(2);
 const arg = (name) => {
   const i = args.indexOf(name);
@@ -185,7 +189,7 @@ fs.writeFileSync(path.join(generated, 'audio-clips.json'), JSON.stringify(clips)
 // The app's interface strings (web/messages/<locale>/<namespace>.json), as next-intl loads them.
 const messages = {};
 for (const locale of ['en', 'ar']) {
-  const dir = path.join(LC, 'web/messages', locale);
+  const dir = path.join(WEB, 'messages', locale);
   messages[locale] = Object.fromEntries(
     fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => [path.basename(f, '.json'), JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))])
   );
@@ -193,7 +197,7 @@ for (const locale of ['en', 'ar']) {
 fs.writeFileSync(path.join(generated, 'app-messages.json'), JSON.stringify(messages));
 
 console.log('Building the preview…');
-execFileSync('npx', ['vite', 'build'], { cwd: APP, stdio: 'inherit', env: { ...process.env, LANGUACINEMA_WEB: path.join(LC, 'web') } });
+execFileSync('npx', ['vite', 'build'], { cwd: APP, stdio: 'inherit', env: { ...process.env, LANGUACINEMA_WEB: WEB } });
 fs.copyFileSync(path.join(APP, 'dist/index.html'), path.join(HERE, 'index.html'));
 
 const passes = Object.values(validation.lessons).filter((v) => !v.issues.some((i) => i.level === 'error')).length;
