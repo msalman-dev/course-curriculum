@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadCurriculum, resolve } from './lib/curriculum.mjs';
-import { answerScreen, continueUnlocked, cta, launchBrowser, newPreviewPage, wait } from './lib/play.mjs';
+import { answerScreen, continueUnlocked, cta, launchBrowser, newPreviewPage, shownWith, wait } from './lib/play.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DEMO = path.resolve(HERE, '../..');
@@ -39,6 +39,7 @@ for (const id of ids) {
     await wait(page, 500);
     try {
       for (const [i, s] of lesson.screens.entries()) {
+        if (shownWith(lesson, i)) continue; // on the same page as the first screen of its set
         await answerScreen(page, lesson, s);
         await page.screenshot({ path: path.join(OUT, `${lesson.id}-${String(i + 1).padStart(2, '0')}-${s.type}.png`) });
         shots++;

@@ -1,0 +1,562 @@
+[
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "I'm Mia.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "I am Mia.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "My name's Mia.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "My name is Mia.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "im mia",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "Mia.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "I'm Alex.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S08",
+    "input": "Hello.",
+    "expected": "no_match",
+    "local_subset_result": "no_match",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S09",
+    "input": "Hi. I'm Maya.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S09",
+    "input": "Hi. I am Maya.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S09",
+    "input": "Hi. Maya.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hi, Maya. I'm Leo.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hello. I am Leo.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hi. My name's Leo.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hello Maya. My name is Leo.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hello.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "I am Leo.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S10",
+    "input": "Hi. I'm Alex.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hi. I'm Noor.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hello. I am Alex.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hi. My name's Noor.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hello. My name is Noor.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hello.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "My name is Noor.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hello. I'm fine.",
+    "expected": "no_match",
+    "local_subset_result": "no_match",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S07",
+    "input": "Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S07",
+    "input": "Where you from?",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S07",
+    "input": "Where are from?",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "I'm from Egypt.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "I am from the UK.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "Egypt.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "I am Egypt.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "I'm from here.",
+    "expected": "no_match",
+    "local_subset_result": "no_match",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S09",
+    "input": "Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S09",
+    "input": "Hi. Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S09",
+    "input": "Hello. Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S09",
+    "input": "Where you from?",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S09",
+    "input": "Where are from?",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn1",
+    "input": "Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn1",
+    "input": "Hi. Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn1",
+    "input": "Hello. Where are you from?",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn1",
+    "input": "Hello.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn1",
+    "input": "Where you from?",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I'm from Japan.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I am from Japan.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "Japan.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I am Japan.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I'm from Egypt.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I'm from Italy.",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S10:turn3",
+    "input": "I'm Japanese.",
+    "expected": "no_match",
+    "local_subset_result": "no_match",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S18",
+    "input": "Egypt",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S18",
+    "input": "egypt",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S18",
+    "input": "مصر",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S18",
+    "input": "Brazil",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S19",
+    "input": "Brazil",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S19",
+    "input": "brazil",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S19",
+    "input": "البرازيل",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S19",
+    "input": "Egypt",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S20",
+    "input": "Japan",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S20",
+    "input": "japan",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S20",
+    "input": "اليابان",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S20",
+    "input": "China",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S22",
+    "input": "China",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S22",
+    "input": "china",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S22",
+    "input": "الصين",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S22",
+    "input": "Japan",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S23",
+    "input": "Italy",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S23",
+    "input": "italy",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S23",
+    "input": "إيطاليا",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S23",
+    "input": "Australia",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S24",
+    "input": "Australia",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S24",
+    "input": "australia",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S24",
+    "input": "أستراليا",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S24",
+    "input": "Italy",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S28",
+    "input": "country",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S28",
+    "input": "country",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Case-insensitive matcher is not a spelling/capitalisation assessment."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S28",
+    "input": "بلد",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S28",
+    "input": "city",
+    "expected": "near_miss",
+    "local_subset_result": "near_miss",
+    "note": ""
+  },
+  {
+    "screen_or_turn": "A1-C01-L01-S11",
+    "input": "Hi. I'm teacher.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Known name-slot false accept; cannot verify name semantics."
+  },
+  {
+    "screen_or_turn": "A1-C02-L01-S08",
+    "input": "I'm from Japanese.",
+    "expected": "accepted",
+    "local_subset_result": "accepted",
+    "note": "Known place-slot false accept; cannot verify countries."
+  }
+]

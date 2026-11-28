@@ -1,0 +1,420 @@
+{
+  "status": "proposed, not production JSON",
+  "baseline": "pilot v1.2",
+  "policy": "Preserve each screen key and required response; groups are UI containers; changed content reviewed separately. No new lesson IDs. Matching additions require implementation and fresh IDs.",
+  "lessons": [
+    {
+      "lesson_id": "A1-C01-L01",
+      "source_sha256": "0f7ef20145d1c18fc9e3662fbec5c5e3c90a61899e6dafec14273a2c7ee5d2d6",
+      "original_screens": 16,
+      "proposed_existing_containers": 15,
+      "containers": [
+        {
+          "id": "opening",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S01",
+              "type": "lesson_opening"
+            }
+          ]
+        },
+        {
+          "id": "first-meeting",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S02",
+              "type": "situation"
+            }
+          ]
+        },
+        {
+          "id": "greetings",
+          "mode": "set",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S03",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C01-L01-S04",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "hear-greeting",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S05",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "name-meaning",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S12",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "recognize-name",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S13",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "name-forms",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S06",
+              "type": "phrase_set"
+            }
+          ]
+        },
+        {
+          "id": "contraction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S07",
+              "type": "notice"
+            }
+          ]
+        },
+        {
+          "id": "hear-contraction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S07A",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "repeat-introduction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S09",
+              "type": "pronunciation"
+            }
+          ]
+        },
+        {
+          "id": "hear-name",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S07B",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "written-conventions",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S07C",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "write-name",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S08",
+              "type": "text_input"
+            }
+          ]
+        },
+        {
+          "id": "assigned-introduction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S10",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "personal-introduction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C01-L01-S11",
+              "type": "speaking"
+            }
+          ]
+        }
+      ],
+      "new_optional_design_changes": [
+        "Add separate concise annotated writing guidance before S07C (may use existing screen/engine capability); retain S07 for contraction only."
+      ]
+    },
+    {
+      "lesson_id": "A1-C02-L01",
+      "source_sha256": "66900539d19b4d066653c87fd2bb26a0a3606fafe92af80faa84d3f8ae153d72",
+      "original_screens": 29,
+      "proposed_existing_containers": 20,
+      "containers": [
+        {
+          "id": "opening",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S01",
+              "type": "lesson_opening"
+            }
+          ]
+        },
+        {
+          "id": "country",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S11",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "countries-a",
+          "mode": "set",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S12",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C02-L01-S13",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C02-L01-S14",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "origin-dialogue",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S02",
+              "type": "situation"
+            }
+          ]
+        },
+        {
+          "id": "origin-pattern",
+          "mode": "set",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S03",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C02-L01-S04",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "hear-country-a",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S05",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "recognize-egypt",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S29",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "recall-a",
+          "mode": "sequence",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S19",
+              "type": "speaking"
+            },
+            {
+              "screen_id": "A1-C02-L01-S20",
+              "type": "speaking"
+            },
+            {
+              "screen_id": "A1-C02-L01-S18",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "countries-b",
+          "mode": "set",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S15",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C02-L01-S16",
+              "type": "language_card"
+            },
+            {
+              "screen_id": "A1-C02-L01-S17",
+              "type": "language_card"
+            }
+          ]
+        },
+        {
+          "id": "hear-country-b",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S21",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "recognize-italy",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S26",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "recall-b1",
+          "mode": "sequence",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S22",
+              "type": "speaking"
+            },
+            {
+              "screen_id": "A1-C02-L01-S23",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "interleave-audio",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S25",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "recall-b2",
+          "mode": "sequence",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S24",
+              "type": "speaking"
+            },
+            {
+              "screen_id": "A1-C02-L01-S28",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "repeat-question",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S07",
+              "type": "pronunciation"
+            }
+          ]
+        },
+        {
+          "id": "construct-question",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S06",
+              "type": "reorder"
+            }
+          ]
+        },
+        {
+          "id": "read-introduction",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S27",
+              "type": "choice"
+            }
+          ]
+        },
+        {
+          "id": "give-country",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S08",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "ask-origin",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S09",
+              "type": "speaking"
+            }
+          ]
+        },
+        {
+          "id": "exchange",
+          "mode": "single",
+          "children": [
+            {
+              "screen_id": "A1-C02-L01-S10",
+              "type": "guided_exchange"
+            }
+          ]
+        }
+      ],
+      "new_optional_design_changes": [
+        "Add two matching activities after each country set (new IDs after implementation). Retain all original recognition and recall steps.",
+        "Present question and response as connected teaching group; clarify role-play context."
+      ]
+    }
+  ]
+}

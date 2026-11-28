@@ -9,7 +9,7 @@
  * How it works: proposed screens and fields are checked here, then removed from a temporary copy
  * that goes through the real loadContent() — so every other screen gets exactly the
  * app's structure and semantic checks. `--tests` takes {"<screen id>[#turn index]": {"accept": [...],
- * "near": [...]}} and runs those answers through the app's real matcher (classifyAnswer).
+ * "near": [...], "none": [...]}} and runs those answers through the app's real matcher (classifyAnswer).
  *
  * Passing this is a technical check, not evidence that the lesson teaches well.
  */
@@ -53,7 +53,7 @@ const appText = formatReport(report, tmp);
 // Answer tests through the real matcher.
 let testsRun = 0;
 if (testsPath) {
-  const tests = JSON.parse(fs.readFileSync(testsPath, 'utf8')) as Record<string, { accept?: string[]; near?: string[] }>;
+  const tests = JSON.parse(fs.readFileSync(testsPath, 'utf8')) as Record<string, { accept?: string[]; near?: string[]; none?: string[] }>;
   const screens = new Map<string, Rec>();
   for (const { d } of docs) for (const s of d.screens ?? []) screens.set(s.id, s);
   for (const { d } of docs) for (const sc of d.ai_scenarios ?? []) screens.set(sc.id, sc);
@@ -78,6 +78,11 @@ if (testsPath) {
       testsRun++;
       const r = classifyAnswer(a, answerSpec, { language: 'en' });
       if (r.result !== 'near_miss') problems.push(`tests: ${key} should give targeted feedback for "${a}" (got ${r.result})`);
+    }
+    for (const a of spec.none ?? []) {
+      testsRun++;
+      const r = classifyAnswer(a, answerSpec, { language: 'en' });
+      if (r.result !== 'no_match') problems.push(`tests: ${key} should match nothing for "${a}" (got ${r.result})`);
     }
   }
 }

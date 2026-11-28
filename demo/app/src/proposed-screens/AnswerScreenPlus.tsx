@@ -7,6 +7,9 @@
 //      typed answers check the words only; spoken answers check the recognised words, not sound.
 //      The mode is reported through onAttempt so a host can store it (the app should not record
 //      pronunciation mastery from typed input).
+//   3. Proposed fields: `cue` ({text, lang?}), the word or meaning to recall, shown large on its own
+//      (required content, never hidden with the support text); `role` (facts card, see RoleCard).
+//      In a "sequence" group the screen title is left out: the group frame already says it.
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Sparkles } from 'lucide-react';
@@ -18,6 +21,8 @@ import { useLessonAudio } from '@/components/course-player/lessonAudioContext';
 import { useSpeakerName } from '@/components/course-player/castNames';
 import { Card, Feedback, RichText, ScreenTitle } from '@/components/course-player/ui';
 import { AnswerInput, type AnswerVia } from '@/components/course-player/screens/AnswerInput';
+import { contentProps } from '@/lib/languages';
+import { RoleCard, type RoleFacts } from './RoleCard';
 
 // Unlock Continue after an accepted answer, or after this many attempts so imperfect speech
 // recognition never traps a learner on a practice screen (D13).
@@ -47,7 +52,10 @@ export const AnswerScreenPlus: React.FC<{
   onResolved: (firstTryCorrect: boolean) => void;
   /** PREVIEW: how each attempt was given (speech or typing), for honest progress records. */
   onAttempt?: (via: AnswerVia, accepted: boolean) => void;
-}> = ({ screen, onResolved, onAttempt }) => {
+  /** PREVIEW: inside a "sequence" group, whose frame carries the heading. */
+  inSequence?: boolean;
+}> = ({ screen, onResolved, onAttempt, inSequence = false }) => {
+  const extra = screen as typeof screen & { cue?: { text: string; lang?: string } | null; role?: RoleFacts | null };
   const t = useTranslations('lesson.answer');
   const tp = useTranslations('lessonPreview');
   const { play, autoplay } = useLessonAudio();
@@ -103,7 +111,8 @@ export const AnswerScreenPlus: React.FC<{
 
   return (
     <div className="space-y-5">
-      <ScreenTitle>{screen.title}</ScreenTitle>
+      {!inSequence && <ScreenTitle>{screen.title}</ScreenTitle>}
+      {extra.role && <RoleCard role={extra.role} />}
 
       {screen.type === 'pronunciation' ? (
         <>
@@ -142,6 +151,14 @@ export const AnswerScreenPlus: React.FC<{
           <p dir="auto" className="text-lg font-semibold text-foreground">
             <RichText text={screen.prompt} />
           </p>
+          {/* PREVIEW: the cue to recall, large and on its own. */}
+          {extra.cue && (
+            <Card className="py-6 text-center">
+              <p {...contentProps(extra.cue.lang ?? null)} data-cue="" className="text-4xl font-extrabold text-foreground">
+                {extra.cue.text}
+              </p>
+            </Card>
+          )}
           {screen.support?.text && (
             <div data-content="">
               {/* PREVIEW: the frame shows completed once the answer is accepted. */}

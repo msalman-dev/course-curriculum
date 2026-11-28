@@ -149,16 +149,34 @@ for (const plan of plans.values()) {
   }
 
   fs.mkdirSync(plan.dir, { recursive: true });
+  // Keep each file's existing indentation, so a re-import doesn't reformat the whole file.
+  const indentOf = (name) => {
+    const f = path.join(plan.dir, name);
+    const m = fs.existsSync(f) ? fs.readFileSync(f, 'utf8').match(/^\{\r?\n( +|\t)"/) : null;
+    return m ? m[1] : ' ';
+  };
   const backup = path.join(ROOT, '00-project/backups', `${today}-import`, path.relative(path.join(ROOT, 'levels'), plan.dir));
   for (const w of writes) {
     if (w.replaces) {
       fs.mkdirSync(backup, { recursive: true });
-      fs.copyFileSync(path.join(plan.dir, w.name), path.join(backup, w.name));
+      // Keep the first backup of the day: a second import must not overwrite the original.
+      if (!fs.existsSync(path.join(backup, w.name))) fs.copyFileSync(path.join(plan.dir, w.name), path.join(backup, w.name));
     }
-    fs.writeFileSync(path.join(plan.dir, w.name), JSON.stringify(w.lesson, null, 1) + '\n');
+    fs.writeFileSync(path.join(plan.dir, w.name), JSON.stringify(w.lesson, null, indentOf(w.name)) + '\n');
     console.log(`${w.replaces ? 'replaced' : 'added'} ${w.lesson.id} → ${path.relative(ROOT, path.join(plan.dir, w.name))}`);
   }
-  fs.writeFileSync(path.join(plan.dir, plan.chapterFile), JSON.stringify(plan.chapter, null, 1) + '\n');
+  // Write the chapter file only if it is new or its content changed (backing up the old one).
+  const chapterPath = path.join(plan.dir, plan.chapterFile);
+  const oldChapter = fs.existsSync(chapterPath) ? fs.readFileSync(chapterPath, 'utf8') : null;
+  if (oldChapter === null || JSON.stringify(JSON.parse(oldChapter)) !== JSON.stringify(plan.chapter)) {
+    const indent = indentOf(plan.chapterFile);
+    if (oldChapter !== null) {
+      fs.mkdirSync(backup, { recursive: true });
+      if (!fs.existsSync(path.join(backup, plan.chapterFile))) fs.copyFileSync(chapterPath, path.join(backup, plan.chapterFile));
+    }
+    fs.writeFileSync(chapterPath, JSON.stringify(plan.chapter, null, indent) + '\n');
+    console.log(`${oldChapter === null ? 'added' : 'updated'} chapter ${plan.chapter.id} → ${path.relative(ROOT, chapterPath)}`);
+  }
   if (writes.some((w) => w.replaces)) console.log(`backups: ${path.relative(ROOT, backup)}`);
   console.log('Next: node demo/build_preview.mjs, then play it in demo/index.html (or make a review pack).');
 }

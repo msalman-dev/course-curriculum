@@ -1,6 +1,6 @@
 # Screen types for LanguaCinema lessons
 
-Generated 2026-11-27 by `tools/build_screen_types_doc.py` (field lists from the app validator and `tools/proposed_lc_extensions.ts`; examples are real screens from the current lessons). Don't edit by hand.
+Generated 2026-11-28 by `tools/build_screen_types_doc.py` (field lists from the app validator and `tools/proposed_lc_extensions.ts`; examples are real screens from the current lessons). Don't edit by hand.
 
 **App** types are in the app's `lc-lesson/0.2` validator. **Proposed** types and fields are additions the preview renders; the owner will add them to the app later. A new type can be proposed when a lesson needs it (see `prompts/review_lesson.md`).
 
@@ -14,6 +14,25 @@ Generated 2026-11-27 by `tools/build_screen_types_doc.py` (field lists from the 
 | `support_level` | `S0` (none) … `S5` (most), or null. |
 | `scored`, `critical` | true only in checkpoint lessons. |
 | `cta` | The button text, e.g. "Continue", "Finish lesson". |
+| `group` | Proposed, optional. Puts consecutive screens in one container, see below. |
+| `localizations` | Proposed, optional. Support-language text for the screen's guidance, see below. |
+
+### Groups (proposed)
+
+`"group": {"id": "countries-a", "title": "Three countries", "mode": "set"}` on each screen of the group. The screens must be consecutive (one run per id), 2–6 of them, with the same mode and title. Not used in checkpoints.
+
+- `set`: language cards shown together on one page as compact rows (word, audio, meaning, example). Every card still counts as viewed. Use it for 2–4 related words.
+- `sequence`: answer screens shown one at a time in a shared frame with "1 of 3" progress. Each keeps its own answer and first-try result. Needs a title.
+
+A group never merges answers: every screen keeps its id and is recorded on its own.
+
+### Arabic and English: three kinds of content
+
+- **Target language:** English targets, audio, answers and patterns. Never translated.
+- **Required content:** anything needed to answer, in base fields: Arabic meanings on language cards, recall cues (`cue`), Arabic options, matching items. Always shown.
+- **Optional support (proposed):** `"localizations": {"ar": {"prompt": "استمع واختر."}}` for guidance fields only (title, subtitle, context, situation, goal, prompt, secondary_text, note, explanation, intro). Shown under the English as its own right-to-left line when the learner's support language is Arabic; hidden when it is off. **Support text off must never hide what an answer needs:** the checker requires every Arabic option or matching item to be taught earlier in required content, and `meaning` can't be support text.
+
+Don't join languages in one string ("English · Arabic"); the checker flags it.
 
 **Audio:** every spoken line is `{text, audio: {text, speaker}}`. The speaker is a character id from the chapter cast, or `narrator`, and the audio text should read the shown text.
 
@@ -45,6 +64,7 @@ Generated 2026-11-27 by `tools/build_screen_types_doc.py` (field lists from the 
 | `reply_choice` | Proposed | Reply to a character in conversation; the character reacts to your reply. | yes |
 | `open_response` | Proposed | Personal speaking or writing; never graded. | yes (first submission) |
 | `word_forms` | Proposed | Groups of related forms (e.g. base → past → participle), each with an example. | no |
+| `matching` | Proposed | Match two lists, e.g. new words to their meanings (recognition, not recall). | yes |
 
 ## `lesson_opening` · App
 
@@ -230,9 +250,9 @@ Teaches one word, phrase or pattern: big target, audio, meaning, example.
 | Field | Required | Notes |
 |---|---|---|
 | `label` | no | Eyebrow, e.g. "New phrase". |
-| `target` | yes | `{text, audio}`. |
-| `meaning` | yes | Plain, short. |
-| `example` | no | `{text, audio}`, ideally from the story. |
+| `target` | yes | `{text, audio, highlight? (proposed)}`. `highlight`: parts to mark, e.g. `["Brazil"]` in "I'm from Brazil." to show what changes. |
+| `meaning` | yes | Plain, short. For Arabic-speaking learners usually the Arabic meaning: it is required content, never support text. |
+| `example` | no | `{text, audio, highlight? (proposed)}`, ideally from the story. |
 | `note` | no |  |
 | `image` | no |  |
 
@@ -279,6 +299,7 @@ A small set of related phrases, each with audio.
 | `phrases` | yes, 1–8 | `{text, audio}`. |
 | `note` | no | Shown below the phrases. |
 | `image` | no |  |
+| `lead_first` | no (proposed) | true: the first phrase is the one to learn (shown large); the others are shown smaller as "Also correct". |
 
 Example (`A1-C01-L01-S06`):
 
@@ -294,21 +315,35 @@ Example (`A1-C01-L01-S06`):
  "title": "Say your name",
  "phrases": [
   {
-   "text": "I'm Maya.",
+   "text": "I'm Leo.",
    "audio": {
-    "text": "I'm Maya.",
-    "speaker": "maya"
+    "text": "I'm Leo.",
+    "speaker": "leo"
    }
   },
   {
-   "text": "My name is Maya.",
+   "text": "My name is Leo.",
    "audio": {
-    "text": "My name is Maya.",
-    "speaker": "maya"
+    "text": "My name is Leo.",
+    "speaker": "leo"
+   }
+  },
+  {
+   "text": "My name's Leo.",
+   "audio": {
+    "text": "My name's Leo.",
+    "speaker": "leo"
    }
   }
  ],
- "note": "Both tell someone your name."
+ "note": "Start with I’m Leo. The other two are also correct.",
+ "image": null,
+ "lead_first": true,
+ "localizations": {
+  "ar": {
+   "note": "ابدأ بـ I’m Leo. والعبارتان الأخريان صحيحتان أيضًا."
+  }
+ }
 }
 ```
 
@@ -635,6 +670,7 @@ Type a short answer: complete, fix or transform.
 |---|---|---|
 | `title` | yes |  |
 | `prompt` | yes |  |
+| `cue` | no (proposed) | As for speaking. |
 | `stimulus` | no | `{audio}` for dictation. |
 | `support` | no | `{kind: frame|keywords|none, text}`. A frame with `___` shows filled in after a right answer. |
 | `secondary_text` | no | Don't put the hint here; put it in the feedback. |
@@ -696,10 +732,12 @@ Say (or type) a reply to a character.
 
 | Field | Required | Notes |
 |---|---|---|
-| `title` | yes |  |
+| `title` | yes | Left out on screen inside a `sequence` group (the frame carries the heading). |
 | `situation` | no |  |
 | `partner` | no | `{audio}`: what the character says first. |
 | `prompt` | yes |  |
+| `cue` | no (proposed) | `{text, lang?}`: what to recall, shown large on its own, e.g. `{"text": "البرازيل", "lang": "ar"}` with the prompt "Say it in English." Required content. Must not itself be an accepted answer. |
+| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4), e.g. Name: Leo. See guided_exchange. |
 | `support` | no |  |
 | `secondary_text` | no |  |
 | `feedback_success` | yes |  |
@@ -719,50 +757,55 @@ Example (`A1-C01-L01-S10`):
  "id": "A1-C01-L01-S10",
  "type": "speaking",
  "activity_type": "AT-28",
- "support_level": "S2",
+ "support_level": "S3",
  "scored": false,
  "critical": false,
  "cta": "Continue",
- "title": "Practise",
+ "title": "Try a new name",
  "situation": "Maya says hello.",
  "partner": {
   "audio": {
-   "text": "Hi!",
+   "text": "Hello.",
    "speaker": "maya"
   }
  },
- "prompt": "Say hello and use the name Leo.",
+ "prompt": "Say hello to Maya and give your name.",
  "support": {
   "kind": "frame",
   "text": "Hi. I'm ___."
  },
- "secondary_text": "Use the name Leo.",
+ "secondary_text": null,
+ "feedback_success": "Good. You greeted Maya and gave the name Leo.",
+ "allow_retry": true,
+ "text_fallback": true,
  "accepted": [
-  "(Hi|Hello). (I'm|I am) Leo.",
-  "(Hi|Hello). My name is Leo."
+  "(Hi|Hello) [Maya]. I'm Leo.",
+  "(Hi|Hello) [Maya]. My name is Leo.",
+  "(Hi|Hello) [Maya]. My name's Leo."
  ],
  "near_misses": [
   {
-   "pattern": "(Hi|Hello).",
-   "feedback": "Add the name: **Hi. I'm Leo.**"
+   "pattern": "(Hi|Hello) [Maya].",
+   "feedback": "Good greeting. Add your name."
   },
   {
-   "pattern": "(I'm|I am|My name is) Leo.",
-   "feedback": "Good name. Add a greeting: **Hi. I'm Leo.**"
+   "pattern": "(I am|My name is|My name's) Leo.",
+   "feedback": "Good. Add Hi or Hello first."
   },
   {
-   "pattern": "(Hi|Hello). (I'm|I am|My name is) {name}.",
-   "feedback": "Use the name Leo: **Hi. I'm Leo.**"
-  },
-  {
-   "pattern": "(I'm|I am|My name is) {name}.",
-   "feedback": "Use the name Leo and start with a greeting: **Hi. I'm Leo.**"
+   "pattern": "(Hi|Hello) [Maya]. I am {name}.",
+   "feedback": "Use Leo for this practice."
   }
  ],
- "feedback_success": "Great. You greeted someone and gave a name.",
- "allow_retry": true,
- "text_fallback": true,
- "feedback_no_match": "Say hello and use the name Leo: **Hi. I'm Leo.**"
+ "feedback_no_match": "Say: Hi, Maya. I'm Leo.",
+ "role": {
+  "facts": [
+   {
+    "label": "Name",
+    "value": "Leo"
+   }
+  ]
+ }
 }
 ```
 
@@ -773,8 +816,9 @@ A short scripted conversation: character lines and learner turns.
 | Field | Required | Notes |
 |---|---|---|
 | `title` | no |  |
-| `situation` | yes | The learner's facts. |
-| `goal` | yes |  |
+| `situation` | yes | The scene. It sits in a panel that collapses once the learner replies. |
+| `goal` | yes | Don't spell out the answer here. |
+| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4 short facts), e.g. `[{"label": "Country", "value": "Japan"}]`. A role card that stays on screen at every learner turn. Facts only: the checker rejects a card that contains an expected answer. |
 | `phrase_bank` | no | Screen-wide phrase chips. |
 | `turns` | yes | Character turn `{speaker, text, audio}` or learner turn `{learner: {move, required, accepted, near_misses, feedback_no_match, branches?, phrases? (proposed)}}`. |
 | `feedback_success` | no | Name the skills shown. |
@@ -901,7 +945,26 @@ A short list of what the lesson covered (allowed by the validator; the preview r
 | `title` | yes |  |
 | `items` | yes, 1–6 |  |
 
-_No lesson uses this type yet._
+Example (`A1-C01-L01-S15`):
+
+```json
+{
+ "id": "A1-C01-L01-S15",
+ "type": "recap",
+ "activity_type": null,
+ "support_level": null,
+ "scored": false,
+ "critical": false,
+ "cta": "Finish lesson",
+ "title": "Today you learned",
+ "items": [
+  "Hello. · Hi.",
+  "I’m Leo. = I am Leo.",
+  "name = اسم"
+ ],
+ "authoring_note": "Owner review 28 Nov: a short recap the learner sees (the completion screen does not show completion.recap)."
+}
+```
 
 ## `ai_setup` · App
 
@@ -1253,5 +1316,102 @@ Example (`B1-C04-L01-S07`):
   }
  ],
  "note": "You’ll meet more irregular ones as you go: **make → made**, **be → been**."
+}
+```
+
+## `matching` · Proposed
+
+Match two lists, e.g. new words to their meanings (recognition, not recall).
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes (may be null) |  |
+| `prompt` | yes |  |
+| `left` | yes, 2–6 | `{id, text, lang?, audio?}`. Ids are lowercase (`egypt`). With audio, tapping the item plays it. |
+| `right` | yes, same number | `{id, text, lang?}`. `lang: "ar"` for Arabic text. No two right items with the same text, and no item matched to its own text. |
+| `pairs` | yes | `[left id, right id]` for every left item; one-to-one. |
+| `feedback_success` | yes | Shown when every pair is right. |
+| `feedback_retry` | yes | Shown when some pairs are wrong; those come apart to try again. |
+
+**In the player:** Tap one item on each side to pair them (no dragging); tap a paired item to undo. Both columns are shuffled, never in matching order. **Check** grades the whole set as one answer; right pairs lock in. First-try correct only if every pair was right on the first check.
+
+Example (`A1-C02-L01-S29A`):
+
+```json
+{
+ "id": "A1-C02-L01-S29A",
+ "type": "matching",
+ "activity_type": null,
+ "support_level": "S1",
+ "scored": false,
+ "critical": false,
+ "cta": "Continue",
+ "title": "Match the countries",
+ "prompt": "Match each country to its Arabic name. Tap a word to hear it.",
+ "localizations": {
+  "ar": {
+   "prompt": "طابِق كل بلد مع اسمه بالعربية. اضغط على الكلمة لتسمعها."
+  }
+ },
+ "left": [
+  {
+   "id": "egypt",
+   "text": "Egypt",
+   "audio": {
+    "text": "Egypt",
+    "speaker": "narrator"
+   }
+  },
+  {
+   "id": "brazil",
+   "text": "Brazil",
+   "audio": {
+    "text": "Brazil",
+    "speaker": "narrator"
+   }
+  },
+  {
+   "id": "japan",
+   "text": "Japan",
+   "audio": {
+    "text": "Japan",
+    "speaker": "narrator"
+   }
+  }
+ ],
+ "right": [
+  {
+   "id": "egypt-ar",
+   "text": "مصر",
+   "lang": "ar"
+  },
+  {
+   "id": "brazil-ar",
+   "text": "البرازيل",
+   "lang": "ar"
+  },
+  {
+   "id": "japan-ar",
+   "text": "اليابان",
+   "lang": "ar"
+  }
+ ],
+ "pairs": [
+  [
+   "egypt",
+   "egypt-ar"
+  ],
+  [
+   "brazil",
+   "brazil-ar"
+  ],
+  [
+   "japan",
+   "japan-ar"
+  ]
+ ],
+ "feedback_success": "All right: Egypt = مصر, Brazil = البرازيل, Japan = اليابان.",
+ "feedback_retry": "Some pairs aren’t right yet. Tap a word to hear it, then try those again.",
+ "authoring_note": "Engine spec v1 (ENG-04): recognition after the set is presented, before cued recall. Adds recognition; replaces nothing. Valid in Arabic support mode only (the right side is the Arabic meaning)."
 }
 ```

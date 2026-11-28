@@ -1,6 +1,6 @@
 # Proposed screen types
 
-The preview renders additions to `lc-lesson/0.2` that the LanguaCinema app does not have yet: new screen types (`reply_choice`, `open_response`, `word_forms`), new optional fields (`dialogue.listen_first`, `reorder.audio`, `learner.phrases`, `open_response.look_for`), player behaviour changes for existing screens (below), plus `recap`. The canonical definition the checkers use is `tools/proposed_lc_extensions.ts` in the curriculum repo. The validator already accepts `recap`, but the player doesn't render it. Each addition follows the app's lesson UI rules: one thing per screen, exactly one way forward, and "Not yet" never auto-advances.
+The preview renders additions to `lc-lesson/0.2` that the LanguaCinema app does not have yet: new screen types (`reply_choice`, `open_response`, `word_forms`, `matching`), new optional fields (`dialogue.listen_first`, `reorder.audio`, `learner.phrases`, `open_response.look_for`, and `group` and `localizations` on any screen), player behaviour changes for existing screens (below), plus `recap`. The canonical definition the checkers use is `tools/proposed_lc_extensions.ts` in the curriculum repo. The validator already accepts `recap`, but the player doesn't render it. Each addition follows the app's lesson UI rules: one thing per screen, exactly one way forward, and "Not yet" never auto-advances.
 
 To port one into the app:
 
@@ -122,3 +122,62 @@ These are preview forks of app components, marked `PREVIEW` in their files.
 ## `recap`
 
 `{ title, items[1–6] }`, rendered as a short card list. The validator already accepts it. The app only needs a `RecapView` and a `case 'recap'`. Note that the German profile currently bans it.
+
+## From the engine improvement spec v1 (28 Nov 2026)
+
+ChatGPT's *Learning Engine Improvement Specification v1* (`00-project/imports/2026-11-28-chatgpt-engine-improvement-v1/`) asked for these. The preview implements the learner-facing part; everything server-side (attempts, progress, XP, revisions, imports, the V2 registry) is planned in `00-project/plans/ENGINE_IMPROVEMENTS_FOR_APP.md`.
+
+### `matching` (ENG-04)
+
+| Field | Type | Notes |
+|---|---|---|
+| `title` | string \| null | |
+| `prompt` | string | |
+| `left`, `right` | 2–6 × `{ id, text, lang?, audio? }` | Same number on each side. Stable ids; pairs never depend on text or position. |
+| `pairs` | `[leftId, rightId][]` | One-to-one: every item exactly once (checked explicitly, not only as a set). |
+| `feedback_success`, `feedback_retry` | string | |
+
+**Behaviour** (`MatchingView.tsx`): tap an item on each side to pair them (no dragging; keyboard works, `aria-pressed` on items); tap a paired item to undo. Pairs are shown by colour *and* a number. Both columns are shuffled from the screen id (the same order after a reload), and the right column never starts in matching order. **Check** grades the whole mapping as one recognition answer: right pairs lock in, wrong ones come apart with `feedback_retry`. `firstTryCorrect` is true only if the first check was all right.
+
+### `group` on any screen (ENG-02/03)
+
+`{ id, title?, mode: "set" | "sequence" }` on each screen of a consecutive run (2–6). The group is a presentation container, never an answer: every child keeps its id and is reported on its own.
+
+- **set** (`GroupSetView` in `Groups.tsx`): language cards shown on one page as compact rows. Continue reports every card as viewed and moves past the group. A note shared by every card is shown once. Images are left out of compact rows.
+- **sequence** (`GroupFrame`): answer screens one at a time inside a shared frame with the group title and "1 of 3" progress.
+
+`PreviewCoursePlayer.tsx` changes are marked PREVIEW (`groupRange`, the set branch in `next()`, the frame around `ScreenView`). The overall progress bar still counts screens. Groups are rejected in checkpoints.
+
+### `localizations` on any screen (ENG-01)
+
+`{ "ar": { "<field>": "…" } }` for guidance fields only (title, subtitle, context, situation, goal, prompt, secondary_text, note, explanation, intro). Not `meaning`: a word's meaning is required content. `localize.tsx` resolves them when the lesson loads, using the learner's **support language** (reviewer panel → *Support text*: Arabic or Off; separate from the interface language). Each localized field renders as the English text plus a separate block with `lang="ar"` and `dir="rtl"`. To make that work in the app's own components, the preview routes `course-player/ui` through `src/shims/course-ui.tsx`, whose `RichText` also accepts a rendered node. In the app the server should resolve this instead (see the plan).
+
+The checker rejects unknown fields, empty texts, and base fields that still join English and Arabic with " · ".
+
+**Noticed in the app while doing this:** `textDirection()` in `web/src/lib/languages.ts` takes a language code, but `Feedback` in `course-player/ui.tsx` passes it the message text, so feedback boxes always get `dir="ltr"`. Recorded in the plan.
+
+## Owner review of the pilots (28 Nov 2026)
+
+Confirmed direction: compact sets, sequence groups, matching, the new order and separate Arabic support lines. Refinements:
+
+**Three kinds of content.** Target language (never translated); required content, i.e. anything needed to answer, including Arabic meanings, recall cues, Arabic options and matching items (base fields, always shown); optional support (`localizations`, hidden when the support text is off). The checker enforces that support text off never hides an answer's cue: every Arabic option or matching item must be taught earlier in required content (whole-word match).
+
+### `role` on `speaking` and `guided_exchange`
+
+`{ facts: [{ label, value }] }`, 1–4 short facts (`Country: Japan`). `RoleCard.tsx` sticks under the lesson header, so it is on screen at every learner turn, also after the scenario panel collapses. Facts only: the checker rejects a card that contains an expected answer. Use it for every role-play.
+
+### `cue` on `speaking` and `text_input`
+
+`{ text, lang? }`: the word or meaning to recall, shown large on its own (`data-cue`). Required content. Pair it with a short prompt ("Say it in English."). Must not be an accepted answer.
+
+### Inside a `sequence` group
+
+The child screen's title is left out (the frame shows the group title and "n of N"). Don't add a typed-fallback hint in `secondary_text`: the "Type instead" control already offers it.
+
+### `language_card` `target.highlight` / `example.highlight`, `phrase_set` `lead_first`
+
+`TeachingPlus.tsx`. `highlight` marks parts (colour + dashed underline), e.g. the replaceable country in "I'm from **Brazil**." `lead_first: true` shows the first phrase large as the one to learn and the rest as "Also correct".
+
+### Tests
+
+`demo/app/scripts/pilot_checks.mjs` checks, in the built preview: support off and on, set and sequence groups, cues, the role card at every learner turn, matching (wrong pairs, undo, no double pairing, completion) and the lesson end.

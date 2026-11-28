@@ -33,6 +33,23 @@ The validator figures are technical import checks only. There is no learner evid
 - **The app moved to a new learning engine (13 Nov).** It converts our `lc-lesson/0.2` files to its `lc-lesson/1` with `npm run content:convert`; the old course player is gone. The preview is pinned to the app's last old-player commit (2fa540f) so it keeps building.
 - **Authoring kit** (`00-project/authoring/`): the lesson format, `SCREEN_TYPES.md` (generated, real examples), and ChatGPT prompts to create, review and revise lessons and to propose new screen types.
 - **Tools:** `tools/import_lesson.mjs` imports outside lessons and validates first. `demo/app/scripts/review_pack.mjs` makes a PDF, Markdown and screenshots per lesson or chapter. The reviewer panel has a "Download lesson content" button.
+- **ChatGPT pilot revision imported (28 Nov):** A1-C01-L01 (11 → 16 screens) and A1-C02-L01 (10 → 29 screens, now "Saying Where You Are From"). All old screen ids kept.
+  - App validator: 0 errors. ChatGPT's 80 answer cases pass in the app's real matcher.
+  - Backups: `backups/2026-11-28-import/`. ChatGPT's full package: `imports/2026-11-28-chatgpt-a1-unit01-v1.2/`.
+  - Not imported: its chapter files. They plan Unit 01 as C01 with 7 lessons and C02 "Getting to Know People" with 13 lessons, and 18 of those lessons aren't written. The current chapter files and the other lessons are unchanged, pending the owner's decision on that plan.
+- **Engine improvement spec v1 (28 Nov), preview side:** support-language text as separate fields (`localizations`, with an Arabic/off setting in the reviewer panel), screen groups (`set`, `sequence`), and a `matching` screen. The checker covers all three.
+  - Both pilots were reshaped with ChatGPT's group plan. All 45 v1.2 ids are kept; C02-L01 gained the matching screens S29A and S26A.
+  - App validator: 0 errors. The 80 answer cases pass.
+  - Backup: `backups/2026-11-28-before-engine-v1-pilots/`. Script: `imports/2026-11-28-chatgpt-engine-improvement-v1/apply_to_pilots.py`.
+  - Server-side work for the app (attempts, progress, conversion, pairs bug, stats de-duplication): `plans/ENGINE_IMPROVEMENTS_FOR_APP.md`.
+- **Owner review of the pilots (28 Nov): direction approved**, refinements applied (`imports/2026-11-28-chatgpt-engine-improvement-v1/refine_pilots_owner_review.py`; backup `backups/2026-11-28-before-pilot-refinement/`).
+  - Role card at every learner turn (`role`).
+  - Three kinds of content (target / required / optional support): Arabic meanings and recall cues are required content. "Support text: Off" can't hide them; the checker enforces this.
+  - Recall cue (`cue`); no repeated titles inside sequences.
+  - C01-L01: I'm Leo leads (`lead_first`); the contraction is split from the writing conventions (new S14, right before S07C); new recap S15.
+  - C02-L01: replaceable country highlighted; repeated notes removed; simpler feedback; warmer closing ("Japan! Nice to meet you.").
+  - Checks: 0 validator errors; the 80 answer cases pass; `demo/app/scripts/pilot_checks.mjs` 28/28.
+  - Next: main-app integration per `plans/ENGINE_IMPROVEMENTS_FOR_APP.md` (P0: the matching evaluation and accuracy de-duplication bugs).
 - **Open decision for the owner:** keep reviewing in the pinned preview, or move the preview onto the new engine, which needs converted lessons and engine-side activities for the proposed screen types.
 
 ## Owner decisions (27 Oct 2026)

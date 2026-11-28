@@ -63,6 +63,44 @@ export interface WordFormsScreen extends ScreenBase {
   note: string | null;
 }
 
+/**
+ * Match two lists (proposed, ENG-04): e.g. English words to their meanings. Tap one item on each
+ * side to pair them; Check grades the whole mapping at once (one recognition answer). Pairs are
+ * linked by stable ids, never by display text or position.
+ */
+export interface MatchingItem {
+  id: string;
+  text: string;
+  /** Language of the text when it isn't the course language (e.g. "ar" for Arabic meanings). */
+  lang?: string;
+  audio?: LcAudio | null;
+}
+export interface MatchingScreen extends ScreenBase {
+  type: 'matching';
+  title: string | null;
+  prompt: string;
+  left: MatchingItem[];
+  right: MatchingItem[];
+  /** [left id, right id], one per left item. */
+  pairs: [string, string][];
+  feedback_success: string;
+  feedback_retry: string;
+}
+
+/**
+ * Proposed (ENG-02/03): consecutive screens with the same group id form one container.
+ * "set": presentation screens shown together on one page (each still counts as viewed).
+ * "sequence": answer screens shown one at a time inside a shared frame with their own progress.
+ */
+export interface ScreenGroup {
+  id: string;
+  title?: string | null;
+  mode: 'set' | 'sequence';
+}
+
+/** Proposed (ENG-01): support-language text for a screen's guidance fields, by language code. */
+export type Localizations = Record<string, Record<string, string>>;
+
 export interface RecapScreen extends ScreenBase {
   type: 'recap';
   title: string;
@@ -77,4 +115,11 @@ export type PreviewScreenPayload =
   | ReplyChoiceScreen
   | OpenResponseScreen
   | WordFormsScreen
-  | RecapScreen;
+  | RecapScreen
+  | MatchingScreen;
+
+/** Fields any screen may carry (proposed). */
+export interface ProposedScreenFields {
+  group?: ScreenGroup;
+  localizations?: Localizations;
+}

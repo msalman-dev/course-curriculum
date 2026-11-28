@@ -88,6 +88,10 @@ Also:
 - **Learner text:** never show system or reviewer words to learners ("pattern", "demo", "graded", "self/teacher review"). Never claim to grade pronunciation or free writing.
 - **Originality:** don't copy from Busuu, Duolingo or any other course; write original stories and text.
 - **Answer checking:** every answer screen has `near_misses` (at least one), and any bold model answer in feedback must itself be accepted. The matcher doesn't expand I've, haven't, hasn't or didn't, so list both forms: `(I've|I have)`.
+- **Arabic: required or optional?** Anything needed to answer (word meanings, recall cues, Arabic options) is required content in the base fields. Only optional help goes in `localizations.ar.<field>`, which the learner can switch off. Never join English and Arabic with " · " (see SCREEN_TYPES.md).
+- **Role-plays:** give the learner's assigned facts in a `role` card (`Country: Japan`), never the sentence to say.
+- **Recall:** a short prompt ("Say it in English.") plus a `cue`. No "you can type instead" hint; the screen already offers typing.
+- **Fewer page turns, same practice:** show 2–4 related new words together with a `set` group, and keep each recall screen separate (a `sequence` group can frame them). `matching` is recognition: add it, don't replace recall with it.
 
 ## Getting it in
 

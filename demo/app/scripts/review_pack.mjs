@@ -20,7 +20,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadCurriculum, resolve } from './lib/curriculum.mjs';
-import { answerScreen, continueUnlocked, cta, isInteractive, launchBrowser, newPreviewPage, wait } from './lib/play.mjs';
+import { answerScreen, continueUnlocked, cta, isInteractive, launchBrowser, newPreviewPage, shownWith, wait } from './lib/play.mjs';
 import { renderLesson, renderScreen } from '../src/shell/lessonScript.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -72,8 +72,12 @@ async function pdfFor(browser, lesson, shots, file) {
     .map((s, i) => {
       const own = shots.filter((x) => x.index === i);
       const images = own.map((x) => `<figure><img src="${dataUri(x.file)}"><figcaption>${esc(x.caption)}</figcaption></figure>`).join('');
+      const first = shownWith(lesson, i);
+      const none = first
+        ? `<p class="missing">Shown on the same page as ${esc(first.id)} (group “${esc(s.group.title ?? s.group.id)}”); see that screen's screenshot.</p>`
+        : '<p class="missing">No screenshot (the lesson could not be played this far automatically).</p>';
       return `<section class="screen"><h2>Screen ${i + 1} of ${lesson.screens.length} · ${esc(s.id)} · <code>${esc(s.type)}</code></h2>
-        <div class="row"><div class="shots">${images || '<p class="missing">No screenshot (the lesson could not be played this far automatically).</p>'}</div>
+        <div class="row"><div class="shots">${images || none}</div>
         <div class="text">${mdToHtml(renderScreen(s, i + 1, names, lesson))}</div></div></section>`;
     })
     .join('');
@@ -127,6 +131,7 @@ for (const [n, lesson] of found.lessons.entries()) {
   };
   let stoppedAt = null;
   for (const [i, s] of lesson.screens.entries()) {
+    if (shownWith(lesson, i)) continue; // on the same page as the first screen of its set
     try {
       const interactive = isInteractive(s);
       await snap(i, interactive ? 'before' : '', interactive ? 'before answering' : 'screen');

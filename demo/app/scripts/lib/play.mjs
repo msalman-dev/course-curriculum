@@ -45,7 +45,8 @@ export async function newPreviewPage(browser, demoDir, { width = 390, height = 8
 export const cta = (page) => page.locator('footer button').last();
 export const wait = (page, ms = 200) => page.waitForTimeout(ms);
 
-async function type(page, text) {
+/** Types an answer (switching to typing if the screen offers speech first) and submits it. */
+export async function typeAnswer(page, text) {
   const typeInstead = page.getByRole('button', { name: /type instead/i });
   if (await typeInstead.count()) await typeInstead.last().click();
   const field = page.locator('main form input, main textarea').last();
@@ -58,7 +59,7 @@ async function type(page, text) {
 
 /** True when the screen asks the learner to do something before Continue. */
 export const isInteractive = (s) =>
-  ['choice', 'reply_choice', 'reorder', 'text_input', 'speaking', 'pronunciation', 'open_response', 'guided_exchange', 'ai_conversation', 'match_pairs'].includes(s.type) ||
+  ['choice', 'reply_choice', 'reorder', 'text_input', 'speaking', 'pronunciation', 'open_response', 'guided_exchange', 'ai_conversation', 'matching'].includes(s.type) ||
   !!s.check ||
   (s.type === 'dialogue' && !!s.listen_first);
 
@@ -76,21 +77,26 @@ export async function answerScreen(page, lesson, s) {
       await bank.locator('button').filter({ hasText: new RegExp(`^${escapeRe(item)}$`) }).first().click();
     }
     await page.getByRole('button', { name: 'Check' }).click();
-  } else if (s.type === 'match_pairs') {
-    for (const pair of s.pairs) {
-      await page.getByRole('button', { name: pair.left, exact: true }).click();
-      await page.getByRole('button', { name: pair.right, exact: true }).click();
+  } else if (s.type === 'matching') {
+    const item = (list, id) => {
+      const text = list.find((x) => x.id === id).text;
+      return page.locator('main button').filter({ hasText: new RegExp(`^${escapeRe(text)}\\s*\\d*$`) }).first();
+    };
+    for (const [l, r] of s.pairs) {
+      await item(s.left, l).click();
+      await item(s.right, r).click();
     }
+    await page.getByRole('button', { name: /^check$/i }).click();
   } else if (['text_input', 'speaking', 'pronunciation'].includes(s.type)) {
     if (s.type === 'pronunciation' && !s.record) return;
-    await type(page, answerFor(s));
+    await typeAnswer(page, answerFor(s));
   } else if (s.type === 'open_response') {
-    await type(page, s.model.text);
+    await typeAnswer(page, s.model.text);
   } else if (s.type === 'guided_exchange' || s.type === 'ai_conversation') {
     const turns = s.type === 'guided_exchange' ? s.turns : lesson.ai_scenarios.find((x) => x.id === s.scenario_id).turns;
     for (const t of turns.filter((x) => x.learner)) {
       await page.getByText(/your turn/i).last().waitFor({ timeout: 8000 });
-      await type(page, answerFor(t.learner));
+      await typeAnswer(page, answerFor(t.learner));
     }
   } else if (s.type === 'dialogue' && s.listen_first) {
     await page.getByRole('button', { name: /play conversation/i }).click();
@@ -103,4 +109,16 @@ export async function answerScreen(page, lesson, s) {
 export async function continueUnlocked(page) {
   for (let i = 0; i < 20 && (await cta(page).isDisabled()); i++) await wait(page, 250);
   return !(await cta(page).isDisabled());
+}
+
+/**
+ * Proposed groups: the first screen of a "set" group if screen `i` is a later member of one (the
+ * player shows the whole set on one page, so there is nothing more to do or capture for it).
+ */
+export function shownWith(lesson, i) {
+  const s = lesson.screens[i];
+  if (s?.group?.mode !== 'set') return null;
+  let start = i;
+  while (start > 0 && lesson.screens[start - 1]?.group?.id === s.group.id) start--;
+  return start === i ? null : lesson.screens[start];
 }

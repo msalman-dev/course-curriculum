@@ -5,12 +5,14 @@ import type { StoryLessonItem } from '@/types';
 import { PreviewCoursePlayer } from '../player/PreviewCoursePlayer';
 import { ReviewDrawer } from './ReviewDrawer';
 import { store } from './storage';
+import { useLocaleSwitch } from './locale';
+import { localizeScreen } from '../proposed-screens/localize';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
 /** Lesson screens as the app serves them after import: one StoryLessonItem per screen, in order. */
-const itemsOf = (lesson: any): StoryLessonItem[] =>
-  (lesson.screens ?? []).map((screen: any, position: number) => ({
+const itemsOf = (lesson: any, support: string | null): StoryLessonItem[] =>
+  (lesson.screens ?? []).map((raw: any) => localizeScreen(raw, support)).map((screen: any, position: number) => ({
     _id: screen.id,
     tree_node_id: lesson.id,
     position,
@@ -26,7 +28,8 @@ export const LessonRoute: React.FC<{
   chapterCompletion: ChapterCompletion | null;
   onExit: () => void;
 }> = ({ lesson, characters, chapterCompletion, onExit }) => {
-  const items = useMemo(() => itemsOf(lesson), [lesson]);
+  const { support } = useLocaleSwitch();
+  const items = useMemo(() => itemsOf(lesson, support), [lesson, support]);
   const [screenId, setScreenId] = useState<string | null>(null);
   const onScreenChange = useCallback((id: string | null) => setScreenId(id), []);
 

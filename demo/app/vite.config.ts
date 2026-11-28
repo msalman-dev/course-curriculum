@@ -10,6 +10,8 @@ import { viteSingleFile } from 'vite-plugin-singlefile';
 //   next-intl        → src/shims/next-intl.tsx (same hooks, messages bundled from the app)
 //   LessonAudio      → src/shims/LessonAudio.tsx (browser voice or pre-generated clips, no API)
 //   @/lib/api        → src/shims/api.ts (never reached by the player; guards against network code)
+//   course-player/ui → src/shims/course-ui.tsx (the app's file, with a RichText that also takes the
+//                      proposed localized nodes; 'course-player-ui-original' is the real file)
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 // The app's web source: the pinned snapshot in demo/vendor/languacinema-web (demo/tools/pin_app_web.sh)
@@ -41,10 +43,24 @@ const lessonAudioShim = (): Plugin => ({
   },
 });
 
+/** Routes the app's imports of course-player/ui to the shim (which re-exports the real file). */
+const UI_FILE = path.join(WEB, 'src/components/course-player/ui.tsx');
+const UI_SHIM = local('src/shims/course-ui.tsx');
+const courseUiShim = (): Plugin => ({
+  name: 'course-ui-shim',
+  enforce: 'pre',
+  async resolveId(source, importer, options) {
+    if (source === 'course-player-ui-original') return UI_FILE;
+    if (!importer || importer === UI_SHIM || !/(^|\/)ui(\.tsx)?$/.test(source)) return null;
+    const resolved = await this.resolve(source, importer, { ...options, skipSelf: true });
+    return resolved?.id === UI_FILE ? UI_SHIM : null;
+  },
+});
+
 export default defineConfig({
   root: here,
   base: './',
-  plugins: [lessonAudioShim(), react(), viteSingleFile()],
+  plugins: [lessonAudioShim(), courseUiShim(), react(), viteSingleFile()],
   resolve: {
     alias: [
       ...learningAliases,

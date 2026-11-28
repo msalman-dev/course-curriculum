@@ -1,7 +1,8 @@
 // PREVIEW FORK of LanguaCinema web/src/components/course-player/screens/GuidedExchangeView.tsx.
 // Proposed behaviour, marked "PREVIEW": the situation and goal sit in a "Your details" panel that
 // collapses once the learner starts replying (it can be reopened), and the screen-wide phrase bank
-// is only shown when the learner turns don't carry their own per-turn `phrases`.
+// is only shown when the learner turns don't carry their own per-turn `phrases`. The proposed `role`
+// facts card (RoleCard) stays visible throughout, even when the panel is collapsed.
 import React, { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { ChevronDown } from 'lucide-react';
@@ -9,16 +10,19 @@ import { cn } from '@/lib/utils';
 import type { GuidedExchangeScreen } from '@/types/course';
 import { PhraseChips, ScreenTitle } from '@/components/course-player/ui';
 import { ScriptedConversationPlus } from './ScriptedConversationPlus';
+import { RoleCard, type RoleFacts } from './RoleCard';
 
 export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
   const t = useTranslations('lesson.conversation');
   const tp = useTranslations('lessonPreview');
   const [open, setOpen] = useState(true);
+  const role = (screen as GuidedExchangeScreen & { role?: RoleFacts | null }).role;
   const perTurnPhrases = screen.turns.some((turn) => 'learner' in turn && Array.isArray((turn.learner as { phrases?: unknown }).phrases));
 
   return (
     <div className="space-y-5">
       <ScreenTitle>{screen.title || t('practiceTitle')}</ScreenTitle>
+      {role && <RoleCard role={role} />}
       <div className="rounded-2xl bg-primary/5 text-primary">
         <button
           type="button"

@@ -17,7 +17,7 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null; ch
   const t = useTranslations('preview');
   const [open, setOpen] = useState(false);
   const [, force] = useState(0);
-  const { locale, setLocale } = useLocaleSwitch();
+  const { locale, setLocale, support, setSupport } = useLocaleSwitch();
   const screen = lesson?.screens?.find((s: any) => s.id === screenId);
   const screenIndex = lesson?.screens?.findIndex((s: any) => s.id === screenId) ?? -1;
   const check = lesson ? VALIDATION.lessons[lesson.id] : undefined;
@@ -134,6 +134,22 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null; ch
                   className={cn('rounded-full px-3 py-1 font-semibold', locale === l ? 'bg-primary text-white' : 'bg-muted text-muted-foreground')}
                 >
                   {l === 'en' ? 'English' : 'العربية'}
+                </button>
+              ))}
+            </div>
+
+            {/* Support language for lesson guidance (proposed localizations), separate from the interface. */}
+            <div className="mt-2 flex items-center gap-2 text-sm">
+              <span className="text-muted-foreground">{t('supportText')}:</span>
+              {(['ar', null] as const).map((l) => (
+                <button
+                  key={l ?? 'off'}
+                  type="button"
+                  onClick={() => setSupport(l)}
+                  title={t('supportTextHint')}
+                  className={cn('rounded-full px-3 py-1 font-semibold', support === l ? 'bg-primary text-white' : 'bg-muted text-muted-foreground')}
+                >
+                  {l === 'ar' ? 'العربية' : t('supportOff')}
                 </button>
               ))}
             </div>

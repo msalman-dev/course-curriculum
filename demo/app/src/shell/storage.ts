@@ -7,6 +7,8 @@ interface Stored {
   finished: Record<string, boolean>;
   level?: string;
   locale?: 'en' | 'ar';
+  /** Support language for lesson guidance (proposed localizations); null = English only. */
+  support?: 'ar' | null;
 }
 
 let memory: Stored = { notes: {}, finished: {} };

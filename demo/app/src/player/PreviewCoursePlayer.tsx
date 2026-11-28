@@ -5,7 +5,10 @@
 //      (reply_choice, open_response, word_forms, recap, dialogue.listen_first; forks of the notice,
 //      answer, reorder and guided-exchange screens); see ../proposed-screens/README.md;
 //   3. needsAnswer knows the proposed answer screens;
-//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage.
+//   4. an optional onScreenChange callback tells the reviewer drawer which screen is on stage;
+//   5. proposed groups (ENG-02/03): a "set" group of language cards plays as one page (each card is
+//      still reported as viewed), a "sequence" group shows its answer screens one at a time in a
+//      shared frame; and the proposed matching screen (ENG-04).
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -59,6 +62,9 @@ import { AnswerScreenPlus } from '../proposed-screens/AnswerScreenPlus';
 import { ReorderPlus } from '../proposed-screens/ReorderPlus';
 import { GuidedExchangePlus } from '../proposed-screens/GuidedExchangePlus';
 import { NoticePlus, type NoticePlusScreen } from '../proposed-screens/NoticePlus';
+import { MatchingView } from '../proposed-screens/MatchingView';
+import { GroupFrame, GroupSetView, groupRange } from '../proposed-screens/Groups';
+import { LanguageCardPlus, PhraseSetPlus, type LanguageCardPlusScreen, type PhraseSetPlusScreen } from '../proposed-screens/TeachingPlus';
 import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
 
 // PREVIEW: the summary type is the app's own (CompletionView imports it from there).
@@ -77,6 +83,7 @@ const needsAnswer = (screen: PreviewScreenPayload | undefined, scenarios: Map<st
     // PREVIEW: proposed answer screens
     screen.type === 'reply_choice' ||
     screen.type === 'open_response' ||
+    screen.type === 'matching' ||
     (screen.type === 'ai_conversation' && scenarios.has(screen.scenario_id)) ||
     (screen.type === 'notice' && !!screen.check) ||
     (screen.type === 'comparison' && !!screen.check));
@@ -174,6 +181,10 @@ export const PreviewCoursePlayer: React.FC<{
     onScreenChange?.(stageScreen?.id ?? null);
   }, [stageScreen?.id, onScreenChange]);
   const waiting = (phase.kind === 'screens' || phase.kind === 'retry') && needsAnswer(stageScreen, scenarioById) && !!stageItem && !(stageItem._id in answers);
+  // PREVIEW: the group around the screen on stage (only in the normal flow, not in a targeted retry).
+  const payloads = useMemo(() => items.map(payloadOf), [items]);
+  const stageGroup = phase.kind === 'screens' ? groupRange(payloads, index) : null;
+  const setGroup = stageGroup?.group.mode === 'set' ? stageGroup : null;
 
   const markAnswered = (firstTryCorrect: boolean) => {
     if (!stageItem) return;
@@ -297,11 +308,15 @@ export const PreviewCoursePlayer: React.FC<{
         showResult();
         break;
       case 'screens': {
-        const item = items[index];
-        if (item) onReview(item, needsAnswer(payloadOf(item), scenarioById) ? (answers[item._id] ?? false) : null);
+        // PREVIEW: a "set" group is one page: every card in it is reported as viewed, then move past it.
+        const last = setGroup ? setGroup.end : index;
+        for (let i = index; i <= last; i++) {
+          const item = items[i];
+          if (item) onReview(item, needsAnswer(payloadOf(item), scenarioById) ? (answers[item._id] ?? false) : null);
+        }
         setLastOutcome(null);
-        if (index < items.length - 1) {
-          setIndex(index + 1);
+        if (last < items.length - 1) {
+          setIndex(last + 1);
         } else if (isCheckpoint) {
           const scored = showResult();
           finish(!!scored && scored.state !== 'not_yet');
@@ -418,15 +433,32 @@ export const PreviewCoursePlayer: React.FC<{
             key={phase.kind === 'retry' ? `retry-${phase.attempt}-${stageItem._id}` : stageItem._id}
             screenDocId={(stageItem.content as LessonScreenDoc | null | undefined)?._id ?? ''}
           >
-            <ScreenView
-              screen={stageScreen}
-              scenarios={scenarioById}
-              helpPhrases={helpPhrases}
-              assessment={isCheckpoint}
-              conversationRetry={conversationRetry}
-              onConversationReport={recordConversation}
-              onResolved={markAnswered}
-            />
+            {/* PREVIEW: proposed groups (set: one page; sequence: shared frame). */}
+            {setGroup ? (
+              <GroupSetView group={setGroup.group} screens={payloads.slice(setGroup.start, setGroup.end + 1).filter((p): p is PreviewScreenPayload => !!p)} />
+            ) : (
+              (() => {
+                const view = (
+                  <ScreenView
+                    screen={stageScreen}
+                    scenarios={scenarioById}
+                    helpPhrases={helpPhrases}
+                    assessment={isCheckpoint}
+                    conversationRetry={conversationRetry}
+                    onConversationReport={recordConversation}
+                    onResolved={markAnswered}
+                    inSequence={stageGroup?.group.mode === 'sequence'}
+                  />
+                );
+                return stageGroup?.group.mode === 'sequence' ? (
+                  <GroupFrame group={stageGroup.group} position={index - stageGroup.start} total={stageGroup.end - stageGroup.start + 1}>
+                    {view}
+                  </GroupFrame>
+                ) : (
+                  view
+                );
+              })()
+            )}
           </LessonAudioProvider>
         )}
       </main>
@@ -465,7 +497,9 @@ const ScreenView: React.FC<{
   conversationRetry: { startAt: number; learner: LearnerDetails } | null;
   onConversationReport: (turns: TurnReport[], learner: LearnerDetails) => void;
   onResolved: (firstTryCorrect: boolean) => void;
-}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved }) => {
+  /** PREVIEW: the screen is inside a "sequence" group (the frame carries the heading). */
+  inSequence?: boolean;
+}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false }) => {
   if (!screen) return <PendingScreenView screen={null} />;
   switch (screen.type) {
     case 'lesson_opening':
@@ -473,9 +507,11 @@ const ScreenView: React.FC<{
     case 'situation':
       return <SituationView screen={screen} />;
     case 'language_card':
-      return <LanguageCardView screen={screen} />;
+      // PREVIEW: fork when the card marks parts of the target or example (proposed highlight).
+      return (screen as LanguageCardPlusScreen).target.highlight || (screen as LanguageCardPlusScreen).example?.highlight ? <LanguageCardPlus screen={screen as LanguageCardPlusScreen} /> : <LanguageCardView screen={screen} />;
     case 'phrase_set':
-      return <PhraseSetView screen={screen} />;
+      // PREVIEW: fork when the first phrase is the one to learn (proposed lead_first).
+      return (screen as PhraseSetPlusScreen).lead_first ? <PhraseSetPlus screen={screen as PhraseSetPlusScreen} /> : <PhraseSetView screen={screen} />;
     case 'notice':
       // PREVIEW: fork with optional example labels.
       return <NoticePlus screen={screen as NoticePlusScreen} onResolved={onResolved} />;
@@ -498,7 +534,7 @@ const ScreenView: React.FC<{
     case 'text_input':
     case 'pronunciation':
       // PREVIEW: fork with fill-in completion and honest speaking/typing notes.
-      return <AnswerScreenPlus screen={screen} onResolved={onResolved} />;
+      return <AnswerScreenPlus screen={screen} onResolved={onResolved} inSequence={inSequence} />;
     case 'dialogue':
       // PREVIEW: listen_first variant; falls back to the app's DialogueView.
       return 'listen_first' in screen && screen.listen_first ? <ListenFirstDialogueView screen={screen as ListenFirstDialogueScreen} /> : <DialogueView screen={screen} />;
@@ -533,6 +569,8 @@ const ScreenView: React.FC<{
       return <WordFormsView screen={screen} />;
     case 'recap':
       return <RecapView screen={screen} />;
+    case 'matching':
+      return <MatchingView screen={screen} onResolved={onResolved} />;
     default:
       return <PendingScreenView screen={screen as Parameters<typeof PendingScreenView>[0]['screen']} />;
   }

@@ -7,6 +7,8 @@ Updated 27 Oct 2026. Earlier queues are in `history/2026-10-27-before-consolidat
 1. **Owner review of B1-C04 R4.** Play it in `demo/index.html` and collect notes from the reviewer drawer (Export notes). Revise the chapter from that feedback.
    Files: `levels/b1/02-pilots/ch04-talking-about-progress-and-achievements/data/*.json`. After editing, run `source/render_lesson_script.py` and `tools/validate_with_app.ts` (with `source/answer_tests_r4.json`), then rebuild the preview.
 
+2a. **A1 pilots: owner review of the refinement** (`review-packs/A1-C01-L01.zip`, `review-packs/A1-C02-L01.zip`). The direction is approved. Next is main-app integration (`plans/ENGINE_IMPROVEMENTS_FOR_APP.md`), not another preview redesign. Don't apply the new pattern to other lessons until the owner says so.
+
 ## Next, after the owner's feedback on C04
 
 2. **B1 C01–C03 rebuild in the approved pattern.** C01-L02 is a good base. Keep the IDs, back up first, and give each chapter its own story. Validate each chapter, add answer tests, then rebuild the preview.
