@@ -27,11 +27,27 @@ export const answerFor = (spec) => modelInFeedback(spec.feedback_no_match) ?? (s
 export const launchBrowser = () => chromium.launch().catch(() => chromium.launch({ executablePath: '/usr/bin/google-chrome' }));
 
 /**
+ * Google Fonts with a short time limit: without a network (or with a slow DNS) the font request
+ * could hold the page's load event for 30 s; then the page uses its fallback fonts instead.
+ */
+export async function guardFonts(context) {
+  await context.route(/fonts\.(googleapis|gstatic)\.com/, async (route) => {
+    try {
+      const response = await route.fetch({ timeout: 3000 });
+      await route.fulfill({ response });
+    } catch {
+      await route.abort();
+    }
+  });
+}
+
+/**
  * A fresh phone-sized page on the built preview, in its own context (so long runs don't pile up
  * memory). Speech is stubbed so audio flows finish. Close it with `page.context().close()`.
  */
 export async function newPreviewPage(browser, demoDir, { width = 390, height = 844, colorScheme = 'light', scale = 1 } = {}) {
   const context = await browser.newContext({ viewport: { width, height }, colorScheme, deviceScaleFactor: scale, acceptDownloads: true });
+  await guardFonts(context);
   const page = await context.newPage();
   await page.addInitScript(() => {
     Object.defineProperty(window, 'speechSynthesis', {
@@ -61,7 +77,35 @@ export async function typeAnswer(page, text) {
 export const isInteractive = (s) =>
   ['choice', 'reply_choice', 'reorder', 'text_input', 'speaking', 'pronunciation', 'open_response', 'guided_exchange', 'ai_conversation', 'matching'].includes(s.type) ||
   !!s.check ||
-  (s.type === 'dialogue' && !!s.listen_first);
+  (s.type === 'dialogue' && !!s.listen_first) ||
+  isPresentationStep(s);
+
+/** LX audit: presentation screens with steps (every scene / model must be visited); never answers. */
+export const isPresentationStep = (s) => (s.type === 'scene_sequence' && s.scenes.length > 1) || (s.type === 'pattern_explorer' && s.models.length > 1);
+
+/**
+ * Visits every step of a scene_sequence (footer "Next scene") or pattern_explorer (each model card).
+ * `onStep(id)` runs on each step before moving on (e.g. a screenshot per scene).
+ */
+export async function visitSteps(page, s, onStep = async () => {}) {
+  if (s.type === 'scene_sequence') {
+    for (const [i, scene] of s.scenes.entries()) {
+      await page.locator(`[data-scene="${scene.id}"]`).waitFor({ timeout: 5000 });
+      await onStep(scene.id);
+      if (i < s.scenes.length - 1) {
+        await cta(page).click();
+        await wait(page, 250);
+      }
+    }
+  } else if (s.type === 'pattern_explorer') {
+    for (const model of s.models) {
+      await page.locator(`[data-model="${model.id}"]`).click();
+      await page.locator(`[data-model-panel="${model.id}"]`).waitFor({ timeout: 5000 });
+      await wait(page, 250); // let the card's border transition finish before any screenshot
+      await onStep(model.id);
+    }
+  }
+}
 
 /** Does the screen's task as a good learner would. */
 export async function answerScreen(page, lesson, s) {
@@ -98,6 +142,8 @@ export async function answerScreen(page, lesson, s) {
       await page.getByText(/your turn/i).last().waitFor({ timeout: 8000 });
       await typeAnswer(page, answerFor(t.learner));
     }
+  } else if (isPresentationStep(s)) {
+    await visitSteps(page, s);
   } else if (s.type === 'dialogue' && s.listen_first) {
     await page.getByRole('button', { name: /play conversation/i }).click();
     await wait(page, 800);

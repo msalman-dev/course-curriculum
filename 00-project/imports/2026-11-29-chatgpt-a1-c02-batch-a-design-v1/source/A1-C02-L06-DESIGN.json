@@ -1,0 +1,1165 @@
+{
+  "status": "design specification; not import-ready lc-lesson JSON",
+  "architecture": {
+    "id": "A1-C02-L06",
+    "position": 3,
+    "title": "Talking About Your Role",
+    "architecture_decision": "KEEP + IMPROVE",
+    "review_decision": "KEEP + IMPROVE",
+    "can_do": "State your role and identity and understand someone else’s stated role.",
+    "core_words": [
+      "person",
+      "student",
+      "teacher",
+      "class",
+      "new",
+      "here"
+    ],
+    "core_word_ids": [
+      "EMP-A1-U01-LX-0044",
+      "EMP-A1-U01-LX-0046",
+      "EMP-A1-U01-LX-0047",
+      "EMP-A1-U01-LX-0063",
+      "EMP-A1-U01-LX-0097",
+      "EMP-A1-U01-LX-0141"
+    ],
+    "new_or_developed_chunks": [
+      "I'm a student.",
+      "I'm a teacher.",
+      "I'm new here.",
+      "You're a student.",
+      "You're [name]."
+    ],
+    "supporting_chunks": [],
+    "grammar_ids": [
+      "EMP-A1-U01-GR-006",
+      "EMP-A1-U01-GR-029"
+    ],
+    "sentence_pattern_ids": [
+      "EMP-A1-U01-SP-005",
+      "EMP-A1-U01-SP-008"
+    ],
+    "functional_ids": [],
+    "communicative_function_ids": [],
+    "competency_ids": [
+      "LC-A1-U01-COMP-06",
+      "LC-A1-U01-COMP-14",
+      "LC-A1-U01-COMP-15",
+      "LC-A1-U01-COMP-18",
+      "LC-A1-U01-COMP-16"
+    ],
+    "prerequisites": [
+      "A1-C02-L02"
+    ],
+    "approved_activity_sequence": [
+      "Teach student/teacher, a + role and I am/you are",
+      "Contextualise person/class/new/here",
+      "Recognise and retrieve role vocabulary",
+      "Listen for roles, write two short personal facts",
+      "State and understand roles"
+    ],
+    "recycling_from_architecture": "L01–02 origin; C01 greetings.",
+    "approved_refinement": "Rename Talking About Your Role. Prioritize student/teacher, a + singular role, I am/you are; person/class/new/here explicitly introduced through context, then recalled in later practice.",
+    "design_anchor": "First day in class",
+    "proposed_learning_experience": "Show teacher/student roles with visible labels and actions, two-person introduction, compare I am / you are from speaker and addressee viewpoints. Teach person, class, new, here explicitly in small contextual examples with meaning/audio, interleave retrieval; listen for role and write two facts.",
+    "boundary_and_risk": "Do not turn into professions list or full article lesson. A student/a teacher is bounded. All six lexical targets must get independent cue recall; not only the two roles. No third-person required yet.",
+    "exit_evidence_design": "Say own role; understand another speaker’s role from new audio; compose name + role or origin + role in controlled writing.",
+    "capability_dependency": "Existing scene presentation, role cues, audio choice, pattern explorer (pending Batch A verification).",
+    "status": "design_proposal_not_authored"
+  },
+  "learner_promise": "Tell someone your role and understand theirs.",
+  "productive_chunks": [
+    "I'm a student.",
+    "I'm a teacher.",
+    "I'm new here.",
+    "You're a student.",
+    "You're [name]."
+  ],
+  "supporting_language": [
+    "I am a student/teacher.",
+    "You are a student/teacher.",
+    "You are [name].",
+    "You’re a teacher."
+  ],
+  "exposure_or_bounded_task_language": [
+    "a person, a class, a new student, I’m here: bounded examples, no general article/plural rules."
+  ],
+  "recycled_language": [
+    "A1-C02-L01/L02: origin; country names",
+    "A1-C01-L01/L02: greetings, names, Nice to meet you"
+  ],
+  "completion_recap": [
+    "I'm a student.",
+    "I'm a teacher.",
+    "I'm new here.",
+    "You're a student."
+  ],
+  "activities": [
+    {
+      "id": "A1-C02-L06-S01",
+      "proposed_type": "lesson_opening",
+      "title": "Talking About Your Role",
+      "scored": false,
+      "prompt": "Tell someone your role and understand theirs.",
+      "objective": "State your role and identity and understand someone else’s stated role.",
+      "optional_ar": "عرّف بدورك وافهم دور الشخص الآخر."
+    },
+    {
+      "id": "A1-C02-L06-S02",
+      "proposed_type": "situation",
+      "title": "First day in class",
+      "scored": false,
+      "context": "First day in class. Maya: student. Alex: teacher.",
+      "optional_ar": "شخصان يتعارفان في فصل دراسي. مايا طالبة وأليكس معلّم.",
+      "lines": [
+        {
+          "text": "Hi. I’m Maya. I’m a student.",
+          "audio": {
+            "text": "Hi. I’m Maya. I’m a student.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "text": "Hello. I’m Alex. I’m a teacher.",
+          "audio": {
+            "text": "Hello. I’m Alex. I’m a teacher.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "evidence": "contextual presentation, not assessment",
+      "asset": "classroom"
+    },
+    {
+      "id": "A1-C02-L06-S03",
+      "proposed_type": "language_card",
+      "title": "student",
+      "scored": false,
+      "target": {
+        "text": "student",
+        "audio": {
+          "text": "student",
+          "speaker": "maya"
+        }
+      },
+      "required_meaning": "طالب / طالبة",
+      "example": {
+        "text": "I'm a student.",
+        "audio": {
+          "text": "I'm a student.",
+          "speaker": "maya"
+        }
+      },
+      "group": {
+        "id": "roles",
+        "title": "Two roles",
+        "mode": "set"
+      },
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "student-class"
+    },
+    {
+      "id": "A1-C02-L06-S04",
+      "proposed_type": "language_card",
+      "title": "teacher",
+      "scored": false,
+      "target": {
+        "text": "teacher",
+        "audio": {
+          "text": "teacher",
+          "speaker": "alex"
+        }
+      },
+      "required_meaning": "معلّم / معلّمة",
+      "example": {
+        "text": "I'm a teacher.",
+        "audio": {
+          "text": "I'm a teacher.",
+          "speaker": "alex"
+        }
+      },
+      "group": {
+        "id": "roles",
+        "title": "Two roles",
+        "mode": "set"
+      },
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "teacher-class"
+    },
+    {
+      "id": "A1-C02-L06-S05",
+      "proposed_type": "matching",
+      "title": "Match the roles",
+      "scored": false,
+      "prompt": "Match each word to its meaning.",
+      "optional_ar": "صِل كل كلمة بمعناها.",
+      "pairs": [
+        {
+          "left": {
+            "text": "student",
+            "audio": {
+              "text": "student",
+              "speaker": "narrator"
+            }
+          },
+          "right": "طالب / طالبة",
+          "right_lang": "ar"
+        },
+        {
+          "left": {
+            "text": "teacher",
+            "audio": {
+              "text": "teacher",
+              "speaker": "narrator"
+            }
+          },
+          "right": "معلّم / معلّمة",
+          "right_lang": "ar"
+        }
+      ],
+      "feedback_success": "Well done!",
+      "feedback_retry": "Try the remaining pairs again.",
+      "evidence": "recognition only; one first-check result, no duplicate pairs"
+    },
+    {
+      "id": "A1-C02-L06-S06",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "teacher"
+      ],
+      "near_misses": [
+        {
+          "pattern": "معلّم / معلّمة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "معلّم",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "معلّمة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "student",
+          "feedback": "Try teacher."
+        }
+      ],
+      "feedback_no_match": "The word is teacher. Say it again.",
+      "feedback_success": "Correct! teacher.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "معلّم / معلّمة",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "role-recall",
+        "title": "Remember the roles",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S07",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "student"
+      ],
+      "near_misses": [
+        {
+          "pattern": "طالب / طالبة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "طالب",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "طالبة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "teacher",
+          "feedback": "Try student."
+        }
+      ],
+      "feedback_no_match": "The word is student. Say it again.",
+      "feedback_success": "Correct! student.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "طالب / طالبة",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "role-recall",
+        "title": "Remember the roles",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S08",
+      "proposed_type": "notice",
+      "title": "A role in a sentence",
+      "scored": false,
+      "models": [
+        {
+          "text": "I'm Maya.",
+          "audio": {
+            "text": "I'm Maya.",
+            "speaker": "maya"
+          },
+          "label": "Name"
+        },
+        {
+          "text": "I'm a student.",
+          "audio": {
+            "text": "I'm a student.",
+            "speaker": "maya"
+          },
+          "label": "Role"
+        },
+        {
+          "text": "I'm a teacher.",
+          "audio": {
+            "text": "I'm a teacher.",
+            "speaker": "alex"
+          },
+          "label": "Role"
+        }
+      ],
+      "explanation": "Use a before student or teacher. Not before a name.",
+      "optional_ar": "نضع أداة التنكير قبل اسم الدور، لا قبل اسم الشخص.",
+      "evidence": "noticing, not assessed",
+      "highlight": [
+        "a student",
+        "a teacher"
+      ]
+    },
+    {
+      "id": "A1-C02-L06-S09",
+      "proposed_type": "speaking",
+      "title": "Your role",
+      "scored": false,
+      "prompt": "Say your role.",
+      "accepted": [
+        "I'm a teacher.",
+        "I am a teacher."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm teacher.",
+          "feedback": "Use a before teacher."
+        },
+        {
+          "pattern": "I'm a student.",
+          "feedback": "Check your role: teacher."
+        }
+      ],
+      "feedback_no_match": "Say: I'm a teacher.",
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "role_facts": [
+        {
+          "label": "Role",
+          "value": "Teacher"
+        }
+      ],
+      "optional_ar": "اذكر دورك.",
+      "support_level": "S1"
+    },
+    {
+      "id": "A1-C02-L06-S10",
+      "proposed_type": "language_card",
+      "title": "person",
+      "scored": false,
+      "target": {
+        "text": "person",
+        "audio": {
+          "text": "person",
+          "speaker": "narrator"
+        }
+      },
+      "required_meaning": "شخص",
+      "example": {
+        "text": "A person.",
+        "audio": {
+          "text": "A person.",
+          "speaker": "narrator"
+        }
+      },
+      "group": null,
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "one-person"
+    },
+    {
+      "id": "A1-C02-L06-S11",
+      "proposed_type": "language_card",
+      "title": "class",
+      "scored": false,
+      "target": {
+        "text": "class",
+        "audio": {
+          "text": "class",
+          "speaker": "narrator"
+        }
+      },
+      "required_meaning": "فصل دراسي",
+      "example": {
+        "text": "A class.",
+        "audio": {
+          "text": "A class.",
+          "speaker": "narrator"
+        }
+      },
+      "group": null,
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "classroom"
+    },
+    {
+      "id": "A1-C02-L06-S12",
+      "proposed_type": "matching",
+      "title": "Match the words",
+      "scored": false,
+      "prompt": "Match each word to its meaning.",
+      "optional_ar": "صِل كل كلمة بمعناها.",
+      "pairs": [
+        {
+          "left": {
+            "text": "person",
+            "audio": {
+              "text": "person",
+              "speaker": "narrator"
+            }
+          },
+          "right": "شخص",
+          "right_lang": "ar"
+        },
+        {
+          "left": {
+            "text": "class",
+            "audio": {
+              "text": "class",
+              "speaker": "narrator"
+            }
+          },
+          "right": "فصل دراسي",
+          "right_lang": "ar"
+        }
+      ],
+      "feedback_success": "Well done!",
+      "feedback_retry": "Try the remaining pairs again.",
+      "evidence": "recognition only; one first-check result, no duplicate pairs"
+    },
+    {
+      "id": "A1-C02-L06-S13",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "class"
+      ],
+      "near_misses": [
+        {
+          "pattern": "فصل دراسي",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "person",
+          "feedback": "Try class."
+        }
+      ],
+      "feedback_no_match": "The word is class. Say it again.",
+      "feedback_success": "Correct! class.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "فصل دراسي",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "class-recall",
+        "title": "Remember the words",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S14",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "person"
+      ],
+      "near_misses": [
+        {
+          "pattern": "شخص",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "class",
+          "feedback": "Try person."
+        }
+      ],
+      "feedback_no_match": "The word is person. Say it again.",
+      "feedback_success": "Correct! person.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "شخص",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "class-recall",
+        "title": "Remember the words",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S15",
+      "proposed_type": "language_card",
+      "title": "new",
+      "scored": false,
+      "target": {
+        "text": "new",
+        "audio": {
+          "text": "new",
+          "speaker": "narrator"
+        }
+      },
+      "required_meaning": "جديد / جديدة",
+      "example": {
+        "text": "A new student.",
+        "audio": {
+          "text": "A new student.",
+          "speaker": "narrator"
+        }
+      },
+      "group": {
+        "id": "new-here",
+        "title": "At the centre",
+        "mode": "set"
+      },
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "new-student-badge"
+    },
+    {
+      "id": "A1-C02-L06-S16",
+      "proposed_type": "language_card",
+      "title": "here",
+      "scored": false,
+      "target": {
+        "text": "here",
+        "audio": {
+          "text": "here",
+          "speaker": "mia"
+        }
+      },
+      "required_meaning": "هنا",
+      "example": {
+        "text": "I'm here.",
+        "audio": {
+          "text": "I'm here.",
+          "speaker": "mia"
+        }
+      },
+      "group": {
+        "id": "new-here",
+        "title": "At the centre",
+        "mode": "set"
+      },
+      "aliases": [],
+      "evidence": "explicit lexical teaching",
+      "asset": "here-marker"
+    },
+    {
+      "id": "A1-C02-L06-S17",
+      "proposed_type": "notice",
+      "title": "First day",
+      "scored": false,
+      "models": [
+        {
+          "text": "I'm new here.",
+          "audio": {
+            "text": "I'm new here.",
+            "speaker": "mia"
+          },
+          "label": "New here"
+        },
+        {
+          "text": "I'm here.",
+          "audio": {
+            "text": "I'm here.",
+            "speaker": "mia"
+          },
+          "label": "Here"
+        }
+      ],
+      "explanation": "New here means this is a new place or group for you.",
+      "optional_ar": "تُستخدم العبارة عندما تكون جديدًا في المكان أو المجموعة.",
+      "evidence": "noticing, not assessed",
+      "highlight": [
+        "new",
+        "here"
+      ]
+    },
+    {
+      "id": "A1-C02-L06-S18",
+      "proposed_type": "matching",
+      "title": "Match the words",
+      "scored": false,
+      "prompt": "Match each word to its meaning.",
+      "optional_ar": "صِل كل كلمة بمعناها.",
+      "pairs": [
+        {
+          "left": {
+            "text": "new",
+            "audio": {
+              "text": "new",
+              "speaker": "narrator"
+            }
+          },
+          "right": "جديد / جديدة",
+          "right_lang": "ar"
+        },
+        {
+          "left": {
+            "text": "here",
+            "audio": {
+              "text": "here",
+              "speaker": "narrator"
+            }
+          },
+          "right": "هنا",
+          "right_lang": "ar"
+        }
+      ],
+      "feedback_success": "Well done!",
+      "feedback_retry": "Try the remaining pairs again.",
+      "evidence": "recognition only; one first-check result, no duplicate pairs"
+    },
+    {
+      "id": "A1-C02-L06-S19",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "here"
+      ],
+      "near_misses": [
+        {
+          "pattern": "هنا",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "new",
+          "feedback": "Try here."
+        }
+      ],
+      "feedback_no_match": "The word is here. Say it again.",
+      "feedback_success": "Correct! here.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "هنا",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "new-recall",
+        "title": "Remember the words",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S20",
+      "proposed_type": "speaking",
+      "title": "Remember the word",
+      "scored": false,
+      "prompt": "Say it in English.",
+      "accepted": [
+        "new"
+      ],
+      "near_misses": [
+        {
+          "pattern": "جديد / جديدة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "جديد",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "جديدة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "here",
+          "feedback": "Try new."
+        }
+      ],
+      "feedback_no_match": "The word is new. Say it again.",
+      "feedback_success": "Correct! new.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "cue": {
+        "text": "جديد / جديدة",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "new-recall",
+        "title": "Remember the words",
+        "mode": "sequence"
+      },
+      "support_level": "S0",
+      "optional_ar": "قلها بالإنجليزية.",
+      "evidence": "cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L06-S21",
+      "proposed_type": "pattern_explorer",
+      "title": "I or you?",
+      "scored": false,
+      "prompt": "Change the speaker.",
+      "optional_ar": "غيّر المتحدث.",
+      "models": [
+        {
+          "id": "maya",
+          "speaker": "maya",
+          "addressee": "alex",
+          "facts": {
+            "Speaker": "Maya",
+            "Role": "Student"
+          },
+          "text": "I'm a student.",
+          "audio": {
+            "text": "I'm a student.",
+            "speaker": "maya"
+          },
+          "meaning": "أنا طالبة.",
+          "highlight": [
+            "I'm"
+          ]
+        },
+        {
+          "id": "alex",
+          "speaker": "alex",
+          "addressee": "maya",
+          "facts": {
+            "Speaker": "Alex",
+            "Speaking to": "Maya"
+          },
+          "text": "You're a student.",
+          "audio": {
+            "text": "You're a student.",
+            "speaker": "alex"
+          },
+          "meaning": "أنتِ طالبة.",
+          "highlight": [
+            "You're"
+          ]
+        }
+      ],
+      "contrast": [
+        {
+          "label": "I am / I’m",
+          "text": "I am a student.",
+          "audio": {
+            "text": "I am a student.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "You are / You’re",
+          "text": "You are a student.",
+          "audio": {
+            "text": "You are a student.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "label": "Name",
+          "text": "You're Maya.",
+          "audio": {
+            "text": "You're Maya.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "asset": "perspective-pair",
+      "evidence": "speaker/addressee contrast; authored variants, no generated dialogue"
+    },
+    {
+      "id": "A1-C02-L06-S22",
+      "proposed_type": "choice",
+      "title": "Who says it?",
+      "scored": false,
+      "prompt": "Alex speaks to Maya. Tell Maya her role.",
+      "optional_ar": "أليكس يخاطب مايا. اختر الجملة التي يذكر فيها دورها.",
+      "options": [
+        {
+          "text": "I'm a student.",
+          "correct": false,
+          "feedback": "I refers to Alex, the speaker."
+        },
+        {
+          "text": "You're a student.",
+          "correct": true,
+          "feedback": "Yes. You refers to Maya."
+        },
+        {
+          "text": "You're a teacher.",
+          "correct": false,
+          "feedback": "Maya is the student."
+        }
+      ],
+      "stimulus": {
+        "text": "Maya: student\nAlex: teacher"
+      },
+      "evidence": "perspective recognition"
+    },
+    {
+      "id": "A1-C02-L06-S23",
+      "proposed_type": "speaking",
+      "title": "Say who you are",
+      "scored": false,
+      "prompt": "Tell Maya you are new here.",
+      "accepted": [
+        "I'm new here.",
+        "I am new here."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm here.",
+          "feedback": "Add new."
+        },
+        {
+          "pattern": "I'm new.",
+          "feedback": "Add here."
+        }
+      ],
+      "feedback_no_match": "Say: I'm new here.",
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "partner": {
+        "speaker": "maya",
+        "text": "Hi.",
+        "audio": {
+          "text": "Hi.",
+          "speaker": "maya"
+        }
+      },
+      "optional_ar": "أخبر مايا أنك جديد هنا.",
+      "support_level": "S0"
+    },
+    {
+      "id": "A1-C02-L06-S24",
+      "proposed_type": "speaking",
+      "title": "Speak to the student",
+      "scored": false,
+      "prompt": "Tell Leo he is the student.",
+      "accepted": [
+        "You're a student.",
+        "You are a student."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm a student.",
+          "feedback": "Use you when speaking to Leo."
+        },
+        {
+          "pattern": "You're student.",
+          "feedback": "Use a before student."
+        }
+      ],
+      "feedback_no_match": "Say: You're a student.",
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "role_facts": [
+        {
+          "label": "Leo",
+          "value": "Student"
+        }
+      ],
+      "optional_ar": "خاطب ليو وأخبره بأنه الطالب.",
+      "support_level": "S1"
+    },
+    {
+      "id": "A1-C02-L06-S29",
+      "proposed_type": "speaking",
+      "title": "Check the visitor’s name",
+      "scored": false,
+      "prompt": "You recognise the visitor. Say his name using You.",
+      "accepted": [
+        "You're Leo.",
+        "You are Leo."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Leo.",
+          "feedback": "Speak to Leo. Use you."
+        },
+        {
+          "pattern": "You're Maya.",
+          "feedback": "The name on the card is Leo."
+        }
+      ],
+      "feedback_no_match": "Say: You're Leo.",
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "role_facts": [
+        {
+          "label": "Visitor name",
+          "value": "Leo"
+        }
+      ],
+      "partner": {
+        "speaker": "leo",
+        "text": "Hi.",
+        "audio": {
+          "text": "Hi.",
+          "speaker": "leo"
+        }
+      },
+      "optional_ar": "أنت تعرف هذا الزائر. خاطبه واذكر اسمه.",
+      "support_level": "S1"
+    },
+    {
+      "id": "A1-C02-L06-S25",
+      "proposed_type": "choice",
+      "title": "Listen for a role",
+      "scored": false,
+      "prompt": "What is the speaker’s role?",
+      "optional_ar": "استمع وحدد الدور.",
+      "options": [
+        {
+          "text": "Student",
+          "correct": false,
+          "feedback": "Listen to the last sentence."
+        },
+        {
+          "text": "Teacher",
+          "correct": true,
+          "feedback": "Yes, a teacher."
+        },
+        {
+          "text": "Name: Mia",
+          "correct": false,
+          "feedback": "Mia is the name, not the role."
+        }
+      ],
+      "stimulus": {
+        "audio": {
+          "text": "Hello. My name's Mia. I'm a teacher.",
+          "speaker": "mia"
+        }
+      },
+      "transcript_after": true,
+      "evidence": "fresh audio comprehension; no transcript or identity clue before response"
+    },
+    {
+      "id": "A1-C02-L06-S26",
+      "proposed_type": "text_input",
+      "title": "Write two facts",
+      "scored": false,
+      "prompt": "Give your name and role in two short sentences.",
+      "accepted": [
+        "I'm Leo. I'm a student.",
+        "I am Leo. I am a student.",
+        "My name is Leo. I'm a student.",
+        "My name's Leo. I'm a student.",
+        "I'm Leo. I am a student.",
+        "I am Leo. I'm a student.",
+        "My name is Leo. I am a student.",
+        "My name's Leo. I am a student."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm Leo.",
+          "feedback": "Good. Add your role."
+        },
+        {
+          "pattern": "I'm a student.",
+          "feedback": "Good. Add your name."
+        },
+        {
+          "pattern": "I'm Leo. I'm student.",
+          "feedback": "Use a before student."
+        }
+      ],
+      "feedback_no_match": "Write: I'm Leo. I'm a student.",
+      "feedback_success": "Well done! Check capitals and full stops.",
+      "allow_retry": true,
+      "text_fallback": false,
+      "cue": {
+        "text": "Name: Leo\nRole: Student",
+        "lang": "en"
+      },
+      "optional_ar": "اكتب اسمك ودورك في جملتين قصيرتين.",
+      "support_level": "S1",
+      "evidence": "controlled writing, not strict orthography"
+    },
+    {
+      "id": "A1-C02-L06-S27",
+      "proposed_type": "guided_exchange",
+      "title": "Meet your teacher",
+      "scored": false,
+      "goal": "Give your name and role, say you are new here, then respond politely.",
+      "optional_ar": "اذكر اسمك ودورك، ثم أخبره أنك جديد هنا. رد على عبارة التعارف.",
+      "context": "Fixed first-day classroom role-play.",
+      "role_facts": [
+        {
+          "label": "Name",
+          "value": "Mia"
+        },
+        {
+          "label": "Role",
+          "value": "Student"
+        }
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Hello. What’s your name?",
+          "audio": {
+            "text": "Hello. What’s your name?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name and role",
+            "required": true,
+            "accepted": [
+              "I'm Mia. I'm a student.",
+              "I am Mia. I am a student.",
+              "My name is Mia. I'm a student.",
+              "My name's Mia. I'm a student.",
+              "I'm Mia. I am a student.",
+              "I am Mia. I'm a student.",
+              "My name is Mia. I am a student.",
+              "My name's Mia. I am a student."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm Mia.",
+                "feedback": "Good. Now give your role."
+              },
+              {
+                "pattern": "I'm a student.",
+                "feedback": "Good. Give your name too."
+              }
+            ],
+            "feedback_no_match": "Say: I'm Mia. I'm a student."
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "You're a student. I'm a teacher.",
+          "audio": {
+            "text": "You're a student. I'm a teacher.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say new here",
+            "required": true,
+            "accepted": [
+              "I'm new here.",
+              "I am new here."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm new.",
+                "feedback": "Add here."
+              }
+            ],
+            "feedback_no_match": "Say: I'm new here."
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "social response",
+            "required": true,
+            "accepted": [
+              "Nice to meet you, too.",
+              "Nice to meet you.",
+              "You too."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Nice to meet",
+                "feedback": "Finish the expression: Nice to meet you."
+              }
+            ],
+            "feedback_no_match": "Say: Nice to meet you, too."
+          }
+        }
+      ],
+      "feedback_success": "You practised the conversation.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "evidence": "required communicative moves; skipped turns not success evidence"
+    },
+    {
+      "id": "A1-C02-L06-S28",
+      "proposed_type": "recap",
+      "title": "Remember",
+      "scored": false,
+      "lines": [
+        "I'm a student.",
+        "I'm a teacher.",
+        "I'm new here.",
+        "You're a student."
+      ],
+      "evidence": "review only"
+    }
+  ],
+  "counts": {
+    "authored_screens": 29,
+    "logical_containers": 24,
+    "response_screens": 17
+  },
+  "estimated_minutes": "provisional; measure in preview and learner trial"
+}

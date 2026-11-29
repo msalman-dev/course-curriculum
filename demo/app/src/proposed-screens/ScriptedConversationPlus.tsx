@@ -4,6 +4,16 @@
 //      hideable chips in the "Your turn" box for that turn only. Chips are hints, not buttons that answer.
 //   2. onLearnerReply: tells the host each time the learner replies (e.g. to collapse the setup).
 //   3. Honest mode note: if every reply was typed, the end says speaking wasn't checked.
+//   4. Speaker reveal (LX-03, A1-C01 Batch B): a character can be shown as "New visitor" until the
+//      authored line that introduces them starts displaying (labels and accessible names alike);
+//      `onRevealChange` tells the host which speakers are named so far. A retry that starts after
+//      the introduction shows the name from the start.
+//   5. Narrator lines are a scene divider (an optional label such as "Later"), not a chat bubble,
+//      with their own audio button.
+//   6. Per-turn instruction (owner decision 29 Nov 2026): a learner turn's optional `instruction`
+//      (with optional support text) is shown in the "Your turn" box for that turn only. It says the
+//      task, never the answer; it is not a hint and doesn't count as support. `move` stays internal.
+//   7. Short-answer guard (tools/short_answer_guard.ts).
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { classifyAnswer, matchPattern, modelAnswers, withSpelling, type Slots } from '@/lib/course/answerPattern';
@@ -15,8 +25,10 @@ import { AudioButton } from '@/components/course-player/LessonAudio';
 import { useLessonAudio } from '@/components/course-player/lessonAudioContext';
 import { useSpeakerName } from '@/components/course-player/castNames';
 import { displayLearnerLanguage, displayLearnerName, displayLearnerPlace } from '@/components/course-player/format';
-import { Feedback, PhraseChips } from '@/components/course-player/ui';
+import { Feedback, PhraseChips, RichText } from '@/components/course-player/ui';
 import { AnswerInput, type AnswerVia } from '@/components/course-player/screens/AnswerInput';
+import type { SceneDivider, SpeakerReveal } from './types';
+import { shortAnswerGuard } from '../../../../tools/short_answer_guard';
 
 // Scripted conversation runtime (D16), shared by guided exchanges, conversation practice and the
 // checkpoint conversation. Character lines play in order; each learner turn is matched against its
@@ -31,7 +43,7 @@ import { AnswerInput, type AnswerVia } from '@/components/course-player/screens/
 const PAUSE_BETWEEN_LINES_MS = 350;
 
 type Entry =
-  | { kind: 'character'; speaker: string; text: string; audio: LcAudio }
+  | { kind: 'character'; speaker: string; text: string; audio: LcAudio; at: number }
   | { kind: 'learner'; text: string; skipped: boolean };
 
 type Support = 'none' | 'retry' | 'hint' | 'model';
@@ -70,7 +82,13 @@ export const ScriptedConversationPlus: React.FC<{
   onResolved: (firstTryCorrect: boolean) => void;
   /** PREVIEW: called after each learner reply that moves the conversation on. */
   onLearnerReply?: (via: AnswerVia) => void;
-}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply }) => {
+  /** PREVIEW (LX-03): names shown only once each character's introduction line displays. */
+  reveal?: SpeakerReveal[];
+  /** PREVIEW: the speakers named so far (for a header that lists partners). */
+  onRevealChange?: (named: string[]) => void;
+  /** PREVIEW: labels for narrator scene dividers, by turn index. */
+  dividers?: SceneDivider[];
+}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply, reveal = [], onRevealChange, dividers = [] }) => {
   const t = useTranslations('lesson');
   const tp = useTranslations('lessonPreview');
   // PREVIEW: per-turn phrase help (hideable) and the way each reply was given.
@@ -118,7 +136,7 @@ export const ScriptedConversationPlus: React.FC<{
       const text = fillLearnerDetails(turn.text, learner.current);
       // Lines with the learner's name or place have no fixed audio; the server voices them with the value filled in.
       const audio = turn.audio ?? { text, speaker: turn.speaker };
-      setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio }]);
+      setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio, at: turns.indexOf(turn) }]);
       await play(audio);
       await wait(PAUSE_BETWEEN_LINES_MS);
     }
@@ -163,7 +181,9 @@ export const ScriptedConversationPlus: React.FC<{
         break;
       }
     }
-    const outcome = slots ? null : classifyAnswer(answer, spec, options);
+    // PREVIEW (owner decision 29 Nov 2026): a bare "Yes, I'm." is rejected before the matcher expands it.
+    const guard = slots ? null : shortAnswerGuard(answer);
+    const outcome = slots ? null : guard ? ({ result: 'near_miss', index: -1, feedback: tp('shortAnswerFull', { full: guard.full }), slots: {} } as const) : classifyAnswer(answer, spec, options);
     if (outcome?.result === 'accepted') slots = outcome.slots;
 
     if (slots) {
@@ -194,6 +214,17 @@ export const ScriptedConversationPlus: React.FC<{
     setMisses(missNumber);
   };
 
+  // PREVIEW (LX-03): which hidden speakers have been introduced so far.
+  const revealedAt = (rule: SpeakerReveal) => startAt > rule.at || entries.some((e) => e.kind === 'character' && e.at >= rule.at);
+  const shownName = (speaker: string): string => {
+    const rule = reveal.find((r) => r.speaker === speaker);
+    return rule && !revealedAt(rule) ? rule.before : speakerName(speaker);
+  };
+  const named = reveal.filter(revealedAt).map((r) => r.speaker).join('|');
+  useEffect(() => {
+    onRevealChange?.(named ? named.split('|') : []);
+  }, [named, onRevealChange]);
+
   const skip = () => {
     if (!currentTurn) return;
     firstTryAll.current = false;
@@ -204,11 +235,28 @@ export const ScriptedConversationPlus: React.FC<{
     <div className="space-y-5">
       <ol className="space-y-3" aria-live="polite">
         {entries.map((entry, i) =>
-          entry.kind === 'character' ? (
+          entry.kind === 'character' && entry.speaker === 'narrator' ? (
+            // PREVIEW: a scene change, not a character speaking.
+            <li key={i} data-scene-divider="" className="space-y-1.5 py-2 text-center">
+              <div className="flex items-center gap-3" aria-hidden={!dividers.find((d) => d.at === entry.at)}>
+                <span className="h-px flex-1 bg-border" />
+                {dividers.find((d) => d.at === entry.at) && (
+                  <span data-divider-label="" className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                    <RichText text={dividers.find((d) => d.at === entry.at)!.label} />
+                  </span>
+                )}
+                <span className="h-px flex-1 bg-border" />
+              </div>
+              <div className="flex items-center justify-center gap-2">
+                <AudioButton audio={entry.audio} size="sm" label={entry.text} />
+                <p data-content="" className="text-base italic text-muted-foreground">{entry.text}</p>
+              </div>
+            </li>
+          ) : entry.kind === 'character' ? (
             <li key={i} className="flex items-end gap-2">
-              <AudioButton audio={entry.audio} size="sm" label={`${speakerName(entry.speaker)}: ${entry.text}`} />
+              <AudioButton audio={entry.audio} size="sm" label={`${shownName(entry.speaker)}: ${entry.text}`} />
               <div className="max-w-[80%] rounded-2xl rounded-es-md border border-border bg-card px-4 py-2.5 shadow-sm">
-                <p data-content="" className="text-xs font-semibold text-muted-foreground">{speakerName(entry.speaker)}</p>
+                <p data-content="" data-speaker-label="" className="text-xs font-semibold text-muted-foreground">{shownName(entry.speaker)}</p>
                 <p data-content="" className="text-lg text-foreground">{entry.text}</p>
               </div>
             </li>
@@ -232,6 +280,12 @@ export const ScriptedConversationPlus: React.FC<{
       {currentTurn && (
         <div className="space-y-3 rounded-3xl border border-border/80 bg-card p-4 shadow-sm">
           <p className="text-sm font-semibold text-muted-foreground">{t('conversation.yourTurn')}</p>
+          {/* PREVIEW (owner decision 29 Nov 2026): this turn's task, if authored; never the answer. */}
+          {(currentTurn.learner as { instruction?: string }).instruction && (
+            <p dir="auto" data-turn-instruction="" className="text-base font-semibold text-foreground">
+              <RichText text={(currentTurn.learner as { instruction?: string }).instruction ?? ''} />
+            </p>
+          )}
           {/* PREVIEW: phrase help for this turn only. */}
           {(currentTurn.learner as { phrases?: string[] }).phrases?.length ? (
             <div className="space-y-2">

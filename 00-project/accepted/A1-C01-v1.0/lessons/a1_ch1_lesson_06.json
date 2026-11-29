@@ -1,0 +1,873 @@
+{
+ "schema_version": "lc-lesson/0.2",
+ "id": "A1-C01-L06",
+ "chapter_id": "A1-C01",
+ "position": 5,
+ "kind": "lesson",
+ "title": "Correcting a Mistaken Name",
+ "learner_promise": "Correct your name and respond politely.",
+ "micro_objective": "Correct a mistaken name with My name’s X, not Y.; apologise with I’m sorry. and accept an apology with That’s OK.",
+ "estimated_minutes": 11,
+ "support_range": [
+  "S0",
+  "S2"
+ ],
+ "target_language": {
+  "core": [
+   "sorry",
+   "I'm sorry.",
+   "My name's [name], not [name].",
+   "That's OK."
+  ],
+  "exposure": [],
+  "supporting": [
+   "Sorry.",
+   "My name is [name], not [name]."
+  ]
+ },
+ "recycled_language": [
+  "A1-C01-L01: I'm [name]. / My name is [name]. / My name's [name].",
+  "A1-C01-L02: What's your name? / Nice to meet you, too.",
+  "A1-C01-L05: Not bad. / I'm OK. (contrast with That's OK.)"
+ ],
+ "completion": {
+  "title": "Nice work!",
+  "ability": "You practised correcting a name, saying sorry and accepting an apology.",
+  "recap": [
+   "My name's Mia, not Nora.",
+   "I'm sorry.",
+   "That's OK."
+  ],
+  "next_preview": "Next: finish a conversation.",
+  "cta": "Continue to Lesson 6"
+ },
+ "screens": [
+  {
+   "id": "A1-C01-L06-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "eyebrow": "Chapter 1 · Lesson 5",
+   "title": "Correcting a Mistaken Name",
+   "subtitle": "Correct your name and respond politely.",
+   "image": {
+    "id": "a1-c01-l06-s01-hero",
+    "aspect": "3:2",
+    "brief": "At a name-badge table in the community centre, Mia smiles and points to herself while Alex looks a little embarrassed. Badges are blank. No text in the image.",
+    "characters": [
+     "mia",
+     "alex"
+    ]
+   },
+   "features": [
+    "Correct a name",
+    "Say sorry",
+    "Accept an apology"
+   ],
+   "localizations": {
+    "ar": {
+     "subtitle": "صحّح اسمك وردّ بلطف."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S02",
+   "type": "scene_sequence",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "The wrong name",
+   "scenes": [
+    {
+     "id": "wrong-name",
+     "label": "Wrong name",
+     "localizations": {
+      "ar": {
+       "label": "الاسم على البطاقة غير صحيح."
+      }
+     },
+     "image": {
+      "id": "a1-c01-l06-s02-badge",
+      "aspect": "3:2",
+      "brief": "The name-badge table at the community centre; Alex greets Mia. The badges are blank: the player shows the name as text. No text in the image.",
+      "characters": [
+       "alex",
+       "mia"
+      ]
+     },
+     "badge": {
+      "text": "Nora"
+     },
+     "facts": [
+      {
+       "label": "Right name",
+       "value": "Mia",
+       "localizations": {
+        "ar": {
+         "label": "الاسم الصحيح"
+        }
+       }
+      }
+     ],
+     "lines": [
+      {
+       "speaker": "alex",
+       "text": "Hi, Nora.",
+       "audio": {
+        "text": "Hi, Nora.",
+        "speaker": "alex"
+       }
+      },
+      {
+       "speaker": "mia",
+       "text": "My name's Mia, not Nora.",
+       "audio": {
+        "text": "My name's Mia, not Nora.",
+        "speaker": "mia"
+       }
+      }
+     ]
+    },
+    {
+     "id": "right-name",
+     "label": "Right name",
+     "localizations": {
+      "ar": {
+       "label": "تم تصحيح الاسم."
+      }
+     },
+     "image": {
+      "id": "a1-c01-l06-s02-badge",
+      "aspect": "3:2",
+      "brief": "The name-badge table at the community centre; Alex greets Mia. The badges are blank: the player shows the name as text. No text in the image.",
+      "characters": [
+       "alex",
+       "mia"
+      ]
+     },
+     "badge": {
+      "text": "Mia"
+     },
+     "lines": [
+      {
+       "speaker": "alex",
+       "text": "I'm sorry.",
+       "audio": {
+        "text": "I'm sorry.",
+        "speaker": "alex"
+       }
+      },
+      {
+       "speaker": "mia",
+       "text": "That's OK.",
+       "audio": {
+        "text": "That's OK.",
+        "speaker": "mia"
+       }
+      }
+     ]
+    }
+   ],
+   "authoring_note": "LX Design Audit v1 (Batch A, 28 Nov 2026): situation → scene_sequence, two beats in the same setting (wrong badge, then corrected). Same four lines and audio; the long context removed. Name card and facts are UI text."
+  },
+  {
+   "id": "A1-C01-L06-S03",
+   "type": "language_card",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "New phrase",
+   "target": {
+    "text": "I'm sorry.",
+    "audio": {
+     "text": "I'm sorry.",
+     "speaker": "alex"
+    },
+    "highlight": [
+     "sorry"
+    ]
+   },
+   "meaning": "أنا آسف / أنا آسفة",
+   "example": {
+    "text": "Sorry.",
+    "audio": {
+     "text": "Sorry.",
+     "speaker": "alex"
+    }
+   },
+   "note": "Sorry. is a short way to say it.",
+   "image": null,
+   "localizations": {
+    "ar": {
+     "note": "Sorry وحدها طريقة قصيرة لقولها."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S04",
+   "type": "language_card",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "New phrase",
+   "target": {
+    "text": "My name's Mia, not Nora.",
+    "audio": {
+     "text": "My name's Mia, not Nora.",
+     "speaker": "mia"
+    }
+   },
+   "meaning": "اسمي ميا، وليس نورا.",
+   "example": {
+    "text": "My name is Mia, not Nora.",
+    "audio": {
+     "text": "My name is Mia, not Nora.",
+     "speaker": "mia"
+    }
+   },
+   "note": null,
+   "image": null,
+   "facts": [
+    {
+     "label": "Right name",
+     "value": "Mia",
+     "mark": "Mia",
+     "localizations": {
+      "ar": {
+       "label": "الاسم الصحيح"
+      }
+     }
+    },
+    {
+     "label": "Wrong name",
+     "value": "Nora",
+     "mark": "not Nora",
+     "localizations": {
+      "ar": {
+       "label": "الاسم الخطأ"
+      }
+     }
+    }
+   ],
+   "authoring_note": "LX Design Audit v1 (Batch A, 28 Nov 2026): right and wrong names as two labelled facts; their parts marked in both sentences; the rule note removed."
+  },
+  {
+   "id": "A1-C01-L06-S05",
+   "type": "language_card",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "New phrase",
+   "target": {
+    "text": "That's OK.",
+    "audio": {
+     "text": "That's OK.",
+     "speaker": "mia"
+    }
+   },
+   "meaning": "لا بأس (لا مشكلة)",
+   "example": {
+    "text": "That's OK, Alex.",
+    "audio": {
+     "text": "That's OK, Alex.",
+     "speaker": "mia"
+    }
+   },
+   "note": "Say this to accept an apology, when someone says sorry to you.",
+   "image": null,
+   "localizations": {
+    "ar": {
+     "note": "قلها لتقبل الاعتذار، عندما يقول لك أحدهم sorry."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S06",
+   "type": "choice",
+   "activity_type": "AT-13",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Listen to Alex. Choose a reply.",
+   "stimulus": {
+    "audio": {
+     "text": "I'm sorry.",
+     "speaker": "alex"
+    }
+   },
+   "options": [
+    {
+     "text": "That's OK.",
+     "correct": true,
+     "feedback": "Yes. Alex said sorry, and That’s OK. accepts it."
+    },
+    {
+     "text": "I'm Leo.",
+     "correct": false,
+     "feedback": "This gives a name. Alex said sorry: reply That’s OK."
+    },
+    {
+     "text": "What's your name?",
+     "correct": false,
+     "feedback": "This asks for a name. Alex said sorry: reply That’s OK."
+    }
+   ],
+   "transcript_after": true,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "استمع إلى أليكس واختر ردًّا."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S07",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Listen. Which name is correct?",
+   "stimulus": {
+    "audio": {
+     "text": "My name is Maya, not Mia.",
+     "speaker": "maya"
+    }
+   },
+   "options": [
+    {
+     "text": "Maya",
+     "correct": true,
+     "feedback": "Yes. The right name comes first: Maya. Mia is the wrong name."
+    },
+    {
+     "text": "Mia",
+     "correct": false,
+     "feedback": "Mia is the wrong name: it comes after not. The right name is Maya."
+    },
+    {
+     "text": "Nora",
+     "correct": false,
+     "feedback": "You didn’t hear Nora. The right name comes first: Maya."
+    }
+   ],
+   "transcript_after": true,
+   "max_replays": null,
+   "authoring_note": "Owner review 28 Nov: new listening content (not the S02/S04 line). The audio button is labelled generically and the transcript appears only after answering, so nothing on screen gives the name away.",
+   "localizations": {
+    "ar": {
+     "prompt": "استمع. أي اسم هو الصحيح؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S08",
+   "type": "pattern_explorer",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "The right name first",
+   "intro": "Say the **right name** first. Then say **not** and the wrong name.",
+   "models": [
+    {
+     "id": "mia",
+     "facts": [
+      {
+       "label": "Right name",
+       "value": "Mia",
+       "mark": "Mia",
+       "localizations": {
+        "ar": {
+         "label": "الاسم الصحيح"
+        }
+       }
+      },
+      {
+       "label": "Wrong name",
+       "value": "Nora",
+       "mark": "not Nora",
+       "localizations": {
+        "ar": {
+         "label": "الاسم الخطأ"
+        }
+       }
+      }
+     ],
+     "text": "My name's Mia, not Nora.",
+     "audio": {
+      "text": "My name's Mia, not Nora.",
+      "speaker": "mia"
+     },
+     "contrast": [
+      {
+       "label": "Also correct",
+       "text": "I'm Mia, not Nora.",
+       "audio": {
+        "text": "I'm Mia, not Nora.",
+        "speaker": "mia"
+       },
+       "localizations": {
+        "ar": {
+         "meaning": "أنا ميا، ولست نورا."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "id": "nora",
+     "facts": [
+      {
+       "label": "Right name",
+       "value": "Nora",
+       "mark": "Nora",
+       "localizations": {
+        "ar": {
+         "label": "الاسم الصحيح"
+        }
+       }
+      },
+      {
+       "label": "Wrong name",
+       "value": "Mia",
+       "mark": "not Mia",
+       "localizations": {
+        "ar": {
+         "label": "الاسم الخطأ"
+        }
+       }
+      }
+     ],
+     "text": "My name's Nora, not Mia.",
+     "audio": {
+      "text": "My name's Nora, not Mia.",
+      "speaker": "nora"
+     },
+     "contrast": [
+      {
+       "label": "Also correct",
+       "text": "I'm Nora, not Mia.",
+       "audio": {
+        "text": "I'm Nora, not Mia.",
+        "speaker": "nora"
+       },
+       "localizations": {
+        "ar": {
+         "meaning": "أنا نورا، ولست ميا."
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "note": "Writing: apostrophe in **name's** · comma before **not**.",
+   "localizations": {
+    "ar": {
+     "intro": "قل الاسم الصحيح أولًا، ثم not والاسم الخطأ."
+    }
+   },
+   "authoring_note": "LX Design Audit v1 (Batch A, 28 Nov 2026): notice (four repeats of one sentence) → pattern_explorer with two badge pairs (Mia/Nora, Nora/Mia), the \"Also correct\" short form and a punctuation self-check line. No score; later items use other names. Owner review of LX Batch A (29 Nov 2026): \"Also correct\" follows the selected pair, with its own audio and an optional Arabic meaning."
+  },
+  {
+   "id": "A1-C01-L06-S09",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Your name is Leo. Someone calls you Alex. Correct the name.",
+   "mode": "words",
+   "items": [
+    "not",
+    "Leo",
+    "My",
+    "Alex",
+    "name's"
+   ],
+   "correct_orders": [
+    [
+     "My",
+     "name's",
+     "Leo",
+     "not",
+     "Alex"
+    ]
+   ],
+   "feedback_correct": "Yes. **My name's Leo, not Alex.**",
+   "feedback_incorrect": "Your name is Leo: say it first, then not and the wrong name.",
+   "localizations": {
+    "ar": {
+     "prompt": "اسمك ليو، وناداك أحدهم أليكس. صحّح الاسم."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S10",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Write a correction",
+   "prompt": "Your name: Mia.\nWritten name: Maya.\nWrite a correction.",
+   "stimulus": null,
+   "support": {
+    "kind": "frame",
+    "text": "My name's ___, not ___."
+   },
+   "secondary_text": "Check the capital letters, any apostrophe, the comma and the full stop.",
+   "feedback_success": "Well done! Check the capital letters, any apostrophe, the comma and the full stop.",
+   "allow_retry": true,
+   "accepted": [
+    "(My name's|My name is|I'm|I am) Mia not Maya."
+   ],
+   "near_misses": [
+    {
+     "pattern": "(My name's|My name is|I'm|I am) Maya not Mia.",
+     "feedback": "The right name comes first: My name’s Mia, not Maya."
+    },
+    {
+     "pattern": "(My name's|My name is|I'm|I am) Mia.",
+     "feedback": "Good. Now add not and the wrong name: …, not Maya."
+    },
+    {
+     "pattern": "My name Mia not Maya.",
+     "feedback": "Add ’s: My name’s Mia, not Maya."
+    },
+    {
+     "pattern": "Mia not Maya.",
+     "feedback": "Write the whole sentence: My name’s Mia, not Maya."
+    }
+   ],
+   "feedback_no_match": "Write: **My name's Mia, not Maya.**",
+   "authoring_note": "Typed construction with self-review of written conventions. The matcher ignores case and punctuation: no strict orthography claim.",
+   "localizations": {
+    "ar": {
+     "prompt": "اسمك: ميا. الاسم المكتوب: مايا. اكتب تصحيحًا."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S11",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Correct Alex",
+   "situation": "Role-play: Alex uses the wrong name.",
+   "partner": {
+    "audio": {
+     "text": "Hi, Leo.",
+     "speaker": "alex"
+    }
+   },
+   "prompt": "Correct Alex.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Good. You corrected your name.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Mia not Leo."
+   ],
+   "near_misses": [
+    {
+     "pattern": "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Leo not Mia.",
+     "feedback": "Your name comes first: My name’s Mia, not Leo."
+    },
+    {
+     "pattern": "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Mia.",
+     "feedback": "Good. Now add not and the wrong name: …, not Leo."
+    },
+    {
+     "pattern": "Mia.",
+     "feedback": "Yes, Mia. Practise the whole correction: My name’s Mia, not Leo."
+    },
+    {
+     "pattern": "[I'm] Sorry.",
+     "feedback": "Alex made the mistake. Correct your name: My name’s Mia, not Leo."
+    },
+    {
+     "pattern": "(My name's|My name is|I'm|I am) {name} not Leo.",
+     "feedback": "Check your role card: your name is Mia."
+    }
+   ],
+   "feedback_no_match": "Say: **My name's Mia, not Leo.**",
+   "authoring_note": "I'm Mia, not Leo. is accepted as a natural correction; the models teach My name’s … , not …",
+   "localizations": {
+    "ar": {
+     "prompt": "صحّح لأليكس.",
+     "situation": "تمثيل أدوار: أليكس يناديك باسم خطأ."
+    }
+   },
+   "role": {
+    "facts": [
+     {
+      "label": "Name",
+      "value": "Mia"
+     }
+    ]
+   }
+  },
+  {
+   "id": "A1-C01-L06-S12",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Fix the name",
+   "situation": "Role-play: Alex uses the wrong name for you.",
+   "goal": "Correct your name, accept Alex’s apology and reply to him.",
+   "phrase_bank": [],
+   "turns": [
+    {
+     "speaker": "alex",
+     "text": "Hi, Maya.",
+     "audio": {
+      "text": "Hi, Maya.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "learner": {
+      "move": "correct the name",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Mia not Maya."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Maya not Mia.",
+        "feedback": "Your name comes first: My name’s Mia, not Maya."
+       },
+       {
+        "pattern": "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Mia.",
+        "feedback": "Good. Now add not and the wrong name: …, not Maya."
+       },
+       {
+        "pattern": "Mia.",
+        "feedback": "Yes, Mia. Say the whole correction."
+       },
+       {
+        "pattern": "(Hi|Hello) [Alex].",
+        "feedback": "Alex used the wrong name. Correct it first."
+       }
+      ],
+      "branches": [],
+      "feedback_no_match": "Say: **My name's Mia, not Maya.**"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "I'm sorry.",
+     "audio": {
+      "text": "I'm sorry.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "learner": {
+      "move": "accept the apology",
+      "required": true,
+      "accepted": [
+       "(That's|That is|It's|It is) (OK|okay) [Alex].",
+       "No problem [Alex]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[I'm] sorry.",
+        "feedback": "Alex said sorry, not you. Reply: That’s OK."
+       },
+       {
+        "pattern": "(Thanks|Thank you).",
+        "feedback": "Alex said sorry. Tell him it’s fine: That’s OK."
+       },
+       {
+        "pattern": "Not bad [(thanks|thank you)].",
+        "feedback": "Not bad answers How are you? Here, say That’s OK."
+       },
+       {
+        "pattern": "(I'm|I am) (OK|okay|fine|good).",
+        "feedback": "That says how you are. Alex said sorry: That’s OK."
+       }
+      ],
+      "branches": [],
+      "feedback_no_match": "Say: **That's OK.**"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Nice to meet you, Mia.",
+     "audio": {
+      "text": "Nice to meet you, Mia.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "learner": {
+      "move": "reply to Nice to meet you",
+      "required": true,
+      "accepted": [
+       "Nice to meet you [too] [Alex].",
+       "You too [Alex]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(I'm|I am|My name is|My name's) Mia.",
+        "feedback": "Alex knows your name now. Reply: Nice to meet you, too."
+       },
+       {
+        "pattern": "That's OK.",
+        "feedback": "Alex said Nice to meet you. Reply: Nice to meet you, too."
+       },
+       {
+        "pattern": "Too.",
+        "feedback": "Say the whole reply: Nice to meet you, too."
+       }
+      ],
+      "branches": [],
+      "feedback_no_match": "Reply: **Nice to meet you, too.**"
+     }
+    }
+   ],
+   "feedback_success": "You practised correcting your name, accepting an apology and replying to Alex.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "role": {
+    "facts": [
+     {
+      "label": "Name",
+      "value": "Mia"
+     }
+    ]
+   },
+   "authoring_note": "Three required moves; the third recycles the L02 reply. No phrase bank.",
+   "localizations": {
+    "ar": {
+     "situation": "تمثيل أدوار: أليكس يناديك باسم خطأ.",
+     "goal": "صحّح اسمك، واقبل اعتذار أليكس، ثم رُدّ عليه."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S13",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Say sorry",
+   "situation": "Role-play: you called Mia by the wrong name.",
+   "goal": "Say sorry to Mia.",
+   "phrase_bank": [],
+   "turns": [
+    {
+     "speaker": "mia",
+     "text": "My name's Mia, not Maya.",
+     "audio": {
+      "text": "My name's Mia, not Maya.",
+      "speaker": "mia"
+     }
+    },
+    {
+     "learner": {
+      "move": "apologise",
+      "required": true,
+      "accepted": [
+       "[Oh] [I'm] sorry [Mia].",
+       "[Oh] [I'm] sorry [Mia]. Nice to meet you [Mia]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(That's|That is|It's|It is) (OK|okay).",
+        "feedback": "You made the mistake this time, so say sorry: I’m sorry."
+       },
+       {
+        "pattern": "Nice to meet you [Mia].",
+        "feedback": "First say sorry for the wrong name: I’m sorry."
+       },
+       {
+        "pattern": "(I'm|I am|My name is|My name's) {name}.",
+        "feedback": "Mia corrected her name. Say sorry: I’m sorry."
+       },
+       {
+        "pattern": "(Hi|Hello) Mia.",
+        "feedback": "Good, you used her name. Now say sorry: I’m sorry."
+       }
+      ],
+      "branches": [],
+      "feedback_no_match": "Say: **I'm sorry.**"
+     }
+    },
+    {
+     "speaker": "mia",
+     "text": "That's OK.",
+     "audio": {
+      "text": "That's OK.",
+      "speaker": "mia"
+     }
+    }
+   ],
+   "feedback_success": "You practised saying sorry for a wrong name.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "role": {
+    "facts": [
+     {
+      "label": "Her name",
+      "value": "Mia"
+     },
+     {
+      "label": "You said",
+      "value": "Maya"
+     }
+    ]
+   },
+   "authoring_note": "The other role: the learner made the mistake. Only the apology is required.",
+   "localizations": {
+    "ar": {
+     "situation": "تمثيل أدوار: ناديت ميا باسم خطأ.",
+     "goal": "اعتذر لميا."
+    }
+   }
+  },
+  {
+   "id": "A1-C01-L06-S14",
+   "type": "recap",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "Today you learned",
+   "items": [
+    "My name's Mia, not Nora.",
+    "I'm sorry. · Sorry.",
+    "That's OK.",
+    "sorry = آسف / آسفة"
+   ]
+  }
+ ]
+}

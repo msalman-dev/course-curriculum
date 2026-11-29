@@ -1,0 +1,612 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L03",
+  "chapter_id": "A1-C01",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Meeting a New Person",
+  "learner_promise": "Learn to introduce a friend and finish a short conversation.",
+  "micro_objective": "Introduce another person with This is my friend, ... and end a short conversation with Goodbye, See you, or See you later.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "This is my friend, ...",
+      "Goodbye.",
+      "See you.",
+      "See you later."
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Hello.",
+    "Hi.",
+    "I'm...",
+    "My name is...",
+    "What's your name?",
+    "Nice to meet you."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can introduce a friend and finish a short conversation.",
+    "recap": [
+      "This is my friend, ...",
+      "Goodbye.",
+      "See you / See you later."
+    ],
+    "next_preview": "Next: show what you can do in the Chapter 1 checkpoint.",
+    "cta": "Continue to Checkpoint"
+  },
+  "screens": [
+    {
+      "id": "A1-C01-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 3",
+      "title": "Meeting a New Person",
+      "subtitle": "Learn to introduce a friend and finish a short conversation.",
+      "image": {
+        "id": "a1-c01-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya standing beside Leo in a bright learning-centre hallway, turning slightly toward the learner as if introducing Leo. Both look relaxed and friendly. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      },
+      "features": [
+        "Introduce a friend",
+        "Learn three ways to finish",
+        "Try conversation practice"
+      ]
+    },
+    {
+      "id": "A1-C01-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet Leo",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "This is my friend, Leo.",
+          "audio": {
+            "text": "This is my friend, Leo.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "This is my friend, Leo."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Nice to meet you."
+          ]
+        },
+        {
+          "speaker": "maya",
+          "text": "See you later.",
+          "audio": {
+            "text": "See you later.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "See you later."
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "See you.",
+          "audio": {
+            "text": "See you.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "See you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which line introduces Leo?",
+      "options": [
+        {
+          "text": "This is my friend, Leo.",
+          "correct": true,
+          "feedback": "Right. This line introduces Leo."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "This line gives Leo's own name. Look for the line Maya uses to introduce Leo."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "This is a friendly response after an introduction. Look for the introduction."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Introduce a friend",
+      "target": {
+        "text": "This is my friend, Leo.",
+        "audio": {
+          "text": "This is my friend, Leo.",
+          "speaker": "maya"
+        }
+      },
+      "meaning": "Use this to introduce a friend to someone.",
+      "example": {
+        "text": "This is my friend, Maya.",
+        "audio": {
+          "text": "This is my friend, Maya.",
+          "speaker": "leo"
+        }
+      },
+      "note": "Change only the name.",
+      "image": {
+        "id": "a1-c01-l03-s04-introduce-friend",
+        "aspect": "1:1",
+        "brief": "Maya standing beside Leo and making a small open-hand gesture toward Leo, clearly introducing Leo to someone just outside the frame. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L03-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the introduction in order.",
+      "mode": "words",
+      "items": [
+        "friend,",
+        "Leo.",
+        "This",
+        "my",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "This",
+          "is",
+          "my",
+          "friend,",
+          "Leo."
+        ]
+      ],
+      "feedback_correct": "Yes. **This is my friend, Leo.**",
+      "feedback_incorrect": "Start with **This is** and try again."
+    },
+    {
+      "id": "A1-C01-L03-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Introduce Leo",
+      "situation": "Leo is with you.",
+      "partner": null,
+      "prompt": "Introduce Leo.",
+      "support": {
+        "kind": "frame",
+        "text": "This is my friend, ___."
+      },
+      "secondary_text": "Use the name Leo.",
+      "accepted": [
+        "This is my friend, Leo.",
+        "This is Leo."
+      ],
+      "near_misses": [
+        {
+          "pattern": "This my friend Leo.",
+          "feedback": "Good meaning. Add **is**: **This is my friend, Leo.**"
+        },
+        {
+          "pattern": "This is my friend, {name}.",
+          "feedback": "Use the name Leo: **This is my friend, Leo.**"
+        }
+      ],
+      "feedback_success": "Good. You introduced Leo clearly.",
+      "feedback_no_match": "Introduce Leo: **This is my friend, Leo.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C01-L03-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Finish a conversation",
+      "target": {
+        "text": "Goodbye.",
+        "audio": {
+          "text": "Goodbye.",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "Use this when you are leaving or ending a conversation.",
+      "example": {
+        "text": "Goodbye.",
+        "audio": {
+          "text": "Goodbye.",
+          "speaker": "maya"
+        }
+      },
+      "note": "A simple way to finish a conversation.",
+      "image": {
+        "id": "a1-c01-l03-s07-goodbye",
+        "aspect": "1:1",
+        "brief": "Maya smiling and giving a small goodbye wave as she turns to leave, against a simple light background. Use the approved Maya character reference. No text in the image.",
+        "characters": [
+          "maya"
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L03-S08",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two friendly ways to finish",
+      "phrases": [
+        {
+          "text": "See you.",
+          "audio": {
+            "text": "See you.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "text": "See you later.",
+          "audio": {
+            "text": "See you later.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "note": "Both are friendly ways to end a short conversation."
+    },
+    {
+      "id": "A1-C01-L03-S09",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Maya says, “See you later.” What is a good reply?",
+      "options": [
+        {
+          "text": "See you.",
+          "correct": true,
+          "feedback": "Yes. **See you** is a natural way to finish the conversation."
+        },
+        {
+          "text": "What's your name?",
+          "correct": false,
+          "feedback": "That asks for a name. The conversation is ending."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "That gives a name. Choose a phrase that finishes the conversation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L03-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Finish the conversation",
+      "situation": "Maya is leaving.",
+      "partner": {
+        "audio": {
+          "text": "See you later.",
+          "speaker": "maya"
+        }
+      },
+      "prompt": "Finish the conversation.",
+      "support": {
+        "kind": "keywords",
+        "text": "goodbye · see you · see you later"
+      },
+      "secondary_text": "Use one closing phrase.",
+      "accepted": [
+        "Goodbye.",
+        "See you.",
+        "See you later.",
+        "Bye."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Hi|Hello).",
+          "feedback": "That starts a conversation. To finish, say **See you.**"
+        }
+      ],
+      "feedback_success": "Good. You finished the conversation naturally.",
+      "feedback_no_match": "Finish with: **See you.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C01-L03-S11",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation practice",
+      "scenario_id": "A1-C01-AI-01",
+      "useful_language": [
+        "I'm...",
+        "My name is...",
+        "Nice to meet you.",
+        "Goodbye.",
+        "See you.",
+        "See you later."
+      ]
+    },
+    {
+      "id": "A1-C01-L03-S12",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "scenario_id": "A1-C01-AI-01"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C01-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Conversation practice",
+      "situation": "You meet Maya. Maya is with Leo.",
+      "learner_role": "A new person.",
+      "goal": "Say your name, respond when Maya introduces Leo, and finish the conversation.",
+      "characters": [
+        {
+          "id": "maya",
+          "role": "Another learner. Friendly, speaks slowly, and uses short sentences."
+        },
+        {
+          "id": "leo",
+          "role": "Maya's friend. Speaks when Maya introduces Leo and at the end."
+        }
+      ],
+      "support_level": "S3",
+      "allowed_language": [
+        "Hello.",
+        "Hi.",
+        "I'm...",
+        "My name is...",
+        "What's your name?",
+        "Nice to meet you.",
+        "This is my friend, ...",
+        "Goodbye.",
+        "See you.",
+        "See you later."
+      ],
+      "forbidden_topics": [
+        "countries",
+        "age",
+        "jobs",
+        "phone numbers",
+        "spelling",
+        "how are you"
+      ],
+      "turns": [
+        {
+          "speaker": "maya",
+          "move": "greet, give name, ask learner's name",
+          "text": "Hi! I'm Maya. What's your name?",
+          "audio": {
+            "text": "Hi! I'm Maya. What's your name?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello).] (I'm|I am) {name}.",
+              "[(Hi|Hello).] My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{name}.",
+                "feedback": "Say it with **I'm**: **I'm Noor.**"
+              }
+            ],
+            "feedback_no_match": "Tell Maya your name: **I'm Noor.**",
+            "branches": [
+              {
+                "if_matches": "[(Hi|Hello).] (I'm|I am) {name}. What's your name?",
+                "insert_turns": [
+                  {
+                    "speaker": "maya",
+                    "text": "I'm Maya.",
+                    "audio": {
+                      "text": "I'm Maya.",
+                      "speaker": "maya"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "react with learner's name, introduce Leo",
+          "text": "Nice to meet you, {learner_name}. This is my friend, Leo.",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "respond to introduction",
+            "required": true,
+            "accepted": [
+              "Nice to meet you[, Leo].",
+              "(Hi|Hello)[, Leo]."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "Respond to Leo: **Nice to meet you.**",
+            "branches": [
+              {
+                "if_matches": "What's your name?",
+                "insert_turns": [
+                  {
+                    "speaker": "leo",
+                    "text": "I'm Leo.",
+                    "audio": {
+                      "text": "I'm Leo.",
+                      "speaker": "leo"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "leo",
+          "move": "return the introduction response",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "move": "close",
+          "text": "See you later!",
+          "audio": {
+            "text": "See you later!",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "close",
+            "required": true,
+            "accepted": [
+              "(Goodbye|Bye|See you|See you later)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "That starts a conversation. To finish, say **See you.**"
+              }
+            ],
+            "feedback_no_match": "Finish with: **See you later.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner asks Maya's name again",
+          "response": "answer briefly and continue"
+        },
+        {
+          "when": "learner asks Leo's name after Maya introduces Leo",
+          "response": "Leo gives the name briefly and the conversation continues"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave a name",
+        "learner responded to Leo's introduction",
+        "learner closed the conversation"
+      ],
+      "not_required": [
+        "a greeting before the name"
+      ],
+      "feedback_success": "Great! You gave your name, met Leo, and finished the conversation.",
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave your name clearly."
+        ],
+        "improvement": [
+          {
+            "when": "no response to introduction",
+            "text": "After an introduction, use **Nice to meet you.**"
+          },
+          {
+            "when": "no closing matched",
+            "text": "Finish with **Goodbye**, **See you**, or **See you later**."
+          }
+        ]
+      }
+    }
+  ]
+}

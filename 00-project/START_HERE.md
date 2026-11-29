@@ -10,7 +10,8 @@ This folder is the source of truth for LanguaCinema course content: English A1�
 2. `PROJECT_STATE.md` — what exists and how good it is.
 3. `WORK_QUEUE.md` — what to do next.
 4. `reviews/2026-10-27-claude-reset/review.md` — the latest audit, design principles and evidence limits.
-5. `ORIGINALITY_STANDARD.md` and `QUALITY_STANDARD.md` — originality and completeness standards (QUALITY_STANDARD still has older wording; review §2 is the current learning-flow standard).
+5. `authoring/standards-v2/` — **Content Authoring Standards v2**, the educational standard for new lessons (guidelines, lesson brief, QA checklist). The technical contract is `authoring/SCREEN_TYPES.md` and `LESSON_FORMAT.md`; the examples are `reference-lessons/`.
+6. `ORIGINALITY_STANDARD.md` and `QUALITY_STANDARD.md` — originality and completeness standards. Where `QUALITY_STANDARD.md` has older wording, standards v2 takes precedence.
 
 ## Try the course
 

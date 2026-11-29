@@ -1,0 +1,1574 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C02-L07",
+  "chapter_id": "A1-C02",
+  "position": 6,
+  "kind": "lesson",
+  "title": "Talking About Nationalities",
+  "learner_promise": "Say your nationality and distinguish it from your country.",
+  "micro_objective": "Distinguish country from nationality and state a supplied nationality.",
+  "estimated_minutes": 22,
+  "support_range": [
+    "S0",
+    "S1"
+  ],
+  "target_language": {
+    "core": [
+      "nationality",
+      "Egyptian",
+      "Brazilian",
+      "Chinese",
+      "Japanese",
+      "Italian",
+      "Australian",
+      "I'm [nationality].",
+      "I'm from [country].",
+      "What nationality are you?"
+    ],
+    "exposure": []
+  },
+  "recycled_language": [
+    "L01 countries and L08 group/individual reference."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised saying a nationality and telling it apart from a country.",
+    "recap": [
+      "Country: Japan → I’m from Japan.",
+      "Nationality: Japanese → I’m Japanese.",
+      "What nationality are you?",
+      "Use the nationality stated by the person."
+    ],
+    "next_preview": "Next: tell someone about another person.",
+    "cta": "Continue to Lesson 7"
+  },
+  "screens": [
+    {
+      "id": "A1-C02-L07-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "eyebrow": "Chapter 2 · Lesson 6",
+      "title": "Talking About Nationalities",
+      "subtitle": "Say your nationality and distinguish it from your country.",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "subtitle": "اذكر جنسيتك وميّز بينها وبين بلدك."
+        }
+      }
+    },
+    {
+      "id": "A1-C02-L07-S02",
+      "type": "pattern_explorer",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two facts about me",
+      "intro": null,
+      "note": "These are two stated facts. A country of origin does not prove a person’s nationality.",
+      "image": null,
+      "layout": "profile",
+      "models": [
+        {
+          "id": "maya",
+          "name": "Maya",
+          "facts": [
+            {
+              "label": "Country",
+              "meaning": "دولة / بلد",
+              "value": "Egypt"
+            },
+            {
+              "label": "Nationality",
+              "meaning": "جنسية",
+              "value": "Egyptian"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "maya",
+              "text": "I'm from Egypt.",
+              "audio": {
+                "text": "I'm from Egypt.",
+                "speaker": "maya"
+              },
+              "fact": "Country"
+            },
+            {
+              "speaker": "maya",
+              "text": "I'm Egyptian.",
+              "audio": {
+                "text": "I'm Egyptian.",
+                "speaker": "maya"
+              },
+              "fact": "Nationality"
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "name": "Leo",
+          "facts": [
+            {
+              "label": "Country",
+              "meaning": "دولة / بلد",
+              "value": "Brazil"
+            },
+            {
+              "label": "Nationality",
+              "meaning": "جنسية",
+              "value": "Brazilian"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "leo",
+              "text": "I'm from Brazil.",
+              "audio": {
+                "text": "I'm from Brazil.",
+                "speaker": "leo"
+              },
+              "fact": "Country"
+            },
+            {
+              "speaker": "leo",
+              "text": "I'm Brazilian.",
+              "audio": {
+                "text": "I'm Brazilian.",
+                "speaker": "leo"
+              },
+              "fact": "Nationality"
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "note": "هما معلومتان منفصلتان. لا يمكن معرفة جنسية شخص من بلده وحده."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): profile layout: name selectors, the stated facts (with required meanings for Country / Nationality where the labels are facts), each with its authored lines."
+    },
+    {
+      "id": "A1-C02-L07-S03",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "nationality",
+        "audio": {
+          "text": "nationality",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "جنسية",
+      "example": {
+        "text": "Nationality: Egyptian.",
+        "audio": {
+          "text": "Nationality: Egyptian.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null
+    },
+    {
+      "id": "A1-C02-L07-S04",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "nationality"
+      ],
+      "near_misses": [
+        {
+          "pattern": "جنسية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "country",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "جنسية",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Egypt",
+      "target": {
+        "text": "Egyptian",
+        "audio": {
+          "text": "Egyptian",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "مصري / مصرية",
+      "example": {
+        "text": "I'm Egyptian.",
+        "audio": {
+          "text": "I'm Egyptian.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-1",
+        "title": "Nationality set 1",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Egypt\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S06",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Brazil",
+      "target": {
+        "text": "Brazilian",
+        "audio": {
+          "text": "Brazilian",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "برازيلي / برازيلية",
+      "example": {
+        "text": "I'm Brazilian.",
+        "audio": {
+          "text": "I'm Brazilian.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-1",
+        "title": "Nationality set 1",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Brazil\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S07",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Japan",
+      "target": {
+        "text": "Japanese",
+        "audio": {
+          "text": "Japanese",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "ياباني / يابانية",
+      "example": {
+        "text": "I'm Japanese.",
+        "audio": {
+          "text": "I'm Japanese.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-1",
+        "title": "Nationality set 1",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Japan\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S08",
+      "type": "matching",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Country and nationality",
+      "prompt": "Match the pairs.",
+      "left": [
+        {
+          "id": "egypt",
+          "text": "Egypt",
+          "audio": {
+            "text": "Egypt",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "brazil",
+          "text": "Brazil",
+          "audio": {
+            "text": "Brazil",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "japan",
+          "text": "Japan",
+          "audio": {
+            "text": "Japan",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "egyptian",
+          "text": "Egyptian"
+        },
+        {
+          "id": "brazilian",
+          "text": "Brazilian"
+        },
+        {
+          "id": "japanese",
+          "text": "Japanese"
+        }
+      ],
+      "pairs": [
+        [
+          "egypt",
+          "egyptian"
+        ],
+        [
+          "brazil",
+          "brazilian"
+        ],
+        [
+          "japan",
+          "japanese"
+        ]
+      ],
+      "feedback_success": "All pairs match.",
+      "feedback_retry": "Try the unmatched pairs again.",
+      "localizations": {
+        "ar": {
+          "prompt": "طابق كل كلمة بما يناسبها."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
+    },
+    {
+      "id": "A1-C02-L07-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Japanese"
+      ],
+      "near_misses": [
+        {
+          "pattern": "ياباني / يابانية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(ياباني|يابانية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Japan",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "ياباني / يابانية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-1-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Brazilian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "برازيلي / برازيلية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(برازيلي|برازيلية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Brazil",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "برازيلي / برازيلية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-1-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S11",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Egyptian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "مصري / مصرية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(مصري|مصرية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Egypt",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "مصري / مصرية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-1-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S12",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: China",
+      "target": {
+        "text": "Chinese",
+        "audio": {
+          "text": "Chinese",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "صيني / صينية",
+      "example": {
+        "text": "I'm Chinese.",
+        "audio": {
+          "text": "I'm Chinese.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-2",
+        "title": "Nationality set 2",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"China\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S13",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Italy",
+      "target": {
+        "text": "Italian",
+        "audio": {
+          "text": "Italian",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "إيطالي / إيطالية",
+      "example": {
+        "text": "I'm Italian.",
+        "audio": {
+          "text": "I'm Italian.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-2",
+        "title": "Nationality set 2",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Italy\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S14",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Australia",
+      "target": {
+        "text": "Australian",
+        "audio": {
+          "text": "Australian",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "أسترالي / أسترالية",
+      "example": {
+        "text": "I'm Australian.",
+        "audio": {
+          "text": "I'm Australian.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set-2",
+        "title": "Nationality set 2",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Australia\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L07-S15",
+      "type": "matching",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Country and nationality",
+      "prompt": "Match the pairs.",
+      "left": [
+        {
+          "id": "china",
+          "text": "China",
+          "audio": {
+            "text": "China",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "italy",
+          "text": "Italy",
+          "audio": {
+            "text": "Italy",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "australia",
+          "text": "Australia",
+          "audio": {
+            "text": "Australia",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "chinese",
+          "text": "Chinese"
+        },
+        {
+          "id": "italian",
+          "text": "Italian"
+        },
+        {
+          "id": "australian",
+          "text": "Australian"
+        }
+      ],
+      "pairs": [
+        [
+          "china",
+          "chinese"
+        ],
+        [
+          "italy",
+          "italian"
+        ],
+        [
+          "australia",
+          "australian"
+        ]
+      ],
+      "feedback_success": "All pairs match.",
+      "feedback_retry": "Try the unmatched pairs again.",
+      "localizations": {
+        "ar": {
+          "prompt": "طابق كل كلمة بما يناسبها."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
+    },
+    {
+      "id": "A1-C02-L07-S16",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Australian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "أسترالي / أسترالية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(أسترالي|أسترالية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Australia",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "أسترالي / أسترالية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-2-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S17",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Italian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "إيطالي / إيطالية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(إيطالي|إيطالية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Italy",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "إيطالي / إيطالية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-2-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S18",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Chinese"
+      ],
+      "near_misses": [
+        {
+          "pattern": "صيني / صينية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(صيني|صينية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "China",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "صيني / صينية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-2-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L07-S19",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Choose the nationality.",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "Japan",
+          "correct": false,
+          "feedback": "Japan is a country."
+        },
+        {
+          "text": "Japanese",
+          "correct": true,
+          "feedback": "Yes. Japanese is a nationality adjective."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "اختر الجنسية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Country or nationality?\" (a choice screen has no title field)"
+    },
+    {
+      "id": "A1-C02-L07-S20",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence gives a nationality?",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "I'm from China.",
+          "correct": false,
+          "feedback": "This gives a country of origin."
+        },
+        {
+          "text": "I'm Chinese.",
+          "correct": true,
+          "feedback": "Correct."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أي جملة تذكر الجنسية؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Two sentence patterns\" (a choice screen has no title field)"
+    },
+    {
+      "id": "A1-C02-L07-S21",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen to the word beats",
+      "explanation": "Japanese: final syllable. Chinese: final syllable. Italian: stress the second syllable. Listen for the stronger part.",
+      "examples": [
+        {
+          "text": "Japanese",
+          "audio": {
+            "text": "Japanese",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "nese"
+          ]
+        },
+        {
+          "text": "Chinese",
+          "audio": {
+            "text": "Chinese",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "nese"
+          ]
+        },
+        {
+          "text": "Italian",
+          "audio": {
+            "text": "Italian",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "tal"
+          ]
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "استمع إلى المقطع الأقوى: الأخير في Japanese وChinese، والثاني في Italian."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): stressed syllable highlighted (Japa**nese**, Chi**nese**, I**tal**ian); British English target; design syllables: [{\"word\": \"Japanese\", \"syllables\": [\"Jap\", \"a\", \"nese\"], \"stress_index\": 2}, {\"word\": \"Chinese\", \"syllables\": [\"Chi\", \"nese\"], \"stress_index\": 1}, {\"word\": \"Italian\", \"focus\": \"primary stress on second syllable; do not assess a fixed syllable count\"}]. verify natural stress and syllabification in selected voice; no automatic stress rating: the browser voice has not been checked."
+    },
+    {
+      "id": "A1-C02-L07-S22",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which part sounds stronger?",
+      "stimulus": {
+        "audio": {
+          "text": "Japanese",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "1 · Jap",
+          "correct": false,
+          "feedback": "Listen to the last part."
+        },
+        {
+          "text": "2 · a",
+          "correct": false,
+          "feedback": "Listen again."
+        },
+        {
+          "text": "3 · nese",
+          "correct": true,
+          "feedback": "Yes. The last syllable is stressed."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أي مقطع أقوى؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Hear the stress\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+    },
+    {
+      "id": "A1-C02-L07-S23",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "How many syllables?",
+      "stimulus": {
+        "audio": {
+          "text": "Chinese",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "2",
+          "correct": true,
+          "feedback": "Yes. Two syllables."
+        },
+        {
+          "text": "3",
+          "correct": false,
+          "feedback": "Listen again: two beats."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "كم مقطعًا صوتيًا؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Count the beats\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+    },
+    {
+      "id": "A1-C02-L07-S24",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Listen, then say it.",
+      "model": {
+        "text": "I'm Italian.",
+        "audio": {
+          "text": "I'm Italian.",
+          "speaker": "mia"
+        }
+      },
+      "focus": {
+        "kind": "word_stress",
+        "marked_text": "I'm I**tal**ian."
+      },
+      "tip": "Stress the second syllable.",
+      "record": true,
+      "feedback_clear": "Good. Play the model again and compare.",
+      "accepted": [
+        "I'm Italian."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(I'm|I am) Italy.",
+          "feedback": "Say the nationality: Italian."
+        }
+      ],
+      "feedback_no_match": "Say: I'm Italian.",
+      "localizations": {
+        "ar": {
+          "instruction": "النبر على المقطع الثاني."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): listen/repeat and word matching only; not measured stress. The app checks words only; it never judges the sound. Human audio QA needed before learners (browser voice in the preview)."
+    },
+    {
+      "id": "A1-C02-L07-S25",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Find the country word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say the country name that goes with this nationality.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Japan"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Japanese",
+          "feedback": "Say the country, not the nationality."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "الجنسية: ياباني / يابانية — اسم الدولة؟",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): reverse lexical association"
+    },
+    {
+      "id": "A1-C02-L07-S26",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Find the country word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say the country name that goes with this nationality.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "China"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Chinese",
+          "feedback": "Say the country, not the nationality."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "الجنسية: صيني / صينية — اسم الدولة؟",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): reverse lexical association"
+    },
+    {
+      "id": "A1-C02-L07-S27",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Find the country word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say the country name that goes with this nationality.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Brazil"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Brazilian",
+          "feedback": "Say the country, not the nationality."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "الجنسية: برازيلي / برازيلية — اسم الدولة؟",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): reverse lexical association"
+    },
+    {
+      "id": "A1-C02-L07-S28",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about nationality",
+      "instruction": "Nationality is stated by the person.",
+      "image": null,
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "What nationality are you?",
+          "audio": {
+            "text": "What nationality are you?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "nora",
+          "text": "I'm Australian.",
+          "audio": {
+            "text": "I'm Australian.",
+            "speaker": "nora"
+          }
+        },
+        {
+          "speaker": "nora",
+          "text": "And you?",
+          "audio": {
+            "text": "And you?",
+            "speaker": "nora"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "I'm Italian.",
+          "audio": {
+            "text": "I'm Italian.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "instruction": "الشخص هو من يذكر جنسيته."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): line translations in the design (ما جنسيتك؟ / أنا أسترالية. / أنا إيطالي.) are not represented: a dialogue line has no support-text field"
+    },
+    {
+      "id": "A1-C02-L07-S29",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask the question",
+      "situation": null,
+      "partner": {
+        "audio": {
+          "text": "Hello.",
+          "speaker": "mia"
+        }
+      },
+      "prompt": "Ask the visitor their nationality.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "What nationality are you?",
+        "What (is|'s) your nationality?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Where are you from?",
+          "feedback": "Ask about nationality, not origin."
+        },
+        {
+          "pattern": "Are you {name}?",
+          "feedback": "Ask about nationality: What nationality are you?"
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل الزائر عن جنسيته."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking; also accepts the natural \"What's your nationality?\"; near miss for a name question"
+    },
+    {
+      "id": "A1-C02-L07-S30",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What nationality does the speaker say?",
+      "stimulus": {
+        "audio": {
+          "text": "I'm from Egypt. I'm Italian.",
+          "speaker": "nora"
+        }
+      },
+      "options": [
+        {
+          "text": "Egyptian",
+          "correct": false,
+          "feedback": "Egypt is her origin here."
+        },
+        {
+          "text": "Italian",
+          "correct": true,
+          "feedback": "Correct. She says Italian."
+        },
+        {
+          "text": "Japanese",
+          "correct": false,
+          "feedback": "Listen to the nationality."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "ما الجنسية التي ذكرها المتحدث؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Two different facts\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+    },
+    {
+      "id": "A1-C02-L07-S31",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the nationality",
+      "prompt": "Write a sentence from the nationality field.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital I, capital C, any apostrophe and the full stop.",
+      "allow_retry": true,
+      "accepted": [
+        "(I'm|I am) Chinese."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(I'm|I am) from Chinese.",
+          "feedback": "Nationality does not use from."
+        },
+        {
+          "pattern": "(I'm|I am) from China.",
+          "feedback": "That gives the country. Write the nationality."
+        },
+        {
+          "pattern": "(I'm|I am) China.",
+          "feedback": "Use the nationality: Chinese."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Your nationality",
+            "value": "Chinese"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب جملة تذكر الجنسية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near misses added: the country sentence, and the country word for the nationality"
+    },
+    {
+      "id": "A1-C02-L07-S32",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet a visitor",
+      "situation": "Role-play: you meet a visitor.",
+      "goal": "Exchange nationalities.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Your nationality",
+            "value": "Brazilian"
+          },
+          {
+            "label": "Your country",
+            "value": "Japan"
+          }
+        ]
+      },
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask about nationality",
+            "required": true,
+            "accepted": [
+              "What nationality are you?",
+              "What (is|'s) your nationality?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where are you from?",
+                "feedback": "Ask about nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Ask about nationality.",
+            "localizations": {
+              "ar": {
+                "instruction": "اسأل عن الجنسية."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I'm Egyptian. And you?",
+          "audio": {
+            "text": "I'm Egyptian. And you?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give your nationality",
+            "required": true,
+            "accepted": [
+              "(I'm|I am) Brazilian."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(I'm|I am) Japanese.",
+                "feedback": "Check the nationality field."
+              },
+              {
+                "pattern": "(I'm|I am) from Brazil.",
+                "feedback": "Give your nationality, not country."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Give your nationality.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر جنسيتك."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Where are you from?",
+          "audio": {
+            "text": "Where are you from?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give your country",
+            "required": true,
+            "accepted": [
+              "(I'm|I am) from Japan."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(I'm|I am) from Brazil.",
+                "feedback": "Check the country field."
+              },
+              {
+                "pattern": "(I'm|I am) (Japanese|Brazilian).",
+                "feedback": "Give your country, not a nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Give your country.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر بلدك."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "feedback_success": "You practised the conversation.",
+      "text_fallback": true,
+      "allow_retry": true,
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): fixed-fact communicative rehearsal; record support and modality per turn. closed by default; role facts always visible; current instruction only; skip is practice, not success. The screen success message is neutral, so it stays true after a skipped line. Situation line added (required field)."
+    },
+    {
+      "id": "A1-C02-L07-S33",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "What you can do",
+      "items": [
+        "Country: Japan → I’m from Japan.",
+        "Nationality: Japanese → I’m Japanese.",
+        "What nationality are you?",
+        "Use the nationality stated by the person."
+      ],
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): self-review, not mastery"
+    }
+  ]
+}

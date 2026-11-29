@@ -181,3 +181,168 @@ The child screen's title is left out (the frame shows the group title and "n of 
 ### Tests
 
 `demo/app/scripts/pilot_checks.mjs` checks, in the built preview: support off and on, set and sequence groups, cues, the role card at every learner turn, matching (wrong pairs, undo, no double pairing, completion) and the lesson end.
+
+## Reference lessons v1.0 (28 Nov 2026): final preview contracts
+
+The owner approved A1-C01-L01 and A1-C02-L01 as the reference lessons (`00-project/reference-lessons/v1.0/`). Main-app integration is **deferred**; this preview stays the content-development environment. Last additions:
+
+- **Notice: punctuation highlights.** A highlight made only of punctuation (an apostrophe, a full stop) is shown in a tinted box (`MarkedExample` in `NoticePlus.tsx`); word highlights keep the app's colour. Porting: the app's `NoticeView` would need the same rule.
+- **`target_language.supporting`** (lesson level): alternatives the lesson presents explicitly for recognition, apart from `core` (produce) and `exposure` (heard in passing). Authoring metadata only; the app validator would need the key.
+- **Arabic cue in a choice:** use the existing `stimulus: {text}` (as in A1-C02-L01-S26), not inline in the English prompt.
+- **`recap`:** rendered by the preview (`RecapView`). The app validator accepts it, but the app converter has no `recap` case and the app's completion screen doesn't show `completion.recap`; both are on the backlog.
+
+Run `tools/check_reference_lessons.sh` after any change to these lessons or to the preview.
+
+## Role card on scripted role-plays (`ai_conversation`), approved 28 Nov 2026
+
+`role: {facts: [{label, value}]}` on an `ai_conversation` screen renders the same `RoleCard` as speaking and guided exchanges, above the conversation, sticky under the header at every learner turn (`PreviewCoursePlayer.tsx`, PREVIEW mark). The checker treats it like the other role cards and also rejects a fact that contains any accepted answer of the scenario's learner turns. Tested on 390×844 and 360×640 screens with an eight-turn conversation (`demo/app/scripts/checkpoint_checks.mjs`).
+
+`ai_conversation` is a scripted role-play: no AI service. Learner-facing titles say Role-play or Conversation practice.
+
+**App needs:** accept `role` on `ai_conversation` in `lcContent.validate.ts`; carry it in `convert.lib.ts`; render the card in the V2 player's conversation step.
+
+## Checkpoint behaviour (preview fixes, 28 Nov 2026)
+
+- **Single attempt for scored speaking / text_input / pronunciation** (`AnswerScreenPlus` `singleAttempt`, as ChoiceBlock and ReorderView already had): one submission, feedback without "Try again", locked.
+- **A retry after "not yet" is practice** (owner decision): the retried item or conversation part is played again, but the scored answers and the conversation report keep the first attempt. The result screen shows the first-attempt result with a note; the CTA then continues. This supersedes the app's D12 "latest evidence replaces the failed attempt" for assessment evidence.
+- `data-checkpoint-evidence` (hidden) on the result screen carries the first-attempt result and the practice outcome, for the tests.
+
+## LX Design Audit v1, Batch A (29 Nov 2026): proposed, pending owner review
+
+Specified in `00-project/imports/2026-11-28-chatgpt-lx-design-audit-v1/source/DESIGN_SPEC.md` §2 (LX-01, LX-02, LX-04). Checker: `tools/proposed_lc_extensions.ts`. Runtime checks: `demo/app/scripts/lx_checks.mjs`.
+
+### `scene_sequence` (LX-01): several short encounters, one at a time
+
+| Field | Type | Notes |
+|---|---|---|
+| `title` | string | Localizable. |
+| `scenes` | 1–6 × `{ id, label, cue?, image?, badge?, facts?, lines, localizations? }` | `id` is local to the screen (`morning`); the screen id is the stable parent. `label` and `cue` (`{text, lang}`, required) are text outside the picture. `badge: {text}` is a name card drawn as UI text. `facts` as below. `lines`: 1–6 × `{speaker, text, audio, highlight?}`. `localizations.ar.label`: optional support text. |
+
+**Behaviour**
+- One scene at a time: picture (or a one-line fallback), label and cue, name card and facts, then the lines with avatar, name and audio. "Play the scene" plays the lines in order.
+- The footer button says "Next scene" until the last scene, then the screen's CTA; a Back button returns to the previous scene. Segments at the top jump to visited scenes only, never ahead.
+- Continue unlocks once every scene has been visited. Visiting is presentation state, not an answer: nothing enters the answer record or the score.
+- No autoplay and no compulsory audio. Each scene has its own audio provider, so changing scene stops whatever is playing; lines never overlap.
+- The scene state (current scene, furthest scene seen) is kept for the lesson run and reset on a new run.
+
+**Porting:** a `SceneSequenceScreen` interface; a `case` in `ScreenView`; the player's footer needs an optional "step" mode (label, next, back) and a "visited" gate beside `needsAnswer`; the validator entry and the semantic checks of `checkSceneSequence`.
+
+### `pattern_explorer` (LX-02): which part of the sentence changes
+
+| Field | Type | Notes |
+|---|---|---|
+| `title`, `intro?`, `note?` | string | Localizable. `note` is one self-check line (e.g. punctuation). |
+| `models` | 2–4 × `{ id, facts, text, meaning?, audio }` | Each sentence is written in full in the lesson (never generated). Every model has the same fact labels, in order. `meaning` is required content. |
+| `contrast` | ≤3 × `{ label, text, audio, localizations? }` | Related sentences side by side, always shown. |
+
+**Behaviour:** the fact cards are a radio group; choosing one shows its sentence with the facts' marks, a legend naming each mark in words, the meaning and its audio. Switching models stops audio. Trying every model unlocks Continue; choosing is never an answer. Marks differ in shape (solid, wavy, dotted underline) as well as colour.
+
+### Facts and marks (`Facts.tsx`): `language_card.facts`, scene and model facts
+
+`{ label, value, mark?, localizations? }`. The value is shown as text. `mark` names the part of the sentence the fact explains (`"not Nora"`); it gets that fact's mark style and a legend entry. On a language card, `facts` replaces `highlight`.
+
+### Pictures (LX-04): `PreviewImage.tsx` and `demo/assets/images/manifest.json`
+
+- The build embeds each mapped file once; lesson JSON keeps only the app's image descriptor. Replacing artwork changes the file or the mapping, never the lesson.
+- The course-ui shim's `LessonImage` shows the file when one is mapped and the app's placeholder otherwise, so screens without files (every reference lesson) are unchanged.
+- New components use a one-line fallback instead of an empty 3:2 frame. Thumbnails in `set` groups (56–80 px) and `cue.image` pictures are left out when missing; a `cue.image` is decorative (empty alt, hidden from screen readers), because the required cue is the text.
+- `?images=off` in the URL switches every picture off, to check the fallbacks.
+
+### Other preview changes in Batch A
+
+- **Dialogues with three or more speakers** (`DialoguePlus.tsx`): one column, avatar and name on every line. Dialogues with one or two speakers keep the app's view. No new field.
+- **Role-play setup with a role card** (`AiSetupPlus.tsx`): `role` on `ai_setup`; the setup shows the title, the scenario's `goal`, who you talk to, the role card and the useful language. Scenarios may carry `localizations.ar.goal` / `.situation`.
+- **Notice labels in Arabic script** are shown as the example's meaning under it, at reading size (`NoticePlus.tsx`).
+- **Line breaks in typed-answer prompts** (`\n`) start a new line (`AnswerScreenPlus.tsx`).
+- **`instruction`** is a localizable guidance field.
+
+## A1-C02 Batch A (29 Nov 2026): pattern_explorer extended for profiles and perspective
+
+Specified in `00-project/imports/2026-11-29-chatgpt-a1-c02-batch-a-design-v1/source/COMPONENT_CONTRACTS.json` ("profile_explorer", "pattern_explorer"). Following its "reuse first" rule, there is no new screen type: `pattern_explorer` gained optional fields. Runtime checks: `demo/app/scripts/c02_checks.mjs`.
+
+| Field | Where | Notes |
+|---|---|---|
+| `image` | screen | Picture above the cards (compact fallback when missing). |
+| `name` | model | Card heading, e.g. the visitor (L02-S12, L03-S22). Left out when every card is the same person (L03-S13: the cards are the fact labels). |
+| `lines` | model | 1–4 authored lines `{speaker, text, audio}` instead of `text` + `audio`: e.g. "Are you from Egypt?" (Alex) / "Yes, I am." (Maya). Shown with avatar and name; "Play all" plays them in order. |
+| `speaker`, `addressee` | model | Perspective (L06-S21, L03-S28): "Maya → Alex" with both avatars and names, an arrow and a screen-reader sentence ("Maya speaks to Alex"). Never inferred from a picture. |
+| `highlight` | model | Parts to mark that no fact names ("I'm", "You're"). |
+| `meaning` | fact | The label's required Arabic gloss (City / مدينة), shown whatever the support setting. |
+
+**Unchanged rules:** every view must be opened before Continue; choosing is never an answer; switching views stops audio; models are authored, never generated. The "same fact labels on every card" rule now applies only to substitution models (one sentence, no speaker).
+
+**Other preview changes in this batch:**
+- **`notice.image`:** shown only when the preview has the picture (the app's notice view shows none).
+- **Native emoji assets:** `{"emoji": "🇲🇽"}` in `demo/assets/images/manifest.json`, the temporary flags.
+- **A cue with a line break or over 14 characters** (a fact card "Name: Leo / Role: Student") keeps its lines at a smaller size.
+- **A `\n` in a choice's text stimulus** starts a new line.
+- **Tests:** `tools/validate_with_app.ts` can check which near miss fired (`"feedback"` map in a test entry).
+
+**Not rendered (reported):** a guided-exchange learner turn's `move` is internal; per-turn intent is carried by the goal.
+
+## Owner review of LX Batch A and LX Batch B (29 Nov 2026)
+
+The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for this round: `lx_checks.mjs` and `checkpoint_checks.mjs`.
+
+**Pictures.** A picture without a file now renders nothing, on every screen, including the app's own (owner decision). The reviewer drawer lists each picture as "temporary picture" or "picture missing". This also changes how the frozen reference lessons look: their placeholder frames are gone, and their JSON is unchanged.
+
+**`pattern_explorer` contrast per model.** `models[].contrast` rows are shown with that model only (L03-S13: This is Leo. / This is my friend, Leo.; L06-S08: "Also correct" for each pair). A row's `localizations.ar.meaning` is an optional Arabic meaning.
+
+**Speaker reveal (LX-03)** (`ScriptedConversationPlus`):
+- **Where:** `speaker_reveal: [{speaker, before, at}]` on a guided exchange or on an `ai_scenarios` entry.
+- **Before the introduction:** each line, its audio button's accessible name, the role-play header ("With New visitor, Alex and Mia") and the setup's "You talk to" use `before`.
+- **The reveal:** once the line at `at` displays, the real name is shown. A retry that starts later shows the name from the start; a fresh attempt hides it again.
+- **Unchanged:** voices, answers and branches.
+
+**Narrator scene dividers.** A narrator line is a divider with its own audio button, never a character bubble. A scenario's `dividers: [{at, label, localizations?}]` adds a label, such as "Later" / لاحقًا.
+
+**`AiConversationPlus`** (a fork of AiConversationView) plays every role-play through `ScriptedConversationPlus`. That is the same matching, support ladder and turn reports, plus the role card, speaker reveal and dividers.
+
+**`AiSetupPlus`** is used with a role card or a speaker reveal. Its useful language sits behind "What can I say?", closed by default.
+
+**Grouped language cards** (`set`): when the cards have different labels, each card shows its own (L02 "Say it first" / "Reply"). `label` is localizable.
+
+**`phrase_set`:** `phrases[].meaning` shows a required meaning under the phrase (L07-S04).
+
+**Checkpoint results** (`CheckpointResultPlus`, following `CHECKPOINT_DECISIONS.md`):
+- **Heading:** "Checkpoint passed" (role-play rubric 3), "Checkpoint passed with support" (rubric 2) or "Not yet — practise and try a new checkpoint."
+- **First-try line:** "All assessed tasks correct on the first try." appears only when every scored item and turn was right.
+- **Breakdown:** a row per scoring component; unscored reading and writing are listed apart.
+- **Practice list:** every wrong scored item, even after a pass.
+- **History:** this session's earlier attempts.
+- **Fresh attempt:** "Try a new checkpoint" starts one: a new attempt number, everything reset, and the earlier result kept in the history and in `data-checkpoint-evidence`. Nothing is persisted.
+- **Unchanged:** the internal states, weights and pass predicates.
+
+## Owner review of A1-C02 Batch A (29 Nov 2026)
+
+**`pattern_explorer.layout`** (default `cards`):
+- **`profile`:** compact name selectors, then the selected person's facts. Each fact is followed by the authored lines that express it (`lines[].fact` = the fact's label). Used in L02-S12 and L03-S22.
+- **`visitor_card`:** one card with a row per model (Name / Country / Role). Choosing a row reveals that row's question and answer. Used in L03-S13.
+- **`perspective`:** `participants` (two, with fixed facts that are the same for every model). The selected model's speaker is marked "Speaking", the other "Listening", and an arrow points to the addressee; a screen-reader sentence says "Maya speaks to Alex". Each full or contracted form is that model's own `contrast` row. Used in L06-S21 and L03-S28.
+
+**`notice`:**
+- **`layout: "pairs"`:** examples two by two with an arrow (L02-S24 long → short name; L03-S14 statement → question).
+- **`facts` with `fact_style: "door"`:** labelled doors drawn as UI text with accessible names (L03-S27 Room A / Room B).
+
+**Per-turn instruction:** a learner turn's `instruction` (with optional `localizations.ar.instruction`) is shown in the "Your turn" box for that turn only. It is the task, never the answer, and not a hint, so it isn't counted as support. `move` stays internal.
+
+**Short-answer guard** (`tools/short_answer_guard.ts`, used by `AnswerScreenPlus`, `ScriptedConversationPlus` and the test runner):
+- **What it does:** a bare contracted affirmative short answer ("Yes, I'm.", "Yes, you're.", "Yes, I'm. And you?") gets "In a short answer, use the full form: Yes, I am." before the matcher can expand it.
+- **What it leaves alone:** complete sentences ("Yes, I'm a student.", "No, I'm not.").
+- **Speech:** the guard only sees the transcript, so a recogniser that writes "I'm" for a spoken "I am" would be rejected too.
+- **The app:** its matcher is unchanged (backlog 9f).
+
+## A1-C02 Batch B (29 Nov 2026, pending review): group perspective and practice cards
+
+**`pattern_explorer` multi-participant perspective** (backward compatible: the two-person form above is unchanged and still used by L06-S21 and L03-S28). It is used when a perspective screen has more than two `participants`, `groups`, a list `addressee` or a `referent`:
+- **People:** 2–4 `participants`, each with optional fixed facts (up to 4; a fact `meaning` is required content).
+- **Groups:** `groups: [{id, members, facts?}]` draw an outlined box labelled "Group · مجموعة" with the members' names; group facts are only facts every member shares (the checker rejects a contradiction).
+- **Roles per model:** one `speaker`, one or more addressees (`addressee` as a list), and an optional `referent` (who the model is about). Each person carries text badges "Speaking" / "Listening" / "About" with their Arabic meanings (يتحدث / يستمع / المتحدث عنه) shown whatever the support setting; the speaker has a solid outline and the referent a dashed one, so nothing relies on colour.
+- **Relation row:** speaker → listeners (arrow) and "About: Maya and Mia". Screen readers hear "Maya speaks to Alex about Maya and Mia".
+- **Unchanged:** authored lines with their own audio (no generated sentences), no autoplay, audio stops on switching, every view opened before Continue, nothing scored. At 320 px the group box spans the width with its members two by two; other people sit below.
+- **Checker:** participants unique and in the cast; members unique participants in one group at most; addressees non-empty participants, never the speaker; referent participants; every line by a participant; and, with a referent, the speaker's own lines agree with it (*we* → includes the speaker and someone else; *you* → the listeners; *they* → two or more others; *he/she* → one other; *I* → the speaker).
+- Used in L08-S08 (Maya and Mia with Alex), L08-S19 (room check), L04-S04 (Maya speaks to Alex about Leo) and L09-S19 (Leo and Mia, Maya, Alex: *we* / *you* / *they*).
+
+**Role card heading:** `role.title` replaces "Your role" (e.g. "Practice card", with optional `localizations.ar.title` بطاقة تدريبية); `role` may also sit on `text_input`. All Batch B fact cards are headed "Practice card": the facts are assigned for that task, not the characters' biographies.
+
+**Short-answer guard:** unchanged code; it already covered *we're*. "Yes, we're." / "Yes we’re" / "Yes, we're. And you?" get "In a short answer, use the full form: Yes, we are."; "Yes, we're students." passes. *They're / he's / she's* bare answers are also rejected (unit cases only; their lessons come later).

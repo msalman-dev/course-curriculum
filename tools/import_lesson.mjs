@@ -113,7 +113,12 @@ for (const plan of plans.values()) {
   const prefix = plan.chapterFile.replace(/_chapter\.json$/, '');
   const writes = [];
   for (const lesson of plan.lessons) {
-    const name = fileOf.get(lesson.id) ?? `${prefix}_lesson_${String(lesson.position).padStart(2, '0')}${lesson.kind === 'checkpoint' ? '_checkpoint' : ''}.json`;
+    // A new file is named after the lesson id (L05 → _lesson_05), not its position: positions change
+    // when lessons are reordered, and a position-based name could be another lesson's file.
+    const number = lesson.id.match(/-L(\d{2})$/)?.[1] ?? String(lesson.position).padStart(2, '0');
+    const name = fileOf.get(lesson.id) ?? `${prefix}_lesson_${number}${lesson.kind === 'checkpoint' ? '_checkpoint' : ''}.json`;
+    const holder = [...fileOf].find(([id, f]) => f === name && id !== lesson.id);
+    if (holder) throw new Error(`${name} already holds ${holder[0]}; not overwriting it with ${lesson.id}.`);
     writes.push({ lesson, name, replaces: fileOf.has(lesson.id) });
     if (!plan.chapter.lessons.includes(lesson.id)) plan.chapter.lessons.splice(Math.max(0, lesson.position - 1), 0, lesson.id);
   }
@@ -138,8 +143,22 @@ for (const plan of plans.values()) {
   }
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`\n${path.relative(ROOT, plan.dir)}\n${report.trim()}`);
+  // Only errors in the files being imported (or the chapter file) block the import. Errors that other,
+  // untouched lessons of the chapter already had are reported but don't block it. A file the report
+  // doesn't mention at all (e.g. the validator crashed) counts as blocking.
+  const names = [plan.chapterFile, ...writes.map((w) => w.name)];
+  const ids = writes.map((w) => w.lesson.id);
+  const fileLine = (name) => report.split('\n').find((l) => new RegExp(`^[✔✖] ${name.replace(/\./g, '\\.')}\\s`).test(l));
+  const ownErrors = [
+    ...names.filter((n) => !fileLine(n) || fileLine(n).startsWith('✖')),
+    ...report.split('\n').filter((l) => /^error\s/.test(l) && ids.some((id) => l.includes(id))),
+  ];
+  if (!ok && ownErrors.length === 0) {
+    console.log('\nOther lessons in this chapter have errors from before; they don\'t block this import.');
+    ok = true;
+  }
   if (!ok && !flag('--force')) {
-    console.log('\nNot imported: fix the errors above (or send them back to ChatGPT), or rerun with --force.');
+    console.log(`\nNot imported: fix the errors above in ${ownErrors.join(', ')} (or send them back to ChatGPT), or rerun with --force.`);
     failed = true;
     continue;
   }

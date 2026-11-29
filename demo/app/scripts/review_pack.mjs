@@ -7,7 +7,8 @@
 //   <lesson>/<lesson>.json         the lesson file itself
 //   <lesson>/screens/*.png         the screenshots on their own
 //   REVIEW_REQUEST.md              the review prompt (00-project/authoring/prompts/review_lesson.md), filled in
-//   SCREEN_TYPES.md, LESSON_FORMAT.md  the references the prompt cites
+//   SCREEN_TYPES.md, LESSON_FORMAT.md  the technical contract the prompt cites
+//   CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md  the educational standard and checklist
 // and zips the folder to review-packs/<id>.zip.
 //
 //   node demo/app/scripts/review_pack.mjs B1-C04-L01            one lesson
@@ -20,7 +21,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadCurriculum, resolve } from './lib/curriculum.mjs';
-import { answerScreen, continueUnlocked, cta, isInteractive, launchBrowser, newPreviewPage, shownWith, wait } from './lib/play.mjs';
+import { answerScreen, continueUnlocked, cta, isInteractive, isPresentationStep, launchBrowser, newPreviewPage, shownWith, visitSteps, wait } from './lib/play.mjs';
 import { renderLesson, renderScreen } from '../src/shell/lessonScript.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -29,9 +30,12 @@ const ROOT = path.resolve(DEMO, '..');
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const option = (name) => (args.indexOf(name) >= 0 ? args[args.indexOf(name) + 1] : null);
-const id = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--out');
+const id = args.find((a, i) => !a.startsWith('--') && !['--out', '--attach'].includes(args[i - 1]));
+// --attach <file or folder> (repeatable): extra review material copied into the pack, e.g. validation
+// results, the implementation report, the lesson brief and QA record, wrong-answer screenshots.
+const attachments = args.filter((a, i) => args[i - 1] === '--attach').map((a) => path.resolve(a));
 if (!id) {
-  console.log('Usage: node demo/app/scripts/review_pack.mjs <lesson or chapter id> [--dark] [--out <dir>]');
+  console.log('Usage: node demo/app/scripts/review_pack.mjs <lesson or chapter id> [--dark] [--out <dir>] [--attach <file or folder>]…');
   process.exit(1);
 }
 
@@ -134,6 +138,14 @@ for (const [n, lesson] of found.lessons.entries()) {
     if (shownWith(lesson, i)) continue; // on the same page as the first screen of its set
     try {
       const interactive = isInteractive(s);
+      if (isPresentationStep(s)) {
+        // LX audit: one screenshot per scene / model (nothing is answered on these screens).
+        await visitSteps(page, s, (step) => snap(i, step, s.type === 'scene_sequence' ? `scene “${step}”` : `model “${step}”`));
+        if (!(await continueUnlocked(page))) throw new Error('Continue never unlocked');
+        await cta(page).click();
+        await wait(page, 350);
+        continue;
+      }
       await snap(i, interactive ? 'before' : '', interactive ? 'before answering' : 'screen');
       if (interactive) {
         await answerScreen(page, lesson, s);
@@ -164,14 +176,17 @@ const promptFile = fs.readFileSync(path.join(AUTHORING, 'prompts/review_lesson.m
 const prompt = promptFile.split(/^---$/m)[1]?.trim() ?? promptFile;
 fs.writeFileSync(
   path.join(OUT, 'REVIEW_REQUEST.md'),
-  `# Please review ${scope}\n\nLevel: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => `${l.id}-review.pdf`).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md.\n\n${prompt}\n`
+  `# Please review ${scope}\n\nLevel: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => `${l.id}-review.pdf`).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md.\n\n${prompt}\n`
 );
-for (const ref of ['SCREEN_TYPES.md', 'LESSON_FORMAT.md']) fs.copyFileSync(path.join(AUTHORING, ref), path.join(OUT, ref));
+for (const ref of ['SCREEN_TYPES.md', 'LESSON_FORMAT.md', 'standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md', 'standards-v2/LESSON_QA_CHECKLIST.md']) fs.copyFileSync(path.join(AUTHORING, ref), path.join(OUT, path.basename(ref)));
 const lines = report.map((r) => `- ${r.lesson.id} · ${r.lesson.title}: ${r.shots} screenshots${r.stoppedAt ? ` (stopped at ${r.stoppedAt}; later screens have text but no screenshots)` : ''}`);
 fs.writeFileSync(
   path.join(OUT, 'README.md'),
-  `# Review pack: ${id}\n\nMade ${new Date().toISOString().slice(0, 10)} from the built preview (snapshot in demo/snapshot_manifest.json).\n\n${lines.join('\n')}\n\nTo send to ChatGPT: upload the PDF(s) (they include the screenshots and the content), SCREEN_TYPES.md and LESSON_FORMAT.md, then paste REVIEW_REQUEST.md. The .md, .json and screens/ files are there if you want them.\n`
+  `# Review pack: ${id}\n\nMade ${new Date().toISOString().slice(0, 10)} from the built preview (snapshot in demo/snapshot_manifest.json).\n\n${lines.join('\n')}\n\nTo send to ChatGPT: upload the PDF(s) (they include the screenshots and the content), SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md and LESSON_QA_CHECKLIST.md, then paste REVIEW_REQUEST.md. The .md, .json and screens/ files are there if you want them.\n`
 );
+
+for (const a of attachments) fs.cpSync(a, path.join(OUT, 'attached', path.basename(a)), { recursive: true });
+if (attachments.length) fs.appendFileSync(path.join(OUT, 'README.md'), `\nAttached for review (in attached/): ${attachments.map((a) => path.basename(a)).join(', ')}.\n`);
 
 // Zip it (Python's zipfile is always available here).
 const zip = `${OUT}.zip`;

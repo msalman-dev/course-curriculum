@@ -4,21 +4,55 @@
   "chapter_id": "A1-C02",
   "position": 2,
   "kind": "lesson",
-  "title": "Your City and Language",
-  "learner_promise": "Learn to say where you live and what language you speak.",
-  "micro_objective": "Say I live in + place and I speak + language in a short personal exchange.",
-  "estimated_minutes": 8,
-  "support_range": ["S0", "S3"],
+  "title": "Talking About Your City and Country",
+  "learner_promise": "Say your city and country when you meet someone.",
+  "micro_objective": "Give city or country of origin and recognize the remaining core countries.",
+  "estimated_minutes": 20,
+  "support_range": [
+    "S0",
+    "S1"
+  ],
   "target_language": {
-    "core": ["I live in...", "I speak...", "city", "language"],
-    "exposure": []
+    "core": [
+      "city",
+      "Mexico",
+      "Spain",
+      "Turkey",
+      "United Kingdom",
+      "United States",
+      "I'm from [city].",
+      "I'm from the UK.",
+      "I'm from the US."
+    ],
+    "exposure": [
+      "Cairo",
+      "Rio de Janeiro",
+      "Ankara",
+      "Madrid"
+    ],
+    "supporting": [
+      "I am from [place].",
+      "the United Kingdom",
+      "the United States",
+      "the UK",
+      "the US"
+    ]
   },
-  "recycled_language": ["Where are you from?", "I'm from...", "I am from...", "Nice!"],
+  "recycled_language": [
+    "A1-C02-L01: country; Egypt, Brazil, Japan, China, Italy, Australia; Where are you from?; I’m from…",
+    "A1-C01-L02: Nice to meet you.",
+    "A1-C01-L05: And you?"
+  ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can say where you live and what language you speak.",
-    "recap": ["I live in...", "I speak..."],
-    "next_preview": "Next: ask back and talk about another person.",
+    "ability": "You practised giving your city and country, and five more country names.",
+    "recap": [
+      "city / country",
+      "I'm from Cairo.",
+      "I'm from the UK.",
+      "I'm from the US."
+    ],
+    "next_preview": "Next: talk about your role.",
     "cta": "Continue to Lesson 3"
   },
   "screens": [
@@ -31,259 +65,1439 @@
       "critical": false,
       "cta": "Start",
       "eyebrow": "Chapter 2 · Lesson 2",
-      "title": "Your City and Language",
-      "subtitle": "Learn to say where you live and what language you speak.",
-      "image": {
-        "id": "a1-c02-l02-s01-hero",
-        "aspect": "3:2",
-        "brief": "Maya and Leo chatting beside a simple world map display with small visual hints of a city skyline and speech symbols. Use the approved Maya and Leo character references. No text in the image.",
-        "characters": ["maya", "leo"]
-      },
-      "features": ["Say where you live", "Say a language you speak", "Build a short personal profile"]
+      "title": "Talking About Your City and Country",
+      "subtitle": "Say your city and country when you meet someone.",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "subtitle": "اذكر مدينتك وبلدك عند التعارف."
+        }
+      }
     },
     {
-      "id": "A1-C02-L02-S02",
-      "type": "dialogue",
+      "id": "A1-C02-L02-S12",
+      "type": "pattern_explorer",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "City or country?",
+      "intro": "Tap a visitor.",
+      "image": null,
+      "models": [
+        {
+          "id": "maya",
+          "name": "Maya",
+          "facts": [
+            {
+              "label": "City",
+              "meaning": "مدينة",
+              "value": "Cairo"
+            },
+            {
+              "label": "Country",
+              "meaning": "دولة / بلد",
+              "value": "Egypt"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "maya",
+              "text": "I'm from Cairo.",
+              "audio": {
+                "text": "I'm from Cairo.",
+                "speaker": "maya"
+              },
+              "fact": "City"
+            },
+            {
+              "speaker": "maya",
+              "text": "I'm from Egypt.",
+              "audio": {
+                "text": "I'm from Egypt.",
+                "speaker": "maya"
+              },
+              "fact": "Country"
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "name": "Leo",
+          "facts": [
+            {
+              "label": "City",
+              "meaning": "مدينة",
+              "value": "Rio de Janeiro"
+            },
+            {
+              "label": "Country",
+              "meaning": "دولة / بلد",
+              "value": "Brazil"
+            }
+          ],
+          "lines": [
+            {
+              "speaker": "leo",
+              "text": "I'm from Rio de Janeiro.",
+              "audio": {
+                "text": "I'm from Rio de Janeiro.",
+                "speaker": "leo"
+              },
+              "fact": "City"
+            },
+            {
+              "speaker": "leo",
+              "text": "I'm from Brazil.",
+              "audio": {
+                "text": "I'm from Brazil.",
+                "speaker": "leo"
+              },
+              "fact": "Country"
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "intro": "اضغط على إحدى البطاقتين."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): design type profile_explorer → pattern_explorer (profile: card name, labelled facts with required meanings, authored lines). presentation, no geography inference; all facts supplied Owner review of A1-C02 Batch A (29 Nov 2026): profile layout: compact visitor selectors, then the selected visitor's city and country, each with its own sentence and audio; the generic card picture removed.",
+      "layout": "profile"
+    },
+    {
+      "id": "A1-C02-L02-S13",
+      "type": "language_card",
       "activity_type": null,
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "More about Maya and Leo",
-      "instruction": "Listen to Maya and Leo.",
-      "lines": [
-        {
-          "speaker": "maya",
-          "text": "I'm from Egypt. I live in Cairo. I speak Arabic.",
-          "audio": {"text": "I'm from Egypt. I live in Cairo. I speak Arabic.", "speaker": "maya"},
-          "highlight": ["I live in Cairo.", "I speak Arabic."]
-        },
-        {
-          "speaker": "leo",
-          "text": "I'm from Brazil. I live in Rio. I speak Portuguese.",
-          "audio": {"text": "I'm from Brazil. I live in Rio. I speak Portuguese.", "speaker": "leo"},
-          "highlight": ["I live in Rio.", "I speak Portuguese."]
+      "label": "New word",
+      "target": {
+        "text": "city",
+        "audio": {
+          "text": "city",
+          "speaker": "narrator"
         }
-      ]
+      },
+      "meaning": "مدينة",
+      "example": {
+        "text": "City: Cairo.",
+        "audio": {
+          "text": "City: Cairo.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s13-visual",
+        "aspect": "3:2",
+        "brief": "Skyline of a city; no country landmark required. No text in the image.",
+        "characters": []
+      }
     },
     {
-      "id": "A1-C02-L02-S03",
+      "id": "A1-C02-L02-S14",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! city.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "city"
+      ],
+      "near_misses": [
+        {
+          "pattern": "مدينة",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "country",
+          "feedback": "Try city."
+        }
+      ],
+      "feedback_no_match": "The word is city. Say it again.",
+      "cue": {
+        "text": "مدينة",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S15",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "Mexico",
+        "audio": {
+          "text": "Mexico",
+          "speaker": "alex"
+        }
+      },
+      "meaning": "المكسيك",
+      "example": {
+        "text": "I'm from Mexico.",
+        "audio": {
+          "text": "I'm from Mexico.",
+          "speaker": "alex"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s15-visual",
+        "aspect": "1:1",
+        "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+        "characters": []
+      },
+      "group": {
+        "id": "bank-b1",
+        "title": "Three more countries",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C02-L02-S16",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "Spain",
+        "audio": {
+          "text": "Spain",
+          "speaker": "mia"
+        }
+      },
+      "meaning": "إسبانيا",
+      "example": {
+        "text": "I'm from Spain.",
+        "audio": {
+          "text": "I'm from Spain.",
+          "speaker": "mia"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s16-visual",
+        "aspect": "1:1",
+        "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+        "characters": []
+      },
+      "group": {
+        "id": "bank-b1",
+        "title": "Three more countries",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C02-L02-S17",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "Turkey",
+        "audio": {
+          "text": "Turkey",
+          "speaker": "leo"
+        }
+      },
+      "meaning": "تركيا",
+      "example": {
+        "text": "I'm from Turkey.",
+        "audio": {
+          "text": "I'm from Turkey.",
+          "speaker": "leo"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s17-visual",
+        "aspect": "1:1",
+        "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+        "characters": []
+      },
+      "group": {
+        "id": "bank-b1",
+        "title": "Three more countries",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C02-L02-S18",
+      "type": "matching",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Match the countries",
+      "prompt": "Match each word to its meaning.",
+      "left": [
+        {
+          "id": "mexico",
+          "text": "Mexico",
+          "audio": {
+            "text": "Mexico",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "spain",
+          "text": "Spain",
+          "audio": {
+            "text": "Spain",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "turkey",
+          "text": "Turkey",
+          "audio": {
+            "text": "Turkey",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "mexico-ar",
+          "text": "المكسيك",
+          "lang": "ar"
+        },
+        {
+          "id": "spain-ar",
+          "text": "إسبانيا",
+          "lang": "ar"
+        },
+        {
+          "id": "turkey-ar",
+          "text": "تركيا",
+          "lang": "ar"
+        }
+      ],
+      "pairs": [
+        [
+          "mexico",
+          "mexico-ar"
+        ],
+        [
+          "spain",
+          "spain-ar"
+        ],
+        [
+          "turkey",
+          "turkey-ar"
+        ]
+      ],
+      "feedback_success": "Well done!",
+      "feedback_retry": "Try the remaining pairs again.",
+      "localizations": {
+        "ar": {
+          "prompt": "صِل كل كلمة بمعناها."
+        }
+      }
+    },
+    {
+      "id": "A1-C02-L02-S19",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Spain.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Spain"
+      ],
+      "near_misses": [
+        {
+          "pattern": "إسبانيا",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Spain. Say it again.",
+      "cue": {
+        "text": "إسبانيا",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "recall-b1",
+        "title": "Remember the countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S20",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Turkey.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Turkey"
+      ],
+      "near_misses": [
+        {
+          "pattern": "تركيا",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Turkey. Say it again.",
+      "cue": {
+        "text": "تركيا",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "recall-b1",
+        "title": "Remember the countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S21",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Mexico.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Mexico"
+      ],
+      "near_misses": [
+        {
+          "pattern": "المكسيك",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Mexico. Say it again.",
+      "cue": {
+        "text": "المكسيك",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "recall-b1",
+        "title": "Remember the countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S29",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Japan.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Japan"
+      ],
+      "near_misses": [
+        {
+          "pattern": "اليابان",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Japan. Say it again.",
+      "cue": {
+        "text": "اليابان",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a1",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S30",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Egypt.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Egypt"
+      ],
+      "near_misses": [
+        {
+          "pattern": "مصر",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Egypt. Say it again.",
+      "cue": {
+        "text": "مصر",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a1",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S31",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Italy.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Italy"
+      ],
+      "near_misses": [
+        {
+          "pattern": "إيطاليا",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Italy. Say it again.",
+      "cue": {
+        "text": "إيطاليا",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a1",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S22",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "United Kingdom",
+        "audio": {
+          "text": "United Kingdom",
+          "speaker": "mia"
+        }
+      },
+      "meaning": "المملكة المتحدة",
+      "example": {
+        "text": "I'm from the United Kingdom.",
+        "audio": {
+          "text": "I'm from the United Kingdom.",
+          "speaker": "mia"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s22-visual",
+        "aspect": "1:1",
+        "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+        "characters": []
+      },
+      "group": {
+        "id": "bank-b2",
+        "title": "Two country names",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C02-L02-S23",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "United States",
+        "audio": {
+          "text": "United States",
+          "speaker": "alex"
+        }
+      },
+      "meaning": "الولايات المتحدة",
+      "example": {
+        "text": "I'm from the United States.",
+        "audio": {
+          "text": "I'm from the United States.",
+          "speaker": "alex"
+        }
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c02-l02-s23-visual",
+        "aspect": "1:1",
+        "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+        "characters": []
+      },
+      "group": {
+        "id": "bank-b2",
+        "title": "Two country names",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C02-L02-S24",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Two shorter names",
+      "explanation": "Use the with these two country names and their short forms.",
+      "examples": [
+        {
+          "text": "I'm from the United Kingdom.",
+          "audio": {
+            "text": "I'm from the United Kingdom.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "the United Kingdom"
+          ],
+          "label": "Long name"
+        },
+        {
+          "text": "I'm from the UK.",
+          "audio": {
+            "text": "I'm from the UK.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "the UK"
+          ],
+          "label": "Short name"
+        },
+        {
+          "text": "I'm from the United States.",
+          "audio": {
+            "text": "I'm from the United States.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "the United States"
+          ],
+          "label": "Long name"
+        },
+        {
+          "text": "I'm from the US.",
+          "audio": {
+            "text": "I'm from the US.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "the US"
+          ],
+          "label": "Short name"
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "تسبق أداة التعريف الاسمين واختصاريهما كما في الأمثلة."
+        }
+      },
+      "layout": "pairs"
+    },
+    {
+      "id": "A1-C02-L02-S25",
+      "type": "matching",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Which country?",
+      "prompt": "Match each word to its meaning.",
+      "left": [
+        {
+          "id": "united-kingdom",
+          "text": "United Kingdom",
+          "audio": {
+            "text": "United Kingdom",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "united-states",
+          "text": "United States",
+          "audio": {
+            "text": "United States",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "right": [
+        {
+          "id": "united-kingdom-ar",
+          "text": "المملكة المتحدة",
+          "lang": "ar"
+        },
+        {
+          "id": "united-states-ar",
+          "text": "الولايات المتحدة",
+          "lang": "ar"
+        }
+      ],
+      "pairs": [
+        [
+          "united-kingdom",
+          "united-kingdom-ar"
+        ],
+        [
+          "united-states",
+          "united-states-ar"
+        ]
+      ],
+      "feedback_success": "Well done!",
+      "feedback_retry": "Try the remaining pairs again.",
+      "localizations": {
+        "ar": {
+          "prompt": "صِل كل كلمة بمعناها."
+        }
+      }
+    },
+    {
+      "id": "A1-C02-L02-S26",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! United States.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "[the] (United States|US)"
+      ],
+      "near_misses": [
+        {
+          "pattern": "الولايات المتحدة",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is United States. Say it again.",
+      "cue": {
+        "text": "الولايات المتحدة",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "recall-b2",
+        "title": "Remember the long or short name",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S27",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! United Kingdom.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "[the] (United Kingdom|UK)"
+      ],
+      "near_misses": [
+        {
+          "pattern": "المملكة المتحدة",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is United Kingdom. Say it again.",
+      "cue": {
+        "text": "المملكة المتحدة",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "recall-b2",
+        "title": "Remember the long or short name",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S28",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say the country in a sentence",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say where you are from in this role.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "(I'm|I am) from the (UK|United Kingdom)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(I'm|I am) from UK.",
+          "feedback": "Use the before UK."
+        },
+        {
+          "pattern": "(I'm|I am) from United Kingdom.",
+          "feedback": "Use the before United Kingdom."
+        }
+      ],
+      "feedback_no_match": "Say: I'm from the UK.",
+      "role": {
+        "facts": [
+          {
+            "label": "Country",
+            "value": "UK"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر البلد في هذه الشخصية."
+        }
+      }
+    },
+    {
+      "id": "A1-C02-L02-S42",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Another country",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say where you are from in this role.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "(I'm|I am) from the (US|United States)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(I'm|I am) from US.",
+          "feedback": "Use the before US."
+        },
+        {
+          "pattern": "(I'm|I am) from United States.",
+          "feedback": "Use the before United States."
+        }
+      ],
+      "feedback_no_match": "Say: I'm from the US.",
+      "role": {
+        "facts": [
+          {
+            "label": "Country",
+            "value": "US"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر البلد في هذه الشخصية."
+        }
+      }
+    },
+    {
+      "id": "A1-C02-L02-S32",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! China.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "China"
+      ],
+      "near_misses": [
+        {
+          "pattern": "الصين",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is China. Say it again.",
+      "cue": {
+        "text": "الصين",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a2",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S33",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Australia.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Australia"
+      ],
+      "near_misses": [
+        {
+          "pattern": "أستراليا",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Australia. Say it again.",
+      "cue": {
+        "text": "أستراليا",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a2",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S34",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct! Brazil.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Brazil"
+      ],
+      "near_misses": [
+        {
+          "pattern": "البرازيل",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "The word is Brazil. Say it again.",
+      "cue": {
+        "text": "البرازيل",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "review-a2",
+        "title": "Remember earlier countries",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+    },
+    {
+      "id": "A1-C02-L02-S35",
       "type": "choice",
       "activity_type": "AT-16",
       "support_level": "S0",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "What do you hear?",
-      "stimulus": {"audio": {"text": "I live in Rio.", "speaker": "leo"}},
+      "prompt": "Which country do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Hi. I'm from Mexico.",
+          "speaker": "mia"
+        }
+      },
       "options": [
-        {"text": "I live in Rio.", "correct": true, "feedback": "Yes. You heard **I live in Rio.**"},
-        {"text": "I'm from Brazil.", "correct": false, "feedback": "The speaker says **I live in Rio.**"},
-        {"text": "I speak Portuguese.", "correct": false, "feedback": "The speaker says **I live in Rio.**"}
+        {
+          "text": "Spain",
+          "correct": false,
+          "feedback": "Listen again. It is Mexico."
+        },
+        {
+          "text": "Mexico",
+          "correct": true,
+          "feedback": "Yes, Mexico."
+        },
+        {
+          "text": "Turkey",
+          "correct": false,
+          "feedback": "Listen again. It is Mexico."
+        }
       ],
       "transcript_after": true,
-      "max_replays": null
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر البلد."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): design title \"Listen for the country\" (a choice screen has no title field); fresh audio comprehension; no transcript or identity clue before response"
     },
     {
-      "id": "A1-C02-L02-S04",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Say where you live",
-      "target": {"text": "I live in Cairo.", "audio": {"text": "I live in Cairo.", "speaker": "maya"}},
-      "meaning": "Use I live in... to say your city or another place where you live.",
-      "example": {"text": "I live in Rio.", "audio": {"text": "I live in Rio.", "speaker": "leo"}},
-      "note": "Change the place to make the sentence true for you.",
-      "image": {
-        "id": "a1-c02-l02-s04-live-in",
-        "aspect": "1:1",
-        "brief": "Maya standing in front of a simple modern city skyline, smiling naturally as if talking about where she lives. Use the approved Maya character reference. No text in the image.",
-        "characters": ["maya"]
-      }
-    },
-    {
-      "id": "A1-C02-L02-S05",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Say a language you speak",
-      "target": {"text": "I speak Arabic.", "audio": {"text": "I speak Arabic.", "speaker": "maya"}},
-      "meaning": "Use I speak... and add a language.",
-      "example": {"text": "I speak Portuguese.", "audio": {"text": "I speak Portuguese.", "speaker": "leo"}},
-      "note": "Change the language to make the sentence true for you.",
-      "image": {
-        "id": "a1-c02-l02-s05-speak-language",
-        "aspect": "1:1",
-        "brief": "Maya speaking in a friendly way with simple abstract conversation symbols in the background, suggesting language and communication. Use the approved Maya character reference. No text in the image.",
-        "characters": ["maya"]
-      }
-    },
-    {
-      "id": "A1-C02-L02-S06",
+      "id": "A1-C02-L02-S36",
       "type": "choice",
-      "activity_type": "AT-21",
+      "activity_type": "AT-16",
       "support_level": "S0",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Which one is a language?",
+      "prompt": "Which is the city?",
+      "stimulus": {
+        "text": "Name: Alex\nCity: Ankara\nCountry: Turkey"
+      },
       "options": [
-        {"text": "Arabic", "correct": true, "feedback": "Right. Arabic is a language."},
-        {"text": "Cairo", "correct": false, "feedback": "Cairo is a city. Arabic is a language."},
-        {"text": "Egypt", "correct": false, "feedback": "Egypt is a country. Arabic is a language."}
+        {
+          "text": "Turkey",
+          "correct": false,
+          "feedback": "Turkey is the country."
+        },
+        {
+          "text": "Ankara",
+          "correct": true,
+          "feedback": "Yes. Ankara is the city."
+        },
+        {
+          "text": "Alex",
+          "correct": false,
+          "feedback": "Alex is the name."
+        }
       ],
       "transcript_after": false,
-      "max_replays": null
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أيٌّ منها المدينة؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): design title \"Read a visitor card\" (a choice screen has no title field); new supplied profile, no geography quiz"
     },
     {
-      "id": "A1-C02-L02-S07",
-      "type": "reorder",
-      "activity_type": "AT-08",
+      "id": "A1-C02-L02-S37",
+      "type": "text_input",
+      "activity_type": "AT-07",
       "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Put the sentence in order.",
-      "mode": "words",
-      "items": ["Cairo.", "in", "live", "I"],
-      "correct_orders": [["I", "live", "in", "Cairo."]],
-      "feedback_correct": "Yes. **I live in Cairo.**",
-      "feedback_incorrect": "Start with **I live** and try again."
+      "title": "Write the city",
+      "prompt": "Use the city on the card. Write a full sentence.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done! Check the capital letters and full stop.",
+      "allow_retry": true,
+      "accepted": [
+        "I'm from Ankara.",
+        "I am from Ankara."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I'm from Turkey.",
+          "feedback": "That is the country. Use the city: Ankara."
+        },
+        {
+          "pattern": "Ankara",
+          "feedback": "Use a full sentence."
+        }
+      ],
+      "feedback_no_match": "Write: I'm from Ankara.",
+      "cue": {
+        "text": "City: Ankara",
+        "lang": "en"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب جملة كاملة باستخدام المدينة."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): controlled written construction; punctuation self-check. The matcher ignores case and punctuation: the learner self-checks them; no orthography claim."
     },
     {
-      "id": "A1-C02-L02-S08",
-      "type": "pronunciation",
-      "activity_type": "AT-26",
+      "id": "A1-C02-L02-S38",
+      "type": "text_input",
+      "activity_type": "AT-07",
       "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Listen and repeat",
-      "instruction": "Say the sentence out loud.",
-      "model": {"text": "I speak Arabic.", "audio": {"text": "I speak Arabic.", "speaker": "maya"}},
-      "focus": {"kind": "stress", "marked_text": "I speak **ARABIC**."},
-      "tip": "Stress the language: **Arabic**.",
-      "record": true,
-      "accepted": ["I speak Arabic."],
-      "feedback_clear": "Clear. Your sentence was easy to understand.",
-      "near_misses": [
-        {"pattern": "I Arabic.", "feedback": "Add **speak**: **I speak Arabic.**"},
-        {"pattern": "Speak Arabic.", "feedback": "Add **I**: **I speak Arabic.**"}
-      ],
-      "feedback_no_match": "Try again: **I speak Arabic.**"
-    },
-    {
-      "id": "A1-C02-L02-S09",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S2",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Say where you live",
-      "situation": "Tell Maya where you live.",
-      "partner": {"audio": {"text": "I live in Cairo.", "speaker": "maya"}},
-      "prompt": "Now say where you live.",
-      "support": {"kind": "frame", "text": "I live in ___."},
-      "secondary_text": "Use your real city or another place.",
-      "accepted": ["I live in {place}."],
-      "near_misses": [
-        {"pattern": "{place}.", "feedback": "Use the full sentence: **I live in Cairo.**"},
-        {"pattern": "I live {place}.", "feedback": "Add **in**: **I live in Cairo.**"}
-      ],
-      "feedback_success": "Great. You said where you live.",
-      "feedback_no_match": "Use **I live in...** and add a place: **I live in Cairo.**",
+      "title": "Write the country",
+      "prompt": "Use the country on the card. Write a full sentence.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done! Check the capital letters and full stop.",
       "allow_retry": true,
-      "text_fallback": true
-    },
-    {
-      "id": "A1-C02-L02-S10",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S2",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Say a language you speak",
-      "situation": "Tell Leo a language you speak.",
-      "partner": {"audio": {"text": "I speak Portuguese.", "speaker": "leo"}},
-      "prompt": "Now say a language you speak.",
-      "support": {"kind": "frame", "text": "I speak ___."},
-      "secondary_text": "Use your real language, or choose one.",
-      "accepted": ["I speak {language}."],
-      "near_misses": [
-        {"pattern": "{language}.", "feedback": "Use the full sentence: **I speak Arabic.**"},
-        {"pattern": "I {language}.", "feedback": "Add **speak**: **I speak Arabic.**"}
+      "accepted": [
+        "I'm from Turkey.",
+        "I am from Turkey."
       ],
-      "feedback_success": "Great. You said a language you speak.",
-      "feedback_no_match": "Use **I speak...** and add a language: **I speak Arabic.**",
-      "allow_retry": true,
-      "text_fallback": true
+      "near_misses": [
+        {
+          "pattern": "I'm from Ankara.",
+          "feedback": "That is the city. Use the country: Turkey."
+        },
+        {
+          "pattern": "Turkey",
+          "feedback": "Use a full sentence."
+        }
+      ],
+      "feedback_no_match": "Write: I'm from Turkey.",
+      "cue": {
+        "text": "Country: Turkey",
+        "lang": "en"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب جملة كاملة باستخدام البلد."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): controlled written construction; punctuation self-check. The matcher ignores case and punctuation: the learner self-checks them; no orthography claim."
     },
     {
-      "id": "A1-C02-L02-S11",
+      "id": "A1-C02-L02-S39",
       "type": "guided_exchange",
       "activity_type": "AT-30",
-      "support_level": "S3",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
-      "title": "Build your profile",
-      "situation": "You and Leo share a little more about yourselves.",
-      "goal": "Say where you live and one language you speak.",
-      "phrase_bank": ["I live in...", "I speak..."],
+      "cta": "Continue",
+      "title": "Meet a visitor",
+      "situation": "Role-play: Leo is a visitor.",
+      "goal": "Meet a visitor.",
+      "role": {
+        "facts": [
+          {
+            "label": "City",
+            "value": "Madrid"
+          },
+          {
+            "label": "Country",
+            "value": "Spain"
+          }
+        ]
+      },
+      "phrase_bank": [],
       "turns": [
         {
           "speaker": "leo",
-          "text": "I'm from Brazil. I live in Rio.",
-          "audio": {"text": "I'm from Brazil. I live in Rio.", "speaker": "leo"}
+          "text": "Hi. Where are you from?",
+          "audio": {
+            "text": "Hi. Where are you from?",
+            "speaker": "leo"
+          }
         },
         {
           "learner": {
-            "move": "say where you live",
+            "move": "give assigned city and ask back",
             "required": true,
-            "accepted": ["I live in {place}.", "(I'm|I am) from {place}. I live in {place}."],
-            "near_misses": [
-              {"pattern": "{place}.", "feedback": "Use the full sentence: **I live in Cairo.**"},
-              {"pattern": "I live {place}.", "feedback": "Add **in**: **I live in Cairo.**"}
+            "accepted": [
+              "(I'm|I am) from Madrid. (And you|Where are you from)?"
             ],
-            "feedback_no_match": "Say where you live: **I live in Cairo.**",
-            "branches": []
+            "near_misses": [
+              {
+                "pattern": "(I'm|I am) from Madrid.",
+                "feedback": "Good! Now ask Leo the same question."
+              },
+              {
+                "pattern": "(I'm|I am) from Spain. [(And you|Where are you from)?]",
+                "feedback": "Good country answer. Give your city this time."
+              }
+            ],
+            "feedback_no_match": "Say your city and ask back: I'm from Madrid. And you?",
+            "instruction": "Give your city and ask back.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر مدينتك واسأل بالمثل."
+              }
+            }
           }
         },
         {
           "speaker": "leo",
-          "text": "{learner_place}? Nice! I speak Portuguese.",
-          "audio": null
-        },
-        {
-          "learner": {
-            "move": "say a language you speak",
-            "required": true,
-            "accepted": ["I speak {language}."],
-            "near_misses": [
-              {"pattern": "{language}.", "feedback": "Use the full sentence: **I speak Arabic.**"},
-              {"pattern": "I {language}.", "feedback": "Add **speak**: **I speak Arabic.**"}
-            ],
-            "feedback_no_match": "Say a language you speak: **I speak Arabic.**",
-            "branches": []
+          "text": "I'm from Australia. Nice to meet you.",
+          "audio": {
+            "text": "I'm from Australia. Nice to meet you.",
+            "speaker": "leo"
           }
         },
         {
-          "speaker": "leo",
-          "text": "Nice!",
-          "audio": {"text": "Nice!", "speaker": "leo"}
+          "learner": {
+            "move": "reply to introduction",
+            "required": true,
+            "accepted": [
+              "Nice to meet you[, too] [Leo].",
+              "You too."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Nice to meet",
+                "feedback": "Finish the expression: Nice to meet you."
+              }
+            ],
+            "feedback_no_match": "Say: Nice to meet you, too.",
+            "instruction": "Respond politely.",
+            "localizations": {
+              "ar": {
+                "instruction": "ردّ بلطف."
+              }
+            }
+          }
         }
       ],
-      "feedback_success": "Great. You said where you live and a language you speak.",
+      "feedback_success": "You practised the conversation.",
       "text_fallback": true,
-      "allow_retry": true
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "goal": "قابل زائرًا."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): Fictional visitor roles; Leo’s answer is not shown before the question in this encounter. Not a permanent biography. Per-turn intent is in the goal (learner \"move\" is not shown to learners)."
+    },
+    {
+      "id": "A1-C02-L02-S40",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your origin",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say where you are from. Use real or made-up information.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Good practice!",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "I'm from {place}.",
+        "I am from {place}."
+      ],
+      "near_misses": [
+        {
+          "pattern": "I from {place}.",
+          "feedback": "Add am or use I’m."
+        }
+      ],
+      "feedback_no_match": "Use: I'm from [place].",
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر المكان الذي تنتمي إليه، حقيقيًا أو افتراضيًا."
+        }
+      },
+      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): open place slot checks sentence shape only; no geographical truth or pronunciation claim Owner review of A1-C02 Batch A (29 Nov 2026): personal, unscored practice: the {place} slot checks the sentence shape only, never geography or grammar."
+    },
+    {
+      "id": "A1-C02-L02-S41",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Remember",
+      "items": [
+        "city / country",
+        "I'm from Cairo.",
+        "I'm from the UK.",
+        "I'm from the US."
+      ]
     }
   ]
 }

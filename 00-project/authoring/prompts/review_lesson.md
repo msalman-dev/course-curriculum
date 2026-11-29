@@ -4,13 +4,16 @@
 
 **Attach:**
 - each lesson's `-review.pdf` (screenshots of every screen, before and after answering, next to the screen's full content);
-- `SCREEN_TYPES.md` and `LESSON_FORMAT.md` (both are in the pack).
+- `SCREEN_TYPES.md` and `LESSON_FORMAT.md` (the technical contract);
+- `CONTENT_AUTHORING_GUIDELINES_V2.md` and `LESSON_QA_CHECKLIST.md` (the educational standard and the acceptance checklist).
+
+All four are in the pack.
 
 The pack's `REVIEW_REQUEST.md` is this prompt with the lesson filled in. Or paste this:
 
 ---
 
-Please review the attached LanguaCinema lesson(s) as an experienced English teacher and learning designer. LanguaCinema is an English course app for adults whose first language is mostly Arabic. The PDF shows every screen as the learner sees it, before and after answering, next to its full content: options, feedback, accepted answers and conversation turns. SCREEN_TYPES.md lists the screen types the app has, and LESSON_FORMAT.md lists our rules.
+Please review the attached LanguaCinema lesson(s) as an experienced English teacher and learning designer. LanguaCinema is an English course app for adults whose first language is mostly Arabic. The PDF shows every screen as the learner sees it, before and after answering, next to its full content: options, feedback, accepted answers and conversation turns. SCREEN_TYPES.md and LESSON_FORMAT.md are the technical contract (the screen types and fields we can use). CONTENT_AUTHORING_GUIDELINES_V2.md is our educational standard, and LESSON_QA_CHECKLIST.md is how we accept a lesson. Judge the lesson against the guidelines and its own outcome. There is no required screen sequence.
 
 Review:
 1. **Teaching:** is the new language taught clearly, in context, with short explanations and good examples, *before* it is practised? Is anything used before it is taught, or never taught?
@@ -29,6 +32,7 @@ Keep in mind:
 **Answer format:**
 - **Per screen:** one block per screen that needs a change, starting with the screen id on its own line (e.g. `B1-C04-L02-S05`), then what is wrong and exactly what to change. Give new wording where you can. Skip screens that are fine.
 - **Whole lesson:** at most 5 general notes.
+- **Checklist:** the QA checklist items that FAIL, each with the screen ids involved. Mark an item PASS only if you could check it from the PDF; say "not checkable from the pack" otherwise (audio, real devices).
 - **Proposed screen types:** only if needed.
 
 ---

@@ -2,44 +2,44 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C02-L04",
   "chapter_id": "A1-C02",
-  "position": 4,
+  "position": 7,
   "kind": "lesson",
   "title": "Talking About Another Person",
-  "learner_promise": "Learn to say where another person is from and give a simple nationality.",
-  "micro_objective": "Use he/she + is to give a simple origin or nationality fact about another person.",
-  "estimated_minutes": 8,
+  "learner_promise": "Tell someone about another person.",
+  "micro_objective": "Describe an individual’s name, role, origin and nationality.",
+  "estimated_minutes": 21,
   "support_range": [
     "S0",
-    "S3"
+    "S1"
   ],
   "target_language": {
     "core": [
-      "He is from...",
-      "She is from...",
-      "He's...",
-      "She's...",
-      "Egyptian",
-      "Brazilian"
+      "Mexican",
+      "Spanish",
+      "He is / He's [fact].",
+      "She is / She's [fact].",
+      "He's from [place].",
+      "She's a [role]."
     ],
-    "exposure": []
+    "exposure": [
+      "Daniel",
+      "Sofia",
+      "Emma"
+    ]
   },
   "recycled_language": [
-    "I'm from...",
-    "I live in...",
-    "I speak...",
-    "Nice!"
+    "L07 nationality bank A; L02 country set B; L06 roles."
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can say where another person is from and give a simple nationality.",
+    "ability": "You practised telling someone about another person.",
     "recap": [
-      "He is from...",
-      "She is from...",
-      "He's Brazilian.",
-      "She's Egyptian."
+      "He is / He’s a student.",
+      "She is / She’s from Italy.",
+      "Use the stated nationality, not a guess."
     ],
-    "next_preview": "Next: show what you can do in the Chapter 2 checkpoint.",
-    "cta": "Continue to Checkpoint"
+    "next_preview": "Next: introduce a group.",
+    "cta": "Continue to Lesson 8"
   },
   "screens": [
     {
@@ -49,214 +49,635 @@
       "support_level": null,
       "scored": false,
       "critical": false,
-      "cta": "Start",
-      "eyebrow": "Chapter 2 · Lesson 4",
+      "cta": "Continue",
+      "eyebrow": "Chapter 2 · Lesson 7",
       "title": "Talking About Another Person",
-      "subtitle": "Learn to say where another person is from and say their nationality.",
-      "image": {
-        "id": "a1-c02-l04-s01-hero",
-        "aspect": "3:2",
-        "brief": "Maya and Leo standing together while a third person gestures toward them as if talking about them. Use the approved Maya and Leo character references. No text in the image.",
-        "characters": [
-          "maya",
-          "leo"
-        ]
-      },
-      "features": [
-        "Use he and she",
-        "Say where another person is from",
-        "Say a simple nationality"
-      ]
+      "subtitle": "Tell someone about another person.",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "subtitle": "تحدّث عن شخص آخر واذكر معلوماته."
+        }
+      }
     },
     {
-      "id": "A1-C02-L04-S02",
+      "id": "A1-C02-L04-S13",
       "type": "dialogue",
       "activity_type": null,
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Meet Maya and Leo again",
-      "instruction": "Listen to the short descriptions.",
+      "title": "Two new visitor cards",
+      "instruction": "Practice cards: these are assigned fictional roles.",
+      "image": null,
       "lines": [
         {
-          "speaker": "narrator",
-          "text": "Maya is from Egypt. She is Egyptian.",
+          "speaker": "mia",
+          "text": "I'm Mia. I'm Mexican.",
           "audio": {
-            "text": "Maya is from Egypt. She is Egyptian.",
-            "speaker": "narrator"
-          },
-          "highlight": [
-            "She is Egyptian."
-          ]
+            "text": "I'm Mia. I'm Mexican.",
+            "speaker": "mia"
+          }
         },
         {
-          "speaker": "narrator",
-          "text": "Leo is from Brazil. He is Brazilian.",
+          "speaker": "eli",
+          "text": "I'm Eli. I'm Spanish.",
           "audio": {
-            "text": "Leo is from Brazil. He is Brazilian.",
-            "speaker": "narrator"
-          },
-          "highlight": [
-            "He is Brazilian."
-          ]
+            "text": "I'm Eli. I'm Spanish.",
+            "speaker": "eli"
+          }
         }
-      ]
+      ],
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): line translations in the design (أنا ميا. أنا مكسيكية. / أنا إيلي. أنا إسباني.) are not represented: a dialogue line has no support-text field"
     },
     {
-      "id": "A1-C02-L04-S03",
-      "type": "choice",
-      "activity_type": "AT-21",
-      "support_level": "S0",
+      "id": "A1-C02-L04-S14",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "You are telling Leo about Maya. Which sentence fits?",
-      "options": [
+      "label": "Country: Mexico",
+      "target": {
+        "text": "Mexican",
+        "audio": {
+          "text": "Mexican",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "مكسيكي / مكسيكية",
+      "example": {
+        "text": "I'm Mexican.",
+        "audio": {
+          "text": "I'm Mexican.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set",
+        "title": "Nationality set",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Mexico\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L04-S15",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Country: Spain",
+      "target": {
+        "text": "Spanish",
+        "audio": {
+          "text": "Spanish",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "إسباني / إسبانية",
+      "example": {
+        "text": "I'm Spanish.",
+        "audio": {
+          "text": "I'm Spanish.",
+          "speaker": "narrator"
+        }
+      },
+      "note": null,
+      "image": null,
+      "group": {
+        "id": "nationality-set",
+        "title": "Nationality set",
+        "mode": "set"
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Spain\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+    },
+    {
+      "id": "A1-C02-L04-S16",
+      "type": "matching",
+      "activity_type": null,
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Country and nationality",
+      "prompt": "Match the pairs.",
+      "left": [
         {
-          "text": "She is from Egypt.",
-          "correct": true,
-          "feedback": "Right. **She** can refer to Maya."
+          "id": "mexico",
+          "text": "Mexico",
+          "audio": {
+            "text": "Mexico",
+            "speaker": "narrator"
+          }
         },
         {
-          "text": "He is from Egypt.",
-          "correct": false,
-          "feedback": "Use **she** for Maya."
-        },
-        {
-          "text": "I'm from Egypt.",
-          "correct": false,
-          "feedback": "This talks about yourself. Use **she** to talk about Maya."
+          "id": "spain",
+          "text": "Spain",
+          "audio": {
+            "text": "Spain",
+            "speaker": "narrator"
+          }
         }
       ],
-      "transcript_after": false,
-      "max_replays": null
+      "right": [
+        {
+          "id": "mexican",
+          "text": "Mexican"
+        },
+        {
+          "id": "spanish",
+          "text": "Spanish"
+        }
+      ],
+      "pairs": [
+        [
+          "mexico",
+          "mexican"
+        ],
+        [
+          "spain",
+          "spanish"
+        ]
+      ],
+      "feedback_success": "All pairs match.",
+      "feedback_retry": "Try the unmatched pairs again.",
+      "localizations": {
+        "ar": {
+          "prompt": "طابق كل كلمة بما يناسبها."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
+    },
+    {
+      "id": "A1-C02-L04-S17",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Spanish"
+      ],
+      "near_misses": [
+        {
+          "pattern": "إسباني / إسبانية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(إسباني|إسبانية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Spain",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "إسباني / إسبانية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L04-S18",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Mexican"
+      ],
+      "near_misses": [
+        {
+          "pattern": "مكسيكي / مكسيكية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(مكسيكي|مكسيكية)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "Mexico",
+          "feedback": "Check the meaning and try again."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "مكسيكي / مكسيكية",
+        "lang": "ar"
+      },
+      "group": {
+        "id": "nationality-set-recall",
+        "title": "Remember the nationalities",
+        "mode": "sequence"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L04-S19",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Italian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "إيطالي",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "إيطالي",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L04-S20",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Egyptian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "مصري / مصرية",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "(مصري|مصرية)",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "مصري / مصرية",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+    },
+    {
+      "id": "A1-C02-L04-S21",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "Brazilian"
+      ],
+      "near_misses": [
+        {
+          "pattern": "برازيلي",
+          "feedback": "Say it in English."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "cue": {
+        "text": "برازيلي",
+        "lang": "ar"
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
     },
     {
       "id": "A1-C02-L04-S04",
-      "type": "comparison",
-      "activity_type": null,
-      "support_level": null,
+      "type": "pattern_explorer",
+      "activity_type": "AT-11",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
       "title": "He or she?",
-      "items": [
+      "intro": null,
+      "note": "He and she describe someone else. Both use is.",
+      "image": null,
+      "layout": "perspective",
+      "participants": [
         {
-          "label": "Maya",
-          "text": "She is from Egypt.",
-          "audio": {
-            "text": "She is from Egypt.",
-            "speaker": "narrator"
-          }
+          "speaker": "maya",
+          "facts": [
+            {
+              "label": "Pronoun",
+              "meaning": "الضمير",
+              "value": "she"
+            },
+            {
+              "label": "Country",
+              "value": "Egypt"
+            },
+            {
+              "label": "Nationality",
+              "meaning": "جنسية",
+              "value": "Egyptian"
+            },
+            {
+              "label": "Role",
+              "meaning": "الدور",
+              "value": "Student"
+            }
+          ]
         },
         {
-          "label": "Leo",
-          "text": "He is from Brazil.",
-          "audio": {
-            "text": "He is from Brazil.",
-            "speaker": "narrator"
-          }
+          "speaker": "leo",
+          "facts": [
+            {
+              "label": "Pronoun",
+              "meaning": "الضمير",
+              "value": "he"
+            },
+            {
+              "label": "Country",
+              "value": "Brazil"
+            },
+            {
+              "label": "Nationality",
+              "meaning": "جنسية",
+              "value": "Brazilian"
+            },
+            {
+              "label": "Role",
+              "meaning": "الدور",
+              "value": "Student"
+            }
+          ]
+        },
+        {
+          "speaker": "alex"
         }
       ],
-      "note": "Use **she** for Maya and **he** for Leo."
+      "models": [
+        {
+          "id": "maya-to-alex",
+          "facts": [],
+          "speaker": "maya",
+          "addressee": [
+            "alex"
+          ],
+          "referent": [
+            "leo"
+          ],
+          "lines": [
+            {
+              "speaker": "maya",
+              "text": "He's from Brazil.",
+              "audio": {
+                "text": "He's from Brazil.",
+                "speaker": "maya"
+              }
+            },
+            {
+              "speaker": "maya",
+              "text": "He is Brazilian.",
+              "audio": {
+                "text": "He is Brazilian.",
+                "speaker": "maya"
+              }
+            },
+            {
+              "speaker": "maya",
+              "text": "He's a student.",
+              "audio": {
+                "text": "He's a student.",
+                "speaker": "maya"
+              }
+            }
+          ]
+        },
+        {
+          "id": "leo-to-alex",
+          "facts": [],
+          "speaker": "leo",
+          "addressee": [
+            "alex"
+          ],
+          "referent": [
+            "maya"
+          ],
+          "lines": [
+            {
+              "speaker": "leo",
+              "text": "She's from Egypt.",
+              "audio": {
+                "text": "She's from Egypt.",
+                "speaker": "leo"
+              }
+            },
+            {
+              "speaker": "leo",
+              "text": "She is Egyptian.",
+              "audio": {
+                "text": "She is Egyptian.",
+                "speaker": "leo"
+              }
+            },
+            {
+              "speaker": "leo",
+              "text": "She's a student.",
+              "audio": {
+                "text": "She's a student.",
+                "speaker": "leo"
+              }
+            }
+          ]
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "note": "he وshe للحديث عن شخص آخر. نستخدم is مع كليهما."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): Batch B multi-participant perspective: the people with their fixed facts, group membership drawn as an outlined box, the speaker, the listeners and who the model is about (text badges with their required Arabic meanings; screen-reader sentence). exploration only; every view must be opened, nothing scored."
     },
     {
-      "id": "A1-C02-L04-S05",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
+      "id": "A1-C02-L04-S22",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "label": "Talk about Maya",
-      "target": {
-        "text": "She is from Egypt.",
-        "audio": {
-          "text": "She is from Egypt.",
-          "speaker": "narrator"
+      "title": "Full and short forms",
+      "explanation": "He is = He’s. She is = She’s. Use the name without a.",
+      "examples": [
+        {
+          "text": "He is Daniel.",
+          "audio": {
+            "text": "He is Daniel.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "He is"
+          ]
+        },
+        {
+          "text": "He's Daniel.",
+          "audio": {
+            "text": "He's Daniel.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "He's"
+          ]
+        },
+        {
+          "text": "She is Sofia.",
+          "audio": {
+            "text": "She is Sofia.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "She is"
+          ]
+        },
+        {
+          "text": "She's Sofia.",
+          "audio": {
+            "text": "She's Sofia.",
+            "speaker": "narrator"
+          },
+          "highlight": [
+            "She's"
+          ]
         }
-      },
-      "meaning": "Use she is from... to say where a woman is from.",
-      "example": {
-        "text": "She's Egyptian.",
-        "audio": {
-          "text": "She's Egyptian.",
-          "speaker": "narrator"
+      ],
+      "image": null,
+      "layout": "pairs",
+      "localizations": {
+        "ar": {
+          "explanation": "الصيغتان الكاملتان والمختصرتان لهما المعنى نفسه."
         }
-      },
-      "note": "**She's** means **she is**.",
-      "image": {
-        "id": "a1-c02-l04-s05-maya",
-        "aspect": "1:1",
-        "brief": "Maya standing beside a simple visual reference to Egypt, looking friendly and relaxed. Use the approved Maya character reference. No text in the image.",
-        "characters": [
-          "maya"
-        ]
       }
     },
     {
-      "id": "A1-C02-L04-S06",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Talk about Leo",
-      "target": {
-        "text": "He is from Brazil.",
-        "audio": {
-          "text": "He is from Brazil.",
-          "speaker": "narrator"
-        }
-      },
-      "meaning": "Use he is from... to say where a man is from.",
-      "example": {
-        "text": "He's Brazilian.",
-        "audio": {
-          "text": "He's Brazilian.",
-          "speaker": "narrator"
-        }
-      },
-      "note": "**He's** means **he is**.",
-      "image": {
-        "id": "a1-c02-l04-s06-leo",
-        "aspect": "1:1",
-        "brief": "Leo standing beside a simple visual reference to Brazil, looking friendly and relaxed. Use the approved Leo character reference. No text in the image.",
-        "characters": [
-          "leo"
-        ]
-      }
-    },
-    {
-      "id": "A1-C02-L04-S07",
+      "id": "A1-C02-L04-S03",
       "type": "choice",
-      "activity_type": "AT-13",
+      "activity_type": "AT-16",
       "support_level": "S0",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Leo is from Brazil. Which sentence is correct?",
+      "prompt": "Maya’s card says she · Egypt. Choose the sentence.",
+      "stimulus": null,
       "options": [
         {
-          "text": "He's Brazilian.",
+          "text": "She is from Egypt.",
           "correct": true,
-          "feedback": "Yes. **He's Brazilian.**"
+          "feedback": "Correct."
         },
         {
-          "text": "She's Brazilian.",
+          "text": "He is from Egypt.",
           "correct": false,
-          "feedback": "Use **he** for Leo: **He's Brazilian.**"
+          "feedback": "Use the pronoun on Maya’s card."
         },
         {
-          "text": "I'm Brazilian.",
+          "text": "I'm from Egypt.",
           "correct": false,
-          "feedback": "This talks about yourself. Use **he** for Leo."
+          "feedback": "You are talking about Maya."
         }
       ],
       "transcript_after": false,
-      "max_replays": null
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "اختر جملة تصف مايا."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Talk about Maya\" (a choice screen has no title field)"
     },
     {
       "id": "A1-C02-L04-S08",
@@ -266,7 +687,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Put the sentence in order.",
+      "prompt": "Put the words in order.",
       "mode": "words",
       "items": [
         "Egypt.",
@@ -282,8 +703,14 @@
           "Egypt."
         ]
       ],
-      "feedback_correct": "Yes. **She is from Egypt.**",
-      "feedback_incorrect": "Start with **She is** and try again."
+      "feedback_correct": "Yes. She is from Egypt.",
+      "feedback_incorrect": "Check the word order and try again.",
+      "localizations": {
+        "ar": {
+          "prompt": "رتّب الكلمات."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Put the description in order\" (a reorder screen has no title field)"
     },
     {
       "id": "A1-C02-L04-S09",
@@ -294,7 +721,7 @@
       "critical": false,
       "cta": "Continue",
       "title": "Listen and repeat",
-      "instruction": "Say the sentence out loud.",
+      "instruction": "Listen, then say it.",
       "model": {
         "text": "She's Egyptian.",
         "audio": {
@@ -306,183 +733,570 @@
         "kind": "contraction",
         "marked_text": "**She's** Egyptian."
       },
-      "tip": "Say **she's** as one short chunk.",
+      "tip": "Say she’s as one short chunk.",
       "record": true,
+      "feedback_clear": "Good. Play the model again and compare.",
       "accepted": [
-        "She's Egyptian.",
-        "She is Egyptian."
+        "She's Egyptian."
       ],
-      "feedback_clear": "Clear. Your sentence was easy to understand.",
       "near_misses": [
         {
-          "pattern": "She Egyptian.",
-          "feedback": "Add **is**: **She is Egyptian.**"
+          "pattern": "(He's|He is) Egyptian.",
+          "feedback": "Say she’s, as in the model."
+        },
+        {
+          "pattern": "(She's|She is) Egypt.",
+          "feedback": "Say the nationality: Egyptian."
         }
       ],
-      "feedback_no_match": "Try again: **She's Egyptian.**"
+      "feedback_no_match": "Say: She's Egyptian.",
+      "localizations": {
+        "ar": {
+          "instruction": "استمع إلى الاختصار وكرره."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): rehearsal only. The app checks words only; it never judges the sound. Human audio QA needed before learners (browser voice in the preview)."
     },
     {
       "id": "A1-C02-L04-S10",
       "type": "speaking",
       "activity_type": "AT-28",
-      "support_level": "S2",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
       "title": "Talk about Maya",
-      "situation": "Maya is from Egypt.",
+      "situation": null,
       "partner": null,
       "prompt": "Say where Maya is from.",
-      "support": {
-        "kind": "frame",
-        "text": "She is from ___."
-      },
-      "secondary_text": "Use the place Egypt.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
       "accepted": [
-        "She is from Egypt.",
-        "She's from Egypt."
+        "(She's|She is) from Egypt."
       ],
       "near_misses": [
         {
-          "pattern": "He is from Egypt.",
-          "feedback": "Use **she** for Maya: **She is from Egypt.**"
+          "pattern": "(He's|He is) from Egypt.",
+          "feedback": "Use she."
         },
         {
-          "pattern": "She from Egypt.",
-          "feedback": "Add **is**: **She is from Egypt.**"
+          "pattern": "(I'm|I am) from Egypt.",
+          "feedback": "Talk about Maya."
         },
         {
-          "pattern": "She is from {place}.",
-          "feedback": "Use Egypt: **She is from Egypt.**"
+          "pattern": "(She's|She is) Egyptian.",
+          "feedback": "Give the country: Egypt."
         }
       ],
-      "feedback_success": "Good. You said where Maya is from.",
-      "feedback_no_match": "Say: **She is from Egypt.**",
-      "allow_retry": true,
-      "text_fallback": true
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Maya"
+          },
+          {
+            "label": "Pronoun",
+            "value": "she"
+          },
+          {
+            "label": "Country",
+            "value": "Egypt"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر بلد مايا."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking; near miss added: the nationality instead of the country"
     },
     {
       "id": "A1-C02-L04-S11",
       "type": "speaking",
       "activity_type": "AT-28",
-      "support_level": "S2",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
       "title": "Talk about Leo",
-      "situation": "Leo is from Brazil.",
+      "situation": null,
       "partner": null,
-      "prompt": "Leo is from Brazil. Say the nationality.",
-      "support": {
-        "kind": "frame",
-        "text": "He's ___."
-      },
-      "secondary_text": "Use Brazilian.",
+      "prompt": "Say Leo’s nationality.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task.",
+      "allow_retry": true,
+      "text_fallback": true,
       "accepted": [
-        "He's Brazilian.",
-        "He is Brazilian."
+        "(He's|He is) Brazilian."
       ],
       "near_misses": [
         {
-          "pattern": "She's Brazilian.",
-          "feedback": "Use **he** for Leo: **He's Brazilian.**"
+          "pattern": "(He's|He is) from Brazil.",
+          "feedback": "Give the nationality."
         },
         {
-          "pattern": "He Brazilian.",
-          "feedback": "Add **is**: **He is Brazilian.**"
+          "pattern": "(She's|She is) Brazilian.",
+          "feedback": "Use he."
         }
       ],
-      "feedback_success": "Good. You said Leo's nationality.",
-      "feedback_no_match": "Say: **He's Brazilian.**",
-      "allow_retry": true,
-      "text_fallback": true
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Leo"
+          },
+          {
+            "label": "Pronoun",
+            "value": "he"
+          },
+          {
+            "label": "Nationality",
+            "value": "Brazilian"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر جنسية ليو."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking"
     },
     {
-      "id": "A1-C02-L04-S12",
+      "id": "A1-C02-L04-S23",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is Daniel’s role?",
+      "stimulus": {
+        "audio": {
+          "text": "He's Daniel. He's a teacher. He's from Spain.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Student",
+          "correct": false,
+          "feedback": "Listen for the role."
+        },
+        {
+          "text": "Teacher",
+          "correct": true,
+          "feedback": "Correct."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "ما دور دانيال؟"
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Listen to a new description\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+    },
+    {
+      "id": "A1-C02-L04-S24",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What is Sofia’s nationality?",
+      "stimulus": {
+        "text": "She's Sofia. She's Mexican. She's a student."
+      },
+      "options": [
+        {
+          "text": "Spanish",
+          "correct": false,
+          "feedback": "Check the nationality."
+        },
+        {
+          "text": "Mexican",
+          "correct": true,
+          "feedback": "Correct."
+        },
+        {
+          "text": "Italian",
+          "correct": false,
+          "feedback": "Check the nationality."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "اقرأ واختر الجنسية."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Read a visitor note\" (a choice screen has no title field)"
+    },
+    {
+      "id": "A1-C02-L04-S25",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a role",
+      "prompt": "Write a sentence about the role.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital H, any apostrophe and full stop.",
+      "allow_retry": true,
+      "accepted": [
+        "(He's|He is) a teacher."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(He's|He is) teacher.",
+          "feedback": "Use a before teacher."
+        },
+        {
+          "pattern": "(She's|She is) a teacher.",
+          "feedback": "Check the card: Daniel is he."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Daniel"
+          },
+          {
+            "label": "Pronoun",
+            "value": "he"
+          },
+          {
+            "label": "Role",
+            "value": "Teacher"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب جملة عن دوره."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near miss added: the wrong pronoun"
+    },
+    {
+      "id": "A1-C02-L04-S26",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a nationality",
+      "prompt": "Write a sentence about the nationality.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital S, any apostrophe and full stop.",
+      "allow_retry": true,
+      "accepted": [
+        "(She's|She is) Spanish."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(She's|She is) Spain.",
+          "feedback": "Use the nationality adjective."
+        },
+        {
+          "pattern": "(She's|She is) from Spain.",
+          "feedback": "Write the nationality: Spanish."
+        },
+        {
+          "pattern": "(He's|He is) Spanish.",
+          "feedback": "Check the card: Emma is she."
+        }
+      ],
+      "feedback_no_match": "Try again. Check the cue or the facts.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Emma"
+          },
+          {
+            "label": "Pronoun",
+            "value": "she"
+          },
+          {
+            "label": "Nationality",
+            "value": "Spanish"
+          }
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب جملة عن جنسيتها."
+        }
+      },
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near misses added: the country sentence and the wrong pronoun"
+    },
+    {
+      "id": "A1-C02-L04-S28",
       "type": "guided_exchange",
       "activity_type": "AT-30",
-      "support_level": "S3",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Report two visitor cards",
+      "situation": "Role-play: you tell Alex about two visitors.",
+      "goal": "Tell Alex about two visitors.",
+      "role": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Nora (she)",
+            "value": "Teacher"
+          },
+          {
+            "label": "Nora: country, nationality",
+            "value": "Italy, Australian"
+          },
+          {
+            "label": "Eli (he)",
+            "value": "Student"
+          },
+          {
+            "label": "Eli: country, nationality",
+            "value": "Mexico, Mexican"
+          }
+        ]
+      },
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "say nora’s name and role",
+            "required": true,
+            "accepted": [
+              "(She's|She is) Nora. (She's|She is) a teacher.",
+              "(She's|She is) a teacher. (She's|She is) Nora.",
+              "This is Nora. (She's|She is) a teacher."
+            ],
+            "near_misses": [
+              {
+                "pattern": "((She's|She is)|This is) Nora.",
+                "feedback": "Add her role."
+              },
+              {
+                "pattern": "(She's|She is) a teacher.",
+                "feedback": "Add her name."
+              },
+              {
+                "pattern": "(He's|He is) Nora. (He's|He is) a teacher.",
+                "feedback": "Check the card: Nora is she."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Say Nora’s name and role.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر اسم نورا ودورها."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "OK.",
+          "audio": {
+            "text": "OK.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give nora’s country and nationality",
+            "required": true,
+            "accepted": [
+              "(She's|She is) from Italy. (She's|She is) Australian.",
+              "(She's|She is) Australian. (She's|She is) from Italy."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(She's|She is) Italian.",
+                "feedback": "Check the stated nationality."
+              },
+              {
+                "pattern": "(She's|She is) from Italy.",
+                "feedback": "Add her nationality."
+              },
+              {
+                "pattern": "(She's|She is) Australian.",
+                "feedback": "Add her country."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Give Nora’s country and nationality.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر بلد نورا وجنسيتها."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "OK.",
+          "audio": {
+            "text": "OK.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give eli’s name and role",
+            "required": true,
+            "accepted": [
+              "(He's|He is) Eli. (He's|He is) a student.",
+              "(He's|He is) a student. (He's|He is) Eli.",
+              "This is Eli. (He's|He is) a student."
+            ],
+            "near_misses": [
+              {
+                "pattern": "((He's|He is)|This is) Eli.",
+                "feedback": "Add his role."
+              },
+              {
+                "pattern": "(He's|He is) a student.",
+                "feedback": "Add his name."
+              },
+              {
+                "pattern": "(She's|She is) Eli. (She's|She is) a student.",
+                "feedback": "Check the card: Eli is he."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Give Eli’s name and role.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر اسم إيلي ودوره."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "OK.",
+          "audio": {
+            "text": "OK.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give eli’s country and nationality",
+            "required": true,
+            "accepted": [
+              "(He's|He is) from Mexico. (He's|He is) Mexican.",
+              "(He's|He is) Mexican. (He's|He is) from Mexico."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(He's|He is) from Mexico.",
+                "feedback": "Add his nationality."
+              },
+              {
+                "pattern": "(He's|He is) Mexican.",
+                "feedback": "Add his country."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "instruction": "Give Eli’s country and nationality.",
+            "localizations": {
+              "ar": {
+                "instruction": "اذكر بلد إيلي وجنسيته."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "You practised the conversation.",
+      "text_fallback": true,
+      "allow_retry": true,
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): fixed-fact communicative rehearsal; record support and modality per turn. closed by default; role facts always visible; current instruction only; skip is practice, not success. The screen success message is neutral, so it stays true after a skipped line. Situation line added (required field)."
+    },
+    {
+      "id": "A1-C02-L04-S27",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Finish lesson",
-      "title": "Who is it?",
-      "situation": "You give two simple facts about Maya and Leo.",
-      "goal": "Say one fact about Maya and one fact about Leo.",
-      "phrase_bank": [
-        "She is from...",
-        "She's...",
-        "He is from...",
-        "He's..."
+      "title": "What you can do",
+      "items": [
+        "He is / He’s a student.",
+        "She is / She’s from Italy.",
+        "Use the stated nationality, not a guess."
       ],
-      "turns": [
-        {
-          "speaker": "narrator",
-          "text": "Maya is from Egypt.",
-          "audio": {
-            "text": "Maya is from Egypt.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "learner": {
-            "move": "give a fact about Maya",
-            "required": true,
-            "accepted": [
-              "She is from Egypt.",
-              "She's from Egypt.",
-              "She is Egyptian.",
-              "She's Egyptian."
-            ],
-            "near_misses": [
-              {
-                "pattern": "He is from Egypt.",
-                "feedback": "Use **she** for Maya: **She is from Egypt.**"
-              },
-              {
-                "pattern": "She from Egypt.",
-                "feedback": "Add **is**: **She is from Egypt.**"
-              }
-            ],
-            "feedback_no_match": "Talk about Maya: **She is from Egypt.**",
-            "branches": []
-          }
-        },
-        {
-          "speaker": "narrator",
-          "text": "Leo is from Brazil.",
-          "audio": {
-            "text": "Leo is from Brazil.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "learner": {
-            "move": "give a fact about Leo",
-            "required": true,
-            "accepted": [
-              "He is from Brazil.",
-              "He's from Brazil.",
-              "He is Brazilian.",
-              "He's Brazilian."
-            ],
-            "near_misses": [
-              {
-                "pattern": "She is from Brazil.",
-                "feedback": "Use **he** for Leo: **He is from Brazil.**"
-              },
-              {
-                "pattern": "He from Brazil.",
-                "feedback": "Add **is**: **He is from Brazil.**"
-              }
-            ],
-            "feedback_no_match": "Talk about Leo: **He is from Brazil.**",
-            "branches": []
-          }
-        }
-      ],
-      "feedback_success": "Great. You gave simple facts about Maya and Leo.",
-      "text_fallback": true,
-      "allow_retry": true
+      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): self-review, not mastery"
     }
   ]
 }

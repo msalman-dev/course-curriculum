@@ -1,0 +1,3771 @@
+{
+  "status": "draft briefs, not authored lesson JSON",
+  "chapter": {
+    "id": "A1-C01",
+    "title": "Meeting Someone New",
+    "can_do": {
+      "proposed_title": "Meeting Someone New",
+      "scope": "Greetings, names, wellbeing, one-person introductions, acknowledgement, closure, mistaken-name repair; basic reading/listening/orthography and social pronunciation."
+    },
+    "ordered_lessons": [
+      "A1-C01-L01",
+      "A1-C01-L02",
+      "A1-C01-L05",
+      "A1-C01-L03",
+      "A1-C01-L06",
+      "A1-C01-L07",
+      "A1-C01-L04"
+    ]
+  },
+  "reference_lesson": {
+    "id": "A1-C01-L01",
+    "sha256": "f727a75262ebea95cdc87e0582fe7a8ae5b5228efcc2e094b714f5ff51fa223d",
+    "target_language": {
+      "core": [
+        "Hi.",
+        "Hello.",
+        "name",
+        "I'm [name]."
+      ],
+      "exposure": [],
+      "supporting": [
+        "I am [name].",
+        "My name is [name].",
+        "My name's [name]."
+      ]
+    },
+    "screen_count": 18,
+    "scope": "frozen supplied reference; do not modify"
+  },
+  "briefs": {
+    "L02": {
+      "contract": {
+        "id": "A1-C01-L02",
+        "chapter": 1,
+        "position": 2,
+        "kind": "lesson",
+        "title": "Asking Someone’s Name",
+        "can_do": "Ask and answer a name question and acknowledge a first meeting.",
+        "new_core_words": [],
+        "new_or_developed_chunks": [
+          "What's your name?",
+          "My name is [name].",
+          "My name's [name].",
+          "Nice to meet you.",
+          "Nice to meet you, too."
+        ],
+        "grammar_ids": [
+          "EMP-A1-U01-GR-002",
+          "EMP-A1-U01-GR-026"
+        ],
+        "sentence_pattern_ids": [
+          "EMP-A1-U01-SP-003",
+          "EMP-A1-U01-SP-052"
+        ],
+        "functional_ids": [
+          "EMP-A1-U01-FE-009",
+          "EMP-A1-U01-FE-011",
+          "EMP-A1-U01-FE-012",
+          "EMP-A1-U01-FE-013"
+        ],
+        "communicative_function_ids": [
+          "EMP-A1-U01-CF-003",
+          "EMP-A1-U01-CF-004"
+        ],
+        "competency_ids": [
+          "LC-A1-U01-COMP-01",
+          "LC-A1-U01-COMP-14",
+          "LC-A1-U01-COMP-18"
+        ],
+        "activity_sequence": [
+          "Review greetings and name statements",
+          "Ask names and model full/short name forms",
+          "Hear and notice question",
+          "Practise reciprocal acknowledgement",
+          "Switch roles with fresh names; learner asks and responds"
+        ],
+        "exit_evidence": "Ask, answer and acknowledge in both roles.",
+        "recycles": "L01 greetings and name forms.",
+        "prerequisite_lessons": [
+          "A1-C01-L01"
+        ],
+        "estimated_minutes": 9,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [],
+        "revised_contract": "Ask and answer names, teach reciprocal Nice to meet you; revisit My name is/My name’s; And you? optional preview only if taught.",
+        "decision": "KEEP + IMPROVE",
+        "supported_or_receptive_chunks": [
+          "You too."
+        ]
+      },
+      "scope": "A first encounter at the community room. Ask a name, give a name and respond when introduced. Build on L01, rather than re-teaching greeting vocabulary. The question and reciprocal response are the main new productive chunks. Revisit full and contracted name forms explicitly; teach My name’s as an acceptable productive alternative, not a mandatory separate form. No systematic possessives or WH-question rules.",
+      "language_ledger": [
+        [
+          "What’s your name? / What is your name?",
+          "core / supporting full form",
+          "new S05, S12",
+          "ask without visible model S10/S11; recognize full form",
+          "L03/L06/L07/L04"
+        ],
+        [
+          "Nice to meet you. / Nice to meet you, too.",
+          "core paired functions",
+          "new S08 and S13",
+          "choose appropriate reply, say it in both roles",
+          "L03/L07/L04; C02-L01 already uses it"
+        ],
+        [
+          "You too.",
+          "supporting",
+          "S13",
+          "accept only after Nice to meet you",
+          "L03/L07"
+        ],
+        [
+          "Hi, Hello, name, I'm [name], I am [name], My name is/name's [name]",
+          "recycled; name variants developed",
+          "L01; S12",
+          "give a supplied name; use one natural form",
+          "L06/L04"
+        ],
+        [
+          "nice / meet / your / you / too / what is",
+          "bounded inside chunks",
+          "S05/S08/S13",
+          "required meaning gloss of whole phrase; not independent grammar",
+          "later units"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L02-S01",
+          "type": "lesson_opening",
+          "design": "Promise: Ask someone’s name and introduce yourself. Arabic optional; scene of two arrivals."
+        },
+        {
+          "id": "A1-C01-L02-S02",
+          "type": "choice",
+          "design": "Audio Maya: Hello. Ask choose a greeting to say back; Hi vs name statements. Recall L01."
+        },
+        {
+          "id": "A1-C01-L02-S03",
+          "type": "dialogue",
+          "design": "Model: Alex: Hello. I'm Alex. What's your name? Mia: My name is Mia. Alex: Nice to meet you. Mia: Nice to meet you, too. Required phrase meanings supplied in the following cards; encounter is not a test."
+        },
+        {
+          "id": "A1-C01-L02-S05",
+          "type": "language_card",
+          "design": "What's your name? — ما اسمك؟ Audio Alex. Do not repeat target as example; optional note: Ask for a name."
+        },
+        {
+          "id": "A1-C01-L02-S12",
+          "type": "notice",
+          "design": "What is your name? / What's your name?; My name is Mia. / My name's Mia. Label question vs answer; separate two pairs, 4 examples max; no full possessive paradigm."
+        },
+        {
+          "id": "A1-C01-L02-S04",
+          "type": "choice",
+          "design": "Which asks for a name? What's your name? vs I'm Mia. vs Hello. Taught before this screen."
+        },
+        {
+          "id": "A1-C01-L02-S06",
+          "type": "pronunciation",
+          "design": "What's your **name**? Rehearse prominence on name with checked voice; accept full form, no acoustic claim."
+        },
+        {
+          "id": "A1-C01-L02-S08",
+          "type": "language_card",
+          "design": "Nice to meet you. — تشرفت بمعرفتك. Context of a first meeting; audio Mia."
+        },
+        {
+          "id": "A1-C01-L02-S13",
+          "type": "language_card",
+          "design": "Nice to meet you, too. — وأنا أيضًا تشرفت بمعرفتك. Explain You too as a short reply; required meaning for both. Not a greeting before another speaker says the expression."
+        },
+        {
+          "id": "A1-C01-L02-S07",
+          "type": "choice",
+          "design": "Audio Leo: What's your name? Choose a reply: I'm Alex. vs Hello. vs Nice to meet you. Avoid claiming other social lines are never valid; ask for a name reply."
+        },
+        {
+          "id": "A1-C01-L02-S09",
+          "type": "choice",
+          "design": "Context Mia: Nice to meet you. Choose reply Nice to meet you, too. vs What's your name? vs My name is Alex. State reply to the greeting after names exchanged."
+        },
+        {
+          "id": "A1-C01-L02-S14",
+          "type": "speaking",
+          "design": "Partner Alex: What's your name? Role Name: Maya. Say your name. Accept I'm Maya / I am Maya / My name is Maya / My name's Maya; no full frame."
+        },
+        {
+          "id": "A1-C01-L02-S10",
+          "type": "speaking",
+          "design": "Partner Leo: Hi. Prompt ask his name. No full question in goal; keyword support on request if preview allows. Require full target question for this practice."
+        },
+        {
+          "id": "A1-C01-L02-S11",
+          "type": "guided_exchange",
+          "design": "Maya: Hi. Learner asks name; Maya: I'm Maya. What's your name? Learner gives assigned name Leo; Maya: Nice to meet you. Learner reciprocates. Persistent Name: Leo card. Required three moves; no dynamic slots, no branches. Remove visible phrase bank for first attempt."
+        },
+        {
+          "id": "A1-C01-L02-S15",
+          "type": "recap",
+          "design": "What's your name? / I'm Leo. / Nice to meet you. / Nice to meet you, too. Next: Asking How Someone Is."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S10/S11 ask",
+          "What is your name?",
+          "accepted",
+          "full form"
+        ],
+        [
+          "S10/S11 ask",
+          "What's name?",
+          "near miss",
+          "Add your."
+        ],
+        [
+          "S10/S11 ask",
+          "Your name?",
+          "near miss",
+          "Valid conversational fragment but practise full question."
+        ],
+        [
+          "S14 / S11 name",
+          "My name's Leo.",
+          "wrong at S14; accepted at S11",
+          "assigned identity differs"
+        ],
+        [
+          "S14",
+          "My name is Maya.",
+          "accepted",
+          "assigned fact"
+        ],
+        [
+          "S11 name",
+          "I am Leo.",
+          "accepted",
+          "full form"
+        ],
+        [
+          "S11 reciprocal",
+          "You too.",
+          "accepted",
+          "taught short response"
+        ],
+        [
+          "S11 reciprocal",
+          "Nice to meet you, too.",
+          "accepted",
+          "principal reply"
+        ],
+        [
+          "S11 reciprocal",
+          "Nice to meet you.",
+          "accepted",
+          "natural alternative"
+        ],
+        [
+          "S11 reciprocal",
+          "What's your name?",
+          "near miss",
+          "Maya has already answered; reply to greeting."
+        ]
+      ],
+      "notes": [
+        "Keep S01–S11 and their types, reorder S05 before S04. Add S12–S15. S09 now tests reciprocal social response, not question construction; evidence version changes even with same ID. For C02 recycling, Nice to meet you explicitly taught here before later use.",
+        "S08/S13 precede S07 so its Nice to meet you distractor is not untaught. No new grammar beyond the bounded question and name forms."
+      ],
+      "exit_task": "Learner asks Maya’s name, gives assigned name Leo and responds to Nice to meet you; separate prior task gives own assigned name. Correct response is not proof of acoustic intelligibility.",
+      "source_records": {
+        "grammar_review": [
+          {
+            "id": "EMP-A1-U01-GR-002",
+            "target": "Second-person singular you and are",
+            "review_disposition": "systematic_core",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-GR-026",
+            "target": "Wh-question contractions",
+            "review_disposition": "systematic_core",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "sentence_pattern_review": [
+          {
+            "id": "EMP-A1-U01-SP-003",
+            "target": "What + is + your name?",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-052",
+            "target": "Nice to meet you + optional too",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "functional_review": [
+          {
+            "id": "EMP-A1-U01-FE-009",
+            "target": "What's your name?",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-011",
+            "target": "Nice to meet you",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-012",
+            "target": "Nice to meet you, too",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-013",
+            "target": "You too",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          }
+        ],
+        "communicative_function_review": [
+          {
+            "id": "EMP-A1-U01-CF-003",
+            "target": "Request a name",
+            "review_disposition": "core",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-004",
+            "target": "Acknowledge an introduction",
+            "review_disposition": "core",
+            "owner": "A1-C01-L02",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ]
+      },
+      "core_lexical_records": [],
+      "skill_contracts": [
+        {
+          "id": "LC-U01-SKILL-S01",
+          "target": "Hear and identify a greeting/name",
+          "owners": [
+            "A1-C01-L01",
+            "A1-C01-L02",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "No listening credit for reading revealed text."
+        },
+        {
+          "id": "LC-U01-SKILL-S08",
+          "target": "Meet, introduce and repair",
+          "owners": [
+            "A1-C01-L02",
+            "A1-C01-L03",
+            "A1-C01-L06",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "Typed fallback is written response; word match does not measure pronunciation; avoid unsupplied branching."
+        }
+      ],
+      "assessment_contracts": [],
+      "prior_baseline_screens": [
+        {
+          "id": "A1-C01-L02-S01",
+          "type": "lesson_opening"
+        },
+        {
+          "id": "A1-C01-L02-S02",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L02-S03",
+          "type": "dialogue"
+        },
+        {
+          "id": "A1-C01-L02-S04",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L02-S05",
+          "type": "language_card"
+        },
+        {
+          "id": "A1-C01-L02-S06",
+          "type": "pronunciation"
+        },
+        {
+          "id": "A1-C01-L02-S07",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L02-S08",
+          "type": "language_card"
+        },
+        {
+          "id": "A1-C01-L02-S09",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L02-S10",
+          "type": "speaking"
+        },
+        {
+          "id": "A1-C01-L02-S11",
+          "type": "guided_exchange"
+        }
+      ],
+      "workload_estimate_minutes": "10–14",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    },
+    "L05": {
+      "contract": {
+        "id": "A1-C01-L05",
+        "chapter": 1,
+        "position": 3,
+        "kind": "lesson",
+        "title": "Asking How Someone Is",
+        "can_do": "Choose a suitable greeting and exchange wellbeing responses.",
+        "new_core_words": [
+          "morning",
+          "afternoon",
+          "evening",
+          "good",
+          "fine",
+          "OK",
+          "thanks"
+        ],
+        "new_or_developed_chunks": [
+          "Good morning.",
+          "Good afternoon.",
+          "Good evening.",
+          "How are you?",
+          "I'm fine, thanks. And you?"
+        ],
+        "grammar_ids": [],
+        "sentence_pattern_ids": [
+          "EMP-A1-U01-SP-029",
+          "EMP-A1-U01-SP-051",
+          "EMP-A1-U01-SP-053",
+          "EMP-A1-U01-SP-054",
+          "EMP-A1-U01-SP-055",
+          "EMP-A1-U01-SP-059"
+        ],
+        "functional_ids": [
+          "EMP-A1-U01-FE-003",
+          "EMP-A1-U01-FE-004",
+          "EMP-A1-U01-FE-005",
+          "EMP-A1-U01-FE-014",
+          "EMP-A1-U01-FE-015",
+          "EMP-A1-U01-FE-016",
+          "EMP-A1-U01-FE-017",
+          "EMP-A1-U01-FE-018",
+          "EMP-A1-U01-FE-019",
+          "EMP-A1-U01-FE-020",
+          "EMP-A1-U01-FE-021",
+          "EMP-A1-U01-FE-022",
+          "EMP-A1-U01-FE-023",
+          "EMP-A1-U01-FE-024"
+        ],
+        "communicative_function_ids": [
+          "EMP-A1-U01-CF-022",
+          "EMP-A1-U01-CF-023",
+          "EMP-A1-U01-CF-024",
+          "EMP-A1-U01-CF-025",
+          "EMP-A1-U01-CF-029"
+        ],
+        "competency_ids": [
+          "LC-A1-U01-COMP-02",
+          "LC-A1-U01-COMP-19",
+          "LC-A1-U01-COMP-20"
+        ],
+        "activity_sequence": [
+          "Cycle 1: time-of-day cues, meaning and greeting audio; recall all three",
+          "Cycle 2: wellbeing question, fine/thanks/And you; practise other responses",
+          "Notice stress and friendly delivery with checked audio",
+          "Integrate context-appropriate greeting, reply and reciprocal question"
+        ],
+        "exit_evidence": "Choose greeting from context, respond and ask back.",
+        "recycles": "L01–02 greeting and name patterns.",
+        "prerequisite_lessons": [
+          "A1-C01-L02"
+        ],
+        "estimated_minutes": 10,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [
+          "EMP-A1-U01-LX-0103",
+          "EMP-A1-U01-LX-0105",
+          "EMP-A1-U01-LX-0107",
+          "EMP-A1-U01-LX-0132",
+          "EMP-A1-U01-LX-0133",
+          "EMP-A1-U01-LX-0134",
+          "EMP-A1-U01-LX-0213"
+        ],
+        "revised_contract": "Two microcycles: time greetings; wellbeing and reciprocity. Practise all greetings; require one appropriate response, not every alternative. Not bad and other approved alternatives receive supported practice and later recall; longer thanks expressions receptive.",
+        "decision": "KEEP + IMPROVE",
+        "supported_or_receptive_chunks": [
+          "I'm good.",
+          "I'm OK.",
+          "Not bad.",
+          "Thanks.",
+          "Thank you."
+        ]
+      },
+      "scope": "Two cycles, one outcome: greet someone appropriately and exchange wellbeing questions. First learn time-of-day greeting chunks, then a short wellbeing exchange. Teach all three greetings, but permit Hello/Hi in ordinary communication; only require time-specific forms when task explicitly practises them. Avoid universal clock cutoffs. Seven words are owned here, largely taught inside chunks.",
+      "language_ledger": [
+        [
+          "morning / afternoon / evening",
+          "core",
+          "S03–S05; greetings S23–25",
+          "recognition then recall each greeting",
+          "L07/L04; C02-L12"
+        ],
+        [
+          "good",
+          "core bounded greeting/wellbeing senses",
+          "S23–25, S20",
+          "use good in greeting; recognise and practise I’m good",
+          "L07/L04"
+        ],
+        [
+          "How are you?",
+          "core chunk",
+          "S12",
+          "ask and understand",
+          "L07/L04"
+        ],
+        [
+          "fine / thanks / I'm fine, thanks. / And you?",
+          "core",
+          "S11/S28/S13",
+          "reply and return question; recall thanks",
+          "L07/L04; C02-L12"
+        ],
+        [
+          "OK / I'm OK / I'm good / Not bad",
+          "core word OK; supporting reply alternatives",
+          "S20–22/S14",
+          "recognise and accept; contextual retrieval",
+          "L06/L07/L04"
+        ],
+        [
+          "Thank you / Thank you very much / How are you today? / I’m fine too",
+          "supporting",
+          "S11/S14, concise paired examples",
+          "recognise in appropriate contexts, no new mandatory output",
+          "L07 or later"
+        ],
+        [
+          "Hi/Hello, name statements, Nice to meet you",
+          "recycled",
+          "L01/L02",
+          "short start of encounter",
+          "L07"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L05-S01",
+          "type": "lesson_opening",
+          "design": "Choose a greeting and ask how someone is."
+        },
+        {
+          "id": "A1-C01-L05-S02",
+          "type": "situation",
+          "design": "At three clearly labelled times (morning/afternoon/evening, Arabic meanings visible), people greet each other. Model Maya: Good morning. Leo: Good morning. Do not test yet; no reliance on images."
+        },
+        {
+          "id": "A1-C01-L05-S03",
+          "type": "language_card",
+          "design": "morning — صباح. Example Good morning. with audio. Group set time-words S03–S05. Teach the corresponding greeting explicitly next; no clock cutoffs."
+        },
+        {
+          "id": "A1-C01-L05-S04",
+          "type": "language_card",
+          "design": "afternoon — بعد الظهر. Example Good afternoon. with audio. Group set time-words S03–S05. Teach the corresponding greeting explicitly next; no clock cutoffs."
+        },
+        {
+          "id": "A1-C01-L05-S05",
+          "type": "language_card",
+          "design": "evening — مساء. Example Good evening. with audio. Group set time-words S03–S05. Teach the corresponding greeting explicitly next; no clock cutoffs."
+        },
+        {
+          "id": "A1-C01-L05-S23",
+          "type": "language_card",
+          "design": "Good morning. — صباح الخير. Group set time-greetings S23–S25; audio Maya."
+        },
+        {
+          "id": "A1-C01-L05-S24",
+          "type": "language_card",
+          "design": "Good afternoon. — تحية بعد الظهر. Group set; audio Leo."
+        },
+        {
+          "id": "A1-C01-L05-S25",
+          "type": "language_card",
+          "design": "Good evening. — مساء الخير. Group set; audio Alex."
+        },
+        {
+          "id": "A1-C01-L05-S06",
+          "type": "matching",
+          "design": "Match morning / afternoon / evening to required meanings صباح / بعد الظهر / مساء. Recognition only; meanings explicitly taught in S03–S05. Valid complete set, duplicates, missing pairs, unknown IDs must be tested."
+        },
+        {
+          "id": "A1-C01-L05-S07",
+          "type": "speaking",
+          "design": "Cue صباح; Say the morning greeting. Accept Good morning; group sequence with S08–09."
+        },
+        {
+          "id": "A1-C01-L05-S08",
+          "type": "speaking",
+          "design": "Cue بعد الظهر; Say the afternoon greeting. Accept Good afternoon."
+        },
+        {
+          "id": "A1-C01-L05-S09",
+          "type": "speaking",
+          "design": "Cue مساء; Say the evening greeting. Accept Good evening."
+        },
+        {
+          "id": "A1-C01-L05-S10",
+          "type": "situation",
+          "design": "Alex: Good morning. How are you? Mia: I'm fine, thanks. And you? Alex: I'm good, thanks. Required meanings on cards before testing. Avoid expecting comprehension of unintroduced wellbeing language here."
+        },
+        {
+          "id": "A1-C01-L05-S12",
+          "type": "language_card",
+          "design": "How are you? — كيف حالك؟ Audio Alex. Show wellbeing question before the reply alternatives."
+        },
+        {
+          "id": "A1-C01-L05-S11",
+          "type": "language_card",
+          "design": "I'm fine, thanks. — أنا بخير، شكرًا. Teach fine and thanks in context. Explicitly present Thanks. / Thank you. and their shared meaning شكرًا using S28 before recall."
+        },
+        {
+          "id": "A1-C01-L05-S28",
+          "type": "language_card",
+          "design": "Thanks. — شكرًا. Example Thank you. with audio and same meaning. Both are natural expressions of appreciation."
+        },
+        {
+          "id": "A1-C01-L05-S20",
+          "type": "language_card",
+          "design": "I'm good. — أنا بخير. Explain the wellbeing sense of good; model audio. Group set with S21–S22 (different phrases with similar meaning; do NOT match against synonymous translations)."
+        },
+        {
+          "id": "A1-C01-L05-S21",
+          "type": "language_card",
+          "design": "I'm OK. — أنا بخير / لا بأس. Teach OK in wellbeing context. Group set."
+        },
+        {
+          "id": "A1-C01-L05-S22",
+          "type": "language_card",
+          "design": "Not bad. — لا بأس. Teach as an alternative response. Group set."
+        },
+        {
+          "id": "A1-C01-L05-S13",
+          "type": "language_card",
+          "design": "And you? — وأنت؟ Give example immediately after a reply. Do not teach as stand-alone origin question."
+        },
+        {
+          "id": "A1-C01-L05-S14",
+          "type": "phrase_set",
+          "design": "I'm fine, thanks. / I'm good. / I'm OK. / Not bad. Prioritise first (lead_first); other replies are explicitly presented for recognition and natural use. Model optional How are you today? and I'm fine too only with context, not a compulsory test."
+        },
+        {
+          "id": "A1-C01-L05-S26",
+          "type": "speaking",
+          "design": "Partner Leo: How are you? Say a reply using good, fine, or OK. Provide no complete sentence. Accept I'm good / I'm fine / I'm OK and full forms, optionally thanks/thank you. This contextual retrieval targets the wellbeing senses; no forced recall of every synonymous form."
+        },
+        {
+          "id": "A1-C01-L05-S27",
+          "type": "speaking",
+          "design": "Meaning cue شكرًا. Say it in English. Accept Thanks or Thank you (both modelled S11)."
+        },
+        {
+          "id": "A1-C01-L05-S15",
+          "type": "choice",
+          "design": "Audio Alex: How are you? Choose a wellbeing reply I'm OK. vs My name is Mia. vs Nice to meet you. None of other choices answers wellbeing."
+        },
+        {
+          "id": "A1-C01-L05-S16",
+          "type": "pronunciation",
+          "design": "Good **morning**. Rehearse stress on morning (word stress on first syllable); checked audio, friendly delivery; no intonation grading."
+        },
+        {
+          "id": "A1-C01-L05-S17",
+          "type": "speaking",
+          "design": "Partner Mia: How are you? Reply and ask back. Accept I'm fine/good/OK [thanks/thank you]. And you?; Not bad variant; no full model initially."
+        },
+        {
+          "id": "A1-C01-L05-S18",
+          "type": "guided_exchange",
+          "design": "Required cue: صباح (always available; use scenario description and tested role facts if necessary). Alex: Hello. Learner gives morning greeting and asks how Alex is; Alex: I'm fine, thanks. And you? Learner gives wellbeing reply. Alex: Good! (only if glossed as incidental acknowledgement; otherwise Thanks.) No requirement to learn a second question form."
+        },
+        {
+          "id": "A1-C01-L05-S19",
+          "type": "recap",
+          "design": "Good morning / afternoon / evening; How are you?; I'm fine, thanks. And you? Next: Introducing a Friend."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S07",
+          "Good morning.",
+          "accepted",
+          "explicit time greeting recall"
+        ],
+        [
+          "S07",
+          "Hello.",
+          "near miss",
+          "Natural greeting; this exercise asks for morning phrase."
+        ],
+        [
+          "S08",
+          "Good evening.",
+          "near miss",
+          "After lunch / afternoon cue, not evening."
+        ],
+        [
+          "S09",
+          "مساء الخير",
+          "near miss",
+          "Say it in English."
+        ],
+        [
+          "S17",
+          "I'm fine, thanks. And you?",
+          "accepted",
+          "both moves"
+        ],
+        [
+          "S17",
+          "I'm OK. And you?",
+          "accepted",
+          "natural variant"
+        ],
+        [
+          "S17",
+          "Not bad. And you?",
+          "accepted",
+          "supported variant"
+        ],
+        [
+          "S17",
+          "I'm fine.",
+          "near miss",
+          "Now ask And you?"
+        ],
+        [
+          "S17",
+          "My name is Mia.",
+          "wrong",
+          "does not answer wellbeing"
+        ],
+        [
+          "S18 first",
+          "Good morning. How are you?",
+          "accepted",
+          "both moves"
+        ],
+        [
+          "S18 second",
+          "I am good, thank you.",
+          "accepted",
+          "natural full form"
+        ]
+      ],
+      "notes": [
+        "All new IDs. S03–05 and S23–25 each set; S07–09 sequence; S20–22 set. Teach all seven words: morning/afternoon/evening explicitly; good/fine/OK/thanks within phrases, with contextual meaning and retrieval. If the final checker requires a standalone Arabic meaning to precede a cue, teach that exact required meaning in a dedicated card before the task; do not rely on optional support. The alternative wellbeing phrases are not independent mandatory forms. S11's required meaning must include شكرًا as a taught component; add a short Thanks card S28 if necessary. Stress models must be reviewed before use. Estimated time increases; two cycles can pause at a group boundary; no new lesson ID or scope change."
+      ],
+      "exit_task": "Select all three time greetings in controlled contexts; answer wellbeing and return the question; initiate the question in a new encounter. One natural wellbeing response suffices in communicative task.",
+      "source_records": {
+        "grammar_review": [],
+        "sentence_pattern_review": [
+          {
+            "id": "EMP-A1-U01-SP-029",
+            "target": "How + are + you?",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-051",
+            "target": "Good + time-of-day greeting",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-053",
+            "target": "I + am + wellbeing adjective + optional thanks",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-054",
+            "target": "Not bad + optional thanks",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-055",
+            "target": "And you?",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-059",
+            "target": "Thank you + optional intensifier",
+            "review_disposition": "accept_variant",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          }
+        ],
+        "functional_review": [
+          {
+            "id": "EMP-A1-U01-FE-003",
+            "target": "Good morning",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-004",
+            "target": "Good afternoon",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-005",
+            "target": "Good evening",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-014",
+            "target": "How are you?",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-015",
+            "target": "How are you today?",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-016",
+            "target": "I'm fine",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-017",
+            "target": "I'm good",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-018",
+            "target": "I'm OK",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-019",
+            "target": "Not bad",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-020",
+            "target": "Thanks",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-021",
+            "target": "Thank you",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-022",
+            "target": "Thank you very much",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-023",
+            "target": "And you?",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-024",
+            "target": "I'm fine too",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          }
+        ],
+        "communicative_function_review": [
+          {
+            "id": "EMP-A1-U01-CF-022",
+            "target": "Choose a time-appropriate greeting",
+            "review_disposition": "core",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-023",
+            "target": "Ask about wellbeing",
+            "review_disposition": "core",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-024",
+            "target": "Respond to a wellbeing question",
+            "review_disposition": "core",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-025",
+            "target": "Return a question",
+            "review_disposition": "core",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-029",
+            "target": "Thank someone",
+            "review_disposition": "supporting",
+            "owner": "A1-C01-L05",
+            "architecture_treatment": "supporting"
+          }
+        ]
+      },
+      "core_lexical_records": [
+        {
+          "id": "EMP-A1-U01-LX-0103",
+          "term": "good",
+          "owner": "A1-C01-L05",
+          "meaning": "جيد (حال الشخص)",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0105",
+          "term": "fine",
+          "owner": "A1-C01-L05",
+          "meaning": "بخير",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0107",
+          "term": "OK",
+          "owner": "A1-C01-L05",
+          "meaning": "بخير / حسنًا",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0132",
+          "term": "morning",
+          "owner": "A1-C01-L05",
+          "meaning": "صباح",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0133",
+          "term": "afternoon",
+          "owner": "A1-C01-L05",
+          "meaning": "بعد الظهر",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0134",
+          "term": "evening",
+          "owner": "A1-C01-L05",
+          "meaning": "مساء",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0213",
+          "term": "thanks",
+          "owner": "A1-C01-L05",
+          "meaning": "شكرًا",
+          "treatment": "core"
+        }
+      ],
+      "skill_contracts": [
+        {
+          "id": "LC-U01-SKILL-S03",
+          "target": "Recognise contractions and prominence",
+          "owners": [
+            "A1-C01-L01",
+            "A1-C01-L05",
+            "A1-C02-L07",
+            "A1-C02-L04",
+            "A1-C02-L09"
+          ],
+          "implementation_boundary": "Do not score actual stress or sounds from ASR; audio QA before import."
+        },
+        {
+          "id": "LC-U01-SKILL-S04",
+          "target": "Notice social intonation",
+          "owners": [
+            "A1-C01-L05",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "If dual audio unsupported, use successive screens; no acoustic grading or politeness inference."
+        }
+      ],
+      "assessment_contracts": [],
+      "prior_baseline_screens": [],
+      "workload_estimate_minutes": "15–20",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    },
+    "L03": {
+      "contract": {
+        "id": "A1-C01-L03",
+        "chapter": 1,
+        "position": 4,
+        "kind": "lesson",
+        "title": "Introducing a Friend",
+        "can_do": "Introduce a companion and respond when introduced.",
+        "new_core_words": [
+          "friend"
+        ],
+        "new_or_developed_chunks": [
+          "This is my friend, [name]."
+        ],
+        "grammar_ids": [
+          "EMP-A1-U01-GR-027"
+        ],
+        "sentence_pattern_ids": [
+          "EMP-A1-U01-SP-047",
+          "EMP-A1-U01-SP-048",
+          "EMP-A1-U01-SP-058"
+        ],
+        "functional_ids": [
+          "EMP-A1-U01-FE-034",
+          "EMP-A1-U01-FE-035",
+          "EMP-A1-U01-FE-051",
+          "EMP-A1-U01-FE-052"
+        ],
+        "communicative_function_ids": [
+          "EMP-A1-U01-CF-020",
+          "EMP-A1-U01-CF-028"
+        ],
+        "competency_ids": [
+          "LC-A1-U01-COMP-03",
+          "LC-A1-U01-COMP-04"
+        ],
+        "activity_sequence": [
+          "Teach friend and This is my friend",
+          "Model introduction in three-person scene",
+          "Learner introduces named companion, then responds to another introduction",
+          "Recycle L02 reciprocal response"
+        ],
+        "exit_evidence": "Perform introduction and respond to one.",
+        "recycles": "L02 reciprocal acknowledgement; L05 social greetings.",
+        "prerequisite_lessons": [
+          "A1-C01-L05"
+        ],
+        "estimated_minutes": 10,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [
+          "EMP-A1-U01-LX-0048"
+        ],
+        "revised_contract": "Learner actually introduces a named companion; Who is this? and Welcome only supported as appropriate. Recycle reciprocal replies.",
+        "decision": "KEEP + IMPROVE",
+        "supported_or_receptive_chunks": [
+          "Who is this?",
+          "Welcome [name]."
+        ]
+      },
+      "scope": "Introduce a friend, then respond when somebody else introduces a person. Correct the old role mismatch: the learner must introduce the companion. Keep the bounded demonstrative chunk, not the full this/that/these system. Who is this? and Welcome are supporting context; teach meaning if required. Reserve all farewell content for L07.",
+      "language_ledger": [
+        [
+          "friend",
+          "core",
+          "S04",
+          "recognise and retrieve",
+          "L07/L04; C02-L09"
+        ],
+        [
+          "This is my friend, [name].",
+          "core",
+          "S19/S13",
+          "introduce assigned friend",
+          "L07/L04"
+        ],
+        [
+          "This is [name].",
+          "supporting / accepted",
+          "S13",
+          "recognise and accept when goal is identify; require friend if relationship is specifically requested",
+          "L07"
+        ],
+        [
+          "Who is this? / Welcome [name] / Welcome to [place]",
+          "supporting",
+          "S14",
+          "recognition only; gloss place when used",
+          "C02 / later"
+        ],
+        [
+          "Nice to meet you / Nice to meet you, too / You too / Hi / Hello",
+          "recycled",
+          "L02/L01",
+          "reciprocal reply",
+          "L07/L04"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L03-S01",
+          "type": "lesson_opening",
+          "design": "Introduce a friend to someone new."
+        },
+        {
+          "id": "A1-C01-L03-S02",
+          "type": "dialogue",
+          "design": "Alex: Hi, Maya. Maya: Hi, Alex. This is my friend, Leo. Alex: Nice to meet you, Leo. Leo: Nice to meet you, too. Encounter with required meanings supplied next."
+        },
+        {
+          "id": "A1-C01-L03-S04",
+          "type": "language_card",
+          "design": "friend — صديق / صديقة. Image of two companions, no text. Example: This is my friend, Leo. Teach complete chunk, not separate possessive paradigm."
+        },
+        {
+          "id": "A1-C01-L03-S19",
+          "type": "language_card",
+          "design": "This is my friend, Leo. — هذا صديقي ليو. Explicit whole-chunk meaning, before recognition and production. Also show This is my friend, Mia. as a contextual example with audio."
+        },
+        {
+          "id": "A1-C01-L03-S13",
+          "type": "notice",
+          "design": "This is my friend, Leo. / This is my friend, Mia. / This is Mia. Highlight the replaceable name. Explicit complete-chunk meaning already taught in S19. Short form is an accepted introduction when relationship not required."
+        },
+        {
+          "id": "A1-C01-L03-S03",
+          "type": "choice",
+          "design": "Which sentence introduces a friend? This is my friend, Leo. vs I’m Leo. vs What’s your name? Now after explicit teaching."
+        },
+        {
+          "id": "A1-C01-L03-S14",
+          "type": "language_card",
+          "design": "Who is this? — من هذا؟ / من هذه؟ Model a reply This is my friend, Leo. Supporting only; welcome as supported recognition in S17."
+        },
+        {
+          "id": "A1-C01-L03-S15",
+          "type": "speaking",
+          "design": "Cue صديق / صديقة. Say the English word. Accept friend; no role cue needed."
+        },
+        {
+          "id": "A1-C01-L03-S05",
+          "type": "reorder",
+          "design": "Put This / is / my / friend / Mia into order. Name supplied; no duplicate token ambiguity."
+        },
+        {
+          "id": "A1-C01-L03-S06",
+          "type": "speaking",
+          "design": "Partner Alex: Hi. Role Friend: Leo. Introduce your friend. Accept This is my friend Leo; This is Leo if objective says introduce, not explicitly state relationship; feedback clarifies fuller model."
+        },
+        {
+          "id": "A1-C01-L03-S16",
+          "type": "guided_exchange",
+          "design": "Mia: Hi. This is my friend, Alex. Alex: Nice to meet you. Learner reciprocates to Alex. End after learner response (or use a neutral acknowledgement if documented renderer requires final character line); no branch-dependent follow-up."
+        },
+        {
+          "id": "A1-C01-L03-S17",
+          "type": "language_card",
+          "design": "Welcome, Leo. — أهلًا بك يا ليو. Recognition only. Welcome to [place] can be modelled with an explained location, not required in independent output."
+        },
+        {
+          "id": "A1-C01-L03-S11",
+          "type": "ai_setup",
+          "design": "Scenario A1-C01-AI-01 revised: Your friend is Mia; meet Alex; introduce Mia. No closing goal. Keep role fact available, not model sentence."
+        },
+        {
+          "id": "A1-C01-L03-S12",
+          "type": "ai_conversation",
+          "design": "Alex: Hello. Learner introduces Mia. Alex: Nice to meet you, Mia. Mia: Nice to meet you, too. No false claims of independent success on skips. Keep scenario ID; verify role availability in actual preview. If unavailable, add documented guided_exchange S20 with persistent Friend: Mia, and mark S11/S12 as superseded in migration only after owner accepts. Do not invent role fields for ai_conversation."
+        },
+        {
+          "id": "A1-C01-L03-S18",
+          "type": "recap",
+          "design": "This is my friend, Mia. / Nice to meet you. / Nice to meet you, too. Next: Correcting a Mistaken Name."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S15",
+          "friend",
+          "accepted",
+          "word recall"
+        ],
+        [
+          "S15",
+          "صديق",
+          "near miss",
+          "Say it in English."
+        ],
+        [
+          "S06",
+          "This is my friend, Leo.",
+          "accepted",
+          "assigned companion"
+        ],
+        [
+          "S06",
+          "This is Leo.",
+          "accepted",
+          "introduction goal; full relationship model optional"
+        ],
+        [
+          "S06",
+          "This my friend Leo.",
+          "near miss",
+          "Add is."
+        ],
+        [
+          "S06",
+          "This is my friend Mia.",
+          "near miss",
+          "Friend is Leo."
+        ],
+        [
+          "S16",
+          "You too.",
+          "accepted",
+          "responding to Nice to meet you"
+        ],
+        [
+          "S12",
+          "This is my friend Mia.",
+          "accepted",
+          "learner introduces"
+        ],
+        [
+          "S12",
+          "I am Mia.",
+          "near miss",
+          "Introduce your friend, not yourself."
+        ],
+        [
+          "S12",
+          "This is my friend Leo.",
+          "near miss",
+          "Wrong assigned companion"
+        ]
+      ],
+      "notes": [
+        "S07–S10 archived and relocated to L07 under fresh IDs; retain original provenance, do not silently reassign. S11/S12 keep AI practice scenario type and ID subject to preview acceptance; persistent role on guided_exchange is established but not established for ai_conversation. S13 and S14 precede any unsupported use; avoid showing a full accepted answer as a role fact."
+      ],
+      "exit_task": "Learner introduces Leo and then Mia in two different contexts, and responds appropriately to Alex’s introduction. No group introductions, no farewell target yet.",
+      "source_records": {
+        "grammar_review": [
+          {
+            "id": "EMP-A1-U01-GR-027",
+            "target": "This is and these are",
+            "review_disposition": "systematic_core",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "sentence_pattern_review": [
+          {
+            "id": "EMP-A1-U01-SP-047",
+            "target": "Who + is + this?",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-048",
+            "target": "This + is + name or relationship",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-058",
+            "target": "Welcome to + place",
+            "review_disposition": "accept_variant",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          }
+        ],
+        "functional_review": [
+          {
+            "id": "EMP-A1-U01-FE-034",
+            "target": "Who is this?",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-035",
+            "target": "This is [person]",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-051",
+            "target": "Welcome [name]",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-052",
+            "target": "Welcome to [place]",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          }
+        ],
+        "communicative_function_review": [
+          {
+            "id": "EMP-A1-U01-CF-020",
+            "target": "Introduce a person",
+            "review_disposition": "core",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-028",
+            "target": "Welcome someone",
+            "review_disposition": "supporting",
+            "owner": "A1-C01-L03",
+            "architecture_treatment": "supporting"
+          }
+        ]
+      },
+      "core_lexical_records": [
+        {
+          "id": "EMP-A1-U01-LX-0048",
+          "term": "friend",
+          "owner": "A1-C01-L03",
+          "meaning": "صديق / صديقة",
+          "treatment": "core"
+        }
+      ],
+      "skill_contracts": [
+        {
+          "id": "LC-U01-SKILL-S08",
+          "target": "Meet, introduce and repair",
+          "owners": [
+            "A1-C01-L02",
+            "A1-C01-L03",
+            "A1-C01-L06",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "Typed fallback is written response; word match does not measure pronunciation; avoid unsupplied branching."
+        }
+      ],
+      "assessment_contracts": [],
+      "prior_baseline_screens": [
+        {
+          "id": "A1-C01-L03-S01",
+          "type": "lesson_opening"
+        },
+        {
+          "id": "A1-C01-L03-S02",
+          "type": "dialogue"
+        },
+        {
+          "id": "A1-C01-L03-S03",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L03-S04",
+          "type": "language_card"
+        },
+        {
+          "id": "A1-C01-L03-S05",
+          "type": "reorder"
+        },
+        {
+          "id": "A1-C01-L03-S06",
+          "type": "speaking"
+        },
+        {
+          "id": "A1-C01-L03-S07",
+          "type": "language_card"
+        },
+        {
+          "id": "A1-C01-L03-S08",
+          "type": "phrase_set"
+        },
+        {
+          "id": "A1-C01-L03-S09",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L03-S10",
+          "type": "speaking"
+        },
+        {
+          "id": "A1-C01-L03-S11",
+          "type": "ai_setup"
+        },
+        {
+          "id": "A1-C01-L03-S12",
+          "type": "ai_conversation"
+        }
+      ],
+      "workload_estimate_minutes": "10–14",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    },
+    "L06": {
+      "contract": {
+        "id": "A1-C01-L06",
+        "chapter": 1,
+        "position": 5,
+        "kind": "lesson",
+        "title": "Correcting a Mistaken Name",
+        "can_do": "Correct a mistaken name, apologise or accept an apology and continue.",
+        "new_core_words": [
+          "sorry"
+        ],
+        "new_or_developed_chunks": [
+          "My name's [X], not [Y].",
+          "I'm sorry.",
+          "Sorry.",
+          "That's OK."
+        ],
+        "grammar_ids": [],
+        "sentence_pattern_ids": [
+          "EMP-A1-U01-SP-056",
+          "EMP-A1-U01-SP-057"
+        ],
+        "functional_ids": [
+          "EMP-A1-U01-FE-047",
+          "EMP-A1-U01-FE-048",
+          "EMP-A1-U01-FE-049",
+          "EMP-A1-U01-FE-050"
+        ],
+        "communicative_function_ids": [
+          "EMP-A1-U01-CF-026",
+          "EMP-A1-U01-CF-027"
+        ],
+        "competency_ids": [
+          "LC-A1-U01-COMP-13",
+          "LC-A1-U01-COMP-17"
+        ],
+        "activity_sequence": [
+          "Badge mismatch with distinct names",
+          "Teach bounded X, not Y and Sorry/That’s OK",
+          "Role switch: correct and acknowledge apology",
+          "Controlled written correction with recognition or raw/manual evidence"
+        ],
+        "exit_evidence": "Correct name in both roles.",
+        "recycles": "L01 name and contractions; L02 questions.",
+        "prerequisite_lessons": [
+          "A1-C01-L03"
+        ],
+        "estimated_minutes": 9,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [
+          "EMP-A1-U01-LX-0110"
+        ],
+        "revised_contract": "Bounded X, not Y correction; distinguish apology from acceptance. No general negative grammar claim.",
+        "decision": "KEEP + IMPROVE"
+      },
+      "scope": "Repair a simple name misunderstanding and restore the social exchange. The learner can be the person whose name is wrong or the person apologising. Distinct names and explicit facts prevent accidental ambiguity. Teach X, not Y as bounded correction; do not introduce the systematic negative be system.",
+      "language_ledger": [
+        [
+          "sorry / I’m sorry / Sorry.",
+          "core word and apology; short alternative",
+          "S03",
+          "recognise, retrieve apology",
+          "L07/L04; C02-L03"
+        ],
+        [
+          "My name's X, not Y. / My name is X, not Y.",
+          "core correction plus full form",
+          "S04",
+          "replace wrong name with right name",
+          "L07/L04"
+        ],
+        [
+          "That's OK.",
+          "core social repair",
+          "S05",
+          "accept apology; distinguish from apology itself",
+          "L07/L04"
+        ],
+        [
+          "name forms, Hi/Hello, What's your name?",
+          "recycled",
+          "L01/L02",
+          "use one natural variant; correct name",
+          "L07"
+        ],
+        [
+          "not, that is",
+          "bounded",
+          "S04/S05",
+          "meaning in phrase only",
+          "C02 systematic negatives later"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L06-S01",
+          "type": "lesson_opening",
+          "design": "Correct your name and respond politely."
+        },
+        {
+          "id": "A1-C01-L06-S02",
+          "type": "situation",
+          "design": "At a name-badge table. Alex: Hi, Nora. Mia: My name's Mia, not Nora. Alex: I'm sorry. Mia: That's OK. Name fact visible: Mia; mistaken name Nora. Optional scene gloss; no unsupported test."
+        },
+        {
+          "id": "A1-C01-L06-S03",
+          "type": "language_card",
+          "design": "I'm sorry. — أنا آسف / آسفة. Short form Sorry. Teach sorry; audio Alex."
+        },
+        {
+          "id": "A1-C01-L06-S04",
+          "type": "language_card",
+          "design": "My name's Mia, not Nora. — اسمي ميا، وليس نورا. Explain correct first, wrong second. Recycle full form My name is; use role facts in later practice."
+        },
+        {
+          "id": "A1-C01-L06-S05",
+          "type": "language_card",
+          "design": "That's OK. — لا بأس. Reply to an apology; not a wellbeing question. Audio Mia."
+        },
+        {
+          "id": "A1-C01-L06-S06",
+          "type": "choice",
+          "design": "Alex says I'm sorry. Choose That's OK. vs I'm Leo. vs What's your name?"
+        },
+        {
+          "id": "A1-C01-L06-S07",
+          "type": "choice",
+          "design": "Audio Mia: My name's Mia, not Nora. Which name is correct? Mia / Nora / Alex. Transcript after answering."
+        },
+        {
+          "id": "A1-C01-L06-S08",
+          "type": "notice",
+          "design": "My name's Mia, not Nora. Highlight Mia and Nora with labels correct name / wrong name, and apostrophe if needed; support Arabic explanation separately."
+        },
+        {
+          "id": "A1-C01-L06-S09",
+          "type": "reorder",
+          "design": "Prompt: Name: Leo. Wrong name: Alex. Correct the name. Use documented reorder prompt (not an unsupported role field). Shuffle tokens My / name’s / Leo / not / Alex; correct order My name’s Leo, not Alex. Punctuation not scored by reorder."
+        },
+        {
+          "id": "A1-C01-L06-S10",
+          "type": "text_input",
+          "design": "Write a correction. Required prompt provides two short facts on separate lines: Name: Mia. Wrong name: Maya. Use documented text_input prompt/secondary_text, not unsupported role property. Accept full or contracted correction. Check capitals, comma, apostrophe where relevant and full stop by self-review; no strict claim."
+        },
+        {
+          "id": "A1-C01-L06-S11",
+          "type": "speaking",
+          "design": "Partner Alex: Hi, Leo. Role Name: Mia. Correct him. Accept My name’s Mia, not Leo; My name is Mia, not Leo; optionally I'm Mia, not Leo if modelled."
+        },
+        {
+          "id": "A1-C01-L06-S12",
+          "type": "guided_exchange",
+          "design": "Alex: Hi, Maya. Role Name: Mia. Learner corrects; Alex: I'm sorry. Learner accepts; Alex: Nice to meet you. Learner reciprocates if required (recycled). No full model on first attempt."
+        },
+        {
+          "id": "A1-C01-L06-S13",
+          "type": "guided_exchange",
+          "design": "Situation: You used the wrong name. Mia: My name's Mia, not Maya. Learner apologises. Mia: That's OK. Learner can stop or respond naturally; only apology required. No incorrect assumption that learner needs to produce both speaker roles in a single turn."
+        },
+        {
+          "id": "A1-C01-L06-S14",
+          "type": "recap",
+          "design": "My name's …, not …. / I'm sorry. / That's OK. Next: Finishing a Conversation."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S11",
+          "My name's Mia, not Leo.",
+          "accepted",
+          "correct direction"
+        ],
+        [
+          "S11",
+          "My name is Mia not Leo",
+          "accepted",
+          "normal matcher ignores punctuation"
+        ],
+        [
+          "S11",
+          "My name's Leo, not Mia.",
+          "near miss",
+          "Correct name Mia comes first."
+        ],
+        [
+          "S11",
+          "Mia.",
+          "near miss",
+          "Communicates name but practice full correction."
+        ],
+        [
+          "S12 second",
+          "That's OK.",
+          "accepted",
+          "accept apology"
+        ],
+        [
+          "S12 second",
+          "I'm sorry.",
+          "near miss",
+          "Other person apologised; respond That’s OK."
+        ],
+        [
+          "S13",
+          "Sorry.",
+          "accepted",
+          "natural apology"
+        ],
+        [
+          "S13",
+          "I'm sorry, Mia.",
+          "accepted",
+          "direct address"
+        ],
+        [
+          "S13",
+          "That's OK.",
+          "near miss",
+          "You made the mistake; apologise."
+        ]
+      ],
+      "notes": [
+        "All new IDs. Write task feedback must say check, not imply strict spelling evaluation. Distinct name cues always visible; do not rely on badge image text. Do not penalise missing comma through normalized matcher."
+      ],
+      "exit_task": "Correct the mistaken name, accept the other person’s apology, and in a separate role apologise for a mistake. Recognition and typed construction are additional evidence, not strict orthography assessment.",
+      "source_records": {
+        "grammar_review": [],
+        "sentence_pattern_review": [
+          {
+            "id": "EMP-A1-U01-SP-056",
+            "target": "Name correction: My name is X, not Y",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-SP-057",
+            "target": "I'm sorry / That's OK",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "functional_review": [
+          {
+            "id": "EMP-A1-U01-FE-047",
+            "target": "My name's [X], not [Y]",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-048",
+            "target": "I'm sorry",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-049",
+            "target": "Sorry",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-050",
+            "target": "That's OK",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "communicative_function_review": [
+          {
+            "id": "EMP-A1-U01-CF-026",
+            "target": "Correct a mistaken name",
+            "review_disposition": "core",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-027",
+            "target": "Apologize and accept an apology",
+            "review_disposition": "core",
+            "owner": "A1-C01-L06",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ]
+      },
+      "core_lexical_records": [
+        {
+          "id": "EMP-A1-U01-LX-0110",
+          "term": "sorry",
+          "owner": "A1-C01-L06",
+          "meaning": "آسف / عذرًا",
+          "treatment": "core"
+        }
+      ],
+      "skill_contracts": [
+        {
+          "id": "LC-U01-SKILL-S07",
+          "target": "Use basic written conventions",
+          "owners": [
+            "A1-C01-L01",
+            "A1-C01-L06",
+            "A1-C02-L13"
+          ],
+          "implementation_boundary": "Normal matcher ignores case/punctuation. Recognition is not writing mastery."
+        },
+        {
+          "id": "LC-U01-SKILL-S08",
+          "target": "Meet, introduce and repair",
+          "owners": [
+            "A1-C01-L02",
+            "A1-C01-L03",
+            "A1-C01-L06",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "Typed fallback is written response; word match does not measure pronunciation; avoid unsupplied branching."
+        }
+      ],
+      "assessment_contracts": [],
+      "prior_baseline_screens": [],
+      "workload_estimate_minutes": "9–12",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    },
+    "L07": {
+      "contract": {
+        "id": "A1-C01-L07",
+        "chapter": 1,
+        "position": 6,
+        "kind": "lesson",
+        "title": "Finishing a Conversation",
+        "can_do": "Understand a short introduction, acknowledge and close an encounter.",
+        "new_core_words": [
+          "bye",
+          "goodbye"
+        ],
+        "new_or_developed_chunks": [
+          "Bye.",
+          "Goodbye.",
+          "See you later.",
+          "OK."
+        ],
+        "grammar_ids": [],
+        "sentence_pattern_ids": [
+          "EMP-A1-U01-SP-060"
+        ],
+        "functional_ids": [
+          "EMP-A1-U01-FE-006",
+          "EMP-A1-U01-FE-038",
+          "EMP-A1-U01-FE-039",
+          "EMP-A1-U01-FE-040",
+          "EMP-A1-U01-FE-041",
+          "EMP-A1-U01-FE-042",
+          "EMP-A1-U01-FE-043",
+          "EMP-A1-U01-FE-044",
+          "EMP-A1-U01-FE-045",
+          "EMP-A1-U01-FE-046",
+          "EMP-A1-U01-FE-053",
+          "EMP-A1-U01-FE-054",
+          "EMP-A1-U01-FE-055",
+          "EMP-A1-U01-FE-056",
+          "EMP-A1-U01-FE-057",
+          "EMP-A1-U01-FE-058"
+        ],
+        "communicative_function_ids": [
+          "EMP-A1-U01-CF-030",
+          "EMP-A1-U01-CF-031"
+        ],
+        "competency_ids": [
+          "LC-A1-U01-COMP-04",
+          "LC-A1-U01-COMP-14",
+          "LC-A1-U01-COMP-15",
+          "LC-A1-U01-COMP-17",
+          "LC-A1-U01-COMP-19",
+          "LC-A1-U01-COMP-20"
+        ],
+        "activity_sequence": [
+          "Teach closing and one acknowledgement",
+          "Read a fresh short introduction and identify facts",
+          "Listen to a separate social exchange before transcript",
+          "Retrieve prior greeting/name/repair patterns",
+          "Finish new encounter; written conventions via recognition/manual evidence"
+        ],
+        "exit_evidence": "Understand a new exchange and close it appropriately.",
+        "recycles": "L01–06; social reciprocity and repair.",
+        "prerequisite_lessons": [
+          "A1-C01-L06"
+        ],
+        "estimated_minutes": 11,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [
+          "EMP-A1-U01-LX-0210",
+          "EMP-A1-U01-LX-0330"
+        ],
+        "revised_contract": "Make a new integrated encounter, not a list of 13 phrases. Teach Bye/Goodbye/See you later; use OK or one acknowledgement. Alternatives such as Really?, Sure, Of course are context-bound recognition/acceptance. Short new text and audio separately; no assumption all 13 are productive.",
+        "decision": "KEEP + IMPROVE",
+        "supported_or_receptive_chunks": [
+          "See you.",
+          "Really?",
+          "Oh, really?",
+          "Oh, right.",
+          "Good!",
+          "Great!",
+          "That's great.",
+          "Sure.",
+          "Of course."
+        ]
+      },
+      "scope": "Integrated short encounter, not another grammar lesson. Teach bye/goodbye/See you later and OK as an acknowledgement; recycle the social exchange. Include independent short reading and single-speaker audio comprehension using unfamiliar scripts, not visible prior models. Wider acknowledgements are receptive/contextual, not a compulsory list.",
+      "language_ledger": [
+        [
+          "bye / goodbye / See you later.",
+          "core",
+          "S03/S04",
+          "recognise and recall one appropriate closing; practise all",
+          "L04; C26"
+        ],
+        [
+          "OK.",
+          "recycled word, new bounded acknowledgement",
+          "S05",
+          "acknowledge information when appropriate",
+          "L04/C26"
+        ],
+        [
+          "See you. / Really? / Oh, really? / Oh, right. / Good! / Great! / That’s great. / Sure. / Of course.",
+          "supporting",
+          "S04/S06",
+          "recognise or accept in context; not interchangeable",
+          "C26"
+        ],
+        [
+          "Hi there / Come on in / Come with me, please / OK, well / OK, so / Let’s see",
+          "supported recognition or incidental",
+          "optional source-informed extension, not needed in exit",
+          "gloss if included; no required answer",
+          "later functional units"
+        ],
+        [
+          "greetings, names, wellbeing, introduction, repair, writing conventions",
+          "recycled",
+          "L01/L02/L05/L03/L06",
+          "fresh read/listen/interaction",
+          "L04"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L07-S01",
+          "type": "lesson_opening",
+          "design": "Understand and finish a short meeting."
+        },
+        {
+          "id": "A1-C01-L07-S02",
+          "type": "dialogue",
+          "design": "Maya: Hi, Alex. How are you? Alex: I'm fine, thanks. And you? Maya: I'm good. See you later. Alex: Bye. Encounter; closing meaning explicitly taught next."
+        },
+        {
+          "id": "A1-C01-L07-S03",
+          "type": "language_card",
+          "design": "Bye. — وداعًا / مع السلامة. Audio Alex. Group set with S04A (Goodbye)."
+        },
+        {
+          "id": "A1-C01-L07-S04A",
+          "type": "language_card",
+          "design": "Goodbye. — إلى اللقاء / مع السلامة. Group set; distinguish from Bye only register lightly. Do not match them to identical Arabic options."
+        },
+        {
+          "id": "A1-C01-L07-S14",
+          "type": "language_card",
+          "design": "See you later. — أراك لاحقًا. Move before S04 and S08 in array order. Dedicated meaning card to preserve support-off."
+        },
+        {
+          "id": "A1-C01-L07-S04",
+          "type": "phrase_set",
+          "design": "See you later. / See you. / Bye. / Goodbye. Required meaning of See you later = أراك لاحقًا via S14 card before any recall. Do not use lead_first to present all as different functions."
+        },
+        {
+          "id": "A1-C01-L07-S05",
+          "type": "language_card",
+          "design": "OK. — حسنًا (acknowledgement). Example after a name correction or confirmation; distinguish from That’s OK as apology acceptance."
+        },
+        {
+          "id": "A1-C01-L07-S06",
+          "type": "notice",
+          "design": "Recognition-only social responses: Really? (حقًا؟), Oh, right. (آه، فهمت), Great! (رائع), Sure. (بالتأكيد). Provide clear contextual glosses; optional Oh really/Good/That’s great/Of course examples in internal extension; never test untaught alternatives. Add separate required meaning cards only if needed."
+        },
+        {
+          "id": "A1-C01-L07-S07",
+          "type": "choice",
+          "design": "Prompt What do you say to finish? Options See you later. / What’s your name? / How are you?"
+        },
+        {
+          "id": "A1-C01-L07-S08",
+          "type": "speaking",
+          "design": "Cue أراك لاحقًا. Say it in English. Accept See you later. This is a phrase-recall task, not free farewell choice."
+        },
+        {
+          "id": "A1-C01-L07-S09",
+          "type": "choice",
+          "design": "Fresh written stimulus: Hello. I'm Alex. This is my friend, Mia. Prompt: Friend's name? Optional Arabic: ما اسم الصديق؟ Explain the bounded instruction using familiar name and friend if necessary; use required task labels rather than relying on optional support. Options Mia / Maya / Leo. No audio; recognition of stated fact."
+        },
+        {
+          "id": "A1-C01-L07-S10",
+          "type": "choice",
+          "design": "Separate audio Leo: Hi. My name's Leo. Nice to meet you. See you later. Ask Which name do you hear? Leo / Alex / Mia. Hidden transcript until answer; no visual name clue."
+        },
+        {
+          "id": "A1-C01-L07-S11",
+          "type": "choice",
+          "design": "New audio Maya: I'm fine, thanks. And you? Prompt Choose a reply. Options I'm good, thanks. / What's your name? / I'm Leo. Required meaning of all replies taught earlier. Hidden transcript. Different recording from S10."
+        },
+        {
+          "id": "A1-C01-L07-S12",
+          "type": "pronunciation",
+          "design": "See you **later**. Rehearse prominence and natural friendly delivery; check audio before release, not acoustic grading."
+        },
+        {
+          "id": "A1-C01-L07-S15",
+          "type": "choice",
+          "design": "Recognise written convention in a familiar utterance: I'm Mia. vs i'm Mia. vs Im Mia. One correct option. Recycle L01/L06, not strict production."
+        },
+        {
+          "id": "A1-C01-L07-S13",
+          "type": "guided_exchange",
+          "design": "Alex: Hello. Learner greets and asks name. Alex: I'm Alex. How are you? Learner replies and asks back. Alex: I'm good, thanks. Learner closes (Bye/Goodbye/See you/See you later). Alex: Bye. Use fresh role name if needed, not an expected sentence. No country questions."
+        },
+        {
+          "id": "A1-C01-L07-S16",
+          "type": "recap",
+          "design": "Greetings / name exchange / friend introductions / name repair / farewell. Next: Chapter 1 checkpoint."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S08",
+          "See you later.",
+          "accepted",
+          "specific phrase recall"
+        ],
+        [
+          "S08",
+          "Goodbye.",
+          "near miss",
+          "Natural farewell; this cue asks for See you later."
+        ],
+        [
+          "S08",
+          "أراك لاحقًا",
+          "near miss",
+          "Say it in English."
+        ],
+        [
+          "S13 first",
+          "Hi. What's your name?",
+          "accepted",
+          "greet and ask"
+        ],
+        [
+          "S13 first",
+          "What is your name?",
+          "near miss",
+          "Ask correctly but explicit greeting move incomplete"
+        ],
+        [
+          "S13 second",
+          "I'm fine, thanks. And you?",
+          "accepted",
+          "wellbeing and reciprocity"
+        ],
+        [
+          "S13 third",
+          "See you.",
+          "accepted",
+          "natural farewell"
+        ],
+        [
+          "S13 third",
+          "Goodbye.",
+          "accepted",
+          "natural farewell"
+        ],
+        [
+          "S13 third",
+          "Nice to meet you.",
+          "near miss",
+          "Useful social response, not explicit closing"
+        ]
+      ],
+      "notes": [
+        "All new IDs. Array order S01,S02,S03,S04A,S14,S04,S05,S06,S07,S08,S09,S10,S11,S12,S15,S13,S16. S04A has no image (numeric ID restriction if images required; use fresh numeric ID instead before authoring and log). Legacy L03 S07→L07 S03/S14, S08→S04, S09→S07, S10→S08/S13; closing aspect of old S11/S12→S13. No extra core grammar. If S11 English options require unlearned meta vocabulary, replace with response-selection and record change."
+      ],
+      "exit_task": "Read and extract a fact from a new introduction, hear a new spoken introduction, and complete a new exchange with acknowledgement/reciprocity and closure. Reading and listening are separate evidence.",
+      "source_records": {
+        "grammar_review": [],
+        "sentence_pattern_review": [
+          {
+            "id": "EMP-A1-U01-SP-060",
+            "target": "See you later / Bye",
+            "review_disposition": "productive_family",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "functional_review": [
+          {
+            "id": "EMP-A1-U01-FE-006",
+            "target": "Hi there",
+            "review_disposition": "supported_recognition",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_support_or_recognition"
+          },
+          {
+            "id": "EMP-A1-U01-FE-038",
+            "target": "Oh, really",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-039",
+            "target": "Really?",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-040",
+            "target": "Oh, right",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-041",
+            "target": "OK",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_productive_acknowledgement_or_accept_alternative",
+            "revision_note": "One acknowledgement, not an inventory test."
+          },
+          {
+            "id": "EMP-A1-U01-FE-042",
+            "target": "Good!",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-043",
+            "target": "Great!",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-044",
+            "target": "That's great",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-045",
+            "target": "Of course",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-046",
+            "target": "Sure",
+            "review_disposition": "recognise_and_accept_when_appropriate",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "recognise_and_accept_when_appropriate"
+          },
+          {
+            "id": "EMP-A1-U01-FE-053",
+            "target": "Come on in",
+            "review_disposition": "supported_recognition",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_support_or_recognition"
+          },
+          {
+            "id": "EMP-A1-U01-FE-054",
+            "target": "Come with me, please",
+            "review_disposition": "supported_recognition",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_support_or_recognition"
+          },
+          {
+            "id": "EMP-A1-U01-FE-055",
+            "target": "OK, well / OK, so",
+            "review_disposition": "supported_recognition",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_support_or_recognition"
+          },
+          {
+            "id": "EMP-A1-U01-FE-056",
+            "target": "Let's see",
+            "review_disposition": "supported_recognition",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "bounded_support_or_recognition"
+          },
+          {
+            "id": "EMP-A1-U01-FE-057",
+            "target": "See you later",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-FE-058",
+            "target": "Bye",
+            "review_disposition": "productive_repertoire",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ],
+        "communicative_function_review": [
+          {
+            "id": "EMP-A1-U01-CF-030",
+            "target": "Close an encounter",
+            "review_disposition": "core",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "teach_or_develop"
+          },
+          {
+            "id": "EMP-A1-U01-CF-031",
+            "target": "Acknowledge new information",
+            "review_disposition": "core",
+            "owner": "A1-C01-L07",
+            "architecture_treatment": "teach_or_develop"
+          }
+        ]
+      },
+      "core_lexical_records": [
+        {
+          "id": "EMP-A1-U01-LX-0210",
+          "term": "bye",
+          "owner": "A1-C01-L07",
+          "meaning": "وداعًا",
+          "treatment": "core"
+        },
+        {
+          "id": "EMP-A1-U01-LX-0330",
+          "term": "goodbye",
+          "owner": "A1-C01-L07",
+          "meaning": "مع السلامة",
+          "treatment": "core"
+        }
+      ],
+      "skill_contracts": [
+        {
+          "id": "LC-U01-SKILL-S01",
+          "target": "Hear and identify a greeting/name",
+          "owners": [
+            "A1-C01-L01",
+            "A1-C01-L02",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "No listening credit for reading revealed text."
+        },
+        {
+          "id": "LC-U01-SKILL-S04",
+          "target": "Notice social intonation",
+          "owners": [
+            "A1-C01-L05",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "If dual audio unsupported, use successive screens; no acoustic grading or politeness inference."
+        },
+        {
+          "id": "LC-U01-SKILL-S05",
+          "target": "Read personal introductions and profiles",
+          "owners": [
+            "A1-C01-L07",
+            "A1-C02-L12"
+          ],
+          "implementation_boundary": "No answer from picture/name/assumed nationality alone; no listening credit."
+        },
+        {
+          "id": "LC-U01-SKILL-S08",
+          "target": "Meet, introduce and repair",
+          "owners": [
+            "A1-C01-L02",
+            "A1-C01-L03",
+            "A1-C01-L06",
+            "A1-C01-L07"
+          ],
+          "implementation_boundary": "Typed fallback is written response; word match does not measure pronunciation; avoid unsupplied branching."
+        }
+      ],
+      "assessment_contracts": [],
+      "prior_baseline_screens": [],
+      "workload_estimate_minutes": "12–16",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    },
+    "L04": {
+      "contract": {
+        "id": "A1-C01-L04",
+        "chapter": 1,
+        "position": 7,
+        "kind": "checkpoint",
+        "title": "Checkpoint: Meeting Someone New",
+        "can_do": "Demonstrate name exchange, social responses, introductions, repair and closure.",
+        "new_core_words": [],
+        "new_or_developed_chunks": [],
+        "grammar_ids": [],
+        "sentence_pattern_ids": [],
+        "functional_ids": [],
+        "communicative_function_ids": [],
+        "competency_ids": [
+          "LC-A1-U01-COMP-01",
+          "LC-A1-U01-COMP-02",
+          "LC-A1-U01-COMP-03",
+          "LC-A1-U01-COMP-04",
+          "LC-A1-U01-COMP-13",
+          "LC-A1-U01-COMP-14",
+          "LC-A1-U01-COMP-15",
+          "LC-A1-U01-COMP-17",
+          "LC-A1-U01-COMP-18",
+          "LC-A1-U01-COMP-19",
+          "LC-A1-U01-COMP-20"
+        ],
+        "activity_sequence": [
+          "Recall from social cue",
+          "New name audio and separate written introduction",
+          "Controlled form and written-convention recognition",
+          "Mission A greeting/name/wellbeing/closure",
+          "Mission B introduction and name repair; verify scoring and support tracking"
+        ],
+        "exit_evidence": "Demonstrate all required social moves with actual support recorded.",
+        "recycles": "All C01 teaching lessons.",
+        "prerequisite_lessons": [
+          "A1-C01-L07"
+        ],
+        "estimated_minutes": 12,
+        "status": "approved_architecture_pilot_scope_only",
+        "core_word_ids": [],
+        "revised_contract": "Two compact missions: greeting/name/wellbeing/closure; introduction/name repair. Sample fresh reading and listening separately; no unverified writing score.",
+        "decision": "KEEP + IMPROVE"
+      },
+      "scope": "Chapter checkpoint: sample the approved communicative outcomes with no new language. Keep existing scoring components as a proposed contract, subject to preview verification. Prefer one scored scenario (the documented baseline supports one scenario per component), with two short encounter phases inside it, instead of assuming multiple-scenario aggregation works. No new group feature in checkpoint. Keep a single scored first attempt for scored items; separate practice/remediation afterward.",
+      "language_ledger": [
+        [
+          "All L01–L07 core, including supported accepted alternatives",
+          "recycled only",
+          "all prior owners",
+          "sample recall, listening, construction, interaction",
+          "C02 and beyond"
+        ],
+        [
+          "Reading and written conventions",
+          "recycled",
+          "L01/L06/L07",
+          "separate evidence; recognition ≠ strict written accuracy",
+          "C02-L13"
+        ],
+        [
+          "Speaking vs typed",
+          "evidence boundary",
+          "all prior owners",
+          "log modality; no acoustic score",
+          "deferred app gate"
+        ]
+      ],
+      "screen_plan": [
+        {
+          "id": "A1-C01-L04-S01",
+          "type": "checkpoint_intro",
+          "design": "Explain goal and scored-first-attempt policy in plain language. Optional Arabic instructions; no model answers."
+        },
+        {
+          "id": "A1-C01-L04-S02",
+          "type": "speaking",
+          "design": "Recall name question from required Arabic meaning cue (ما اسمك؟), with no English model. Change old choice to speech-first recall; scored single attempt only if preview supports this."
+        },
+        {
+          "id": "A1-C01-L04-S03",
+          "type": "speaking",
+          "design": "Recall See you later from required Arabic cue أراك لاحقًا, no visible English options. Change old choice to recall. Accept exact phrase; Goodbye is a natural closing but not this lexical cue."
+        },
+        {
+          "id": "A1-C01-L04-S04",
+          "type": "choice",
+          "design": "Audio Mia: Hello. My name is Mia. Ask which name. Options Mia / Maya / Leo; transcript hidden until answer; critical listening item retained."
+        },
+        {
+          "id": "A1-C01-L04-S08",
+          "type": "choice",
+          "design": "New audio Leo: I’m fine, thanks. And you? Choose appropriate reply I’m good, thanks. vs What’s your name? vs I’m Leo. No model before answer; second listening item."
+        },
+        {
+          "id": "A1-C01-L04-S05",
+          "type": "reorder",
+          "design": "Construct This / is / my / friend / Alex from a supplied introduction cue (friend Alex), no whole sentence model."
+        },
+        {
+          "id": "A1-C01-L04-S09",
+          "type": "choice",
+          "design": "Orthography recognition: I'm Alex. vs i'm Alex. vs Im Alex. Single correct option; no strict production score."
+        },
+        {
+          "id": "A1-C01-L04-S10",
+          "type": "choice",
+          "design": "Fresh written stimulus: Hello. I'm Maya. This is my friend, Leo. Prompt: Friend's name? (bounded instruction practised L07). Options Leo / Mia / Alex. Record reading separately; not assigned to listening score."
+        },
+        {
+          "id": "A1-C01-L04-S06",
+          "type": "ai_setup",
+          "design": "Scenario A1-C01-AI-02. Meet Leo and then introduce your companion Mia to Alex. Assigned name Maya. Role facts (Name Maya; Friend Mia) must be accessible throughout, not a complete answer. Verify support with actual scenario renderer; block if facts disappear."
+        },
+        {
+          "id": "A1-C01-L04-S07",
+          "type": "ai_conversation",
+          "design": "One scenario, two phases: Leo: Hello. L1 greet and ask name → Leo: I'm Leo. What's your name? L2 give Maya → Leo: Nice to meet you. L3 reciprocate → Leo: How are you? L4 reply and ask back → Leo: I'm fine, thanks. L5 close → Leo: Bye. Scene transition to Alex via tested supported presentation; Alex: Hi, Leo. L6 correct name Maya, not Leo → Alex: I'm sorry. L7 accept apology → Alex: Who is this? (bounded recognition taught L03) → L8 introduce friend Mia → Mia: Nice to meet you. Alex: Nice to meet you, too. Required moves all matched; no unverified branches. If one scenario cannot express transitions/role facts reliably, use two short missions in preview ONLY after aggregation and support rules are tested. See checkpoint policy below."
+        },
+        {
+          "id": "A1-C01-L04-S11",
+          "type": "text_input",
+          "design": "Separate controlled writing with required prompt facts Name: Alex. Wrong name: Leo. Write a correction. Self-check capitals/apostrophe/full stop; ordinary matcher evaluates construction only. Unscored, no strict writing claim; put after scored items if exposure could cue them. Do not add unsupported role property to text_input."
+        }
+      ],
+      "answer_tests": [
+        [
+          "S02",
+          "What is your name?",
+          "accepted",
+          "full form"
+        ],
+        [
+          "S02",
+          "Your name?",
+          "near miss",
+          "full target question required in this recall task"
+        ],
+        [
+          "S03",
+          "See you later.",
+          "accepted",
+          "specific cued recall"
+        ],
+        [
+          "S03",
+          "Bye.",
+          "near miss",
+          "correct social function but not this cue"
+        ],
+        [
+          "S07 L1",
+          "Hello. What's your name?",
+          "accepted",
+          "greeting + ask"
+        ],
+        [
+          "S07 L2",
+          "My name's Maya.",
+          "accepted",
+          "assigned identity"
+        ],
+        [
+          "S07 L2",
+          "I am Mia.",
+          "near miss",
+          "wrong identity"
+        ],
+        [
+          "S07 L3",
+          "You too.",
+          "accepted",
+          "reciprocity"
+        ],
+        [
+          "S07 L4",
+          "I'm OK. And you?",
+          "accepted",
+          "both moves"
+        ],
+        [
+          "S07 L4",
+          "I'm fine.",
+          "near miss",
+          "ask back missing"
+        ],
+        [
+          "S07 L5",
+          "Goodbye.",
+          "accepted",
+          "close"
+        ],
+        [
+          "S07 L6",
+          "My name is Maya, not Leo.",
+          "accepted",
+          "correct direction"
+        ],
+        [
+          "S07 L7",
+          "That's OK.",
+          "accepted",
+          "accept apology"
+        ],
+        [
+          "S07 introduce",
+          "This is my friend Mia.",
+          "accepted",
+          "assigned friend"
+        ],
+        [
+          "S07 introduce",
+          "This is my friend Leo.",
+          "near miss",
+          "wrong friend"
+        ],
+        [
+          "S07 any required",
+          "skip",
+          "not completed",
+          "never score as matched"
+        ]
+      ],
+      "notes": [
+        "Retain all 7 baseline IDs and scenario ID; S02 and S03 change from choice to speaking deliberately, not compatible prior evidence. New S08–S11. Suggested array order S01–S05, S08, S09, S10, S06, S07, S11. Avoid exposing answers for future scored items; S10 uses different facts. For scored speech-first and multi-phase scenario runtime, run acceptance tests before finalising; if unavailable, retain separate recall practice and report assessment blocked rather than label multiple choice recall. Do not turn this into unsupported schema.",
+        "Check cross-lesson required-cue provenance for ما اسمك؟ (L02) and أراك لاحقًا (L07). If the checker only knows current-lesson teaching, extend its authoring-time prerequisite resolution or mark the check unresolved; do not re-teach or reveal answers inside the scored checkpoint. Verify unscored writing after conversation is actually reachable."
+      ],
+      "exit_task": "Assess greeting/name exchange, acknowledgement, wellbeing reciprocity, introduction, mistaken-name repair and closure; separate recall, listening, control, reading and writing evidence. Chapter pass cannot hide missing required moves.",
+      "checkpoint_policy": {
+        "status": "candidate, preview behavior verification required; no claim of release readiness",
+        "scoring_components": [
+          {
+            "id": "retrieval",
+            "weight": 10,
+            "screens": [
+              "A1-C01-L04-S02",
+              "A1-C01-L04-S03"
+            ]
+          },
+          {
+            "id": "listening",
+            "weight": 20,
+            "screens": [
+              "A1-C01-L04-S04",
+              "A1-C01-L04-S08"
+            ]
+          },
+          {
+            "id": "language_control",
+            "weight": 20,
+            "screens": [
+              "A1-C01-L04-S05",
+              "A1-C01-L04-S09"
+            ]
+          },
+          {
+            "id": "can_do",
+            "weight": 50,
+            "scenario_id": "A1-C01-AI-02"
+          }
+        ],
+        "unscored_evidence": [
+          "A1-C01-L04-S10 reading recognition",
+          "A1-C01-L04-S11 controlled writing and manual/self-check; no automatic orthography assessment"
+        ],
+        "pass_baseline": {
+          "can_do_min": 2,
+          "other_items_min_percent": 70,
+          "critical_screens": [
+            "A1-C01-L04-S04"
+          ]
+        },
+        "rubric": "3 = all required matched with replay only; 2 = all matched with support up to keyword per existing rubric; 1 = all matched after frame/model; 0 = any required unmatched/skipped. Verify actual preview behavior; do not infer from score alone.",
+        "critical_moves": [
+          "greet and ask name",
+          "give assigned name",
+          "reciprocate introduction",
+          "reply and ask back",
+          "close",
+          "correct mistaken name",
+          "accept apology",
+          "introduce friend"
+        ],
+        "remediation": {
+          "greet and ask name": "L02",
+          "give assigned name": "L01/L02",
+          "reciprocate introduction": "L02",
+          "reply and ask back": "L05",
+          "close": "L07",
+          "correct mistaken name": "L06",
+          "accept apology": "L06",
+          "introduce friend": "L03",
+          "critical listening": "L01/L07"
+        },
+        "acceptance_tests": [
+          "One scored attempt per item; first wrong remains wrong on replay.",
+          "All required conversation moves must match; skipped move cannot count toward passing.",
+          "Actual support used and modality must be recorded or reported unavailable.",
+          "No answer-revealing phrase bank before independent attempt.",
+          "Role facts available at all turns; no dynamic slot assumptions.",
+          "No multiple-mission scoring unless aggregation verified.",
+          "Check 70% threshold with actual point calculation; do not change weights without approval.",
+          "No scored listening credit when text was visible.",
+          "No strict orthography claim.",
+          "No learner mastery claim from typed-only completion."
+        ],
+        "fallback": "If scoring, scenario transitions, role persistence or scored speaking are unsupported, keep checkpoint as specification; test affected components separately and flag checkpoint as incomplete. Do not weaken requirement, invent a field or modify main app."
+      },
+      "source_records": {
+        "grammar_review": [],
+        "sentence_pattern_review": [],
+        "functional_review": [],
+        "communicative_function_review": []
+      },
+      "core_lexical_records": [],
+      "skill_contracts": [],
+      "assessment_contracts": [
+        {
+          "id": "EMP-A1-U01-AS-001",
+          "target": "Open and exchange names",
+          "owners": [
+            "A1-C01-L04"
+          ],
+          "evidence": "Learner opens, asks name, gives chosen name, responds to introduction.",
+          "boundary": "No full model; allow replay; log hints."
+        },
+        {
+          "id": "EMP-A1-U01-AS-006",
+          "target": "Introduce one person and a group",
+          "owners": [
+            "A1-C01-L04",
+            "A1-C02-L05"
+          ],
+          "evidence": "Learner performs introduction; natural acceptable forms; reciprocal response.",
+          "boundary": "Role cue and known names only."
+        },
+        {
+          "id": "EMP-A1-U01-AS-007",
+          "target": "Social reciprocity and closure",
+          "owners": [
+            "A1-C01-L04"
+          ],
+          "evidence": "Appropriate greeting, wellbeing response, return question, closing.",
+          "boundary": "No complete script shown."
+        },
+        {
+          "id": "EMP-A1-U01-AS-008",
+          "target": "Repair a mistaken name",
+          "owners": [
+            "A1-C01-L04"
+          ],
+          "evidence": "Correct name communicated, apology acknowledged if offered.",
+          "boundary": "Name visible; no answer model."
+        },
+        {
+          "id": "EMP-A1-U01-AS-009",
+          "target": "Understand short spoken exchanges",
+          "owners": [
+            "A1-C01-L04",
+            "A1-C02-L05"
+          ],
+          "evidence": "Correct answers to unseen recordings; record replay/support.",
+          "boundary": "Transcript hidden until after response; reasonable replay policy."
+        },
+        {
+          "id": "EMP-A1-U01-AS-010",
+          "target": "Read personal profiles",
+          "owners": [
+            "A1-C01-L04",
+            "A1-C02-L05"
+          ],
+          "evidence": "Correct fact attribution across different people; no audio required.",
+          "boundary": "Text visible, no answer highlights."
+        },
+        {
+          "id": "EMP-A1-U01-AS-012",
+          "target": "Recognise written conventions",
+          "owners": [
+            "A1-C01-L04",
+            "A1-C02-L13",
+            "A1-C02-L05"
+          ],
+          "evidence": "Recognition accurate; production needs case/punctuation-sensitive evidence.",
+          "boundary": "No correction model until answered."
+        },
+        {
+          "id": "EMP-A1-U01-AS-013",
+          "target": "Perceive pronunciation features",
+          "owners": [
+            "A1-C01-L04",
+            "A1-C02-L05"
+          ],
+          "evidence": "Correct perception responses; imitation word-match reported separately.",
+          "boundary": "Audio without visible answer; replay logged."
+        }
+      ],
+      "prior_baseline_screens": [
+        {
+          "id": "A1-C01-L04-S01",
+          "type": "checkpoint_intro"
+        },
+        {
+          "id": "A1-C01-L04-S02",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L04-S03",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L04-S04",
+          "type": "choice"
+        },
+        {
+          "id": "A1-C01-L04-S05",
+          "type": "reorder"
+        },
+        {
+          "id": "A1-C01-L04-S06",
+          "type": "ai_setup"
+        },
+        {
+          "id": "A1-C01-L04-S07",
+          "type": "ai_conversation"
+        }
+      ],
+      "workload_estimate_minutes": "15–20",
+      "localization_policy": "Required meanings, options, role facts and cues visible with support off. Use localizations.ar only for documented optional guidance fields. English answer patterns and audio unchanged. Any Arabic option/cue must be grounded in earlier required teaching, with exact string checks as necessary.",
+      "asset_policy": "Existing Maya/Leo/Alex/Mia and narrator voices only (Nora in L06 is a mentioned name, not a speaking cast member). Audio reads exact authored text; check TTS later. Images decorative unless paired with sufficient explicit text; original briefs only; no artwork generated.",
+      "validation_status": "Design brief only. No lesson JSON generated, no runtime validation executed. Verify documented preview schema, app base validator compatibility, regression tests and rendered support-off, retry and completion states during authoring."
+    }
+  },
+  "recycling": [
+    {
+      "id": "EMP-A1-U01-RC-001",
+      "within_unit": "A1-C01-L02/L07 → A1-C02-L01",
+      "downstream_candidate": "A1-C03-L05/L07; A1-C26-L01",
+      "retrieval_task": "Ask/give names with new facts; verify letters after teaching alphabet.",
+      "status": "planned; later chapter changes require own audit"
+    },
+    {
+      "id": "EMP-A1-U01-RC-005",
+      "within_unit": "A1-C01-L03/L07 → A1-C02-L09",
+      "downstream_candidate": "A1-C06; A1-C07",
+      "retrieval_task": "Introduce individuals and groups from new cards.",
+      "status": "planned; later chapter changes require own audit"
+    },
+    {
+      "id": "EMP-A1-U01-RC-006",
+      "within_unit": "A1-C01-L05/L07 → A1-C02-L12",
+      "downstream_candidate": "A1-C08; A1-C26",
+      "retrieval_task": "Ask back and respond to wellbeing with new interlocutor.",
+      "status": "planned; later chapter changes require own audit"
+    },
+    {
+      "id": "EMP-A1-U01-RC-007",
+      "within_unit": "A1-C01-L06 → A1-C02-L03/L10/L11",
+      "downstream_candidate": "A1-C03-L07; A1-C04; A1-C27",
+      "retrieval_task": "Correct stated facts; later expand to clarification and practical problems.",
+      "status": "planned; later chapter changes require own audit"
+    },
+    {
+      "id": "EMP-A1-U01-RC-008",
+      "within_unit": "A1-C01-L01/L06 → A1-C02-L02/L06/L04/L09 → L13",
+      "downstream_candidate": "A1-C03; A1-C25",
+      "retrieval_task": "Controlled sentence writing before profile; review raw conventions separately.",
+      "status": "planned; later chapter changes require own audit"
+    },
+    {
+      "id": "EMP-A1-U01-RC-009",
+      "within_unit": "A1-C01-L05/L07 → A1-C02-L07/L04/L12",
+      "downstream_candidate": "A1-C26; A1-C03 (planned pronunciation reuse)",
+      "retrieval_task": "Discriminate contractions and stress again; C05 plural endings are expansion.",
+      "status": "planned; later chapter changes require own audit"
+    }
+  ],
+  "competency_coverage": [
+    {
+      "id": "LC-A1-U01-COMP-01",
+      "title": "Greet someone and exchange names",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L01",
+        "A1-C01-L02"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04"
+      ],
+      "outcome": "Initiate an encounter, give a chosen name, ask for the other name and reciprocate an introduction.",
+      "boundary": "Use new names and no complete model at checkpoint."
+    },
+    {
+      "id": "LC-A1-U01-COMP-02",
+      "title": "Select a greeting and exchange wellbeing responses",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L05"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04"
+      ],
+      "outcome": "Choose a time-appropriate greeting, respond to a wellbeing question and ask back.",
+      "boundary": "Accept positive and neutral responses; context determines appropriateness."
+    },
+    {
+      "id": "LC-A1-U01-COMP-03",
+      "title": "Introduce one other person and respond",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L03"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04"
+      ],
+      "outcome": "Introduce a named companion and participate in the exchange in both roles.",
+      "boundary": "Learner must introduce, not merely acknowledge another introduction."
+    },
+    {
+      "id": "LC-A1-U01-COMP-04",
+      "title": "Close an encounter and acknowledge information",
+      "priority": "core_selected_context",
+      "teaching_owners": [
+        "A1-C01-L03",
+        "A1-C01-L07"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04"
+      ],
+      "outcome": "Acknowledge a fact, thank or welcome where appropriate, and finish an exchange.",
+      "boundary": "Contextual source phrases selected for our course; not all need active mastery."
+    },
+    {
+      "id": "LC-A1-U01-COMP-13",
+      "title": "Repair a misunderstood name and continue",
+      "priority": "core_selected_context",
+      "teaching_owners": [
+        "A1-C01-L06"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04"
+      ],
+      "outcome": "Correct a mistaken name, apologise or accept an apology, then resume interaction.",
+      "boundary": "Promotion of contextual source material; repetition requests taught fully in C04."
+    },
+    {
+      "id": "LC-A1-U01-COMP-14",
+      "title": "Understand unfamiliar short spoken introductions",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L01",
+        "A1-C01-L02",
+        "A1-C01-L07",
+        "A1-C02-L01",
+        "A1-C02-L02",
+        "A1-C02-L06",
+        "A1-C02-L12"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Identify speakers, roles, names and origins from new short audio; extend to multiple details after C02.",
+      "boundary": "Separate audio-first comprehension from answer-checking and visible-transcript practice."
+    },
+    {
+      "id": "LC-A1-U01-COMP-15",
+      "title": "Read personal introductions and profiles for facts",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L07",
+        "A1-C02-L02",
+        "A1-C02-L06",
+        "A1-C02-L12",
+        "A1-C02-L13"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Read unfamiliar short profiles; locate and compare stated facts, including negative facts.",
+      "boundary": "First attempt without required audio; unknown words supported."
+    },
+    {
+      "id": "LC-A1-U01-COMP-17",
+      "title": "Apply early written conventions",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L01",
+        "A1-C01-L06",
+        "A1-C01-L07",
+        "A1-C02-L13"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Recognise and produce capitals, full stops, spaces and contraction apostrophes in familiar sentences.",
+      "boundary": "Production checking requires case/punctuation-sensitive evaluation; current matcher can assess recognition only."
+    },
+    {
+      "id": "LC-A1-U01-COMP-18",
+      "title": "Hear and practise contractions",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L01",
+        "A1-C01-L02",
+        "A1-C02-L01",
+        "A1-C02-L06",
+        "A1-C02-L03",
+        "A1-C02-L08",
+        "A1-C02-L09",
+        "A1-C02-L10",
+        "A1-C02-L11",
+        "A1-C02-L12"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Discriminate full/contracted forms in unfamiliar audio; rehearse appropriate forms.",
+      "boundary": "Word match is not acoustic intelligibility evidence."
+    },
+    {
+      "id": "LC-A1-U01-COMP-19",
+      "title": "Hear and practise syllables and prominence",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L05",
+        "A1-C01-L07",
+        "A1-C02-L07",
+        "A1-C02-L04",
+        "A1-C02-L09",
+        "A1-C02-L12"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Count syllables and locate stress in selected greetings, nationalities and social phrases.",
+      "boundary": "Use verified audio; avoid claiming measured stress from transcription."
+    },
+    {
+      "id": "LC-A1-U01-COMP-20",
+      "title": "Notice and practise social intonation",
+      "priority": "core",
+      "teaching_owners": [
+        "A1-C01-L05",
+        "A1-C01-L07",
+        "A1-C02-L12"
+      ],
+      "checkpoint_evidence": [
+        "A1-C01-L04",
+        "A1-C02-L05"
+      ],
+      "outcome": "Recognise contrasts in delivery and practise appropriate friendly social exchanges.",
+      "boundary": "Perception and self-comparison only unless reliable acoustic/human evaluation exists."
+    },
+    {
+      "id": "LC-A1-U01-COMP-21",
+      "title": "Follow basic course instructions",
+      "priority": "supporting",
+      "teaching_owners": [
+        "A1-C01-L01"
+      ],
+      "checkpoint_evidence": [],
+      "outcome": "Understand basic listen/read/write/watch/look instructions with icon or demonstration.",
+      "boundary": "Recognition support, not compulsory productive metalanguage."
+    }
+  ],
+  "migration": [
+    {
+      "old_id": "A1-C01-L02-S01",
+      "old_type": "lesson_opening",
+      "new_id": "A1-C01-L02-S01",
+      "new_type": "lesson_opening",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S02",
+      "old_type": "choice",
+      "new_id": "A1-C01-L02-S02",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S03",
+      "old_type": "dialogue",
+      "new_id": "A1-C01-L02-S03",
+      "new_type": "dialogue",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S04",
+      "old_type": "choice",
+      "new_id": "A1-C01-L02-S04",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S05",
+      "old_type": "language_card",
+      "new_id": "A1-C01-L02-S05",
+      "new_type": "language_card",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S06",
+      "old_type": "pronunciation",
+      "new_id": "A1-C01-L02-S06",
+      "new_type": "pronunciation",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S07",
+      "old_type": "choice",
+      "new_id": "A1-C01-L02-S07",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S08",
+      "old_type": "language_card",
+      "new_id": "A1-C01-L02-S08",
+      "new_type": "language_card",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S09",
+      "old_type": "choice",
+      "new_id": "A1-C01-L02-S09",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S10",
+      "old_type": "speaking",
+      "new_id": "A1-C01-L02-S10",
+      "new_type": "speaking",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L02-S11",
+      "old_type": "guided_exchange",
+      "new_id": "A1-C01-L02-S11",
+      "new_type": "guided_exchange",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L02-S12",
+      "new_type": "notice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L02-S13",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L02-S14",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L02-S15",
+      "new_type": "recap",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S01",
+      "new_type": "lesson_opening",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S02",
+      "new_type": "situation",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S03",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S04",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S05",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S23",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S24",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S25",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S06",
+      "new_type": "matching",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S07",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S08",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S09",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S10",
+      "new_type": "situation",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S12",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S11",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S28",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S20",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S21",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S22",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S13",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S14",
+      "new_type": "phrase_set",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S26",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S27",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S15",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S16",
+      "new_type": "pronunciation",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S17",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S18",
+      "new_type": "guided_exchange",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L05-S19",
+      "new_type": "recap",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "A1-C01-L03-S01",
+      "old_type": "lesson_opening",
+      "new_id": "A1-C01-L03-S01",
+      "new_type": "lesson_opening",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S02",
+      "old_type": "dialogue",
+      "new_id": "A1-C01-L03-S02",
+      "new_type": "dialogue",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S03",
+      "old_type": "choice",
+      "new_id": "A1-C01-L03-S03",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S04",
+      "old_type": "language_card",
+      "new_id": "A1-C01-L03-S04",
+      "new_type": "language_card",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S05",
+      "old_type": "reorder",
+      "new_id": "A1-C01-L03-S05",
+      "new_type": "reorder",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S06",
+      "old_type": "speaking",
+      "new_id": "A1-C01-L03-S06",
+      "new_type": "speaking",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S07",
+      "old_type": "language_card",
+      "new_id": "A1-C01-L07-S03; A1-C01-L07-S14",
+      "new_type": "relocated",
+      "disposition": "archive_old_id_never_reuse_relocate_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S08",
+      "old_type": "phrase_set",
+      "new_id": "A1-C01-L07-S04",
+      "new_type": "relocated",
+      "disposition": "archive_old_id_never_reuse_relocate_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S09",
+      "old_type": "choice",
+      "new_id": "A1-C01-L07-S07",
+      "new_type": "relocated",
+      "disposition": "archive_old_id_never_reuse_relocate_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S10",
+      "old_type": "speaking",
+      "new_id": "A1-C01-L07-S08; A1-C01-L07-S13",
+      "new_type": "relocated",
+      "disposition": "archive_old_id_never_reuse_relocate_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S11",
+      "old_type": "ai_setup",
+      "new_id": "A1-C01-L03-S11",
+      "new_type": "ai_setup",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L03-S12",
+      "old_type": "ai_conversation",
+      "new_id": "A1-C01-L03-S12",
+      "new_type": "ai_conversation",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S19",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S13",
+      "new_type": "notice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S14",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S15",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S16",
+      "new_type": "guided_exchange",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S17",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L03-S18",
+      "new_type": "recap",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S01",
+      "new_type": "lesson_opening",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S02",
+      "new_type": "situation",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S03",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S04",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S05",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S06",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S07",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S08",
+      "new_type": "notice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S09",
+      "new_type": "reorder",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S10",
+      "new_type": "text_input",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S11",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S12",
+      "new_type": "guided_exchange",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S13",
+      "new_type": "guided_exchange",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L06-S14",
+      "new_type": "recap",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S01",
+      "new_type": "lesson_opening",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S02",
+      "new_type": "dialogue",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S03",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S04A",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S14",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S04",
+      "new_type": "phrase_set",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S05",
+      "new_type": "language_card",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S06",
+      "new_type": "notice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S07",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S08",
+      "new_type": "speaking",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S09",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S10",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S11",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S12",
+      "new_type": "pronunciation",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S15",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S13",
+      "new_type": "guided_exchange",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L07-S16",
+      "new_type": "recap",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "A1-C01-L04-S01",
+      "old_type": "checkpoint_intro",
+      "new_id": "A1-C01-L04-S01",
+      "new_type": "checkpoint_intro",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S02",
+      "old_type": "choice",
+      "new_id": "A1-C01-L04-S02",
+      "new_type": "speaking",
+      "disposition": "retain_id_change_type_version_evidence",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S03",
+      "old_type": "choice",
+      "new_id": "A1-C01-L04-S03",
+      "new_type": "speaking",
+      "disposition": "retain_id_change_type_version_evidence",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S04",
+      "old_type": "choice",
+      "new_id": "A1-C01-L04-S04",
+      "new_type": "choice",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S05",
+      "old_type": "reorder",
+      "new_id": "A1-C01-L04-S05",
+      "new_type": "reorder",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S06",
+      "old_type": "ai_setup",
+      "new_id": "A1-C01-L04-S06",
+      "new_type": "ai_setup",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "A1-C01-L04-S07",
+      "old_type": "ai_conversation",
+      "new_id": "A1-C01-L04-S07",
+      "new_type": "ai_conversation",
+      "disposition": "retain_id_revise_content",
+      "note": "Preserving ID does not preserve validity of prior learning evidence. No main-app migration now."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L04-S08",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L04-S09",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L04-S10",
+      "new_type": "choice",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    },
+    {
+      "old_id": "",
+      "old_type": "",
+      "new_id": "A1-C01-L04-S11",
+      "new_type": "text_input",
+      "disposition": "new_proposed_id",
+      "note": "Allocate once; verify no conflict in standalone repo before writing."
+    }
+  ],
+  "chapter_exit": "Meet someone, ask/give names, exchange wellbeing, introduce a friend, repair a mistaken name and close; understand short spoken and written introductions, recognize basic written conventions. No country, job, full personal be system, alphabet or independent profile-writing assessment here."
+}

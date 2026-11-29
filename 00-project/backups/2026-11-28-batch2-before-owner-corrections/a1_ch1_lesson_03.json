@@ -1,0 +1,813 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L03",
+  "chapter_id": "A1-C01",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Introducing a Friend",
+  "learner_promise": "Introduce a friend to someone new.",
+  "micro_objective": "Introduce an assigned friend with This is my friend, [name].; say Nice to meet you when meeting someone and reply Nice to meet you, too when someone is introduced.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S2"
+  ],
+  "target_language": {
+    "core": [
+      "friend",
+      "This is my friend, [name]."
+    ],
+    "exposure": [],
+    "supporting": [
+      "This is [name].",
+      "Who is this?",
+      "Welcome, [name].",
+      "Welcome to [place]."
+    ]
+  },
+  "recycled_language": [
+    "A1-C01-L02: Nice to meet you. / Nice to meet you, too. / You too.",
+    "A1-C01-L01: Hi. / Hello. / I'm [name].",
+    "A1-C01-L05: Good morning. / Good evening."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised introducing a friend and meeting someone new.",
+    "recap": [
+      "This is my friend, Mia.",
+      "Nice to meet you.",
+      "Nice to meet you, too.",
+      "friend = صديق / صديقة"
+    ],
+    "next_preview": "Next: correct a mistaken name.",
+    "cta": "Continue to Lesson 5"
+  },
+  "ai_scenarios": [
+    {
+      "id": "A1-C01-AI-01",
+      "mode": "practice",
+      "band": "A1-Early",
+      "title": "Introduce your friend",
+      "situation": "You are with your friend Mia. You meet Alex in the evening.",
+      "learner_role": "Mia’s friend. You meet Alex for the first time.",
+      "goal": "Your friend is Mia. Say you’re happy to meet Alex, then introduce Mia.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "Meets the learner and Mia for the first time. Friendly; short, slow sentences."
+        },
+        {
+          "id": "mia",
+          "role": "The learner's friend. Speaks once, after the learner introduces her."
+        }
+      ],
+      "support_level": "S2",
+      "allowed_language": [
+        "Hi.",
+        "Hello.",
+        "Good evening.",
+        "I'm …",
+        "My name is …",
+        "Nice to meet you.",
+        "Nice to meet you, too.",
+        "You too.",
+        "Who is this?",
+        "This is my friend, …",
+        "This is …"
+      ],
+      "forbidden_topics": [
+        "countries",
+        "jobs",
+        "age",
+        "how are you",
+        "goodbyes"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Good evening. I'm Alex.",
+          "audio": {
+            "text": "Good evening. I'm Alex.",
+            "speaker": "alex"
+          },
+          "move": "greet and give his name"
+        },
+        {
+          "learner": {
+            "move": "say you're happy to meet Alex",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello|Good evening)] [Alex] [(I'm|I am|My name is|My name's) {name}] Nice to meet you [Alex]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello|Good evening) [Alex].",
+                "feedback": "Good greeting. Now say you’re happy to meet Alex."
+              },
+              {
+                "pattern": "[(Hi|Hello|Good evening)] [Alex] (I'm|I am|My name is|My name's) {name}.",
+                "feedback": "Good. Now say you’re happy to meet Alex."
+              },
+              {
+                "pattern": "[(Hi|Hello|Good evening)] [Alex] [I'm {name}] Nice to meet you too [Alex].",
+                "feedback": "Alex hasn’t said Nice to meet you yet, so leave out too: Nice to meet you."
+              },
+              {
+                "pattern": "Good (morning|afternoon) [Alex] [Nice to meet you [Alex]].",
+                "feedback": "It’s evening: Good evening, or just Hi. Then say Nice to meet you."
+              },
+              {
+                "pattern": "This is [my friend] Mia.",
+                "feedback": "Wait for Alex’s question. First say you’re happy to meet him."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **Nice to meet you.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you, too. Who is this?",
+          "audio": {
+            "text": "Nice to meet you, too. Who is this?",
+            "speaker": "alex"
+          },
+          "move": "return the acknowledgement and ask about Mia"
+        },
+        {
+          "learner": {
+            "move": "introduce your friend Mia",
+            "required": true,
+            "accepted": [
+              "[Alex] This is [my friend] Mia [Alex]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Alex] This my friend Mia.",
+                "feedback": "Add is: This is my friend, Mia."
+              },
+              {
+                "pattern": "[My friend] Mia.",
+                "feedback": "Say it in a sentence: This is my friend, Mia."
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) Mia.",
+                "feedback": "You aren’t Mia. Introduce your friend: This is my friend, Mia."
+              },
+              {
+                "pattern": "[Alex] This is [my friend] {name}.",
+                "feedback": "Check the goal: your friend is Mia."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **This is my friend, Mia.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you, Mia.",
+          "audio": {
+            "text": "Nice to meet you, Mia.",
+            "speaker": "alex"
+          },
+          "move": "greet Mia"
+        },
+        {
+          "speaker": "mia",
+          "text": "Nice to meet you, too.",
+          "audio": {
+            "text": "Nice to meet you, too.",
+            "speaker": "mia"
+          },
+          "move": "reply"
+        }
+      ],
+      "off_script": [
+        {
+          "when": "the learner introduces Mia before saying Nice to meet you",
+          "response": "the hint asks for Nice to meet you first (scripted practice, fixed order)"
+        },
+        {
+          "when": "the learner is silent or says something unrelated",
+          "response": "show the hint; offer Skip this line after two misses"
+        }
+      ],
+      "success_criteria": [
+        "learner said Nice to meet you to Alex",
+        "learner introduced Mia (This is my friend, Mia or This is Mia)"
+      ],
+      "not_required": [
+        "the learner's own name",
+        "a greeting before Nice to meet you"
+      ],
+      "feedback_success": "You practised meeting Alex and introducing your friend Mia.",
+      "can_do_rubric": {
+        "0": "one or more required turns never matched",
+        "1": "both required turns matched only after the model",
+        "2": "both required turns matched after one hint",
+        "3": "both required turns matched with no support beyond replay"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You introduced your friend clearly."
+        ],
+        "improvement": [
+          {
+            "when": "no introduction matched",
+            "text": "Introduce your friend with **This is my friend, Mia.**"
+          },
+          {
+            "when": "no acknowledgement matched",
+            "text": "When someone tells you their name, say **Nice to meet you.**"
+          }
+        ]
+      }
+    }
+  ],
+  "screens": [
+    {
+      "id": "A1-C01-L03-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 4",
+      "title": "Introducing a Friend",
+      "subtitle": "Introduce a friend to someone new.",
+      "image": {
+        "id": "a1-c01-l03-s01-hero",
+        "aspect": "3:2",
+        "brief": "In the community centre hall, Maya stands beside Leo and gestures towards him as she introduces him to Alex; everyone smiles. No text in the image.",
+        "characters": [
+          "maya",
+          "leo",
+          "alex"
+        ]
+      },
+      "features": [
+        "Introduce a friend",
+        "Meet someone new",
+        "Practise with Alex and Mia"
+      ],
+      "localizations": {
+        "ar": {
+          "subtitle": "عرّف صديقك على شخص جديد."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Maya introduces Leo",
+      "instruction": "Listen. Who is Maya’s friend?",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Hi, Maya.",
+          "audio": {
+            "text": "Hi, Maya.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Hi, Alex. This is my friend, Leo.",
+          "audio": {
+            "text": "Hi, Alex. This is my friend, Leo.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "This is my friend, Leo."
+          ]
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you, Leo.",
+          "audio": {
+            "text": "Nice to meet you, Leo.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Nice to meet you"
+          ]
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice to meet you, too.",
+          "audio": {
+            "text": "Nice to meet you, too.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Nice to meet you, too."
+          ]
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "title": "مايا تعرّف أليكس على ليو"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New word",
+      "target": {
+        "text": "friend",
+        "audio": {
+          "text": "friend",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "صديق / صديقة",
+      "example": {
+        "text": "This is my friend, Leo.",
+        "audio": {
+          "text": "This is my friend, Leo.",
+          "speaker": "maya"
+        },
+        "highlight": [
+          "friend"
+        ]
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c01-l03-s04-introduce-friend",
+        "aspect": "1:1",
+        "brief": "Maya and Leo stand side by side as two relaxed companions, laughing together. No text in the image.",
+        "characters": [
+          "maya",
+          "leo"
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L03-S19",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New phrase",
+      "target": {
+        "text": "This is my friend, Leo.",
+        "audio": {
+          "text": "This is my friend, Leo.",
+          "speaker": "maya"
+        },
+        "highlight": [
+          "Leo"
+        ]
+      },
+      "meaning": "هذا صديقي ليو.",
+      "example": {
+        "text": "This is my friend, Mia.",
+        "audio": {
+          "text": "This is my friend, Mia.",
+          "speaker": "leo"
+        },
+        "highlight": [
+          "Mia"
+        ]
+      },
+      "note": "Use this to introduce your friend to someone. Change the name.",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "note": "استخدمها لتعرّف صديقك على شخص آخر. غيّر الاسم."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S13",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Introduce a person",
+      "explanation": "Say **This is my friend,** and the name. **This is Mia.** also introduces her, without saying she’s your friend.",
+      "examples": [
+        {
+          "text": "This is my friend, Leo.",
+          "audio": {
+            "text": "This is my friend, Leo.",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Leo"
+          ],
+          "label": "Your friend Leo"
+        },
+        {
+          "text": "This is my friend, Mia.",
+          "audio": {
+            "text": "This is my friend, Mia.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "Mia"
+          ],
+          "label": "Change the name"
+        },
+        {
+          "text": "This is Mia.",
+          "audio": {
+            "text": "This is Mia.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "This is Mia."
+          ],
+          "label": "Only the name"
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "قل This is my friend ثم الاسم. والجملة This is Mia تعرّف بها أيضًا، لكن من دون أن تقول إنها صديقتك."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S03",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence introduces a friend?",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "This is my friend, Leo.",
+          "correct": true,
+          "feedback": "Yes. This is my friend, Leo. introduces Leo as your friend."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "This gives your own name. To introduce a friend, say This is my friend …"
+        },
+        {
+          "text": "What's your name?",
+          "correct": false,
+          "feedback": "This asks for a name. To introduce a friend, say This is my friend …"
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أي جملة تعرّف بصديق؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S14",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "To recognise",
+      "target": {
+        "text": "Who is this?",
+        "audio": {
+          "text": "Who is this?",
+          "speaker": "alex"
+        }
+      },
+      "meaning": "من هذا؟ / من هذه؟",
+      "example": {
+        "text": "This is my friend, Leo.",
+        "audio": {
+          "text": "This is my friend, Leo.",
+          "speaker": "maya"
+        }
+      },
+      "note": "People ask this about someone they don’t know. Answer with This is …",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "note": "يسأل الناس هذا السؤال عن شخص لا يعرفونه. أجب بـ This is …"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S15",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Yes: friend.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "[(a|my)] friend"
+      ],
+      "near_misses": [
+        {
+          "pattern": "(صديق|صديقة|صديقي)",
+          "feedback": "Say it in English."
+        },
+        {
+          "pattern": "[(a|my)] friends",
+          "feedback": "One person: friend."
+        },
+        {
+          "pattern": "[(a|my)] (name|Leo|Mia)",
+          "feedback": "صديق / صديقة is friend. Try again."
+        }
+      ],
+      "feedback_no_match": "It’s friend. Try saying it.",
+      "authoring_note": "Speech-first lexical recall from the required meaning taught in S04. Typed fallback is written recall. No acoustic claim.",
+      "localizations": {
+        "ar": {
+          "prompt": "قلها بالإنجليزية."
+        }
+      },
+      "cue": {
+        "text": "صديق / صديقة",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C01-L03-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Mia is your friend. Introduce her.",
+      "mode": "words",
+      "items": [
+        "friend",
+        "Mia",
+        "This",
+        "my",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "This",
+          "is",
+          "my",
+          "friend",
+          "Mia"
+        ]
+      ],
+      "feedback_correct": "Yes. **This is my friend, Mia.**",
+      "feedback_incorrect": "Start with This is, then my friend, then the name.",
+      "localizations": {
+        "ar": {
+          "prompt": "ميا صديقتك. عرّف بها."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S06",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Introduce your friend",
+      "situation": "Role-play: you are with your friend. You meet Alex.",
+      "partner": {
+        "audio": {
+          "text": "Good morning.",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Introduce your friend to Alex.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Good. You introduced your friend to Alex.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "[(Hi|Hello|Good morning)] [Alex] This is [my friend] Leo [Alex]."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Hi|Hello|Good morning) [Alex].",
+          "feedback": "Good greeting. Now introduce your friend."
+        },
+        {
+          "pattern": "[(Hi|Hello|Good morning)] [Alex] This my friend Leo.",
+          "feedback": "Add is: This is my friend, Leo."
+        },
+        {
+          "pattern": "[(Hi|Hello|Good morning)] [Alex] This is [my friend] {name}.",
+          "feedback": "Check your role card: your friend is Leo."
+        },
+        {
+          "pattern": "[(Hi|Hello|Good morning)] [Alex] (I'm|I am|My name is|My name's) Leo.",
+          "feedback": "That says you are Leo. Introduce your friend: This is my friend, Leo."
+        },
+        {
+          "pattern": "[My friend] Leo.",
+          "feedback": "Say it in a sentence: This is my friend, Leo."
+        }
+      ],
+      "feedback_no_match": "Say: **This is my friend, Leo.**",
+      "authoring_note": "This is Leo. is accepted (the task is to introduce him); the models show This is my friend, Leo. Alex greets with Good morning (L05 recycling).",
+      "localizations": {
+        "ar": {
+          "prompt": "عرّف صديقك على أليكس.",
+          "situation": "تمثيل أدوار: أنت مع صديقك وتقابل أليكس."
+        }
+      },
+      "role": {
+        "facts": [
+          {
+            "label": "Friend",
+            "value": "Leo"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L03-S16",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Mia introduces Alex",
+      "situation": "Mia is with her friend Alex. She introduces him to you.",
+      "goal": "Reply to Alex.",
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "Hi. This is my friend, Alex.",
+          "audio": {
+            "text": "Hi. This is my friend, Alex.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "reply to Nice to meet you",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello)] [Alex] Nice to meet you [too] [Alex].",
+              "You too [Alex].",
+              "(Hi|Hello) [Alex]. (I'm|I am|My name is|My name's) {name}. Nice to meet you [too]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello) [Alex].",
+                "feedback": "Good. Now reply to Nice to meet you: Nice to meet you, too."
+              },
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Mia already said his name: Alex. Reply to him: Nice to meet you, too."
+              },
+              {
+                "pattern": "This is [my friend] {name}.",
+                "feedback": "Mia introduced Alex to you. Reply to him: Nice to meet you, too."
+              },
+              {
+                "pattern": "Too.",
+                "feedback": "Say the whole reply: Nice to meet you, too."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Reply: **Nice to meet you, too.**"
+          }
+        }
+      ],
+      "feedback_success": "You practised replying when someone is introduced to you.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "authoring_note": "The reply role from L02 (S11). Ends on the learner's reply; no closing line needed. The opening role (Nice to meet you first) is practised in the S12 scenario.",
+      "localizations": {
+        "ar": {
+          "situation": "ميا مع صديقها أليكس، وتعرّفك عليه.",
+          "goal": "رُدّ على أليكس."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S17",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "To recognise",
+      "target": {
+        "text": "Welcome, Leo.",
+        "audio": {
+          "text": "Welcome, Leo.",
+          "speaker": "maya"
+        }
+      },
+      "meaning": "أهلًا بك يا ليو.",
+      "example": {
+        "text": "Welcome to the community centre.",
+        "audio": {
+          "text": "Welcome to the community centre.",
+          "speaker": "maya"
+        },
+        "highlight": [
+          "Welcome to"
+        ]
+      },
+      "note": "Say Welcome to someone who is new here. Welcome to + a place: Welcome to the community centre.",
+      "image": null,
+      "localizations": {
+        "ar": {
+          "note": "قل Welcome لشخص جديد في المكان. ومع اسم المكان: Welcome to the community centre، أي أهلًا بك في المركز المجتمعي."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S11",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Introduce your friend",
+      "scenario_id": "A1-C01-AI-01",
+      "useful_language": [
+        "Nice to meet you.",
+        "This is my friend, …"
+      ],
+      "localizations": {
+        "ar": {
+          "title": "عرّف صديقك"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L03-S12",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A1-C01-AI-01"
+    },
+    {
+      "id": "A1-C01-L03-S18",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Today you learned",
+      "items": [
+        "This is my friend, Mia.",
+        "Nice to meet you.",
+        "Nice to meet you, too. · You too.",
+        "Who is this? · Welcome, Leo.",
+        "friend = صديق / صديقة"
+      ]
+    }
+  ]
+}

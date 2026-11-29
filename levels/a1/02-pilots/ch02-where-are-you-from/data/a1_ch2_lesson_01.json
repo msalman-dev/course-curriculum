@@ -779,8 +779,10 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Choose the English word for إيطاليا.",
-      "stimulus": null,
+      "prompt": "Choose the English word.",
+      "stimulus": {
+        "text": "إيطاليا"
+      },
       "options": [
         {
           "text": "Brazil",
@@ -797,7 +799,12 @@
           "correct": false,
           "feedback": "Italy = إيطاليا."
         }
-      ]
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "اختر الكلمة الإنجليزية."
+        }
+      }
     },
     {
       "id": "A1-C02-L01-S26A",
@@ -1070,6 +1077,10 @@
           "feedback": "Say it in English."
         },
         {
+          "pattern": "دولة",
+          "feedback": "Say it in English."
+        },
+        {
           "pattern": "city",
           "feedback": "city is مدينة. Try again."
         }
@@ -1090,7 +1101,7 @@
         }
       },
       "cue": {
-        "text": "بلد",
+        "text": "دولة / بلد",
         "lang": "ar"
       }
     },

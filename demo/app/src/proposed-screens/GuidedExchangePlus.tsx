@@ -2,7 +2,8 @@
 // Proposed behaviour, marked "PREVIEW": the situation and goal sit in a "Your details" panel that
 // collapses once the learner starts replying (it can be reopened), and the screen-wide phrase bank
 // is only shown when the learner turns don't carry their own per-turn `phrases`. The proposed `role`
-// facts card (RoleCard) stays visible throughout, even when the panel is collapsed.
+// facts card (RoleCard) stays visible throughout, even when the panel is collapsed. Proposed
+// `speaker_reveal` (LX-03): see ScriptedConversationPlus.
 import React, { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { ChevronDown } from 'lucide-react';
@@ -11,6 +12,7 @@ import type { GuidedExchangeScreen } from '@/types/course';
 import { PhraseChips, ScreenTitle } from '@/components/course-player/ui';
 import { ScriptedConversationPlus } from './ScriptedConversationPlus';
 import { RoleCard, type RoleFacts } from './RoleCard';
+import type { SpeakerReveal } from './types';
 
 export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
   const t = useTranslations('lesson.conversation');
@@ -52,6 +54,7 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
         successMessage={screen.feedback_success ?? t('completed')}
         onResolved={onResolved}
         onLearnerReply={() => setOpen(false)}
+        reveal={(screen as GuidedExchangeScreen & { speaker_reveal?: SpeakerReveal[] }).speaker_reveal}
       />
     </div>
   );

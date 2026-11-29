@@ -1,6 +1,8 @@
 // Proposed additions to lc-lesson/0.2, rendered by the preview only. They are not in the app's
 // types/course.ts or validator yet; see README.md in this folder for the porting notes.
-import type { DialogueScreen, LcAudio, LessonScreenPayload } from '@/types/course';
+import type { DialogueScreen, LcAudio, LcImage, LessonScreenPayload } from '@/types/course';
+import type { Fact } from './Facts';
+import type { LocalizedField } from './localize';
 
 interface ScreenBase {
   id: string;
@@ -110,8 +112,97 @@ export interface RecapScreen extends ScreenBase {
 /** The existing dialogue screen with the proposed optional `listen_first` flag. */
 export type ListenFirstDialogueScreen = DialogueScreen & { listen_first?: boolean };
 
+/** A line in a scene: who says it, the words (with optional marked parts) and its audio. */
+export interface SceneLine extends CharacterLine {
+  highlight?: string[];
+}
+
+/**
+ * Proposed (LX-01): one encounter of a scene_sequence. Its label and required cue are text outside
+ * the picture; `badge` is a name card drawn by the player (never text inside artwork).
+ */
+export interface Scene {
+  id: string;
+  label: LocalizedField;
+  cue?: { text: string; lang?: string } | null;
+  image?: LcImage | null;
+  badge?: { text: string } | null;
+  facts?: Fact[];
+  lines: SceneLine[];
+}
+
+/** Proposed (LX-01): several short encounters, one at a time; visiting every scene unlocks Continue. No score. */
+export interface SceneSequenceScreen extends ScreenBase {
+  type: 'scene_sequence';
+  title: LocalizedField;
+  scenes: Scene[];
+}
+
+/**
+ * Proposed (LX-02): one fully authored model, chosen by its fact card. Either one sentence
+ * (`text` + `audio`) or, for a profile (A1-C02 Batch A), several authored `lines`, each with its
+ * own speaker and audio (a question and its answer). `speaker`/`addressee` show who talks to whom.
+ */
+export interface ExplorerModel {
+  id: string;
+  /** Card heading, e.g. the visitor's name (A1-C02). */
+  name?: string | null;
+  facts: Fact[];
+  text?: string;
+  audio?: LcAudio;
+  /** Authored lines; `fact` names the fact (by label) a line belongs to, for the profile layout. */
+  lines?: (CharacterLine & { fact?: string })[];
+  /**
+   * Perspective (A1-C02): who says the model, and to whom. Cast ids. Batch B (multi-participant):
+   * `addressee` may be a list (one or more listeners) and `referent` names who the model is about.
+   */
+  speaker?: string | null;
+  addressee?: string | string[] | null;
+  referent?: string[];
+  /** Parts to mark that are not tied to a fact (e.g. "I'm" / "You're"). */
+  highlight?: string[];
+  /** Required meaning (shown with support text off too). */
+  meaning?: string | null;
+  /** Contrast rows for this model only (A1-C01 review, 29 Nov 2026); replaces the screen's rows. */
+  contrast?: ContrastRow[];
+}
+
+/** A related sentence shown beside the model, with a text label; `meaning` is optional support text. */
+export interface ContrastRow {
+  label: LocalizedField;
+  text: string;
+  audio: LcAudio;
+  meaning?: LocalizedField | null;
+}
+
+/** Proposed (LX-02): choose a fact card to see its model sentence; explore every model to continue. No score. */
+export interface PatternExplorerScreen extends ScreenBase {
+  type: 'pattern_explorer';
+  title: LocalizedField;
+  intro?: LocalizedField | null;
+  image?: LcImage | null;
+  /**
+   * Presentation (A1-C02 review, 29 Nov 2026): "cards" (default), "profile" (compact selectors, each
+   * fact with its own lines), "visitor_card" (one card, a row per fact; choosing a row reveals its
+   * lines) or "perspective" (both participants with fixed facts, the speaker marked, an arrow).
+   */
+  layout?: 'cards' | 'profile' | 'visitor_card' | 'perspective';
+  /**
+   * Perspective layout: the people and their fixed facts (the same for every model). Two in the
+   * A1-C02 Batch A form; 2–4 with `groups`, list addressees and referents in the Batch B form.
+   */
+  participants?: { speaker: string; facts?: Fact[] }[];
+  /** Batch B: explicit group membership (2–4 members), with facts the members genuinely share. */
+  groups?: { id: string; members: string[]; facts?: Fact[] }[];
+  models: ExplorerModel[];
+  contrast?: ContrastRow[];
+  note?: LocalizedField | null;
+}
+
 export type PreviewScreenPayload =
   | Exclude<LessonScreenPayload, { type: 'recap' }>
+  | SceneSequenceScreen
+  | PatternExplorerScreen
   | ReplyChoiceScreen
   | OpenResponseScreen
   | WordFormsScreen
@@ -122,4 +213,22 @@ export type PreviewScreenPayload =
 export interface ProposedScreenFields {
   group?: ScreenGroup;
   localizations?: Localizations;
+}
+
+/**
+ * Proposed (LX-03 speaker reveal, A1-C01 Batch B): before the character introduces themselves, the
+ * learner sees `before` ("New visitor") instead of their name, in every label, accessible name and
+ * header. `at` is the index (in the authored `turns`) of the character line that reveals the name;
+ * once that line starts displaying, the real name is shown. Voices, answers and branches don't change.
+ */
+export interface SpeakerReveal {
+  speaker: string;
+  before: string;
+  at: number;
+}
+
+/** Proposed (A1-C01 Batch B): a narrator line at turn `at` is shown as a scene divider with this label. */
+export interface SceneDivider {
+  at: number;
+  label: string;
 }

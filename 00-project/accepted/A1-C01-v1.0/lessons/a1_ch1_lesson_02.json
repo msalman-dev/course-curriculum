@@ -1,0 +1,812 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L02",
+  "chapter_id": "A1-C01",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Asking Someone’s Name",
+  "learner_promise": "Ask someone’s name and introduce yourself.",
+  "micro_objective": "Ask What’s your name?, give an assigned name with one natural form, and exchange Nice to meet you / Nice to meet you, too.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S1"
+  ],
+  "target_language": {
+    "core": [
+      "What's your name?",
+      "Nice to meet you.",
+      "Nice to meet you, too."
+    ],
+    "exposure": [],
+    "supporting": [
+      "What is your name?",
+      "You too."
+    ]
+  },
+  "recycled_language": [
+    "A1-C01-L01: Hi. / Hello.",
+    "A1-C01-L01: I'm [name]. / I am [name].",
+    "A1-C01-L01: My name is [name]. / My name's [name]. (developed in S12)"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised asking someone’s name and replying when you meet.",
+    "recap": [
+      "What's your name?",
+      "I'm Leo. · My name's Leo.",
+      "Nice to meet you.",
+      "Nice to meet you, too."
+    ],
+    "next_preview": "Next: ask how someone is.",
+    "cta": "Continue to Lesson 3"
+  },
+  "screens": [
+    {
+      "id": "A1-C01-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 1 · Lesson 2",
+      "title": "Asking Someone’s Name",
+      "subtitle": "Ask someone’s name and introduce yourself.",
+      "image": {
+        "id": "a1-c01-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Alex and Mia arrive at the community room door at the same moment and turn towards each other with friendly, slightly unsure smiles. No text in the image.",
+        "characters": [
+          "alex",
+          "mia"
+        ]
+      },
+      "features": [
+        "Ask a name",
+        "Reply when you meet",
+        "Practise a first meeting"
+      ],
+      "localizations": {
+        "ar": {
+          "subtitle": "اسأل شخصًا عن اسمه وعرّف بنفسك."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Maya. Choose a greeting to say back.",
+      "stimulus": {
+        "audio": {
+          "text": "Hello.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "Hi.",
+          "correct": true,
+          "feedback": "Yes. Maya said hello, and Hi is a friendly greeting back."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "I’m Leo gives a name. First say hello back: Hi."
+        },
+        {
+          "text": "My name is Leo.",
+          "correct": false,
+          "feedback": "This gives a name. First say hello back: Hi."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى مايا واختر تحية للرد عليها."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S03",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Alex meets Mia",
+      "instruction": "Listen to Alex and Mia.",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Hello. I'm Alex. What's your name?",
+          "audio": {
+            "text": "Hello. I'm Alex. What's your name?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "What's your name?"
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "My name is Mia.",
+          "audio": {
+            "text": "My name is Mia.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Nice to meet you."
+          ]
+        },
+        {
+          "speaker": "mia",
+          "text": "Nice to meet you, too.",
+          "audio": {
+            "text": "Nice to meet you, too.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "Nice to meet you, too."
+          ]
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "title": "أليكس يتعرّف على ميا"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "New question",
+      "target": {
+        "text": "What's your name?",
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "alex"
+        }
+      },
+      "meaning": "ما اسمك؟",
+      "example": {
+        "text": "I'm Alex. What's your name?",
+        "audio": {
+          "text": "I'm Alex. What's your name?",
+          "speaker": "alex"
+        },
+        "highlight": [
+          "What's your name?"
+        ]
+      },
+      "note": null,
+      "image": null
+    },
+    {
+      "id": "A1-C01-L02-S12",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Full and short forms",
+      "explanation": "Same meaning. The second form is shorter.",
+      "examples": [
+        {
+          "text": "What is your name?",
+          "audio": {
+            "text": "What is your name?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "What is"
+          ],
+          "label": "Question: full form"
+        },
+        {
+          "text": "What's your name?",
+          "audio": {
+            "text": "What's your name?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "What's"
+          ],
+          "label": "Question: short form"
+        },
+        {
+          "text": "My name is Mia.",
+          "audio": {
+            "text": "My name is Mia.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "name is"
+          ],
+          "label": "Answer: full form"
+        },
+        {
+          "text": "My name's Mia.",
+          "audio": {
+            "text": "My name's Mia.",
+            "speaker": "mia"
+          },
+          "highlight": [
+            "name's"
+          ],
+          "label": "Answer: short form"
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "المعنى نفسه؛ الصيغة الثانية مختصرة."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S04",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which one asks for a name?",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "What's your name?",
+          "correct": true,
+          "feedback": "Yes. What’s your name? asks for a name."
+        },
+        {
+          "text": "I'm Mia.",
+          "correct": false,
+          "feedback": "This gives a name. Look for the question."
+        },
+        {
+          "text": "Hello.",
+          "correct": false,
+          "feedback": "This is a greeting. Look for the question."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أيّها يسأل عن الاسم؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S06",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Listen. Then say the question.",
+      "model": {
+        "text": "What's your name?",
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "alex"
+        }
+      },
+      "focus": {
+        "kind": "sentence_stress",
+        "marked_text": "What's your **name**?"
+      },
+      "tip": "Make name a little stronger. Say What’s your quickly and lightly.",
+      "record": true,
+      "feedback_clear": "Good. Play the model again and compare.",
+      "accepted": [
+        "(What's|What is) your name?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "(What's|What is) name?",
+          "feedback": "Add your: What’s your name?"
+        },
+        {
+          "pattern": "Your name?",
+          "feedback": "Say the whole question: What’s your name?"
+        }
+      ],
+      "feedback_no_match": "Say: **What's your name?**",
+      "authoring_note": "Rehearsal with a model. The app checks the words only; no claim about stress or sound."
+    },
+    {
+      "id": "A1-C01-L02-S08",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say it first",
+      "target": {
+        "text": "Nice to meet you.",
+        "audio": {
+          "text": "Nice to meet you.",
+          "speaker": "mia"
+        }
+      },
+      "meaning": "تشرفت بمعرفتك.",
+      "example": {
+        "text": "Hi, Leo. Nice to meet you.",
+        "audio": {
+          "text": "Hi, Leo. Nice to meet you.",
+          "speaker": "mia"
+        },
+        "highlight": [
+          "Nice to meet you."
+        ]
+      },
+      "note": null,
+      "image": {
+        "id": "a1-c01-l02-s08-nice-to-meet-you",
+        "aspect": "1:1",
+        "brief": "Mia and Leo smile at each other at their first meeting in the community room, relaxed and friendly. No text in the image.",
+        "characters": [
+          "mia",
+          "leo"
+        ]
+      },
+      "localizations": {
+        "ar": {
+          "label": "ابدأ التعارف"
+        }
+      },
+      "group": {
+        "id": "meet-someone",
+        "title": "Meet someone",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C01-L02-S13",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Reply",
+      "target": {
+        "text": "Nice to meet you, too.",
+        "audio": {
+          "text": "Nice to meet you, too.",
+          "speaker": "leo"
+        }
+      },
+      "meaning": "وأنا أيضًا تشرفت بمعرفتك.",
+      "example": {
+        "text": "You too.",
+        "audio": {
+          "text": "You too.",
+          "speaker": "leo"
+        }
+      },
+      "note": null,
+      "image": null,
+      "localizations": {
+        "ar": {
+          "label": "ردّ على التحية"
+        }
+      },
+      "group": {
+        "id": "meet-someone",
+        "title": "Meet someone",
+        "mode": "set"
+      }
+    },
+    {
+      "id": "A1-C01-L02-S07",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Leo. Choose the best reply.",
+      "stimulus": {
+        "audio": {
+          "text": "What's your name?",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm Alex.",
+          "correct": true,
+          "feedback": "Yes. Leo asked your name, and you gave it."
+        },
+        {
+          "text": "Hello.",
+          "correct": false,
+          "feedback": "Hello is a greeting, but Leo asked your name. Give it: I’m Alex."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "You say this when you meet someone. First answer Leo’s question: I’m Alex."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى ليو واختر أفضل رد."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S09",
+      "type": "choice",
+      "activity_type": "AT-14",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You are Alex. What do you say to Mia?",
+      "context_lines": [
+        "Alex: Hello. I'm Alex.",
+        "Mia: Hi. My name's Mia. Nice to meet you."
+      ],
+      "options": [
+        {
+          "text": "Nice to meet you, too.",
+          "correct": true,
+          "feedback": "Yes. Mia said Nice to meet you, so you reply: Nice to meet you, too."
+        },
+        {
+          "text": "What's your name?",
+          "correct": false,
+          "feedback": "Mia already said her name. Reply to her: Nice to meet you, too."
+        },
+        {
+          "text": "My name is Alex.",
+          "correct": false,
+          "feedback": "Mia knows your name. Reply to her: Nice to meet you, too."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "أنت أليكس. ماذا تقول لميا؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L02-S14",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet Alex",
+      "situation": "Role-play: Alex meets you.",
+      "partner": {
+        "audio": {
+          "text": "Hi. I'm Alex. What's your name?",
+          "speaker": "alex"
+        }
+      },
+      "prompt": "Give your name and say that you’re happy to meet Alex.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Good. You gave your name and said you’re happy to meet Alex.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "accepted": [
+        "[(Hi|Hello)] [Alex] (I'm|I am|My name is|My name's) Maya. Nice to meet you [Alex].",
+        "[(Hi|Hello)] [Alex] Nice to meet you [Alex]. (I'm|I am|My name is|My name's) Maya."
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(Hi|Hello)] [Alex] (I'm|I am|My name is|My name's) Maya.",
+          "feedback": "Good, that’s your name. Now say you’re happy to meet Alex."
+        },
+        {
+          "pattern": "[(Hi|Hello)] [Alex] (I'm|I am|My name is|My name's) Maya. Nice to meet you too [Alex].",
+          "feedback": "Alex hasn’t said Nice to meet you yet, so leave out too: Nice to meet you."
+        },
+        {
+          "pattern": "[(Hi|Hello)] [Alex] Nice to meet you [Alex].",
+          "feedback": "Good. Now give your name too: I’m Maya."
+        },
+        {
+          "pattern": "Maya.",
+          "feedback": "Yes, Maya. Say it in a sentence, then say you’re happy to meet Alex."
+        },
+        {
+          "pattern": "[(Hi|Hello)] [Alex] (I'm|I am|My name is|My name's) {name}. [Nice to meet you [Alex]].",
+          "feedback": "Check your role card: your name is Maya."
+        },
+        {
+          "pattern": "(What's|What is) your name?",
+          "feedback": "Alex asked you. Give your name first."
+        }
+      ],
+      "feedback_no_match": "Say: **I'm Maya. Nice to meet you.**",
+      "authoring_note": "Owner review 28 Nov: the learner opens with Nice to meet you here (S11 practises the reply). Both moves are required; a name alone gets encouraging incomplete-task feedback.",
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر اسمك وقل إنك سعيد بلقاء أليكس.",
+          "situation": "تمثيل أدوار: أليكس يقابلك."
+        }
+      },
+      "role": {
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Maya"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L02-S10",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A new visitor",
+      "situation": "You meet someone new.",
+      "goal": "Ask their name.",
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Hi.",
+          "audio": {
+            "text": "Hi.",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask their name",
+            "required": true,
+            "accepted": [
+              "(What's|What is) your name?",
+              "(Hi|Hello). (What's|What is) your name?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(Hi|Hello)] (What's|What is) name?",
+                "feedback": "Almost. Add your: What’s your name?"
+              },
+              {
+                "pattern": "[(Hi|Hello)] Your name?",
+                "feedback": "Practise the whole question. Start with What’s …"
+              },
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "Good greeting. Now ask their name. Start with What’s …"
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) {name}.",
+                "feedback": "That gives your name. Ask theirs. Start with What’s …"
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Ask their name: **What's your name?**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm Leo.",
+          "audio": {
+            "text": "I'm Leo.",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "speaker_reveal": [
+        {
+          "speaker": "leo",
+          "before": "New visitor",
+          "at": 2
+        }
+      ],
+      "feedback_success": "You met the new visitor.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "localizations": {
+        "ar": {
+          "situation": "تقابل شخصًا جديدًا.",
+          "goal": "اسأل عن اسمه."
+        }
+      },
+      "authoring_note": "LX Design Audit v1, Batch B (29 Nov 2026): speaking → guided_exchange with speaker reveal (LX-03): the partner is \"New visitor\" until \"I'm Leo.\" displays. A real information gap: the name is not shown before the question. A skipped line in practice shows the model and still reveals the name; it is not counted as matched. Final correction (owner, 29 Nov 2026): neutral end message, true after a skipped line (no outcome-specific success field exists)."
+    },
+    {
+      "id": "A1-C01-L02-S11",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Meet a new visitor",
+      "situation": "You are Leo. You meet someone new.",
+      "goal": "Ask their name, give yours and reply.",
+      "phrase_bank": [],
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "Hi.",
+          "audio": {
+            "text": "Hi.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask her name",
+            "required": true,
+            "accepted": [
+              "(What's|What is) your name?",
+              "(Hi|Hello). (What's|What is) your name?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "Good greeting. Now ask their name. Start with What’s …"
+              },
+              {
+                "pattern": "[(Hi|Hello)] (What's|What is) name?",
+                "feedback": "Almost. Add your: What’s your name?"
+              },
+              {
+                "pattern": "[(Hi|Hello)] Your name?",
+                "feedback": "Practise the whole question. Start with What’s …"
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Ask: **What's your name?**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "I'm Maya. What's your name?",
+          "audio": {
+            "text": "I'm Maya. What's your name?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give your name",
+            "required": true,
+            "accepted": [
+              "(I'm|I am|My name is|My name's) Leo.",
+              "(Hi|Hello) [Maya]. (I'm|I am|My name is|My name's) Leo."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Leo.",
+                "feedback": "Yes, Leo. Now say it in a sentence: I’m Leo."
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) {name}.",
+                "feedback": "Check your role card: your name is Leo."
+              },
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Maya asked you. Give your name: I’m Leo."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **I'm Leo.**"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "reply to Nice to meet you",
+            "required": true,
+            "accepted": [
+              "Nice to meet you [too] [Maya].",
+              "You too [Maya]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Maya already told you her name. Reply to her: Nice to meet you, too."
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) Leo.",
+                "feedback": "Maya knows your name now. Reply to her: Nice to meet you, too."
+              },
+              {
+                "pattern": "Too.",
+                "feedback": "Say the whole reply: Nice to meet you, too."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Reply: **Nice to meet you, too.**"
+          }
+        }
+      ],
+      "feedback_success": "You practised asking Maya’s name, giving your name and replying to her.",
+      "allow_retry": true,
+      "text_fallback": true,
+      "role": {
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Leo"
+          }
+        ]
+      },
+      "authoring_note": "LX Design Audit v1, Batch B (29 Nov 2026): speaker reveal: Maya is \"New visitor\" until \"I'm Maya. What's your name?\" displays; situation and goal no longer name her. Three required moves, accepted answers unchanged.",
+      "localizations": {
+        "ar": {
+          "situation": "أنت ليو. تقابل شخصًا جديدًا.",
+          "goal": "اسأل عن الاسم، واذكر اسمك، ثم رُدّ."
+        }
+      },
+      "speaker_reveal": [
+        {
+          "speaker": "maya",
+          "before": "New visitor",
+          "at": 2
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L02-S15",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Today you learned",
+      "items": [
+        "What's your name? = What is your name?",
+        "I'm Leo. · My name's Leo.",
+        "Nice to meet you.",
+        "Nice to meet you, too. · You too."
+      ]
+    }
+  ]
+}

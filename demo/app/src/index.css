@@ -11,3 +11,8 @@
 body {
   @apply font-sans antialiased;
 }
+
+/* PREVIEW (A1-C02 Batch A): a choice's text stimulus may be a short card on several lines
+   ("Name: Alex\nCity: Ankara\nCountry: Turkey"); the app's ChoiceBlock prints it in this paragraph.
+   Only text that contains a line break changes. */
+p[data-content].text-2xl.font-bold { white-space: pre-line; }

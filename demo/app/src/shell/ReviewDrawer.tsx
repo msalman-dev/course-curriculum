@@ -5,6 +5,7 @@ import { cn } from '@/lib/utils';
 import { COURSE, VALIDATION } from '../data';
 import { useLocaleSwitch } from './locale';
 import { store } from './storage';
+import { imageStatus, imagesIn } from '../proposed-screens/PreviewImage';
 import { renderLesson } from './lessonScript.mjs';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -165,6 +166,16 @@ export const ReviewDrawer: React.FC<{ lesson?: any; screenId?: string | null; ch
                     <span className="font-mono font-semibold text-foreground">{screen.type}</span>
                     {screen.type === 'dialogue' && screen.listen_first ? ' · listen_first' : ''}
                   </p>
+                )}
+                {/* PREVIEW (29 Nov 2026): picture status for reviewers; learners never see "missing". */}
+                {screen && imagesIn(screen).length > 0 && (
+                  <ul data-review-images="" className="space-y-0.5 text-xs text-muted-foreground">
+                    {imagesIn(screen).map((img) => (
+                      <li key={img.id}>
+                        <span className="font-mono">{img.id}</span> · {imageStatus(img.id) === 'missing' ? t('pictureMissing') : t('pictureTemporary')}
+                      </li>
+                    ))}
+                  </ul>
                 )}
 
                 <div className="rounded-2xl border border-border p-3">

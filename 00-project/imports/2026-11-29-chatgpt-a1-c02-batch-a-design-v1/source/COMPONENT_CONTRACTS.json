@@ -1,0 +1,372 @@
+{
+  "status": "proposed design contracts only; not current engine schema",
+  "profile_explorer": {
+    "reuse_first": "If the Chapter 1 pattern_explorer implementation supports multiple authored lines, fact rows, selectable views and stable audio, implement this as its variant; otherwise use a dedicated presentation-only profile_explorer. Do not change authored learning content.",
+    "required": "id, title, prompt, required_labels, profiles: 2–4 entries with stable id, name, fact label/value pairs, one or more authored audio models.",
+    "selection": "First view selected initially. Buttons labelled visitor name for city example, field name for verification views. Preserve selected view on playback; navigation to another view stops old audio. All views must be opened once before Continue. Audio controls remain optional, visited not learning evidence.",
+    "fact_rows": "Always show labelled English fact values and required Arabic label gloss. Optional support only translates guidance. Use fact values as text, never generated sentence substitutions.",
+    "audio": "Existing speaker and text fields, play each line and selected view; actual audio missing → show text and honest unavailable state, no listening claim.",
+    "assessment": "Unscored; view visits only. No score.",
+    "screens": [
+      {
+        "id": "A1-C02-L02-S12",
+        "proposed_type": "profile_explorer",
+        "title": "City or country?",
+        "scored": false,
+        "prompt": "Tap a visitor.",
+        "optional_ar": "اضغط على إحدى البطاقتين.",
+        "required_labels": {
+          "City": "مدينة",
+          "Country": "دولة / بلد"
+        },
+        "profiles": [
+          {
+            "id": "maya",
+            "name": "Maya",
+            "facts": {
+              "City": "Cairo",
+              "Country": "Egypt"
+            },
+            "models": [
+              {
+                "text": "I'm from Cairo.",
+                "audio": {
+                  "text": "I'm from Cairo.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "text": "I'm from Egypt.",
+                "audio": {
+                  "text": "I'm from Egypt.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "id": "leo",
+            "name": "Leo",
+            "facts": {
+              "City": "Rio de Janeiro",
+              "Country": "Brazil"
+            },
+            "models": [
+              {
+                "text": "I'm from Rio de Janeiro.",
+                "audio": {
+                  "text": "I'm from Rio de Janeiro.",
+                  "speaker": "leo"
+                }
+              },
+              {
+                "text": "I'm from Brazil.",
+                "audio": {
+                  "text": "I'm from Brazil.",
+                  "speaker": "leo"
+                }
+              }
+            ]
+          }
+        ],
+        "asset": "visitor-origin-board",
+        "evidence": "presentation, no geography inference; all facts supplied"
+      },
+      {
+        "id": "A1-C02-L03-S13",
+        "proposed_type": "profile_explorer",
+        "title": "Check the visitor card",
+        "scored": false,
+        "prompt": "Tap each detail to hear the question and answer.",
+        "optional_ar": "اضغط على كل معلومة لتسمع السؤال والإجابة.",
+        "required_labels": {
+          "Name": "الاسم",
+          "Country": "البلد",
+          "Role": "الدور"
+        },
+        "profiles": [
+          {
+            "id": "name",
+            "name": "Maya",
+            "facts": {
+              "Name": "Maya"
+            },
+            "models": [
+              {
+                "text": "Are you Maya?",
+                "audio": {
+                  "text": "Are you Maya?",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "text": "Yes, I am.",
+                "audio": {
+                  "text": "Yes, I am.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "id": "country",
+            "name": "Maya",
+            "facts": {
+              "Country": "Egypt"
+            },
+            "models": [
+              {
+                "text": "Are you from Egypt?",
+                "audio": {
+                  "text": "Are you from Egypt?",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "text": "Yes, I am.",
+                "audio": {
+                  "text": "Yes, I am.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "id": "role",
+            "name": "Maya",
+            "facts": {
+              "Role": "Student"
+            },
+            "models": [
+              {
+                "text": "Are you a student?",
+                "audio": {
+                  "text": "Are you a student?",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "text": "Yes, I am.",
+                "audio": {
+                  "text": "Yes, I am.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          }
+        ],
+        "asset": "reception-badge",
+        "evidence": "positive confirmation models; supplied facts not tests"
+      },
+      {
+        "id": "A1-C02-L03-S22",
+        "proposed_type": "profile_explorer",
+        "title": "Check the wrong detail",
+        "scored": false,
+        "prompt": "Look at the correct detail. Listen to the correction.",
+        "optional_ar": "انظر إلى المعلومة الصحيحة واستمع إلى التصحيح.",
+        "required_labels": {
+          "Country": "البلد",
+          "Role": "الدور"
+        },
+        "profiles": [
+          {
+            "id": "origin",
+            "name": "Maya",
+            "facts": {
+              "Country": "Egypt"
+            },
+            "models": [
+              {
+                "text": "Are you from Brazil?",
+                "audio": {
+                  "text": "Are you from Brazil?",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "text": "No, I'm not. I'm from Egypt.",
+                "audio": {
+                  "text": "No, I'm not. I'm from Egypt.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "id": "role",
+            "name": "Leo",
+            "facts": {
+              "Role": "Teacher"
+            },
+            "models": [
+              {
+                "text": "Are you a student?",
+                "audio": {
+                  "text": "Are you a student?",
+                  "speaker": "mia"
+                }
+              },
+              {
+                "text": "No, I'm not. I'm a teacher.",
+                "audio": {
+                  "text": "No, I'm not. I'm a teacher.",
+                  "speaker": "leo"
+                }
+              }
+            ]
+          }
+        ],
+        "asset": "reception-badge",
+        "evidence": "negative confirmation and replacement models"
+      }
+    ]
+  },
+  "pattern_explorer": {
+    "reuse_first": "Reuse Chapter 1 proposal if implemented and verified. Models specify speaker and addressee; visible names, directed pointer and text label; no pronoun inferred from looks. Extend only if necessary.",
+    "screens": [
+      {
+        "id": "A1-C02-L06-S21",
+        "proposed_type": "pattern_explorer",
+        "title": "I or you?",
+        "scored": false,
+        "prompt": "Change the speaker.",
+        "optional_ar": "غيّر المتحدث.",
+        "models": [
+          {
+            "id": "maya",
+            "speaker": "maya",
+            "addressee": "alex",
+            "facts": {
+              "Speaker": "Maya",
+              "Role": "Student"
+            },
+            "text": "I'm a student.",
+            "audio": {
+              "text": "I'm a student.",
+              "speaker": "maya"
+            },
+            "meaning": "أنا طالبة.",
+            "highlight": [
+              "I'm"
+            ]
+          },
+          {
+            "id": "alex",
+            "speaker": "alex",
+            "addressee": "maya",
+            "facts": {
+              "Speaker": "Alex",
+              "Speaking to": "Maya"
+            },
+            "text": "You're a student.",
+            "audio": {
+              "text": "You're a student.",
+              "speaker": "alex"
+            },
+            "meaning": "أنتِ طالبة.",
+            "highlight": [
+              "You're"
+            ]
+          }
+        ],
+        "contrast": [
+          {
+            "label": "I am / I’m",
+            "text": "I am a student.",
+            "audio": {
+              "text": "I am a student.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "label": "You are / You’re",
+            "text": "You are a student.",
+            "audio": {
+              "text": "You are a student.",
+              "speaker": "alex"
+            }
+          },
+          {
+            "label": "Name",
+            "text": "You're Maya.",
+            "audio": {
+              "text": "You're Maya.",
+              "speaker": "alex"
+            }
+          }
+        ],
+        "asset": "perspective-pair",
+        "evidence": "speaker/addressee contrast; authored variants, no generated dialogue"
+      },
+      {
+        "id": "A1-C02-L03-S28",
+        "proposed_type": "pattern_explorer",
+        "title": "Speak to the visitor",
+        "scored": false,
+        "prompt": "Switch the speaker.",
+        "optional_ar": "غيّر المتحدث.",
+        "models": [
+          {
+            "id": "visitor",
+            "speaker": "maya",
+            "addressee": "alex",
+            "facts": {
+              "Speaker": "Maya",
+              "Location": "Room B"
+            },
+            "text": "Am I in Room A?",
+            "audio": {
+              "text": "Am I in Room A?",
+              "speaker": "maya"
+            },
+            "meaning": "هل أنا في الغرفة A؟",
+            "highlight": [
+              "Am I"
+            ]
+          },
+          {
+            "id": "host",
+            "speaker": "alex",
+            "addressee": "maya",
+            "facts": {
+              "Speaking to": "Maya",
+              "Location": "Room B"
+            },
+            "text": "No, you aren't. You're in Room B.",
+            "audio": {
+              "text": "No, you aren't. You're in Room B.",
+              "speaker": "alex"
+            },
+            "meaning": "لا، أنتِ في الغرفة B.",
+            "highlight": [
+              "you aren't",
+              "You're"
+            ]
+          }
+        ],
+        "contrast": [
+          {
+            "label": "Same meaning",
+            "text": "You aren't in Room A.",
+            "audio": {
+              "text": "You aren't in Room A.",
+              "speaker": "alex"
+            }
+          },
+          {
+            "label": "Same meaning",
+            "text": "You're not in Room A.",
+            "audio": {
+              "text": "You're not in Room A.",
+              "speaker": "alex"
+            }
+          }
+        ],
+        "asset": "perspective-pair",
+        "evidence": "noticing; the room fact is explicit; no map or alphabet test"
+      }
+    ],
+    "assessment": "Unscored; visit both views; do not render models during later recall."
+  }
+}

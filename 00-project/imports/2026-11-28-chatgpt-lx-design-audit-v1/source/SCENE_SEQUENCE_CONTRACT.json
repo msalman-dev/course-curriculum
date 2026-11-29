@@ -1,0 +1,127 @@
+{
+  "status": "proposed design; not import-ready; preview_asset is manifest mapping, not necessarily schema field",
+  "screen": {
+    "id": "A1-C01-L05-S02",
+    "type": "scene_sequence",
+    "scored": false,
+    "critical": false,
+    "title": "One day at the centre",
+    "localizations": {
+      "ar": {
+        "title": "يوم في المركز"
+      }
+    },
+    "scenes": [
+      {
+        "id": "morning",
+        "label": "Morning",
+        "required_cue": {
+          "text": "صباح",
+          "lang": "ar"
+        },
+        "image": {
+          "id": "a1-c01-l05-s02-morning",
+          "aspect": "3:2",
+          "brief": "Same community centre at morning; maya greets leo. Time visible through light, no text. Temporary schematic uses generic figures.",
+          "characters": [
+            "maya",
+            "leo"
+          ]
+        },
+        "preview_asset": "temporary-assets/morning.svg",
+        "lines": [
+          {
+            "speaker": "maya",
+            "text": "Good morning, Leo.",
+            "audio": {
+              "text": "Good morning, Leo.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "speaker": "leo",
+            "text": "Good morning, Maya.",
+            "audio": {
+              "text": "Good morning, Maya.",
+              "speaker": "leo"
+            }
+          }
+        ]
+      },
+      {
+        "id": "afternoon",
+        "label": "Afternoon",
+        "required_cue": {
+          "text": "بعد الظهر",
+          "lang": "ar"
+        },
+        "image": {
+          "id": "a1-c01-l05-s02-afternoon",
+          "aspect": "3:2",
+          "brief": "Same community centre at afternoon; alex greets mia. Time visible through light, no text. Temporary schematic uses generic figures.",
+          "characters": [
+            "alex",
+            "mia"
+          ]
+        },
+        "preview_asset": "temporary-assets/afternoon.svg",
+        "lines": [
+          {
+            "speaker": "alex",
+            "text": "Good afternoon, Mia.",
+            "audio": {
+              "text": "Good afternoon, Mia.",
+              "speaker": "alex"
+            }
+          },
+          {
+            "speaker": "mia",
+            "text": "Good afternoon.",
+            "audio": {
+              "text": "Good afternoon.",
+              "speaker": "mia"
+            }
+          }
+        ]
+      },
+      {
+        "id": "evening",
+        "label": "Evening",
+        "required_cue": {
+          "text": "مساء",
+          "lang": "ar"
+        },
+        "image": {
+          "id": "a1-c01-l05-s02-evening",
+          "aspect": "3:2",
+          "brief": "Same community centre at evening; leo greets alex. Time visible through light, no text. Temporary schematic uses generic figures.",
+          "characters": [
+            "leo",
+            "alex"
+          ]
+        },
+        "preview_asset": "temporary-assets/evening.svg",
+        "lines": [
+          {
+            "speaker": "leo",
+            "text": "Good evening, Alex.",
+            "audio": {
+              "text": "Good evening, Alex.",
+              "speaker": "leo"
+            }
+          },
+          {
+            "speaker": "alex",
+            "text": "Good evening.",
+            "audio": {
+              "text": "Good evening.",
+              "speaker": "alex"
+            }
+          }
+        ]
+      }
+    ],
+    "completion_policy": "visit_all",
+    "cta": "Continue"
+  }
+}

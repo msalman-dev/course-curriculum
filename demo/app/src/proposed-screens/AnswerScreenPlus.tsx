@@ -10,19 +10,27 @@
 //   3. Proposed fields: `cue` ({text, lang?}), the word or meaning to recall, shown large on its own
 //      (required content, never hidden with the support text); `role` (facts card, see RoleCard).
 //      In a "sequence" group the screen title is left out: the group frame already says it.
+//   4. LX Design Audit v1 (LX-04): `cue.image`, an optional small picture beside the required text
+//      cue. It is decoration (hidden from screen readers, so it can't give away an English word); a
+//      missing file just leaves the text cue. A line break in the prompt starts a new line.
+//   5. Short-answer guard (owner decision 29 Nov 2026, tools/short_answer_guard.ts): a bare
+//      "Yes, I'm." / "Yes, you're." gets targeted feedback instead of matching "Yes, I am.".
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Sparkles } from 'lucide-react';
 import { classifyAnswer, normalizeAnswer, spellingNote, type AnswerResult } from '@/lib/course/answerPattern';
 import { runtimeLanguageOf } from '@/lib/course/contentLanguage';
-import type { AnswerScreenPayload } from '@/types/course';
+import type { AnswerScreenPayload, LcImage } from '@/types/course';
 import { AudioButton } from '@/components/course-player/LessonAudio';
 import { useLessonAudio } from '@/components/course-player/lessonAudioContext';
 import { useSpeakerName } from '@/components/course-player/castNames';
 import { Card, Feedback, RichText, ScreenTitle } from '@/components/course-player/ui';
 import { AnswerInput, type AnswerVia } from '@/components/course-player/screens/AnswerInput';
 import { contentProps } from '@/lib/languages';
+import { cn } from '@/lib/utils';
 import { RoleCard, type RoleFacts } from './RoleCard';
+import { Thumbnail } from './PreviewImage';
+import { shortAnswerGuard } from '../../../../tools/short_answer_guard';
 
 // Unlock Continue after an accepted answer, or after this many attempts so imperfect speech
 // recognition never traps a learner on a practice screen (D13).
@@ -54,8 +62,13 @@ export const AnswerScreenPlus: React.FC<{
   onAttempt?: (via: AnswerVia, accepted: boolean) => void;
   /** PREVIEW: inside a "sequence" group, whose frame carries the heading. */
   inSequence?: boolean;
-}> = ({ screen, onResolved, onAttempt, inSequence = false }) => {
-  const extra = screen as typeof screen & { cue?: { text: string; lang?: string } | null; role?: RoleFacts | null };
+  /**
+   * PREVIEW: a scored checkpoint item (as ChoiceBlock and ReorderView already do): one answer only.
+   * It resolves on the first submission, shows the feedback without "Try again" and stays locked.
+   */
+  singleAttempt?: boolean;
+}> = ({ screen, onResolved, onAttempt, inSequence = false, singleAttempt = false }) => {
+  const extra = screen as typeof screen & { cue?: { text: string; lang?: string; image?: LcImage | null } | null; role?: RoleFacts | null };
   const t = useTranslations('lesson.answer');
   const tp = useTranslations('lessonPreview');
   const { play, autoplay } = useLessonAudio();
@@ -83,10 +96,14 @@ export const AnswerScreenPlus: React.FC<{
     const trimmed = answer.trim();
     if (!trimmed) return;
     attempts.current += 1;
-    const outcome = classifyAnswer(trimmed, screen, { contractionSensitive: screen.contraction_sensitive === true, language });
+    // PREVIEW (owner decision 29 Nov 2026): a bare "Yes, I'm." is rejected before the matcher expands it.
+    const guard = shortAnswerGuard(trimmed);
+    const outcome: AnswerResult = guard
+      ? { result: 'near_miss', index: -1, feedback: tp('shortAnswerFull', { full: guard.full }), slots: {} }
+      : classifyAnswer(trimmed, screen, { contractionSensitive: screen.contraction_sensitive === true, language });
     setAttempt({ answer: trimmed, via, outcome });
     onAttempt?.(via, outcome.result === 'accepted');
-    if (outcome.result === 'accepted' || attempts.current >= ATTEMPTS_BEFORE_CONTINUE) {
+    if (singleAttempt || outcome.result === 'accepted' || attempts.current >= ATTEMPTS_BEFORE_CONTINUE) {
       resolve(outcome.result === 'accepted' && attempts.current === 1);
     }
   };
@@ -148,13 +165,19 @@ export const AnswerScreenPlus: React.FC<{
               <p className="text-sm font-medium text-muted-foreground">{t('listenThenType')}</p>
             </Card>
           )}
-          <p dir="auto" className="text-lg font-semibold text-foreground">
+          <p dir="auto" className="whitespace-pre-line text-lg font-semibold text-foreground">
             <RichText text={screen.prompt} />
           </p>
-          {/* PREVIEW: the cue to recall, large and on its own. */}
+          {/* PREVIEW: the cue to recall, large and on its own (with its optional decorative picture). */}
           {extra.cue && (
-            <Card className="py-6 text-center">
-              <p {...contentProps(extra.cue.lang ?? null)} data-cue="" className="text-4xl font-extrabold text-foreground">
+            <Card className="flex items-center justify-center gap-4 py-6 text-center">
+              <Thumbnail image={extra.cue.image} decorative />
+              <p
+                {...contentProps(extra.cue.lang ?? null)}
+                data-cue=""
+                // A fact card cue ("Name: Leo\nRole: Student", A1-C02) keeps its lines and a smaller size.
+                className={cn('whitespace-pre-line font-extrabold text-foreground', extra.cue.text.includes('\n') || extra.cue.text.length > 14 ? 'text-2xl' : 'text-4xl')}
+              >
                 {extra.cue.text}
               </p>
             </Card>
@@ -202,7 +225,7 @@ export const AnswerScreenPlus: React.FC<{
             </p>
           )}
           <Feedback tone={accepted ? 'correct' : 'retry'} message={feedbackMessage}>
-            {!accepted && (
+            {!accepted && !singleAttempt && (
               <button type="button" onClick={() => setAttempt(null)} className="mt-2 block text-sm font-semibold text-warning-ink underline underline-offset-2">
                 {t('tryAgain')}
               </button>

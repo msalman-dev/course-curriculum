@@ -1,0 +1,289 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C02-L02",
+  "chapter_id": "A1-C02",
+  "position": 2,
+  "kind": "lesson",
+  "title": "Your City and Language",
+  "learner_promise": "Learn to say where you live and what language you speak.",
+  "micro_objective": "Say I live in + place and I speak + language in a short personal exchange.",
+  "estimated_minutes": 8,
+  "support_range": ["S0", "S3"],
+  "target_language": {
+    "core": ["I live in...", "I speak...", "city", "language"],
+    "exposure": []
+  },
+  "recycled_language": ["Where are you from?", "I'm from...", "I am from...", "Nice!"],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You can say where you live and what language you speak.",
+    "recap": ["I live in...", "I speak..."],
+    "next_preview": "Next: ask back and talk about another person.",
+    "cta": "Continue to Lesson 3"
+  },
+  "screens": [
+    {
+      "id": "A1-C02-L02-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "eyebrow": "Chapter 2 · Lesson 2",
+      "title": "Your City and Language",
+      "subtitle": "Learn to say where you live and what language you speak.",
+      "image": {
+        "id": "a1-c02-l02-s01-hero",
+        "aspect": "3:2",
+        "brief": "Maya and Leo chatting beside a simple world map display with small visual hints of a city skyline and speech symbols. Use the approved Maya and Leo character references. No text in the image.",
+        "characters": ["maya", "leo"]
+      },
+      "features": ["Say where you live", "Say a language you speak", "Build a short personal profile"]
+    },
+    {
+      "id": "A1-C02-L02-S02",
+      "type": "dialogue",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "More about Maya and Leo",
+      "instruction": "Listen to Maya and Leo.",
+      "lines": [
+        {
+          "speaker": "maya",
+          "text": "I'm from Egypt. I live in Cairo. I speak Arabic.",
+          "audio": {"text": "I'm from Egypt. I live in Cairo. I speak Arabic.", "speaker": "maya"},
+          "highlight": ["I live in Cairo.", "I speak Arabic."]
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm from Brazil. I live in Rio. I speak Portuguese.",
+          "audio": {"text": "I'm from Brazil. I live in Rio. I speak Portuguese.", "speaker": "leo"},
+          "highlight": ["I live in Rio.", "I speak Portuguese."]
+        }
+      ]
+    },
+    {
+      "id": "A1-C02-L02-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What do you hear?",
+      "stimulus": {"audio": {"text": "I live in Rio.", "speaker": "leo"}},
+      "options": [
+        {"text": "I live in Rio.", "correct": true, "feedback": "Yes. You heard **I live in Rio.**"},
+        {"text": "I'm from Brazil.", "correct": false, "feedback": "The speaker says **I live in Rio.**"},
+        {"text": "I speak Portuguese.", "correct": false, "feedback": "The speaker says **I live in Rio.**"}
+      ],
+      "transcript_after": true,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C02-L02-S04",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say where you live",
+      "target": {"text": "I live in Cairo.", "audio": {"text": "I live in Cairo.", "speaker": "maya"}},
+      "meaning": "Use I live in... to say your city or another place where you live.",
+      "example": {"text": "I live in Rio.", "audio": {"text": "I live in Rio.", "speaker": "leo"}},
+      "note": "Change the place to make the sentence true for you.",
+      "image": {
+        "id": "a1-c02-l02-s04-live-in",
+        "aspect": "1:1",
+        "brief": "Maya standing in front of a simple modern city skyline, smiling naturally as if talking about where she lives. Use the approved Maya character reference. No text in the image.",
+        "characters": ["maya"]
+      }
+    },
+    {
+      "id": "A1-C02-L02-S05",
+      "type": "language_card",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Say a language you speak",
+      "target": {"text": "I speak Arabic.", "audio": {"text": "I speak Arabic.", "speaker": "maya"}},
+      "meaning": "Use I speak... and add a language.",
+      "example": {"text": "I speak Portuguese.", "audio": {"text": "I speak Portuguese.", "speaker": "leo"}},
+      "note": "Change the language to make the sentence true for you.",
+      "image": {
+        "id": "a1-c02-l02-s05-speak-language",
+        "aspect": "1:1",
+        "brief": "Maya speaking in a friendly way with simple abstract conversation symbols in the background, suggesting language and communication. Use the approved Maya character reference. No text in the image.",
+        "characters": ["maya"]
+      }
+    },
+    {
+      "id": "A1-C02-L02-S06",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which one is a language?",
+      "options": [
+        {"text": "Arabic", "correct": true, "feedback": "Right. Arabic is a language."},
+        {"text": "Cairo", "correct": false, "feedback": "Cairo is a city. Arabic is a language."},
+        {"text": "Egypt", "correct": false, "feedback": "Egypt is a country. Arabic is a language."}
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C02-L02-S07",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the sentence in order.",
+      "mode": "words",
+      "items": ["Cairo.", "in", "live", "I"],
+      "correct_orders": [["I", "live", "in", "Cairo."]],
+      "feedback_correct": "Yes. **I live in Cairo.**",
+      "feedback_incorrect": "Start with **I live** and try again."
+    },
+    {
+      "id": "A1-C02-L02-S08",
+      "type": "pronunciation",
+      "activity_type": "AT-26",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "instruction": "Say the sentence out loud.",
+      "model": {"text": "I speak Arabic.", "audio": {"text": "I speak Arabic.", "speaker": "maya"}},
+      "focus": {"kind": "stress", "marked_text": "I speak **ARABIC**."},
+      "tip": "Stress the language: **Arabic**.",
+      "record": true,
+      "accepted": ["I speak Arabic."],
+      "feedback_clear": "Clear. Your sentence was easy to understand.",
+      "near_misses": [
+        {"pattern": "I Arabic.", "feedback": "Add **speak**: **I speak Arabic.**"},
+        {"pattern": "Speak Arabic.", "feedback": "Add **I**: **I speak Arabic.**"}
+      ],
+      "feedback_no_match": "Try again: **I speak Arabic.**"
+    },
+    {
+      "id": "A1-C02-L02-S09",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say where you live",
+      "situation": "Tell Maya where you live.",
+      "partner": {"audio": {"text": "I live in Cairo.", "speaker": "maya"}},
+      "prompt": "Now say where you live.",
+      "support": {"kind": "frame", "text": "I live in ___."},
+      "secondary_text": "Use your real city or another place.",
+      "accepted": ["I live in {place}."],
+      "near_misses": [
+        {"pattern": "{place}.", "feedback": "Use the full sentence: **I live in Cairo.**"},
+        {"pattern": "I live {place}.", "feedback": "Add **in**: **I live in Cairo.**"}
+      ],
+      "feedback_success": "Great. You said where you live.",
+      "feedback_no_match": "Use **I live in...** and add a place: **I live in Cairo.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C02-L02-S10",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say a language you speak",
+      "situation": "Tell Leo a language you speak.",
+      "partner": {"audio": {"text": "I speak Portuguese.", "speaker": "leo"}},
+      "prompt": "Now say a language you speak.",
+      "support": {"kind": "frame", "text": "I speak ___."},
+      "secondary_text": "Use your real language, or choose one.",
+      "accepted": ["I speak {language}."],
+      "near_misses": [
+        {"pattern": "{language}.", "feedback": "Use the full sentence: **I speak Arabic.**"},
+        {"pattern": "I {language}.", "feedback": "Add **speak**: **I speak Arabic.**"}
+      ],
+      "feedback_success": "Great. You said a language you speak.",
+      "feedback_no_match": "Use **I speak...** and add a language: **I speak Arabic.**",
+      "allow_retry": true,
+      "text_fallback": true
+    },
+    {
+      "id": "A1-C02-L02-S11",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Build your profile",
+      "situation": "You and Leo share a little more about yourselves.",
+      "goal": "Say where you live and one language you speak.",
+      "phrase_bank": ["I live in...", "I speak..."],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "I'm from Brazil. I live in Rio.",
+          "audio": {"text": "I'm from Brazil. I live in Rio.", "speaker": "leo"}
+        },
+        {
+          "learner": {
+            "move": "say where you live",
+            "required": true,
+            "accepted": ["I live in {place}.", "(I'm|I am) from {place}. I live in {place}."],
+            "near_misses": [
+              {"pattern": "{place}.", "feedback": "Use the full sentence: **I live in Cairo.**"},
+              {"pattern": "I live {place}.", "feedback": "Add **in**: **I live in Cairo.**"}
+            ],
+            "feedback_no_match": "Say where you live: **I live in Cairo.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "{learner_place}? Nice! I speak Portuguese.",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "say a language you speak",
+            "required": true,
+            "accepted": ["I speak {language}."],
+            "near_misses": [
+              {"pattern": "{language}.", "feedback": "Use the full sentence: **I speak Arabic.**"},
+              {"pattern": "I {language}.", "feedback": "Add **speak**: **I speak Arabic.**"}
+            ],
+            "feedback_no_match": "Say a language you speak: **I speak Arabic.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice!",
+          "audio": {"text": "Nice!", "speaker": "leo"}
+        }
+      ],
+      "feedback_success": "Great. You said where you live and a language you speak.",
+      "text_fallback": true,
+      "allow_retry": true
+    }
+  ]
+}

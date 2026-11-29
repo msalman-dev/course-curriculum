@@ -1,0 +1,109 @@
+{
+  "status": "proposed design, validate against implementation; no scores",
+  "screens": [
+    {
+      "id": "A1-C01-L03-S13",
+      "type": "pattern_explorer",
+      "title": "Change the friend",
+      "models": [
+        {
+          "id": "leo",
+          "facts": {
+            "Friend": "Leo"
+          },
+          "text": "This is my friend, Leo.",
+          "highlight": [
+            "Leo"
+          ],
+          "meaning": "هذا صديقي ليو.",
+          "audio": {
+            "text": "This is my friend, Leo.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "id": "mia",
+          "facts": {
+            "Friend": "Mia"
+          },
+          "text": "This is my friend, Mia.",
+          "highlight": [
+            "Mia"
+          ],
+          "meaning": "هذه صديقتي ميا.",
+          "audio": {
+            "text": "This is my friend, Mia.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Name only",
+          "text": "This is Mia.",
+          "audio": {
+            "text": "This is Mia.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "label": "Name + relationship",
+          "text": "This is my friend, Mia.",
+          "audio": {
+            "text": "This is my friend, Mia.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C01-L06-S08",
+      "type": "pattern_explorer",
+      "title": "The right name first",
+      "models": [
+        {
+          "id": "mia",
+          "facts": {
+            "Right name": "Mia",
+            "Wrong name": "Nora"
+          },
+          "text": "My name's Mia, not Nora.",
+          "highlight": [
+            "Mia",
+            "not Nora"
+          ],
+          "audio": {
+            "text": "My name's Mia, not Nora.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "id": "nora",
+          "facts": {
+            "Right name": "Nora",
+            "Wrong name": "Mia"
+          },
+          "text": "My name's Nora, not Mia.",
+          "highlight": [
+            "Nora",
+            "not Mia"
+          ],
+          "audio": {
+            "text": "My name's Nora, not Mia.",
+            "speaker": "nora"
+          }
+        }
+      ],
+      "contrast": [
+        {
+          "label": "Also correct",
+          "text": "I'm Mia, not Nora.",
+          "audio": {
+            "text": "I'm Mia, not Nora.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    }
+  ]
+}

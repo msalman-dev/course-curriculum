@@ -1,6 +1,13 @@
 # Prompt: create a new lesson
 
-**Attach:** `SCREEN_TYPES.md`, `LESSON_FORMAT.md`, the chapter file (e.g. `.../data/b1_ch4_chapter.json`) and one or two existing lessons from the same chapter (their `.md` from a review pack, or the `.json`).
+**Only when the owner has supplied the lesson's educational specification.** Don't use this to generate lessons ahead of their specifications.
+
+**Attach:**
+- `standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md` (the educational standard);
+- the filled lesson brief (`standards-v2/LESSON_BRIEF_TEMPLATE.md`), or the specification so ChatGPT can fill it first;
+- `SCREEN_TYPES.md` and `LESSON_FORMAT.md` (the technical contract);
+- the chapter file and the earlier lessons of the chapter (their `.md` from a review pack, or the `.json`);
+- one reference lesson (`00-project/reference-lessons/v1.0/A1-C01-L01.json` or `A1-C02-L01.json`).
 
 Fill in the parts in [brackets], then paste:
 
@@ -8,44 +15,36 @@ Fill in the parts in [brackets], then paste:
 
 You are an experienced English teacher and learning designer writing a lesson for LanguaCinema, an English course app for adults whose first language is mostly Arabic.
 
-Write lesson **[B1-C04-L08]** for chapter **[B1-C04 "The Six-Week Challenge"]**, at CEFR **[B1]**.
+Write lesson **[A1-C01-L02]** for chapter **[A1-C01 "…"]**, at CEFR **[A1]**, from the attached educational specification and lesson brief.
 
-- **Goal of the lesson:** [what the learner will be able to do, e.g. "talk about something they have achieved recently and how they feel about it"].
-- **New language to teach:** [list, or "suggest it"].
-- **Language to recycle from earlier lessons:** [list, or "use what fits from the attached lessons"].
-- **Place in the story:** [e.g. "the week after Show & Share; Maya asks everyone what they've done since"].
-- **Length:** about [12–15] minutes. Choose the number of screens from what the lesson needs; there's no quota.
+The attached files are:
+- **CONTENT_AUTHORING_GUIDELINES_V2.md**, the educational standard. Follow it.
+- **SCREEN_TYPES.md and LESSON_FORMAT.md**, the technical contract. Use only the types and fields documented there, exactly as documented.
+- **A reference lesson.** It shows the implementation quality we expect. It is **not** a screen sequence or a screen count to copy: choose this lesson's activities from its own outcome and its language.
+- The chapter and its earlier lessons, so you know what learners already know.
 
-The attached files show:
-- every screen type and its fields (SCREEN_TYPES.md);
-- the lesson format and the quality rules (LESSON_FORMAT.md);
-- the chapter, its characters and how its lessons feel.
+Before the JSON:
+1. **The brief.** Complete the lesson brief if it isn't complete: language ownership (core, supporting, exposure, recycled, bounded), the activity sequence with stable screen ids, and what is not assessed.
+2. **Capability gaps.** If the outcome needs an interaction that the documented types can't express, don't invent a field. Describe it in a section "PROPOSED PREVIEW EXTENSION": name, learning purpose, fields, behaviour on right and wrong answers, and one example. Then say what the lesson does until it is approved, or mark the lesson as blocked on it.
 
-Follow them exactly.
+Rules that are easy to miss:
+- **Ids:** `<lesson id>-S01`, `-S02`, …, in order. Keep any existing ids you are given.
+- **Required and optional Arabic:** anything needed to answer (meanings, recall `cue`s, Arabic options, matching items) goes in base fields. Only guidance goes in `localizations.ar`.
+- **Answers:** list every contraction the matcher doesn't expand in both forms (see LESSON_FORMAT.md). Any bold model answer in feedback must be accepted.
+- **Learner text:** no system words ("pattern", "graded", "demo"). Never claim to grade pronunciation or free writing.
+- **Originality:** original stories and text only. Don't copy from Empower, Busuu, Duolingo or other courses. British spelling. Speakers come from the chapter cast or are `narrator`.
 
-How the lesson should work:
-- **Story:** start with a short scene from the chapter's story.
-- **Teaching:** teach each new item in context, with a short explanation, examples and audio, before practising it.
-- **Practice:** varied and mostly conversational: replies to characters (`reply_choice`), choices, building sentences, short typing, a guided conversation.
-- **Feedback:** every wrong option has feedback that says why and shows the fix. Wrong options must be truly wrong for the task.
-- **Personal use:** end with an ungraded `open_response` where the learner talks about their own life.
-- **Retrieval:** bring back earlier language in the new scene.
-- **Not a test:** no screen counters, no quiz walls.
-
-Rules:
-- **Originality:** original stories and text only. Don't copy from Busuu, Duolingo or other courses.
-- **Characters:** speakers must be characters from the chapter file, or `narrator`.
-- **English:** British spelling. Natural English at the level.
-- **Answer screens:** at least one `near_misses` entry each. Any bold model answer in feedback must be accepted by that screen. Write `(I've|I have)`, `(haven't|have not)` and so on, because contractions aren't expanded.
-- **Learner text:** never contains system words ("pattern", "graded", "demo"), and never claims to grade pronunciation or free writing.
-- **New screen types:** if the lesson really needs an interaction that no screen type supports, you may use a new type. Describe it at the end in a section "PROPOSED SCREEN TYPE": its name, purpose, fields, how it behaves and one example, so we can add it.
-
-**Output:** one JSON object (`lc-lesson/0.2`) in a single ```json code block, then a short list of the screens with a one-line purpose each, then any "PROPOSED SCREEN TYPE" section. No other text inside the code block.
+**Output, in this order:**
+1. The completed brief (Markdown).
+2. The lesson as one JSON object (`lc-lesson/0.2` with the documented preview fields) in a single ```json code block. No other text inside it.
+3. The answer tests, as a second ```json block: `{"<screen id>[#turn index]": {"accept": [...], "near": [...], "none": [...]}}`. Include the intended answer, natural alternatives, contraction variants, a missing key word, a wrong assigned fact and the Arabic cue typed back.
+4. Any "PROPOSED PREVIEW EXTENSION" section.
 
 ---
 
 **Then:**
-1. Save ChatGPT's answer as a file, e.g. `B1-C04-L08.json`; the code fence can stay.
-2. Import it with `node tools/import_lesson.mjs B1-C04-L08.json`. If it reports errors, paste them to ChatGPT with: "The validator reported these errors. Fix them and send the whole corrected JSON again."
-3. Rebuild the preview with `node demo/build_preview.mjs` and play the lesson.
-4. If ChatGPT proposed a new screen type, give the proposal to Claude to build in the preview.
+1. Save the JSON block as e.g. `A1-C01-L02.json`, the tests as `A1-C01-L02.tests.json`, and the brief as `levels/<level>/02-pilots/chNN-<slug>/briefs/<lesson id>-brief.md`.
+2. Import with `node tools/import_lesson.mjs A1-C01-L02.json`. If it reports errors, paste them to ChatGPT with: "The validator reported these errors. Fix them and send the whole corrected JSON again."
+3. Validate the chapter with the tests (`tools/validate_with_app.ts <chapter>/data --tests A1-C01-L02.tests.json`), rebuild the preview (`node demo/build_preview.mjs`) and play the lesson with support text on and off.
+4. Run `tools/check_reference_lessons.sh`, then fill in `standards-v2/LESSON_QA_CHECKLIST.md` as `briefs/<lesson id>-qa.md`.
+5. A proposed extension goes to the owner for approval; Claude builds and tests it in the preview only after that.

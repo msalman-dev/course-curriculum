@@ -1,0 +1,184 @@
+PASS  L05-S02 stable parent id on stage
+PASS  L05-S02 no audio plays by itself on arrival
+PASS  L05-S02 three segments, later ones disabled at first
+PASS  L05-S02 segment accessible name
+PASS  L05-S02 footer says Next scene, no Back on scene 1
+PASS  L05-S02 scene morning: label and required cue shown
+PASS  L05-S02 scene morning: picture is the mapped asset
+PASS  L05-S02 scene morning line 1 plays its own text
+PASS  L05-S02 scene morning line 2 plays its own text
+PASS  L05-S02 scene morning: footer still Next scene (screen not left)
+PASS  L05-S02 scene afternoon: label and required cue shown
+PASS  L05-S02 scene afternoon: picture is the mapped asset
+PASS  L05-S02 scene afternoon line 1 plays its own text
+PASS  L05-S02 scene afternoon line 2 plays its own text
+PASS  L05-S02 scene afternoon: footer still Next scene (screen not left)
+PASS  L05-S02 scene evening: label and required cue shown
+PASS  L05-S02 scene evening: picture is the mapped asset
+PASS  L05-S02 scene evening line 1 plays its own text
+PASS  L05-S02 scene evening line 2 plays its own text
+PASS  L05-S02 last scene: footer is the screen CTA and enabled
+PASS  L05-S02 Back returns to the previous scene
+PASS  L05-S02 a visited segment jumps back
+PASS  L05-S02 changing scene stops the audio (no overlap, scene not continued) — ["Good morning, Leo."]
+PASS  L05-S02 visiting scenes records no answer
+PASS  L05-S02 Continue leads to the next screen (S03 set)
+PASS  L05-S02 320px/support off/pictures off, scene morning: label and required cue shown
+PASS  L05-S02 scene morning: optional Arabic label hidden with support off
+PASS  L05-S02 scene morning: compact fallback, no picture, no empty frame
+PASS  L05-S02 scene morning: no horizontal scroll at 320 px
+PASS  L05-S02 scene morning: last line reachable above the footer at 320 px
+PASS  L05-S02 320px/support off/pictures off, scene afternoon: label and required cue shown
+PASS  L05-S02 scene afternoon: optional Arabic label hidden with support off
+PASS  L05-S02 scene afternoon: compact fallback, no picture, no empty frame
+PASS  L05-S02 scene afternoon: no horizontal scroll at 320 px
+PASS  L05-S02 scene afternoon: last line reachable above the footer at 320 px
+PASS  L05-S02 320px/support off/pictures off, scene evening: label and required cue shown
+PASS  L05-S02 scene evening: optional Arabic label hidden with support off
+PASS  L05-S02 scene evening: compact fallback, no picture, no empty frame
+PASS  L05-S02 scene evening: no horizontal scroll at 320 px
+PASS  L05-S02 scene evening: last line reachable above the footer at 320 px
+PASS  L05-S02 320px: Continue fully on screen
+PASS  L05-S02 last scene: Continue enabled
+PASS  L06-S02 320px/support off/pictures off, scene wrong-name: label shown
+PASS  L06-S02 scene wrong-name: optional Arabic label hidden with support off
+PASS  L06-S02 scene wrong-name: name card shows "Nora" as text
+PASS  L06-S02 scene wrong-name: fact Right name: Mia shown (support off)
+PASS  L06-S02 scene wrong-name: compact fallback, no picture, no empty frame
+PASS  L06-S02 scene wrong-name: no horizontal scroll at 320 px
+PASS  L06-S02 scene wrong-name: last line reachable above the footer at 320 px
+PASS  L06-S02 320px/support off/pictures off, scene right-name: label shown
+PASS  L06-S02 scene right-name: optional Arabic label hidden with support off
+PASS  L06-S02 scene right-name: name card shows "Mia" as text
+PASS  L06-S02 scene right-name: compact fallback, no picture, no empty frame
+PASS  L06-S02 scene right-name: no horizontal scroll at 320 px
+PASS  L06-S02 scene right-name: last line reachable above the footer at 320 px
+PASS  L06-S02 320px: Continue fully on screen
+PASS  L06-S02 last scene: Continue enabled
+PASS  L03-S13 (support ar): Continue waits until every model is tried
+PASS  L03-S13 (support ar): no audio by itself
+PASS  L03-S13 (support ar): cards are a radio group
+PASS  L03-S13 (support ar) model leo: shows its authored sentence
+PASS  L03-S13 (support ar) model leo: card checked
+PASS  L03-S13 (support ar) model leo: marks are the facts' parts — Leo
+PASS  L03-S13 (support ar) model leo: each mark is labelled in words
+PASS  L03-S13 (support ar) model leo: required meaning shown
+PASS  L03-S13 (support ar) model leo: audio plays this model
+PASS  L03-S13 (support ar) after 1 of 2: Continue still waits, hint shown
+PASS  L03-S13 (support ar) model mia: shows its authored sentence
+PASS  L03-S13 (support ar) model mia: card checked
+PASS  L03-S13 (support ar) model mia: marks are the facts' parts — Mia
+PASS  L03-S13 (support ar) model mia: each mark is labelled in words
+PASS  L03-S13 (support ar) model mia: required meaning shown
+PASS  L03-S13 (support ar) model mia: audio plays this model
+PASS  L03-S13 (support ar): Continue unlocked after every model
+PASS  L03-S13 (support ar): contrast "Name only" with "This is Mia."
+PASS  L03-S13 (support ar): contrast Arabic label shown
+PASS  L03-S13 (support ar): contrast "Name + relationship" with "This is my friend, Mia."
+PASS  L03-S13 (support ar): contrast Arabic label shown
+PASS  L03-S13 (support ar): switching model stops its audio
+PASS  L03-S13 (support ar): no horizontal scroll
+PASS  L03-S13 (support ar): choosing models records no answer
+PASS  L03-S13 (support off): Continue waits until every model is tried
+PASS  L03-S13 (support off): no audio by itself
+PASS  L03-S13 (support off): cards are a radio group
+PASS  L03-S13 (support off) model leo: shows its authored sentence
+PASS  L03-S13 (support off) model leo: card checked
+PASS  L03-S13 (support off) model leo: marks are the facts' parts — Leo
+PASS  L03-S13 (support off) model leo: each mark is labelled in words
+PASS  L03-S13 (support off) model leo: required meaning shown
+PASS  L03-S13 (support off) model leo: audio plays this model
+PASS  L03-S13 (support off) after 1 of 2: Continue still waits, hint shown
+PASS  L03-S13 (support off) model mia: shows its authored sentence
+PASS  L03-S13 (support off) model mia: card checked
+PASS  L03-S13 (support off) model mia: marks are the facts' parts — Mia
+PASS  L03-S13 (support off) model mia: each mark is labelled in words
+PASS  L03-S13 (support off) model mia: required meaning shown
+PASS  L03-S13 (support off) model mia: audio plays this model
+PASS  L03-S13 (support off): Continue unlocked after every model
+PASS  L03-S13 (support off): contrast "Name only" with "This is Mia."
+PASS  L03-S13 (support off): contrast Arabic label hidden
+PASS  L03-S13 (support off): contrast "Name + relationship" with "This is my friend, Mia."
+PASS  L03-S13 (support off): contrast Arabic label hidden
+PASS  L03-S13 (support off): switching model stops its audio
+PASS  L03-S13 (support off): no horizontal scroll
+PASS  L03-S13 (support off): choosing models records no answer
+PASS  L06-S08 (support ar): Continue waits until every model is tried
+PASS  L06-S08 (support ar): no audio by itself
+PASS  L06-S08 (support ar): cards are a radio group
+PASS  L06-S08 (support ar) model mia: shows its authored sentence
+PASS  L06-S08 (support ar) model mia: card checked
+PASS  L06-S08 (support ar) model mia: marks are the facts' parts — Mia|not Nora
+PASS  L06-S08 (support ar) model mia: each mark is labelled in words
+PASS  L06-S08 (support ar) model mia: audio plays this model
+PASS  L06-S08 (support ar) after 1 of 2: Continue still waits, hint shown
+PASS  L06-S08 (support ar) model nora: shows its authored sentence
+PASS  L06-S08 (support ar) model nora: card checked
+PASS  L06-S08 (support ar) model nora: marks are the facts' parts — Nora|not Mia
+PASS  L06-S08 (support ar) model nora: each mark is labelled in words
+PASS  L06-S08 (support ar) model nora: audio plays this model
+PASS  L06-S08 (support ar): Continue unlocked after every model
+PASS  L06-S08 (support ar): contrast "Also correct" with "I'm Mia, not Nora."
+PASS  L06-S08 (support ar): fact label support text shown
+PASS  L06-S08 (support ar): fact label support text shown
+PASS  L06-S08 (support ar): switching model stops its audio
+PASS  L06-S08 (support ar): no horizontal scroll
+PASS  L06-S08 (support ar): choosing models records no answer
+PASS  L06-S08 (support off): Continue waits until every model is tried
+PASS  L06-S08 (support off): no audio by itself
+PASS  L06-S08 (support off): cards are a radio group
+PASS  L06-S08 (support off) model mia: shows its authored sentence
+PASS  L06-S08 (support off) model mia: card checked
+PASS  L06-S08 (support off) model mia: marks are the facts' parts — Mia|not Nora
+PASS  L06-S08 (support off) model mia: each mark is labelled in words
+PASS  L06-S08 (support off) model mia: audio plays this model
+PASS  L06-S08 (support off) after 1 of 2: Continue still waits, hint shown
+PASS  L06-S08 (support off) model nora: shows its authored sentence
+PASS  L06-S08 (support off) model nora: card checked
+PASS  L06-S08 (support off) model nora: marks are the facts' parts — Nora|not Mia
+PASS  L06-S08 (support off) model nora: each mark is labelled in words
+PASS  L06-S08 (support off) model nora: audio plays this model
+PASS  L06-S08 (support off): Continue unlocked after every model
+PASS  L06-S08 (support off): contrast "Also correct" with "I'm Mia, not Nora."
+PASS  L06-S08 (support off): fact label support text hidden
+PASS  L06-S08 (support off): fact label support text hidden
+PASS  L06-S08 (support off): switching model stops its audio
+PASS  L06-S08 (support off): no horizontal scroll
+PASS  L06-S08 (support off): choosing models records no answer
+PASS  L05 Times of day set: three small same-scene thumbnails
+PASS  L05 set thumbnail is 56–80 px — 64px
+PASS  L05 set at 320 px: no horizontal scroll
+PASS  L05-S09: required Arabic cue shown with support off
+PASS  L05-S09: no English greeting or time word visible before the attempt — Say the greeting 1 of 3 Say the greeting. مساء Tap to speak Type instead
+PASS  L05-S09: cue picture is decorative (empty alt, hidden from screen readers)
+PASS  L05 Times of day set: no thumbnails and no empty frames (pictures off)
+PASS  L05 set at 320 px: no horizontal scroll
+PASS  L05-S09 (pictures off): required Arabic cue shown with support off
+PASS  L05-S09: no English greeting or time word visible before the attempt — Say the greeting 1 of 3 Say the greeting. مساء Tap to speak Type instead
+PASS  L05-S09: no cue picture, text cue only
+PASS  L05-S09: cue picture is the evening scene
+PASS  L05-S09: the accepted answer still resolves the screen
+PASS  L05-S07: cue picture is the morning scene
+PASS  L05-S07: the accepted answer still resolves the screen
+PASS  L05-S08: cue picture is the afternoon scene
+PASS  L05-S08: the accepted answer still resolves the screen
+PASS  L05-S14: both required Arabic meanings shown with support off
+PASS  L05-S14: each line plays its own text
+PASS  L05-S15: Mia’s line is not shown as text before answering
+PASS  L05-S15: a wrong option explains and models the reply
+PASS  L05-S15: correct option accepted; transcript shown after answering
+PASS  L03-S02: one column, a speaker name on every line
+PASS  L03-S02: noticing instruction (not a question) with optional Arabic
+PASS  L03-S02: three-person picture
+PASS  L03-S11: short setup with role card Friend: Mia
+PASS  L03-S11: the old prose rows are gone (You are / Your goal)
+PASS  L03-S11 support off: English setup and role card stay, Arabic goes
+PASS  Regression: a two-speaker dialogue keeps the app’s view
+PASS  L06-S04: two labelled facts (support off)
+PASS  L06-S04: right name and "not Nora" marked in both sentences — Mia|not Nora|Mia|not Nora
+PASS  L06-S04: marks differ in shape, not only colour
+PASS  L06-S04: the rule note is gone
+PASS  L06-S04: no horizontal scroll at 320 px
+PASS  L06-S10: the two facts and the task on separate lines (support off) — ["Your name: Mia.","Written name: Maya.","Write a correction."]
+
+182/182 LX checks passed

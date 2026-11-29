@@ -1,8 +1,12 @@
 # Screen types for LanguaCinema lessons
 
-Generated 2026-11-28 by `tools/build_screen_types_doc.py` (field lists from the app validator and `tools/proposed_lc_extensions.ts`; examples are real screens from the current lessons). Don't edit by hand.
+Generated 2026-11-29 by `tools/build_screen_types_doc.py` (field lists from the app validator and `tools/proposed_lc_extensions.ts`; examples are real screens from the current lessons). Don't edit by hand.
 
 **App** types are in the app's `lc-lesson/0.2` validator. **Proposed** types and fields are additions the preview renders; the owner will add them to the app later. A new type can be proposed when a lesson needs it (see `prompts/review_lesson.md`).
+
+**Status (28 Nov 2026):** the proposed contracts used by the reference lessons (A1-C01-L01 and A1-C02-L01, v1.0 in `00-project/reference-lessons/`) are final for the preview: groups, matching, `localizations`, `cue`, `role`, `highlight`, `lead_first`, notice labels, `recap`, `target_language.supporting` and (owner approval 28 Nov 2026) `role` on `ai_conversation`. **LX Design Audit v1, Batch A (preview, pending review):** `scene_sequence`, `pattern_explorer`, `cue.image`, `language_card.facts`, `role` on `ai_setup`, scenario `localizations`, `instruction` as a localizable field, the preview image adapter (`demo/assets/images/manifest.json`) and the three-speaker dialogue view, with runtime checks (`demo/app/scripts/lx_checks.mjs`). **Checkpoint behaviour in the preview:** every scored item takes one attempt (choice, reorder, and since 28 Nov speaking, text_input and pronunciation), without "Try again"; a targeted retry after "not yet" is practice and never replaces the first-attempt result. **Result wording (owner, 29 Nov 2026):** "Checkpoint passed" / "Checkpoint passed with support" / "Not yet — practise and try a new checkpoint." (never "mastered"), "All assessed tasks correct on the first try." only when everything was right, a breakdown per component, unscored reading and writing apart, items to practise even after a pass, and "Try a new checkpoint" (a fresh attempt; earlier results kept for the session). `ai_conversation` is a scripted role-play: no AI service is used, and learner-facing titles say Role-play or Conversation practice. The standalone preview is the content-development environment; the main-app work is a deferred backlog (`00-project/plans/ENGINE_IMPROVEMENTS_FOR_APP.md`, not a list of features you can use). The other proposed types and fields (`reply_choice`, `open_response`, `word_forms`, `dialogue.listen_first`) render in the preview, but no runtime test covers them yet: check one in the preview for your use before relying on it.
+
+This file is the **technical contract**. The educational standard is `standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md`; the reference lessons show implementation quality, not a screen sequence to copy.
 
 ## Fields every screen has
 
@@ -30,15 +34,15 @@ A group never merges answers: every screen keeps its id and is recorded on its o
 
 - **Target language:** English targets, audio, answers and patterns. Never translated.
 - **Required content:** anything needed to answer, in base fields: Arabic meanings on language cards, recall cues (`cue`), Arabic options, matching items. Always shown.
-- **Optional support (proposed):** `"localizations": {"ar": {"prompt": "استمع واختر."}}` for guidance fields only (title, subtitle, context, situation, goal, prompt, secondary_text, note, explanation, intro). Shown under the English as its own right-to-left line when the learner's support language is Arabic; hidden when it is off. **Support text off must never hide what an answer needs:** the checker requires every Arabic option or matching item to be taught earlier in required content, and `meaning` can't be support text.
+- **Optional support (proposed):** `"localizations": {"ar": {"prompt": "استمع واختر."}}` for guidance fields only (title, subtitle, context, situation, goal, prompt, secondary_text, note, explanation, intro, instruction, label). Inside scenes, models, contrast rows and facts, `label` can have support text too (`"localizations": {"ar": {"label": "الاسم الصحيح"}}`). Shown under the English as its own right-to-left line when the learner's support language is Arabic; hidden when it is off. **Support text off must never hide what an answer needs:** the checker requires every Arabic option or matching item to be taught earlier in required content, and `meaning` can't be support text.
 
 Don't join languages in one string ("English · Arabic"); the checker flags it.
 
 **Audio:** every spoken line is `{text, audio: {text, speaker}}`. The speaker is a character id from the chapter cast, or `narrator`, and the audio text should read the shown text.
 
-**Images:** `{id: "<screen id lowercase>-<slug>", aspect: "3:2"|"1:1", brief: "… No text in the image.", characters: [...]}`. Images are deferred; the brief is for later artwork.
+**Images:** `{id: "<screen id lowercase>-<slug>", aspect: "3:2"|"1:1", brief: "… No text in the image.", characters: [...]}`. The app accepts only `sNN` in an image id, so a screen with a letter (`S07A`) can't carry an image: give a new image-bearing screen a fresh numeric id instead. Images are deferred; the brief is for later artwork, and no task may depend on a missing image. **Preview pictures (LX-04):** `demo/assets/images/manifest.json` maps an image id to a temporary file (status `temporary`); replacing artwork changes that file or mapping, never the lesson. Ids without a file render nothing (owner decision 29 Nov 2026): a decorative picture collapses without leaving space, and its status shows only in the reviewer drawer. A required visual stimulus would need an equivalent text fallback; no lesson has one today. Open the preview with `?images=off` to check every fallback. A mapping may be a native emoji instead of a file (`{"emoji": "🇲🇽"}`, the A1-C02 temporary flags); it is still only a placeholder next to the required text.
 
-**Answer patterns** (`accepted`, `near_misses.pattern`): `(a|b)` for alternatives, `[optional words]`, and slots `{name} {place} {language} {age} {phone} {email}`. Case and punctuation are ignored. The matcher does **not** expand I've, haven't, hasn't or didn't, so write `(I've|I have)`. `[,]` is not allowed, because punctuation is ignored anyway.
+**Answer patterns** (`accepted`, `near_misses.pattern`): `(a|b)` for alternatives, `[optional words]`, and slots `{name} {place} {language} {age} {phone} {email}`. Case and punctuation are ignored. The matcher expands **only** these contractions (on both sides): I'm/im, you're, what's, it's, that's, he's, she's, we're, they're, don't, doesn't, isn't, aren't, can't/cannot. **Short answers (preview guard, owner decision 29 Nov 2026):** because I'm/you're are expanded, the matcher alone would accept "Yes, I'm." for "Yes, I am."; the preview rejects a bare contracted affirmative short answer before matching (`tools/short_answer_guard.ts`: "Yes, I'm.", "Yes, you're.", "Yes, I'm. And you?"), never a full sentence ("Yes, I'm a student.", "No, I'm not."). Answer tests can check it with `guard_reject` / `guard_pass`. Any other one (name's, where's, I've, I'll, haven't, didn't, wasn't, won't, …) must be listed in both forms: `My (name's|name is) {name}`, `(I've|I have)`. `[,]` is not allowed, because punctuation is ignored anyway.
 
 ## Types at a glance
 
@@ -50,7 +54,7 @@ Don't join languages in one string ("English · Arabic"); the checker flags it.
 | `language_card` | App | Teaches one word, phrase or pattern: big target, audio, meaning, example. | no |
 | `phrase_set` | App | A small set of related phrases, each with audio. | no |
 | `comparison` | App | Two forms side by side, to notice a difference; optional quick check. | only with check |
-| `notice` | App | A short rule with examples (grammar noticing); optional quick check. | only with check |
+| `notice` | App | A short rule with examples (grammar noticing); optional quick check. In the preview a highlight made only of punctuation (`["'"]`, `["."]`) is shown in a tinted box; give each mark its own example and name it in the label. | only with check |
 | `pronunciation` | App | Listen and repeat with a stress or sound focus. | yes (if record is true) |
 | `choice` | App | Pick one option: comprehension, listening, natural reply. | yes |
 | `reorder` | App | Tap tiles to build a sentence (or order turns). | yes |
@@ -59,11 +63,13 @@ Don't join languages in one string ("English · Arabic"); the checker flags it.
 | `guided_exchange` | App | A short scripted conversation: character lines and learner turns. | yes |
 | `recap` | App | A short list of what the lesson covered (allowed by the validator; the preview renders it, the app player doesn't yet). | no |
 | `ai_setup` | App | Introduces a scripted conversation scenario (mostly checkpoints). | no |
-| `ai_conversation` | App | Plays the scenario named by scenario_id (scripted; not a live AI). | yes |
+| `ai_conversation` | App | A scripted role-play (learner-facing name: Role-play or Conversation practice). Plays the scenario named by scenario_id: authored turns, accepted answers and deterministic matching; no AI service. | yes |
 | `checkpoint_intro` | App | The cover of a checkpoint lesson. | no |
 | `reply_choice` | Proposed | Reply to a character in conversation; the character reacts to your reply. | yes |
 | `open_response` | Proposed | Personal speaking or writing; never graded. | yes (first submission) |
 | `word_forms` | Proposed | Groups of related forms (e.g. base → past → participle), each with an example. | no |
+| `scene_sequence` | Proposed | Contextual presentation of 1–6 short encounters, one at a time on one screen (LX-01): e.g. the same place in the morning, afternoon and evening. Not scored; no answer. | yes, until every scene has been visited |
+| `pattern_explorer` | Proposed | Guided substitution and contrast (LX-02): choose a fact card to see its fully authored model sentence; optional contrast rows. Not scored; no answer. | yes, until every model has been tried |
 | `matching` | Proposed | Match two lists, e.g. new words to their meanings (recognition, not recall). | yes |
 
 ## `lesson_opening` · App
@@ -189,7 +195,7 @@ A conversation to listen to and read: the main input of a lesson.
 | `lines` | yes, at least 2 | `{speaker, text, audio, highlight?}`. `highlight` bolds parts of the line. |
 | `listen_first` | no (proposed) | true hides the words until the learner has played the conversation or taps "Show the words". |
 
-**In the player:** Chat bubbles, one side per speaker. Play all, or tap a line.
+**In the player:** Chat bubbles, one side per speaker. Play all, or tap a line. In the preview, a dialogue with three or more speakers is shown in one column with an avatar and the name on every line (no field; the rule is the number of speakers). `instruction` can have support text.
 
 Example (`B1-C04-L01-S03`):
 
@@ -254,7 +260,8 @@ Teaches one word, phrase or pattern: big target, audio, meaning, example.
 | `meaning` | yes | Plain, short. For Arabic-speaking learners usually the Arabic meaning: it is required content, never support text. |
 | `example` | no | `{text, audio, highlight? (proposed)}`, ideally from the story. |
 | `note` | no |  |
-| `image` | no |  |
+| `image` | no | In a `set` group it shows as a 56–80 px thumbnail when the preview has the picture, and is left out otherwise. |
+| `facts` | no (proposed, LX audit) | `[{label, value, mark?}]` (1–3): labelled facts shown above the target, e.g. Right name: Mia, Wrong name: Nora. A fact's `mark` (e.g. `"not Nora"`) is marked in the target and example with its own shape (solid, wavy) and named in a legend, never by colour alone. Labels may carry `localizations.ar.label`. Replaces `highlight` on that card. |
 
 **In the player:** Normal and slow audio buttons.
 
@@ -296,7 +303,7 @@ A small set of related phrases, each with audio.
 | Field | Required | Notes |
 |---|---|---|
 | `title` | yes |  |
-| `phrases` | yes, 1–8 | `{text, audio}`. |
+| `phrases` | yes, 1–8 | `{text, audio, meaning? (proposed)}`. `meaning`: the phrase's required meaning (Arabic), shown under it. |
 | `note` | no | Shown below the phrases. |
 | `image` | no |  |
 | `lead_first` | no (proposed) | true: the first phrase is the one to learn (shown large); the others are shown smaller as "Also correct". |
@@ -420,15 +427,19 @@ Example (`B1-C04-L02-S05`):
 
 ## `notice` · App
 
-A short rule with examples (grammar noticing); optional quick check.
+A short rule with examples (grammar noticing); optional quick check. In the preview a highlight made only of punctuation (`["'"]`, `["."]`) is shown in a tinted box; give each mark its own example and name it in the label.
 
 | Field | Required | Notes |
 |---|---|---|
 | `title` | yes |  |
 | `explanation` | yes | One or two sentences. |
-| `examples` | yes, 1–4 | `{text, audio, highlight?, label? (proposed)}`. |
+| `examples` | yes, 1–4 | `{text, audio, highlight?, label? (proposed)}`. A label in Arabic script is shown as the example's meaning under it (required content, e.g. L05-S14); other labels are a small tag above it. |
 | `check` | no | As for comparison. Don't make the answer visible in the examples; an audio stimulus works well. |
-| `image` | no |  |
+| `image` | no | Shown in the preview only when it has the picture (A1-C02); the app's view shows none. |
+| `layout` | no (proposed, A1-C02 review) | `pairs`: examples two by two with an arrow (long name → short name; statement → question). |
+| `facts` | no (proposed, A1-C02 review) | `[{label, meaning?, value}]` shown above the explanation as UI text; with `fact_style: "door"` each is a labelled door (Room A / Room B). |
+
+**In the player:** At most 4 examples (app validator).
 
 Example (`B1-C04-L01-S06`):
 
@@ -565,7 +576,7 @@ Pick one option: comprehension, listening, natural reply.
 | Field | Required | Notes |
 |---|---|---|
 | `prompt` | yes |  |
-| `stimulus` | no | `{audio}` (listening) or `{text}`. |
+| `stimulus` | no | `{audio}` (listening) or `{text}`. In the preview a `\n` in a text stimulus starts a new line (a short card: "Name: Alex\nCity: Ankara"). |
 | `context_lines` | no | Extra lines shown above the options. |
 | `options` | yes, 2–4 | `{text, correct, feedback}`. Feedback on every option says why. |
 | `transcript_after` | no | true shows the audio text after answering. |
@@ -736,8 +747,8 @@ Say (or type) a reply to a character.
 | `situation` | no |  |
 | `partner` | no | `{audio}`: what the character says first. |
 | `prompt` | yes |  |
-| `cue` | no (proposed) | `{text, lang?}`: what to recall, shown large on its own, e.g. `{"text": "البرازيل", "lang": "ar"}` with the prompt "Say it in English." Required content. Must not itself be an accepted answer. |
-| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4), e.g. Name: Leo. See guided_exchange. |
+| `cue` | no (proposed) | `{text, lang?, image?}`: what to recall, shown large on its own (a cue with a line break or over 14 characters, e.g. a fact card "Name: Leo\nRole: Student", is shown smaller, keeping its lines), e.g. `{"text": "البرازيل", "lang": "ar"}` with the prompt "Say it in English." Required content. Must not itself be an accepted answer. `image` (LX audit, LX-04) is an optional small decorative picture beside the text cue (image descriptor; hidden from screen readers; left out when missing). The text cue is always what the learner needs. |
+| `role` | no (proposed) | `{facts: [{label, value}], title?}` (1–4), e.g. Name: Leo. See guided_exchange. |
 | `support` | no |  |
 | `secondary_text` | no |  |
 | `feedback_success` | yes |  |
@@ -818,14 +829,16 @@ A short scripted conversation: character lines and learner turns.
 | `title` | no |  |
 | `situation` | yes | The scene. It sits in a panel that collapses once the learner replies. |
 | `goal` | yes | Don't spell out the answer here. |
-| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4 short facts), e.g. `[{"label": "Country", "value": "Japan"}]`. A role card that stays on screen at every learner turn. Facts only: the checker rejects a card that contains an expected answer. |
+| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4 short facts), e.g. `[{"label": "Country", "value": "Japan"}]`. A role card that stays on screen at every learner turn. Facts only: the checker rejects a card that contains an expected answer. **`title`** (proposed, A1-C02 Batch B): a heading instead of "Your role", e.g. `"Practice card"` with optional `localizations.ar.title` (بطاقة تدريبية), for assigned fictional facts or a card about other people. Nested cards (two visitors) are flattened into labelled rows, e.g. "Nora (she): Teacher", "Nora: country, nationality: Italy, Australian". The same card may also sit on `speaking` and (Batch B) `text_input` screens. |
 | `phrase_bank` | no | Screen-wide phrase chips. |
 | `turns` | yes | Character turn `{speaker, text, audio}` or learner turn `{learner: {move, required, accepted, near_misses, feedback_no_match, branches?, phrases? (proposed)}}`. |
 | `feedback_success` | no | Name the skills shown. |
 | `text_fallback` | no |  |
 | `allow_retry` | no |  |
+| `turns[].learner.instruction` | no (proposed, A1-C02 review) | The task for that turn ("Give your city and ask back."), with optional `localizations.ar.instruction`. Shown in the "Your turn" box for that turn only; never the answer (the checker rejects one that contains an accepted answer), not a hint, not counted as support. Also in scenario turns. `move` stays internal. |
+| `speaker_reveal` | no (proposed, LX-03) | `[{speaker, before, at}]`: the partner is shown as `before` (e.g. "New visitor") in every label and accessible name until the line at turn index `at` (their introduction) displays. Nothing before it may contain the name: title, situation, goal, earlier lines or feedback (the checker enforces this). Voices and answers are unchanged. |
 
-**In the player:** Hint after a miss; "Skip this line" after 2 misses.
+**In the player:** Hint after a miss; "Skip this line" after 2 misses. Narrator lines are shown as a scene divider, not a character bubble.
 
 Example (`B1-C04-L01-S12`):
 
@@ -975,6 +988,9 @@ Introduces a scripted conversation scenario (mostly checkpoints).
 | `title` | yes |  |
 | `scenario_id` | yes | Id in the lesson's `ai_scenarios`, e.g. B1-C04-AI-01. |
 | `useful_language` | yes (may be empty) |  |
+| `role` | no (proposed, LX audit) | `{facts: [{label, value}]}`, the role card of the role-play that follows. With a role card (or a scenario `speaker_reveal`) the setup is short: title, the scenario's `goal`, who you talk to (hidden partners under their "before" label), the card, and the useful language behind "What can I say?", closed by default. |
+
+**In the player:** A scenario may carry (proposed) `localizations.ar.goal` / `.situation`; `speaker_reveal` (as on guided_exchange; the header and setup list the partner under the alias until the introduction); and `dividers: [{at, label, localizations?}]`, which label a narrator line as a scene change (e.g. "Later" / لاحقًا).
 
 Example (`B1-C04-L07-S06`):
 
@@ -995,13 +1011,14 @@ Example (`B1-C04-L07-S06`):
 
 ## `ai_conversation` · App
 
-Plays the scenario named by scenario_id (scripted; not a live AI).
+A scripted role-play (learner-facing name: Role-play or Conversation practice). Plays the scenario named by scenario_id: authored turns, accepted answers and deterministic matching; no AI service.
 
 | Field | Required | Notes |
 |---|---|---|
 | `scenario_id` | yes | The scenario: situation, learner_role, goal, characters, turns, success criteria, rubric. |
+| `role` | no (proposed) | `{facts: [{label, value}]}` (1–4), as on guided_exchange: a role card pinned under the header at every learner turn, e.g. Name: Maya, Friend: Mia. Facts only: the checker rejects a card that contains any accepted answer of the scenario. Approved by the owner 28 Nov 2026. |
 
-**In the player:** Assessed in checkpoints: support used per required turn feeds the can-do score.
+**In the player:** Assessed in checkpoints (scored: true): the first miss shows only "Not quite. Try again."; the second shows the authored feedback (a bold model in it counts as "after model"); "Skip this line" after 3 misses, and a skipped required turn scores 0. Support per required turn feeds the can-do score (3 first try · 2 after retry or hint · 1 after model · 0 skipped). In practice: hint on every miss, skip after 2. The scenario `goal` shows above the conversation but is not pinned; use `role` for facts the learner needs at every turn.
 
 Example (`B1-C04-L07-S07`):
 
@@ -1319,6 +1336,269 @@ Example (`B1-C04-L01-S07`):
 }
 ```
 
+## `scene_sequence` · Proposed
+
+Contextual presentation of 1–6 short encounters, one at a time on one screen (LX-01): e.g. the same place in the morning, afternoon and evening. Not scored; no answer.
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes |  |
+| `scenes` | yes, 1–6 | `{id, label, cue?, image?, badge?, facts?, lines, localizations?}`. `id` is local to the screen (`morning`). `label` and `cue` (`{text, lang}`, required content) are text outside the picture. `badge: {text}` is a name card drawn by the player. `facts` as on language_card. `lines`: 1–6 dialogue lines `{speaker, text, audio, highlight?}`. `localizations.ar.label`: optional support text. |
+
+**In the player:** Footer: "Next scene" and Back; the last scene shows the screen's CTA. Segments at the top jump to visited scenes, never ahead. "Play the scene" or a line's button; audio never autoplays and is never required; changing scene stops it. A missing picture shows a one-line fallback (labels and cues stay). Visiting is not an answer: nothing is scored or recorded.
+
+Example (`A1-C01-L05-S02`):
+
+```json
+{
+ "id": "A1-C01-L05-S02",
+ "type": "scene_sequence",
+ "activity_type": null,
+ "support_level": null,
+ "scored": false,
+ "critical": false,
+ "cta": "Continue",
+ "title": "One day at the centre",
+ "scenes": [
+  {
+   "id": "morning",
+   "label": "Morning",
+   "cue": {
+    "text": "صباح",
+    "lang": "ar"
+   },
+   "image": {
+    "id": "a1-c01-l05-s02-morning",
+    "aspect": "3:2",
+    "brief": "Same community centre in the morning; Maya greets Leo. The time of day shows through the light, not a clock. No text in the image.",
+    "characters": [
+     "maya",
+     "leo"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "Good morning, Leo.",
+     "audio": {
+      "text": "Good morning, Leo.",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "leo",
+     "text": "Good morning, Maya.",
+     "audio": {
+      "text": "Good morning, Maya.",
+      "speaker": "leo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "afternoon",
+   "label": "Afternoon",
+   "cue": {
+    "text": "بعد الظهر",
+    "lang": "ar"
+   },
+   "image": {
+    "id": "a1-c01-l05-s02-afternoon",
+    "aspect": "3:2",
+    "brief": "Same community centre in the afternoon; Alex greets Mia. The time of day shows through the light, not a clock. No text in the image.",
+    "characters": [
+     "alex",
+     "mia"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "alex",
+     "text": "Good afternoon, Mia.",
+     "audio": {
+      "text": "Good afternoon, Mia.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "speaker": "mia",
+     "text": "Good afternoon.",
+     "audio": {
+      "text": "Good afternoon.",
+      "speaker": "mia"
+     }
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "label": "Evening",
+   "cue": {
+    "text": "مساء",
+    "lang": "ar"
+   },
+   "image": {
+    "id": "a1-c01-l05-s02-evening",
+    "aspect": "3:2",
+    "brief": "Same community centre in the evening; Leo greets Alex. The time of day shows through the light, not a clock. No text in the image.",
+    "characters": [
+     "leo",
+     "alex"
+    ]
+   },
+   "lines": [
+    {
+     "speaker": "leo",
+     "text": "Good evening, Alex.",
+     "audio": {
+      "text": "Good evening, Alex.",
+      "speaker": "leo"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Good evening.",
+     "audio": {
+      "text": "Good evening.",
+      "speaker": "alex"
+     }
+    }
+   ]
+  }
+ ],
+ "localizations": {
+  "ar": {
+   "title": "يوم في المركز"
+  }
+ },
+ "authoring_note": "LX Design Audit v1 (Batch A, 28 Nov 2026): situation → scene_sequence (three encounters, one at a time; Continue after all three). Same six lines and audio; the general context paragraph removed."
+}
+```
+
+## `pattern_explorer` · Proposed
+
+Guided substitution and contrast (LX-02): choose a fact card to see its fully authored model sentence; optional contrast rows. Not scored; no answer.
+
+| Field | Required | Notes |
+|---|---|---|
+| `title` | yes |  |
+| `intro` | no | One short line. |
+| `image` | no (A1-C02) | A picture above the cards; leave it out when the facts already give the context. |
+| `layout` | no (A1-C02 review) | `cards` (default) · `profile` (compact name selectors, then the selected person's facts, each with the `lines` whose `fact` names it) · `visitor_card` (one card, a row per model; choosing a row reveals its lines) · `perspective` (both `participants`, the speaker marked "Speaking" and an arrow to the addressee; with 3–4 people or `groups`, the multi-participant form below). |
+| `participants` | perspective only | `[{speaker, facts}]`: the people and their fixed facts, the same for every model (models then need no facts). Two-person form (A1-C02 Batch A): exactly two, each with facts. **Multi-participant form (A1-C02 Batch B, proposed):** 2–4 people, facts optional (up to 4, with required `meaning`s), used when there are more than two people, `groups`, an addressee list or a `referent`. |
+| `groups` | perspective only (Batch B) | `[{id, members, facts?}]`: explicit group membership, 2–4 members who are participants, each person in one group at most; `facts` only if every member genuinely shares them (the checker rejects a group fact that a member contradicts). Drawn as an outlined "Group · مجموعة" box around the members. |
+| `models` | yes, 2–4 | `{id, name?, facts, text + audio | lines, speaker?, addressee?, highlight?, meaning?}`. **Substitution:** one written sentence (`text` + `audio`); every model has the same fact labels, in order. **Profile (A1-C02):** `lines`, 1–4 authored lines `{speaker, text, audio, fact?}` (e.g. a question and its answer; `fact` names the fact label the line expresses, for the profile layout), and an optional card `name`. **Perspective (A1-C02):** `speaker` and `addressee` (cast ids) show who says the model to whom, with an arrow and both names. **Batch B:** `addressee` may be a list (one or more listeners, never the speaker) and `referent` (a list) names who the model is about; each person carries text badges Speaking / Listening / About with their Arabic meanings (يتحدث / يستمع / المتحدث عنه), the referent also a dashed outline, and the screen reader hears "Maya speaks to Alex about Maya and Mia". With a referent, the speaker's own lines must agree: *we* includes the speaker, *you* is the listeners, *they* is two or more others, *he/she* one other, *I* the speaker. Facts are `{label, meaning?, value, mark?}`; `meaning` is the label's required Arabic gloss (e.g. City / مدينة). `highlight`: parts to mark that no fact names. Never generate a model by replacing words; every audio reads its own text. |
+| `contrast` | no, up to 3 | `{label, text, audio, localizations?}`: related sentences side by side, always shown, e.g. Name only / Name + relationship. A model may carry its own `contrast` rows, shown with that model only (e.g. "Also correct: I'm Mia, not Nora." for the Mia card). A row's `localizations.ar.meaning` is an optional Arabic meaning (support text only). |
+| `note` | no | One self-check line, e.g. punctuation. |
+
+**In the player:** Fact cards are a radio group; the chosen model's marks follow its facts (shape and a legend in words). Profile lines show each speaker's avatar and name, with "Play all". Switching models stops audio. Trying every model unlocks Continue; choosing is never an answer and no model appears in later unsupported recall.
+
+Example (`A1-C01-L03-S13`):
+
+```json
+{
+ "id": "A1-C01-L03-S13",
+ "type": "pattern_explorer",
+ "activity_type": "AT-11",
+ "support_level": "S1",
+ "scored": false,
+ "critical": false,
+ "cta": "Continue",
+ "title": "Change the friend",
+ "models": [
+  {
+   "id": "leo",
+   "facts": [
+    {
+     "label": "Friend",
+     "value": "Leo",
+     "mark": "Leo"
+    }
+   ],
+   "text": "This is my friend, Leo.",
+   "meaning": "هذا صديقي ليو.",
+   "audio": {
+    "text": "This is my friend, Leo.",
+    "speaker": "maya"
+   },
+   "contrast": [
+    {
+     "label": "Name only",
+     "text": "This is Leo.",
+     "audio": {
+      "text": "This is Leo.",
+      "speaker": "maya"
+     },
+     "localizations": {
+      "ar": {
+       "label": "الاسم فقط"
+      }
+     }
+    },
+    {
+     "label": "Name + relationship",
+     "text": "This is my friend, Leo.",
+     "audio": {
+      "text": "This is my friend, Leo.",
+      "speaker": "maya"
+     },
+     "localizations": {
+      "ar": {
+       "label": "الاسم وعلاقة الصداقة"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mia",
+   "facts": [
+    {
+     "label": "Friend",
+     "value": "Mia",
+     "mark": "Mia"
+    }
+   ],
+   "text": "This is my friend, Mia.",
+   "meaning": "هذه صديقتي ميا.",
+   "audio": {
+    "text": "This is my friend, Mia.",
+    "speaker": "maya"
+   },
+   "contrast": [
+    {
+     "label": "Name only",
+     "text": "This is Mia.",
+     "audio": {
+      "text": "This is Mia.",
+      "speaker": "maya"
+     },
+     "localizations": {
+      "ar": {
+       "label": "الاسم فقط"
+      }
+     }
+    },
+    {
+     "label": "Name + relationship",
+     "text": "This is my friend, Mia.",
+     "audio": {
+      "text": "This is my friend, Mia.",
+      "speaker": "maya"
+     },
+     "localizations": {
+      "ar": {
+       "label": "الاسم وعلاقة الصداقة"
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "authoring_note": "LX Design Audit v1 (Batch A, 28 Nov 2026): notice → pattern_explorer. Two authored models chosen by Friend cards (explore both to continue) and a name-only / name + relationship contrast. No score. Owner review of LX Batch A (29 Nov 2026): the contrast rows follow the selected friend; each row is written out with its own audio."
+}
+```
+
 ## `matching` · Proposed
 
 Match two lists, e.g. new words to their meanings (recognition, not recall).
@@ -1335,83 +1615,83 @@ Match two lists, e.g. new words to their meanings (recognition, not recall).
 
 **In the player:** Tap one item on each side to pair them (no dragging); tap a paired item to undo. Both columns are shuffled, never in matching order. **Check** grades the whole set as one answer; right pairs lock in. First-try correct only if every pair was right on the first check.
 
-Example (`A1-C02-L01-S29A`):
+Example (`A1-C01-L05-S06`):
 
 ```json
 {
- "id": "A1-C02-L01-S29A",
+ "id": "A1-C01-L05-S06",
  "type": "matching",
  "activity_type": null,
  "support_level": "S1",
  "scored": false,
  "critical": false,
  "cta": "Continue",
- "title": "Match the countries",
- "prompt": "Match each country to its Arabic name. Tap a word to hear it.",
- "localizations": {
-  "ar": {
-   "prompt": "طابِق كل بلد مع اسمه بالعربية. اضغط على الكلمة لتسمعها."
-  }
- },
+ "title": "Match the times",
+ "prompt": "Match each word to its Arabic meaning. Tap a word to hear it.",
  "left": [
   {
-   "id": "egypt",
-   "text": "Egypt",
+   "id": "morning",
+   "text": "morning",
    "audio": {
-    "text": "Egypt",
+    "text": "morning",
     "speaker": "narrator"
    }
   },
   {
-   "id": "brazil",
-   "text": "Brazil",
+   "id": "afternoon",
+   "text": "afternoon",
    "audio": {
-    "text": "Brazil",
+    "text": "afternoon",
     "speaker": "narrator"
    }
   },
   {
-   "id": "japan",
-   "text": "Japan",
+   "id": "evening",
+   "text": "evening",
    "audio": {
-    "text": "Japan",
+    "text": "evening",
     "speaker": "narrator"
    }
   }
  ],
  "right": [
   {
-   "id": "egypt-ar",
-   "text": "مصر",
+   "id": "morning-ar",
+   "text": "صباح",
    "lang": "ar"
   },
   {
-   "id": "brazil-ar",
-   "text": "البرازيل",
+   "id": "afternoon-ar",
+   "text": "بعد الظهر",
    "lang": "ar"
   },
   {
-   "id": "japan-ar",
-   "text": "اليابان",
+   "id": "evening-ar",
+   "text": "مساء",
    "lang": "ar"
   }
  ],
  "pairs": [
   [
-   "egypt",
-   "egypt-ar"
+   "morning",
+   "morning-ar"
   ],
   [
-   "brazil",
-   "brazil-ar"
+   "afternoon",
+   "afternoon-ar"
   ],
   [
-   "japan",
-   "japan-ar"
+   "evening",
+   "evening-ar"
   ]
  ],
- "feedback_success": "All right: Egypt = مصر, Brazil = البرازيل, Japan = اليابان.",
- "feedback_retry": "Some pairs aren’t right yet. Tap a word to hear it, then try those again.",
- "authoring_note": "Engine spec v1 (ENG-04): recognition after the set is presented, before cued recall. Adds recognition; replaces nothing. Valid in Arabic support mode only (the right side is the Arabic meaning)."
+ "feedback_success": "Well done!",
+ "feedback_retry": "Try the remaining pairs.",
+ "authoring_note": "Recognition after the two sets; the spoken recall S07–S09 follows. Meanings are taught in S03–S05.",
+ "localizations": {
+  "ar": {
+   "prompt": "طابِق كل كلمة مع معناها بالعربية. اضغط على الكلمة لتسمعها."
+  }
+ }
 }
 ```

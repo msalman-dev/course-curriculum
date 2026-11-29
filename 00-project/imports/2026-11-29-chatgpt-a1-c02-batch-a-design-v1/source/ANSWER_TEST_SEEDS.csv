@@ -1,0 +1,310 @@
+﻿screen_id,turn,input,expected,test_kind,feedback
+A1-C02-L02-S14,,city,accepted,response,Correct! city.
+A1-C02-L02-S14,,مدينة,near_miss,response,Say it in English.
+A1-C02-L02-S14,,country,near_miss,response,Try city.
+A1-C02-L02-S14,,Blue bananas,no_match,response,The word is city. Say it again.
+A1-C02-L02-S18,,all correct one-to-one pairs,correct,matching,Well done!
+A1-C02-L02-S18,,duplicate right id; missing expected pair,reject malformed,matching,Do not award credit
+A1-C02-L02-S19,,Spain,accepted,response,Correct! Spain.
+A1-C02-L02-S19,,إسبانيا,near_miss,response,Say it in English.
+A1-C02-L02-S19,,Blue bananas,no_match,response,The word is Spain. Say it again.
+A1-C02-L02-S20,,Turkey,accepted,response,Correct! Turkey.
+A1-C02-L02-S20,,تركيا,near_miss,response,Say it in English.
+A1-C02-L02-S20,,Blue bananas,no_match,response,The word is Turkey. Say it again.
+A1-C02-L02-S21,,Mexico,accepted,response,Correct! Mexico.
+A1-C02-L02-S21,,المكسيك,near_miss,response,Say it in English.
+A1-C02-L02-S21,,Blue bananas,no_match,response,The word is Mexico. Say it again.
+A1-C02-L02-S25,,all correct one-to-one pairs,correct,matching,Well done!
+A1-C02-L02-S25,,duplicate right id; missing expected pair,reject malformed,matching,Do not award credit
+A1-C02-L02-S26,,United States,accepted,response,Correct! United States.
+A1-C02-L02-S26,,the United States,accepted,response,Correct! United States.
+A1-C02-L02-S26,,US,accepted,response,Correct! United States.
+A1-C02-L02-S26,,the US,accepted,response,Correct! United States.
+A1-C02-L02-S26,,الولايات المتحدة,near_miss,response,Say it in English.
+A1-C02-L02-S26,,Blue bananas,no_match,response,The word is United States. Say it again.
+A1-C02-L02-S27,,United Kingdom,accepted,response,Correct! United Kingdom.
+A1-C02-L02-S27,,the United Kingdom,accepted,response,Correct! United Kingdom.
+A1-C02-L02-S27,,UK,accepted,response,Correct! United Kingdom.
+A1-C02-L02-S27,,the UK,accepted,response,Correct! United Kingdom.
+A1-C02-L02-S27,,المملكة المتحدة,near_miss,response,Say it in English.
+A1-C02-L02-S27,,Blue bananas,no_match,response,The word is United Kingdom. Say it again.
+A1-C02-L02-S28,,I'm from the UK.,accepted,response,Well done!
+A1-C02-L02-S28,,I am from the United Kingdom.,accepted,response,Well done!
+A1-C02-L02-S28,,I'm from the United Kingdom.,accepted,response,Well done!
+A1-C02-L02-S28,,I am from the UK.,accepted,response,Well done!
+A1-C02-L02-S28,,I'm from UK.,near_miss,response,Use the before UK.
+A1-C02-L02-S28,,I'm from United Kingdom.,near_miss,response,Use the before United Kingdom.
+A1-C02-L02-S28,,Blue bananas,no_match,response,Say: I'm from the UK.
+A1-C02-L02-S29,,Japan,accepted,response,Correct! Japan.
+A1-C02-L02-S29,,اليابان,near_miss,response,Say it in English.
+A1-C02-L02-S29,,Blue bananas,no_match,response,The word is Japan. Say it again.
+A1-C02-L02-S30,,Egypt,accepted,response,Correct! Egypt.
+A1-C02-L02-S30,,مصر,near_miss,response,Say it in English.
+A1-C02-L02-S30,,Blue bananas,no_match,response,The word is Egypt. Say it again.
+A1-C02-L02-S31,,Italy,accepted,response,Correct! Italy.
+A1-C02-L02-S31,,إيطاليا,near_miss,response,Say it in English.
+A1-C02-L02-S31,,Blue bananas,no_match,response,The word is Italy. Say it again.
+A1-C02-L02-S32,,China,accepted,response,Correct! China.
+A1-C02-L02-S32,,الصين,near_miss,response,Say it in English.
+A1-C02-L02-S32,,Blue bananas,no_match,response,The word is China. Say it again.
+A1-C02-L02-S33,,Australia,accepted,response,Correct! Australia.
+A1-C02-L02-S33,,أستراليا,near_miss,response,Say it in English.
+A1-C02-L02-S33,,Blue bananas,no_match,response,The word is Australia. Say it again.
+A1-C02-L02-S34,,Brazil,accepted,response,Correct! Brazil.
+A1-C02-L02-S34,,البرازيل,near_miss,response,Say it in English.
+A1-C02-L02-S34,,Blue bananas,no_match,response,The word is Brazil. Say it again.
+A1-C02-L02-S35,,Spain,incorrect,choice,Listen again. It is Mexico.
+A1-C02-L02-S35,,Mexico,correct,choice,"Yes, Mexico."
+A1-C02-L02-S35,,Turkey,incorrect,choice,Listen again. It is Mexico.
+A1-C02-L02-S36,,Turkey,incorrect,choice,Turkey is the country.
+A1-C02-L02-S36,,Ankara,correct,choice,Yes. Ankara is the city.
+A1-C02-L02-S36,,Alex,incorrect,choice,Alex is the name.
+A1-C02-L02-S37,,I'm from Ankara.,accepted,response,Well done! Check the capital letters and full stop.
+A1-C02-L02-S37,,I am from Ankara.,accepted,response,Well done! Check the capital letters and full stop.
+A1-C02-L02-S37,,I'm from Turkey.,near_miss,response,That is the country. Use the city: Ankara.
+A1-C02-L02-S37,,Ankara,near_miss,response,Use a full sentence.
+A1-C02-L02-S37,,Blue bananas,no_match,response,Write: I'm from Ankara.
+A1-C02-L02-S38,,I'm from Turkey.,accepted,response,Well done! Check the capital letters and full stop.
+A1-C02-L02-S38,,I am from Turkey.,accepted,response,Well done! Check the capital letters and full stop.
+A1-C02-L02-S38,,I'm from Ankara.,near_miss,response,That is the city. Use the country: Turkey.
+A1-C02-L02-S38,,Turkey,near_miss,response,Use a full sentence.
+A1-C02-L02-S38,,Blue bananas,no_match,response,Write: I'm from Turkey.
+A1-C02-L02-S39,2,I'm from Madrid. And you?,accepted,turn,
+A1-C02-L02-S39,2,I am from Madrid. And you?,accepted,turn,
+A1-C02-L02-S39,2,I'm from Madrid. Where are you from?,accepted,turn,
+A1-C02-L02-S39,2,I am from Madrid. Where are you from?,accepted,turn,
+A1-C02-L02-S39,2,I'm from Madrid.,near_miss,turn,Good! Now ask Leo the same question.
+A1-C02-L02-S39,2,I'm from Spain. And you?,near_miss,turn,Good country answer. Give your city this time.
+A1-C02-L02-S39,2,Blue bananas,no_match,turn,Say your city and ask back: I'm from Madrid. And you?
+A1-C02-L02-S39,4,"Nice to meet you, too.",accepted,turn,
+A1-C02-L02-S39,4,Nice to meet you.,accepted,turn,
+A1-C02-L02-S39,4,You too.,accepted,turn,
+A1-C02-L02-S39,4,Nice to meet,near_miss,turn,Finish the expression: Nice to meet you.
+A1-C02-L02-S39,4,Blue bananas,no_match,turn,"Say: Nice to meet you, too."
+A1-C02-L02-S40,,I'm from Cairo.,accepted,response,Good practice!
+A1-C02-L02-S40,,I am from Cairo.,accepted,response,Good practice!
+A1-C02-L02-S40,,I from Cairo.,near_miss,response,Add am or use I’m.
+A1-C02-L02-S40,,Blue bananas,no_match,response,Use: I'm from [place].
+A1-C02-L06-S05,,all correct one-to-one pairs,correct,matching,Well done!
+A1-C02-L06-S05,,duplicate right id; missing expected pair,reject malformed,matching,Do not award credit
+A1-C02-L06-S06,,teacher,accepted,response,Correct! teacher.
+A1-C02-L06-S06,,معلّم / معلّمة,near_miss,response,Say it in English.
+A1-C02-L06-S06,,معلّم,near_miss,response,Say it in English.
+A1-C02-L06-S06,,معلّمة,near_miss,response,Say it in English.
+A1-C02-L06-S06,,student,near_miss,response,Try teacher.
+A1-C02-L06-S06,,Blue bananas,no_match,response,The word is teacher. Say it again.
+A1-C02-L06-S07,,student,accepted,response,Correct! student.
+A1-C02-L06-S07,,طالب / طالبة,near_miss,response,Say it in English.
+A1-C02-L06-S07,,طالب,near_miss,response,Say it in English.
+A1-C02-L06-S07,,طالبة,near_miss,response,Say it in English.
+A1-C02-L06-S07,,teacher,near_miss,response,Try student.
+A1-C02-L06-S07,,Blue bananas,no_match,response,The word is student. Say it again.
+A1-C02-L06-S09,,I'm a teacher.,accepted,response,Well done!
+A1-C02-L06-S09,,I am a teacher.,accepted,response,Well done!
+A1-C02-L06-S09,,I'm teacher.,near_miss,response,Use a before teacher.
+A1-C02-L06-S09,,I'm a student.,near_miss,response,Check your role: teacher.
+A1-C02-L06-S09,,Blue bananas,no_match,response,Say: I'm a teacher.
+A1-C02-L06-S12,,all correct one-to-one pairs,correct,matching,Well done!
+A1-C02-L06-S12,,duplicate right id; missing expected pair,reject malformed,matching,Do not award credit
+A1-C02-L06-S13,,class,accepted,response,Correct! class.
+A1-C02-L06-S13,,فصل دراسي,near_miss,response,Say it in English.
+A1-C02-L06-S13,,person,near_miss,response,Try class.
+A1-C02-L06-S13,,Blue bananas,no_match,response,The word is class. Say it again.
+A1-C02-L06-S14,,person,accepted,response,Correct! person.
+A1-C02-L06-S14,,شخص,near_miss,response,Say it in English.
+A1-C02-L06-S14,,class,near_miss,response,Try person.
+A1-C02-L06-S14,,Blue bananas,no_match,response,The word is person. Say it again.
+A1-C02-L06-S18,,all correct one-to-one pairs,correct,matching,Well done!
+A1-C02-L06-S18,,duplicate right id; missing expected pair,reject malformed,matching,Do not award credit
+A1-C02-L06-S19,,here,accepted,response,Correct! here.
+A1-C02-L06-S19,,هنا,near_miss,response,Say it in English.
+A1-C02-L06-S19,,new,near_miss,response,Try here.
+A1-C02-L06-S19,,Blue bananas,no_match,response,The word is here. Say it again.
+A1-C02-L06-S20,,new,accepted,response,Correct! new.
+A1-C02-L06-S20,,جديد / جديدة,near_miss,response,Say it in English.
+A1-C02-L06-S20,,جديد,near_miss,response,Say it in English.
+A1-C02-L06-S20,,جديدة,near_miss,response,Say it in English.
+A1-C02-L06-S20,,here,near_miss,response,Try new.
+A1-C02-L06-S20,,Blue bananas,no_match,response,The word is new. Say it again.
+A1-C02-L06-S22,,I'm a student.,incorrect,choice,"I refers to Alex, the speaker."
+A1-C02-L06-S22,,You're a student.,correct,choice,Yes. You refers to Maya.
+A1-C02-L06-S22,,You're a teacher.,incorrect,choice,Maya is the student.
+A1-C02-L06-S23,,I'm new here.,accepted,response,Well done!
+A1-C02-L06-S23,,I am new here.,accepted,response,Well done!
+A1-C02-L06-S23,,I'm here.,near_miss,response,Add new.
+A1-C02-L06-S23,,I'm new.,near_miss,response,Add here.
+A1-C02-L06-S23,,Blue bananas,no_match,response,Say: I'm new here.
+A1-C02-L06-S24,,You're a student.,accepted,response,Well done!
+A1-C02-L06-S24,,You are a student.,accepted,response,Well done!
+A1-C02-L06-S24,,I'm a student.,near_miss,response,Use you when speaking to Leo.
+A1-C02-L06-S24,,You're student.,near_miss,response,Use a before student.
+A1-C02-L06-S24,,Blue bananas,no_match,response,Say: You're a student.
+A1-C02-L06-S25,,Student,incorrect,choice,Listen to the last sentence.
+A1-C02-L06-S25,,Teacher,correct,choice,"Yes, a teacher."
+A1-C02-L06-S25,,Name: Mia,incorrect,choice,"Mia is the name, not the role."
+A1-C02-L06-S26,,I'm Leo. I'm a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,I am Leo. I am a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,My name is Leo. I'm a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,My name's Leo. I'm a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,I'm Leo. I am a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,I am Leo. I'm a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,My name is Leo. I am a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,My name's Leo. I am a student.,accepted,response,Well done! Check capitals and full stops.
+A1-C02-L06-S26,,I'm Leo.,near_miss,response,Good. Add your role.
+A1-C02-L06-S26,,I'm a student.,near_miss,response,Good. Add your name.
+A1-C02-L06-S26,,I'm Leo. I'm student.,near_miss,response,Use a before student.
+A1-C02-L06-S26,,Blue bananas,no_match,response,Write: I'm Leo. I'm a student.
+A1-C02-L06-S27,2,I'm Mia. I'm a student.,accepted,turn,
+A1-C02-L06-S27,2,I am Mia. I am a student.,accepted,turn,
+A1-C02-L06-S27,2,My name is Mia. I'm a student.,accepted,turn,
+A1-C02-L06-S27,2,My name's Mia. I'm a student.,accepted,turn,
+A1-C02-L06-S27,2,I'm Mia. I am a student.,accepted,turn,
+A1-C02-L06-S27,2,I am Mia. I'm a student.,accepted,turn,
+A1-C02-L06-S27,2,My name is Mia. I am a student.,accepted,turn,
+A1-C02-L06-S27,2,My name's Mia. I am a student.,accepted,turn,
+A1-C02-L06-S27,2,I'm Mia.,near_miss,turn,Good. Now give your role.
+A1-C02-L06-S27,2,I'm a student.,near_miss,turn,Good. Give your name too.
+A1-C02-L06-S27,2,Blue bananas,no_match,turn,Say: I'm Mia. I'm a student.
+A1-C02-L06-S27,4,I'm new here.,accepted,turn,
+A1-C02-L06-S27,4,I am new here.,accepted,turn,
+A1-C02-L06-S27,4,I'm new.,near_miss,turn,Add here.
+A1-C02-L06-S27,4,Blue bananas,no_match,turn,Say: I'm new here.
+A1-C02-L06-S27,6,"Nice to meet you, too.",accepted,turn,
+A1-C02-L06-S27,6,Nice to meet you.,accepted,turn,
+A1-C02-L06-S27,6,You too.,accepted,turn,
+A1-C02-L06-S27,6,Nice to meet,near_miss,turn,Finish the expression: Nice to meet you.
+A1-C02-L06-S27,6,Blue bananas,no_match,turn,"Say: Nice to meet you, too."
+A1-C02-L03-S17,,right,accepted,response,Correct! right.
+A1-C02-L03-S17,,صحيح,near_miss,response,Say it in English.
+A1-C02-L03-S17,,new,near_miss,response,Try right.
+A1-C02-L03-S17,,Blue bananas,no_match,response,The word is right. Say it again.
+A1-C02-L03-S18,,Are you from Brazil?,correct,choice,Yes. Are comes before you.
+A1-C02-L03-S18,,You're from Brazil.,incorrect,choice,That is a statement.
+A1-C02-L03-S18,,Are I from Brazil?,incorrect,choice,Use you when asking Leo about his origin.
+A1-C02-L03-S19,,Are you a student?,correct,reorder,Well done!
+A1-C02-L03-S19,,student? a you Are,incorrect,reorder,"Start with Are, then you."
+A1-C02-L03-S20,,Are you Alex?,accepted,response,Well done!
+A1-C02-L03-S20,,You are Alex.,near_miss,response,Use the question form: Are you Alex?
+A1-C02-L03-S20,,Am I Alex?,near_miss,response,"Ask about the other person, not yourself."
+A1-C02-L03-S20,,Blue bananas,no_match,response,Ask: Are you Alex?
+A1-C02-L03-S21,,"Yes, I am.",accepted,response,Well done!
+A1-C02-L03-S21,,"Yes, you are.",near_miss,response,Answer about yourself with I.
+A1-C02-L03-S21,,Blue bananas,no_match,response,"Say: Yes, I am."
+A1-C02-L03-S24,,"Yes, I am.",incorrect,choice,The countries are different.
+A1-C02-L03-S24,,"No, I'm not.",correct,choice,"Yes. You are from Italy, not Spain."
+A1-C02-L03-S24,,"No, you aren't.",incorrect,choice,Use I to answer about yourself.
+A1-C02-L03-S25,,"No, I'm from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I am from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I'm not. I'm from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I am not. I am from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I'm not. I am from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I am not. I'm from China.",accepted,response,Well done!
+A1-C02-L03-S25,,"No, I'm not.",near_miss,response,Good. Now give the correct country.
+A1-C02-L03-S25,,"No, I'm from Japan.",near_miss,response,Check your country: China.
+A1-C02-L03-S25,,Blue bananas,no_match,response,"Say: No, I'm from China."
+A1-C02-L03-S26,,"No, I'm a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I am a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I'm not. I'm a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I am not. I am a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I'm not. I am a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I am not. I'm a student.",accepted,response,Well done!
+A1-C02-L03-S26,,"No, I'm not.",near_miss,response,Good. Now give your role.
+A1-C02-L03-S26,,"No, I'm student.",near_miss,response,Use a before student.
+A1-C02-L03-S26,,Blue bananas,no_match,response,"Say: No, I'm a student."
+A1-C02-L03-S29,,"Yes, I am.",incorrect,choice,Maya asks about herself; answer with you.
+A1-C02-L03-S29,,"Yes, you are.",correct,choice,Yes. You refers to Maya.
+A1-C02-L03-S29,,"No, you aren't.",incorrect,choice,The card says Room A.
+A1-C02-L03-S30,,Am I in Room A?,accepted,response,Well done!
+A1-C02-L03-S30,,Are you in Room A?,near_miss,response,Ask about yourself with I.
+A1-C02-L03-S30,,I am in Room A.,near_miss,response,Make a question: Am I in Room A?
+A1-C02-L03-S30,,Blue bananas,no_match,response,Ask: Am I in Room A?
+A1-C02-L03-S31,,You aren't in Room A.,accepted,response,Well done!
+A1-C02-L03-S31,,You're not in Room A.,accepted,response,Well done!
+A1-C02-L03-S31,,You are not in Room A.,accepted,response,Well done!
+A1-C02-L03-S31,,I'm not in Room A.,near_miss,response,Speak to the visitor with you.
+A1-C02-L03-S31,,You're in Room A.,near_miss,response,The visitor is in Room B. Use not.
+A1-C02-L03-S31,,Blue bananas,no_match,response,Say: You aren't in Room A.
+A1-C02-L03-S33,,Brazil,accepted,response,Correct! Brazil.
+A1-C02-L03-S33,,البرازيل,near_miss,response,Say it in English.
+A1-C02-L03-S33,,Blue bananas,no_match,response,The word is Brazil. Say it again.
+A1-C02-L03-S34,,Spain,accepted,response,Correct! Spain.
+A1-C02-L03-S34,,إسبانيا,near_miss,response,Say it in English.
+A1-C02-L03-S34,,Blue bananas,no_match,response,The word is Spain. Say it again.
+A1-C02-L03-S35,,teacher,accepted,response,Correct! teacher.
+A1-C02-L03-S35,,معلّم / معلّمة,near_miss,response,Say it in English.
+A1-C02-L03-S35,,معلّم,near_miss,response,Say it in English.
+A1-C02-L03-S35,,معلّمة,near_miss,response,Say it in English.
+A1-C02-L03-S35,,Blue bananas,no_match,response,The word is teacher. Say it again.
+A1-C02-L03-S36,2,"Yes, I am.",accepted,turn,
+A1-C02-L03-S36,2,That's right.,accepted,turn,
+A1-C02-L03-S36,2,"Yes, that is right.",accepted,turn,
+A1-C02-L03-S36,2,"No, I’m not.",near_miss,turn,Check your name. It is Mia.
+A1-C02-L03-S36,2,Blue bananas,no_match,turn,"Say: Yes, I am."
+A1-C02-L03-S36,4,"No, I'm from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I am from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I'm not. I'm from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I am not. I am from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I'm not. I am from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I am not. I'm from Mexico.",accepted,turn,
+A1-C02-L03-S36,4,"No, I'm not.",near_miss,turn,Good. Give the correct country.
+A1-C02-L03-S36,4,"Yes, I am.",near_miss,turn,Check your country: Mexico.
+A1-C02-L03-S36,4,Blue bananas,no_match,turn,"Say: No, I'm from Mexico."
+A1-C02-L03-S36,6,Are you a teacher?,accepted,turn,
+A1-C02-L03-S36,6,You are a teacher.,near_miss,turn,Make a question with Are you.
+A1-C02-L03-S36,6,Are you teacher?,near_miss,turn,Use a before teacher.
+A1-C02-L03-S36,6,Blue bananas,no_match,turn,Ask: Are you a teacher?
+A1-C02-L03-S36,8,"Nice to meet you, too.",accepted,turn,
+A1-C02-L03-S36,8,Nice to meet you.,accepted,turn,
+A1-C02-L03-S36,8,You too.,accepted,turn,
+A1-C02-L03-S36,8,Nice to meet,near_miss,turn,Finish the expression: Nice to meet you.
+A1-C02-L03-S36,8,Blue bananas,no_match,turn,"Say: Nice to meet you, too."
+A1-C02-L03-S37,2,"No, you aren't.",accepted,turn,
+A1-C02-L03-S37,2,"No, you are not.",accepted,turn,
+A1-C02-L03-S37,2,"No, you're not.",accepted,turn,
+A1-C02-L03-S37,2,"No, I'm not.",near_miss,turn,Answer about Mia with you.
+A1-C02-L03-S37,2,"Yes, you are.",near_miss,turn,Check the location: Room B.
+A1-C02-L03-S37,2,Blue bananas,no_match,turn,"Say: No, you aren't."
+A1-C02-L03-S37,4,"Yes, you are.",accepted,turn,
+A1-C02-L03-S37,4,"Yes, I am.",near_miss,turn,Answer about Mia with you.
+A1-C02-L03-S37,4,"No, you aren't.",near_miss,turn,Room B is correct.
+A1-C02-L03-S37,4,Blue bananas,no_match,turn,"Say: Yes, you are."
+A1-C02-L03-S37,6,Bye.,accepted,turn,
+A1-C02-L03-S37,6,Goodbye.,accepted,turn,
+A1-C02-L03-S37,6,See you later.,accepted,turn,
+A1-C02-L03-S37,6,See you.,accepted,turn,
+A1-C02-L03-S37,6,Good morning.,near_miss,turn,Choose a closing expression.
+A1-C02-L03-S37,6,Blue bananas,no_match,turn,Say: Bye.
+A1-C02-L03-S21,,"Yes, I'm.",known normalization limitation; verify actual engine,limitation,Do not claim strict short-answer form.
+A1-C02-L03-S39,,"Yes, I am.",correct,choice,Yes. Use the full form.
+A1-C02-L03-S39,,"Yes, I'm.",incorrect,choice,Use I am at the end of the short reply.
+A1-C02-L03-S39,,"Yes, you are.",incorrect,choice,Answer about yourself with I.
+A1-C02-L02-S42,,I'm from the US.,accepted,response,Well done!
+A1-C02-L02-S42,,I am from the US.,accepted,response,Well done!
+A1-C02-L02-S42,,I'm from the United States.,accepted,response,Well done!
+A1-C02-L02-S42,,I am from the United States.,accepted,response,Well done!
+A1-C02-L02-S42,,I'm from US.,near_miss,response,Use the before US.
+A1-C02-L02-S42,,I'm from United States.,near_miss,response,Use the before United States.
+A1-C02-L02-S42,,Blue bananas,no_match,response,Say: I'm from the US.
+A1-C02-L06-S29,,You're Leo.,accepted,response,Well done!
+A1-C02-L06-S29,,You are Leo.,accepted,response,Well done!
+A1-C02-L06-S29,,I'm Leo.,near_miss,response,Speak to Leo. Use you.
+A1-C02-L06-S29,,You're Maya.,near_miss,response,The name on the card is Leo.
+A1-C02-L06-S29,,Blue bananas,no_match,response,Say: You're Leo.
+A1-C02-L03-S40,,Are you from Turkey?,accepted,response,Well done!
+A1-C02-L03-S40,,You are from Turkey.,near_miss,response,Make a question: Are you from Turkey?
+A1-C02-L03-S40,,Are you Turkey?,near_miss,response,Add from before the country.
+A1-C02-L03-S40,,Blue bananas,no_match,response,Ask: Are you from Turkey?
+A1-C02-L03-S43,,That's right.,accepted,response,Well done!
+A1-C02-L03-S43,,That is right.,accepted,response,Well done!
+A1-C02-L03-S43,,right,near_miss,response,Use the full expression: That’s right.
+A1-C02-L03-S43,,صحيح,near_miss,response,Say it in English.
+A1-C02-L03-S43,,Blue bananas,no_match,response,Say: That's right.
+A1-C02-L03-S32,,Name,incorrect,choice,"Listen for teacher, not a name."
+A1-C02-L03-S32,,Country,incorrect,choice,The question is about a role.
+A1-C02-L03-S32,,Role,correct,choice,Yes. Leo asks about a teacher.
+A1-C02-L03-S44,2,"Yes, I am. And you?",accepted,turn,
+A1-C02-L03-S44,2,"Yes, I am. Are you a student?",accepted,turn,
+A1-C02-L03-S44,2,"Yes, I am.",near_miss,turn,Good. Now ask the same question back.
+A1-C02-L03-S44,2,Blue bananas,no_match,turn,"Say: Yes, I am. And you?"
+A1-C02-L02-S40,,I'm from Japanese.,known open-slot limitation; verify actual matcher,limitation,No semantic or geography claim.
+A1-C02-L03-S17,,correct,near_miss,response,Correct has the same meaning. Practise right this time.

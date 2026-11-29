@@ -1,6 +1,6 @@
 # Project state
 
-Updated 27 Oct 2026 (Claude Code). The history before consolidation is in `history/2026-10-27-before-consolidation/PROJECT_STATE.md`.
+Updated 29 Nov 2026 (Claude Code; Chapter 1 and Chapter 2 Batch A accepted; Chapter 2 Batch B implemented, pending review). The history before consolidation is in `history/2026-10-27-before-consolidation/PROJECT_STATE.md`.
 
 ## Where things stand
 
@@ -33,23 +33,80 @@ The validator figures are technical import checks only. There is no learner evid
 - **The app moved to a new learning engine (13 Nov).** It converts our `lc-lesson/0.2` files to its `lc-lesson/1` with `npm run content:convert`; the old course player is gone. The preview is pinned to the app's last old-player commit (2fa540f) so it keeps building.
 - **Authoring kit** (`00-project/authoring/`): the lesson format, `SCREEN_TYPES.md` (generated, real examples), and ChatGPT prompts to create, review and revise lessons and to propose new screen types.
 - **Tools:** `tools/import_lesson.mjs` imports outside lessons and validates first. `demo/app/scripts/review_pack.mjs` makes a PDF, Markdown and screenshots per lesson or chapter. The reviewer panel has a "Download lesson content" button.
-- **ChatGPT pilot revision imported (28 Nov):** A1-C01-L01 (11 → 16 screens) and A1-C02-L01 (10 → 29 screens, now "Saying Where You Are From"). All old screen ids kept.
-  - App validator: 0 errors. ChatGPT's 80 answer cases pass in the app's real matcher.
-  - Backups: `backups/2026-11-28-import/`. ChatGPT's full package: `imports/2026-11-28-chatgpt-a1-unit01-v1.2/`.
-  - Not imported: its chapter files. They plan Unit 01 as C01 with 7 lessons and C02 "Getting to Know People" with 13 lessons, and 18 of those lessons aren't written. The current chapter files and the other lessons are unchanged, pending the owner's decision on that plan.
-- **Engine improvement spec v1 (28 Nov), preview side:** support-language text as separate fields (`localizations`, with an Arabic/off setting in the reviewer panel), screen groups (`set`, `sequence`), and a `matching` screen. The checker covers all three.
-  - Both pilots were reshaped with ChatGPT's group plan. All 45 v1.2 ids are kept; C02-L01 gained the matching screens S29A and S26A.
-  - App validator: 0 errors. The 80 answer cases pass.
-  - Backup: `backups/2026-11-28-before-engine-v1-pilots/`. Script: `imports/2026-11-28-chatgpt-engine-improvement-v1/apply_to_pilots.py`.
-  - Server-side work for the app (attempts, progress, conversion, pairs bug, stats de-duplication): `plans/ENGINE_IMPROVEMENTS_FOR_APP.md`.
-- **Owner review of the pilots (28 Nov): direction approved**, refinements applied (`imports/2026-11-28-chatgpt-engine-improvement-v1/refine_pilots_owner_review.py`; backup `backups/2026-11-28-before-pilot-refinement/`).
-  - Role card at every learner turn (`role`).
-  - Three kinds of content (target / required / optional support): Arabic meanings and recall cues are required content. "Support text: Off" can't hide them; the checker enforces this.
-  - Recall cue (`cue`); no repeated titles inside sequences.
-  - C01-L01: I'm Leo leads (`lead_first`); the contraction is split from the writing conventions (new S14, right before S07C); new recap S15.
-  - C02-L01: replaceable country highlighted; repeated notes removed; simpler feedback; warmer closing ("Japan! Nice to meet you.").
-  - Checks: 0 validator errors; the 80 answer cases pass; `demo/app/scripts/pilot_checks.mjs` 28/28.
-  - Next: main-app integration per `plans/ENGINE_IMPROVEMENTS_FOR_APP.md` (P0: the matching evaluation and accuracy de-duplication bugs).
+- **A1 Unit 1 pilots → reference lessons v1.0 (28 Nov).** The full step-by-step record is in `history/2026-11-28-before-standards-v2/PROJECT_STATE.md`.
+  - ChatGPT's v1.2 pilots were imported: A1-C01-L01 and A1-C02-L01.
+  - The engine spec v1 preview features were added: groups, matching, `localizations`, `role`, `cue`, highlights, `lead_first` and `target_language.supporting`.
+  - Two owner review rounds were applied. Both lessons are now **approved and frozen**: `reference-lessons/v1.0/`, with SHA-256 fingerprints and 84 answer tests. All 45 v1.2 ids are kept.
+  - `tools/check_reference_lessons.sh` passes. ChatGPT's chapter plan (architecture v1.1) is not imported, and the current chapter files are unchanged.
+  - **Main-app integration is deferred** (owner, 28 Nov). The backlog is `plans/ENGINE_IMPROVEMENTS_FOR_APP.md`.
+- **Content Authoring Standards v2 adopted (28 Nov).** The files are in `authoring/standards-v2/`, unedited, with hashes. The review against the technical contract is in `imports/2026-11-28-chatgpt-authoring-standards-v2/README.md`.
+  - **What decides what:** the guidelines are the educational standard, `SCREEN_TYPES.md` and `LESSON_FORMAT.md` are the technical contract, and the reference lessons are examples of quality, not a screen sequence.
+  - **Our docs fixed where the guidelines were right:**
+    - the full contraction list;
+    - no images on letter-suffixed screens;
+    - `near_misses` only on typed or spoken answers;
+    - the untested proposed types flagged.
+  - **Prompts:** create, review and revise now work from the brief and the checklist, and review packs include the guidelines and the checklist.
+  - The Chapter 1 specifications and the Stage 6C.4 spec arrived with the handoff below.
+- **Owner decisions (28 Nov):** Architecture v1.1 is the approved Unit 1 curriculum: C01 has 7 lessons and C02 has 13. New screen types or fields need a proposal and approval; existing capabilities are free to use. The handoff is in `imports/2026-11-28-chatgpt-a1-unit01-authoring-handoff/` (spec, architecture, C01 briefs; hashes verified).
+- **A1 Chapter 1, Stage 7B.3 (28 Nov): all seven lessons authored** in the Architecture v1.1 order (L01, L02, L05, L03, L06, L07, checkpoint L04). Batches 1 and 2 were approved with corrections; batch 3 (L07, L04) awaits the owner's full Chapter 1 review. Approved along the way: `role` on scripted role-plays (no AI service; learner-facing "Role-play"), scored items take one attempt, retries after "not yet" are practice. Report: `imports/2026-11-28-chatgpt-a1-c01-stage07b3-briefs/IMPLEMENTATION_REPORT.md`. The batch-by-batch record is in `history/2026-11-29-before-lx-batch-a/PROJECT_STATE.md`.
+- **LX Design Audit v1, Batch A (29 Nov), pending owner/ChatGPT review.** ChatGPT's audit of the eight lessons (149 screens) is in `imports/2026-11-28-chatgpt-lx-design-audit-v1/source/`; it replaces the earlier "redesign independently" instruction.
+  - **Implemented:** L05, L03 and L06 as specified. Two new preview capabilities: `scene_sequence` (L05-S02, L06-S02) and `pattern_explorer` (L03-S13, L06-S08). Also `language_card.facts`, `cue.image`, `role` on `ai_setup`, scenario support text, a preview image adapter (`demo/assets/images/`, temporary pictures), and one-column three-speaker dialogues. L05 order changed (S26 after S11); ids, the scenario id and all accepted answers are unchanged. Nora was added to the C01 cast.
+  - **Checks:** see the report. The 444 answer tests are unchanged and pass. The reference lessons are unchanged.
+  - **Report and migration:** `imports/2026-11-28-chatgpt-lx-design-audit-v1/IMPLEMENTATION_REPORT.md`. **Packs:** `review-packs/A1-C01-L05.zip`, `L03`, `L06` (with before/after sheets).
+  - **Not started:** Batch B (L02, L07, L04: speaker reveal, checkpoint evidence rules), until Batch A is reviewed.
+- **A1 CHAPTER 1 ACCEPTED (owner, 29 Nov 2026)** as a reviewed educational chapter in the standalone preview, pending final artwork, audio verification, learner testing and production integration. Snapshot: `accepted/A1-C01-v1.0/` (7 lessons, chapter, 454 tests, contracts, fingerprints, limitations). Final correction: L02-S10 neutral end message (approved). After it: validator 0 errors with 454/454, `lx_checks` 233/233 (with two skip checks), `lesson_checks` L02 10/10, snapshot identical to the live files (`imports/2026-11-28-chatgpt-lx-design-audit-v1/validation-2026-11-29-final/`). No further redesign pass.
+- **LX Batch A reviewed, Batch B done (29 Nov), approved.** The owner approved `scene_sequence` and `pattern_explorer` and asked for focused refinements:
+  - L05-S14: a two-speaker model, too = أيضًا;
+  - L05-S15: fresh audio;
+  - L03: no heart in the picture, S19 compact, per-friend contrast, setup help hidden;
+  - L06-S08: "Also correct" per pair;
+  - missing pictures collapse.
+
+  Batch B followed:
+  - **L02:** speaker reveal in S10 and S11, the "Meet someone" set, S12 shorter;
+  - **L07:** S05 two scenes, S11 new audio, S13 with four moves and the reveal, new order;
+  - **Checkpoint L04:** conversation first, the "Later" divider, Leo hidden until his introduction, S09 with Nora, the new result wording and fresh attempts.
+
+  **Checks:** answer tests 454/454 (changed fixtures recorded). **Report:** `imports/2026-11-28-chatgpt-lx-design-audit-v1/IMPLEMENTATION_REPORT_REVIEW_AND_BATCH_B.md`.
+- **A1-C02 Batch B implemented (29 Nov 2026), pending independent educational review:** from ChatGPT's Stage 7B.4.2 Batch B design (`imports/2026-11-29-chatgpt-a1-c02-batch-b-design-v1/`, `BATCH_B_DESIGN.json` controls).
+  - **Lessons:** L08 "Talking About Us" (5), L07 "Talking About Nationalities" (6), L04 "Talking About Another Person" (7; the legacy lesson is archived, retired ids not reused, no migration discrepancy) and L09 "Introducing a Group" (8, with Milestone 2 unscored): 113 screens.
+  - **New preview capabilities, pending approval:**
+    - the multi-participant perspective in `pattern_explorer` (2–4 people, groups, listeners, referent; badges with their required Arabic);
+    - `role.title` ("Practice card");
+    - `role` on `text_input`.
+  - **Cast:** Nora and Eli join the C02 cast.
+  - **Guard:** it already covered "Yes, we're.".
+  - **Tests:** 440 new matcher cases (275 from seeds) and 21 guard cases; validator 0 errors.
+  - **Report and review points:** `IMPLEMENTATION_REPORT.md` (the review points include recurring names whose practice-card facts change, e.g. L09-S21/S22).
+  - **Packs:** `review-packs/A1-C02-L08.zip`, `L07`, `L04`, `L09`.
+  - **Next:** Batch C waits for that review.
+- **A1-C02 BATCH A ACCEPTED (owner, 29 Nov 2026):** L02, L06 and L03, with the profile, visitor-card, perspective and pairs presentations, per-turn instructions and the preview short-answer guard (with its limitations).
+  - **Snapshot:** `accepted/A1-C02-batch-a-v1.0/` (lessons, 366 + 18 answer cases, contracts, records, validation, limitations, fingerprints).
+  - **At acceptance:** validator 0 errors, with 421/421 + 18/18 for the chapter and 366/366 + 18/18 for the batch.
+  - **Earlier on the review build:** `c02_checks` 440/440 and `lesson_checks` 32/32.
+  - **Legacy L04/L05:** the position-only change is approved; their content is not.
+  - **Next:** Batch B, but only from ChatGPT's designs.
+  - **Deferred** (backlog 9g): the open place slot, transcript-based assessment and the production matcher changes.
+- **A1-C02 Batch A review round (29 Nov, history): conditionally approved; refinements applied.**
+  - **Explorer layouts:** profile and visitor card; perspective with participants, the speaker marked and an arrow.
+  - **L02:** S24 pairs; S39 with per-turn instructions.
+  - **L06:**
+    - S02 is now a dialogue;
+    - S25 has the options Student / Teacher;
+    - S27 turns revised (either order accepted).
+  - **L03:**
+    - S14 pairs, S27 labelled doors, S28 perspective;
+    - S42 and S17 simplified;
+    - S36/S37 per-turn instructions.
+  - **Short-answer guard** in the preview.
+  - **Legacy L04/L05** positions set to 7/13, so the chapter has 0 validator errors.
+  - **Report:** `imports/2026-11-29-chatgpt-a1-c02-batch-a-design-v1/IMPLEMENTATION_REPORT_REVIEW.md`.
+- **A1-C02 Batch A (29 Nov), first implementation (history).** From ChatGPT's Stage 7B.4.2 design: **L02** "Talking About Your City and Country" (32 screens), **L06** "Talking About Your Role" (29, new) and **L03** "Checking Personal Information" (33); 13 new lexical targets, each taught and individually recalled.
+  - **Archive:** the old L02/L03 (residence, language, scenario A1-C02-AI-01) is in the chapter's `archive/`.
+  - **Manifest:** the chapter lists the 13 v1.1 lessons; the old L04/L05 keep positions 4/5 (two validator errors, owner decision).
+  - **Preview:** `pattern_explorer` extended for profiles and perspective; 19 temporary picture placements mapped (11 supplied SVG files in 14 placements, plus 5 flag emoji).
+  - **Report:** `imports/2026-11-29-chatgpt-a1-c02-batch-a-design-v1/IMPLEMENTATION_REPORT.md`. **Packs:** `review-packs/A1-C02-L02.zip`, `L06`, `L03`.
 - **Open decision for the owner:** keep reviewing in the pinned preview, or move the preview onto the new engine, which needs converted lessons and engine-side activities for the proposed screen types.
 
 ## Owner decisions (27 Oct 2026)
@@ -64,5 +121,5 @@ The validator figures are technical import checks only. There is no learner evid
 ## Known blockers and risks
 
 - **A1 copies are out of sync:** the pilot data and the canonical import bundle differ in 68 ids. The app's bundled copy is an older snapshot.
-- **The matcher lacks contractions** (I've, haven't, hasn't, didn't, …). Every B1+ pattern must list both forms.
+- **The matcher expands only 14 contractions** (I'm, you're, what's, it's, that's, he's, she's, we're, they're, don't, doesn't, isn't, aren't, can't). Every other one (name's, I've, haven't, didn't, …) must be listed in both forms.
 - **Missing source originals:** the source books/PDFs, `original_b1_full_course_content_dataset.json` and German A2–C1 references. Originality checks are title/label-level only.

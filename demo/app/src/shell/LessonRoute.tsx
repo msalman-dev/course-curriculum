@@ -6,7 +6,7 @@ import { PreviewCoursePlayer } from '../player/PreviewCoursePlayer';
 import { ReviewDrawer } from './ReviewDrawer';
 import { store } from './storage';
 import { useLocaleSwitch } from './locale';
-import { localizeScreen } from '../proposed-screens/localize';
+import { localizeScenario, localizeScreen } from '../proposed-screens/localize';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
@@ -30,6 +30,7 @@ export const LessonRoute: React.FC<{
 }> = ({ lesson, characters, chapterCompletion, onExit }) => {
   const { support } = useLocaleSwitch();
   const items = useMemo(() => itemsOf(lesson, support), [lesson, support]);
+  const scenarios = useMemo(() => (lesson.ai_scenarios ?? []).map((s: any) => localizeScenario(s, support)), [lesson, support]);
   const [screenId, setScreenId] = useState<string | null>(null);
   const onScreenChange = useCallback((id: string | null) => setScreenId(id), []);
 
@@ -40,7 +41,7 @@ export const LessonRoute: React.FC<{
           key={lesson.id}
           items={items}
           completion={lesson.completion ?? null}
-          scenarios={lesson.ai_scenarios ?? []}
+          scenarios={scenarios}
           kind={lesson.kind}
           scoring={lesson.scoring}
           results={lesson.results}

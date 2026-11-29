@@ -19,7 +19,8 @@
       "name",
       "I'm [name]."
     ],
-    "exposure": [
+    "exposure": [],
+    "supporting": [
       "I am [name].",
       "My name is [name].",
       "My name's [name]."
@@ -525,10 +526,20 @@
             "speaker": "alex"
           },
           "highlight": [
-            "'",
+            "'"
+          ],
+          "label": "Apostrophe ( ' ) in I'm"
+        },
+        {
+          "text": "I'm Alex.",
+          "audio": {
+            "text": "I'm Alex.",
+            "speaker": "alex"
+          },
+          "highlight": [
             "."
           ],
-          "label": "Apostrophe and full stop"
+          "label": "Full stop ( . ) at the end"
         }
       ],
       "image": null,
@@ -594,7 +605,7 @@
         "text": "I'm ___."
       },
       "secondary_text": "Check the capital letters and the full stop.",
-      "feedback_success": "Good. Now check it: capital I, capital M, full stop.",
+      "feedback_success": "Well done! Check the capital letters, any apostrophe and the full stop.",
       "allow_retry": true,
       "accepted": [
         "I'm Mia.",

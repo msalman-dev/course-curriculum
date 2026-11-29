@@ -9,6 +9,10 @@
 //   5. proposed groups (ENG-02/03): a "set" group of language cards plays as one page (each card is
 //      still reported as viewed), a "sequence" group shows its answer screens one at a time in a
 //      shared frame; and the proposed matching screen (ENG-04).
+//   6. LX Design Audit v1: scene_sequence and pattern_explorer (presentation screens that unlock
+//      Continue once every scene/model has been visited; nothing is recorded as an answer), the
+//      footer's "Next scene" / Back while a scene_sequence is on stage, and forks for three-speaker
+//      dialogues and role-play setups with a role card.
 'use client';
 
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -18,7 +22,6 @@ import { useFeedback } from '@/contexts/ExperienceContext';
 import { cn } from '@/lib/utils';
 import type { SessionResult } from '@/types/progress';
 import {
-  mergeRetryTurns,
   scoreCheckpoint,
   type CheckpointResult,
   type CheckpointScoringSpec,
@@ -40,10 +43,9 @@ import { LessonStreakContext } from '@/components/course-player/lessonSession';
 import { runtimeLanguageOf } from '@/lib/course/contentLanguage';
 import { textDirection } from '@/lib/languages';
 import { CompletionView } from '@/components/course-player/CompletionView';
-import { ChapterCompleteView, CheckpointIntroView, CheckpointResultView } from '@/components/course-player/screens/CheckpointScreens';
+import { ChapterCompleteView, CheckpointIntroView } from '@/components/course-player/screens/CheckpointScreens';
+import { CheckpointResultPlus, type AttemptRecord } from '../proposed-screens/CheckpointResultPlus';
 import { ChoiceBlock } from '@/components/course-player/screens/ChoiceBlock';
-import { AiConversationView, AiSetupView } from '@/components/course-player/screens/ConversationScreens';
-import { DialogueView } from '@/components/course-player/screens/DialogueView';
 import {
   ComparisonView,
   LanguageCardView,
@@ -61,8 +63,14 @@ import { WordFormsView } from '../proposed-screens/WordFormsView';
 import { AnswerScreenPlus } from '../proposed-screens/AnswerScreenPlus';
 import { ReorderPlus } from '../proposed-screens/ReorderPlus';
 import { GuidedExchangePlus } from '../proposed-screens/GuidedExchangePlus';
+import { RoleCard, type RoleFacts } from '../proposed-screens/RoleCard';
 import { NoticePlus, type NoticePlusScreen } from '../proposed-screens/NoticePlus';
 import { MatchingView } from '../proposed-screens/MatchingView';
+import { SceneSequenceView, type StageNav } from '../proposed-screens/SceneSequenceView';
+import { PatternExplorerView } from '../proposed-screens/PatternExplorerView';
+import { DialoguePlus } from '../proposed-screens/DialoguePlus';
+import { AiSetupPlus } from '../proposed-screens/AiSetupPlus';
+import { AiConversationPlus } from '../proposed-screens/AiConversationPlus';
 import { GroupFrame, GroupSetView, groupRange } from '../proposed-screens/Groups';
 import { LanguageCardPlus, PhraseSetPlus, type LanguageCardPlusScreen, type PhraseSetPlusScreen } from '../proposed-screens/TeachingPlus';
 import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
@@ -87,6 +95,13 @@ const needsAnswer = (screen: PreviewScreenPayload | undefined, scenarios: Map<st
     (screen.type === 'ai_conversation' && scenarios.has(screen.scenario_id)) ||
     (screen.type === 'notice' && !!screen.check) ||
     (screen.type === 'comparison' && !!screen.check));
+
+/**
+ * PREVIEW (LX-01/LX-02): presentation screens that must be visited in full before Continue unlocks.
+ * Visiting is not an answer: these screens never enter `answers` and report null to onReview.
+ */
+const needsVisit = (screen: PreviewScreenPayload | undefined): boolean =>
+  !!screen && ((screen.type === 'scene_sequence' && screen.scenes.length > 1) || (screen.type === 'pattern_explorer' && screen.models.length > 1));
 
 const payloadOf = (item: StoryLessonItem | undefined): PreviewScreenPayload | undefined =>
   (item?.content as LessonScreenDoc | null | undefined)?.payload as PreviewScreenPayload | undefined;
@@ -135,6 +150,7 @@ export const PreviewCoursePlayer: React.FC<{
 }> = ({ items, completion, scenarios, kind, scoring, results, chapterCompletion, onReview, onFinish, onLeave, onCheckpointResult, onExit, onContinue, onScreenChange }) => {
   const goOn = onContinue ?? onExit;
   const t = useTranslations('lesson.player');
+  const tp = useTranslations('lessonPreview');
   const feedback = useFeedback();
   const isCheckpoint = kind === 'checkpoint' && !!scoring;
   const [index, setIndex] = useState(0);
@@ -143,10 +159,23 @@ export const PreviewCoursePlayer: React.FC<{
   const [answers, setAnswers] = useState<Record<string, boolean>>({});
   const [conversation, setConversation] = useState<{ turns: TurnReport[]; learner: LearnerDetails } | null>(null);
   const [result, setResult] = useState<CheckpointResult | null>(null);
+  // PREVIEW (owner decision 28 Nov 2026): a targeted retry after "not yet" is practice. It never
+  // replaces the first-attempt evidence (this supersedes D12's "latest evidence replaces" here):
+  // the result stays the first attempt's, and the practice outcome is kept beside it.
+  const [practice, setPractice] = useState<{ done: boolean; firstTryCorrect: boolean | null; turns: TurnReport[] | null } | null>(null);
+  // PREVIEW (owner decision 29 Nov 2026): a fresh full checkpoint attempt gets a new attempt number
+  // and a reset support state; earlier results stay in this session's history (not persisted).
+  const [attempt, setAttempt] = useState(1);
+  const [history, setHistory] = useState<AttemptRecord[]>([]);
   // First-try answers in a row, and the outcome of the screen on stage (tints the button).
   const [streak, setStreak] = useState(0);
   const [lastOutcome, setLastOutcome] = useState<boolean | null>(null);
   const [session, setSession] = useState<{ summary: LessonSummary; reward: SessionResult | null } | null>(null);
+  // PREVIEW (LX-01/LX-02): presentation screens fully visited (screen id → true), the footer while a
+  // scene_sequence is on stage, and each presentation screen's local state for this lesson run.
+  const [visited, setVisited] = useState<Record<string, true>>({});
+  const [stageNav, setStageNav] = useState<StageNav | null>(null);
+  const presentationMemory = useRef(new Map<string, unknown>());
   const finished = useRef(false);
   const startedAt = useRef(0);
   useEffect(() => {
@@ -180,7 +209,20 @@ export const PreviewCoursePlayer: React.FC<{
   useEffect(() => {
     onScreenChange?.(stageScreen?.id ?? null);
   }, [stageScreen?.id, onScreenChange]);
-  const waiting = (phase.kind === 'screens' || phase.kind === 'retry') && needsAnswer(stageScreen, scenarioById) && !!stageItem && !(stageItem._id in answers);
+  const waiting =
+    phase.kind === 'retry'
+      ? needsAnswer(stageScreen, scenarioById) && !practice?.done
+      : phase.kind === 'screens' &&
+        !!stageItem &&
+        ((needsAnswer(stageScreen, scenarioById) && !(stageItem._id in answers)) ||
+          // PREVIEW: "Next scene" stays available; the screen's own Continue waits for every scene/model.
+          (needsVisit(stageScreen) && !visited[stageItem._id] && !stageNav?.next));
+  const markVisited = useMemo(() => {
+    const id = stageItem?._id;
+    return () => {
+      if (id) setVisited((v) => (v[id] ? v : { ...v, [id]: true }));
+    };
+  }, [stageItem?._id]);
   // PREVIEW: the group around the screen on stage (only in the normal flow, not in a targeted retry).
   const payloads = useMemo(() => items.map(payloadOf), [items]);
   const stageGroup = phase.kind === 'screens' ? groupRange(payloads, index) : null;
@@ -188,6 +230,11 @@ export const PreviewCoursePlayer: React.FC<{
 
   const markAnswered = (firstTryCorrect: boolean) => {
     if (!stageItem) return;
+    if (phase.kind === 'retry') {
+      // PREVIEW: practice outcome only; the scored answer stays as it was.
+      setPractice((p) => ({ done: true, firstTryCorrect, turns: p?.turns ?? null }));
+      return;
+    }
     const id = stageItem._id;
     if (id in answers) return;
     setAnswers((a) => (id in a ? a : { ...a, [id]: firstTryCorrect }));
@@ -220,11 +267,12 @@ export const PreviewCoursePlayer: React.FC<{
   };
 
   const recordConversation = (turns: TurnReport[], learner: LearnerDetails) => {
-    setConversation((previous) =>
-      phase.kind === 'retry' && previous
-        ? { turns: mergeRetryTurns(previous.turns, turns), learner: { ...previous.learner, ...learner } }
-        : { turns, learner }
-    );
+    // PREVIEW: a retried part is practice; the scored conversation report stays the first attempt's.
+    if (phase.kind === 'retry') {
+      setPractice((p) => ({ done: p?.done ?? false, firstTryCorrect: p?.firstTryCorrect ?? null, turns }));
+      return;
+    }
+    setConversation({ turns, learner });
   };
 
   const showResult = (): CheckpointResult | null => {
@@ -258,24 +306,32 @@ export const PreviewCoursePlayer: React.FC<{
     return null;
   }, [result, results, scoring, conversationItem]);
 
-  /** Starts the targeted retry, or the whole checkpoint again when no target applies. */
+  /** PREVIEW: a fresh full attempt: new attempt number, everything reset, the last result kept in the history. */
+  const freshAttempt = () => {
+    if (result) setHistory((h) => [...h, { attempt, result, practised: !!practice?.done }]);
+    setAttempt((n) => n + 1);
+    setAnswers({});
+    setConversation(null);
+    setResult(null);
+    setPractice(null);
+    setStreak(0);
+    setLastOutcome(null);
+    setVisited({});
+    presentationMemory.current = new Map();
+    finished.current = false;
+    setIndex(0);
+    setPhase({ kind: 'screens' });
+    window.scrollTo({ top: 0 });
+  };
+
+  /** Starts the targeted retry, or (PREVIEW) a fresh full attempt when no target applies. */
   const retry = () => {
     if (!retryTarget) {
-      setAnswers({});
-      setConversation(null);
-      setResult(null);
-      setIndex(0);
-      setPhase({ kind: 'screens' });
+      freshAttempt();
       return;
     }
-    const retried = retryTarget.trigger?.critical_screen ? itemByScreenId.get(retryTarget.trigger.critical_screen) : conversationItem;
-    if (retried) {
-      setAnswers((a) => {
-        const rest = { ...a };
-        delete rest[retried._id];
-        return rest;
-      });
-    }
+    // PREVIEW: the retried item keeps its scored answer; the retry is recorded as practice.
+    setPractice({ done: false, firstTryCorrect: null, turns: null });
     setPhase((p) => ({ kind: 'retry', target: retryTarget, attempt: (p.kind === 'retry' ? p.attempt : 0) + 1 }));
   };
 
@@ -298,16 +354,24 @@ export const PreviewCoursePlayer: React.FC<{
         goOn();
         return;
       case 'result':
-        if (result?.state === 'not_yet') retry();
+        // PREVIEW: after the practice, go on; the first-attempt result stands.
+        if (result?.state === 'not_yet' && practice?.done) goOn();
+        else if (result?.state === 'not_yet') retry();
         else if (chapterCompletion) {
           setPhase({ kind: 'chapter_complete' });
           feedback.celebrate();
         } else goOn();
         break;
       case 'retry':
-        showResult();
+        // PREVIEW: back to the first-attempt result (not re-scored), now with the practice noted.
+        setPhase({ kind: 'result' });
         break;
       case 'screens': {
+        // PREVIEW: inside a scene_sequence the footer moves to the next scene first.
+        if (stageNav?.next) {
+          stageNav.next();
+          return;
+        }
         // PREVIEW: a "set" group is one page: every card in it is reported as viewed, then move past it.
         const last = setGroup ? setGroup.end : index;
         for (let i = index; i <= last; i++) {
@@ -335,10 +399,11 @@ export const PreviewCoursePlayer: React.FC<{
   const ctaLabel = (() => {
     switch (phase.kind) {
       case 'screens':
-        return stageScreen?.cta ?? t('continue');
+        return stageNav?.label ?? stageScreen?.cta ?? t('continue');
       case 'finished':
         return completion?.cta ?? t('finish');
       case 'result':
+        if (result?.state === 'not_yet' && practice?.done) return t('continue');
         return result?.state === 'not_yet' ? (retryTarget?.cta ?? t('retryCheckpoint')) : (results?.passed.cta ?? t('continue'));
       case 'retry':
         return t('seeResults');
@@ -417,20 +482,37 @@ export const PreviewCoursePlayer: React.FC<{
       <LessonStreakContext.Provider value={streak}>
       <main className="mx-auto w-full max-w-xl flex-1 px-5 pb-8 pt-2">
         {phase.kind === 'finished' && <CompletionView completion={completion} summary={session?.summary ?? null} reward={session?.reward ?? null} />}
+        {/* PREVIEW: the screens recorded as answered (id → first try), for the preview's checks. */}
+        <div data-answer-log={JSON.stringify(answers)} hidden />
         {phase.kind === 'result' && result && (
-          <CheckpointResultView
+          // PREVIEW: the scored evidence, for the checkpoint tests (first attempt and any practice).
+          <div data-checkpoint-evidence={JSON.stringify({ result, practice, attempt, history })} hidden />
+        )}
+        {phase.kind === 'result' && result && practice?.done && (
+          <p dir="auto" data-practice-note="" className="mb-4 rounded-2xl bg-primary/5 px-4 py-3 text-primary">
+            {tp('practiceKeepsFirst')}
+          </p>
+        )}
+        {phase.kind === 'result' && result && scoring && (
+          // PREVIEW: the result wording, breakdown, practice list and attempts (CheckpointResultPlus).
+          <CheckpointResultPlus
             result={result}
             results={results}
             retryTarget={retryTarget}
             strength={result.canDo >= 2 ? (scenarioForStrength?.feedback_examples?.strength[0] ?? null) : null}
+            scoring={scoring}
+            screens={payloads.filter((p): p is PreviewScreenPayload => !!p)}
+            answers={answers}
+            attempt={attempt}
+            history={history}
+            onFreshAttempt={freshAttempt}
             onSecondary={exit}
-            reward={session?.reward ?? null}
           />
         )}
         {phase.kind === 'chapter_complete' && chapterCompletion && <ChapterCompleteView completion={chapterCompletion} onSecondary={exit} />}
         {(phase.kind === 'screens' || phase.kind === 'retry') && stageItem && (
           <LessonAudioProvider
-            key={phase.kind === 'retry' ? `retry-${phase.attempt}-${stageItem._id}` : stageItem._id}
+            key={phase.kind === 'retry' ? `retry-${phase.attempt}-${stageItem._id}` : `${attempt}-${stageItem._id}`}
             screenDocId={(stageItem.content as LessonScreenDoc | null | undefined)?._id ?? ''}
           >
             {/* PREVIEW: proposed groups (set: one page; sequence: shared frame). */}
@@ -448,6 +530,9 @@ export const PreviewCoursePlayer: React.FC<{
                     onConversationReport={recordConversation}
                     onResolved={markAnswered}
                     inSequence={stageGroup?.group.mode === 'sequence'}
+                    onNav={setStageNav}
+                    onVisitedAll={markVisited}
+                    memory={stageScreen ? presentationMemory.current : undefined}
                   />
                 );
                 return stageGroup?.group.mode === 'sequence' ? (
@@ -468,13 +553,23 @@ export const PreviewCoursePlayer: React.FC<{
         className="sticky bottom-0 z-20 border-t border-border/70 bg-background/90 backdrop-blur"
         style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
       >
-        <div className="mx-auto w-full max-w-xl px-5 py-4">
+        <div className="mx-auto flex w-full max-w-xl gap-3 px-5 py-4">
+          {/* PREVIEW: Back to the previous scene inside a scene_sequence. */}
+          {phase.kind === 'screens' && stageNav?.back && (
+            <button
+              type="button"
+              onClick={() => stageNav.back?.()}
+              className="h-14 shrink-0 rounded-2xl border border-border bg-card px-5 text-lg font-semibold text-foreground transition hover:bg-muted/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            >
+              {tp('back')}
+            </button>
+          )}
           <button
             type="button"
             onClick={next}
             disabled={waiting}
             className={cn(
-              'h-14 w-full rounded-2xl text-lg font-semibold shadow-md transition-[background-color,transform,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98] disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none',
+              'h-14 min-w-0 flex-1 rounded-2xl text-lg font-semibold shadow-md transition-[background-color,transform,box-shadow] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 active:scale-[0.98] disabled:bg-muted disabled:text-muted-foreground disabled:shadow-none',
               lastOutcome === true && phase.kind === 'screens'
                 ? 'animate-pop bg-success text-success-foreground shadow-success/25 hover:bg-success/90'
                 : 'bg-primary text-primary-foreground shadow-primary/20 hover:bg-primary/90'
@@ -499,19 +594,48 @@ const ScreenView: React.FC<{
   onResolved: (firstTryCorrect: boolean) => void;
   /** PREVIEW: the screen is inside a "sequence" group (the frame carries the heading). */
   inSequence?: boolean;
-}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false }) => {
+  /** PREVIEW (LX-01): a scene_sequence drives the footer (Next scene / Back). */
+  onNav: (nav: StageNav | null) => void;
+  /** PREVIEW (LX-01/LX-02): every scene or model visited; presentation only, never an answer. */
+  onVisitedAll: () => void;
+  /** PREVIEW: presentation state per screen id, for this lesson run. */
+  memory?: Map<string, unknown>;
+}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false, onNav, onVisitedAll, memory }) => {
   if (!screen) return <PendingScreenView screen={null} />;
   switch (screen.type) {
     case 'lesson_opening':
       return <LessonOpeningView screen={screen} />;
     case 'situation':
       return <SituationView screen={screen} />;
+    // PREVIEW (LX-01/LX-02): proposed presentation screens.
+    case 'scene_sequence':
+      return (
+        <SceneSequenceView
+          screen={screen}
+          onNav={onNav}
+          onVisitedAll={onVisitedAll}
+          memory={memory && { get: () => memory.get(screen.id) as { index: number; seen: number } | undefined, set: (v) => memory.set(screen.id, v) }}
+        />
+      );
+    case 'pattern_explorer':
+      return (
+        <PatternExplorerView
+          screen={screen}
+          onExploredAll={onVisitedAll}
+          memory={memory && { get: () => memory.get(screen.id) as string[] | undefined, set: (v) => memory.set(screen.id, v) }}
+        />
+      );
     case 'language_card':
       // PREVIEW: fork when the card marks parts of the target or example (proposed highlight).
-      return (screen as LanguageCardPlusScreen).target.highlight || (screen as LanguageCardPlusScreen).example?.highlight ? <LanguageCardPlus screen={screen as LanguageCardPlusScreen} /> : <LanguageCardView screen={screen} />;
+      return (screen as LanguageCardPlusScreen).target.highlight || (screen as LanguageCardPlusScreen).example?.highlight || (screen as LanguageCardPlusScreen).facts ? <LanguageCardPlus screen={screen as LanguageCardPlusScreen} /> : <LanguageCardView screen={screen} />;
     case 'phrase_set':
       // PREVIEW: fork when the first phrase is the one to learn (proposed lead_first).
-      return (screen as PhraseSetPlusScreen).lead_first ? <PhraseSetPlus screen={screen as PhraseSetPlusScreen} /> : <PhraseSetView screen={screen} />;
+      // PREVIEW: also when a phrase carries its meaning (A1-C01 Batch B).
+      return (screen as PhraseSetPlusScreen).lead_first || (screen as PhraseSetPlusScreen).phrases.some((p) => p.meaning) ? (
+        <PhraseSetPlus screen={screen as PhraseSetPlusScreen} />
+      ) : (
+        <PhraseSetView screen={screen} />
+      );
     case 'notice':
       // PREVIEW: fork with optional example labels.
       return <NoticePlus screen={screen as NoticePlusScreen} onResolved={onResolved} />;
@@ -534,10 +658,11 @@ const ScreenView: React.FC<{
     case 'text_input':
     case 'pronunciation':
       // PREVIEW: fork with fill-in completion and honest speaking/typing notes.
-      return <AnswerScreenPlus screen={screen} onResolved={onResolved} inSequence={inSequence} />;
+      return <AnswerScreenPlus screen={screen} onResolved={onResolved} inSequence={inSequence} singleAttempt={assessment && screen.scored} />;
     case 'dialogue':
       // PREVIEW: listen_first variant; falls back to the app's DialogueView.
-      return 'listen_first' in screen && screen.listen_first ? <ListenFirstDialogueView screen={screen as ListenFirstDialogueScreen} /> : <DialogueView screen={screen} />;
+      // PREVIEW (LX audit): three or more speakers get one column with avatars (DialoguePlus).
+      return 'listen_first' in screen && screen.listen_first ? <ListenFirstDialogueView screen={screen as ListenFirstDialogueScreen} /> : <DialoguePlus screen={screen} />;
     case 'guided_exchange':
       // PREVIEW: fork with a collapsible "Your details" panel and per-turn phrase help.
       return <GuidedExchangePlus screen={screen} onResolved={onResolved} />;
@@ -545,10 +670,12 @@ const ScreenView: React.FC<{
       // PREVIEW: fork that shows the finished sentence (and optional audio) once it's right.
       return <ReorderPlus screen={screen} singleAttempt={assessment && screen.scored} onResolved={onResolved} />;
     case 'ai_setup':
-      return <AiSetupView screen={screen} scenario={scenarios.get(screen.scenario_id)} />;
+      // PREVIEW (LX audit, L03-S11): with a role card, the short setup (AiSetupPlus); else the app's view.
+      return <AiSetupPlus screen={screen} scenario={scenarios.get(screen.scenario_id)} />;
     case 'ai_conversation':
+      // PREVIEW: the fork with the role card, speaker reveal (LX-03) and narrator scene dividers.
       return (
-        <AiConversationView
+        <AiConversationPlus
           screen={screen}
           scenario={scenarios.get(screen.scenario_id)}
           helpPhrases={helpPhrases.get(screen.scenario_id) ?? scenarios.get(screen.scenario_id)?.allowed_language ?? []}

@@ -1,0 +1,979 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L04",
+  "chapter_id": "A1-C01",
+  "position": 7,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Meeting Someone New",
+  "learner_promise": "Show that you can meet someone new in English.",
+  "micro_objective": "Sample the Chapter 1 can-do moves with no new language: recall, listening, language control, reading, a two-part scored role-play and a short controlled correction.",
+  "estimated_minutes": 18,
+  "support_range": [
+    "S0",
+    "S0"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "A1-C01-L01: Hi. / Hello. / I'm [name].",
+    "A1-C01-L02: What's your name? / Nice to meet you. / Nice to meet you, too.",
+    "A1-C01-L05: How are you? / I'm fine, thanks. And you?",
+    "A1-C01-L03: This is my friend, [name].",
+    "A1-C01-L06: My name's [name], not [name]. / That's OK.",
+    "A1-C01-L07: See you later. / Bye. / Goodbye."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 1 checkpoint.",
+    "recap": [
+      "Greet and exchange names",
+      "Ask how someone is",
+      "Introduce a friend",
+      "Correct a name",
+      "Finish a conversation"
+    ],
+    "next_preview": "Next: Chapter 2 — Getting to Know People",
+    "cta": "Continue"
+  },
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C01-L04-S02",
+          "A1-C01-L04-S03"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C01-L04-S04",
+          "A1-C01-L04-S08"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C01-L04-S05",
+          "A1-C01-L04-S09"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C01-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C01-L04-S04"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Checkpoint passed",
+      "body": "All assessed tasks correct on the first try."
+    },
+    "passed": {
+      "title": "Checkpoint passed",
+      "can_do_list": [
+        "Greet and exchange names",
+        "Ask how someone is and ask back",
+        "Introduce a friend",
+        "Correct a mistaken name",
+        "Finish a conversation"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 1"
+    },
+    "not_yet": {
+      "title": "Not yet — practise and try a new checkpoint.",
+      "retry_targets": [
+        {
+          "when": "can-do below 2 because of the move: greet and ask name (review A1-C01-L02)",
+          "focus_card": "Hi. What's your name?",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "greet and ask name"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: give assigned name (review A1-C01-L01/L02)",
+          "focus_card": "I'm Maya.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "give assigned name"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: reciprocate introduction (review A1-C01-L02)",
+          "focus_card": "Nice to meet you, too.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "reciprocate introduction"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: reply and ask back (review A1-C01-L05)",
+          "focus_card": "I'm fine, thanks. And you?",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "reply and ask back"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: close (review A1-C01-L07)",
+          "focus_card": "See you later.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "close"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: correct mistaken name (review A1-C01-L06)",
+          "focus_card": "My name's Maya, not Leo.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "correct mistaken name"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: accept apology (review A1-C01-L06)",
+          "focus_card": "That's OK.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "accept apology"
+          }
+        },
+        {
+          "when": "can-do below 2 because of the move: introduce friend (review A1-C01-L03)",
+          "focus_card": "This is my friend, Mia.",
+          "retry": "part",
+          "cta": "Practise that part",
+          "trigger": {
+            "learner_move": "introduce friend"
+          }
+        },
+        {
+          "when": "critical listening item wrong (review A1-C01-L01/L07)",
+          "retry": "micro",
+          "cta": "Practise that part",
+          "trigger": {
+            "critical_screen": "A1-C01-L04-S04"
+          }
+        }
+      ]
+    }
+  },
+  "ai_scenarios": [
+    {
+      "id": "A1-C01-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Role-play: two meetings",
+      "situation": "Two short meetings at the community centre. Your friend Mia is with you.",
+      "learner_role": "You are Maya. Your friend Mia is with you.",
+      "goal": "First meet a visitor. Later, talk to Alex and introduce Mia.",
+      "characters": [
+        {
+          "id": "leo",
+          "role": "Meets the learner first. Friendly, short sentences."
+        },
+        {
+          "id": "alex",
+          "role": "Comes over later and uses the wrong name at first."
+        },
+        {
+          "id": "mia",
+          "role": "The learner's friend. Speaks once, after the learner introduces her."
+        }
+      ],
+      "support_level": "S0",
+      "allowed_language": [
+        "Hi.",
+        "Hello.",
+        "Good morning.",
+        "What's your name?",
+        "I'm …",
+        "My name is …",
+        "Nice to meet you.",
+        "Nice to meet you, too.",
+        "You too.",
+        "How are you?",
+        "I'm fine, thanks. And you?",
+        "See you later.",
+        "Bye.",
+        "Goodbye.",
+        "My name's …, not ….",
+        "That's OK.",
+        "This is my friend, …"
+      ],
+      "forbidden_topics": [
+        "countries",
+        "jobs",
+        "age",
+        "spelling"
+      ],
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "leo"
+          },
+          "move": "greet"
+        },
+        {
+          "learner": {
+            "move": "greet and ask name",
+            "required": true,
+            "accepted": [
+              "(Hi|Hello|Good morning|Good afternoon|Good evening). (What's|What is) your name?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Greet the visitor first, then ask their name."
+              },
+              {
+                "pattern": "(Hi|Hello|Good morning|Good afternoon|Good evening).",
+                "feedback": "Good greeting. Now ask their name."
+              },
+              {
+                "pattern": "[(Hi|Hello|Good morning|Good afternoon|Good evening)] (I'm|I am|My name is|My name's) {name}.",
+                "feedback": "First ask their name."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say hello and ask their name: **Hi. What's your name?**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm Leo. What's your name?",
+          "audio": {
+            "text": "I'm Leo. What's your name?",
+            "speaker": "leo"
+          },
+          "move": "give name and ask"
+        },
+        {
+          "learner": {
+            "move": "give assigned name",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello)] [Leo] (I'm|I am|My name is|My name's) Maya [Nice to meet you [Leo]]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Maya.",
+                "feedback": "Say it in a sentence."
+              },
+              {
+                "pattern": "[(Hi|Hello)] [Leo] (I'm|I am|My name is|My name's) {name} [Nice to meet you [Leo]].",
+                "feedback": "Check your role card for your name."
+              },
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Leo asked you. Give your name."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Give your name: **I'm Maya.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "leo"
+          },
+          "move": "acknowledge"
+        },
+        {
+          "learner": {
+            "move": "reciprocate introduction",
+            "required": true,
+            "accepted": [
+              "You too [Leo].",
+              "Nice to meet you [too] [Leo]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(What's|What is) your name?",
+                "feedback": "Leo already told you his name. Reply to him."
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) Maya.",
+                "feedback": "Leo knows your name now. Reply to Nice to meet you."
+              },
+              {
+                "pattern": "Too.",
+                "feedback": "Say the whole reply."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Reply: **Nice to meet you, too.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "How are you?",
+          "audio": {
+            "text": "How are you?",
+            "speaker": "leo"
+          },
+          "move": "ask wellbeing"
+        },
+        {
+          "learner": {
+            "move": "reply and ask back",
+            "required": true,
+            "accepted": [
+              "[(I'm|I am)] (fine|good|OK|okay) [(thanks|thank you)]. (And you|How are you)?",
+              "Not bad [(thanks|thank you)]. (And you|How are you)?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "[(I'm|I am)] (fine|good|OK|okay) [(thanks|thank you)].",
+                "feedback": "Good answer. Now ask Leo back."
+              },
+              {
+                "pattern": "Not bad [(thanks|thank you)].",
+                "feedback": "Good answer. Now ask Leo back."
+              },
+              {
+                "pattern": "(And you|How are you)?",
+                "feedback": "Answer Leo first, then ask back."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **I'm fine, thanks. And you?**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm fine, thanks.",
+          "audio": {
+            "text": "I'm fine, thanks.",
+            "speaker": "leo"
+          },
+          "move": "answer"
+        },
+        {
+          "learner": {
+            "move": "close",
+            "required": true,
+            "accepted": [
+              "[(Great|Good)] [OK] (Bye|Goodbye|See you|See you later) [Leo]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Nice to meet you [too] [Leo].",
+                "feedback": "That’s friendly, but now finish the conversation."
+              },
+              {
+                "pattern": "(Thanks|Thank you).",
+                "feedback": "Now say goodbye to Leo."
+              },
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "That starts a conversation. Finish it instead."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **See you later.**"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Bye.",
+          "audio": {
+            "text": "Bye.",
+            "speaker": "leo"
+          },
+          "move": "close"
+        },
+        {
+          "speaker": "narrator",
+          "text": "Later, Alex comes over.",
+          "audio": {
+            "text": "Later, Alex comes over.",
+            "speaker": "narrator"
+          },
+          "move": "scene change"
+        },
+        {
+          "speaker": "alex",
+          "text": "Hi, Leo.",
+          "audio": {
+            "text": "Hi, Leo.",
+            "speaker": "alex"
+          },
+          "move": "use the wrong name"
+        },
+        {
+          "learner": {
+            "move": "correct mistaken name",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Maya not Leo."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(My name's|My name is|I'm|I am) Leo not Maya.",
+                "feedback": "Your name comes first, then not and the wrong name."
+              },
+              {
+                "pattern": "[(Hi|Hello)] [Alex] (My name's|My name is|I'm|I am) Maya.",
+                "feedback": "Good. Now say which name is wrong."
+              },
+              {
+                "pattern": "[I'm] sorry.",
+                "feedback": "Alex made the mistake. Correct your name."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **My name's Maya, not Leo.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Oh, I'm sorry.",
+          "audio": {
+            "text": "Oh, I'm sorry.",
+            "speaker": "alex"
+          },
+          "move": "apologise"
+        },
+        {
+          "learner": {
+            "move": "accept apology",
+            "required": true,
+            "accepted": [
+              "(That's|That is|It's|It is) (OK|okay) [Alex].",
+              "No problem [Alex]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[I'm] sorry.",
+                "feedback": "Alex said sorry, not you. Accept his apology."
+              },
+              {
+                "pattern": "(I'm|I am) (OK|okay|fine|good).",
+                "feedback": "That says how you are. Accept Alex’s apology."
+              },
+              {
+                "pattern": "Not bad [(thanks|thank you)].",
+                "feedback": "That answers How are you? Accept Alex’s apology."
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **That's OK.**"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Who is this?",
+          "audio": {
+            "text": "Who is this?",
+            "speaker": "alex"
+          },
+          "move": "ask about Mia"
+        },
+        {
+          "learner": {
+            "move": "introduce friend",
+            "required": true,
+            "accepted": [
+              "[Alex] This is [my friend] Mia [Alex]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "[Alex] This is [my friend] {name}.",
+                "feedback": "Check your role card: who is your friend?"
+              },
+              {
+                "pattern": "(I'm|I am|My name is|My name's) Mia.",
+                "feedback": "You are Maya. Introduce your friend."
+              },
+              {
+                "pattern": "[Alex] This my friend Mia.",
+                "feedback": "Check the words: This is …"
+              }
+            ],
+            "branches": [],
+            "feedback_no_match": "Say: **This is my friend, Mia.**"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "mia"
+          },
+          "move": "greet Alex"
+        },
+        {
+          "speaker": "alex",
+          "text": "Nice to meet you, too.",
+          "audio": {
+            "text": "Nice to meet you, too.",
+            "speaker": "alex"
+          },
+          "move": "reply"
+        }
+      ],
+      "off_script": [
+        {
+          "when": "the learner is silent or says something unrelated",
+          "response": "first miss: Not quite. Try again; second: the authored hint; Skip this line after three misses (scored as not matched)"
+        }
+      ],
+      "success_criteria": [
+        "greet and ask name",
+        "give assigned name",
+        "reciprocate introduction",
+        "reply and ask back",
+        "close",
+        "correct mistaken name",
+        "accept apology",
+        "introduce friend"
+      ],
+      "not_required": [
+        "a greeting to Alex",
+        "Nice to meet you after giving the name"
+      ],
+      "feedback_success": "You finished the role-play. Your results come at the end.",
+      "can_do_rubric": {
+        "0": "one or more required turns skipped (never matched)",
+        "1": "all matched, but at least one only after the model answer",
+        "2": "all matched; the most support used was Try again or a hint without the answer",
+        "3": "all eight required turns matched on the first try"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You met Leo, fixed your name with Alex and introduced Mia."
+        ],
+        "improvement": [
+          {
+            "when": "close not matched",
+            "text": "To finish, say **See you later.** or **Bye.**"
+          },
+          {
+            "when": "introduce friend not matched",
+            "text": "Introduce your friend: **This is my friend, Mia.**"
+          },
+          {
+            "when": "correct mistaken name not matched",
+            "text": "Correct your name: **My name's Maya, not Leo.**"
+          }
+        ]
+      },
+      "speaker_reveal": [
+        {
+          "speaker": "leo",
+          "before": "New visitor",
+          "at": 2
+        }
+      ],
+      "dividers": [
+        {
+          "at": 11,
+          "label": "Later",
+          "localizations": {
+            "ar": {
+              "label": "لاحقًا"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "A1-C01-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 1 checkpoint",
+      "subtitle": "Meeting Someone New",
+      "body": "First, two short meetings. Then listen, remember phrases and answer short questions. Scored short questions have one try. In the role-play, hints or retries affect your result. Finish with a reading and writing practice task.",
+      "localizations": {
+        "ar": {
+          "subtitle": "لقاء شخص جديد"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Start role-play",
+      "title": "Role-play: two meetings",
+      "scenario_id": "A1-C01-AI-02",
+      "useful_language": [],
+      "localizations": {
+        "ar": {
+          "title": "تمثيل أدوار: لقاءان"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "scenario_id": "A1-C01-AI-02",
+      "role": {
+        "facts": [
+          {
+            "label": "Name",
+            "value": "Maya"
+          },
+          {
+            "label": "Friend",
+            "value": "Mia"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C01-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "Listen. Which name do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Hello. My name is Mia.",
+          "speaker": "mia"
+        }
+      },
+      "options": [
+        {
+          "text": "Mia",
+          "correct": true,
+          "feedback": "Correct: Mia."
+        },
+        {
+          "text": "Maya",
+          "correct": false,
+          "feedback": "The name was Mia, not Maya."
+        },
+        {
+          "text": "Leo",
+          "correct": false,
+          "feedback": "The name was Mia."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع. أي اسم تسمع؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S08",
+      "type": "choice",
+      "activity_type": "AT-13",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Choose a reply.",
+      "stimulus": {
+        "audio": {
+          "text": "I'm fine, thanks. And you?",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "I'm good, thanks.",
+          "correct": true,
+          "feedback": "Correct. Leo asked And you?, so you say how you are."
+        },
+        {
+          "text": "What's your name?",
+          "correct": false,
+          "feedback": "Leo asked how you are. A good reply is: I’m good, thanks."
+        },
+        {
+          "text": "I'm Leo.",
+          "correct": false,
+          "feedback": "Leo asked how you are. A good reply is: I’m good, thanks."
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر ردًّا."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S02",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the question",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct.",
+      "allow_retry": false,
+      "text_fallback": true,
+      "accepted": [
+        "(What's|What is) your name?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "[(What's|What is|What)] name?",
+          "feedback": "The question needs your: What’s your name?"
+        },
+        {
+          "pattern": "Your name?",
+          "feedback": "In this task, the whole question is: What’s your name?"
+        },
+        {
+          "pattern": "ما اسمك؟",
+          "feedback": "This task asks for the English question: What’s your name?"
+        }
+      ],
+      "feedback_no_match": "The question is: What’s your name?",
+      "authoring_note": "Scored recall, one attempt (the preview locks scored speaking after the first answer). Cue taught as required content in A1-C01-L02-S05. Feedback explains; it never invites another try.",
+      "cue": {
+        "text": "ما اسمك؟",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C01-L04-S03",
+      "type": "speaking",
+      "activity_type": "AT-28",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the phrase",
+      "situation": null,
+      "partner": null,
+      "prompt": "Say it in English.",
+      "support": null,
+      "secondary_text": null,
+      "feedback_success": "Correct.",
+      "allow_retry": false,
+      "text_fallback": true,
+      "accepted": [
+        "See you later."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(Bye|Goodbye) [{name}].",
+          "feedback": "That finishes a conversation too, but this cue is See you later."
+        },
+        {
+          "pattern": "See you.",
+          "feedback": "Close: the whole phrase is See you later."
+        },
+        {
+          "pattern": "أراك لاحقًا",
+          "feedback": "This task asks for the English phrase: See you later."
+        }
+      ],
+      "feedback_no_match": "The phrase is: See you later.",
+      "authoring_note": "Scored recall, one attempt. Cue taught as required content in A1-C01-L07-S14.",
+      "cue": {
+        "text": "أراك لاحقًا",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C01-L04-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your friend is Alex. Introduce him.",
+      "mode": "words",
+      "items": [
+        "friend",
+        "Alex",
+        "This",
+        "my",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "This",
+          "is",
+          "my",
+          "friend",
+          "Alex"
+        ]
+      ],
+      "feedback_correct": "Correct. **This is my friend, Alex.**",
+      "feedback_incorrect": "The introduction is: This is my friend, Alex.",
+      "localizations": {
+        "ar": {
+          "prompt": "صديقك اسمه أليكس. عرّف به."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S09",
+      "type": "choice",
+      "activity_type": "AT-11",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which sentence is written correctly?",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "I'm Nora.",
+          "correct": true,
+          "feedback": "Correct. Capital I, capital N, apostrophe and full stop."
+        },
+        {
+          "text": "i'm Nora.",
+          "correct": false,
+          "feedback": "I is always a capital letter: I’m Nora."
+        },
+        {
+          "text": "Im Nora.",
+          "correct": false,
+          "feedback": "I’m needs an apostrophe: I’m Nora."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "authoring_note": "Written-convention recognition (language control); not a strict production score.",
+      "localizations": {
+        "ar": {
+          "prompt": "اختر الجملة المكتوبة بطريقة صحيحة."
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S10",
+      "type": "choice",
+      "activity_type": "AT-21",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Read. Who is the friend?",
+      "stimulus": {
+        "text": "Hello. I'm Maya. This is my friend, Leo."
+      },
+      "options": [
+        {
+          "text": "Leo",
+          "correct": true,
+          "feedback": "Yes. Maya says: This is my friend, Leo."
+        },
+        {
+          "text": "Mia",
+          "correct": false,
+          "feedback": "Read again: Maya’s friend is Leo."
+        },
+        {
+          "text": "Alex",
+          "correct": false,
+          "feedback": "Alex isn’t in the text. Maya’s friend is Leo."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "authoring_note": "Reading evidence, recorded separately: not in any scoring component. LX Design Audit v1, Batch B (29 Nov 2026): unscored practice evidence, after every scored item; shown apart from the scored results.",
+      "localizations": {
+        "ar": {
+          "prompt": "اقرأ. ما اسم الصديق؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C01-L04-S11",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "See results",
+      "title": "Write a correction",
+      "prompt": "Your name is Alex. Someone wrote Leo. Write a correction.",
+      "stimulus": null,
+      "support": null,
+      "secondary_text": "Check the capital letters, any apostrophe, the comma and the full stop.",
+      "feedback_success": "Well done! Check the capital letters, any apostrophe, the comma and the full stop.",
+      "allow_retry": true,
+      "accepted": [
+        "(My name's|My name is|I'm|I am) Alex not Leo."
+      ],
+      "near_misses": [
+        {
+          "pattern": "(My name's|My name is|I'm|I am) Leo not Alex.",
+          "feedback": "The right name comes first: My name’s Alex, not Leo."
+        },
+        {
+          "pattern": "(My name's|My name is|I'm|I am) Alex.",
+          "feedback": "Good. Now add not and the wrong name."
+        },
+        {
+          "pattern": "My name Alex not Leo.",
+          "feedback": "Add ’s: My name’s Alex, not Leo."
+        }
+      ],
+      "feedback_no_match": "Write: **My name's Alex, not Leo.**",
+      "authoring_note": "Unscored controlled writing, after the scored items so it can't cue them. The matcher checks the construction only; capitals and punctuation are self-checked. LX Design Audit v1, Batch B (29 Nov 2026): unscored practice evidence, after every scored item; shown apart from the scored results.",
+      "localizations": {
+        "ar": {
+          "prompt": "اسمك أليكس، وكتب أحدهم ليو. اكتب تصحيحًا."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Supplied artifact hashes, not verification against remote frozen copies",
+  "sources": [
+    {
+      "archive": "A1-C01-L01(1).zip",
+      "member": "01-A1-C01-L01/A1-C01-L01.json",
+      "sha256": "f727a75262ebea95cdc87e0582fe7a8ae5b5228efcc2e094b714f5ff51fa223d"
+    },
+    {
+      "archive": "A1-C01-L01(1).zip",
+      "member": "SCREEN_TYPES.md",
+      "sha256": "71b55d65af448ed8353a07a4c2ee1a343f45f5c4bce31a2eea9e3eb24e026889"
+    },
+    {
+      "archive": "A1-C01-L01(1).zip",
+      "member": "LESSON_FORMAT.md",
+      "sha256": "3de68eb189386e8863d74e6dba51943c6719ee3eec65303c73efdaf77c2688da"
+    },
+    {
+      "archive": "A1-C02-L01(1).zip",
+      "member": "01-A1-C02-L01/A1-C02-L01.json",
+      "sha256": "debba2109ec20294b5ef53726f0337307f1514d52853842472b530bf4c9bfbe8"
+    },
+    {
+      "archive": "A1-C02-L01(1).zip",
+      "member": "SCREEN_TYPES.md",
+      "sha256": "71b55d65af448ed8353a07a4c2ee1a343f45f5c4bce31a2eea9e3eb24e026889"
+    },
+    {
+      "archive": "A1-C02-L01(1).zip",
+      "member": "LESSON_FORMAT.md",
+      "sha256": "3de68eb189386e8863d74e6dba51943c6719ee3eec65303c73efdaf77c2688da"
+    },
+    {
+      "file": "empower-a1-u01-stage06c4/UNIT_01_EDUCATIONAL_SPEC.md",
+      "sha256": "cd909374333cebd8d25573e0a73ac0a0eaa1b0e157f21629c0232b3256d297d3"
+    },
+    {
+      "file": "LanguaCinema-A1-Unit01-Pilot-Review/architecture-v1.1/UNIT_01_ARCHITECTURE.json",
+      "sha256": "de886c58215676487234592eef1ca653f3d4dd10d5eb783c917cc2ae861944df"
+    },
+    {
+      "file": "LanguaCinema-Engine-Improvement-v1/CONTENT_AUTHORING_GUIDELINES_V2_DRAFT.md",
+      "sha256": "6d58eec8148b0bad5179b315c88297e257248e927e9bb8460757295b4e50f173"
+    }
+  ],
+  "reference_structural_checks": [
+    {
+      "lesson": "A1-C01-L01",
+      "screens": 18,
+      "retained": 16,
+      "added": [
+        "A1-C01-L01-S14",
+        "A1-C01-L01-S15"
+      ],
+      "changed_existing_types": 0,
+      "groups": 1,
+      "logical_containers": 17
+    },
+    {
+      "lesson": "A1-C02-L01",
+      "screens": 31,
+      "retained": 29,
+      "added": [
+        "A1-C02-L01-S26A",
+        "A1-C02-L01-S29A"
+      ],
+      "changed_existing_types": 0,
+      "groups": 6,
+      "logical_containers": 22
+    }
+  ],
+  "not_executed": [
+    "84 answer tests",
+    "28 browser tests",
+    "actual app validator",
+    "freeze checker",
+    "audio/mic tests",
+    "learner performance"
+  ]
+}

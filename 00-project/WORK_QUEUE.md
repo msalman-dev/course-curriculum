@@ -1,13 +1,19 @@
 # Work queue
 
-Updated 27 Oct 2026. Earlier queues are in `history/2026-10-27-before-consolidation/WORK_QUEUE.md` (historical; B2 C05–C08 bulk production is cancelled).
+Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidation/WORK_QUEUE.md` (historical; B2 C05–C08 bulk production is cancelled).
 
 ## Now
 
 1. **Owner review of B1-C04 R4.** Play it in `demo/index.html` and collect notes from the reviewer drawer (Export notes). Revise the chapter from that feedback.
    Files: `levels/b1/02-pilots/ch04-talking-about-progress-and-achievements/data/*.json`. After editing, run `source/render_lesson_script.py` and `tools/validate_with_app.ts` (with `source/answer_tests_r4.json`), then rebuild the preview.
 
-2a. **A1 pilots: owner review of the refinement** (`review-packs/A1-C01-L01.zip`, `review-packs/A1-C02-L01.zip`). The direction is approved. Next is main-app integration (`plans/ENGINE_IMPROVEMENTS_FOR_APP.md`), not another preview redesign. Don't apply the new pattern to other lessons until the owner says so.
+2a. **A1 Chapter 1: accepted (29 Nov 2026), final L02-S10 correction verified.** Snapshot `accepted/A1-C01-v1.0/`. Remaining: final artwork, audio verification, learner testing, production integration (all outside current scope). Keep it stable: run `tools/check_accepted_snapshot.sh 00-project/accepted/A1-C01-v1.0` and the regression suites after any shared-renderer change.
+
+2b. **A1 Chapter 2, Batch A (L02, L06, L03): accepted (29 Nov 2026).** The snapshot is `accepted/A1-C02-batch-a-v1.0/`; check it with `tools/check_accepted_snapshot.sh`.
+   - **Legacy L04/L05:** the positions (7, 13) are approved, but the content isn't and still awaits revision.
+   - **Chapter 2 Batch B (L08, L07, L04, L09): implemented 29 Nov, waiting for independent educational review** (`imports/2026-11-29-chatgpt-a1-c02-batch-b-design-v1/IMPLEMENTATION_REPORT.md`, four packs). Then apply the review. Don't start Batch C (or author later C02 lessons) before that and before ChatGPT's designs arrive.
+     - Reuse the approved capabilities where they fit, with no fixed screen sequence.
+     - After changes, run the validator with `tests/answer_tests_A1-C02.json`, `c02_checks.mjs`, `lesson_checks.mjs`, both snapshot checks and the reference checks.
 
 ## Next, after the owner's feedback on C04
 

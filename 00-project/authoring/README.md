@@ -2,8 +2,10 @@
 
 | File | What it is |
 |---|---|
-| [SCREEN_TYPES.md](SCREEN_TYPES.md) | Every screen type: purpose, fields, behaviour and a real example. Generated; rebuild with `python3 tools/build_screen_types_doc.py`. |
-| [LESSON_FORMAT.md](LESSON_FORMAT.md) | The shape of a lesson and chapter file, plus the quality rules. |
+| [standards-v2/](standards-v2/README.md) | **The educational standard** (adopted 28 Nov 2026): [Content Authoring Guidelines v2](standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md), the [lesson brief template](standards-v2/LESSON_BRIEF_TEMPLATE.md), the [QA checklist](standards-v2/LESSON_QA_CHECKLIST.md), and which checklist items a tool checks. |
+| [SCREEN_TYPES.md](SCREEN_TYPES.md) | **Technical contract:** every screen type, its purpose, fields, behaviour and a real example. Generated; rebuild with `python3 tools/build_screen_types_doc.py`. |
+| [LESSON_FORMAT.md](LESSON_FORMAT.md) | **Technical contract:** the shape of a lesson and chapter file, plus the format rules. |
+| `00-project/reference-lessons/` | Reference lessons v1.0 (frozen): examples of implementation quality, not a screen sequence to copy. |
 | `course-maps/<LEVEL>_COURSE_MAP.md` | What each chapter and lesson actually teaches, generated from the lesson files: `python3 tools/build_course_map.py A1 A2 B1`. Send it with the level's syllabus so ChatGPT knows what learners already know. |
 | Level syllabus | A1: `levels/a1/00-canonical/a1_canonical_syllabus_v1_locked.md` (the full plan: scope, progression, chapter goals). B1: `levels/b1/01-curriculum-development/en_b1_syllabus_and_lesson_outlines_v0.4.md`. |
 | [prompts/create_lesson.md](prompts/create_lesson.md) | Prompt for ChatGPT to write a new lesson. |
@@ -24,18 +26,20 @@
 
 ## Create a new lesson with ChatGPT
 
-1. Use [prompts/create_lesson.md](prompts/create_lesson.md). Attach `SCREEN_TYPES.md`, `LESSON_FORMAT.md`, the chapter file and one or two lessons from the same chapter.
+Only once the owner has supplied the lesson's educational specification.
+
+1. Use [prompts/create_lesson.md](prompts/create_lesson.md). Attach the guidelines, the lesson brief (or the specification), `SCREEN_TYPES.md`, `LESSON_FORMAT.md`, the chapter file, the earlier lessons of the chapter and one reference lesson.
 2. Save the answer to a file; the code fence can stay. Then run `node tools/import_lesson.mjs that-file.json`.
    - It checks the lesson with the app's validator in a temporary copy, and writes nothing if there are errors. Paste the errors back to ChatGPT.
    - If it passes, it saves the file in the chapter folder and adds the lesson to the chapter.
    - Use `--dry-run` to check without saving.
-3. Rebuild the preview and play the lesson. Then make a review pack for it.
+3. Validate the chapter with the lesson's answer tests, rebuild the preview and play the lesson (support text on and off). Run `tools/check_reference_lessons.sh`. Then make a review pack and fill in the QA checklist (`briefs/<lesson id>-qa.md`).
 
 **A new chapter:** ChatGPT also writes the chapter file. Import both files at once: `node tools/import_lesson.mjs chapter.json lesson1.json … --chapter-dir levels/<level>/02-pilots/chNN-<slug>/data`.
 
 ## New screen types
 
-If ChatGPT's review or new lesson includes a "PROPOSED SCREEN TYPE", give it to Claude. Claude builds it in the preview (`demo/app/src/proposed-screens/`), adds it to the checker (`tools/proposed_lc_extensions.ts`) and to `SCREEN_TYPES.md`, and documents how to port it to the app. The app gets it when the owner ports the proposed types.
+If ChatGPT's review or new lesson includes a "PROPOSED PREVIEW EXTENSION" (or "PROPOSED SCREEN TYPE"), the owner approves it first (guidelines §1). Then Claude builds it in the preview (`demo/app/src/proposed-screens/`), adds it to the checker (`tools/proposed_lc_extensions.ts`) and to `SCREEN_TYPES.md`, adds a runtime check, and documents how to port it to the app. The app gets it when the owner ports the proposed types.
 
 ## Keep in mind
 

@@ -1,0 +1,507 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C01-L04",
+  "chapter_id": "A1-C01",
+  "position": 7,
+  "kind": "checkpoint",
+  "title": "Checkpoint: Meeting Someone New",
+  "learner_promise": "Show that you can meet someone new in a short English conversation.",
+  "micro_objective": "Demonstrate the Chapter 1 can-do: greet, exchange names, introduce another person, and finish a short conversation.",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S5"
+  ],
+  "target_language": {
+    "core": [],
+    "exposure": []
+  },
+  "recycled_language": [
+    "Hello.",
+    "Hi.",
+    "I'm...",
+    "My name is...",
+    "What's your name?",
+    "Nice to meet you.",
+    "This is my friend, ...",
+    "Goodbye.",
+    "See you.",
+    "See you later."
+  ],
+  "completion": {
+    "title": "Checkpoint complete",
+    "ability": "You finished the Chapter 1 checkpoint.",
+    "recap": [
+      "Greet and exchange names",
+      "Introduce another person",
+      "Finish a short conversation"
+    ],
+    "next_preview": "Next: Chapter 2 — Where Are You From?",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C01-L04-S01",
+      "type": "checkpoint_intro",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start checkpoint",
+      "title": "Your Chapter 1 checkpoint",
+      "subtitle": "Meeting Someone New",
+      "body": "First, check a few useful phrases. Then have a short conversation."
+    },
+    {
+      "id": "A1-C01-L04-S02",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which line asks for a name?",
+      "options": [
+        {
+          "text": "What's your name?",
+          "correct": true,
+          "feedback": "Correct. This asks for a name."
+        },
+        {
+          "text": "Nice to meet you.",
+          "correct": false,
+          "feedback": "This is a friendly response after meeting someone."
+        },
+        {
+          "text": "See you later.",
+          "correct": false,
+          "feedback": "This finishes a conversation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L04-S03",
+      "type": "choice",
+      "activity_type": "AT-37",
+      "support_level": "S0",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which line introduces Mia?",
+      "options": [
+        {
+          "text": "This is my friend, Mia.",
+          "correct": true,
+          "feedback": "Correct. This introduces Mia."
+        },
+        {
+          "text": "I'm Mia.",
+          "correct": false,
+          "feedback": "This line gives a name. It doesn't introduce Mia."
+        },
+        {
+          "text": "Goodbye.",
+          "correct": false,
+          "feedback": "This finishes a conversation."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null
+    },
+    {
+      "id": "A1-C01-L04-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": true,
+      "critical": true,
+      "cta": "Continue",
+      "prompt": "What do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Hi. I'm Alex.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Hi. I'm Alex.",
+          "correct": true,
+          "feedback": "Correct. You heard **Hi. I'm Alex.**"
+        },
+        {
+          "text": "Hi. I'm Maya.",
+          "correct": false,
+          "feedback": "The speaker says **Hi. I'm Alex.**"
+        },
+        {
+          "text": "Hi. I'm Leo.",
+          "correct": false,
+          "feedback": "The speaker says **Hi. I'm Alex.**"
+        }
+      ],
+      "transcript_after": true,
+      "max_replays": 1
+    },
+    {
+      "id": "A1-C01-L04-S05",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S1",
+      "scored": true,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Put the introduction in order.",
+      "mode": "words",
+      "items": [
+        "Mia.",
+        "friend,",
+        "This",
+        "my",
+        "is"
+      ],
+      "correct_orders": [
+        [
+          "This",
+          "is",
+          "my",
+          "friend,",
+          "Mia."
+        ]
+      ],
+      "feedback_correct": "Correct. **This is my friend, Mia.**",
+      "feedback_incorrect": "Not quite. The introduction is **This is my friend, Mia.**"
+    },
+    {
+      "id": "A1-C01-L04-S06",
+      "type": "ai_setup",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": false,
+      "critical": false,
+      "cta": "Start conversation",
+      "title": "Conversation checkpoint",
+      "scenario_id": "A1-C01-AI-02",
+      "useful_language": []
+    },
+    {
+      "id": "A1-C01-L04-S07",
+      "type": "ai_conversation",
+      "activity_type": null,
+      "support_level": "S5",
+      "scored": true,
+      "critical": false,
+      "cta": "See results",
+      "scenario_id": "A1-C01-AI-02"
+    }
+  ],
+  "ai_scenarios": [
+    {
+      "id": "A1-C01-AI-02",
+      "mode": "checkpoint",
+      "band": "A1-Early",
+      "title": "Conversation checkpoint",
+      "situation": "You meet Alex. Mia is with you.",
+      "learner_role": "You are meeting Alex for the first time.",
+      "goal": "Give your name, introduce Mia, and finish the conversation.",
+      "characters": [
+        {
+          "id": "alex",
+          "role": "A new person. Friendly, clear, and brief."
+        },
+        {
+          "id": "mia",
+          "role": "Your friend. Speaks for herself after you introduce her."
+        }
+      ],
+      "support_level": "S5",
+      "allowed_language": [
+        "Hello.",
+        "Hi.",
+        "I'm...",
+        "My name is...",
+        "What's your name?",
+        "Nice to meet you.",
+        "This is my friend, ...",
+        "Goodbye.",
+        "See you.",
+        "See you later."
+      ],
+      "forbidden_topics": [
+        "countries",
+        "age",
+        "jobs",
+        "phone numbers",
+        "spelling",
+        "how are you"
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "move": "greet, give name, ask learner's name",
+          "text": "Hi. I'm Alex. What's your name?",
+          "audio": {
+            "text": "Hi. I'm Alex. What's your name?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "give name",
+            "required": true,
+            "accepted": [
+              "[(Hi|Hello).] (I'm|I am) {name}.",
+              "[(Hi|Hello).] My name is {name}."
+            ],
+            "near_misses": [
+              {
+                "pattern": "{name}.",
+                "feedback": "Give your name with the full phrase: **I'm Noor.**"
+              }
+            ],
+            "feedback_no_match": "Give your name: **I'm Noor.**",
+            "branches": [
+              {
+                "if_matches": "[(Hi|Hello).] (I'm|I am) {name}. What's your name?",
+                "insert_turns": [
+                  {
+                    "speaker": "alex",
+                    "text": "I'm Alex.",
+                    "audio": {
+                      "text": "I'm Alex.",
+                      "speaker": "alex"
+                    }
+                  }
+                ]
+              },
+              {
+                "if_matches": "[(Hi|Hello).] My name is {name}. What's your name?",
+                "insert_turns": [
+                  {
+                    "speaker": "alex",
+                    "text": "I'm Alex.",
+                    "audio": {
+                      "text": "I'm Alex.",
+                      "speaker": "alex"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond to learner",
+          "text": "Nice to meet you, {learner_name}.",
+          "audio": null
+        },
+        {
+          "learner": {
+            "move": "introduce Mia",
+            "required": true,
+            "accepted": [
+              "This is my friend, Mia.",
+              "This is Mia."
+            ],
+            "near_misses": [
+              {
+                "pattern": "This my friend, Mia.",
+                "feedback": "Add **is**: **This is my friend, Mia.**"
+              },
+              {
+                "pattern": "This is my friend, {name}.",
+                "feedback": "Introduce Mia: **This is my friend, Mia.**"
+              }
+            ],
+            "feedback_no_match": "Introduce Mia: **This is my friend, Mia.**",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "mia",
+          "move": "respond after being introduced",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "respond to Mia",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "alex",
+          "move": "close",
+          "text": "See you later!",
+          "audio": {
+            "text": "See you later!",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "close",
+            "required": true,
+            "accepted": [
+              "(Goodbye|Bye|See you|See you later)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(Hi|Hello).",
+                "feedback": "That starts a conversation. To finish, say **See you.**"
+              }
+            ],
+            "feedback_no_match": "Finish the conversation: **See you.**",
+            "branches": []
+          }
+        }
+      ],
+      "off_script": [
+        {
+          "when": "learner asks Alex's name again after giving a name",
+          "response": "Alex gives his name briefly and the conversation continues"
+        },
+        {
+          "when": "learner is silent or says something unrelated",
+          "response": "follow support ladder D10"
+        }
+      ],
+      "success_criteria": [
+        "learner gave a name",
+        "learner introduced Mia",
+        "learner closed the conversation"
+      ],
+      "not_required": [
+        "a greeting before the learner gives a name"
+      ],
+      "can_do_rubric": {
+        "3": "all required turns matched with no support beyond replay",
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "1": "all required turns matched only after a frame or model (step 4–5)",
+        "0": "one or more required turns never matched"
+      },
+      "feedback_examples": {
+        "strength": [
+          "You gave your name, introduced Mia, and finished the conversation."
+        ],
+        "improvement": [
+          {
+            "when": "learner did not introduce Mia",
+            "text": "To introduce Mia, use **This is my friend, Mia.**"
+          },
+          {
+            "when": "learner did not close the conversation",
+            "text": "Finish with **Goodbye**, **See you**, or **See you later**."
+          },
+          {
+            "when": "learner did not give a name",
+            "text": "Give your name with **I'm...** or **My name is...**"
+          }
+        ]
+      }
+    }
+  ],
+  "scoring": {
+    "components": [
+      {
+        "id": "retrieval",
+        "screens": [
+          "A1-C01-L04-S02",
+          "A1-C01-L04-S03"
+        ],
+        "weight": 10
+      },
+      {
+        "id": "listening",
+        "screens": [
+          "A1-C01-L04-S04"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "language_control",
+        "screens": [
+          "A1-C01-L04-S05"
+        ],
+        "weight": 20
+      },
+      {
+        "id": "can_do",
+        "scenario_id": "A1-C01-AI-02",
+        "weight": 50
+      }
+    ],
+    "pass": {
+      "can_do_min": 2,
+      "other_items_min_percent": 70,
+      "critical_screens": [
+        "A1-C01-L04-S04"
+      ]
+    }
+  },
+  "results": {
+    "mastered": {
+      "title": "Excellent work",
+      "body": "You can meet someone new in English with very little support."
+    },
+    "passed": {
+      "title": "You can meet someone new in English",
+      "can_do_list": [
+        "Greet and exchange names",
+        "Introduce another person",
+        "Finish a short conversation"
+      ],
+      "cta": "Continue",
+      "secondary_cta": "Review Chapter 1"
+    },
+    "not_yet": {
+      "title": "Almost there",
+      "retry_targets": [
+        {
+          "when": "can_do below 2 because the learner did not introduce Mia",
+          "focus_card": "This is my friend, Mia.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "introduce Mia"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not give a name",
+          "focus_card": "I'm...",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "give name"
+          }
+        },
+        {
+          "when": "can_do below 2 because the learner did not close the conversation",
+          "focus_card": "See you.",
+          "retry": "part",
+          "cta": "Try that part again",
+          "trigger": {
+            "learner_move": "close"
+          }
+        },
+        {
+          "when": "critical listening item wrong",
+          "retry": "micro",
+          "cta": "Try that part again",
+          "trigger": {
+            "critical_screen": "A1-C01-L04-S04"
+          }
+        }
+      ]
+    }
+  }
+}

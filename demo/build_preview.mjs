@@ -171,6 +171,30 @@ if (fs.existsSync(manifest)) {
   }
 }
 
+// ── 3b. Preview images (LX-04 asset adapter) ─────────────────────────────────
+// demo/assets/images/manifest.json maps an image id to a file; each file is embedded once and the
+// ids point at it. Lesson JSON keeps only ids, so artwork can be replaced without touching lessons.
+const imageAssets = { files: {}, ids: {} };
+const imageManifest = path.join(HERE, 'assets/images/manifest.json');
+if (fs.existsSync(imageManifest)) {
+  const types = { '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp' };
+  for (const [id, entry] of Object.entries(JSON.parse(fs.readFileSync(imageManifest, 'utf8')).assets ?? {})) {
+    // A native emoji (e.g. a flag "🇲🇽", A1-C02 asset map) is drawn by the system font, not a file.
+    if (entry.emoji) {
+      imageAssets.ids[id] = { emoji: entry.emoji, status: entry.status ?? 'temporary' };
+      continue;
+    }
+    const abs = path.join(HERE, 'assets/images', entry.file);
+    const type = types[path.extname(abs).toLowerCase()];
+    if (!type || !fs.existsSync(abs)) {
+      console.warn(`Image ${id}: ${entry.file} is missing or not an image; the lesson shows its fallback.`);
+      continue;
+    }
+    imageAssets.files[entry.file] ??= `data:${type};base64,${fs.readFileSync(abs).toString('base64')}`;
+    imageAssets.ids[id] = { file: entry.file, status: entry.status ?? 'temporary' };
+  }
+}
+
 // ── 4. Build ─────────────────────────────────────────────────────────────────
 const fingerprint = crypto.createHash('sha256').update(JSON.stringify(hashes)).digest('hex');
 const generated = path.join(APP, 'src/generated');
@@ -181,11 +205,13 @@ const counts = {
   full_lessons: chapters.reduce((n, c) => n + c.lessons.filter((l) => l.full).length, 0),
   screens: Object.values(lessons).reduce((n, l) => n + (l.screens?.length ?? 0), 0),
   audio_clips: Object.keys(clips).length,
+  images: Object.keys(imageAssets.ids).length,
 };
 const usedLessons = Object.fromEntries(ids.filter((id) => lessons[id]).map((id) => [id, lessons[id]]));
 fs.writeFileSync(path.join(generated, 'course-data.json'), JSON.stringify({ generated: asOf, fingerprint, counts, chapters, lessons: usedLessons }));
 fs.writeFileSync(path.join(generated, 'validation.json'), JSON.stringify(validation));
 fs.writeFileSync(path.join(generated, 'audio-clips.json'), JSON.stringify(clips));
+fs.writeFileSync(path.join(generated, 'image-assets.json'), JSON.stringify(imageAssets));
 // The app's interface strings (web/messages/<locale>/<namespace>.json), as next-intl loads them.
 const messages = {};
 for (const locale of ['en', 'ar']) {

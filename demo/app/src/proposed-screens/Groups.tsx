@@ -8,6 +8,8 @@ import { AudioButton } from '@/components/course-player/LessonAudio';
 import { Card, Eyebrow, RichText, ScreenTitle } from '@/components/course-player/ui';
 import { Marked, type LanguageCardPlusScreen } from './TeachingPlus';
 import type { PreviewScreenPayload, ScreenGroup } from './types';
+import { sourceOf } from './localize';
+import { Thumbnail, imageAsset } from './PreviewImage';
 
 export const groupOf = (screen: PreviewScreenPayload | undefined): ScreenGroup | undefined =>
   (screen as { group?: ScreenGroup } | undefined)?.group;
@@ -25,14 +27,19 @@ export function groupRange(screens: (PreviewScreenPayload | undefined)[], index:
 
 /**
  * A "set": related language cards on one page, one compact row each (word, audio with slow
- * replay, meaning, example). Notes shared by every card are shown once. Images are left out: in a
- * compact set they would be decoration, and a missing picture must not leave an empty frame.
+ * replay, meaning, example). Notes shared by every card are shown once. A card's image is shown as
+ * a small thumbnail (LX-04) only when the preview has its file; a missing picture leaves no frame.
  */
 export const GroupSetView: React.FC<{ group: ScreenGroup; screens: PreviewScreenPayload[] }> = ({ group, screens }) => {
   const cards = screens.filter((s): s is LanguageCardScreen => s.type === 'language_card') as LanguageCardPlusScreen[];
-  const label = cards[0]?.label;
-  const notes = [...new Set(cards.map((c) => c.note).filter(Boolean))];
-  const sharedNote = notes.length === 1 && cards.every((c) => c.note) ? notes[0] : null;
+  // A1-C01 Batch B: when the cards have different labels ("Say it first" / "Reply"), each card shows
+  // its own; one shared label stays the page's eyebrow.
+  const labelSources = cards.map((c) => sourceOf(c.label));
+  const ownLabels = cards.length > 1 && labelSources.some((x) => x !== labelSources[0]);
+  const label = ownLabels ? null : cards[0]?.label;
+  // Compare the source text: with support text on, each note is a new localized element.
+  const sources = cards.map((c) => sourceOf(c.note));
+  const sharedNote = cards.length > 1 && sources[0] !== null && sources.every((x) => x === sources[0]) ? cards[0].note : null;
   return (
     <div className="space-y-5">
       <div className="space-y-2">
@@ -42,10 +49,16 @@ export const GroupSetView: React.FC<{ group: ScreenGroup; screens: PreviewScreen
       <div className="space-y-3">
         {cards.map((card) => (
           <Card key={card.id} className="space-y-3">
+            {ownLabels && card.label && (
+              <p dir="auto" data-card-label="" className="text-xs font-semibold uppercase tracking-wide text-primary">
+                <RichText text={card.label} />
+              </p>
+            )}
             <div className="flex items-center gap-4">
+              <Thumbnail image={card.image} />
               <AudioButton audio={card.target.audio} size="md" showSlow label={card.target.text} />
               <div className="min-w-0 flex-1">
-                <p data-content="" className="text-3xl font-extrabold tracking-tight text-foreground">
+                <p data-content="" className={card.image && imageAsset(card.image.id) ? 'break-words text-2xl font-extrabold tracking-tight text-foreground' : 'text-3xl font-extrabold tracking-tight text-foreground'}>
                   <Marked text={card.target.text} highlight={card.target.highlight} />
                 </p>
                 {card.meaning && (

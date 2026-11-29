@@ -1,4 +1,6 @@
-# Engine improvements to port to the app
+# Engine improvements to port to the app (deferred backlog)
+
+**Status: deferred (owner decision, 28 Nov 2026).** Main-app integration waits for a later milestone (after the chapter, Unit 1, or all of A1). Until then the standalone preview is the content-development and review environment, and the main application, its databases and its import pipeline are not modified. An integration start on 28 Nov was stopped before any change: no app files, branches or databases were changed.
 
 Written 28 Nov 2026 from ChatGPT's *Learning Engine Improvement Specification v1* (`00-project/imports/2026-11-28-chatgpt-engine-improvement-v1/`), then updated the same day with the owner's review of the two pilots. The curriculum repo only finalises content and screens; the owner ports them to the app. This file lists what the **app** needs, mapped to its real files. Nothing has been changed in the app.
 
@@ -25,11 +27,13 @@ The direction is approved: compact vocabulary sets, grouped recall sequences, ma
 | Matching (ENG-04) | `matching` screen: stable item ids, one-to-one `pairs`, tap to pair and to undo; taking an already-paired item undoes its pair (no double pairing). Check grades the mapping; right pairs lock; first-try correct only if the first check was all right. | `MatchingView.tsx` |
 | Role card (ENG-08) | `role: {facts: [{label, value}]}` on `speaking` and `guided_exchange`; sticks under the header. | `RoleCard.tsx` |
 | Recall cue | `cue: {text, lang?}` on `speaking` and `text_input`, shown large. | `AnswerScreenPlus.tsx` |
-| Visual grammar (ENG-07, part) | `language_card` `target.highlight` / `example.highlight`; `phrase_set` `lead_first`; notice examples with labels and highlights. | `TeachingPlus.tsx`, `NoticePlus.tsx` |
+| Visual grammar (ENG-07, part) | `language_card` `target.highlight` / `example.highlight`; `phrase_set` `lead_first`; notice examples with labels and highlights; punctuation-only highlights shown in a tinted box. | `TeachingPlus.tsx`, `NoticePlus.tsx` |
+| Recap | `recap` screen (title + up to 6 items) before the lesson end. | `RecapView.tsx` |
+| Supporting language | Lesson-level `target_language.supporting`: alternatives presented for recognition (authoring metadata). | `tools/proposed_lc_extensions.ts` |
 
 Field definitions: `00-project/authoring/SCREEN_TYPES.md` and `demo/app/src/proposed-screens/README.md`. Runtime tests: `demo/app/scripts/pilot_checks.mjs`.
 
-**Pilots:** A1-C01-L01 (18 screens) and A1-C02-L01 (31 screens). All 45 v1.2 ids are kept. New ids: C02 `S29A`, `S26A` (matching), C01 `S14` (writing conventions) and `S15` (recap). Old→new mapping and every edit are in `00-project/imports/2026-11-28-chatgpt-engine-improvement-v1/` (`apply_to_pilots.py`, `refine_pilots_owner_review.py`).
+**Reference lessons v1.0** (`00-project/reference-lessons/v1.0/`, with hashes and answer tests; check with `tools/check_reference_lessons.sh`): A1-C01-L01 (18 screens) and A1-C02-L01 (31 screens). All 45 v1.2 ids are kept. New ids: C02 `S29A`, `S26A` (matching), C01 `S14` (writing conventions) and `S15` (recap). Old→new mapping and every edit are in `00-project/imports/2026-11-28-chatgpt-engine-improvement-v1/` (`apply_to_pilots.py`, `refine_pilots_owner_review.py`).
 
 ## ENG-00 baseline: what the app has today (verified 28 Nov)
 
@@ -46,9 +50,9 @@ Field definitions: `00-project/authoring/SCREEN_TYPES.md` and `demo/app/src/prop
 | Persistence | `server/src/modules/learning/content/models.ts`, `content/importer.ts`, `attempts.service.ts`, `progress.models.ts` | Stable keys, revisions and attempt snapshots exist. Not exercised here. |
 | Old player | `web/src/components/course-player/ui.tsx:114` | `Feedback` passes message text to `textDirection()`, which expects a language code (always `ltr`). Only the old player uses it. Low priority. |
 
-Not done here (needs the app running): deployed build, import into an isolated V2 database, `npm run content:convert -- --check`, real devices. The source validator and the 80 answer cases were run with the app's own code (validator + `classifyAnswer`) and pass.
+Also seen on 28 Nov: `packages/learning` tests pass (48/48) on `09ee16f`; the server type check needs `npm run build:learning` first. Not done (needs the app running): deployed build, import into an isolated V2 database, `npm run content:convert -- --check`, real devices. The source validator and the 80 answer cases were run with the app's own code (validator + `classifyAnswer`) and pass.
 
-## Work for the app, in order
+## When integration resumes: work for the app, in order
 
 Small PRs, each with contract tests; old lessons and media lessons unaffected.
 
@@ -68,8 +72,71 @@ Small PRs, each with contract tests; old lessons and media lessons unaffected.
 
 7. **Groups** in `LessonPlayer.tsx` (and `StagedLessonPlayer.tsx` if it plays these lessons): a pure adapter over session steps; `set` → one page, each child marked viewed through presentation completion; `sequence` → shared frame, one child active, child title hidden.
 8. **Matching UI**: extend `PairMatcherInput` (tap to pair, undo, taking a paired item undoes it, per-pair result after grading) or port `MatchingView.tsx`.
-9. **Role card, cue, highlights, lead phrase**: port `RoleCard.tsx` (sticky, every role-play), the cue block, `Marked` highlighting and `PhraseSetPlus`.
+9. **Role card, cue, highlights, lead phrase**: port `RoleCard.tsx` (sticky, every role-play), the cue block, `Marked` highlighting, the punctuation box in notices and `PhraseSetPlus`.
+9a. **Recap:** the app validator accepts `recap`, but `convert.lib.ts` has no `recap` case and the app's completion screen doesn't show `completion.recap`. Convert `recap` to a presentation step (or show the recap on the completion screen) so A1-C01-L01-S15 plays the same in the app. Accept `target_language.supporting` in the validator (authoring metadata, never served, like `core` and `exposure`).
+9b. **Small contract gaps found while adopting the authoring standards v2 (28 Nov):**
+   - **Image ids on inserted screens:** the source validator's image id pattern allows only `sNN`, so a screen with a letter (`S07A`) can't carry an image. Accept `sNN[a-z]?` in the image id.
+   - **Contractions:** the matcher table (`packages/learning/src/shared/answerPattern.ts`) expands only I'm, you're, what's, it's, that's, he's, she's, we're, they're, don't, doesn't, isn't, aren't and can't. Adding I've, I'll, haven't, hasn't, didn't, wasn't, won't, where's and similar is the owner's planned "matcher contraction fix". Also the apostrophe-less *whats* (typed "whats your name" doesn't match today, while *im* and *dont* do; found by the A1-C01-L02 answer tests). Add specific words (e.g. *name's*, *where's*), not a general `'s` rule, which would misread possessives ("Leo's bag"). Lessons list both forms until then.
+   - **Success after a skipped line:** in scripted conversations and guided exchanges the old player shows the screen's success message even when the learner skipped a line (`ScriptedConversation.tsx`). Show a neutral end message when any required turn was skipped, and record the skip as evidence (item 5 above). Authors phrase success messages as practice until then.
+   - **`role` on `ai_conversation` (owner approved 28 Nov 2026):** the same `{facts}` card as speaking and guided exchanges, pinned at every learner turn. Validator, converter and V2 conversation step. Used by A1-C01-L04-S07.
+   - **Scored speaking / text_input / pronunciation take one attempt** in checkpoints (the old player only did this for choice and reorder).
+   - **Retries are practice (owner decision 28 Nov 2026):** a "Try that part again" retry must not replace first-attempt assessment evidence (supersedes D12's "latest evidence replaces" for evidence). Keep both records; decide separately whether progression may use the practice result.
+   - **`ai_conversation` is scripted role-play, not AI** (owner, 28 Nov 2026): no LLM dependency in this release; learner-facing names Role-play / Conversation practice. Real AI conversation is a future enhancement.
+9c. **LX Design Audit v1, Batch A (preview, 29 Nov 2026; approved, part of the accepted Chapter 1).** Specified in `00-project/imports/2026-11-28-chatgpt-lx-design-audit-v1/source/DESIGN_SPEC.md`; preview contract in `demo/app/src/proposed-screens/README.md`. To port after review:
+   - **`scene_sequence` (LX-01):** a presentation step with 1–6 scenes (label, required cue, picture, optional name card and facts, 1–6 lines). The player needs a footer "step" mode ("Next scene" / Back), a "visited every scene" gate that is **not** an answer or evidence, no autoplay, and audio stopped on scene change. Used by A1-C01-L05-S02 and L06-S02 (both were `situation`).
+   - **`pattern_explorer` (LX-02):** fact cards choosing fully authored model sentences (own audio and meaning), marks tied to facts (shape and a legend in words, not colour alone), contrast rows; "tried every model" gate, never evidence. Used by A1-C01-L03-S13 and L06-S08 (both were `notice`).
+   - **Pictures (LX-04):** the app's `LessonImage` is a placeholder. The preview maps image ids to files (`demo/assets/images/manifest.json`); the app needs an asset store keyed by image id, so artwork is replaced without touching lessons. A missing picture must fall back to text (labels, cues and facts stay); thumbnails in grouped cards (56–80 px); `cue.image` is decorative.
+   - **Fields:** `cue.image`, `language_card.facts` (`{label, value, mark?}`), `role` on `ai_setup` (short setup), `ai_scenarios[].localizations` (`goal`, `situation`), `instruction` as a localizable field, nested `localizations.ar.label` in scenes, models, contrast rows and facts.
+   - **Rendering:** dialogues with three or more speakers in one column with avatar and name on every line; notice labels in Arabic script shown as meanings; `\n` in typed-answer prompts as a line break.
+   - **Cast:** A1-C01 now lists `nora` (speaker of the L06-S08 model "My name's Nora, not Mia."); the app already has her voice.
+9d. **A1-C02 Batch A (preview, 29 Nov 2026; accepted after the 9f refinements).** `pattern_explorer` extended rather than a new profile type: models with authored `lines` (several speakers), card `name`, `speaker`/`addressee` perspective, plain `highlight`, fact `meaning` (required gloss), screen `image`. Also `notice.image`, native-emoji placeholder assets, multi-line cues and text stimuli. Matcher gaps to close later: a strict short-answer guard (today *Yes, I'm.* = *Yes, I am.* and *Yes, you're.* = *Yes, you are.* because I'm/you're are expanded), and the `{place}` slot accepts any word. Chapter manifests: A1-C02 lists the 13 Architecture v1.1 lessons (the old L04/L05 positions were corrected in 9f).
+9e. **Owner review of LX Batch A and LX Batch B (preview, 29 Nov 2026; approved; Chapter 1 accepted).**
+   - **Missing pictures** collapse, with their status shown to reviewers only.
+   - **Per-model contrast rows** (`models[].contrast`), with an optional Arabic `meaning`.
+   - **Speaker reveal (LX-03):** `speaker_reveal` on guided exchanges and scenarios. Display labels only, until the introduction line; header, setup and accessible names included. The app's conversation steps need the same rule.
+   - **Narrator `dividers`.**
+   - **Setup help:** useful language behind "What can I say?" on setup screens.
+   - **Language cards and phrase sets:** per-card labels in sets; `label` localizable; `phrase_set` phrase `meaning`.
+   - **Checkpoint result** (CHECKPOINT_DECISIONS.md):
+     - wording "Checkpoint passed" / "passed with support" / "Not yet — practise and try a new checkpoint." (never "mastered");
+     - a component breakdown, with unscored reading and writing apart;
+     - a practice list even after a pass;
+     - a fresh full attempt with a new attempt identity and the earlier results kept. The preview keeps them only for the session; the app must store attempts durably.
+   - **Not changed:** scoring and pass predicates.
+9f. **Owner review of A1-C02 Batch A (preview, 29 Nov 2026; accepted).**
+   - **`pattern_explorer` layouts:** `profile` (with `lines[].fact`), `visitor_card`, and `perspective` (with `participants`).
+   - **`notice`:** `layout: "pairs"`; `facts` with `fact_style: "door"`.
+   - **Learner-turn `instruction`:** the current turn only, with optional support text; not a hint, and not counted as support in scored conversations.
+   - **Short-answer guard (production requirement):**
+     - **Where:** in the app's answer checking, before contraction expansion.
+     - **What to reject:** a bare contracted affirmative short answer ("Yes, I'm.", "Yes, you're.", also when another sentence follows).
+     - **What to keep:** full sentences.
+     - **Reference:** `tools/short_answer_guard.ts`, with the tests in `answer_tests_A1-C02.json` (`guard_reject` / `guard_pass`).
+     - **Speech:** a transcript can't tell a spoken "I am" from "I'm"; decide how speech input is treated.
+   - **Chapter manifest:** the A1-C02 legacy L04 and L05 now have positions 7 and 13.
+9g. **Deferred matcher and assessment limitations (owner, 29 Nov 2026).** These stay open until the app work, and the preview doesn't solve them:
+   - **Open place slot:** `{place}` accepts any word (A1-C02-L02-S40 accepts "I'm from Japanese."). It needs a place list or a place-selection step.
+   - **Assessment from transcripts:** typed and spoken answers are judged from text alone. Pronunciation isn't checked, and a transcript can't tell a spoken "I am" from "I'm", so the short-answer rule can't be applied fairly to speech without a decision on how speech input is treated.
+   - **Production matcher changes:**
+     - the short-answer guard before contraction expansion (9f);
+     - more contractions beyond the 14 expanded today (name's, I've, …);
+     - both to be ported with their tests (`guard_reject` / `guard_pass` in `answer_tests_A1-C02.json`).
+9h. **A1-C02 Batch B (preview, 29 Nov 2026; pending owner review).**
+   - **Group perspective in `pattern_explorer`:** 2–4 participants, `groups` (members, shared facts only), list `addressee`, `referent`; badges Speaking / Listening / About with required Arabic meanings; relation row; screen-reader sentence "X speaks to Y about Z"; the checker's membership and person-agreement rules. Used by L08-S08/S19, L04-S04, L09-S19.
+   - **Role card:** `role.title` ("Practice card" / بطاقة تدريبية), `role` on `text_input`.
+   - **Short-answer guard:** "Yes, we're." joins the production guard requirement (9f); he/she/they cases already rejected by the reference guard.
+   - **Cast:** A1-C02 now lists `nora` and `eli` (both have app voices in `lessonAudio.ts`).
+   - **Audio QA:** the stress and this/these perception items (L07-S21–S24, L09-S15/S16) need human-checked recordings before learners; the browser voice is unverified.
 10. **Migration** (ENG-06): ids are kept; order and groups are presentation-only. New ids (C02 `S29A`, `S26A`; C01 `S14`, `S15`) are optional for learners who already finished the lesson; don't carry old completion as evidence for them.
+
+## Future: exercise localization for other support languages (not a blocker)
+
+The current model suits the first audience (Arabic speakers): Arabic meaning cues, recall cues and Arabic options are **required content** in the base fields, and only guidance is optional (`localizations`). For other support languages later:
+
+- Required support-language content needs its own per-language values: language-card meanings, recall `cue`s, meaning-choice options and matching right items, keyed by stable ids (options and items already have ids or positions to key on).
+- A lesson is offered in a support language only when **all** its required content exists in that language; there is no fallback for required content (a missing cue would make the exercise unanswerable). Optional guidance falls back to English.
+- The checker's rule "support text off can't hide an answer's cue" generalises to "every required cue exists in each offered support language".
+- Answers, patterns, target text and audio never change with the support language.
 
 ## Still deferred
 
