@@ -122,10 +122,10 @@ Small PRs, each with contract tests; old lessons and media lessons unaffected.
      - more contractions beyond the 14 expanded today (name's, I've, …);
      - both to be ported with their tests (`guard_reject` / `guard_pass` in `answer_tests_A1-C02.json`).
 9h. **A1-C02 Batch B (preview, 29 Nov 2026; the contracts are approved by the owner, 29 Nov 2026).**
-   - **Group perspective in `pattern_explorer`:** 2–4 participants, `groups` (members, shared facts only), list `addressee`, `referent`; badges Speaking / Listening / About with required Arabic meanings (يتحدث / يستمع / الحديث عن); relation row; screen-reader sentence "X speaks to Y about Z"; the checker's membership and person-agreement rules. Used by L08-S08/S19, L04-S04, L09-S19.
+   - **Group perspective in `pattern_explorer`:** 2–4 participants, `groups` (members, shared facts only), list `addressee`, `referent`; a compact scene (owner review, 30 Nov 2026: small avatars, group outlines, the speaker ringed, arrows to the listeners, the referent with a dashed ring; no visible role badges or relation strip; an avatar segmented control); screen-reader sentence "X speaks to Y about Z"; the checker's membership and person-agreement rules. Used by L08-S08/S19, L04-S04, L09-S19.
    - **Role card:** `role.title` ("Practice card" / بطاقة تدريبية), `role` on `text_input`.
    - **Future UX refinements (owner, 29 Nov 2026; not now, no broad renderer redesign):**
-     - a more compact perspective layout (less vertical space for 3–4 people at 320 px);
+     - ~~a more compact perspective layout~~ done in the preview (owner review, 30 Nov 2026);
      - clearer multi-person fact cards: the facts of each person or group visibly together, so a learner can compare people at a glance. This is a reusable improvement for the upcoming information-gap lessons (L10–L12); L04 is the current example.
    - **Short-answer guard:** "Yes, we're." joins the production guard requirement (9f); he/she/they cases already rejected by the reference guard.
    - **Cast:** A1-C02 now lists `nora` and `eli` (both have app voices in `lessonAudio.ts`).

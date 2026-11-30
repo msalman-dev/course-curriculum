@@ -67,12 +67,11 @@ for (const [L, short] of EXPLORERS) {
         // Both participants, fixed facts, the active speaker marked and the arrow pointing at the addressee.
         const name = (id) => id.charAt(0).toUpperCase() + id.slice(1);
         const speaking = await page.locator('[data-participant][data-speaking="true"]').getAttribute('data-participant');
-        const arrow = await page.locator('[data-stage] [data-arrow]').getAttribute('data-arrow');
-        const first = s.participants[0].speaker;
-        check(`${tag} view ${m.id}: ${name(m.speaker)} marked as speaking, arrow towards ${name(m.addressee)}`, speaking === m.speaker && arrow === (m.speaker === first ? 'right' : 'left'), `${speaking} ${arrow}`);
+        const arrow = await page.locator('[data-stage] svg [data-arrow]').getAttribute('data-arrow');
+        check(`${tag} view ${m.id}: ${name(m.speaker)} marked as speaking, arrow towards ${name(m.addressee)}`, speaking === m.speaker && arrow === `to-${m.addressee}`, `${speaking} ${arrow}`);
         const stage = (await page.locator('[data-stage]').innerText()).replace(/\s+/g, ' ');
         check(`${tag} view ${m.id}: both participants and their fixed facts shown`, s.participants.every((p) => stage.includes(name(p.speaker)) && p.facts.every((f) => stage.includes(f.value))));
-        check(`${tag} view ${m.id}: screen readers hear "${name(m.speaker)} speaks to ${name(m.addressee)}"`, (await page.locator('[data-stage] > .sr-only').innerText()).trim() === `${name(m.speaker)} speaks to ${name(m.addressee)}`);
+        check(`${tag} view ${m.id}: screen readers hear "${name(m.speaker)} speaks to ${name(m.addressee)}"`, (await page.locator('[data-stage-label]').innerText()).trim() === `${name(m.speaker)} speaks to ${name(m.addressee)}`);
         const rows = (m.contrast ?? []).map((c) => c.text);
         const otherRows = s.models.filter((o) => o.id !== m.id).flatMap((o) => (o.contrast ?? []).map((c) => c.text));
         const contrastText = (await page.locator('[data-contrast]').count()) ? await page.locator('[data-contrast]').innerText() : '';

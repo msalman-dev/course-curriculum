@@ -82,6 +82,7 @@ The map starts simple. Add a chapter when its lessons get runtime suites, a suit
   - they skip unaffected screens and stop playing after the last affected one;
   - when a shared-renderer change alters other screens' presentation, list those screens too (e.g. every perspective screen when a perspective label changes);
   - a full pack can always be made on request.
+- **Text only (owner preference, 30 Nov 2026):** `--text-only` makes a pack with no browser or screenshots (the lesson JSON, its readable script and the attachments) in seconds. It is the default way to make packs unless screenshots are asked for.
 - **Superseded packs:** they move to `review-packs/superseded-<date>/`.
 
 ## 6. Not weakened

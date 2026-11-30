@@ -1,0 +1,15 @@
+PASS — Pass 1: lesson identity, scope, documented fields, screen IDs, cast, localization fields, choice structure, unscored policy, all audio text consistency checks applicable.
+PASS — Pass 2: exact audio excerpt alignment with post-task dialogue; transcript_after false on linked items; separate reading and listening facts; reviewed answer key and feedback; fresh fictional people; no optional topic targets. Runtime transcript visibility remains untested.
+PASS — Pass 3: restricted local answer-pattern expansion and normalization check; all concrete fixtures, near-miss feedback and bold correction models, accept/near disjointness. This is not the app matcher.
+PASS — Pass 4: reloaded final JSON from disk; scope checked against actual chapter file and design; all required inputs in base fields. Manual screen-by-screen pedagogical review: no new core words, no story-fact reassignment, fresh reading reports, clear distinction between recognition and reporting. Actual preview, voice quality, STT and accessibility are deferred.
+
+{
+  "assertions": 214,
+  "audio_objects": 18,
+  "choice_options": 27,
+  "answer_cases": 26,
+  "feedback_models": 10,
+  "literal_pattern_expansions": 56
+}
+
+NOT RUN: actual app validator, proposed-contract checker, actual matcher, browser tests, audio or learner testing. Local checks cannot certify importer/runtime compatibility.

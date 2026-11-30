@@ -15,6 +15,9 @@
 //   node demo/app/scripts/review_pack.mjs B1-C04                a whole chapter
 //   options: --dark (dark theme), --out <dir> (default: review-packs at the curriculum root)
 //
+// --text-only (owner preference, 30 Nov 2026): no browser, no screenshots, no PDF: the lesson JSON and its
+// readable script (Markdown) only, with the attachments. Fast; use it unless screenshots are asked for.
+//
 // Two modes (testing and review policy, owner 30 Nov 2026: 00-project/authoring/TESTING_POLICY.md):
 //   Full pack (default): every screen. For new lessons, major redesigns and final chapter acceptance.
 //   Delta pack: --delta S05,S12,S14 --baseline <baseline pack> [--attach <change list, fixtures, …>]
@@ -123,14 +126,20 @@ async function pdfFor(browser, lesson, shots, file) {
   await page.context().close();
 }
 
-const browser = await launchBrowser();
+const TEXT_ONLY = flag('--text-only');
+const browser = TEXT_ONLY ? null : await launchBrowser();
 const report = [];
 for (const [n, lesson] of found.lessons.entries()) {
   const dir = path.join(OUT, `${pad(n + 1)}-${lesson.id}`);
   const shotDir = path.join(dir, 'screens');
-  fs.mkdirSync(shotDir, { recursive: true });
+  fs.mkdirSync(TEXT_ONLY ? dir : shotDir, { recursive: true });
   fs.writeFileSync(path.join(dir, `${lesson.id}.md`), renderLesson(lesson, characters));
   fs.writeFileSync(path.join(dir, `${lesson.id}.json`), JSON.stringify(lesson, null, 1) + '\n');
+  if (TEXT_ONLY) {
+    report.push({ lesson, shots: 0, stoppedAt: null, errors: [] });
+    console.log(`${lesson.id}: text only`);
+    continue;
+  }
 
   const { page, url } = await newPreviewPage(browser, DEMO, { colorScheme: flag('--dark') ? 'dark' : 'light', scale: 2 });
   const errors = [];
@@ -184,7 +193,7 @@ for (const [n, lesson] of found.lessons.entries()) {
   report.push({ lesson, shots: shots.length, stoppedAt, errors });
   console.log(`${lesson.id}: ${shots.length} screenshots${stoppedAt ? ` · stopped at ${stoppedAt}` : ''}${errors.length ? ` · page errors: ${errors.length}` : ''}`);
 }
-await browser.close();
+await browser?.close();
 
 // The request to send with the files: the review prompt from 00-project/authoring/prompts/review_lesson.md
 // (the part between the --- lines), with this pack's lessons filled in, plus the two references it cites.
@@ -195,10 +204,10 @@ const promptFile = fs.readFileSync(path.join(AUTHORING, 'prompts/review_lesson.m
 const prompt = promptFile.split(/^---$/m)[1]?.trim() ?? promptFile;
 fs.writeFileSync(
   path.join(OUT, 'REVIEW_REQUEST.md'),
-  `# Please review ${scope}${DELTA ? ' (delta)' : ''}\n\n${DELTA ? `**Delta pack:** this updates the baseline pack ${BASELINE}. Review the changed screens ${[...DELTA].join(', ')} (screenshots and PDF pages here) against the change list and before/after comparisons in attached/. The other screens are unchanged and as in the baseline; the full lesson JSON and script are included for reference.\n\n` : ''}Level: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => `${l.id}-review.pdf`).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md.\n\n${prompt}\n`
+  `# Please review ${scope}${DELTA ? ' (delta)' : ''}\n\n${DELTA ? `**Delta pack:** this updates the baseline pack ${BASELINE}. Review the changed screens ${[...DELTA].join(', ')} (screenshots and PDF pages here) against the change list and before/after comparisons in attached/. The other screens are unchanged and as in the baseline; the full lesson JSON and script are included for reference.\n\n` : ''}Level: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => (TEXT_ONLY ? `${l.id}.md and ${l.id}.json` : `${l.id}-review.pdf`)).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md.\n\n${prompt}\n`
 );
 for (const ref of ['SCREEN_TYPES.md', 'LESSON_FORMAT.md', 'standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md', 'standards-v2/LESSON_QA_CHECKLIST.md']) fs.copyFileSync(path.join(AUTHORING, ref), path.join(OUT, path.basename(ref)));
-const lines = report.map((r) => `- ${r.lesson.id} · ${r.lesson.title}: ${r.shots} screenshots${r.stoppedAt ? ` (stopped at ${r.stoppedAt}; later screens have text but no screenshots)` : ''}`);
+const lines = report.map((r) => `- ${r.lesson.id} · ${r.lesson.title}: ${TEXT_ONLY ? 'text only (lesson JSON and script)' : `${r.shots} screenshots`}${r.stoppedAt ? ` (stopped at ${r.stoppedAt}; later screens have text but no screenshots)` : ''}`);
 fs.writeFileSync(
   path.join(OUT, 'README.md'),
   `# ${DELTA ? 'Delta review pack' : 'Review pack'}: ${id}\n\n${DELTA ? `Mode: delta. Changed screens: ${[...DELTA].join(', ')}. Baseline: ${BASELINE}.\n\n` : 'Mode: full (every screen).\n\n'}Made ${new Date().toISOString().slice(0, 10)} from the built preview (snapshot in demo/snapshot_manifest.json).\n\n${lines.join('\n')}\n\nTo send to ChatGPT: upload the PDF(s) (they include the screenshots and the content), SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md and LESSON_QA_CHECKLIST.md, then paste REVIEW_REQUEST.md. The .md, .json and screens/ files are there if you want them.\n`

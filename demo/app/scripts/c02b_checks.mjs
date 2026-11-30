@@ -53,27 +53,27 @@ for (const [L, short] of [['A1-C02-L08', 'S08'], ['A1-C02-L08', 'S19'], ['A1-C02
       const stage = flat(await page.locator('[data-stage]').innerText());
       // Every participant with name and fixed facts (and required label meanings), the same in every view.
       for (const p of s.participants) {
-        check(`${tag} view ${m.id}: ${NAMES[p.speaker]} shown with fixed facts`, stage.includes(NAMES[p.speaker]) && (p.facts ?? []).every((f) => stage.includes(f.value) && (!f.meaning || stage.includes(f.meaning))));
+        // Compact scene (owner review, 30 Nov 2026): the people spoken about show every fact with its label meaning; others their values.
+        const full = !about.length || about.includes(p.speaker);
+        check(`${tag} view ${m.id}: ${NAMES[p.speaker]} shown with fixed facts`, stage.includes(NAMES[p.speaker]) && (p.facts ?? []).every((f) => stage.includes(f.value) && (!full || !f.meaning || stage.includes(f.meaning))));
         const el = page.locator(`[data-participant="${p.speaker}"]`);
-        const roles = (await el.locator('[data-roles]').getAttribute('data-roles')).split(' ').filter(Boolean);
+        const got = [];
+        for (const r of ['speaking', 'listening', 'about']) if ((await el.getAttribute(`data-${r}`)) === 'true') got.push(r);
         const want = [p.speaker === m.speaker && 'speaking', to.includes(p.speaker) && 'listening', about.includes(p.speaker) && 'about'].filter(Boolean);
-        check(`${tag} view ${m.id}: ${NAMES[p.speaker]} badges ${want.join('+') || 'none'}`, roles.join(' ') === want.join(' '), roles.join(' '));
+        check(`${tag} view ${m.id}: ${NAMES[p.speaker]} marked ${want.join('+') || 'none'} (data attributes)`, got.join(' ') === want.join(' '), got.join(' '));
       }
-      // Required Arabic for the role badges stays with the support text off.
-      const meanings = await page.locator('[data-stage] [data-role-meaning]').allInnerTexts();
-      check(`${tag} view ${m.id}: role badges carry their Arabic meanings (يتحدث / يستمع)`, meanings.includes('يتحدث') && meanings.includes('يستمع'));
+      // No visible role badges (owner review, 30 Nov 2026): roles are shown by rings and arrows.
+      check(`${tag} view ${m.id}: no visible Speaking / Listening / About badges`, !/\b(speaking|listening|about)\b/i.test(stage));
       // Group membership: outlined box with exactly its members (and genuinely shared facts).
       for (const g of s.groups ?? []) {
         const box = page.locator(`[data-group="${g.id}"]`);
         const inside = await box.locator('[data-participant]').evaluateAll((els) => els.map((e) => e.getAttribute('data-participant')));
         check(`${tag} view ${m.id}: group ${g.id} holds ${g.members.join(', ')} only`, JSON.stringify(inside) === JSON.stringify(g.members), inside.join(','));
-        check(`${tag} view ${m.id}: group label with مجموعة`, /group/i.test(await box.innerText()) && (await box.innerText()).includes('مجموعة'));
         for (const f of g.facts ?? []) check(`${tag} view ${m.id}: shared group fact ${f.label}: ${f.value}`, (await box.locator('[data-group-facts]').innerText()).includes(f.value));
       }
-      // Relation row and the screen-reader sentence.
-      const rel = flat(await page.locator('[data-relation]').innerText());
-      check(`${tag} view ${m.id}: relation ${NAMES[m.speaker]} → ${list(to)}${about.length ? `, about ${list(about)}` : ''}`,
-        (await page.locator('[data-relation-speaker]').innerText()).trim() === NAMES[m.speaker] && to.every((a) => rel.includes(NAMES[a])) && (about.length === 0 || (await page.locator('[data-relation-about]').innerText()).includes(list(about))));
+      // Arrows from the speaker to each listener, and the screen-reader sentence.
+      const arrows = ((await page.locator('[data-stage] svg[data-arrows]').getAttribute('data-arrows')) ?? '').split(' ').filter(Boolean);
+      check(`${tag} view ${m.id}: arrows ${NAMES[m.speaker]} → ${list(to)}`, JSON.stringify([...arrows].sort()) === JSON.stringify([...to].sort()) && (await page.locator(`[data-participant="${m.speaker}"]`).getAttribute('data-speaking')) === 'true', arrows.join(','));
       const sr = (await page.locator('[data-stage-label]').innerText()).trim();
       const expected = about.length ? `${NAMES[m.speaker]} speaks to ${list(to)} about ${list(about)}` : `${NAMES[m.speaker]} speaks to ${list(to)}`;
       check(`${tag} view ${m.id}: screen readers hear "${expected}"`, sr === expected, sr);
@@ -97,9 +97,9 @@ for (const [L, short] of [['A1-C02-L08', 'S08'], ['A1-C02-L08', 'S19'], ['A1-C02
     if (L === 'A1-C02-L04') {
       await page.locator(`[data-model="${s.models[0].id}"]`).click();
       check(`${tag}: speaker and referent are different people (Maya speaks, Leo is About)`, (await page.locator('[data-participant="maya"]').getAttribute('data-speaking')) === 'true' && (await page.locator('[data-participant="leo"]').getAttribute('data-about')) === 'true' && (await page.locator('[data-participant="leo"]').getAttribute('data-speaking')) === 'false');
-      // Owner review (29 Nov 2026): the About badge's Arabic meaning is الحديث عن.
-      const leoBadge = flat(await page.locator('[data-participant="leo"]').innerText());
-      check(`${tag}: the About badge reads "About" with الحديث عن (whatever the support setting)`, /about/i.test(leoBadge) && leoBadge.includes('الحديث عن') && !leoBadge.includes('المتحدث عنه'));
+      // Compact scene (owner review, 30 Nov 2026): the referent is marked by a dashed ring, not a badge.
+      const leoText = flat(await page.locator('[data-participant="leo"]').innerText());
+      check(`${tag}: Leo (spoken about) has the dashed ring and no visible badge`, (await page.locator('[data-participant="leo"] .border-dashed').count()) === 1 && !/about/i.test(leoText));
     }
     // Keyboard: Tab to a view and choose it with Space.
     const last = s.models.at(-1);
@@ -131,7 +131,7 @@ for (const [L, short] of [['A1-C02-L08', 'S08'], ['A1-C02-L08', 'S19'], ['A1-C02
   const { page, url } = await openPage(browser, { width: 320, height: 700, support: 'off' });
   for (const [L, short] of [['A1-C02-L06', 'S21'], ['A1-C02-L03', 'S28']]) {
     await goTo(page, url, L, short);
-    check(`${L.slice(-3)}-${short} (accepted Batch A): two-person stage unchanged (no multi stage, arrow, Speaking/Listening)`, (await page.locator('[data-stage-multi]').count()) === 0 && (await page.locator('[data-stage] [data-arrow]').count()) === 1 && /speaking/i.test(await mainText(page)) && /listening/i.test(await mainText(page)));
+    check(`${L.slice(-3)}-${short} (accepted Batch A): the two-person form uses the compact scene: one arrow, no visible badges`, (await page.locator('[data-stage-multi]').count()) === 0 && (await page.locator('[data-stage] svg [data-arrow]').count()) === 1 && !/\b(speaking|listening)\b/i.test(await page.locator('[data-stage]').innerText()));
   }
   await page.context().close();
 }

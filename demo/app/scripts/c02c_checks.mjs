@@ -326,7 +326,7 @@ for (const [L, sh, skipTurn] of [['A1-C02-L10', 'S08', 0], ['A1-C02-L10', 'S21',
   const s4 = await playTo(page, url, 'A1-C02-L11', 'S04');
   await page.locator('[data-model="outside"]').click();
   await wait(page, 200);
-  check('L11-S04: four-person perspective: Leo speaks to Alex about Maya and Mia (About badge with الحديث عن)', (await page.locator('[data-participant="leo"]').getAttribute('data-speaking')) === 'true' && (await page.locator('[data-participant="maya"]').getAttribute('data-about')) === 'true' && flat(await page.locator('[data-participant="maya"]').innerText()).includes('الحديث عن'));
+  check('L11-S04: four-person perspective: Leo speaks to Alex about Maya and Mia (compact scene: arrow to Alex, dashed ring on Maya)', (await page.locator('[data-participant="leo"]').getAttribute('data-speaking')) === 'true' && (await page.locator('[data-participant="maya"]').getAttribute('data-about')) === 'true' && (await page.locator('[data-stage] svg').getAttribute('data-arrows')) === 'alex');
   check('L11-S04: the group box shows the shared Room B with its meaning', flat(await mainText(page)).includes('Room B') && flat(await mainText(page)).includes('الغرفة'));
   check('L11-S04: no horizontal scroll at 320 px', await noHorizontalScroll(page));
   await page.context().close();

@@ -21,7 +21,8 @@
    "suites": [
     "c02_checks",
     "c02b_checks",
-    "c02c_checks"
+    "c02c_checks",
+    "c02_l12_checks"
    ],
    "reference": true,
    "lesson_checks_exclude": [
@@ -111,6 +112,20 @@
     "notice"
    ],
    "about": "A1-C02 Batch C (L10, L11): Information Board (hidden facts, reveals, assisted reveals, current card, read-only board, fresh practice), he/she/they guard, choice text cards, listening, reading"
+  },
+  "c02_l12_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/c02_l12_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "choice",
+    "dialogue",
+    "notice",
+    "speaking"
+   ],
+   "about": "A1-C02-L12: transcript visibility, reading stimuli, support off, reporting variants and feedback"
   }
  },
  "components": {
@@ -214,7 +229,7 @@
    "why": "documentation"
   },
   {
-   "match": "^demo/app/scripts/(lx_checks|checkpoint_checks|c02_checks|c02b_checks|c02c_checks)\\.mjs$",
+   "match": "^demo/app/scripts/(lx_checks|checkpoint_checks|c02_checks|c02b_checks|c02c_checks|c02_l12_checks)\\.mjs$",
    "kind": "suite_script",
    "level": 2,
    "why": "a check script: rerun that suite"

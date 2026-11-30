@@ -74,20 +74,28 @@
 ✔ A1-C02-L10 navigation: 23 pages for 23 screens (sets on one page)
 ✔ A1-C02-L10 completion screen reached
 ✔ A1-C02-L10 no page errors (support off)
+✔ A1-C02-L10 support on: Arabic guidance in its own RTL block
+✔ A1-C02-L10 wrong first: 4 wrong options, 15 near misses, 6 no-matches, 9 learner turns, 8 role-card checks
+✔ A1-C02-L10 wrong first: lesson still completes
+✔ A1-C02-L10 no page errors (wrong first)
+✔ A1-C02-L11 support off: no optional Arabic shown
+✔ A1-C02-L11 support off: every required cue, option, item and meaning shown
+✔ A1-C02-L11 navigation: 20 pages for 20 screens (sets on one page)
+✔ A1-C02-L11 completion screen reached
+✔ A1-C02-L11 no page errors (support off)
+✔ A1-C02-L11 support on: Arabic guidance in its own RTL block
 node:internal/modules/run_main:123
     triggerUncaughtException(
     ^
 
-page.goto: Target page, context or browser has been closed
-Call log:
-  - navigating to "file:///home/mahmoud/Documents/course-curriculum/demo/index.html#/A1-C02-L10", waiting until "load"
-
-    at open (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:68:14)
-    at async supportOn (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:131:20)
-    at async file:///home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:292:5 {
-  log: [
-    '  - navigating to "file:///home/mahmoud/Documents/course-curriculum/demo/index.html#/A1-C02-L10", waiting until "load"'
-  ]
+page.waitForTimeout: Target page, context or browser has been closed
+    at wait (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lib/play.mjs:62:46)
+    at typeAnswer (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lib/play.mjs:73:9)
+    at async custom (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:208:11)
+    at async play (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:78:17)
+    at async wrongFirst (/home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:167:3)
+    at async file:///home/mahmoud/Documents/course-curriculum/demo/app/scripts/lesson_checks.mjs:293:5 {
+  log: []
 }
 
 Node.js v22.20.0

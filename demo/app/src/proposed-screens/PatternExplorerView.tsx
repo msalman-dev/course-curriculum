@@ -22,10 +22,14 @@
 //                 person carries text badges Speaking / Listening / About (with their required Arabic
 //                 meanings); the referent also has a dashed outline, so roles never rely on colour. A
 //                 relation row shows speaker → listeners and "About: …"; screen readers hear "Maya
-//                 speaks to Alex about Maya and Mia". The two-person form above is unchanged.
-import React, { useEffect, useState } from 'react';
+//                 speaks to Alex about Maya and Mia".
+//                 Owner review (30 Nov 2026): both forms now use one compact scene (Scene): small
+//                 avatars, light group outlines, the speaker ringed, curved arrows to the listeners, the
+//                 referent with a dashed ring; no visible role badges or relation strip (roles stay in
+//                 data attributes and the screen-reader sentence); a compact avatar segmented control.
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useLocale, useTranslations } from 'next-intl';
-import { ArrowLeft, ArrowRight, Check, Ear, Mic, Play, Tag, Users } from 'lucide-react';
+import { ArrowRight, Check, Mic, Play, Tag } from 'lucide-react';
 import { LessonAudioProvider, AudioButton } from '@/components/course-player/LessonAudio';
 import { useLessonAudio } from '@/components/course-player/lessonAudioContext';
 import { useSpeakerName } from '@/components/course-player/castNames';
@@ -203,57 +207,6 @@ const SeenMark: React.FC = () => {
   );
 };
 
-/** Perspective stage: both participants with fixed facts, the speaker marked, an arrow to the addressee. */
-const Stage: React.FC<{ screen: PatternExplorerScreen; model: ExplorerModel }> = ({ screen, model }) => {
-  const tp = useTranslations('lessonPreview');
-  const name = useSpeakerName();
-  const people = screen.participants ?? [];
-  const speakerIndex = people.findIndex((p) => p.speaker === model.speaker);
-  const Arrow = speakerIndex === 0 ? ArrowRight : ArrowLeft;
-  return (
-    <div data-stage="" className="grid grid-cols-[1fr_auto_1fr] items-stretch gap-2">
-      <span className="sr-only">{tp('speaksTo', { from: name(model.speaker ?? ''), to: name(String(model.addressee ?? '')) })}</span>
-      {people.map((p, i) => {
-        const speaking = p.speaker === model.speaker;
-        const person = (
-          <div
-            key={p.speaker}
-            data-participant={p.speaker}
-            data-speaking={speaking ? 'true' : 'false'}
-            className={cn('min-w-0 rounded-2xl border-2 bg-card p-3 text-center transition', speaking ? 'border-primary shadow-sm' : 'border-border opacity-80')}
-          >
-            <SpeakerAvatar speaker={p.speaker} className="mx-auto h-10 w-10" />
-            <p className="mt-1 text-base font-bold text-foreground">{name(p.speaker)}</p>
-            <p className={cn('text-xs font-semibold uppercase tracking-wide', speaking ? 'text-primary' : 'text-muted-foreground')} data-role-in-turn="">
-              {speaking ? tp('speaking') : tp('listening')}
-            </p>
-            {(p.facts ?? []).map((f, j) => (
-              <div key={j} className="mt-1.5 border-t border-border/60 pt-1.5 text-start">
-                <p className="text-[0.7rem] font-semibold uppercase tracking-wide text-muted-foreground">
-                  <RichText text={f.label} />
-                </p>
-                <FactMeaning fact={f} />
-                <p data-content="" className="break-words text-sm font-bold text-foreground">{f.value}</p>
-              </div>
-            ))}
-          </div>
-        );
-        return i === 0 ? (
-          <React.Fragment key={p.speaker}>
-            {person}
-            <div aria-hidden className="grid place-items-center px-0.5">
-              <Arrow data-arrow={speakerIndex === 0 ? 'right' : 'left'} className="h-6 w-6 text-primary rtl:rotate-180" />
-            </div>
-          </React.Fragment>
-        ) : (
-          person
-        );
-      })}
-    </div>
-  );
-};
-
-type Role = 'speaking' | 'listening' | 'about';
 const asList = (value: string | string[] | null | undefined): string[] => (Array.isArray(value) ? value : value ? [value] : []);
 
 /** Batch B form: more than two people, groups, a list of addressees or a referent. */
@@ -268,142 +221,237 @@ function useNameList() {
   return (ids: string[]) => new Intl.ListFormat(locale, { style: 'long', type: 'conjunction' }).format(ids.map(name));
 }
 
-/** A role badge in words, with its required Arabic meaning under it when the UI is English. */
-const RoleBadge: React.FC<{ role: Role }> = ({ role }) => {
+/** The screen-reader sentence for a model: "Maya speaks to Alex about Maya and Mia". */
+function useRelation() {
   const tp = useTranslations('lessonPreview');
-  const locale = useLocale();
-  const Icon = role === 'speaking' ? Mic : role === 'listening' ? Ear : Tag;
-  return (
-    <span
-      data-role-badge={role}
-      className={cn(
-        'inline-flex flex-col items-center rounded-xl px-2 py-0.5 text-[0.7rem] font-bold uppercase leading-tight tracking-wide',
-        role === 'speaking' ? 'bg-primary text-primary-foreground' : role === 'listening' ? 'border border-foreground/40 text-foreground' : 'border border-dashed border-foreground/60 text-foreground'
-      )}
-    >
-      <span className="inline-flex items-center gap-1">
-        <Icon className="h-3 w-3" aria-hidden />
-        {tp(role)}
-      </span>
-      {locale !== 'ar' && (
-        <span lang="ar" dir="rtl" data-role-meaning="" className="text-[0.75rem] font-semibold normal-case tracking-normal">
-          {tp(`${role}Meaning`)}
-        </span>
-      )}
-    </span>
-  );
-};
-
-const MiniFacts: React.FC<{ facts?: Fact[] }> = ({ facts }) =>
-  facts?.length ? (
-    <div className="mt-1.5 space-y-1 text-start">
-      {facts.map((f, j) => (
-        <div key={j} data-participant-fact={plainOf(f.label)} className="border-t border-border/60 pt-1">
-          <p className="text-[0.7rem] font-semibold uppercase tracking-wide text-muted-foreground">
-            <RichText text={f.label} />
-          </p>
-          <FactMeaning fact={f} />
-          <p data-content="" className="break-words text-sm font-bold text-foreground">{f.value}</p>
-        </div>
-      ))}
-    </div>
-  ) : null;
-
-/** Multi-participant stage: groups as outlined boxes, each person with role badges and fixed facts. */
-const MultiStage: React.FC<{ screen: PatternExplorerScreen; model: ExplorerModel }> = ({ screen, model }) => {
-  const tp = useTranslations('lessonPreview');
-  const locale = useLocale();
   const name = useSpeakerName();
   const names = useNameList();
+  return (m: ExplorerModel) => {
+    const to = asList(m.addressee);
+    return m.referent?.length
+      ? tp('speaksToAbout', { from: name(m.speaker ?? ''), to: names(to), about: names(m.referent) })
+      : tp('speaksTo', { from: name(m.speaker ?? ''), to: names(to) });
+  };
+}
+
+/**
+ * The compact perspective scene (owner review, 30 Nov 2026; replaces the two-person stage and the
+ * Batch B multi-participant cards). One row of small avatars in a fixed order (group members together
+ * inside a light dashed outline); the speaker has a solid ring and a mic dot, curved arrows go from the
+ * speaker to each listener, and the person or group spoken about has a dashed ring and a tag dot.
+ * Roles are not printed as badges: they stay in data attributes and in the screen-reader sentence.
+ * Fixed facts follow as one compact line per person (the people spoken about in bold); group facts sit
+ * under their outline. Everything keeps its required Arabic meaning.
+ */
+const Scene: React.FC<{ screen: PatternExplorerScreen; model: ExplorerModel }> = ({ screen, model }) => {
+  const name = useSpeakerName();
+  const relation = useRelation();
   const people = screen.participants ?? [];
   const groups = screen.groups ?? [];
+  const grouped = new Set(groups.flatMap((g) => g.members));
   const addressees = asList(model.addressee);
   const referent = model.referent ?? [];
-  const rolesOf = (sp: string): Role[] =>
-    [sp === model.speaker && 'speaking', addressees.includes(sp) && 'listening', referent.includes(sp) && 'about'].filter(Boolean) as Role[];
-  const grouped = new Set(groups.flatMap((g) => g.members));
-  const card = (sp: string) => {
-    const p = people.find((x) => x.speaker === sp);
-    const roles = rolesOf(sp);
+  const box = useRef<HTMLDivElement | null>(null);
+  const avatars = useRef(new Map<string, HTMLSpanElement>());
+  const [arcs, setArcs] = useState<{ id: string; d: string }[]>([]);
+  // Arrows from the speaker to each listener, measured from the laid-out avatars (works in RTL too).
+  useLayoutEffect(() => {
+    const draw = () => {
+      const host = box.current?.getBoundingClientRect();
+      const from = avatars.current.get(model.speaker ?? '')?.getBoundingClientRect();
+      if (!host || !from) return setArcs([]);
+      const top = (r: DOMRect) => ({ x: r.left + r.width / 2 - host.left, y: r.top - host.top - 2 });
+      const a = top(from);
+      setArcs(
+        addressees.flatMap((to) => {
+          const r = avatars.current.get(to)?.getBoundingClientRect();
+          if (!r) return [];
+          const b = top(r);
+          const lift = Math.min(18, 8 + Math.abs(b.x - a.x) / 10);
+          return [{ id: to, d: `M ${a.x} ${a.y} Q ${(a.x + b.x) / 2} ${Math.min(a.y, b.y) - lift} ${b.x} ${b.y - 3}` }];
+        })
+      );
+    };
+    draw();
+    const ro = new ResizeObserver(draw);
+    if (box.current) ro.observe(box.current);
+    return () => ro.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [model.id]);
+
+  const person = (sp: string) => {
+    const speaking = sp === model.speaker;
+    const listening = addressees.includes(sp);
+    const about = referent.includes(sp);
     return (
       <div
         key={sp}
+        aria-hidden
         data-participant={sp}
-        data-speaking={roles.includes('speaking') ? 'true' : 'false'}
-        data-listening={roles.includes('listening') ? 'true' : 'false'}
-        data-about={roles.includes('about') ? 'true' : 'false'}
-        className={cn(
-          'min-w-0 rounded-2xl border-2 bg-card p-2.5 text-center transition',
-          roles.includes('speaking') ? 'border-primary shadow-sm' : roles.includes('about') ? 'border-dashed border-foreground/50' : roles.includes('listening') ? 'border-foreground/30' : 'border-border opacity-75'
-        )}
+        data-speaking={speaking ? 'true' : 'false'}
+        data-listening={listening ? 'true' : 'false'}
+        data-about={about ? 'true' : 'false'}
+        className={cn('flex shrink-0 flex-col items-center gap-0.5 transition', inline && people.some((p) => p.facts?.length) ? 'w-20' : 'w-12', !speaking && !listening && !about && 'opacity-55')}
       >
-        <SpeakerAvatar speaker={sp} className="mx-auto h-9 w-9" />
-        <p className="mt-1 text-base font-bold text-foreground">{name(sp)}</p>
-        <div className="mt-1 flex flex-wrap justify-center gap-1" data-roles={roles.join(' ')}>
-          {roles.map((r) => (
-            <RoleBadge key={r} role={r} />
-          ))}
-        </div>
-        <MiniFacts facts={p?.facts} />
+        <span
+          ref={(el) => {
+            if (el) avatars.current.set(sp, el);
+            else avatars.current.delete(sp);
+          }}
+          className={cn('relative rounded-full p-0.5', about ? 'border-2 border-dashed border-warning-ink' : 'border-2 border-transparent')}
+        >
+          <SpeakerAvatar speaker={sp} className={cn('h-8 w-8 text-xs', speaking ? 'ring-2 ring-primary ring-offset-1' : listening ? 'ring-1 ring-foreground/40' : '')} />
+          {speaking && (
+            <span className="absolute -bottom-0.5 -end-0.5 grid h-4 w-4 place-items-center rounded-full bg-primary text-white">
+              <Mic className="h-2.5 w-2.5" />
+            </span>
+          )}
+          {about && !speaking && (
+            <span className="absolute -bottom-0.5 -end-0.5 grid h-4 w-4 place-items-center rounded-full bg-warning-ink text-white">
+              <Tag className="h-2.5 w-2.5" />
+            </span>
+          )}
+        </span>
+        <span className={cn('max-w-full truncate text-xs', speaking ? 'font-bold text-primary' : 'font-medium text-foreground')}>{name(sp)}</span>
+        {inline &&
+          people
+            .find((p) => p.speaker === sp)
+            ?.facts?.map((f, j) => (
+              <span key={j} data-participant-fact={plainOf(f.label)} className="flex max-w-[5.5rem] flex-col items-center text-center leading-tight">
+                <span className="text-[0.65rem] text-muted-foreground">
+                  <RichText text={f.label} />
+                  {f.meaning && (
+                    <>
+                      {' '}
+                      <bdi lang="ar">{f.meaning}</bdi>
+                    </>
+                  )}
+                </span>
+                <span data-content="" className="text-xs font-bold text-foreground">{f.value}</span>
+              </span>
+            ))}
       </div>
     );
   };
-  const spoken = referent.length
-    ? tp('speaksToAbout', { from: name(model.speaker ?? ''), to: names(addressees), about: names(referent) })
-    : tp('speaksTo', { from: name(model.speaker ?? ''), to: names(addressees) });
+  const order = [...people.map((p) => p.speaker).filter((sp) => !grouped.has(sp))];
+  // At most one fact each: it sits under the person's name in the scene; otherwise a facts block below.
+  const inline = people.every((p) => (p.facts?.length ?? 0) <= 1);
+  const withFacts = inline ? [] : people.filter((p) => p.facts?.length);
   return (
-    <div data-stage="" data-stage-multi="" className="space-y-2">
-      <span className="sr-only" data-stage-label="">{spoken}</span>
-      {groups.map((g) => (
-        <div key={g.id} data-group={g.id} data-members={g.members.join(' ')} className="rounded-3xl border-2 border-dashed border-info/60 p-2">
-          <p className="mb-1.5 flex flex-wrap items-baseline gap-x-2 px-1 text-xs font-bold uppercase tracking-wide text-info">
-            <span className="inline-flex items-center gap-1">
-              <Users className="h-3.5 w-3.5" aria-hidden />
-              {tp('group')}
+    <div data-stage="" data-stage-multi={isMultiPerspective(screen) ? '' : undefined} className="space-y-2">
+      <span className="sr-only" data-stage-label="">{relation(model)}</span>
+      <div ref={box} data-scene="" className="relative flex flex-wrap items-end justify-center gap-x-2 gap-y-2 pt-5">
+        <svg aria-hidden className="pointer-events-none absolute inset-0 h-full w-full overflow-visible text-primary" data-arrows={arcs.map((x) => x.id).join(' ')}>
+          <defs>
+            <marker id={`arrow-${screen.id}`} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="currentColor" />
+            </marker>
+          </defs>
+          {arcs.map((x) => (
+            <path key={x.id} d={x.d} fill="none" stroke="currentColor" strokeWidth="2" markerEnd={`url(#arrow-${screen.id})`} data-arrow={`to-${x.id}`} />
+          ))}
+        </svg>
+        {groups.map((g) => (
+          <div key={g.id} data-group={g.id} data-members={g.members.join(' ')} className="flex flex-col items-center rounded-2xl border border-dashed border-info/60 px-1.5 pb-1 pt-1.5">
+            <div className="flex gap-1.5">{g.members.map(person)}</div>
+            {g.facts?.length ? (
+              <div data-group-facts="" className="mt-0.5 flex flex-wrap justify-center gap-x-2 text-[0.7rem] leading-tight text-muted-foreground">
+                {g.facts.map((f, j) => (
+                  <span key={j}>
+                    <RichText text={f.label} />
+                    {f.meaning && (
+                      <>
+                        {' '}
+                        <bdi lang="ar">{f.meaning}</bdi>
+                      </>
+                    )}
+                    {': '}
+                    <strong data-content="" className="text-foreground">{f.value}</strong>
+                  </span>
+                ))}
+              </div>
+            ) : null}
+          </div>
+        ))}
+        {order.map(person)}
+      </div>
+      {withFacts.length > 0 && (
+        // The people the sentence is about: every fact with its label and required meaning, two per row.
+        // Everyone else: their values on one muted line (labels are on the card when they're spoken about).
+        <div data-participant-facts="" className="space-y-1">
+          {withFacts.map((p) => {
+            const full = !referent.length || referent.includes(p.speaker);
+            return full ? (
+              <dl key={p.speaker} data-facts-of={p.speaker} data-facts-full="" className="rounded-xl bg-muted/40 px-2.5 py-1.5">
+                <p className="text-xs font-bold text-foreground">{name(p.speaker)}</p>
+                <div className="grid grid-cols-2 gap-x-3 gap-y-0.5">
+                  {p.facts!.map((f, j) => (
+                    <div key={j} data-participant-fact={plainOf(f.label)} className="min-w-0 leading-tight">
+                      <dt className="text-[0.7rem] text-muted-foreground">
+                        <RichText text={f.label} />
+                        {f.meaning && (
+                          <>
+                            {' '}
+                            <bdi lang="ar">{f.meaning}</bdi>
+                          </>
+                        )}
+                      </dt>
+                      <dd data-content="" className="m-0 break-words text-sm font-bold text-foreground">{f.value}</dd>
+                    </div>
+                  ))}
+                </div>
+              </dl>
+            ) : (
+              <p key={p.speaker} data-facts-of={p.speaker} className="px-1 text-xs text-muted-foreground">
+                <span className="font-semibold">{name(p.speaker)}:</span> {p.facts!.map((f) => f.value).join(' · ')}
+              </p>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+};
+
+/** The compact model picker: one segment per model, the speaker's avatar → the listeners'. */
+const ModelSegments: React.FC<{ screen: PatternExplorerScreen; selected: string; seen: string[]; choose: (id: string) => void }> = ({ screen, selected, seen, choose }) => {
+  const tp = useTranslations('lessonPreview');
+  const relation = useRelation();
+  return (
+    <div role="radiogroup" aria-label={plainOf(screen.title)} data-segments="" className={cn('grid gap-1 rounded-2xl bg-muted/60 p-1', screen.models.length === 2 ? 'grid-cols-2' : screen.models.length === 3 ? 'grid-cols-3' : 'grid-cols-2')}>
+      {screen.models.map((m) => {
+        const on = m.id === selected;
+        return (
+          <button
+            key={m.id}
+            type="button"
+            role="radio"
+            aria-checked={on}
+            aria-label={relation(m)}
+            title={relation(m)}
+            data-model={m.id}
+            onClick={() => choose(m.id)}
+            className={cn(
+              'relative flex min-h-11 min-w-0 items-center justify-center gap-0.5 rounded-xl px-1 py-1.5 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50',
+              on ? 'bg-card shadow-sm ring-1 ring-primary' : 'hover:bg-card/60'
+            )}
+          >
+            <SpeakerAvatar speaker={m.speaker ?? ''} className="h-6 w-6 shrink-0 text-[0.65rem]" />
+            <ArrowRight aria-hidden className="h-3 w-3 shrink-0 text-primary rtl:rotate-180" />
+            <span className="flex shrink-0 -space-x-1.5 rtl:space-x-reverse">
+              {asList(m.addressee).map((a) => (
+                <SpeakerAvatar key={a} speaker={a} className="h-5 w-5 text-[0.55rem] ring-2 ring-card" />
+              ))}
             </span>
-            {locale !== 'ar' && (
-              <span lang="ar" dir="rtl" data-role-meaning="" className="text-sm font-semibold normal-case tracking-normal">
-                {tp('groupMeaning')}
+            {seen.includes(m.id) && (
+              <span className="absolute end-0.5 top-0.5 text-success">
+                <Check className="h-2.5 w-2.5" aria-hidden />
+                <span className="sr-only">{tp('seen')}</span>
               </span>
             )}
-            <span className="normal-case tracking-normal text-foreground">{names(g.members)}</span>
-          </p>
-          {g.facts?.length ? (
-            <div data-group-facts="" className="mb-2 flex flex-wrap gap-x-4 gap-y-1 px-1">
-              {g.facts.map((f, j) => (
-                <span key={j} className="text-sm">
-                  <span className="text-muted-foreground"><RichText text={f.label} />:</span> <strong data-content="">{f.value}</strong>
-                  <FactMeaning fact={f} />
-                </span>
-              ))}
-            </div>
-          ) : null}
-          <div className="grid grid-cols-2 gap-2">{g.members.map(card)}</div>
-        </div>
-      ))}
-      {people.some((p) => !grouped.has(p.speaker)) && (
-        <div className="grid grid-cols-2 gap-2">{people.filter((p) => !grouped.has(p.speaker)).map((p) => card(p.speaker))}</div>
-      )}
-      <div aria-hidden data-relation="" className="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl bg-muted/50 px-3 py-2 text-sm font-semibold text-foreground">
-        <span className="inline-flex items-center gap-1.5">
-          <SpeakerAvatar speaker={model.speaker ?? ''} className="h-6 w-6 text-[0.6rem]" />
-          <span data-relation-speaker="">{name(model.speaker ?? '')}</span>
-        </span>
-        <ArrowRight data-arrow="to-listeners" className="h-4 w-4 shrink-0 text-primary rtl:rotate-180" />
-        <span data-relation-listeners="" className="inline-flex flex-wrap items-center gap-1.5">
-          {addressees.map((a) => (
-            <span key={a} className="inline-flex items-center gap-1">
-              <SpeakerAvatar speaker={a} className="h-6 w-6 text-[0.6rem]" />
-              {name(a)}
-            </span>
-          ))}
-        </span>
-        {referent.length > 0 && (
-          <span data-relation-about="" className="basis-full text-muted-foreground sm:basis-auto">
-            {tp('about')}: <span className="text-foreground">{names(referent)}</span>
-          </span>
-        )}
-      </div>
+          </button>
+        );
+      })}
     </div>
   );
 };
@@ -510,18 +558,10 @@ export const PatternExplorerView: React.FC<{
 
       {layout === 'perspective' && (
         <>
-          {multi ? <MultiStage screen={screen} model={model} /> : <Stage screen={screen} model={model} />}
-          <div role="radiogroup" aria-label={plainOf(screen.title)} className="grid grid-cols-2 gap-2">
-            {screen.models.map((m) =>
-              radio(
-                m,
-                'px-3 py-2.5 pe-7',
-                <span className="flex items-center gap-2">
-                  <SpeakerAvatar speaker={m.speaker ?? ''} className="h-7 w-7 text-xs" />
-                  <span className="text-base font-bold text-foreground">{tp('speakerSpeaks', { name: name(m.speaker ?? '') })}</span>
-                </span>
-              )
-            )}
+          {/* Owner review (30 Nov 2026): one compact card (picker + scene), then the sentence as the main content. */}
+          <div data-perspective-card="" className="space-y-2 rounded-3xl border border-border/80 bg-card p-2.5 shadow-sm">
+            <ModelSegments screen={screen} selected={selected} seen={seen} choose={choose} />
+            <Scene screen={screen} model={model} />
           </div>
           {panel(false)}
         </>
@@ -554,7 +594,7 @@ export const PatternExplorerView: React.FC<{
       )}
 
       {screen.note && (
-        <p dir="auto" className="rounded-2xl border border-info/20 bg-info/5 px-4 py-3 text-foreground/80">
+        <p dir="auto" data-note="" className={cn(layout === 'perspective' ? 'text-sm text-muted-foreground' : 'rounded-2xl border border-info/20 bg-info/5 px-4 py-3 text-foreground/80')}>
           <RichText text={screen.note} />
         </p>
       )}
