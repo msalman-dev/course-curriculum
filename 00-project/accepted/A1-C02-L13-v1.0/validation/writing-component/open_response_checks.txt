@@ -1,0 +1,44 @@
+PASS  writing (support off): writing only: no microphone button
+PASS  writing (support off): a five-line box
+PASS  writing (support off): the button says "Review my writing"
+PASS  writing (support off): keyword chips, one per support line
+PASS  writing (support off): nothing to submit while empty
+PASS  writing (support off): nothing to submit with only spaces and line breaks
+PASS  writing (support off): the example is hidden before writing
+PASS  writing (support off): the submitted text is kept exactly as typed (case, punctuation, spaces, line breaks) — "hi, i went to  the beach\n\nI was with my sister .\nI   liked it"
+PASS  writing (support off): the first draft is recorded exactly — {"first":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","latest":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","revisions":0}
+PASS  writing (support off): neutral "Not graded" note, no "Saved", no correct/score wording
+PASS  writing (support off): the self-review checklist is shown
+PASS  writing (support off): the closing text is shown
+PASS  writing (support off): Arabic checklist and closing text hidden
+PASS  writing (support off): the example is still hidden after submitting
+PASS  writing (support off): Continue unlocks after the first submission
+PASS  writing (support off): comparing shows the example and keeps the learner's text
+PASS  writing (support off): editing restores the exact text in the box
+PASS  writing (support off): after a revision both drafts are kept (first and latest) — {"first":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","latest":"Hi, I went to the beach.\nI was with my sister. I liked it.","revisions":1}
+PASS  writing (support off): one record, "submitted" (not correct), after a revision too — {"B1-C99-L03-S01":"submitted"}
+PASS  writing (support ar): writing only: no microphone button
+PASS  writing (support ar): a five-line box
+PASS  writing (support ar): the button says "Review my writing"
+PASS  writing (support ar): keyword chips, one per support line
+PASS  writing (support ar): nothing to submit while empty
+PASS  writing (support ar): nothing to submit with only spaces and line breaks
+PASS  writing (support ar): the example is hidden before writing
+PASS  writing (support ar): the submitted text is kept exactly as typed (case, punctuation, spaces, line breaks) — "hi, i went to  the beach\n\nI was with my sister .\nI   liked it"
+PASS  writing (support ar): the first draft is recorded exactly — {"first":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","latest":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","revisions":0}
+PASS  writing (support ar): neutral "Not graded" note, no "Saved", no correct/score wording
+PASS  writing (support ar): the self-review checklist is shown
+PASS  writing (support ar): the closing text is shown
+PASS  writing (support ar): Arabic checklist and closing text shown
+PASS  writing (support ar): the example is still hidden after submitting
+PASS  writing (support ar): Continue unlocks after the first submission
+PASS  writing (support ar): comparing shows the example and keeps the learner's text
+PASS  writing (support ar): editing restores the exact text in the box
+PASS  writing (support ar): after a revision both drafts are kept (first and latest) — {"first":"hi, i went to  the beach\n\nI was with my sister .\nI   liked it","latest":"Hi, I went to the beach.\nI was with my sister. I liked it.","revisions":1}
+PASS  writing (support ar): one record, "submitted" (not correct), after a revision too — {"B1-C99-L03-S01":"submitted"}
+PASS  keyboard-sized viewport (320×360): the focused box is visible above the Continue bar — {"ta":{"x":20,"y":26,"width":280,"height":166},"footer":{"x":0,"y":271,"width":320,"height":89}}
+PASS  keyboard-sized viewport: "Review my writing" is reachable above the Continue bar — {"btn":{"x":20,"y":204,"width":178,"height":44},"footer":{"x":0,"y":271,"width":320,"height":89}}
+PASS  speaking open_response (B1-C04-L01-S13): the microphone is still offered
+PASS  speaking open_response: its button still says "Done" and the box has 4 lines
+
+42/42 open_response checks passed

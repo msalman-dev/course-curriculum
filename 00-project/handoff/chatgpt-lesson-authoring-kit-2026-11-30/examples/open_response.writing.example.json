@@ -1,0 +1,46 @@
+{
+ "_about": "A generic writing-only open_response (not course content), as implemented 30 Nov 2026: allow_speech false, keyword chips, checklist with localizations.ar.checklist (same length), localizations.ar.feedback_done, empty watch_for, model hidden until asked. The preview keeps the learner's exact text (first and latest draft) for the session and records the screen as \"submitted\". Playable at #/fixture/writing-response.",
+ "screen": {
+  "id": "B1-C99-L03-S01",
+  "type": "open_response",
+  "activity_type": "AT-12",
+  "support_level": "S1",
+  "scored": false,
+  "critical": false,
+  "cta": "Continue",
+  "title": "Write about your weekend",
+  "situation": "Your class is making a short weekend board. You can use real or imaginary details.",
+  "prompt": "Write 2–3 short sentences about your weekend.",
+  "support": {
+   "kind": "keywords",
+   "text": "Where you went\nWho you were with\nOne thing you liked"
+  },
+  "allow_speech": false,
+  "watch_for": [],
+  "checklist": [
+   "I wrote where I went.",
+   "I wrote who I was with.",
+   "I used capital letters and full stops."
+  ],
+  "model": {
+   "text": "I went to the beach. I was with my sister. I liked the sea.",
+   "audio": {
+    "text": "I went to the beach. I was with my sister. I liked the sea.",
+    "speaker": "narrator"
+   }
+  },
+  "feedback_done": "Read your writing. Use the checklist and edit it if you need to.",
+  "localizations": {
+   "ar": {
+    "situation": "يصنع صفك لوحة قصيرة عن عطلة نهاية الأسبوع. يمكنك استخدام معلومات حقيقية أو خيالية.",
+    "prompt": "اكتب جملتين أو ثلاثًا عن عطلة نهاية الأسبوع.",
+    "checklist": [
+     "كتبت أين ذهبت.",
+     "كتبت مع من كنت.",
+     "استخدمت الحروف الكبيرة والنقاط."
+    ],
+    "feedback_done": "اقرأ كتابتك. استخدم القائمة وعدّلها عند الحاجة."
+   }
+  }
+ }
+}

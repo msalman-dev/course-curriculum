@@ -12,12 +12,14 @@ Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidat
 2b. **A1 Chapter 2.**
    - **Batch A (L02, L06, L03): accepted.** The revised L02/L03 were accepted by the owner (29 Nov 2026) in `accepted/A1-C02-batch-a-v1.1/`; v1.0 stays as the record. Check both with `tools/check_accepted_snapshot.sh`.
    - **Batch B (L08, L07, L04, L09): accepted** (owner, 30 Nov 2026), snapshot `accepted/A1-C02-batch-b-v1.0/`.
-   - **Batch C (L10, L11): implemented 30 Nov, waiting for independent review** (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`; full packs L10, L11). Then apply the review; snapshot the accepted lessons.
+   - **Batch C (L10, L11): owner review 1 Dec (KEEP + IMPROVE) applied; waiting for final acceptance** (`imports/2026-12-01-owner-review-l10-l11/`). Earlier: (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`; full packs L10, L11). Then apply the review; snapshot the accepted lessons.
      - Review points:
        - the two-card board collapses the card just completed when the next turn moves to the other group;
        - the choice practice cards use the text card (no Arabic heading);
        - the dialogue practice cards are not shown.
    - **L12: accepted** (30 Nov), snapshot `accepted/A1-C02-L12-v1.0/`. Next for Chapter 2: the pending location move (L03/L08 new snapshot versions), then L13 and the checkpoint (Batch D) when designed and authorised; the chapter-level regression runs at chapter acceptance.
+   - **L13: accepted** (1 Dec), snapshot `accepted/A1-C02-L13-v1.0/`. **Pending:** real-phone keyboard test of S07.
+   - **Chapter 2 still open:** the location move into L03/L08 (new snapshot versions), the checkpoint L05 (Batch D, when designed and authorised), L10/L11 acceptance, and the chapter-level regression at chapter acceptance.
    - **Pending after L12 acceptance:** move the location questions: L03 singular (*Where am I? / Where are you?*), L08 plural (*Where are we? / Where are you?*). New snapshot versions; no change before then.
    - **Old note:** imported v1 is superseded in design. ChatGPT and the owner approve its experience redesign (`imports/2026-11-30-chatgpt-c02-lx-reset-v1/source/L12_EXPERIENCE_PROPOSAL.md`) first; the shared-audio contract waits for approval (`plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`).
    - **Batch D (L12, L13, the checkpoint L05): don't author** until ChatGPT's designs arrive and the owner authorises them. Later C02 lessons and the checkpoint use only the revised core vocabulary and follow the character amendment (its recorded C02 variations wait for a focused pass).

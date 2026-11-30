@@ -452,5 +452,97 @@
     "name": "Ana"
    }
   ]
+ },
+ "writing-response": {
+  "lesson": {
+   "schema_version": "lc-lesson/0.2",
+   "id": "B1-C99-L03",
+   "chapter_id": "B1-C99",
+   "position": 3,
+   "kind": "lesson",
+   "title": "Writing-only open response (example)",
+   "learner_promise": "Write a few sentences and check them.",
+   "micro_objective": "Example of a writing-only open_response with Arabic checklist support and revision.",
+   "estimated_minutes": 3,
+   "support_range": [
+    "S0",
+    "S1"
+   ],
+   "target_language": {
+    "core": [
+     "example"
+    ],
+    "exposure": []
+   },
+   "recycled_language": [],
+   "completion": {
+    "title": "Example complete",
+    "ability": "You practised writing and checking a few sentences.",
+    "recap": [
+     "Write a few sentences and check them."
+    ],
+    "next_preview": "Back to the course.",
+    "cta": "Continue"
+   },
+   "screens": [
+    {
+     "id": "B1-C99-L03-S01",
+     "type": "open_response",
+     "activity_type": "AT-12",
+     "support_level": "S1",
+     "scored": false,
+     "critical": false,
+     "cta": "Continue",
+     "title": "Write about your weekend",
+     "situation": "Your class is making a short weekend board. You can use real or imaginary details.",
+     "prompt": "Write 2–3 short sentences about your weekend.",
+     "support": {
+      "kind": "keywords",
+      "text": "Where you went\nWho you were with\nOne thing you liked"
+     },
+     "allow_speech": false,
+     "watch_for": [],
+     "checklist": [
+      "I wrote where I went.",
+      "I wrote who I was with.",
+      "I used capital letters and full stops."
+     ],
+     "model": {
+      "text": "I went to the beach. I was with my sister. I liked the sea.",
+      "audio": {
+       "text": "I went to the beach. I was with my sister. I liked the sea.",
+       "speaker": "narrator"
+      }
+     },
+     "feedback_done": "Read your writing. Use the checklist and edit it if you need to.",
+     "localizations": {
+      "ar": {
+       "situation": "يصنع صفك لوحة قصيرة عن عطلة نهاية الأسبوع. يمكنك استخدام معلومات حقيقية أو خيالية.",
+       "prompt": "اكتب جملتين أو ثلاثًا عن عطلة نهاية الأسبوع.",
+       "checklist": [
+        "كتبت أين ذهبت.",
+        "كتبت مع من كنت.",
+        "استخدمت الحروف الكبيرة والنقاط."
+       ],
+       "feedback_done": "اقرأ كتابتك. استخدم القائمة وعدّلها عند الحاجة."
+      }
+     }
+    },
+    {
+     "id": "B1-C99-L03-S02",
+     "type": "recap",
+     "activity_type": null,
+     "support_level": null,
+     "scored": false,
+     "critical": false,
+     "cta": "Finish lesson",
+     "title": "What you practised",
+     "items": [
+      "Write a few sentences and check them."
+     ]
+    }
+   ]
+  },
+  "characters": []
  }
 }

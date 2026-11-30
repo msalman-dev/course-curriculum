@@ -1,0 +1,106 @@
+{
+  "_about": "Manual/browser acceptance seeds; not the matcher test schema and not executed here.",
+  "choices": [
+    {
+      "screen_id": "A1-C02-L13-S04",
+      "prompt": "Which word needs a capital letter?",
+      "stimulus": "I'm from egypt.",
+      "cases": [
+        {
+          "select": "from",
+          "expect_correct": false,
+          "expect_feedback": "The word from is correct here. Use a capital letter for the country name."
+        },
+        {
+          "select": "egypt",
+          "expect_correct": true,
+          "expect_feedback": "Yes. Write **Egypt** with a capital E: I'm from Egypt."
+        },
+        {
+          "select": "I'm",
+          "expect_correct": false,
+          "expect_feedback": "The I in I'm is already a capital letter. Check the country name."
+        }
+      ]
+    },
+    {
+      "screen_id": "A1-C02-L13-S06",
+      "prompt": "Where does the first sentence end?",
+      "stimulus": "I'm Egyptian I'm a student.",
+      "cases": [
+        {
+          "select": "After Egyptian.",
+          "expect_correct": true,
+          "expect_feedback": "Right. Write two sentences: **I'm Egyptian. I'm a student.**"
+        },
+        {
+          "select": "After student.",
+          "expect_correct": false,
+          "expect_feedback": "That's the end of the second sentence. The first ends after Egyptian."
+        },
+        {
+          "select": "After a.",
+          "expect_correct": false,
+          "expect_feedback": "Keep a student together. The first sentence ends after Egyptian."
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "screen_id": "A1-C02-L13-S07",
+    "initial_draft": "hi, i'm Noor.  I'm from Cairo.\n\nI'm a student. My friend is a teacher. ",
+    "revised_draft": "Hi, I'm Noor. I'm from Cairo.\n\nI'm a student. My friend is a teacher. ",
+    "cases": [
+      {
+        "id": "W01",
+        "action": "Open writing activity",
+        "expect": "No microphone, five-line textarea, no complete example in view; Review my writing disabled."
+      },
+      {
+        "id": "W02",
+        "action": "Enter empty or whitespace-only text",
+        "expect": "Cannot submit."
+      },
+      {
+        "id": "W03",
+        "action": "Enter initial_draft and submit",
+        "expect": "Exact characters and whitespace retained; one submitted record; no accuracy or streak credit."
+      },
+      {
+        "id": "W04",
+        "action": "Open and close example",
+        "expect": "Draft unchanged and visible; model hidden until requested; same model as S02."
+      },
+      {
+        "id": "W05",
+        "action": "Toggle Arabic support",
+        "expect": "Five checklist translations and closing translation visible only when on; English instructions and keyword cues remain."
+      },
+      {
+        "id": "W06",
+        "action": "Edit, type revised_draft and submit",
+        "expect": "First draft and latest revision retained exactly within current session; no duplicate progress records."
+      },
+      {
+        "id": "W07",
+        "action": "Leave checklist unchecked and continue",
+        "expect": "Neutral completion; no grade or claim of mastery."
+      },
+      {
+        "id": "W08",
+        "action": "Use full forms and imaginary details outside course country bank",
+        "expect": "No exact-answer matching or rejection of meaningful personal writing."
+      },
+      {
+        "id": "W09",
+        "action": "Check 320px and 390px, keyboard-sized viewport, long names and multiline text",
+        "expect": "No overlapping controls or horizontal scroll; editor and action accessible."
+      },
+      {
+        "id": "W10",
+        "action": "Test on physical phone with actual keyboard",
+        "expect": "Editing and submit available; no covered fields; record device/browser and outcome."
+      }
+    ]
+  }
+}

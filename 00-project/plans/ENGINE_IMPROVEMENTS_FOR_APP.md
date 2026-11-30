@@ -149,6 +149,13 @@ Small PRs, each with contract tests; old lessons and media lessons unaffected.
 9j. **Shared Audio Comprehension (preview, approved 30 Nov 2026):** a `listening` group, i.e. one authored conversation (`group.source`) with 2–5 linked `choice` questions and the transcript in a following `dialogue`.
    - **Port:** sequential multi-voice playback with replay and slow; no transcript or quotes before the dialogue; per-question first-attempt records; replays count no accuracy; stop on navigation; missing audio offers the words and is never a first-try success.
    - **Status:** the stripped copy for the app's validator drops `group`, so such lessons need this port before going live. Contract: `00-project/plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`.
+9k. **Completion feedback that matches the lesson's purpose (owner, 1 Dec 2026; future, not now).**
+   - **The problem:** the completion screen shows one global accuracy percentage from the graded items. In a writing-focused lesson (e.g. A1-C02-L13) that number comes only from incidental choice exercises. The main task, ungraded writing recorded as "submitted", is left out, so the figure can misrepresent the learner's writing.
+   - **Direction:** completion feedback reflects the lesson's educational purpose and the evidence actually assessed. For example:
+     - a writing lesson reports the writing task done, plus the self-review;
+     - a skills lesson separates comprehension items from practice;
+     - no single accuracy figure when the graded items aren't the lesson's main evidence.
+   - **Design needed:** which evidence types each lesson kind reports, wording that never implies a grade for ungraded work, and how this interacts with streak and XP. Not implemented in the preview or the app.
 10. **Migration** (ENG-06): ids are kept; order and groups are presentation-only. New ids (C02 `S29A`, `S26A`; C01 `S14`, `S15`) are optional for learners who already finished the lesson; don't carry old completion as evidence for them.
 
 ## Future: exercise localization for other support languages (not a blocker)

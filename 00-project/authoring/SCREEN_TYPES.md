@@ -1171,7 +1171,7 @@ Personal speaking or writing; never graded.
 | `model` | yes | `{text, audio}`, shown only on request. |
 | `feedback_done` | yes | Neutral next step; nothing was graded. |
 
-**In the player:** Shows "Saved · not graded", spotted language, tips, the self-check and an optional example.
+**In the player:** Shows the learner's text exactly as typed, a neutral "Not graded · for your own review" note (never "Saved": nothing is stored), spotted language, tips, the self-check and an optional example. **Writing (owner decisions 30 Nov 2026):** with `allow_speech: false` there is no microphone, a five-line box and the button "Review my writing"; nothing is submitted while the box is empty or only spaces; the text is kept exactly (case, punctuation, spelling, spaces, line breaks); "Edit my answer" puts it back for revision; the first submitted draft and the latest revision are both kept for the session (no permanent storage yet); the screen is recorded once as **"submitted"**, never as right or wrong (revisions add no record, no accuracy). `support.kind: "keywords"` shows one compact chip per line. **Arabic support:** besides `prompt` and `situation`, `localizations.ar.checklist` (one string per checklist item) and `localizations.ar.feedback_done`. Example: the preview fixture `#/fixture/writing-response`.
 
 Example (`B1-C04-L01-S13`):
 

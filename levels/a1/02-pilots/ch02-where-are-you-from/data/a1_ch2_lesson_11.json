@@ -119,7 +119,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "One person or a group",
-   "explanation": "For two or more people, use are they.",
+   "explanation": "Use they when you ask about other people as a group. Talking to the group? Use you. In the group yourself? Use we.",
    "examples": [
     {
      "text": "Who is she?",
@@ -166,7 +166,7 @@
    "layout": "pairs",
    "localizations": {
     "ar": {
-     "explanation": "عند السؤال عن شخصين أو أكثر نستخدم are they."
+     "explanation": "استخدم they عند السؤال عن أشخاص آخرين كمجموعة. إذا كنت تخاطب المجموعة نفسها فاستخدم you، وإذا كنت ضمن المجموعة فاستخدم we."
     }
    },
    "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): explicit model, not answer evidence"
@@ -181,7 +181,7 @@
    "cta": "Continue",
    "title": "Same group, different questions",
    "intro": null,
-   "note": "The group stays the same. Change who is speaking and who is listening.",
+   "note": "Maya and Mia are the group. Maya is in it: we. Alex talks to them: you. Leo talks about them: they.",
    "image": null,
    "layout": "perspective",
    "participants": [
@@ -285,7 +285,7 @@
    ],
    "localizations": {
     "ar": {
-     "note": "المجموعة نفسها، لكن السؤال يتغير حسب المتحدّث والمخاطَب."
+     "note": "Maya وMia هما المجموعة. Maya منها فتقول we. Alex يخاطبهما فيقول you. Leo يتحدث عنهما فيقول they."
     }
    },
    "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): Batch B multi-participant perspective; exploration only; every view must be opened, nothing scored. Room assignment check; same two people and same room, three different perspectives. No redundant generic image."
@@ -767,7 +767,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Write the correction",
-   "prompt": "Write a negative sentence about the wrong room.",
+   "prompt": "Alex says, “They're in Room A.” Correct Alex. Write a negative sentence.",
    "stimulus": null,
    "support": null,
    "secondary_text": null,
@@ -779,7 +779,7 @@
    "near_misses": [
     {
      "pattern": "(They're|They are) in Room A.",
-     "feedback": "Say the room is not correct."
+     "feedback": "That is what Alex said. The group is in Room B. Correct him: **They aren't in Room A.**"
     },
     {
      "pattern": "(We aren't|We're not|We are not) in Room A.",
@@ -802,16 +802,12 @@
      {
       "label": "Shared room",
       "value": "Room B"
-     },
-     {
-      "label": "Wrong room",
-      "value": "Room A"
      }
     ]
    },
    "localizations": {
     "ar": {
-     "prompt": "اكتب جملة منفية عن الغرفة غير الصحيحة."
+     "prompt": "يقول Alex: “They're in Room A.” صحّح كلام Alex. اكتب جملة منفية."
     }
    },
    "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled writing. The matcher ignores case and punctuation: the learner checks them (the design's writing review is the self-check in the success message); no orthography claim."
@@ -997,9 +993,9 @@
     },
     {
      "speaker": "alex",
-     "text": "Group B.",
+     "text": "Now, Group B.",
      "audio": {
-      "text": "Group B.",
+      "text": "Now, Group B.",
       "speaker": "alex"
      }
     },

@@ -74,7 +74,7 @@ The validator figures are technical import checks only. There is no learner evid
   - **Shared renderer:** compact perspective scene; compact listening player (`ListeningChoicePlus`) for audio choices, with the same behaviour.
   - **Shared audio:** approved and implemented (`group.mode` "listening" + `group.source`; contract in `plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`; example `#/fixture/listening-group`; `listening_checks.mjs` 51/51). No course lesson uses it yet.
   - **Not implemented:** the audit's screen-level findings (owner decisions). L12 waits for its experience redesign.
-- **A1-C02 Batch C (30 Nov 2026), implemented, pending independent review:** L10 "Asking About Another Person" (23 screens) and L11 "Asking About a Group" (20), from ChatGPT's design (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`).
+- **A1-C02 Batch C (30 Nov 2026), implemented, pending independent review:** L10 "Asking About Another Person" (23 screens) and L11 "Asking About a Group" (20), from ChatGPT's design (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`). **Owner review (1 Dec 2026): KEEP + IMPROVE, eight small content edits applied** (L10-S04/S07/S14/S18, L11-S03/S04/S14/S17; ids, boards and accepted answers unchanged; `00-project/imports/2026-12-01-owner-review-l10-l11/`). Awaiting final acceptance.
   - **Information Board** (approved preview extension of `guided_exchange`): hidden facts appear only with their authored reply; a skip reveals "with help"; current group; read-only two-card list. Backlog 9i.
   - **Tests:** 29 new entries (283 matcher + 32 guard cases); `c02c_checks.mjs` 277 checks.
   - **Final candidate:** a Level 4 regression (`validation-2026-11-30/level4/`).

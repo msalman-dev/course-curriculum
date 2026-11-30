@@ -1,6 +1,6 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
-import { Check, Mic, Save, Square } from 'lucide-react';
+import { Check, ClipboardCheck, Mic, Square } from 'lucide-react';
 import { useSpeechRecognition } from '@/hooks/useSpeechRecognition';
 import { speechLocaleFor } from '@/lib/course/contentLanguage';
 import { cn } from '@/lib/utils';
@@ -24,14 +24,34 @@ const matchesTip = (pattern: string, answer: string): boolean => {
  * slips (watch_for); a neutral "saved, not graded" note; a self-check with a count; and an example
  * to compare with, only when asked. Editing and resubmitting recomputes the notes. The screen never
  * blocks: the first submission unlocks Continue. It never shows a success state for submitting.
+ *
+ * Owner decisions for writing (L13, 30 Nov 2026):
+ * - the learner's text is kept exactly as typed (case, punctuation, spelling, spaces, line breaks);
+ *   the first submitted draft and the latest revision are both kept for this session
+ *   (`data-writing-evidence`), never stored permanently;
+ * - a submission is recorded as "submitted", never as "correct", once (revisions add no record);
+ * - no "Saved" wording (nothing is stored): a neutral "Not graded" note;
+ * - writing-only (`allow_speech: false`): a five-line box and "Review my writing";
+ * - keyword support is shown as compact chips, one per line of the support text;
+ * - optional Arabic for the checklist items and the closing text (`localizations.ar.checklist`,
+ *   `localizations.ar.feedback_done`), resolved by localizeScreen like other support text;
+ * - on focus, the box and its button are kept clear of the sticky Continue bar (keyboard open).
  */
-export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
+export const OpenResponseView: React.FC<{
+  screen: OpenResponseScreen;
+  onResolved: (firstTryCorrect: boolean) => void;
+  /** Records the screen as "submitted" (ungraded), instead of a right/wrong result. */
+  onSubmitted?: () => void;
+}> = ({ screen, onResolved, onSubmitted }) => {
   const t = useTranslations('lesson.answer');
   const tp = useTranslations('lessonPreview');
   const speech = useSpeechRecognition(speechLocaleFor(screen.id));
   const canSpeak = screen.allow_speech && speech.supported;
   const [draft, setDraft] = useState('');
   const [submitted, setSubmitted] = useState<string | null>(null);
+  // The first submitted draft and the latest one, exactly as typed (this session only).
+  const [evidence, setEvidence] = useState<{ first: string; latest: string; revisions: number } | null>(null);
+  const writingOnly = !screen.allow_speech;
   const [checked, setChecked] = useState<Record<number, boolean>>({});
   const [showModel, setShowModel] = useState(false);
   const [spoke, setSpoke] = useState(false);
@@ -48,13 +68,19 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
   const checkedCount = Object.values(checked).filter(Boolean).length;
 
   const submit = () => {
-    const answer = draft.trim();
-    if (!answer) return;
-    setSubmitted(answer);
+    if (!draft.trim()) return; // empty or only spaces: nothing to submit
+    setSubmitted(draft); // exactly as typed
+    setEvidence((e) => (e ? { ...e, latest: draft, revisions: e.revisions + (draft === e.latest ? 0 : 1) } : { first: draft, latest: draft, revisions: 0 }));
     if (!resolved.current) {
       resolved.current = true;
-      onResolved(true);
+      if (onSubmitted) onSubmitted();
+      else onResolved(true);
     }
+  };
+  // Keyboard open: keep the box and its button above the sticky Continue bar.
+  const keepClear = (el: HTMLElement | null) => {
+    if (!el) return;
+    window.setTimeout(() => el.closest('form')?.querySelector('button[type="submit"]')?.scrollIntoView({ block: 'nearest' }), 250);
   };
 
   const toggleMic = () => {
@@ -77,13 +103,27 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
       <p dir="auto" className="text-lg font-semibold text-foreground">
         <RichText text={screen.prompt} />
       </p>
-      {screen.support?.text && (
-        <div data-content="">
-          <p className="inline-flex whitespace-pre-line rounded-xl border border-dashed border-primary/25 bg-primary/5 px-4 py-2 text-lg font-medium leading-relaxed text-primary">
-            {screen.support.text}
-          </p>
-        </div>
-      )}
+      {screen.support?.text &&
+        (screen.support.kind === 'keywords' ? (
+          // Keywords as compact chips, one per line of the support text (never sentence frames).
+          <ul data-content="" data-keywords="" className="flex flex-wrap gap-1.5">
+            {screen.support.text
+              .split('\n')
+              .filter((k) => k.trim())
+              .map((k, i) => (
+                <li key={i} dir="auto" className="rounded-full border border-primary/25 bg-primary/5 px-3 py-1 text-sm font-medium text-primary">
+                  {k}
+                </li>
+              ))}
+          </ul>
+        ) : (
+          <div data-content="">
+            <p className="inline-flex whitespace-pre-line rounded-xl border border-dashed border-primary/25 bg-primary/5 px-4 py-2 text-lg font-medium leading-relaxed text-primary">
+              {screen.support.text}
+            </p>
+          </div>
+        ))}
+      {evidence && <div data-writing-evidence={JSON.stringify(evidence)} hidden />}
 
       {submitted === null ? (
         <form
@@ -100,9 +140,11 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
             id={`open-${screen.id}`}
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
-            rows={4}
+            rows={writingOnly ? 5 : 4}
             dir="ltr"
             autoCapitalize="sentences"
+            onFocus={(e) => keepClear(e.currentTarget)}
+            style={{ scrollMarginBottom: 'calc(8rem + env(safe-area-inset-bottom, 0px))' }}
             placeholder={tp('writePlaceholder')}
             className="block w-full resize-y rounded-2xl border border-input bg-card px-4 py-3 text-lg text-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25"
           />
@@ -111,9 +153,10 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
             <button
               type="submit"
               disabled={!draft.trim()}
+              style={{ scrollMarginBottom: 'calc(7rem + env(safe-area-inset-bottom, 0px))' }}
               className="rounded-2xl bg-cinema px-5 py-2.5 font-semibold text-white transition hover:bg-cinema disabled:bg-muted disabled:text-muted-foreground/80"
             >
-              {tp('done')}
+              {writingOnly ? tp('reviewMyWriting') : tp('done')}
             </button>
             {canSpeak && (
               <button
@@ -135,14 +178,14 @@ export const OpenResponseView: React.FC<{ screen: OpenResponseScreen; onResolved
       ) : (
         <div className="space-y-3">
           <p className="text-sm text-muted-foreground">{t('youWrote')}</p>
-          <Card data-content="" className="whitespace-pre-line text-lg text-foreground">
+          <Card data-content="" data-submitted-text="" className="whitespace-pre-wrap break-words text-lg text-foreground">
             {submitted}
           </Card>
-          {/* Saved, not graded: neutral, never the green "correct" state. */}
+          {/* Not graded: neutral, never the green "correct" state, and no "saved" claim (nothing is stored). */}
           <div dir="auto" role="status" className="flex items-start gap-3 rounded-2xl border border-border bg-muted/50 px-4 py-3 text-foreground/80">
-            <Save className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" aria-hidden />
+            <ClipboardCheck className="mt-0.5 h-5 w-5 shrink-0 text-muted-foreground" aria-hidden />
             <div>
-              <p className="font-semibold">{tp('savedNotGraded')}</p>
+              <p className="font-semibold">{tp('notGraded')}</p>
               <p>
                 <RichText text={screen.feedback_done} />
               </p>

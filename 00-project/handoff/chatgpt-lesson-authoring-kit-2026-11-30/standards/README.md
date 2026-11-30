@@ -53,6 +53,18 @@ Everything else on the checklist needs a person who plays and reads the lesson. 
 
 **Experience gate (owner, 30 Nov 2026):** before a lesson's final JSON, its experience design (brief) is approved; after import, the rendered review follows the Learning Experience Design Standards §7.
 
+**Writing screens (owner, 30 Nov 2026):** an `open_response` writing task is never graded. The checks prove:
+- no microphone;
+- empty input blocked;
+- exact text kept;
+- the example hidden until asked;
+- edit and revision with both drafts kept;
+- one "submitted" record;
+- Arabic checklist and closing text;
+- a keyboard-sized viewport.
+
+The check script is `demo/app/scripts/open_response_checks.mjs`. Real devices with the on-screen keyboard are a separate acceptance step.
+
 **When the checks run** (owner, 30 Nov 2026): the testing policy, `../TESTING_POLICY.md`, sets four levels chosen by the change, parallel runs, one complete regression on the final candidate and full regression as the acceptance gate. It changes when a check runs, never what an item requires.
 
 Not checked by any tool: learner text free of system words; teaching before use; level suitability; originality; feedback quality; transcripts hidden where audio is required (partly: `transcript_after` is a field, not a check); recap wording.

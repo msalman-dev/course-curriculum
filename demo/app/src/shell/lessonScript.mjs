@@ -171,8 +171,10 @@ export function renderScreen(s, n, names = {}, lesson = null) {
   }
   if (s.look_for?.length) out.push(...s.look_for.map((w) => `- Spotted if present: ${md(w.feedback)}`));
   if (s.watch_for?.length) out.push(...s.watch_for.map((w) => `- Tip if this slip appears: ${md(w.feedback)}`));
-  if (s.checklist?.length) out.push(...s.checklist.map((c) => `- [ ] ${md(c)}`));
+  if (s.checklist?.length) out.push(...s.checklist.map((c, i) => `- [ ] ${md(c)}${s.localizations?.ar?.checklist?.[i] ? ` (ar: ${s.localizations.ar.checklist[i]})` : ''}`));
   field('After submitting', s.feedback_done);
+  if (s.localizations?.ar?.feedback_done) out.push(`**After submitting (ar):** ${md(s.localizations.ar.feedback_done)}`);
+  if (s.type === 'open_response') out.push(`_${s.allow_speech ? 'Speaking or writing' : 'Writing only'}; not graded; recorded as "submitted"; the first and latest drafts are kept for the session._`);
   if (s.type === 'matching') {
     field('If all right', s.feedback_success);
     field('If some are wrong', s.feedback_retry);

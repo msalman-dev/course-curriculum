@@ -112,6 +112,14 @@ export function localizeScreen<T extends PreviewScreenPayload>(screen: T, lang: 
   const role = (screen as unknown as { role?: { localizations?: unknown } | null }).role;
   if (!(screen as { localizations?: unknown }).localizations && !nested.length && !turns && !role?.localizations) return screen;
   let out = localizeObject(screen, lang, LOCALIZABLE_FIELDS, nested);
+  // open_response (owner approval 30 Nov 2026): Arabic for each checklist item and for the closing text.
+  const ar = lang ? (screen as { localizations?: Record<string, Record<string, unknown>> }).localizations?.[lang] : undefined;
+  if ((screen as { type?: string }).type === 'open_response' && ar) {
+    const o = out as unknown as { checklist?: unknown[]; feedback_done?: unknown };
+    const items = ar.checklist;
+    if (Array.isArray(items) && Array.isArray(o.checklist)) o.checklist = o.checklist.map((item, i) => (typeof items[i] === 'string' && items[i] ? <Pair base={item as string} support={items[i] as string} lang={lang as string} /> : item));
+    if (typeof ar.feedback_done === 'string' && ar.feedback_done) o.feedback_done = <Pair base={o.feedback_done as string} support={ar.feedback_done} lang={lang as string} />;
+  }
   if (role?.localizations) out = { ...out, role: localizeObject(role, lang, ['title'], []) } as T;
   return turns ? ({ ...out, turns: localizeTurns(turns, lang) } as T) : out;
 }

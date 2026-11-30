@@ -368,3 +368,17 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 - **Profile cards** (`InformationBoard.tsx`, no new field): a `read_only` board whose turns name no `active_card` shows all cards open side by side, nothing marked "Current", compact text; a card titled with a cast member's name shows their avatar.
 - **Avatars:** `clara`, `marco` and `dalia` have their own colours.
 - **Messages in a choice's text card** (`MessagesStimulus.tsx`, no new field): two or more lines, all `Name: sentence.` (ending . ? !), are drawn as messages with avatars, names and bubbles above the question (A1-C02-L12-S22). Fact cards (`Maya: student`) stay cards.
+
+## Writing-only open_response (owner decisions for L13, 30 Nov 2026)
+
+`OpenResponseView.tsx`:
+- **Writing only:** `allow_speech: false` means no microphone, a five-line box and the button "Review my writing". Speaking screens keep "Done" and four lines.
+- **Exact text:** submitting needs non-space text; the text is kept exactly as typed and shown with spaces and line breaks (`white-space: pre-wrap`).
+- **Drafts:** the first submitted draft and the latest revision are kept for the session in `data-writing-evidence` (`{first, latest, revisions}`). There is no permanent storage (app backlog).
+- **Record:** the player records the screen once as `"submitted"` (`markSubmitted`): no streak, not counted in accuracy, `null` to the review callback. Revisions add nothing.
+- **Wording:** "Not graded · for your own review" replaces "Saved · not graded".
+- **Keywords:** `support.kind: "keywords"` is drawn as one chip per line.
+- **Arabic:** `localizations.ar.checklist` (one per item) and `localizations.ar.feedback_done`, resolved in `localizeScreen`.
+- **Keyboard:** on focus, the box and its button scroll clear of the sticky Continue bar.
+- **Checks:** `demo/app/scripts/open_response_checks.mjs`. Example: `#/fixture/writing-response`.
+

@@ -138,6 +138,17 @@
     "choice"
    ],
    "about": "Shared Audio Comprehension (listening group fixture) and the compact listening player"
+  },
+  "open_response_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/open_response_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "open_response"
+   ],
+   "about": "writing-only open_response: exact text, drafts, submitted record, Arabic checklist, keyboard viewport; speaking regression"
   }
  },
  "components": {
@@ -245,7 +256,7 @@
    "why": "documentation"
   },
   {
-   "match": "^demo/app/scripts/(lx_checks|checkpoint_checks|c02_checks|c02b_checks|c02c_checks|c02_l12_checks|listening_checks)\\.mjs$",
+   "match": "^demo/app/scripts/(lx_checks|checkpoint_checks|c02_checks|c02b_checks|c02c_checks|c02_l12_checks|listening_checks|open_response_checks)\\.mjs$",
    "kind": "suite_script",
    "level": 2,
    "why": "a check script: rerun that suite"

@@ -70,7 +70,7 @@ for (const width of [320, 390]) for (const support of ['off', 'ar']) {
   await typeAnswer(page, 'They are from Italy. Clara is a teacher and Marco is a student.'); // not the model's exact words
   await wait(page, 300);
   const after = await mainText(page);
-  check(`S25 ${tag}: typed answer saved, "not graded"`, /saved · not graded/i.test(after));
+  check(`S25 ${tag}: typed answer saved, "not graded"`, /not graded/i.test(after));
   check(`S25 ${tag}: the three self-review items are shown`, s25.checklist.every((c) => after.includes(c)));
   check(`S25 ${tag}: neutral completion text`, after.includes(s25.feedback_done.replace(/\*\*/g, '')));
   check(`S25 ${tag}: the example is still hidden until asked`, !after.includes(s25.model.text));
@@ -96,7 +96,7 @@ for (const width of [320, 390]) for (const support of ['off', 'ar']) {
   const draft = await page.locator('main textarea').inputValue();
   check('S25 speaking (stand-in recogniser): the spoken words fill the answer box', draft.includes("They're from Italy"), draft);
   await page.getByRole('button', { name: /^done$/i }).click(); await wait(page, 300);
-  check('S25 speaking: saved, not graded; the note says only words are checked, not pronunciation', /saved · not graded/i.test(await mainText(page)));
+  check('S25 speaking: saved, not graded; the note says only words are checked, not pronunciation', /not graded/i.test(await mainText(page)));
   await context.close();
 }
 await browser.close();

@@ -28,6 +28,7 @@
  *                       `active_card`;
  *                       Shared Audio Comprehension (30 Nov, approved): group mode `listening` + `group.source`
  *                       L12 review (30 Nov, approved): notice layout "conversation", guided_exchange.compact
+ *                       L13 (30 Nov, approved): open_response localizations.<lang>.checklist / feedback_done
  *
  * stripProposed() returns a copy the app's validator accepts (proposed screens removed, proposed
  * fields dropped), so the rest of the lesson still gets the app's full checks.
@@ -424,7 +425,16 @@ function checkLocalizations(s: Rec, problems: string[]) {
       continue;
     }
     for (const [field, value] of Object.entries(fields as Rec)) {
-      if (!LOCALIZABLE_FIELDS.includes(field)) problems.push(`${s.id}.localizations.${lang}.${field}: only guidance fields can be localized (${LOCALIZABLE_FIELDS.join(', ')})`);
+      // open_response (owner approval 30 Nov 2026): Arabic for each checklist item and the closing text.
+      if (s.type === 'open_response' && field === 'checklist') {
+        if (!Array.isArray(value) || value.length !== (s.checklist ?? []).length || value.some((v: unknown) => typeof v !== 'string' || !v.trim())) problems.push(`${s.id}.localizations.${lang}.checklist: one non-empty string per checklist item (${(s.checklist ?? []).length})`);
+        continue;
+      }
+      if (s.type === 'open_response' && field === 'feedback_done') {
+        if (typeof value !== 'string' || !value.trim()) problems.push(`${s.id}.localizations.${lang}.feedback_done must be a non-empty string`);
+        continue;
+      }
+      if (!LOCALIZABLE_FIELDS.includes(field)) problems.push(`${s.id}.localizations.${lang}.${field}: only guidance fields can be localized (${LOCALIZABLE_FIELDS.join(', ')}; on open_response also checklist and feedback_done)`);
       else if (!(field in s)) problems.push(`${s.id}.localizations.${lang}.${field}: the screen has no ${field}`);
       if (typeof value !== 'string' || !value.trim()) problems.push(`${s.id}.localizations.${lang}.${field} must be a non-empty string`);
     }

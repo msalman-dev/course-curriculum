@@ -158,7 +158,8 @@ export const PreviewCoursePlayer: React.FC<{
   const [index, setIndex] = useState(0);
   const [phase, setPhase] = useState<Phase>({ kind: 'screens' });
   // item id → correct on the first attempt; set once the screen's task is done
-  const [answers, setAnswers] = useState<Record<string, boolean>>({});
+  // PREVIEW (owner, 30 Nov 2026): an ungraded open_response is recorded as "submitted", never as right/wrong.
+  const [answers, setAnswers] = useState<Record<string, boolean | 'submitted'>>({});
   const [conversation, setConversation] = useState<{ turns: TurnReport[]; learner: LearnerDetails } | null>(null);
   const [result, setResult] = useState<CheckpointResult | null>(null);
   // PREVIEW (owner decision 28 Nov 2026): a targeted retry after "not yet" is practice. It never
@@ -243,13 +244,19 @@ export const PreviewCoursePlayer: React.FC<{
     setStreak((n) => (firstTryCorrect ? n + 1 : 0));
     setLastOutcome(firstTryCorrect);
   };
+  /** PREVIEW: an ungraded submission (open_response): one record, no streak, no accuracy, no tint. */
+  const markSubmitted = () => {
+    if (!stageItem || phase.kind === 'retry') return;
+    const id = stageItem._id;
+    setAnswers((a) => (id in a ? a : { ...a, [id]: 'submitted' }));
+  };
 
   const summaryNow = (passed?: boolean): LessonSummary => {
     const values = Object.values(answers);
     return {
       timeSpentSec: Math.round((Date.now() - startedAt.current) / 1000),
-      correct: values.filter(Boolean).length,
-      total: values.length,
+      correct: values.filter((v) => v === true).length,
+      total: values.filter((v) => v !== 'submitted').length,
       passed,
     };
   };
@@ -282,7 +289,7 @@ export const PreviewCoursePlayer: React.FC<{
     const scoredItems: Record<string, boolean> = {};
     for (const it of items) {
       const payload = payloadOf(it);
-      if (payload?.scored && it._id in answers) scoredItems[payload.id] = answers[it._id] as boolean;
+      if (payload?.scored && typeof answers[it._id] === 'boolean') scoredItems[payload.id] = answers[it._id] as boolean;
     }
     const next = scoreCheckpoint(scoring, scoredItems, conversation?.turns ?? null);
     setResult(next);
@@ -378,7 +385,7 @@ export const PreviewCoursePlayer: React.FC<{
         const last = setGroup ? setGroup.end : index;
         for (let i = index; i <= last; i++) {
           const item = items[i];
-          if (item) onReview(item, needsAnswer(payloadOf(item), scenarioById) ? (answers[item._id] ?? false) : null);
+          if (item) onReview(item, needsAnswer(payloadOf(item), scenarioById) ? (answers[item._id] === 'submitted' ? null : ((answers[item._id] as boolean | undefined) ?? false)) : null);
         }
         setLastOutcome(null);
         if (last < items.length - 1) {
@@ -504,7 +511,7 @@ export const PreviewCoursePlayer: React.FC<{
             strength={result.canDo >= 2 ? (scenarioForStrength?.feedback_examples?.strength[0] ?? null) : null}
             scoring={scoring}
             screens={payloads.filter((p): p is PreviewScreenPayload => !!p)}
-            answers={answers}
+            answers={Object.fromEntries(Object.entries(answers).filter(([, v]) => typeof v === 'boolean')) as Record<string, boolean>}
             attempt={attempt}
             history={history}
             onFreshAttempt={freshAttempt}
@@ -531,6 +538,7 @@ export const PreviewCoursePlayer: React.FC<{
                     conversationRetry={conversationRetry}
                     onConversationReport={recordConversation}
                     onResolved={markAnswered}
+                    onSubmitted={markSubmitted}
                     inSequence={stageGroup?.group.mode === 'sequence' || stageGroup?.group.mode === 'listening'}
                     listening={stageGroup?.group.mode === 'listening' ? { source: ((payloads[stageGroup.start] as { group?: { source?: ListeningLine[] } } | undefined)?.group?.source ?? []), first: index === stageGroup.start } : undefined}
                     onNav={setStageNav}
@@ -599,13 +607,15 @@ const ScreenView: React.FC<{
   inSequence?: boolean;
   /** PREVIEW: the screen is a question of a "listening" group: its shared conversation, and whether it's the first. */
   listening?: { source: ListeningLine[]; first: boolean };
+  /** PREVIEW: an ungraded submission (open_response). */
+  onSubmitted?: () => void;
   /** PREVIEW (LX-01): a scene_sequence drives the footer (Next scene / Back). */
   onNav: (nav: StageNav | null) => void;
   /** PREVIEW (LX-01/LX-02): every scene or model visited; presentation only, never an answer. */
   onVisitedAll: () => void;
   /** PREVIEW: presentation state per screen id, for this lesson run. */
   memory?: Map<string, unknown>;
-}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false, listening, onNav, onVisitedAll, memory }) => {
+}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false, listening, onSubmitted, onNav, onVisitedAll, memory }) => {
   if (!screen) return <PendingScreenView screen={null} />;
   switch (screen.type) {
     case 'lesson_opening':
@@ -742,7 +752,7 @@ const ScreenView: React.FC<{
     case 'reply_choice':
       return <ReplyChoiceView screen={screen} onResolved={onResolved} />;
     case 'open_response':
-      return <OpenResponseView screen={screen} onResolved={onResolved} />;
+      return <OpenResponseView screen={screen} onResolved={onResolved} onSubmitted={onSubmitted} />;
     case 'word_forms':
       return <WordFormsView screen={screen} />;
     case 'recap':

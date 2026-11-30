@@ -1,0 +1,3 @@
+# LanguaCinema A1-C02-L13 — authoring candidate v1.0
+
+Import the lesson JSON and merge the empty matcher-test object without changing other entries. REVIEW_TEST_PLAN.json is a separate set of verification seeds; QA_REVIEW.md records actual local checks and deferred acceptance work. APPROVED_EXPERIENCE_DESIGN.md is the agreed design; the latest 20-file kit and final lesson supersede its earlier technical caveats. The 11 SVGs, overview and HTML gallery under visual-references/ are optional design inspiration. Claude chooses the production UI. No new capability needed. No live repo changes or executed engine tests in this package.

@@ -182,7 +182,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Ask about him",
-   "explanation": "Use he when the card says he. Use she when it says she. The short forms mean the same as the full forms.",
+   "explanation": "Use he or she for the person you are talking about. The short forms Who's and Where's mean the same as Who is and Where is.",
    "examples": [
     {
      "text": "Who is he?",
@@ -229,7 +229,7 @@
    "layout": "pairs",
    "localizations": {
     "ar": {
-     "explanation": "استخدم he أو she حسب الضمير المحدّد في البطاقة."
+     "explanation": "استخدم he أو she للشخص الذي تتحدث عنه. الصيغتان المختصرتان Who's وWhere's لهما معنى Who is وWhere is نفسه."
     }
    },
    "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): explicit model, not answer evidence"
@@ -308,7 +308,7 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "Find out his name",
+   "title": "Ask who he is",
    "situation": null,
    "partner": null,
    "prompt": "Ask who the visitor is.",
@@ -772,7 +772,7 @@
     },
     {
      "pattern": "Is she Japanese?",
-     "feedback": "Ask about the country, not nationality."
+     "feedback": "Ask about her country, not her nationality: **Is she from Japan?**"
     }
    ],
    "feedback_no_match": "Check the information and try again.",
@@ -988,7 +988,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Write the correction",
-   "prompt": "Write a negative sentence about the wrong role.",
+   "prompt": "Alex says, “He's a student.” Correct Alex. Write a negative sentence.",
    "stimulus": null,
    "support": null,
    "secondary_text": null,
@@ -1000,7 +1000,7 @@
    "near_misses": [
     {
      "pattern": "(He's|He is) a student.",
-     "feedback": "Say that the role is not correct."
+     "feedback": "That is what Alex said. The visitor is a teacher. Correct him: **He isn't a student.**"
     },
     {
      "pattern": "(She isn't|She's not|She is not) a student.",
@@ -1023,16 +1023,12 @@
      {
       "label": "Role",
       "value": "Teacher"
-     },
-     {
-      "label": "Wrong role",
-      "value": "Student"
      }
     ]
    },
    "localizations": {
     "ar": {
-     "prompt": "اكتب جملة منفية عن الدور غير الصحيح."
+     "prompt": "يقول Alex: “He's a student.” صحّح كلام Alex. اكتب جملة منفية."
     }
    },
    "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled writing. The matcher ignores case and punctuation: the learner checks them (the design's writing review is the self-check in the success message); no orthography claim."
