@@ -360,3 +360,11 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 - **Read-only:** `mode: "read_only"`, every field known: a two-group list to check (L11-S18); the current group still follows the turns.
 - **State:** the board is the screen's own state, so a fresh run (or a new attempt) starts from the original unknown fields. A hidden `data-board-evidence` attribute exposes field states and turn outcomes (never values) for the checks.
 - **Limits:** the lesson data is in the page, so this is practice, not a secure test; the guided order is fixed (no free-order questions); runtime checks: `demo/app/scripts/c02c_checks.mjs`.
+
+## L12 review (30 Nov 2026, approved by the owner): compact presentation
+
+- **`notice.layout: "conversation"`** (`NoticePlus.tsx`): the characters' examples as chat bubbles (avatar, name, own audio, highlights), the first speaker on the start side; then the explanation; then the narrator's examples, set apart by a rule. The checker needs at least two character examples.
+- **`guided_exchange.compact: true`** (`GuidedExchangePlus.tsx`, `ScriptedConversationPlus.tsx`): no Your details / Your goal panel (situation and goal stay for screen readers) and no visible "Your turn".
+- **Profile cards** (`InformationBoard.tsx`, no new field): a `read_only` board whose turns name no `active_card` shows all cards open side by side, nothing marked "Current", compact text; a card titled with a cast member's name shows their avatar.
+- **Avatars:** `clara`, `marco` and `dalia` have their own colours.
+- **Messages in a choice's text card** (`MessagesStimulus.tsx`, no new field): two or more lines, all `Name: sentence.` (ending . ? !), are drawn as messages with avatars, names and bubbles above the question (A1-C02-L12-S22). Fact cards (`Maya: student`) stay cards.

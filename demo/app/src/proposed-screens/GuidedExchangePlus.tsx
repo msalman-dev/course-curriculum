@@ -8,6 +8,9 @@
 // becomes known only when the partner reply that carries its `reveal` displays; the reply after a
 // skipped turn reveals it "with help". Wrong answers never reveal (no reply plays). The board state is
 // this screen's own, so a fresh run of the screen starts from the original unknown fields.
+// Owner review of L12 (30 Nov 2026): `compact: true` hides the "Your details / Your goal" panel (its
+// support text, if any, stays as one line under the title) and the "Your turn" label (kept for screen
+// readers), so the partner's question and the answer controls are the main content.
 import React, { useCallback, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { ChevronDown } from 'lucide-react';
@@ -28,8 +31,10 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
   const role = (screen as GuidedExchangeScreen & { role?: RoleFacts | null }).role;
   const perTurnPhrases = screen.turns.some((turn) => 'learner' in turn && Array.isArray((turn.learner as { phrases?: unknown }).phrases));
   const board = (screen as GuidedExchangeScreen & { information_board?: Board | null }).information_board ?? null;
+  const compact = (screen as GuidedExchangeScreen & { compact?: boolean }).compact === true;
   const firstActive = (screen.turns.find((turn) => 'learner' in turn) as (LcLearnerTurn & { learner: { active_card?: string } }) | undefined)?.learner.active_card;
-  const [active, setActive] = useState<string | null>(firstActive ?? board?.cards[0]?.id ?? null);
+  // No turn names a current card: none is current (one card, or a read-only set of profile cards).
+  const [active, setActive] = useState<string | null>(firstActive ?? null);
   const [revealed, setRevealed] = useState<Record<string, string>>({});
   const [states, setStates] = useState<Record<string, BoardFieldState>>({});
   const [announcement, setAnnouncement] = useState('');
@@ -61,7 +66,8 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
   );
 
   return (
-    <div className="space-y-5">
+    // With a sticky board, a line brought into view lands below the board (header + board), never under it.
+    <div className={cn('space-y-5', board && '[&_ol>li]:scroll-mt-[14rem]')}>
       <ScreenTitle>{screen.title || t('practiceTitle')}</ScreenTitle>
       {role && <RoleCard role={role} />}
       {board && <InformationBoard board={board} revealed={revealed} states={states} active={active} announcement={announcement} />}
@@ -69,7 +75,7 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
         // PREVIEW: the board's evidence for the checks: field states and turn outcomes, never a value.
         <div data-board-evidence={JSON.stringify({ active, states, turns: reports?.map((r) => r.outcome) ?? null })} hidden />
       )}
-      <div className="rounded-2xl bg-primary/5 text-primary">
+      {!compact && <div className="rounded-2xl bg-primary/5 text-primary">
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
@@ -88,7 +94,8 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
             </p>
           </div>
         )}
-      </div>
+      </div>}
+      {compact && <p className="sr-only">{screen.situation} {screen.goal}</p>}
       {!perTurnPhrases && <PhraseChips phrases={screen.phrase_bank} />}
       <ScriptedConversationPlus
         inputId={`answer-${screen.id}`}
@@ -102,6 +109,7 @@ export const GuidedExchangePlus: React.FC<{ screen: GuidedExchangeScreen; onReso
         onTurnStart={board ? onTurnStart : undefined}
         onLine={board ? onLine : undefined}
         onReport={board ? (r) => setReports(r) : undefined}
+        compact={compact}
       />
     </div>
   );

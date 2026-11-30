@@ -46,6 +46,8 @@ import { CompletionView } from '@/components/course-player/CompletionView';
 import { ChapterCompleteView, CheckpointIntroView } from '@/components/course-player/screens/CheckpointScreens';
 import { CheckpointResultPlus, type AttemptRecord } from '../proposed-screens/CheckpointResultPlus';
 import { ChoiceBlock } from '@/components/course-player/screens/ChoiceBlock';
+import { ListeningChoicePlus } from '../proposed-screens/ListeningChoicePlus';
+import { MessagesStimulus, messagesOf } from '../proposed-screens/MessagesStimulus';
 import {
   ComparisonView,
   LanguageCardView,
@@ -73,7 +75,7 @@ import { AiSetupPlus } from '../proposed-screens/AiSetupPlus';
 import { AiConversationPlus } from '../proposed-screens/AiConversationPlus';
 import { GroupFrame, GroupSetView, groupRange } from '../proposed-screens/Groups';
 import { LanguageCardPlus, PhraseSetPlus, type LanguageCardPlusScreen, type PhraseSetPlusScreen } from '../proposed-screens/TeachingPlus';
-import type { ListenFirstDialogueScreen, PreviewScreenPayload } from '../proposed-screens/types';
+import type { ListenFirstDialogueScreen, ListeningLine, PreviewScreenPayload } from '../proposed-screens/types';
 
 // PREVIEW: the summary type is the app's own (CompletionView imports it from there).
 import type { LessonSummary } from '@/components/course-player/CoursePlayer';
@@ -529,13 +531,14 @@ export const PreviewCoursePlayer: React.FC<{
                     conversationRetry={conversationRetry}
                     onConversationReport={recordConversation}
                     onResolved={markAnswered}
-                    inSequence={stageGroup?.group.mode === 'sequence'}
+                    inSequence={stageGroup?.group.mode === 'sequence' || stageGroup?.group.mode === 'listening'}
+                    listening={stageGroup?.group.mode === 'listening' ? { source: ((payloads[stageGroup.start] as { group?: { source?: ListeningLine[] } } | undefined)?.group?.source ?? []), first: index === stageGroup.start } : undefined}
                     onNav={setStageNav}
                     onVisitedAll={markVisited}
                     memory={stageScreen ? presentationMemory.current : undefined}
                   />
                 );
-                return stageGroup?.group.mode === 'sequence' ? (
+                return stageGroup?.group.mode === 'sequence' || stageGroup?.group.mode === 'listening' ? (
                   <GroupFrame group={stageGroup.group} position={index - stageGroup.start} total={stageGroup.end - stageGroup.start + 1}>
                     {view}
                   </GroupFrame>
@@ -594,13 +597,15 @@ const ScreenView: React.FC<{
   onResolved: (firstTryCorrect: boolean) => void;
   /** PREVIEW: the screen is inside a "sequence" group (the frame carries the heading). */
   inSequence?: boolean;
+  /** PREVIEW: the screen is a question of a "listening" group: its shared conversation, and whether it's the first. */
+  listening?: { source: ListeningLine[]; first: boolean };
   /** PREVIEW (LX-01): a scene_sequence drives the footer (Next scene / Back). */
   onNav: (nav: StageNav | null) => void;
   /** PREVIEW (LX-01/LX-02): every scene or model visited; presentation only, never an answer. */
   onVisitedAll: () => void;
   /** PREVIEW: presentation state per screen id, for this lesson run. */
   memory?: Map<string, unknown>;
-}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false, onNav, onVisitedAll, memory }) => {
+}> = ({ screen, scenarios, helpPhrases, assessment, conversationRetry, onConversationReport, onResolved, inSequence = false, listening, onNav, onVisitedAll, memory }) => {
   if (!screen) return <PendingScreenView screen={null} />;
   switch (screen.type) {
     case 'lesson_opening':
@@ -642,6 +647,52 @@ const ScreenView: React.FC<{
     case 'comparison':
       return <ComparisonView screen={screen} onResolved={onResolved} />;
     case 'choice':
+      // PREVIEW (LX reset, 30 Nov 2026): listening items use the compact listening player; same behaviour.
+      // PREVIEW (Shared Audio Comprehension, 30 Nov 2026): a question of a "listening" group plays the group's conversation.
+      if (listening)
+        return (
+          <ListeningChoicePlus
+            prompt={screen.prompt}
+            source={listening.source}
+            autoplaySource={listening.first}
+            contextLines={screen.context_lines}
+            options={screen.options}
+            transcriptAfter={false}
+            maxReplays={screen.max_replays}
+            singleAttempt={assessment && screen.scored}
+            onResolved={onResolved}
+          />
+        );
+      if (screen.stimulus?.audio)
+        return (
+          <ListeningChoicePlus
+            prompt={screen.prompt}
+            stimulus={screen.stimulus as Parameters<typeof ListeningChoicePlus>[0]['stimulus']}
+            contextLines={screen.context_lines}
+            options={screen.options}
+            transcriptAfter={screen.transcript_after}
+            maxReplays={screen.max_replays}
+            singleAttempt={assessment && screen.scored}
+            onResolved={onResolved}
+          />
+        );
+      // PREVIEW (L12 review, 30 Nov 2026): a text card that is a message exchange is drawn as messages above the question.
+      if (!screen.stimulus?.audio && messagesOf(screen.stimulus?.text))
+        return (
+          <div className="space-y-4">
+            <MessagesStimulus messages={messagesOf(screen.stimulus?.text)!} />
+            <ChoiceBlock
+              prompt={screen.prompt}
+              stimulus={null}
+              contextLines={screen.context_lines}
+              options={screen.options}
+              transcriptAfter={screen.transcript_after}
+              maxReplays={screen.max_replays}
+              singleAttempt={assessment && screen.scored}
+              onResolved={onResolved}
+            />
+          </div>
+        );
       return (
         <ChoiceBlock
           prompt={screen.prompt}

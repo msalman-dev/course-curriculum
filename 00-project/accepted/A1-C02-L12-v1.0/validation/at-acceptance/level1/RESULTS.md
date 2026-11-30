@@ -1,0 +1,30 @@
+# Test run: Level 1 (2026-11-30T20:25)
+
+**Version tested:** git 88bba36 with 137 uncommitted files; preview `demo/index.html` 83a7a43387a99b1c (built 2026-11-30T20:22:32.901Z, snapshot 2026-11-30).
+Content: A1-C01 data 7b1f873634b8100e, tests 634fbd677495ba78; A1-C02 data 5762843583d31b4a, tests f1427945f066134d.
+Workers: 2.
+
+**Why this scope:**
+- Level 1 requested for A1-C01, A1-C02.
+
+| Suite | Result | Summary | Time | Why it ran |
+|---|---|---|---|---|
+| validator_A1-C01 | pass | 0 errors, 12 warnings / Proposed screens and answer tests: clean | 3s | Level 1: app validator, proposed-contract checker, app-matcher answer cases and preview guard cases |
+| validator_A1-C02 | pass | 0 errors, 10 warnings / Proposed screens and answer tests: clean | 4s | Level 1: app validator, proposed-contract checker, app-matcher answer cases and preview guard cases |
+| snapshot_A1-C01-v1.0 | pass | same     a1_ch1_lesson_06.json / same     a1_ch1_lesson_07.json | 0s | Level 1: accepted snapshot fingerprints and live-file comparison |
+| snapshot_A1-C02-L12-v1.0 | pass | same     a1_ch2_lesson_12.json / == accepted answer cases (accepted_cases_A1-C02-L12.json): 2 entries, same | 0s | Level 1: accepted snapshot fingerprints and live-file comparison |
+| snapshot_A1-C02-batch-a-v1.0 | pass | same     a1_ch2_lesson_06.json / == accepted answer cases (accepted_cases_A1-C02-batch-a.json): 52 entries, same; 12 REVISED with their lessons (superseded by A1-C02-batch-a-v1.1) | 0s | Level 1: accepted snapshot fingerprints and live-file comparison |
+| snapshot_A1-C02-batch-a-v1.1 | pass | same     a1_ch2_lesson_06.json / == accepted answer cases (accepted_cases_A1-C02-batch-a.json): 45 entries, same | 0s | Level 1: accepted snapshot fingerprints and live-file comparison |
+| snapshot_A1-C02-batch-b-v1.0 | pass | same     a1_ch2_lesson_09.json / == accepted answer cases (accepted_cases_A1-C02-batch-b.json): 48 entries, same | 0s | Level 1: accepted snapshot fingerprints and live-file comparison |
+
+**Not run:**
+- lx_checks: not part of Level 1 (LX capabilities in A1-C01 (scene sequence, explorer, cue images, three-speaker dialogue, speaker reveal, 320 px, audio navigation))
+- checkpoint_checks: not part of Level 1 (checkpoint scoring, single attempts, skips, practice retries, role visibility (A1-C01-L04))
+- c02_checks: not part of Level 1 (A1-C02 Batch A (L02, L06, L03): explorer layouts, per-turn instructions, short-answer guard, topic policy)
+- c02b_checks: not part of Level 1 (A1-C02 Batch B (L08, L07, L04, L09): group perspective, practice cards, guard, topic policy)
+- c02c_checks: not part of Level 1 (A1-C02 Batch C (L10, L11): Information Board (hidden facts, reveals, assisted reveals, current card, read-only board, fresh practice), he/she/they guard, choice text cards, listening, reading)
+- c02_l12_checks: not part of Level 1 (A1-C02-L12: transcript visibility, reading stimuli, support off, reporting variants and feedback)
+- listening_checks: not part of Level 1 (Shared Audio Comprehension (listening group fixture) and the compact listening player)
+- reference_lessons: reference lessons not affected below Level 3
+
+Raw output and screenshots are beside this file. All of this is technical evidence, not learner evidence.

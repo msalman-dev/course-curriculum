@@ -13,6 +13,10 @@ When the owner pastes a ChatGPT prompt or hands over a ChatGPT folder, its reque
 - **One line in the report:** name what the prompt asked for that was skipped, without arguing for it.
 - **The rest of the prompt still applies:** what to import, which files, "don't redesign", "don't author L13", "don't touch accepted lessons".
 
+## Experience gate (owner, 30 Nov 2026)
+
+Lessons need an approved experience design before their final JSON (`00-project/authoring/standards-v2/AMENDMENT-2026-11-30-LEARNING-EXPERIENCE-DESIGN.md`). If a delivered lesson doesn't say its design was approved, say so in one line of the report; still import and check it if the owner asked.
+
 ## Steps
 
 1. **Read the delivery.** Read its README or prompt and check its `SHA256SUMS` if there is one. Note what it claims, and anything it says is not done.

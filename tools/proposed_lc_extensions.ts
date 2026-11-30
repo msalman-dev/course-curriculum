@@ -25,7 +25,9 @@
  *                       text_input; role.title (+ localizations.ar.title)
  *                       A1-C02 Batch C (30 Nov, approved by the owner): guided_exchange.information_board
  *                       (1–2 fact cards with unknown fields), character-turn `reveal`, learner-turn
- *                       `active_card`
+ *                       `active_card`;
+ *                       Shared Audio Comprehension (30 Nov, approved): group mode `listening` + `group.source`
+ *                       L12 review (30 Nov, approved): notice layout "conversation", guided_exchange.compact
  *
  * stripProposed() returns a copy the app's validator accepts (proposed screens removed, proposed
  * fields dropped), so the rest of the lesson still gets the app's full checks.
@@ -96,6 +98,10 @@ export function stripProposed(lesson: Rec): { lesson: Rec; removed: string[] } {
     if (copy.type === 'guided_exchange' && 'speaker_reveal' in copy) {
       delete copy.speaker_reveal;
       removed.push(`${s.id} speaker_reveal`);
+    }
+    if (copy.type === 'guided_exchange' && 'compact' in copy) {
+      delete copy.compact;
+      removed.push(`${s.id} guided_exchange.compact`);
     }
     if (copy.type === 'guided_exchange' && 'information_board' in copy) {
       delete copy.information_board;
@@ -224,7 +230,7 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
       return false;
     }
   };
-  checkGroups(lesson, Joi, problems);
+  checkGroups(lesson, Joi, problems, speakerOk);
   const tl = lesson.target_language ?? {};
   if ('supporting' in tl) {
     if (!Array.isArray(tl.supporting) || tl.supporting.some((x: unknown) => typeof x !== 'string' || !x.trim())) problems.push(`${lesson.id}.target_language.supporting must be a list of phrases`);
@@ -300,6 +306,7 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
     }
     if (s.type === 'scene_sequence') checkSceneSequence(s, problems, speakerOk);
     if (s.type === 'guided_exchange') checkTurnInstructions(s.turns ?? [], s.id, problems);
+    if ('compact' in s && (s.type !== 'guided_exchange' || typeof s.compact !== 'boolean')) problems.push(`${s.id}.compact: true/false, on guided_exchange only`);
     if ('information_board' in s || s.turns?.some?.((t: Rec) => t && ('reveal' in t || 'active_card' in (t.learner ?? {})))) checkInformationBoard(s, lesson, problems);
     if (s.type === 'guided_exchange' && 'speaker_reveal' in s) checkSpeakerReveal(s.speaker_reveal, s.turns ?? [], [s.title, s.situation, s.goal, ...Object.values(s.localizations?.ar ?? {})], s.id, problems, speakerOk);
     if (s.type === 'phrase_set' && Array.isArray(s.phrases)) {
@@ -310,7 +317,9 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
     if (s.type === 'pattern_explorer') checkPatternExplorer(s, problems, speakerOk);
     if (s.type === 'language_card' && 'facts' in s) checkFacts(s.facts, [s.target?.text, s.example?.text].filter(Boolean), `${s.id}.facts`, problems);
     if (s.type === 'notice') {
-      if ('layout' in s && !['list', 'pairs'].includes(s.layout)) problems.push(`${s.id}.layout: "list" or "pairs"`);
+      if ('layout' in s && !['list', 'pairs', 'conversation'].includes(s.layout)) problems.push(`${s.id}.layout: "list", "pairs" or "conversation"`);
+      // L12 review (owner approval 30 Nov 2026): a conversation needs at least two lines by characters.
+      if (s.layout === 'conversation' && (s.examples ?? []).filter((e: Rec) => e.audio?.speaker && e.audio.speaker !== 'narrator').length < 2) problems.push(`${s.id}.layout "conversation": at least two examples spoken by characters (not the narrator)`);
       if ('fact_style' in s && !['tile', 'door'].includes(s.fact_style)) problems.push(`${s.id}.fact_style: "tile" or "door"`);
       if ('facts' in s) checkFacts(s.facts, [], `${s.id}.facts`, problems);
       s.examples?.forEach((e: Rec, ei: number) => {
@@ -335,8 +344,14 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
 }
 
 /** Proposed groups: one contiguous run per id, 2–6 screens, one mode; "set" = language cards, "sequence" = answer screens. */
-function checkGroups(lesson: Rec, Joi: any, problems: string[]) {
-  const schema = Joi.object({ id: Joi.string().pattern(/^[a-z0-9][a-z0-9-]*$/).required(), title: Joi.string().trim().min(1).allow(null), mode: Joi.string().valid('set', 'sequence').required() });
+function checkGroups(lesson: Rec, Joi: any, problems: string[], speakerOk: (sp: string, where: string) => void = () => {}) {
+  const line = Joi.object({ speaker: Joi.string().required(), text: Joi.string().trim().min(1).required(), audio: Joi.object({ text: Joi.string().required(), speaker: Joi.string().required() }).required() });
+  const schema = Joi.object({
+    id: Joi.string().pattern(/^[a-z0-9][a-z0-9-]*$/).required(),
+    title: Joi.string().trim().min(1).allow(null),
+    mode: Joi.string().valid('set', 'sequence', 'listening').required(),
+    source: Joi.array().items(line).min(2).max(12),
+  });
   const screens: Rec[] = lesson.screens || [];
   const runs: { id: string; start: number; end: number }[] = [];
   screens.forEach((s, i) => {
@@ -359,7 +374,42 @@ function checkGroups(lesson: Rec, Joi: any, problems: string[]) {
     if (first.group.mode === 'set' && members.some((m) => m.type !== 'language_card')) problems.push(`group "${run.id}": a "set" holds language_card screens only`);
     if (first.group.mode === 'sequence' && members.some((m) => !ANSWER_TYPES.has(m.type))) problems.push(`group "${run.id}": a "sequence" holds answer screens only`);
     if (first.group.mode === 'sequence' && !first.group.title) problems.push(`group "${run.id}": a "sequence" needs a title (it heads the shared frame)`);
+    if (first.group.mode !== 'listening' && members.some((m) => 'source' in m.group)) problems.push(`group "${run.id}": only a "listening" group has a source`);
+    if (first.group.mode === 'listening') checkListeningGroup(run.id, members, screens.slice(0, run.start), screens.slice(run.end + 1), problems, speakerOk);
   }
+}
+
+/**
+ * Shared Audio Comprehension (owner approval 30 Nov 2026): a "listening" group is 2–5 choice questions
+ * about one authored conversation, `group.source` (2–12 lines with their own audio), given once on the
+ * group's first screen. The questions have no stimulus of their own and never show a transcript; the
+ * words come in an ordinary dialogue screen after the group. Nothing in the group may quote a line.
+ */
+function checkListeningGroup(id: string, members: Rec[], before: Rec[], after: Rec[], problems: string[], speakerOk: (sp: string, where: string) => void) {
+  const where = `group "${id}"`;
+  if (members.length > 5) problems.push(`${where}: a "listening" group has 2–5 questions`);
+  if (!members[0].group.title) problems.push(`${where}: a "listening" group needs a title (it heads the shared frame)`);
+  if (members.some((m) => m.type !== 'choice')) problems.push(`${where}: a "listening" group holds choice questions only`);
+  if (members.some((m) => m.stimulus)) problems.push(`${where}: its questions have no stimulus of their own (the group's source is the recording)`);
+  if (members.some((m) => m.transcript_after === true)) problems.push(`${where}: transcript_after must not be true (the words come after the group)`);
+  if (members.slice(1).some((m) => 'source' in m.group)) problems.push(`${where}: give the source once, on the group's first screen`);
+  const source: Rec[] = members[0].group.source ?? [];
+  if (!source.length) return void problems.push(`${where}: a "listening" group needs a source (2–12 authored lines) on its first screen`);
+  source.forEach((l, i) => {
+    speakerOk(l.speaker, `${where}.source[${i}]`);
+    if (l.audio?.text !== l.text || l.audio?.speaker !== l.speaker) problems.push(`${where}.source[${i}]: the audio must read its own line in its speaker's voice`);
+  });
+  // No leak: nothing the learner sees in the group quotes a line of the conversation.
+  const norm = (x: unknown) => String(x ?? '').toLowerCase().replace(/[’']/g, "'").replace(/[^\p{L}\p{N}' ]+/gu, ' ').replace(/\s+/g, ' ').trim();
+  const quoted = source.map((l) => norm(l.text)).filter((t) => t.split(' ').length >= 3);
+  for (const m of members) {
+    const shown = [m.prompt, ...(m.context_lines ?? []), ...m.options.flatMap((o: Rec) => [o.text, o.feedback]), ...Object.values(m.localizations?.ar ?? {})];
+    for (const text of shown) for (const q of quoted) if (norm(text).includes(q)) problems.push(`${m.id}: "${q}" from the conversation is shown in the question (the words come after the group)`);
+  }
+  // The transcript: a dialogue with the conversation's lines may come only after the group.
+  const isTranscript = (s: Rec) => s.type === 'dialogue' && source.every((l) => (s.lines ?? []).some((d: Rec) => norm(d.text) === norm(l.text)));
+  for (const s of before) if (isTranscript(s)) problems.push(`${s.id}: this dialogue shows the conversation before its listening group "${id}"`);
+  if (!after.some(isTranscript)) problems.push(`${where}: add a dialogue with the conversation's lines after the group, so the learner can read it once the questions are done`);
 }
 
 /** Proposed support-language text: known guidance fields that exist on the screen, as non-empty strings. */

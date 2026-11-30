@@ -1,0 +1,135 @@
+{
+ "date": "2026-11-30",
+ "changes": [
+  {
+   "id": "A1-C02-L12-S21",
+   "field": "layout",
+   "before": null,
+   "after": "conversation",
+   "why": "Owner: Marco and Clara as a short conversation (avatars, names, bubbles, own audio), then the explanation, the student examples set apart."
+  },
+  {
+   "id": "A1-C02-L12-S23",
+   "field": "screen",
+   "before": "matching (people → cities)",
+   "after": "removed (archived)",
+   "why": "Owner decision: the proposed same/different replacement needs untaught words and adds little beyond S22."
+  },
+  {
+   "id": "A1-C02-L12-S24",
+   "field": "role → information_board (read_only)",
+   "before": {
+    "title": "Practice card",
+    "facts": [
+     {
+      "label": "Clara — Role",
+      "value": "Teacher"
+     },
+     {
+      "label": "Clara — City, country",
+      "value": "Rome, Italy"
+     },
+     {
+      "label": "Marco — Role",
+      "value": "Student"
+     },
+     {
+      "label": "Marco — City, country",
+      "value": "Milan, Italy"
+     }
+    ],
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    }
+   },
+   "after": {
+    "mode": "read_only",
+    "cards": [
+     {
+      "id": "clara",
+      "title": "Clara",
+      "fields": [
+       {
+        "id": "role",
+        "label": "Role",
+        "meaning": "الدور",
+        "value": "Teacher"
+       },
+       {
+        "id": "city",
+        "label": "City",
+        "meaning": "المدينة",
+        "value": "Rome"
+       },
+       {
+        "id": "country",
+        "label": "Country",
+        "meaning": "البلد",
+        "value": "Italy"
+       }
+      ]
+     },
+     {
+      "id": "marco",
+      "title": "Marco",
+      "fields": [
+       {
+        "id": "role",
+        "label": "Role",
+        "meaning": "الدور",
+        "value": "Student"
+       },
+       {
+        "id": "city",
+        "label": "City",
+        "meaning": "المدينة",
+        "value": "Milan"
+       },
+       {
+        "id": "country",
+        "label": "Country",
+        "meaning": "البلد",
+        "value": "Italy"
+       }
+      ]
+     }
+    ]
+   },
+   "why": "Owner: two compact profile cards (name, role, city, country), visible throughout; the approved read-only board, no new field. Same facts."
+  },
+  {
+   "id": "A1-C02-L12-S24",
+   "field": "compact",
+   "before": null,
+   "after": true,
+   "why": "Owner: no Your details / Your goal panel and no visible \"Your turn\"; Alex's question and the answer controls are the main content."
+  },
+  {
+   "id": "A1-C02-L12-S24",
+   "field": "turns[].learner.instruction",
+   "before": [
+    {
+     "instruction": "Answer Alex.",
+     "ar": {
+      "ar": {
+       "instruction": "أجب أليكس."
+      }
+     }
+    },
+    {
+     "instruction": "Give his city.",
+     "ar": {
+      "ar": {
+       "instruction": "اذكر مدينته."
+      }
+     }
+    }
+   ],
+   "after": null,
+   "why": "Owner: \"Answer Alex.\" / \"Give his city.\" repeat Alex's question; accepted answers and feedback unchanged."
+  }
+ ],
+ "answer_tests": "unchanged"
+}

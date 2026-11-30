@@ -1,0 +1,52 @@
+{
+ "archived": "2026-11-30",
+ "reason": "Owner review of L12 v2.2: S23 removed (never reuse the id).",
+ "activity": {
+  "id": "A1-C02-L12-S23",
+  "type": "matching",
+  "activity_type": null,
+  "support_level": "S1",
+  "scored": false,
+  "critical": false,
+  "cta": "Continue",
+  "title": "Match the people and cities",
+  "prompt": "Match each person to their city.",
+  "left": [
+   {
+    "id": "clara",
+    "text": "Clara"
+   },
+   {
+    "id": "marco",
+    "text": "Marco"
+   }
+  ],
+  "right": [
+   {
+    "id": "milan",
+    "text": "Milan"
+   },
+   {
+    "id": "rome",
+    "text": "Rome"
+   }
+  ],
+  "pairs": [
+   [
+    "clara",
+    "rome"
+   ],
+   [
+    "marco",
+    "milan"
+   ]
+  ],
+  "feedback_success": "Clara is from Rome. Marco is from Milan.",
+  "feedback_retry": "Try the remaining pairs.",
+  "localizations": {
+   "ar": {
+    "prompt": "طابق كل شخص بالمدينة التي ينتمي إليها."
+   }
+  }
+ }
+}

@@ -11,6 +11,10 @@ const COLOURS: Record<string, string> = {
   alex: 'bg-[#b8613f]',
   mia: 'bg-[#3f6fb8]',
   nora: 'bg-[#b0477a]',
+  // A1-C02-L12 (30 Nov 2026): distinct colours for the new practice characters.
+  clara: 'bg-[#8a5a83]',
+  marco: 'bg-[#2f7d6d]',
+  dalia: 'bg-[#a35d3a]',
   narrator: 'bg-slate-500',
 };
 const FALLBACK = ['bg-[#6b5b95]', 'bg-[#2f7d6d]', 'bg-[#a35d3a]', 'bg-[#3d6aa8]', 'bg-[#8a5a83]'];

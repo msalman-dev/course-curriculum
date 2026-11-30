@@ -1,0 +1,62 @@
+{
+ "_from": "B1-C04-L01-S13 (levels/b1/02-pilots/ch04-talking-about-progress-and-achievements/data/b1_ch4_lesson_01.json)",
+ "screen": {
+  "id": "B1-C04-L01-S13",
+  "type": "open_response",
+  "activity_type": "AT-35",
+  "support_level": "S3",
+  "scored": false,
+  "critical": false,
+  "cta": "Finish lesson",
+  "title": "Your challenge",
+  "prompt": "Tell Maya your challenge: something you’ve **never** done, something close to it you **have** tried, and what you’d like to do by week six.",
+  "situation": "Real or imagined: cooking, a sport, music, a language, drawing…",
+  "support": {
+   "kind": "frame",
+   "text": "I’ve never…\nI’ve tried…\nBy week six, I’d like to…"
+  },
+  "allow_speech": true,
+  "watch_for": [
+   {
+    "pattern": "\\b(haven't|have not|didn't|don't)\\s+(\\w+\\s+)?never\\b",
+    "feedback": "**Never** already means “not ever”, so you don’t need **not**: **I’ve never tried it.**"
+   },
+   {
+    "pattern": "\\b(have|'ve)\\s+never\\s+(go|do|see|make|be|eat|take|write|run|swim|sing|cook|try|play|bake|draw)\\b(?!\\w)",
+    "feedback": "After **I’ve never**, use the past participle: **I’ve never tried…**, **I’ve never been…**, **I’ve never made…**"
+   },
+   {
+    "pattern": "\\bI\\s+(have|'ve)\\s+(went|did|saw|ate|took|wrote|sang|swam|ran)\\b",
+    "feedback": "After **I’ve**, use the past participle: **been, done, seen, eaten, taken, written, sung, swum, run**."
+   }
+  ],
+  "look_for": [
+   {
+    "pattern": "\\b(I've|I’ve|I have)\\s+never\\s+\\w+",
+    "feedback": "You used **I’ve never…**"
+   },
+   {
+    "pattern": "\\b(I've|I’ve|I have)\\s+(tried|done|made|played|cooked|baked|been|seen|learned|learnt|taken|sung)\\b",
+    "feedback": "You used **I’ve + past participle**."
+   },
+   {
+    "pattern": "\\b(I'd|I’d|I would)\\s+like\\s+to\\b|\\bI\\s+want\\s+to\\b",
+    "feedback": "You used **I’d like to** or **I want to**."
+   }
+  ],
+  "checklist": [
+   "I said something I’ve never done.",
+   "I said something close to it that I have tried.",
+   "I said what I’d like to do by week six.",
+   "After have, I used the past participle (tried, been, made…)."
+  ],
+  "model": {
+   "text": "I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.",
+   "audio": {
+    "text": "I’ve never played the piano. I’ve tried a keyboard app on my phone, and I really liked it. By week six, I’d like to play one song for my family.",
+    "speaker": "amina"
+   }
+  },
+  "feedback_done": "Use the self-check below, or compare with an example. You can edit your answer."
+ }
+}

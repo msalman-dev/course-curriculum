@@ -5,38 +5,39 @@
  "position": 11,
  "kind": "lesson",
  "title": "Understanding People's Introductions",
- "learner_promise": "Listen to and read introductions. Find out about people and report their details.",
- "micro_objective": "Understand unfamiliar spoken introductions and separate written profiles; report individual and shared facts. Recognise bounded location questions.",
- "estimated_minutes": 14,
+ "learner_promise": "Listen to people, read about them and tell a friend about them.",
+ "micro_objective": "Understand a short spoken conversation and written messages about two people, then report individual and shared facts.",
+ "estimated_minutes": 10,
  "support_range": [
   "S0",
-  "S1"
+  "S3"
  ],
  "target_language": {
   "core": [],
   "supporting": [
-   "Where am I?",
-   "Where are we?",
-   "Where are you?"
+   "I'm from Italy, too.",
+   "I'm a student, too."
   ],
-  "exposure": []
+  "exposure": [
+   "Milan",
+   "Rome"
+  ]
  },
  "recycled_language": [
-  "A1-C01-L01/L02: greetings, names, I am / I’m.",
-  "A1-C02-L01/L02: origin, city and country; Where are you from?",
-  "A1-C02-L06: student, teacher, I’m a student.",
-  "A1-C02-L03/L08: short answers, not, group, Room A / Room B, now.",
-  "A1-C02-L07: Egyptian, Italian, Japanese, Chinese; nationality.",
-  "A1-C02-L04/L09: he / she / they; describing individual and shared facts; and.",
-  "A1-C02-L10/L11: third-person questions and negatives."
+  "A1-C01-L01/L02/L05/L03/L07: greetings, names, nice to meet you, too, saying hello and goodbye.",
+  "A1-C02-L01/L02: countries, city, origin questions and answers.",
+  "A1-C02-L06: student, teacher, here.",
+  "A1-C02-L03/L08: be questions, yes/no answers and negation.",
+  "A1-C02-L04/L09: he, she, they; individual and shared facts.",
+  "A1-C02-L10/L11: questions about other people and groups."
  ],
  "completion": {
   "title": "Nice work!",
-  "ability": "You practised understanding introductions and reporting information about people.",
+  "ability": "You've practised understanding introductions.",
   "recap": [
-   "Listen for key information.",
-   "Read individual and shared facts.",
-   "Report what people say about themselves."
+   "Listen to a conversation.",
+   "Read short messages.",
+   "Talk about other people."
   ],
   "next_preview": "Next: write your personal profile.",
   "cta": "Continue to Lesson 12"
@@ -52,354 +53,421 @@
    "cta": "Start",
    "eyebrow": "Chapter 2 · Lesson 11",
    "title": "Understanding People's Introductions",
-   "subtitle": "Listen to and read introductions. Find out about people and report their details.",
+   "subtitle": "Listen to people, read about them and tell a friend about them.",
    "image": null,
    "features": [
-    "Listen for key details",
-    "Read short introductions",
-    "Report what you learn"
+    "Understand a conversation",
+    "Read short messages",
+    "Talk about other people"
    ],
    "localizations": {
     "ar": {
-     "subtitle": "استمع إلى التعريف بالأشخاص واقرأه. تعرّف على معلوماتهم وانقلها."
+     "subtitle": "استمع إلى الأشخاص، واقرأ عنهم، وأخبر صديقًا عنهم."
     }
    }
   },
   {
-   "id": "A1-C02-L12-S02",
+   "id": "A1-C02-L12-S17",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day-introductions",
+    "title": "Listen to the conversation",
+    "mode": "listening",
+    "source": [
+     {
+      "speaker": "clara",
+      "text": "Hi, I'm Clara.",
+      "audio": {
+       "text": "Hi, I'm Clara.",
+       "speaker": "clara"
+      }
+     },
+     {
+      "speaker": "marco",
+      "text": "Hello, I'm Marco. Nice to meet you.",
+      "audio": {
+       "text": "Hello, I'm Marco. Nice to meet you.",
+       "speaker": "marco"
+      }
+     },
+     {
+      "speaker": "clara",
+      "text": "Nice to meet you, too. Where are you from?",
+      "audio": {
+       "text": "Nice to meet you, too. Where are you from?",
+       "speaker": "clara"
+      }
+     },
+     {
+      "speaker": "marco",
+      "text": "I'm from Italy.",
+      "audio": {
+       "text": "I'm from Italy.",
+       "speaker": "marco"
+      }
+     },
+     {
+      "speaker": "clara",
+      "text": "I'm from Italy, too! Are you a student here?",
+      "audio": {
+       "text": "I'm from Italy, too! Are you a student here?",
+       "speaker": "clara"
+      }
+     },
+     {
+      "speaker": "marco",
+      "text": "Yes, I am. And you? Are you a student?",
+      "audio": {
+       "text": "Yes, I am. And you? Are you a student?",
+       "speaker": "marco"
+      }
+     },
+     {
+      "speaker": "clara",
+      "text": "No, I'm a teacher.",
+      "audio": {
+       "text": "No, I'm a teacher.",
+       "speaker": "clara"
+      }
+     }
+    ]
+   },
+   "prompt": "What are they doing?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "Saying goodbye.",
+     "correct": false,
+     "feedback": "Listen again. How do they start?"
+    },
+    {
+     "text": "Saying hello.",
+     "correct": true,
+     "feedback": "Correct. They're meeting for the first time."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "ماذا يفعلان؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L12-S18",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day-introductions",
+    "title": "Listen to the conversation",
+    "mode": "listening"
+   },
+   "prompt": "Where are they from?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "Italy",
+     "correct": true,
+     "feedback": "Correct. They're both from Italy."
+    },
+    {
+     "text": "Japan",
+     "correct": false,
+     "feedback": "Listen again for the country they both say."
+    },
+    {
+     "text": "Egypt",
+     "correct": false,
+     "feedback": "Listen again for the country they both say."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "من أي بلد هما؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L12-S19",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day-introductions",
+    "title": "Listen to the conversation",
+    "mode": "listening"
+   },
+   "prompt": "Is Marco a student or a teacher?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "A teacher",
+     "correct": false,
+     "feedback": "Listen to Marco's answer about himself."
+    },
+    {
+     "text": "A student",
+     "correct": true,
+     "feedback": "Correct. Marco is a student."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "هل ماركو طالب أم معلم؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L12-S20",
+   "type": "dialogue",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Listen and read",
+   "instruction": "Read the conversation and listen again.",
+   "image": null,
+   "lines": [
+    {
+     "speaker": "clara",
+     "text": "Hi, I'm Clara.",
+     "audio": {
+      "text": "Hi, I'm Clara.",
+      "speaker": "clara"
+     }
+    },
+    {
+     "speaker": "marco",
+     "text": "Hello, I'm Marco. Nice to meet you.",
+     "audio": {
+      "text": "Hello, I'm Marco. Nice to meet you.",
+      "speaker": "marco"
+     }
+    },
+    {
+     "speaker": "clara",
+     "text": "Nice to meet you, too. Where are you from?",
+     "audio": {
+      "text": "Nice to meet you, too. Where are you from?",
+      "speaker": "clara"
+     }
+    },
+    {
+     "speaker": "marco",
+     "text": "I'm from Italy.",
+     "audio": {
+      "text": "I'm from Italy.",
+      "speaker": "marco"
+     }
+    },
+    {
+     "speaker": "clara",
+     "text": "I'm from Italy, too! Are you a student here?",
+     "audio": {
+      "text": "I'm from Italy, too! Are you a student here?",
+      "speaker": "clara"
+     }
+    },
+    {
+     "speaker": "marco",
+     "text": "Yes, I am. And you? Are you a student?",
+     "audio": {
+      "text": "Yes, I am. And you? Are you a student?",
+      "speaker": "marco"
+     }
+    },
+    {
+     "speaker": "clara",
+     "text": "No, I'm a teacher.",
+     "audio": {
+      "text": "No, I'm a teacher.",
+      "speaker": "clara"
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "title": "استمع واقرأ",
+     "instruction": "اقرأ المحادثة واستمع مرة أخرى."
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L12-S21",
    "type": "notice",
    "activity_type": "AT-11",
    "support_level": "S1",
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "title": "Where are you now?",
-   "explanation": "At the centre, ask about a room now. To ask about a country or city, use from.",
-   "facts": [
-    {
-     "label": "Room",
-     "meaning": "غرفة",
-     "value": "Room A"
-    },
-    {
-     "label": "Country",
-     "meaning": "دولة / بلد",
-     "value": "Egypt"
-    }
-   ],
+   "title": "I'm from Italy, too.",
+   "explanation": "Use **too** when something is also true for you.",
    "examples": [
     {
-     "text": "Where am I?",
+     "text": "I'm from Italy.",
      "audio": {
-      "text": "Where am I?",
-      "speaker": "narrator"
-     },
-     "highlight": [
-      "am I"
-     ],
-     "label": "أين أنا؟"
+      "text": "I'm from Italy.",
+      "speaker": "marco"
+     }
     },
     {
-     "text": "Where are we?",
+     "text": "I'm from Italy, too!",
      "audio": {
-      "text": "Where are we?",
-      "speaker": "narrator"
+      "text": "I'm from Italy, too!",
+      "speaker": "clara"
      },
      "highlight": [
-      "are we"
-     ],
-     "label": "أين نحن؟"
+      "too"
+     ]
     },
     {
-     "text": "Where are you?",
+     "text": "I'm a student.",
      "audio": {
-      "text": "Where are you?",
+      "text": "I'm a student.",
       "speaker": "narrator"
-     },
-     "highlight": [
-      "are you"
-     ],
-     "label": "أين أنت؟ / أين أنتم؟"
+     }
     },
     {
-     "text": "Where are you from?",
+     "text": "I'm a student, too.",
      "audio": {
-      "text": "Where are you from?",
+      "text": "I'm a student, too.",
       "speaker": "narrator"
      },
      "highlight": [
-      "from"
-     ],
-     "label": "من أين أنت؟ / من أين أنتم؟"
+      "too"
+     ]
     }
    ],
+   "image": null,
    "localizations": {
     "ar": {
-     "explanation": "في المركز، قد نسأل عن مكان وجودنا الآن. وللسؤال عن البلد أو المدينة التي ننتمي إليها نستخدم from."
+     "explanation": "استخدم too عندما تنطبق المعلومة عليك أيضًا."
     }
    },
-   "authoring_note": "Bounded location question recognition only (SP-026–028); not a new production or checkpoint target."
+   "layout": "conversation"
   },
   {
-   "id": "A1-C02-L12-S03",
+   "id": "A1-C02-L12-S22",
    "type": "choice",
    "activity_type": "AT-16",
    "support_level": "S0",
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "Listen. What does the question ask about?",
+   "prompt": "Read their messages. Which city is Clara from?",
    "stimulus": {
-    "audio": {
-     "text": "Where are we?",
-     "speaker": "narrator"
-    }
+    "text": "Clara: I'm from Rome. Are you from Rome, too?\nMarco: No, I'm from Milan."
    },
    "options": [
     {
-     "text": "A room now",
-     "correct": true,
-     "feedback": "Yes. Where are we? asks about the place now."
+     "text": "Milan",
+     "correct": false,
+     "feedback": "Read Clara's first sentence again."
     },
     {
-     "text": "A country",
-     "correct": false,
-     "feedback": "Listen again. A question about origin uses from."
+     "text": "Rome",
+     "correct": true,
+     "feedback": "Correct. Clara is from Rome."
     }
    ],
-   "transcript_after": true,
+   "transcript_after": false,
    "max_replays": null,
    "localizations": {
     "ar": {
-     "prompt": "استمع. عمّ يسأل الشخص؟"
+     "prompt": "اقرأ رسائلهما. من أي مدينة كلارا؟"
     }
    }
   },
   {
-   "id": "A1-C02-L12-S04",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
+   "id": "A1-C02-L12-S24",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S2",
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "Listen to Maya at the centre. What is she doing?",
-   "stimulus": {
-    "audio": {
-     "text": "Good morning, Alex. These are my friends, Lina and Sami.",
-     "speaker": "maya"
-    }
-   },
-   "options": [
-    {
-     "text": "Introducing her friends",
-     "correct": true,
-     "feedback": "Yes. She introduces two friends."
-    },
-    {
-     "text": "Asking about a room",
-     "correct": false,
-     "feedback": "She introduces her friends. She does not ask about a room."
-    },
-    {
-     "text": "Saying goodbye",
-     "correct": false,
-     "feedback": "She starts the conversation and introduces her friends."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "استمع إلى مايا في المركز. ماذا تفعل؟"
-    }
-   },
-   "authoring_note": "Listening sequence: separate utterance from the authored welcome conversation on S08. Hide transcript before and after this item; never show future facts. Full dialogue follows all four questions. No claim of uninterrupted multi-speaker listening."
-  },
-  {
-   "id": "A1-C02-L12-S05",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Alex asks about Lina. Listen to Mia’s reply. Where is Lina from?",
-   "stimulus": {
-    "audio": {
-     "text": "She's from Brazil.",
-     "speaker": "mia"
-    }
-   },
-   "options": [
-    {
-     "text": "Brazil",
-     "correct": true,
-     "feedback": "Yes. Mia says Lina is from Brazil."
-    },
-    {
-     "text": "Egypt",
-     "correct": false,
-     "feedback": "Listen for her country of origin."
-    },
-    {
-     "text": "Japan",
-     "correct": false,
-     "feedback": "Listen again for the place after from."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "يسأل أليكس عن لينا. استمع إلى رد ميا. من أين لينا؟"
-    }
-   },
-   "authoring_note": "Listening sequence: separate utterance from the authored welcome conversation on S08. Hide transcript before and after this item; never show future facts. Full dialogue follows all four questions. No claim of uninterrupted multi-speaker listening."
-  },
-  {
-   "id": "A1-C02-L12-S06",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Alex asks about Sami. Listen to Maya’s reply. Is Sami a teacher?",
-   "stimulus": {
-    "audio": {
-     "text": "No, he isn't. He's a student.",
-     "speaker": "maya"
-    }
-   },
-   "options": [
-    {
-     "text": "No, he isn't.",
-     "correct": true,
-     "feedback": "Right. She says he is a student."
-    },
-    {
-     "text": "Yes, he is.",
-     "correct": false,
-     "feedback": "Listen to No, he isn’t. He is a student."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "يسأل أليكس عن سامي. استمع إلى رد مايا. هل سامي معلّم؟"
-    }
-   },
-   "authoring_note": "Listening sequence: separate utterance from the authored welcome conversation on S08. Hide transcript before and after this item; never show future facts. Full dialogue follows all four questions. No claim of uninterrupted multi-speaker listening."
-  },
-  {
-   "id": "A1-C02-L12-S07",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Alex asks about Lina’s nationality. Listen to Mia’s reply. What nationality is Lina?",
-   "stimulus": {
-    "audio": {
-     "text": "No, she's Italian.",
-     "speaker": "mia"
-    }
-   },
-   "options": [
-    {
-     "text": "Italian",
-     "correct": true,
-     "feedback": "Yes. She says Lina is Italian."
-    },
-    {
-     "text": "Brazilian",
-     "correct": false,
-     "feedback": "Lina’s country of origin and nationality are different here. Listen to the reply."
-    },
-    {
-     "text": "Japanese",
-     "correct": false,
-     "feedback": "Listen again to the nationality Mia says."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "يسأل أليكس عن جنسية لينا. استمع إلى رد ميا. ما جنسية لينا؟"
-    }
-   },
-   "authoring_note": "Listening sequence: separate utterance from the authored welcome conversation on S08. Hide transcript before and after this item; never show future facts. Full dialogue follows all four questions. No claim of uninterrupted multi-speaker listening."
-  },
-  {
-   "id": "A1-C02-L12-S08",
-   "type": "dialogue",
-   "activity_type": "AT-16",
-   "support_level": "S1",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "title": "Listen again: at the centre",
-   "instruction": "Maya shows Alex two friends’ visitor cards. Now listen to the whole conversation and follow the words.",
-   "image": null,
-   "lines": [
-    {
-     "speaker": "maya",
-     "text": "Good morning, Alex. These are my friends, Lina and Sami.",
-     "audio": {
-      "text": "Good morning, Alex. These are my friends, Lina and Sami.",
-      "speaker": "maya"
-     }
-    },
+   "title": "Tell Alex about them",
+   "situation": "Alex asks about Clara and Marco.",
+   "goal": "Answer his questions about them.",
+   "phrase_bank": [],
+   "turns": [
     {
      "speaker": "alex",
-     "text": "Where is Lina from?",
+     "text": "Is Clara a student?",
      "audio": {
-      "text": "Where is Lina from?",
+      "text": "Is Clara a student?",
       "speaker": "alex"
      }
     },
     {
-     "speaker": "mia",
-     "text": "She's from Brazil.",
-     "audio": {
-      "text": "She's from Brazil.",
-      "speaker": "mia"
+     "learner": {
+      "move": "correct Clara role",
+      "required": true,
+      "accepted": [
+       "No.",
+       "[No] she is not.",
+       "[No] (she is|Clara is) a teacher.",
+       "[No] she is not a student.",
+       "[No] she is not. (She is|Clara is) a teacher."
+      ],
+      "near_misses": [
+       {
+        "pattern": "Yes she is.",
+        "feedback": "Clara is a teacher, not a student. Say: **No, she isn't.**"
+       },
+       {
+        "pattern": "No he is not.",
+        "feedback": "You're talking about Clara. Say: **No, she isn't.**"
+       }
+      ],
+      "feedback_no_match": "Check Clara's role. Say: **No, she isn't.**"
      }
     },
     {
      "speaker": "alex",
-     "text": "Is Sami a teacher?",
+     "text": "Which city is Marco from?",
      "audio": {
-      "text": "Is Sami a teacher?",
+      "text": "Which city is Marco from?",
       "speaker": "alex"
      }
     },
     {
-     "speaker": "maya",
-     "text": "No, he isn't. He's a student.",
-     "audio": {
-      "text": "No, he isn't. He's a student.",
-      "speaker": "maya"
-     }
-    },
-    {
-     "speaker": "alex",
-     "text": "Is Lina Brazilian?",
-     "audio": {
-      "text": "Is Lina Brazilian?",
-      "speaker": "alex"
-     }
-    },
-    {
-     "speaker": "mia",
-     "text": "No, she's Italian.",
-     "audio": {
-      "text": "No, she's Italian.",
-      "speaker": "mia"
+     "learner": {
+      "move": "give Marco city",
+      "required": true,
+      "accepted": [
+       "Milan.",
+       "(He is|Marco is|Marco's) from Milan."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(He is from Italy|Italy).",
+        "feedback": "Italy is his country. Give his city: **Milan.**"
+       },
+       {
+        "pattern": "She is from Milan.",
+        "feedback": "You're talking about Marco. Say: **He's from Milan.**"
+       }
+      ],
+      "feedback_no_match": "Check Marco's details. Give his city: **Milan.**"
      }
     },
     {
@@ -411,318 +479,142 @@
      }
     }
    ],
+   "feedback_success": "End of the conversation.",
+   "text_fallback": true,
+   "allow_retry": true,
    "localizations": {
     "ar": {
-     "instruction": "تعرض مايا بطاقتي صديقين على أليكس. استمع الآن إلى المحادثة كاملة وتابع النص."
+     "title": "أخبر أليكس عنهما",
+     "situation": "يسأل أليكس عن كلارا وماركو.",
+     "goal": "أجب عن أسئلته عنهما."
     }
    },
-   "authoring_note": "Post-task transcript and integrated playback; not independent listening evidence. All four clip questions precede this screen. Lina and Sami are new fictional visitors, not recurring characters; no answer depends on the cards being illustrated."
+   "information_board": {
+    "mode": "read_only",
+    "cards": [
+     {
+      "id": "clara",
+      "title": "Clara",
+      "fields": [
+       {
+        "id": "role",
+        "label": "Role",
+        "meaning": "الدور",
+        "value": "Teacher"
+       },
+       {
+        "id": "city",
+        "label": "City",
+        "meaning": "المدينة",
+        "value": "Rome"
+       },
+       {
+        "id": "country",
+        "label": "Country",
+        "meaning": "البلد",
+        "value": "Italy"
+       }
+      ]
+     },
+     {
+      "id": "marco",
+      "title": "Marco",
+      "fields": [
+       {
+        "id": "role",
+        "label": "Role",
+        "meaning": "الدور",
+        "value": "Student"
+       },
+       {
+        "id": "city",
+        "label": "City",
+        "meaning": "المدينة",
+        "value": "Milan"
+       },
+       {
+        "id": "country",
+        "label": "Country",
+        "meaning": "البلد",
+        "value": "Italy"
+       }
+      ]
+     }
+    ]
+   },
+   "compact": true
   },
   {
-   "id": "A1-C02-L12-S09",
+   "id": "A1-C02-L12-S25",
+   "type": "open_response",
+   "activity_type": "AT-35",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Tell Alex about Clara and Marco",
+   "prompt": "Say two or three sentences. Where are they from? Is Clara a student? Is Marco a student?",
+   "situation": "Alex wants to know about both people.",
+   "support": {
+    "kind": "keywords",
+    "text": "Clara — teacher\nMarco — student\nBoth — Italy"
+   },
+   "allow_speech": true,
+   "watch_for": [],
+   "checklist": [
+    "I said their country.",
+    "I said Clara's role.",
+    "I said Marco's role."
+   ],
+   "model": {
+    "text": "They're from Italy. Clara is a teacher. Marco is a student.",
+    "audio": {
+     "text": "They're from Italy. Clara is a teacher. Marco is a student.",
+     "speaker": "narrator"
+    }
+   },
+   "feedback_done": "Compare your answer with the example and check your details.",
+   "localizations": {
+    "ar": {
+     "title": "أخبر أليكس عن كلارا وماركو",
+     "prompt": "قل جملتين أو ثلاثًا. من أي بلد هما؟ هل كلارا طالبة؟ هل ماركو طالب؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L12-S26",
    "type": "choice",
    "activity_type": "AT-16",
    "support_level": "S0",
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "Listen to a new introduction. Where is Layla from?",
+   "prompt": "Listen to Dalia. Is Dalia a student or a teacher?",
    "stimulus": {
     "audio": {
-     "text": "Hello. I'm Layla. I'm from the US. I'm a teacher.",
-     "speaker": "narrator"
+     "text": "Hello! I'm Dalia. I'm from Egypt. I'm a teacher.",
+     "speaker": "dalia"
     }
    },
    "options": [
     {
-     "text": "the US",
+     "text": "A student",
+     "correct": false,
+     "feedback": "Listen again. What does Dalia say about her role?"
+    },
+    {
+     "text": "A teacher",
      "correct": true,
-     "feedback": "Yes. Layla says she is from the US."
-    },
-    {
-     "text": "the UK",
-     "correct": false,
-     "feedback": "Listen for US, not UK."
-    },
-    {
-     "text": "Italy",
-     "correct": false,
-     "feedback": "Listen for the country after from."
+     "feedback": "Correct. Dalia is a teacher."
     }
    ],
    "transcript_after": true,
    "max_replays": null,
    "localizations": {
     "ar": {
-     "prompt": "استمع إلى تعريف جديد. من أين ليلى؟"
-    }
-   },
-   "authoring_note": "The narrator voice performs this fictional visitor’s independent first-person introduction. No new chapter cast or voice ID is required. No earlier activity gives these facts."
-  },
-  {
-   "id": "A1-C02-L12-S10",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Read Yara’s introduction. What is her role?",
-   "stimulus": {
-    "text": "Hello. I'm Yara. I'm from Brazil. I'm not a student. I'm a teacher."
-   },
-   "options": [
-    {
-     "text": "Teacher",
-     "correct": true,
-     "feedback": "Yes. She says she is a teacher."
-    },
-    {
-     "text": "Student",
-     "correct": false,
-     "feedback": "She says she is not a student."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ تعريف يارا بنفسها. ما دورها؟"
+     "prompt": "استمع إلى داليا. هل داليا طالبة أم معلمة؟"
     }
    }
-  },
-  {
-   "id": "A1-C02-L12-S11",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Read Ken’s introduction. What nationality is he?",
-   "stimulus": {
-    "text": "Hi. I'm Ken. I'm from China. I'm Japanese. I'm a student."
-   },
-   "options": [
-    {
-     "text": "Japanese",
-     "correct": true,
-     "feedback": "Yes. Ken says he is Japanese."
-    },
-    {
-     "text": "Chinese",
-     "correct": false,
-     "feedback": "China is his country of origin. Check the nationality he gives."
-    },
-    {
-     "text": "Brazilian",
-     "correct": false,
-     "feedback": "Check the nationality in the introduction."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ تعريف كين بنفسه. ما جنسيته؟"
-    }
-   }
-  },
-  {
-   "id": "A1-C02-L12-S12",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Read both introductions. What is true about both people?",
-   "stimulus": {
-    "text": "Nadia: I'm from Japan. I'm a teacher. I'm in Room B.\nOmar: I'm from Japan. I'm a student. I'm in Room B."
-   },
-   "options": [
-    {
-     "text": "They're in Room B.",
-     "correct": true,
-     "feedback": "Yes. Both say they are in Room B."
-    },
-    {
-     "text": "They're teachers.",
-     "correct": false,
-     "feedback": "Nadia is a teacher, but Omar is a student."
-    },
-    {
-     "text": "They're students.",
-     "correct": false,
-     "feedback": "Omar is a student, but Nadia is a teacher."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ التعريفين. ما المعلومة الصحيحة عن الشخصين؟"
-    }
-   }
-  },
-  {
-   "id": "A1-C02-L12-S13",
-   "type": "choice",
-   "activity_type": "AT-16",
-   "support_level": "S0",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "prompt": "Read the introductions again. Where are they from?",
-   "stimulus": {
-    "text": "Nadia: I'm from Japan. I'm a teacher. I'm in Room B.\nOmar: I'm from Japan. I'm a student. I'm in Room B."
-   },
-   "options": [
-    {
-     "text": "Japan",
-     "correct": true,
-     "feedback": "Yes. Both are from Japan."
-    },
-    {
-     "text": "China",
-     "correct": false,
-     "feedback": "Both introductions say Japan, not China."
-    },
-    {
-     "text": "Italy",
-     "correct": false,
-     "feedback": "Both introductions say Japan, not Italy."
-    }
-   ],
-   "transcript_after": false,
-   "max_replays": null,
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ التعريفين مرة أخرى. من أين هما؟"
-    }
-   },
-   "authoring_note": "Same visible reading source intentionally reused; no audio task here. S11 feedback does not reveal this country."
-  },
-  {
-   "id": "A1-C02-L12-S14",
-   "type": "speaking",
-   "activity_type": "AT-28",
-   "support_level": "S1",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "title": "Report one person",
-   "situation": null,
-   "partner": null,
-   "prompt": "Read the note. Tell Alex where Rami is from. Use he or his name.",
-   "cue": {
-    "text": "Rami\nPronoun: he\nHi. I'm Rami. I'm from China. I'm a teacher."
-   },
-   "support": null,
-   "secondary_text": null,
-   "feedback_success": "Your sentence gives Rami’s country of origin.",
-   "allow_retry": true,
-   "text_fallback": true,
-   "accepted": [
-    "(He is|He's|Rami is|Rami's) from China."
-   ],
-   "near_misses": [
-    {
-     "pattern": "I'm from China.",
-     "feedback": "That is Rami’s introduction. Talk about Rami: **He’s from China.**"
-    },
-    {
-     "pattern": "He from China.",
-     "feedback": "Use is after he: **He is from China.**"
-    },
-    {
-     "pattern": "He's from Japan.",
-     "feedback": "Check the note. Rami is from China: **He’s from China.**"
-    },
-    {
-     "pattern": "He's Chinese.",
-     "feedback": "The note gives his country, not his nationality. Say: **He’s from China.**"
-    },
-    {
-     "pattern": "China",
-     "feedback": "Give a full sentence: **He’s from China.**"
-    }
-   ],
-   "feedback_no_match": "Read the note again. Check the person and the requested information.",
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ النص. أخبر أليكس من أين رامي. استخدم he أو اسمه."
-    }
-   },
-   "authoring_note": "Fact-based report from a new written text. Typed fallback is not speaking evidence."
-  },
-  {
-   "id": "A1-C02-L12-S15",
-   "type": "speaking",
-   "activity_type": "AT-28",
-   "support_level": "S1",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "title": "Report a group",
-   "situation": null,
-   "partner": null,
-   "prompt": "Read the note. Tell Alex their role and room. Use one or two sentences.",
-   "cue": {
-    "text": "Hana and Dan\nHello. We're teachers. We're in Room A."
-   },
-   "support": null,
-   "secondary_text": null,
-   "feedback_success": "Your report gives both shared facts: their role and their room.",
-   "allow_retry": true,
-   "text_fallback": true,
-   "accepted": [
-    "(They're|They are) teachers and (they're|they are) in Room A.",
-    "(They're|They are) teachers and in Room A.",
-    "(They're|They are) in Room A and (they're|they are) teachers.",
-    "(They're|They are) in Room A and teachers.",
-    "(They're|They are) teachers. (They're|They are) in Room A.",
-    "(They're|They are) in Room A. (They're|They are) teachers.",
-    "(Hana and Dan|Dan and Hana) are teachers and (they're|they are) in Room A.",
-    "(Hana and Dan|Dan and Hana) are teachers and in Room A.",
-    "(Hana and Dan|Dan and Hana) are teachers. (They're|They are) in Room A.",
-    "(Hana and Dan|Dan and Hana) are in Room A and (they're|they are) teachers.",
-    "(Hana and Dan|Dan and Hana) are in Room A and teachers.",
-    "(Hana and Dan|Dan and Hana) are in Room A. (They're|They are) teachers.",
-    "(They're|They are) both teachers and in Room A.",
-    "(They're|They are) both teachers and (they're|they are) in Room A.",
-    "(They're|They are) both teachers. (They're|They are) in Room A.",
-    "(They're|They are) teachers in Room A."
-   ],
-   "near_misses": [
-    {
-     "pattern": "They're teachers.",
-     "feedback": "Good. Add their room: **They're teachers and they're in Room A.**"
-    },
-    {
-     "pattern": "They're in Room A.",
-     "feedback": "Good. Add their role: **They're teachers and they're in Room A.**"
-    },
-    {
-     "pattern": "We're teachers. We're in Room A.",
-     "feedback": "Talk about the other people. Use they: **They're teachers. They're in Room A.**"
-    },
-    {
-     "pattern": "They're students and they're in Room A.",
-     "feedback": "Check their role: **They're teachers and they're in Room A.**"
-    },
-    {
-     "pattern": "They're teachers and they're in Room B.",
-     "feedback": "Check their room: **They're teachers and they're in Room A.**"
-    }
-   ],
-   "feedback_no_match": "Read the note again. Check the person and the requested information.",
-   "localizations": {
-    "ar": {
-     "prompt": "اقرأ النص. أخبر أليكس بدورهما والغرفة التي يوجد فيها الاثنان. استخدم جملة أو جملتين."
-    }
-   },
-   "authoring_note": "Fact-based report from a new written text. Typed fallback is not speaking evidence."
   },
   {
    "id": "A1-C02-L12-S16",
@@ -734,10 +626,9 @@
    "cta": "Finish lesson",
    "title": "What you practised",
    "items": [
-    "Listen for names, roles, countries and nationalities.",
-    "Read what each person says, including not.",
-    "Report facts about another person.",
-    "Report shared facts with they."
+    "Listen to a conversation.",
+    "Read short messages.",
+    "Talk about other people."
    ],
    "authoring_note": "Practice recap; no claim of mastery."
   }

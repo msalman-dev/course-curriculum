@@ -97,7 +97,16 @@ export interface MatchingScreen extends ScreenBase {
 export interface ScreenGroup {
   id: string;
   title?: string | null;
-  mode: 'set' | 'sequence';
+  /** "listening" (Shared Audio Comprehension, owner approval 30 Nov 2026): a sequence of choice
+   *  questions about one shared conversation (`source`, on the group's first screen). */
+  mode: 'set' | 'sequence' | 'listening';
+  source?: ListeningLine[];
+}
+/** One authored line of a listening group's conversation, with its speaker's own audio. */
+export interface ListeningLine {
+  speaker: string;
+  text: string;
+  audio: { text: string; speaker: string };
 }
 
 /** Proposed (ENG-01): support-language text for a screen's guidance fields, by language code. */

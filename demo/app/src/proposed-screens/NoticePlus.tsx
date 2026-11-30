@@ -5,7 +5,13 @@
 // make one character visible. A label in Arabic script is a meaning, not a tag (LX audit, L05-S14,
 // L07-S06): it is shown under the example at reading size, right to left. Everything else is the
 // app's NoticeView.
+// Owner review of L12 (30 Nov 2026): `layout: "conversation"`: the examples spoken by characters (an
+// audio speaker that isn't the narrator) are a short exchange of chat bubbles with small avatars and
+// names, each with its own audio; then the explanation; then the narrator's examples, set apart.
 import React from 'react';
+import { useSpeakerName } from '@/components/course-player/castNames';
+import { SpeakerAvatar } from './SpeakerAvatar';
+import { cn } from '@/lib/utils';
 import type { NoticeScreen } from '@/types/course';
 import { AudioButton } from '@/components/course-player/LessonAudio';
 import { highlightSpans } from '@/components/course-player/format';
@@ -41,8 +47,9 @@ const ARABIC = /[\u0600-\u06FF]/;
 
 export type NoticePlusScreen = Omit<NoticeScreen, 'examples'> & {
   examples: (NoticeScreen['examples'][number] & { label?: string | null })[];
-  /** A1-C02 review: "pairs" shows the examples two by two with an arrow (long → short name). */
-  layout?: 'list' | 'pairs';
+  /** A1-C02 review: "pairs" shows the examples two by two with an arrow (long → short name).
+   *  L12 review: "conversation" shows the characters' examples as chat bubbles, then the explanation. */
+  layout?: 'list' | 'pairs' | 'conversation';
   /** A1-C02 review: labelled facts above the explanation; "door" draws each as a labelled door. */
   facts?: Fact[];
   fact_style?: 'tile' | 'door';
@@ -85,7 +92,58 @@ const Door: React.FC<{ fact: Fact }> = ({ fact }) => (
   </div>
 );
 
+/** The "conversation" layout: the characters' lines as bubbles (first speaker on the start side). */
+const Conversation: React.FC<{ screen: NoticePlusScreen }> = ({ screen }) => {
+  const name = useSpeakerName();
+  const spoken = screen.examples.filter((e) => e.audio.speaker !== 'narrator');
+  const more = screen.examples.filter((e) => e.audio.speaker === 'narrator');
+  const first = spoken[0]?.audio.speaker;
+  return (
+    <div className="space-y-4" data-notice-layout="conversation">
+      <ol className="space-y-2.5" data-notice-conversation="">
+        {spoken.map((e, i) => {
+          const end = e.audio.speaker !== first;
+          return (
+            <li key={i} data-notice-line={e.audio.speaker} className={cn('flex items-end gap-2', end && 'flex-row-reverse')}>
+              <SpeakerAvatar speaker={e.audio.speaker} className="h-8 w-8 text-xs" />
+              <div className={cn('min-w-0 max-w-[80%] rounded-2xl border px-3.5 py-2 shadow-sm', end ? 'rounded-ee-md border-primary/30 bg-primary/5' : 'rounded-es-md border-border bg-card')}>
+                <p className="text-xs font-semibold text-muted-foreground">{name(e.audio.speaker)}</p>
+                <div className="flex items-center gap-2">
+                  <p data-content="" className="text-xl font-semibold text-foreground">
+                    <MarkedExample text={e.text} highlight={e.highlight} />
+                  </p>
+                  <AudioButton audio={e.audio} size="sm" label={`${name(e.audio.speaker)}: ${e.text}`} />
+                </div>
+              </div>
+            </li>
+          );
+        })}
+      </ol>
+      <div className="rounded-2xl border border-info/20 bg-info/5 px-4 py-3">
+        <p dir="auto" className="text-base text-foreground/80">
+          <RichText text={screen.explanation} />
+        </p>
+      </div>
+      {more.length > 0 && (
+        <div data-notice-more="" className="space-y-2 border-t border-border/70 pt-3">
+          {more.map((e, i) => (
+            <Example key={i} example={e} />
+          ))}
+        </div>
+      )}
+    </div>
+  );
+};
+
 export const NoticePlus: React.FC<{ screen: NoticePlusScreen; onResolved: (firstTryCorrect: boolean) => void }> = ({ screen, onResolved }) => {
+  if (screen.layout === 'conversation')
+    return (
+      <div className="space-y-5">
+        <ScreenTitle>{screen.title}</ScreenTitle>
+        <Conversation screen={screen} />
+        {screen.check && <ChoiceBlock prompt={screen.check.prompt} stimulus={screen.check.stimulus} options={screen.check.options} onResolved={onResolved} />}
+      </div>
+    );
   const pairs = screen.layout === 'pairs';
   const rows: NoticePlusScreen['examples'][] = [];
   if (pairs) for (let i = 0; i < screen.examples.length; i += 2) rows.push(screen.examples.slice(i, i + 2));

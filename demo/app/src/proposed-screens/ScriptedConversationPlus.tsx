@@ -96,7 +96,9 @@ export const ScriptedConversationPlus: React.FC<{
   onTurnStart?: (turn: LcLearnerTurn) => void;
   /** PREVIEW (Information Board): a character line displays; afterSkip = the learner turn just before was skipped. */
   onLine?: (turn: LcCharacterTurn, afterSkip: boolean) => void;
-}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply, reveal = [], onRevealChange, dividers = [], onTurnStart, onLine }) => {
+  /** PREVIEW (L12 review): no visible "Your turn" label (screen readers still hear it). */
+  compact?: boolean;
+}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply, reveal = [], onRevealChange, dividers = [], onTurnStart, onLine, compact = false }) => {
   const t = useTranslations('lesson');
   const tp = useTranslations('lessonPreview');
   // PREVIEW: per-turn phrase help (hideable) and the way each reply was given.
@@ -291,7 +293,7 @@ export const ScriptedConversationPlus: React.FC<{
 
       {currentTurn && (
         <div className="space-y-3 rounded-3xl border border-border/80 bg-card p-4 shadow-sm">
-          <p className="text-sm font-semibold text-muted-foreground">{t('conversation.yourTurn')}</p>
+          <p className={compact ? 'sr-only' : 'text-sm font-semibold text-muted-foreground'}>{t('conversation.yourTurn')}</p>
           {/* PREVIEW (owner decision 29 Nov 2026): this turn's task, if authored; never the answer. */}
           {(currentTurn.learner as { instruction?: string }).instruction && (
             <p dir="auto" data-turn-instruction="" className="text-base font-semibold text-foreground">

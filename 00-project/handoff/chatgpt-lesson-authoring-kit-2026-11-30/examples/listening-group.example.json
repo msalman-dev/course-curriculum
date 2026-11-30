@@ -1,0 +1,236 @@
+{
+ "schema_version": "lc-lesson/0.2",
+ "id": "B1-C99-L02",
+ "chapter_id": "B1-C99",
+ "position": 2,
+ "kind": "lesson",
+ "title": "Listening group (example)",
+ "learner_promise": "Listen to one conversation and answer questions about it.",
+ "micro_objective": "Example of the listening group (Shared Audio Comprehension).",
+ "estimated_minutes": 3,
+ "support_range": [
+  "S0",
+  "S1"
+ ],
+ "target_language": {
+  "core": [
+   "example"
+  ],
+  "exposure": []
+ },
+ "recycled_language": [],
+ "completion": {
+  "title": "Example complete",
+  "ability": "The listening group played.",
+  "recap": [
+   "Listen to one conversation and answer questions about it."
+  ],
+  "next_preview": "Back to the course.",
+  "cta": "Continue"
+ },
+ "screens": [
+  {
+   "id": "B1-C99-L02-S01",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day",
+    "title": "First day at the language centre",
+    "mode": "listening",
+    "source": [
+     {
+      "speaker": "sam",
+      "text": "Hi. I'm Sam. Are you a student?",
+      "audio": {
+       "text": "Hi. I'm Sam. Are you a student?",
+       "speaker": "sam"
+      }
+     },
+     {
+      "speaker": "ana",
+      "text": "Yes, I am. I'm Ana. I'm from Brazil.",
+      "audio": {
+       "text": "Yes, I am. I'm Ana. I'm from Brazil.",
+       "speaker": "ana"
+      }
+     },
+     {
+      "speaker": "sam",
+      "text": "I'm from Japan. I'm a teacher here.",
+      "audio": {
+       "text": "I'm from Japan. I'm a teacher here.",
+       "speaker": "sam"
+      }
+     },
+     {
+      "speaker": "ana",
+      "text": "Oh! Nice to meet you, Sam.",
+      "audio": {
+       "text": "Oh! Nice to meet you, Sam.",
+       "speaker": "ana"
+      }
+     }
+    ]
+   },
+   "prompt": "Where is Ana from?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "Brazil",
+     "correct": true,
+     "feedback": "Yes. Ana is from Brazil."
+    },
+    {
+     "text": "Japan",
+     "correct": false,
+     "feedback": "Sam is from Japan. Listen to Ana."
+    },
+    {
+     "text": "Italy",
+     "correct": false,
+     "feedback": "Listen for the country after from."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "من أين آنا؟"
+    }
+   }
+  },
+  {
+   "id": "B1-C99-L02-S02",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day",
+    "title": "First day at the language centre",
+    "mode": "listening"
+   },
+   "prompt": "Is Sam a student?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "No, he isn't.",
+     "correct": true,
+     "feedback": "Right. Sam is a teacher."
+    },
+    {
+     "text": "Yes, he is.",
+     "correct": false,
+     "feedback": "Listen to what Sam says about his role."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "هل سام طالب؟"
+    }
+   }
+  },
+  {
+   "id": "B1-C99-L02-S03",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "group": {
+    "id": "first-day",
+    "title": "First day at the language centre",
+    "mode": "listening"
+   },
+   "prompt": "Who is the student?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "Ana",
+     "correct": true,
+     "feedback": "Yes. Ana says she is a student."
+    },
+    {
+     "text": "Sam",
+     "correct": false,
+     "feedback": "Sam is the teacher."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "من الطالبة؟"
+    }
+   }
+  },
+  {
+   "id": "B1-C99-L02-S04",
+   "type": "dialogue",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Read the conversation",
+   "instruction": "Now read what Sam and Ana said.",
+   "image": null,
+   "lines": [
+    {
+     "speaker": "sam",
+     "text": "Hi. I'm Sam. Are you a student?",
+     "audio": {
+      "text": "Hi. I'm Sam. Are you a student?",
+      "speaker": "sam"
+     }
+    },
+    {
+     "speaker": "ana",
+     "text": "Yes, I am. I'm Ana. I'm from Brazil.",
+     "audio": {
+      "text": "Yes, I am. I'm Ana. I'm from Brazil.",
+      "speaker": "ana"
+     }
+    },
+    {
+     "speaker": "sam",
+     "text": "I'm from Japan. I'm a teacher here.",
+     "audio": {
+      "text": "I'm from Japan. I'm a teacher here.",
+      "speaker": "sam"
+     }
+    },
+    {
+     "speaker": "ana",
+     "text": "Oh! Nice to meet you, Sam.",
+     "audio": {
+      "text": "Oh! Nice to meet you, Sam.",
+      "speaker": "ana"
+     }
+    }
+   ]
+  },
+  {
+   "id": "B1-C99-L02-S05",
+   "type": "recap",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "What you practised",
+   "items": [
+    "Listen to one conversation and answer questions about it."
+   ]
+  }
+ ]
+}

@@ -146,6 +146,9 @@ Small PRs, each with contract tests; old lessons and media lessons unaffected.
      - decide whether board completion is stored apart from language evidence (it must not count as answer evidence).
    - **Tests:** `demo/app/scripts/c02c_checks.mjs`; guard integration for he/she/they (9f).
    - **Future (not now):** open-order questions, a listening-based fill-in, compact multi-person fact cards (9h).
+9j. **Shared Audio Comprehension (preview, approved 30 Nov 2026):** a `listening` group, i.e. one authored conversation (`group.source`) with 2–5 linked `choice` questions and the transcript in a following `dialogue`.
+   - **Port:** sequential multi-voice playback with replay and slow; no transcript or quotes before the dialogue; per-question first-attempt records; replays count no accuracy; stop on navigation; missing audio offers the words and is never a first-try success.
+   - **Status:** the stripped copy for the app's validator drops `group`, so such lessons need this port before going live. Contract: `00-project/plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`.
 10. **Migration** (ENG-06): ids are kept; order and groups are presentation-only. New ids (C02 `S29A`, `S26A`; C01 `S14`, `S15`) are optional for learners who already finished the lesson; don't carry old completion as evidence for them.
 
 ## Future: exercise localization for other support languages (not a blocker)

@@ -17,6 +17,9 @@ Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidat
        - the two-card board collapses the card just completed when the next turn moves to the other group;
        - the choice practice cards use the text card (no Arabic heading);
        - the dialogue practice cards are not shown.
+   - **L12: accepted** (30 Nov), snapshot `accepted/A1-C02-L12-v1.0/`. Next for Chapter 2: the pending location move (L03/L08 new snapshot versions), then L13 and the checkpoint (Batch D) when designed and authorised; the chapter-level regression runs at chapter acceptance.
+   - **Pending after L12 acceptance:** move the location questions: L03 singular (*Where am I? / Where are you?*), L08 plural (*Where are we? / Where are you?*). New snapshot versions; no change before then.
+   - **Old note:** imported v1 is superseded in design. ChatGPT and the owner approve its experience redesign (`imports/2026-11-30-chatgpt-c02-lx-reset-v1/source/L12_EXPERIENCE_PROPOSAL.md`) first; the shared-audio contract waits for approval (`plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`).
    - **Batch D (L12, L13, the checkpoint L05): don't author** until ChatGPT's designs arrive and the owner authorises them. Later C02 lessons and the checkpoint use only the revised core vocabulary and follow the character amendment (its recorded C02 variations wait for a focused pass).
    - **Legacy L05 (checkpoint):** position 13 approved; content to be redesigned in Batch D. Its title still says "Where Are You From?"; it changes with the redesign.
    - **Future UX refinements (recorded, not now):** a compact perspective layout and clearer multi-person fact cards (backlog 9h); board open-order questions and listening fill-in (9i).

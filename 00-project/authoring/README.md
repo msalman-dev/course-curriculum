@@ -8,6 +8,7 @@
 | `00-project/reference-lessons/` | Reference lessons v1.0 (frozen): examples of implementation quality, not a screen sequence to copy. |
 | `course-maps/<LEVEL>_COURSE_MAP.md` | What each chapter and lesson actually teaches, generated from the lesson files: `python3 tools/build_course_map.py A1 A2 B1`. Send it with the level's syllabus so ChatGPT knows what learners already know. |
 | Level syllabus | A1: `levels/a1/00-canonical/a1_canonical_syllabus_v1_locked.md` (the full plan: scope, progression, chapter goals). B1: `levels/b1/01-curriculum-development/en_b1_syllabus_and_lesson_outlines_v0.4.md`. |
+| [standards-v2/AMENDMENT-2026-11-30-LEARNING-EXPERIENCE-DESIGN.md](standards-v2/AMENDMENT-2026-11-30-LEARNING-EXPERIENCE-DESIGN.md) | **Learning Experience Design Standards** (owner, 30 Nov 2026): an approved experience design before any lesson's final JSON; mobile-first presentation; listening/reading validity. |
 | [TESTING_POLICY.md](TESTING_POLICY.md) | **Testing and review-pack policy** (owner, 30 Nov 2026): four test levels chosen by the change (`tools/run_checks.mjs`, `tools/test_impact.json`), parallel runs with recorded retries, one complete regression on the final candidate, full vs delta review packs. |
 | [prompts/create_lesson.md](prompts/create_lesson.md) | Prompt for ChatGPT to write a new lesson. |
 | [prompts/review_lesson.md](prompts/review_lesson.md) | Prompt for ChatGPT to review a lesson or chapter (and propose new screen types if needed). |

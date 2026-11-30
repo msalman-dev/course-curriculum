@@ -2,14 +2,43 @@
 
 You are writing **complete, import-ready lessons** for the LanguaCinema standalone preview. Deliver the final lesson files, not a design. The project owner imports your files, plays them, and then sends you notes on the screens to change.
 
-## What is in this kit
+## What is in this kit (updated 30 Nov 2026, after the listening group was built)
 
 | Folder | Files | Use |
 |---|---|---|
-| `contract/` | `SCREEN_TYPES.md`, `LESSON_FORMAT.md` | **The technical contract.** Every screen type and field, with real examples and the answer-pattern syntax. Your files must follow it exactly. |
-| `standards/` | The authoring guidelines v2, the QA checklist, the lesson brief template, and the two owner amendments (vocabulary scope, character consistency). The amendments win where they differ. | **The educational standard.** |
-| `examples/` | `A1-C02-L09.accepted.json` (an accepted lesson), `A1-C02-L10.pending-review.json` (a newer lesson, still in review, with the Information Board) and `answer_tests_L09_L10.example.json` (their answer tests) | **Copy their structure.** They show the format exactly as the importer accepts it. |
-| `chapter/` | `a1_ch2_chapter.json` | The chapter: lesson ids and order, the cast, and the goal. |
+| `contract/` | `SCREEN_TYPES.md`, `LESSON_FORMAT.md`, `LISTENING_GROUP_CONTRACT.md` | **The technical contract.** Every screen type and field, with real examples and the answer-pattern syntax; the listening group is under *Groups* in `SCREEN_TYPES.md`, and `LISTENING_GROUP_CONTRACT.md` is its full approved contract. Your files must follow them exactly. |
+| `standards/` | `CONTENT_AUTHORING_GUIDELINES_V2.md`, `LESSON_BRIEF_TEMPLATE.md`, `LESSON_QA_CHECKLIST.md`, the three owner amendments (vocabulary scope, character consistency, learning experience design), `README.md` (which checks are automatic and which need a person) and `TESTING_POLICY.md` | **The educational standard and QA.** The amendments win where they differ. |
+| `examples/` | `A1-C02-L09.accepted.json` (accepted); `A1-C02-L10.pending-review.json` (in review; the Information Board); `answer_tests_L09_L10.example.json` (their answer tests); `listening-group.example.json` (a working listening group: one conversation in `group.source`, three linked questions, then the dialogue with the words); `open_response.example.json` (a real `open_response` screen, B1-C04-L01-S13) | **Copy their structure.** They show the format exactly as the importer accepts it. The listening and open_response examples are not Chapter 2 content. |
+| `chapter/` | `a1_ch2_chapter.json` | The chapter: lesson ids and order, the goal and the **cast**. The cast includes `clara`, `marco` and `dalia` for L12; every audio `speaker` must be a cast id or `narrator`. |
+
+## Chapter 2 notes for the next lessons
+
+- **Speakers:** use the cast ids from `chapter/a1_ch2_chapter.json`. For L12: `clara`, `marco` and `dalia`, with Alex as `alex`.
+- **Listening group:**
+  - give `group.source` (the conversation) on the first question only;
+  - the questions have no `stimulus`, and `transcript_after` is false;
+  - a `dialogue` with exactly the same lines comes right after the group;
+  - never quote a line of 3+ words in a prompt, option or feedback.
+- **open_response:**
+  - `checklist` holds the self-review criteria (0–5 short items);
+  - `watch_for` may be an empty list;
+  - `model` (`{text, audio}`) is shown only on request;
+  - `feedback_done` is a neutral next step;
+  - nothing is graded.
+- **Ids:** new screens get new ids, retired ids are never reused, and kept screens keep their ids (for L12: keep S01 and S16; new S17–S26).
+- **Location questions** (*Where am I? / Where are we? / Where are you?*): they move to L03 and L08 later. Don't add them to L12.
+
+## Design first (owner, 30 Nov 2026)
+
+Before writing a lesson's final JSON, send its **experience design** for the owner's approval, as `standards/AMENDMENT-2026-11-30-LEARNING-EXPERIENCE-DESIGN.md` §1 describes:
+- the central learner task, context, roles and fixed facts;
+- target, recycled and support language;
+- the inputs and the activity sequence, with why each major activity exists;
+- the expected evidence;
+- the key mobile layouts;
+- audio and asset needs.
+
+It is not a fixed template. Write the JSON only after the owner approves the design.
 
 ## What to deliver
 

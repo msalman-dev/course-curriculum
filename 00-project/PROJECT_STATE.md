@@ -69,6 +69,11 @@ The validator figures are technical import checks only. There is no learner evid
   - **Checkpoint L04:** conversation first, the "Later" divider, Leo hidden until his introduction, S09 with Nora, the new result wording and fresh attempts.
 
   **Checks:** answer tests 454/454 (changed fixtures recorded). **Report:** `imports/2026-11-28-chatgpt-lx-design-audit-v1/IMPLEMENTATION_REPORT_REVIEW_AND_BATCH_B.md`.
+- **LX reset (owner, 30 Nov 2026):** `imports/2026-11-30-chatgpt-c02-lx-reset-v1/`.
+  - **Standards:** Learning Experience Design Standards adopted as `authoring/standards-v2/AMENDMENT-2026-11-30-LEARNING-EXPERIENCE-DESIGN.md`. An approved experience design is required before a lesson's JSON; it is linked from AGENTS, the authoring kit (and its ChatGPT zip) and the QA notes.
+  - **Shared renderer:** compact perspective scene; compact listening player (`ListeningChoicePlus`) for audio choices, with the same behaviour.
+  - **Shared audio:** approved and implemented (`group.mode` "listening" + `group.source`; contract in `plans/SHARED_AUDIO_COMPREHENSION_PROPOSAL.md`; example `#/fixture/listening-group`; `listening_checks.mjs` 51/51). No course lesson uses it yet.
+  - **Not implemented:** the audit's screen-level findings (owner decisions). L12 waits for its experience redesign.
 - **A1-C02 Batch C (30 Nov 2026), implemented, pending independent review:** L10 "Asking About Another Person" (23 screens) and L11 "Asking About a Group" (20), from ChatGPT's design (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`).
   - **Information Board** (approved preview extension of `guided_exchange`): hidden facts appear only with their authored reply; a skip reveals "with help"; current group; read-only two-card list. Backlog 9i.
   - **Tests:** 29 new entries (283 matcher + 32 guard cases); `c02c_checks.mjs` 277 checks.
