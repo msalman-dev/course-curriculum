@@ -100,10 +100,6 @@
       {
        "label": "Mia",
        "value": "Student"
-      },
-      {
-       "label": "Group country",
-       "value": "Egypt"
       }
      ],
      "lines": [
@@ -128,14 +124,6 @@
        "text": "We're students.",
        "audio": {
         "text": "We're students.",
-        "speaker": "maya"
-       }
-      },
-      {
-       "speaker": "maya",
-       "text": "We're from Egypt.",
-       "audio": {
-        "text": "We're from Egypt.",
         "speaker": "maya"
        }
       }
@@ -171,7 +159,7 @@
      ]
     }
    ],
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): supported encounter; no assessment. Line translations in the design are not represented (no field for them)."
+   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): supported encounter; no assessment. Line translations in the design are not represented (no field for them).; Owner acceptance fix (30 Nov 2026, 00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/): shared-country fact and \"We're from Egypt.\" removed (character consistency)."
   },
   {
    "id": "A1-C02-L08-S03",
@@ -260,7 +248,7 @@
       "text": "a student",
       "speaker": "narrator"
      },
-     "label": "شخص واحد"
+     "label": "طالب واحد"
     },
     {
      "text": "students",
@@ -268,7 +256,7 @@
       "text": "students",
       "speaker": "narrator"
      },
-     "label": "شخصان"
+     "label": "طلاب: اثنان أو أكثر"
     },
     {
      "text": "a teacher",
@@ -276,7 +264,7 @@
       "text": "a teacher",
       "speaker": "narrator"
      },
-     "label": "شخص واحد"
+     "label": "معلم واحد"
     },
     {
      "text": "teachers",
@@ -284,7 +272,7 @@
       "text": "teachers",
       "speaker": "narrator"
      },
-     "label": "شخصان"
+     "label": "معلمون: اثنان أو أكثر"
     }
    ],
    "image": {
@@ -296,9 +284,10 @@
    "layout": "pairs",
    "localizations": {
     "ar": {
-     "explanation": "لأكثر من شخص: students أو teachers دون a."
+     "explanation": "لشخصين أو أكثر: students أو teachers، دون a."
     }
-   }
+   },
+   "authoring_note": "Owner review fix (29 Nov 2026, 00-project/imports/2026-11-29-owner-review-c02-refactor-and-batch-b-v11/): Arabic labels give the student/teacher meanings; the plural label says two or more."
   },
   {
    "id": "A1-C02-L08-S06",
@@ -404,10 +393,6 @@
       {
        "label": "Role",
        "value": "Student"
-      },
-      {
-       "label": "Country",
-       "value": "Egypt"
       }
      ]
     },
@@ -417,10 +402,6 @@
       {
        "label": "Role",
        "value": "Student"
-      },
-      {
-       "label": "Country",
-       "value": "Egypt"
       }
      ]
     },
@@ -462,14 +443,6 @@
         "text": "We are students.",
         "speaker": "maya"
        }
-      },
-      {
-       "speaker": "maya",
-       "text": "We're from Egypt.",
-       "audio": {
-        "text": "We're from Egypt.",
-        "speaker": "maya"
-       }
       }
      ]
     },
@@ -501,14 +474,6 @@
         "text": "You are students.",
         "speaker": "alex"
        }
-      },
-      {
-       "speaker": "alex",
-       "text": "You're from Egypt.",
-       "audio": {
-        "text": "You're from Egypt.",
-        "speaker": "alex"
-       }
       }
      ]
     }
@@ -527,7 +492,7 @@
      "note": "نفس الشخصين. we تشمل المتحدث، وyou تشير إلى من يخاطبهم."
     }
    },
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): Batch B multi-participant perspective: the people with their fixed facts, group membership drawn as an outlined box, the speaker, the listeners and who the model is about (text badges with their required Arabic meanings; screen-reader sentence). exploration only; group participants explicit; every view must be opened, nothing scored."
+   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): Batch B multi-participant perspective: the people with their fixed facts, group membership drawn as an outlined box, the speaker, the listeners and who the model is about (text badges with their required Arabic meanings; screen-reader sentence). exploration only; group participants explicit; every view must be opened, nothing scored.; Owner acceptance fix (30 Nov 2026, 00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/): country facts and the Egypt models removed (character consistency); role models unchanged."
   },
   {
    "id": "A1-C02-L08-S09",
@@ -634,7 +599,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Group origin",
-   "situation": null,
+   "situation": "Role-play: you and your partner are two visitors.",
    "partner": null,
    "prompt": "Say where your group is from.",
    "support": null,
@@ -651,7 +616,7 @@
      "feedback": "Speak for the group."
     },
     {
-     "pattern": "(We're|We are) from (Egypt|Brazil|China|Italy|Mexico).",
+     "pattern": "(We're|We are) from (Egypt|Brazil|China|Italy|Australia).",
      "feedback": "Check the card: your group is from Japan."
     }
    ],
@@ -666,11 +631,11 @@
     "facts": [
      {
       "label": "You",
-      "value": "Mia"
+      "value": "Visitor 1"
      },
      {
       "label": "Partner",
-      "value": "Nora"
+      "value": "Visitor 2"
      },
      {
       "label": "Shared country",
@@ -680,10 +645,11 @@
    },
    "localizations": {
     "ar": {
-     "prompt": "اذكر بلد المجموعة."
+     "prompt": "اذكر بلد المجموعة.",
+     "situation": "تمثيل أدوار: أنت وشريكك زائران."
     }
    },
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking; near miss added for a wrong country"
+   "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): controlled production; typed fallback is not speaking; near miss added for a wrong country; Owner acceptance fix (30 Nov 2026, 00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/): practice identities Visitor 1 / Visitor 2 replace Mia and Nora; role-play situation added."
   },
   {
    "id": "A1-C02-L08-S12",
@@ -694,7 +660,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Check the group",
-   "explanation": "You asks the group; we answers for the group. Use the full form in a positive short answer.",
+   "explanation": "Use you to ask the group. Use we to answer for the group. Use the full form in a positive short answer.",
    "examples": [
     {
      "text": "Are you students?",
@@ -741,9 +707,10 @@
    "layout": "pairs",
    "localizations": {
     "ar": {
-     "explanation": "السؤال للمجموعة بـ you، والإجابة باسمها بـ we. لا تختصر we are في الإجابة القصيرة."
+     "explanation": "استخدم you لتسأل المجموعة، واستخدم we لتجيب باسم المجموعة. استخدم الصيغة الكاملة في الإجابة القصيرة الموجبة: Yes, we are."
     }
-   }
+   },
+   "authoring_note": "Owner review fix (29 Nov 2026, 00-project/imports/2026-11-29-owner-review-c02-refactor-and-batch-b-v11/): explanation reworded by the owner."
   },
   {
    "id": "A1-C02-L08-S13",
@@ -784,7 +751,7 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "The two visitors are students. Are you students?",
+   "prompt": "You are both students. Alex asks: Are you students?",
    "stimulus": null,
    "options": [
     {
@@ -807,10 +774,10 @@
    "max_replays": null,
    "localizations": {
     "ar": {
-     "prompt": "أنت ضمن المجموعة. اختر الرد."
+     "prompt": "أنت وزميلك طالبان، ويسألكما Alex. اختر الرد باسم المجموعة."
     }
    },
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Choose the full short answer\" (a choice screen has no title field)"
+   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Choose the full short answer\" (a choice screen has no title field); Owner review fix (29 Nov 2026, 00-project/imports/2026-11-29-owner-review-c02-refactor-and-batch-b-v11/): prompt makes the learner part of the group."
   },
   {
    "id": "A1-C02-L08-S15",
@@ -997,22 +964,22 @@
    "title": "Two ways to say no",
    "situation": null,
    "partner": null,
-   "prompt": "Say that your group is not from Spain.",
+   "prompt": "Say that your group is not from Japan.",
    "support": null,
    "secondary_text": null,
    "feedback_success": "Well done. Your answer matches the task.",
    "allow_retry": true,
    "text_fallback": true,
    "accepted": [
-    "(We aren't|We're not|We are not) from Spain."
+    "(We aren't|We're not|We are not) from Japan."
    ],
    "near_misses": [
     {
-     "pattern": "(We're|We are) from Spain.",
+     "pattern": "(We're|We are) from Japan.",
      "feedback": "Use not to reject the information."
     },
     {
-     "pattern": "(I'm not|I am not) from Spain.",
+     "pattern": "(I'm not|I am not) from Japan.",
      "feedback": "Speak for the group."
     }
    ],
@@ -1033,10 +1000,10 @@
    },
    "localizations": {
     "ar": {
-     "prompt": "قل إن المجموعة ليست من إسبانيا."
+     "prompt": "قل إن المجموعة ليست من اليابان."
     }
    },
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking; near miss added: \"I'm not from Spain.\" (speak for the group)"
+   "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): controlled production; typed fallback is not speaking; near miss added: \"I'm not from Japan.\" (speak for the group)"
   },
   {
    "id": "A1-C02-L08-S19",
@@ -1326,19 +1293,19 @@
    "stimulus": null,
    "support": null,
    "secondary_text": null,
-   "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital W, capital M, any apostrophe and the full stop.",
+   "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital W, capital C, any apostrophe and the full stop.",
    "allow_retry": true,
    "accepted": [
-    "(We're|We are) from Mexico."
+    "(We're|We are) from China."
    ],
    "near_misses": [
     {
-     "pattern": "(I'm|I am) from Mexico.",
+     "pattern": "(I'm|I am) from China.",
      "feedback": "Write about the group."
     },
     {
-     "pattern": "(We're|We are) Mexican.",
-     "feedback": "Write the country: Mexico."
+     "pattern": "(We're|We are) Chinese.",
+     "feedback": "Write the country: China."
     }
    ],
    "feedback_no_match": "Try again. Check the cue or the facts.",
@@ -1352,7 +1319,7 @@
     "facts": [
      {
       "label": "Shared country",
-      "value": "Mexico"
+      "value": "China"
      }
     ]
    },
@@ -1361,7 +1328,7 @@
      "prompt": "اكتب جملة عن بلد مجموعتك."
     }
    },
-   "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near miss added: the nationality instead of the country"
+   "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near miss added: the nationality instead of the country"
   },
   {
    "id": "A1-C02-L08-S26",

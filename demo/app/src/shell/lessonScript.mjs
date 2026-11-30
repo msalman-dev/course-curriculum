@@ -24,19 +24,28 @@ function answers(spec, indent = '') {
   return out;
 }
 
-function turns(list, names) {
+function turns(list, names, board = null) {
   const out = [];
+  const titleOf = (id) => board?.cards?.find((c) => c.id === id)?.title ?? id;
+  const labelOf = (card, field) => board?.cards?.find((c) => c.id === card)?.fields?.find((f) => f.id === field)?.label ?? field;
   for (const t of list ?? []) {
     if (t.learner) {
-      out.push(`- **Learner** (${t.learner.move ?? 'reply'}${t.learner.required === false ? ', optional' : ''})`);
+      out.push(`- **Learner** (${t.learner.move ?? 'reply'}${t.learner.required === false ? ', optional' : ''})${t.learner.active_card ? ` · current card: ${titleOf(t.learner.active_card)}` : ''}`);
       if (t.learner.instruction) out.push(`  - Instruction shown: ${md(t.learner.instruction)}${t.learner.localizations?.ar?.instruction ? ` (ar: ${t.learner.localizations.ar.instruction})` : ''}`);
       if (t.learner.phrases?.length) out.push(`  - Phrase help: ${t.learner.phrases.join(' · ')}`);
       out.push(...answers(t.learner, '  '));
       for (const b of t.learner.branches ?? []) out.push(`  - If \`${b.if_matches}\` → ${b.insert_turns.map((x) => `${nameOf(names, x.speaker)}: “${x.text}”`).join(' / ')}`);
     } else {
-      out.push(`- ${nameOf(names, t.speaker)}: ${md(t.text)}`);
+      out.push(`- ${nameOf(names, t.speaker)}: ${md(t.text)}${t.reveal?.length ? ` → **board:** ${t.reveal.map((r) => `${titleOf(r.card)} · ${labelOf(r.card, r.field)} = ${r.value}`).join('; ')} (shown when this line displays; “with help” after a skipped turn)` : ''}`);
     }
   }
+  return out;
+}
+
+/** Proposed Information Board (A1-C02 Batch C): the cards as the learner first sees them. */
+function boardText(b) {
+  const out = [`**Information board (${b.mode === 'read_only' ? 'read-only facts' : 'facts appear only after the partner states them'}):**`];
+  for (const c of b.cards ?? []) out.push(`- ${c.title}: ${c.fields.map((f) => `${f.label} (${f.meaning}): ${f.value ?? '?'}`).join(' · ')}`);
   return out;
 }
 
@@ -108,7 +117,7 @@ export function renderScreen(s, n, names = {}, lesson = null) {
   if (s.type === 'notice' && s.facts?.length) out.push(`**Shown as ${s.fact_style === 'door' ? 'labelled doors' : 'fact tiles'}:** ${s.facts.map(factText).join(' · ')}`);
   if (s.type === 'notice' && s.layout === 'pairs') out.push('**Examples shown in pairs (first → second).**');
   if (s.examples?.length) out.push(...s.examples.map((e) => `- ${e.label ? `(${e.label}) ` : ''}${md(e.text)}`));
-  if (s.groups?.length) {
+  if (s.type === 'word_forms' && s.groups?.length) {
     if (s.columns) out.push(`Columns: ${s.columns.join(' → ')}`);
     for (const g of s.groups) {
       out.push(`- **${g.label}**`);
@@ -145,7 +154,8 @@ export function renderScreen(s, n, names = {}, lesson = null) {
   }
   const revealText = (list) => list.map((r) => `**Speaker reveal:** ${nameOf(names, r.speaker)} is shown as “${r.before}” until line ${r.at + 1} displays.`);
   if (s.speaker_reveal?.length) out.push(...revealText(s.speaker_reveal));
-  if (s.turns) out.push(...turns(s.turns, names));
+  if (s.information_board) out.push(...boardText(s.information_board));
+  if (s.turns) out.push(...turns(s.turns, names, s.information_board));
   if (s.type === 'ai_conversation' || s.type === 'ai_setup') {
     const sc = lesson?.ai_scenarios?.find((x) => x.id === s.scenario_id);
     if (sc && s.type === 'ai_conversation') {

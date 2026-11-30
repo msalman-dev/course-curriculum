@@ -39,7 +39,7 @@
     ]
   },
   "recycled_language": [
-    "A1-C02-L01/L02: origin, 11 countries",
+    "A1-C02-L01/L02: origin, six previously taught countries plus the UK/the US",
     "A1-C02-L06: I am / you are, student, teacher",
     "A1-C01-L06: name correction, apology",
     "A1-C01-L02/L05: name exchange and wellbeing"
@@ -529,29 +529,29 @@
           "speaker": "mia"
         }
       },
-      "prompt": "Ask the visitor if they are from Turkey.",
+      "prompt": "Ask the visitor if they are from Japan.",
       "support": null,
       "secondary_text": null,
       "feedback_success": "Well done!",
       "allow_retry": true,
       "text_fallback": true,
       "accepted": [
-        "Are you from Turkey?"
+        "Are you from Japan?"
       ],
       "near_misses": [
         {
-          "pattern": "You are from Turkey.",
-          "feedback": "Make a question: Are you from Turkey?"
+          "pattern": "You are from Japan.",
+          "feedback": "Make a question: Are you from Japan?"
         },
         {
-          "pattern": "Are you Turkey?",
+          "pattern": "Are you Japan?",
           "feedback": "Add from before the country."
         }
       ],
-      "feedback_no_match": "Ask: Are you from Turkey?",
+      "feedback_no_match": "Ask: Are you from Japan?",
       "localizations": {
         "ar": {
-          "prompt": "اسأل الزائرة للتأكد من أنها من تركيا."
+          "prompt": "اسأل الزائرة للتأكد من أنها من اليابان."
         }
       }
     },
@@ -808,7 +808,7 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Your country is Italy. Are you from Spain?",
+      "prompt": "Your country is Italy. Are you from Brazil?",
       "stimulus": null,
       "options": [
         {
@@ -819,7 +819,7 @@
         {
           "text": "No, I'm not.",
           "correct": true,
-          "feedback": "Yes. You are from Italy, not Spain."
+          "feedback": "Yes. You are from Italy, not Brazil."
         },
         {
           "text": "No, you aren't.",
@@ -1354,49 +1354,6 @@
       "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
     },
     {
-      "id": "A1-C02-L03-S34",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Correct! Spain.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Spain"
-      ],
-      "near_misses": [
-        {
-          "pattern": "إسبانيا",
-          "feedback": "Say it in English."
-        }
-      ],
-      "feedback_no_match": "The word is Spain. Say it again.",
-      "cue": {
-        "text": "إسبانيا",
-        "lang": "ar"
-      },
-      "group": {
-        "id": "milestone-origins",
-        "title": "Remember earlier words",
-        "mode": "sequence"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
-    },
-    {
       "id": "A1-C02-L03-S35",
       "type": "speaking",
       "activity_type": "AT-28",
@@ -1470,7 +1427,7 @@
           },
           {
             "label": "Country",
-            "value": "Mexico"
+            "value": "Egypt"
           }
         ]
       },
@@ -1521,7 +1478,7 @@
             "move": "reject and replace origin",
             "required": true,
             "accepted": [
-              "No[, (I'm|I am) not.] (I'm|I am) from Mexico."
+              "No[, (I'm|I am) not.] (I'm|I am) from Egypt."
             ],
             "near_misses": [
               {
@@ -1530,10 +1487,10 @@
               },
               {
                 "pattern": "Yes, I am.",
-                "feedback": "Check your country: Mexico."
+                "feedback": "Check your country: Egypt."
               }
             ],
-            "feedback_no_match": "Say: No, I'm from Mexico.",
+            "feedback_no_match": "Say: No, I'm from Egypt.",
             "instruction": "Correct your country.",
             "localizations": {
               "ar": {

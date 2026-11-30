@@ -1,0 +1,286 @@
+{
+  "date": "2026-11-29",
+  "source": "REVIEW.md",
+  "changes": [
+    {
+      "id": "A1-C02-L08-S05",
+      "field": "examples[].label",
+      "before": [
+        "شخص واحد",
+        "شخصان",
+        "شخص واحد",
+        "شخصان"
+      ],
+      "after": [
+        "طالب واحد",
+        "طلاب: اثنان أو أكثر",
+        "معلم واحد",
+        "معلمون: اثنان أو أكثر"
+      ],
+      "why": "Owner: شخصان (two people) was misleading; the plural means two or more. Use the student/teacher meanings."
+    },
+    {
+      "id": "A1-C02-L08-S05",
+      "field": "localizations.ar.explanation",
+      "before": "لأكثر من شخص: students أو teachers دون a.",
+      "after": "لشخصين أو أكثر: students أو teachers، دون a.",
+      "why": "Aligned with the English \"For two or more\" and the new labels."
+    },
+    {
+      "id": "A1-C02-L08-S12",
+      "field": "explanation",
+      "before": "You asks the group; we answers for the group. Use the full form in a positive short answer.",
+      "after": "Use you to ask the group. Use we to answer for the group. Use the full form in a positive short answer.",
+      "why": "Owner wording."
+    },
+    {
+      "id": "A1-C02-L08-S12",
+      "field": "localizations.ar.explanation",
+      "before": "السؤال للمجموعة بـ you، والإجابة باسمها بـ we. لا تختصر we are في الإجابة القصيرة.",
+      "after": "استخدم you لتسأل المجموعة، واستخدم we لتجيب باسم المجموعة. استخدم الصيغة الكاملة في الإجابة القصيرة الموجبة: Yes, we are.",
+      "why": "Follows the new English explanation."
+    },
+    {
+      "id": "A1-C02-L08-S14",
+      "field": "prompt",
+      "before": "The two visitors are students. Are you students?",
+      "after": "You are both students. Alex asks: Are you students?",
+      "why": "Owner: make the learner's membership in the group explicit. Options and feedback unchanged."
+    },
+    {
+      "id": "A1-C02-L08-S14",
+      "field": "localizations.ar.prompt",
+      "before": "أنت ضمن المجموعة. اختر الرد.",
+      "after": "أنت وزميلك طالبان، ويسألكما Alex. اختر الرد باسم المجموعة.",
+      "why": "Follows the new English prompt."
+    },
+    {
+      "id": "A1-C02-L09-S31",
+      "field": "accepted",
+      "before": [
+        "(They're|They are) in Room B."
+      ],
+      "after": [
+        "(They're|They are) in Room A."
+      ],
+      "why": "Owner: a fresh fictional mixed-role pair, both in Room A (not the recurring Eli). \"They're teachers.\" now gets the roles feedback too."
+    },
+    {
+      "id": "A1-C02-L09-S31",
+      "field": "near_misses",
+      "before": [
+        {
+          "pattern": "(They're|They are) students.",
+          "feedback": "Their roles are different. Give the shared room."
+        },
+        {
+          "pattern": "(We're|We are) in Room B.",
+          "feedback": "Talk about the other people."
+        },
+        {
+          "pattern": "(They're|They are) in Room A.",
+          "feedback": "Check the cards: both are in Room B."
+        }
+      ],
+      "after": [
+        {
+          "pattern": "(They're|They are) (students|teachers).",
+          "feedback": "Their roles are different. Give the shared room."
+        },
+        {
+          "pattern": "(We're|We are) in Room A.",
+          "feedback": "Talk about the other people."
+        },
+        {
+          "pattern": "(They're|They are) in Room B.",
+          "feedback": "Check the cards: both are in Room A."
+        }
+      ],
+      "why": "Owner: a fresh fictional mixed-role pair, both in Room A (not the recurring Eli). \"They're teachers.\" now gets the roles feedback too."
+    },
+    {
+      "id": "A1-C02-L09-S31",
+      "field": "role",
+      "before": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Eli",
+            "value": "Student · Room B"
+          },
+          {
+            "label": "Daniel",
+            "value": "Teacher · Room B"
+          }
+        ]
+      },
+      "after": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Visitor A",
+            "value": "Student · Room A"
+          },
+          {
+            "label": "Visitor B",
+            "value": "Teacher · Room A"
+          }
+        ]
+      },
+      "why": "Owner: a fresh fictional mixed-role pair, both in Room A (not the recurring Eli). \"They're teachers.\" now gets the roles feedback too."
+    },
+    {
+      "id": "A1-C02-L09-S27",
+      "field": "accepted",
+      "before": [
+        "(They're|They are) students and (they're|they are) in Room A.",
+        "(They're|They are) in Room A and (they're|they are) students.",
+        "(They're|They are) students and in Room A.",
+        "(They're|They are) in Room A and students."
+      ],
+      "after": [
+        "(They're|They are) teachers and (they're|they are) in Room B.",
+        "(They're|They are) in Room B and (they're|they are) teachers.",
+        "(They're|They are) teachers and in Room B.",
+        "(They're|They are) in Room B and teachers."
+      ],
+      "why": "Owner: practise new facts (Teachers, Room B), not the S26 model. Copying the model gets its own feedback."
+    },
+    {
+      "id": "A1-C02-L09-S27",
+      "field": "near_misses",
+      "before": [
+        {
+          "pattern": "(They're|They are) students.",
+          "feedback": "Add the room with and."
+        },
+        {
+          "pattern": "(They're|They are) in Room A.",
+          "feedback": "Add their role with and."
+        },
+        {
+          "pattern": "(They're|They are) students. (They're|They are) in Room A.",
+          "feedback": "Join the two facts with and."
+        }
+      ],
+      "after": [
+        {
+          "pattern": "(They're|They are) teachers.",
+          "feedback": "Add the room with and."
+        },
+        {
+          "pattern": "(They're|They are) in Room B.",
+          "feedback": "Add their role with and."
+        },
+        {
+          "pattern": "(They're|They are) teachers. (They're|They are) in Room B.",
+          "feedback": "Join the two facts with and."
+        },
+        {
+          "pattern": "(They're|They are) students and (they're|they are) in Room A.",
+          "feedback": "That is the example. Use the card: teachers, Room B."
+        }
+      ],
+      "why": "Owner: practise new facts (Teachers, Room B), not the S26 model. Copying the model gets its own feedback."
+    },
+    {
+      "id": "A1-C02-L09-S27",
+      "field": "role",
+      "before": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Both roles",
+            "value": "Students"
+          },
+          {
+            "label": "Shared room",
+            "value": "Room A"
+          }
+        ]
+      },
+      "after": {
+        "title": "Practice card",
+        "localizations": {
+          "ar": {
+            "title": "بطاقة تدريبية"
+          }
+        },
+        "facts": [
+          {
+            "label": "Both roles",
+            "value": "Teachers"
+          },
+          {
+            "label": "Shared room",
+            "value": "Room B"
+          }
+        ]
+      },
+      "why": "Owner: practise new facts (Teachers, Room B), not the S26 model. Copying the model gets its own feedback."
+    },
+    {
+      "id": "A1-C02",
+      "field": "title",
+      "before": "Where Are You From?",
+      "after": "Getting to Know People",
+      "why": "Owner wording."
+    },
+    {
+      "id": "A1-C02",
+      "field": "can_do",
+      "before": "Say where you are from, where you live, what language you speak, ask another person simple identity questions, and give simple origin or nationality information about another person.",
+      "after": "Exchange basic personal information, introduce people, and ask about and check facts about individuals and groups.",
+      "why": "Owner wording."
+    },
+    {
+      "id": "A1-C02",
+      "field": "learner_goal",
+      "before": "Share where you're from, where you live, and what language you speak; ask another person; and say one simple fact about someone else.",
+      "after": "Talk about yourself and other people, ask questions, and correct simple misunderstandings.",
+      "why": "Owner wording."
+    },
+    {
+      "id": "A1-C02",
+      "field": "completion.ability",
+      "before": "You can share where you're from, where you live, what language you speak, and one simple fact about another person.",
+      "after": "You've practised exchanging personal information and talking about individuals and groups.",
+      "why": "Owner wording."
+    },
+    {
+      "id": "A1-C02",
+      "field": "completion.checklist",
+      "before": [
+        "Ask and say where someone is from",
+        "Say where you live",
+        "Say what language you speak",
+        "Ask the same question back",
+        "Say where another person is from or give a nationality"
+      ],
+      "after": [
+        "Say where you're from, with your city, country and role",
+        "Ask and check personal facts with short answers",
+        "Talk about yourself and your group with we",
+        "Say a nationality and give facts about another person",
+        "Introduce people and say what they share",
+        "Ask about other people and correct simple misunderstandings"
+      ],
+      "why": "Owner: remove the obsolete residence and spoken-language claims. Rewritten from the 13-lesson Architecture v1.1 outcomes (L10/L11 cover asking about and correcting others); for the owner to confirm."
+    }
+  ]
+}

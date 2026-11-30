@@ -1,0 +1,229 @@
+﻿screen,turn,input,expected,feedback,layer
+A1-C02-L10-S05,,Who is he?,reject,That asks who the person is.,choice_ui
+A1-C02-L10-S05,,Where is he from?,accept,Yes. Ask about his origin.,choice_ui
+A1-C02-L10-S06,,Where is she from ?,accept,Well done.,reorder_ui
+A1-C02-L10-S06,,from she Where is ?,reject,Check the word order.,reorder_ui
+A1-C02-L10-S07,,Who is he?,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S07,,Who's he?,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S07,,Who is she?,near_miss,Use he for this visitor.,matcher
+A1-C02-L10-S07,,Where is he from?,near_miss,"Ask who he is, not where he is from.",matcher
+A1-C02-L10-S07,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S08,1,Who is she?,accept,Well done.,matcher
+A1-C02-L10-S08,1,Who's she?,accept,Well done.,matcher
+A1-C02-L10-S08,1,Who is he?,near_miss,Use she for this visitor.,matcher
+A1-C02-L10-S08,1,Where is she from?,near_miss,Ask who she is first.,matcher
+A1-C02-L10-S08,1,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S08,2,Where is she from?,accept,Well done.,matcher
+A1-C02-L10-S08,2,Where's she from?,accept,Well done.,matcher
+A1-C02-L10-S08,2,Where is Hana from?,accept,Well done.,matcher
+A1-C02-L10-S08,2,Where's Hana from?,accept,Well done.,matcher
+A1-C02-L10-S08,2,Where are she from?,near_miss,Use is with she.,matcher
+A1-C02-L10-S08,2,Who is she?,near_miss,You have her name. Ask about her country.,matcher
+A1-C02-L10-S08,2,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S12,,"Yes, she is.",accept,Correct. Use the full form.,choice_ui
+A1-C02-L10-S12,,"Yes, she's.",reject,"Use the full form: Yes, she is.",choice_ui
+A1-C02-L10-S13,,Is he a teacher ?,accept,Well done.,reorder_ui
+A1-C02-L10-S13,,a teacher he Is ?,reject,Check the word order.,reorder_ui
+A1-C02-L10-S14,,Is she from Japan?,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S14,,Is he from Japan?,near_miss,Use she for this visitor.,matcher
+A1-C02-L10-S14,,She is from Japan.,near_miss,Make a question. Put is first.,matcher
+A1-C02-L10-S14,,Is she Japanese?,near_miss,"Ask about the country, not nationality.",matcher
+A1-C02-L10-S14,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S16,,"Yes, he is.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S16,,"Yes, she is.",near_miss,Use he for this visitor.,matcher
+A1-C02-L10-S16,,"No, he is not.",near_miss,Check the role.,matcher
+A1-C02-L10-S16,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S17,,"No, she isn't. She's from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she's not. She's from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she is not. She is from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she's from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she is from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she is not. She's from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she isn't. She is from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she's not. She is from Italy.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S17,,"No, she isn't.",near_miss,Good. Add her correct country.,matcher
+A1-C02-L10-S17,,"Yes, she is.",near_miss,Check the country.,matcher
+A1-C02-L10-S17,,"No, she's from China.",near_miss,Check the card: Italy.,matcher
+A1-C02-L10-S17,,"No, she is not.",near_miss,Good. Add her correct country.,matcher
+A1-C02-L10-S17,,"No, she's not.",near_miss,Good. Add her correct country.,matcher
+A1-C02-L10-S17,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S18,,He isn't a student.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S18,,He's not a student.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S18,,He is not a student.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L10-S18,,He is a student.,near_miss,Say that the role is not correct.,matcher
+A1-C02-L10-S18,,She isn't a student.,near_miss,Use he.,matcher
+A1-C02-L10-S18,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S19,,Japan,reject,He says he is not from Japan.,choice_ui
+A1-C02-L10-S19,,Australia,accept,Yes. He is from Australia.,choice_ui
+A1-C02-L10-S19,,China,reject,Listen to the correction.,choice_ui
+A1-C02-L10-S20,,Is she from Italy?,accept,Your words matched. Listen and compare with the model.,matcher
+A1-C02-L10-S20,,She is from Italy.,near_miss,Listen again to the question order.,matcher
+A1-C02-L10-S20,,Good morning.,reject,Listen and try again.,matcher
+A1-C02-L10-S21,1,Who is he?,accept,Well done.,matcher
+A1-C02-L10-S21,1,Who's he?,accept,Well done.,matcher
+A1-C02-L10-S21,1,Who is she?,near_miss,Use he.,matcher
+A1-C02-L10-S21,1,Where is he from?,near_miss,Find his name first.,matcher
+A1-C02-L10-S21,1,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S21,2,Where is he from?,accept,Well done.,matcher
+A1-C02-L10-S21,2,Where's he from?,accept,Well done.,matcher
+A1-C02-L10-S21,2,Where is Adam from?,accept,Well done.,matcher
+A1-C02-L10-S21,2,Where's Adam from?,accept,Well done.,matcher
+A1-C02-L10-S21,2,Where are he from?,near_miss,Use is with he.,matcher
+A1-C02-L10-S21,2,Who is he?,near_miss,Ask about his country now.,matcher
+A1-C02-L10-S21,2,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S21,3,Is he a teacher?,accept,Well done.,matcher
+A1-C02-L10-S21,3,Is Adam a teacher?,accept,Well done.,matcher
+A1-C02-L10-S21,3,Is he a student?,near_miss,"That is a useful question too. For this turn, check if he is a teacher.",matcher
+A1-C02-L10-S21,3,He is a teacher.,near_miss,Ask a question.,matcher
+A1-C02-L10-S21,3,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S21,4,"No, he isn't. He's from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he's not. He's from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he is not. He is from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he's from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he is from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,He isn't from Japan. He's from Egypt.,accept,Well done.,matcher
+A1-C02-L10-S21,4,He's not from Japan. He's from Egypt.,accept,Well done.,matcher
+A1-C02-L10-S21,4,He is not from Japan. He is from Egypt.,accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he is not. He's from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he isn't. He is from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he's not. He is from Egypt.",accept,Well done.,matcher
+A1-C02-L10-S21,4,"No, he isn't.",near_miss,Add the correct country.,matcher
+A1-C02-L10-S21,4,"Yes, he is.",near_miss,Check the completed visitor card.,matcher
+A1-C02-L10-S21,4,"No, he's from Japan.",near_miss,Check the country you found.,matcher
+A1-C02-L10-S21,4,"No, he is not.",near_miss,Add the correct country.,matcher
+A1-C02-L10-S21,4,"No, he's not.",near_miss,Add the correct country.,matcher
+A1-C02-L10-S21,4,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S22,1,She's Sara.,accept,Well done.,matcher
+A1-C02-L10-S22,1,She is Sara.,accept,Well done.,matcher
+A1-C02-L10-S22,1,He's Sara.,near_miss,Use she.,matcher
+A1-C02-L10-S22,1,I'm Sara.,near_miss,"Talk about the visitor, not yourself.",matcher
+A1-C02-L10-S22,1,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S22,2,"No, she isn't. She's a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she's not. She's a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she is not. She is a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she's a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she is a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she is not. She's a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she isn't. She is a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she's not. She is a student.",accept,Well done.,matcher
+A1-C02-L10-S22,2,"No, she isn't.",near_miss,Add the correct role.,matcher
+A1-C02-L10-S22,2,"Yes, she is.",near_miss,Check her role.,matcher
+A1-C02-L10-S22,2,"No, she is not.",near_miss,Add the correct role.,matcher
+A1-C02-L10-S22,2,"No, she's not.",near_miss,Add the correct role.,matcher
+A1-C02-L10-S22,2,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L10-S22,3,"Yes, she is.",accept,Well done.,matcher
+A1-C02-L10-S22,3,"Yes, he is.",near_miss,Use she.,matcher
+A1-C02-L10-S22,3,"No, she isn't.",near_miss,Check the nationality.,matcher
+A1-C02-L10-S22,3,"No, she is not.",near_miss,Check the nationality.,matcher
+A1-C02-L10-S22,3,"No, she's not.",near_miss,Check the nationality.,matcher
+A1-C02-L10-S22,3,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S05,,Who is he?,reject,That asks about one person.,choice_ui
+A1-C02-L11-S05,,Who are they?,accept,Correct. Ask about the group.,choice_ui
+A1-C02-L11-S05,,Where are they from?,reject,That asks about origin.,choice_ui
+A1-C02-L11-S06,,Where are they from ?,accept,Well done.,reorder_ui
+A1-C02-L11-S06,,they from Where are ?,reject,Check the word order.,reorder_ui
+A1-C02-L11-S07,,Who are they?,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S07,,Who is he?,near_miss,Ask about both visitors.,matcher
+A1-C02-L11-S07,,Who is they?,near_miss,Use are with they.,matcher
+A1-C02-L11-S07,,Where are they from?,near_miss,Ask who they are.,matcher
+A1-C02-L11-S07,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S09,,"Yes, they are.",accept,Correct.,choice_ui
+A1-C02-L11-S09,,"Yes, they're.",reject,"Use the full form: Yes, they are.",choice_ui
+A1-C02-L11-S09,,"Yes, we are.",reject,Talk about the other group.,choice_ui
+A1-C02-L11-S11,,Are they teachers?,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S11,,Are they a teacher?,near_miss,Use teachers for two or more people.,matcher
+A1-C02-L11-S11,,Is they teachers?,near_miss,Use are with they.,matcher
+A1-C02-L11-S11,,They are teachers.,near_miss,Make a question.,matcher
+A1-C02-L11-S11,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S12,,"Yes, they are.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S12,,"Yes, we are.",near_miss,Talk about the other group.,matcher
+A1-C02-L11-S12,,"No, they aren't.",near_miss,Check their room.,matcher
+A1-C02-L11-S12,,"No, they are not.",near_miss,Check their room.,matcher
+A1-C02-L11-S12,,"No, they're not.",near_miss,Check their room.,matcher
+A1-C02-L11-S12,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S13,,"No, they aren't. They're teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they're not. They're teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they are not. They are teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they're teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they are teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they are not. They're teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they aren't. They are teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they're not. They are teachers.",accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S13,,"No, they aren't.",near_miss,Add their correct role.,matcher
+A1-C02-L11-S13,,"Yes, they are.",near_miss,Check their roles.,matcher
+A1-C02-L11-S13,,"No, we're teachers.",near_miss,Talk about the other group.,matcher
+A1-C02-L11-S13,,"No, they are not.",near_miss,Add their correct role.,matcher
+A1-C02-L11-S13,,"No, they're not.",near_miss,Add their correct role.,matcher
+A1-C02-L11-S13,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S14,,They aren't in Room A.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S14,,They're not in Room A.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S14,,They are not in Room A.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S14,,They are in Room A.,near_miss,Say the room is not correct.,matcher
+A1-C02-L11-S14,,We aren't in Room A.,near_miss,Use they for the other group.,matcher
+A1-C02-L11-S14,,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S15,,Room B,reject,Room B is the wrong room.,choice_ui
+A1-C02-L11-S15,,Room A,accept,Correct. They are in Room A.,choice_ui
+A1-C02-L11-S16,,They're teachers.,reject,Group B has different roles.,choice_ui
+A1-C02-L11-S16,,They're in Room B.,accept,Correct. Both are in Room B.,choice_ui
+A1-C02-L11-S16,,They're from Japan.,reject,Group B has different countries.,choice_ui
+A1-C02-L11-S17,1,Who are they?,accept,Well done.,matcher
+A1-C02-L11-S17,1,Who is she?,near_miss,Ask about both people.,matcher
+A1-C02-L11-S17,1,Who is they?,near_miss,Use are with they.,matcher
+A1-C02-L11-S17,1,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S17,2,Where are they from?,accept,Well done.,matcher
+A1-C02-L11-S17,2,Where is they from?,near_miss,Use are with they.,matcher
+A1-C02-L11-S17,2,Where are you from?,near_miss,Ask about the other group.,matcher
+A1-C02-L11-S17,2,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S17,3,Are they teachers?,accept,Well done.,matcher
+A1-C02-L11-S17,3,Are they a teacher?,near_miss,Use teachers for the two visitors.,matcher
+A1-C02-L11-S17,3,Are you teachers?,near_miss,"Ask about Group B, not Alex.",matcher
+A1-C02-L11-S17,3,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S17,4,Are they in Room B?,accept,Well done.,matcher
+A1-C02-L11-S17,4,Are they in Room A?,near_miss,"That is a possible question. For this turn, check Room B.",matcher
+A1-C02-L11-S17,4,Is they in Room B?,near_miss,Use are with they.,matcher
+A1-C02-L11-S17,4,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S18,1,"No, they aren't. They're students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they're not. They're students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they are not. They are students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they're students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they are students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they are not. They're students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they aren't. They are students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they're not. They are students.",accept,Well done.,matcher
+A1-C02-L11-S18,1,"No, they aren't.",near_miss,Add the correct role.,matcher
+A1-C02-L11-S18,1,"Yes, they are.",near_miss,"Check Group A, not Group B.",matcher
+A1-C02-L11-S18,1,"No, they are not.",near_miss,Add the correct role.,matcher
+A1-C02-L11-S18,1,"No, they're not.",near_miss,Add the correct role.,matcher
+A1-C02-L11-S18,1,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S18,2,"Yes, they are.",accept,Well done.,matcher
+A1-C02-L11-S18,2,"No, they aren't.",near_miss,Check Group A’s country.,matcher
+A1-C02-L11-S18,2,"Yes, we are.",near_miss,Talk about Group A.,matcher
+A1-C02-L11-S18,2,"No, they are not.",near_miss,Check Group A’s country.,matcher
+A1-C02-L11-S18,2,"No, they're not.",near_miss,Check Group A’s country.,matcher
+A1-C02-L11-S18,2,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S18,3,"No, they aren't. They're in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they're not. They're in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they are not. They are in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they're in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they are in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they are not. They're in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they aren't. They are in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they're not. They are in Room B.",accept,Well done.,matcher
+A1-C02-L11-S18,3,"No, they aren't.",near_miss,Add the correct room.,matcher
+A1-C02-L11-S18,3,"Yes, they are.",near_miss,"Check Group B, not Group A.",matcher
+A1-C02-L11-S18,3,"No, they are not.",near_miss,Add the correct room.,matcher
+A1-C02-L11-S18,3,"No, they're not.",near_miss,Add the correct room.,matcher
+A1-C02-L11-S18,3,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S18,4,They're Yusuf and Sami.,accept,Well done.,matcher
+A1-C02-L11-S18,4,They are Yusuf and Sami.,accept,Well done.,matcher
+A1-C02-L11-S18,4,They're Sami and Yusuf.,accept,Well done.,matcher
+A1-C02-L11-S18,4,They are Sami and Yusuf.,accept,Well done.,matcher
+A1-C02-L11-S18,4,He's Yusuf.,near_miss,Give both names.,matcher
+A1-C02-L11-S18,4,They're Rana and Noor.,near_miss,Check Group B.,matcher
+A1-C02-L11-S18,4,Good morning.,reject,Check the information and try again.,matcher
+A1-C02-L11-S19,,They're in Room B.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S19,,They are in Room B.,accept,Well done. Your answer matches the task.,matcher
+A1-C02-L11-S19,,They're students.,near_miss,Only one visitor is a student.,matcher
+A1-C02-L11-S19,,They're teachers.,near_miss,Only one visitor is a teacher.,matcher
+A1-C02-L11-S19,,They're in Room A.,near_miss,Check the room.,matcher
+A1-C02-L11-S19,,Good morning.,reject,Check the information and try again.,matcher

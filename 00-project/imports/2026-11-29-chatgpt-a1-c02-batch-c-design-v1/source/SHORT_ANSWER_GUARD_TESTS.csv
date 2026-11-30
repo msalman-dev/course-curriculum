@@ -1,0 +1,33 @@
+﻿subject,input,expected_guard,note
+he,"Yes, he's.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+he,yes he’s,reject,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"Yes, he's!",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"Yes, he's. Thanks.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"Yes, he is.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"Yes, he's a student.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"No, he isn't.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"No, he's not.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"Yes, she's.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+she,yes she’s,reject,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"Yes, she's!",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"Yes, she's. Thanks.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"Yes, she is.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"Yes, she's from Italy.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"No, she isn't.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+she,"No, she's not.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"Yes, they're.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+they,yes they’re,reject,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"Yes, they're!",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"Yes, they're. Thanks.",reject,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"Yes, they are.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"Yes, they're teachers.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"No, they aren't.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+they,"No, they're not.",pass_through,pass_through does not mean accepted by a specific task; task matcher still applies
+he,"Yes, he's.",reject,A1-C02-L10-S16 turn screen: preview rejects; app matcher may accept; record separately
+he,"Yes, he is.",pass_through,A1-C02-L10-S16 turn screen: correct full form accepted by task
+she,"Yes, she's.",reject,A1-C02-L10-S22 turn 3: preview rejects; app matcher may accept; record separately
+she,"Yes, she is.",pass_through,A1-C02-L10-S22 turn 3: correct full form accepted by task
+they,"Yes, they're.",reject,A1-C02-L11-S12 turn screen: preview rejects; app matcher may accept; record separately
+they,"Yes, they are.",pass_through,A1-C02-L11-S12 turn screen: correct full form accepted by task
+they,"Yes, they're.",reject,A1-C02-L11-S18 turn 2: preview rejects; app matcher may accept; record separately
+they,"Yes, they are.",pass_through,A1-C02-L11-S18 turn 2: correct full form accepted by task

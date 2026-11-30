@@ -1,0 +1,203 @@
+{
+  "date": "2026-11-30",
+  "source": "REVIEW.md",
+  "changes": [
+    {
+      "id": "A1-C02-L08-S02",
+      "field": "scenes[0].facts",
+      "before": [
+        {
+          "label": "Maya",
+          "value": "Student"
+        },
+        {
+          "label": "Mia",
+          "value": "Student"
+        },
+        {
+          "label": "Group country",
+          "value": "Egypt"
+        }
+      ],
+      "after": [
+        {
+          "label": "Maya",
+          "value": "Student"
+        },
+        {
+          "label": "Mia",
+          "value": "Student"
+        }
+      ],
+      "why": "Owner: Mia's established origin is Italy (L01); the recurring-character encounter must not give her a shared Egyptian origin."
+    },
+    {
+      "id": "A1-C02-L08-S02",
+      "field": "scenes[0].lines",
+      "before": [
+        "Hello. I'm Maya.",
+        "I'm Mia.",
+        "We're students.",
+        "We're from Egypt."
+      ],
+      "after": [
+        "Hello. I'm Maya.",
+        "I'm Mia.",
+        "We're students."
+      ],
+      "why": "Owner: Mia's established origin is Italy (L01); the recurring-character encounter must not give her a shared Egyptian origin."
+    },
+    {
+      "id": "A1-C02-L08-S08",
+      "field": "participants[].facts",
+      "before": [
+        [
+          {
+            "label": "Role",
+            "value": "Student"
+          },
+          {
+            "label": "Country",
+            "value": "Egypt"
+          }
+        ],
+        [
+          {
+            "label": "Role",
+            "value": "Student"
+          },
+          {
+            "label": "Country",
+            "value": "Egypt"
+          }
+        ],
+        [
+          {
+            "label": "Role",
+            "value": "Teacher"
+          }
+        ]
+      ],
+      "after": [
+        [
+          {
+            "label": "Role",
+            "value": "Student"
+          }
+        ],
+        [
+          {
+            "label": "Role",
+            "value": "Student"
+          }
+        ],
+        [
+          {
+            "label": "Role",
+            "value": "Teacher"
+          }
+        ]
+      ],
+      "why": "Owner: Mia's established origin is Italy (L01); the recurring-character encounter must not give her a shared Egyptian origin. The country facts were unnecessary for the we/you contrast."
+    },
+    {
+      "id": "A1-C02-L08-S08",
+      "field": "models[].lines",
+      "before": [
+        [
+          "We're students.",
+          "We are students.",
+          "We're from Egypt."
+        ],
+        [
+          "You're students.",
+          "You are students.",
+          "You're from Egypt."
+        ]
+      ],
+      "after": [
+        [
+          "We're students.",
+          "We are students."
+        ],
+        [
+          "You're students.",
+          "You are students."
+        ]
+      ],
+      "why": "Owner: remove the \"We're from Egypt.\" / \"You're from Egypt.\" models; the student-role models (full and contracted), group membership and roles stay."
+    },
+    {
+      "id": "A1-C02-L08-S11",
+      "field": "role.facts",
+      "before": [
+        {
+          "label": "You",
+          "value": "Mia"
+        },
+        {
+          "label": "Partner",
+          "value": "Nora"
+        },
+        {
+          "label": "Shared country",
+          "value": "Japan"
+        }
+      ],
+      "after": [
+        {
+          "label": "You",
+          "value": "Visitor 1"
+        },
+        {
+          "label": "Partner",
+          "value": "Visitor 2"
+        },
+        {
+          "label": "Shared country",
+          "value": "Japan"
+        }
+      ],
+      "why": "Owner: make independent fictional practice roles clearly identifiable. Mia (from Italy) and Nora (Australian, L07) must not get a shared Japanese origin; the task, answer and feedback are unchanged."
+    },
+    {
+      "id": "A1-C02-L08-S11",
+      "field": "situation",
+      "before": null,
+      "after": "Role-play: you and your partner are two visitors.",
+      "why": "Says in English that this is a role-play with practice identities."
+    },
+    {
+      "id": "A1-C02-L08-S11",
+      "field": "localizations.ar.situation",
+      "before": null,
+      "after": "تمثيل أدوار: أنت وشريكك زائران.",
+      "why": "Arabic support for the new situation."
+    },
+    {
+      "id": "A1-C02",
+      "field": "completion.checklist",
+      "before": [
+        "Say where you're from, with your city, country and role",
+        "Ask and check personal facts with short answers",
+        "Talk about yourself and your group with we",
+        "Say a nationality and give facts about another person",
+        "Introduce people and say what they share",
+        "Ask about other people and correct simple misunderstandings"
+      ],
+      "after": [
+        "Say where you're from and give your city, country and role",
+        "Ask, confirm and correct personal information",
+        "Talk about yourself and your group",
+        "Ask about and state someone's nationality",
+        "Talk about another person",
+        "Introduce people and describe their shared information",
+        "Ask about individuals and groups and check their details",
+        "Understand short spoken and written introductions",
+        "Write and review a short personal profile"
+      ],
+      "why": "Owner's completion objectives (intended chapter outcomes, not claims of mastery). Trailing full stops dropped to match the other checklists."
+    }
+  ],
+  "test_fixtures": "none changed: no answer, near miss or feedback changed"
+}

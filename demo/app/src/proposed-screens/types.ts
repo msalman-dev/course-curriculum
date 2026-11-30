@@ -232,3 +232,33 @@ export interface SceneDivider {
   at: number;
   label: string;
 }
+
+/**
+ * Proposed (A1-C02 Batch C, owner approval 30 Nov 2026): an Information Board on a guided exchange.
+ * 1–2 cards of facts; a field with `value: null` is unknown ("?") until the partner reply that carries
+ * its `reveal` displays (character turn `reveal: [{card, field, value}]`); `active_card` on a learner
+ * turn marks the card being asked about. `read_only`: every value known, nothing revealed.
+ */
+export interface BoardField {
+  id: string;
+  label: string;
+  /** The label's required Arabic meaning, shown whatever the support setting. */
+  meaning: string;
+  value: string | null;
+}
+export interface BoardCard {
+  id: string;
+  title: string;
+  fields: BoardField[];
+}
+export interface InformationBoard {
+  mode: 'guided_order' | 'read_only';
+  cards: BoardCard[];
+}
+export interface BoardReveal {
+  card: string;
+  field: string;
+  value: string;
+}
+/** How a field became known: given at the start, after a matched question, or with help (after a skip). */
+export type BoardFieldState = 'known' | 'unknown' | 'revealed' | 'assisted';

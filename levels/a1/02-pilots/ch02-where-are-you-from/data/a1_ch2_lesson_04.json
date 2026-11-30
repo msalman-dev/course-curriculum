@@ -7,15 +7,13 @@
   "title": "Talking About Another Person",
   "learner_promise": "Tell someone about another person.",
   "micro_objective": "Describe an individual’s name, role, origin and nationality.",
-  "estimated_minutes": 21,
+  "estimated_minutes": 14,
   "support_range": [
     "S0",
     "S1"
   ],
   "target_language": {
     "core": [
-      "Mexican",
-      "Spanish",
       "He is / He's [fact].",
       "She is / She's [fact].",
       "He's from [place].",
@@ -28,7 +26,7 @@
     ]
   },
   "recycled_language": [
-    "L07 nationality bank A; L02 country set B; L06 roles."
+    "Previously taught countries, six nationalities, roles, introductions and group forms as appropriate."
   ],
   "completion": {
     "title": "Nice work!",
@@ -68,371 +66,28 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Two new visitor cards",
-      "instruction": "Practice cards: these are assigned fictional roles.",
+      "title": "Meet two visitors",
+      "instruction": "Practice cards: Maya and Leo are the two people in the following report.",
       "image": null,
       "lines": [
         {
-          "speaker": "mia",
-          "text": "I'm Mia. I'm Mexican.",
+          "speaker": "maya",
+          "text": "I'm Maya. I'm a student. I'm from Egypt.",
           "audio": {
-            "text": "I'm Mia. I'm Mexican.",
-            "speaker": "mia"
+            "text": "I'm Maya. I'm a student. I'm from Egypt.",
+            "speaker": "maya"
           }
         },
         {
-          "speaker": "eli",
-          "text": "I'm Eli. I'm Spanish.",
+          "speaker": "leo",
+          "text": "I'm Leo. I'm a student. I'm from Brazil.",
           "audio": {
-            "text": "I'm Eli. I'm Spanish.",
-            "speaker": "eli"
+            "text": "I'm Leo. I'm a student. I'm from Brazil.",
+            "speaker": "leo"
           }
         }
       ],
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): line translations in the design (أنا ميا. أنا مكسيكية. / أنا إيلي. أنا إسباني.) are not represented: a dialogue line has no support-text field"
-    },
-    {
-      "id": "A1-C02-L04-S14",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Country: Mexico",
-      "target": {
-        "text": "Mexican",
-        "audio": {
-          "text": "Mexican",
-          "speaker": "narrator"
-        }
-      },
-      "meaning": "مكسيكي / مكسيكية",
-      "example": {
-        "text": "I'm Mexican.",
-        "audio": {
-          "text": "I'm Mexican.",
-          "speaker": "narrator"
-        }
-      },
-      "note": null,
-      "image": null,
-      "group": {
-        "id": "nationality-set",
-        "title": "Nationality set",
-        "mode": "set"
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Mexico\" in the card label (required, shown with support text off; a word association, not a personal fact)"
-    },
-    {
-      "id": "A1-C02-L04-S15",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Country: Spain",
-      "target": {
-        "text": "Spanish",
-        "audio": {
-          "text": "Spanish",
-          "speaker": "narrator"
-        }
-      },
-      "meaning": "إسباني / إسبانية",
-      "example": {
-        "text": "I'm Spanish.",
-        "audio": {
-          "text": "I'm Spanish.",
-          "speaker": "narrator"
-        }
-      },
-      "note": null,
-      "image": null,
-      "group": {
-        "id": "nationality-set",
-        "title": "Nationality set",
-        "mode": "set"
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Spain\" in the card label (required, shown with support text off; a word association, not a personal fact)"
-    },
-    {
-      "id": "A1-C02-L04-S16",
-      "type": "matching",
-      "activity_type": null,
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Country and nationality",
-      "prompt": "Match the pairs.",
-      "left": [
-        {
-          "id": "mexico",
-          "text": "Mexico",
-          "audio": {
-            "text": "Mexico",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "id": "spain",
-          "text": "Spain",
-          "audio": {
-            "text": "Spain",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "right": [
-        {
-          "id": "mexican",
-          "text": "Mexican"
-        },
-        {
-          "id": "spanish",
-          "text": "Spanish"
-        }
-      ],
-      "pairs": [
-        [
-          "mexico",
-          "mexican"
-        ],
-        [
-          "spain",
-          "spanish"
-        ]
-      ],
-      "feedback_success": "All pairs match.",
-      "feedback_retry": "Try the unmatched pairs again.",
-      "localizations": {
-        "ar": {
-          "prompt": "طابق كل كلمة بما يناسبها."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
-    },
-    {
-      "id": "A1-C02-L04-S17",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Well done. Your answer matches the task.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Spanish"
-      ],
-      "near_misses": [
-        {
-          "pattern": "إسباني / إسبانية",
-          "feedback": "Say it in English."
-        },
-        {
-          "pattern": "(إسباني|إسبانية)",
-          "feedback": "Say it in English."
-        },
-        {
-          "pattern": "Spain",
-          "feedback": "Check the meaning and try again."
-        }
-      ],
-      "feedback_no_match": "Try again. Check the cue or the facts.",
-      "cue": {
-        "text": "إسباني / إسبانية",
-        "lang": "ar"
-      },
-      "group": {
-        "id": "nationality-set-recall",
-        "title": "Remember the nationalities",
-        "mode": "sequence"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
-    },
-    {
-      "id": "A1-C02-L04-S18",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Well done. Your answer matches the task.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Mexican"
-      ],
-      "near_misses": [
-        {
-          "pattern": "مكسيكي / مكسيكية",
-          "feedback": "Say it in English."
-        },
-        {
-          "pattern": "(مكسيكي|مكسيكية)",
-          "feedback": "Say it in English."
-        },
-        {
-          "pattern": "Mexico",
-          "feedback": "Check the meaning and try again."
-        }
-      ],
-      "feedback_no_match": "Try again. Check the cue or the facts.",
-      "cue": {
-        "text": "مكسيكي / مكسيكية",
-        "lang": "ar"
-      },
-      "group": {
-        "id": "nationality-set-recall",
-        "title": "Remember the nationalities",
-        "mode": "sequence"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
-    },
-    {
-      "id": "A1-C02-L04-S19",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Well done. Your answer matches the task.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Italian"
-      ],
-      "near_misses": [
-        {
-          "pattern": "إيطالي",
-          "feedback": "Say it in English."
-        }
-      ],
-      "feedback_no_match": "Try again. Check the cue or the facts.",
-      "cue": {
-        "text": "إيطالي",
-        "lang": "ar"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
-    },
-    {
-      "id": "A1-C02-L04-S20",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Well done. Your answer matches the task.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Egyptian"
-      ],
-      "near_misses": [
-        {
-          "pattern": "مصري / مصرية",
-          "feedback": "Say it in English."
-        },
-        {
-          "pattern": "(مصري|مصرية)",
-          "feedback": "Say it in English."
-        }
-      ],
-      "feedback_no_match": "Try again. Check the cue or the facts.",
-      "cue": {
-        "text": "مصري / مصرية",
-        "lang": "ar"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
-    },
-    {
-      "id": "A1-C02-L04-S21",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Remember the word",
-      "situation": null,
-      "partner": null,
-      "prompt": "Say it in English.",
-      "support": null,
-      "secondary_text": null,
-      "feedback_success": "Well done. Your answer matches the task.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "accepted": [
-        "Brazilian"
-      ],
-      "near_misses": [
-        {
-          "pattern": "برازيلي",
-          "feedback": "Say it in English."
-        }
-      ],
-      "feedback_no_match": "Try again. Check the cue or the facts.",
-      "cue": {
-        "text": "برازيلي",
-        "lang": "ar"
-      },
-      "localizations": {
-        "ar": {
-          "prompt": "قلها بالإنجليزية."
-        }
-      },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+      "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): line translations in the design (أنا مايا. أنا طالبة. أنا من مصر. / أنا ليو. أنا طالب. أنا من البرازيل.) are not represented: a dialogue line has no support-text field"
     },
     {
       "id": "A1-C02-L04-S04",
@@ -892,7 +547,7 @@
       "prompt": "What is Daniel’s role?",
       "stimulus": {
         "audio": {
-          "text": "He's Daniel. He's a teacher. He's from Spain.",
+          "text": "He's Daniel. He's a teacher. He's from Italy.",
           "speaker": "alex"
         }
       },
@@ -915,7 +570,7 @@
           "prompt": "ما دور دانيال؟"
         }
       },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Listen to a new description\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+      "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): design title \"Listen to a new description\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
     },
     {
       "id": "A1-C02-L04-S24",
@@ -927,16 +582,16 @@
       "cta": "Continue",
       "prompt": "What is Sofia’s nationality?",
       "stimulus": {
-        "text": "She's Sofia. She's Mexican. She's a student."
+        "text": "She's Sofia. She's Chinese. She's a student."
       },
       "options": [
         {
-          "text": "Spanish",
+          "text": "Japanese",
           "correct": false,
           "feedback": "Check the nationality."
         },
         {
-          "text": "Mexican",
+          "text": "Chinese",
           "correct": true,
           "feedback": "Correct."
         },
@@ -953,7 +608,7 @@
           "prompt": "اقرأ واختر الجنسية."
         }
       },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Read a visitor note\" (a choice screen has no title field)"
+      "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): design title \"Read a visitor note\" (a choice screen has no title field)"
     },
     {
       "id": "A1-C02-L04-S25",
@@ -1029,19 +684,19 @@
       "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital S, any apostrophe and full stop.",
       "allow_retry": true,
       "accepted": [
-        "(She's|She is) Spanish."
+        "(She's|She is) Japanese."
       ],
       "near_misses": [
         {
-          "pattern": "(She's|She is) Spain.",
+          "pattern": "(She's|She is) Japan.",
           "feedback": "Use the nationality adjective."
         },
         {
-          "pattern": "(She's|She is) from Spain.",
-          "feedback": "Write the nationality: Spanish."
+          "pattern": "(She's|She is) from Japan.",
+          "feedback": "Write the nationality: Japanese."
         },
         {
-          "pattern": "(He's|He is) Spanish.",
+          "pattern": "(He's|He is) Japanese.",
           "feedback": "Check the card: Emma is she."
         }
       ],
@@ -1064,7 +719,7 @@
           },
           {
             "label": "Nationality",
-            "value": "Spanish"
+            "value": "Japanese"
           }
         ]
       },
@@ -1073,7 +728,7 @@
           "prompt": "اكتب جملة عن جنسيتها."
         }
       },
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near misses added: the country sentence and the wrong pronoun"
+      "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): controlled production; typed fallback is not speaking. The matcher ignores case and punctuation: the learner checks them (the self-check is in the success message); no orthography claim. near misses added: the country sentence and the wrong pronoun"
     },
     {
       "id": "A1-C02-L04-S28",
@@ -1108,7 +763,7 @@
           },
           {
             "label": "Eli: country, nationality",
-            "value": "Mexico, Mexican"
+            "value": "Egypt, Egyptian"
           }
         ]
       },
@@ -1246,16 +901,16 @@
             "move": "give eli’s country and nationality",
             "required": true,
             "accepted": [
-              "(He's|He is) from Mexico. (He's|He is) Mexican.",
-              "(He's|He is) Mexican. (He's|He is) from Mexico."
+              "(He's|He is) from Egypt. (He's|He is) Egyptian.",
+              "(He's|He is) Egyptian. (He's|He is) from Egypt."
             ],
             "near_misses": [
               {
-                "pattern": "(He's|He is) from Mexico.",
+                "pattern": "(He's|He is) from Egypt.",
                 "feedback": "Add his nationality."
               },
               {
-                "pattern": "(He's|He is) Mexican.",
+                "pattern": "(He's|He is) Egyptian.",
                 "feedback": "Add his country."
               }
             ],
@@ -1280,7 +935,7 @@
       "feedback_success": "You practised the conversation.",
       "text_fallback": true,
       "allow_retry": true,
-      "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): fixed-fact communicative rehearsal; record support and modality per turn. closed by default; role facts always visible; current instruction only; skip is practice, not success. The screen success message is neutral, so it stays true after a skipped line. Situation line added (required field)."
+      "authoring_note": "A1-C02 Batch B v1.1 (topic-policy refactor, 29 Nov 2026): fixed-fact communicative rehearsal; record support and modality per turn. closed by default; role facts always visible; current instruction only; skip is practice, not success. The screen success message is neutral, so it stays true after a skipped line. Situation line added (required field)."
     },
     {
       "id": "A1-C02-L04-S27",

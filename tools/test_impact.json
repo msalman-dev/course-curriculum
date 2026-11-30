@@ -1,0 +1,307 @@
+{
+ "_about": "Test-impact map for tools/run_checks.mjs (testing policy, owner 30 Nov 2026: 00-project/authoring/TESTING_POLICY.md). It maps a changed file to the lowest testing level and the suites it needs. Keep it simple: add a chapter when its lessons get runtime suites, a suite when one is written, and a rule when a new kind of file appears. A path that no rule matches gets Level 4 (impact unknown -> broader scope).",
+ "chapters": {
+  "A1-C01": {
+   "dir": "levels/a1/02-pilots/ch01-meeting-someone-new",
+   "tests": "tests/answer_tests_A1-C01.json",
+   "suites": [
+    "lx_checks",
+    "checkpoint_checks"
+   ],
+   "reference": true,
+   "lesson_checks_exclude": [
+    "A1-C01-L01",
+    "A1-C01-L04"
+   ],
+   "_lesson_checks_exclude": "L01 is a frozen reference lesson (pilot_checks); L04 is the checkpoint (checkpoint_checks): single attempts, so lesson_checks' wrong-first flow does not apply."
+  },
+  "A1-C02": {
+   "dir": "levels/a1/02-pilots/ch02-where-are-you-from",
+   "tests": "tests/answer_tests_A1-C02.json",
+   "suites": [
+    "c02_checks",
+    "c02b_checks",
+    "c02c_checks"
+   ],
+   "reference": true,
+   "lesson_checks_exclude": [
+    "A1-C02-L01",
+    "A1-C02-L05"
+   ],
+   "_lesson_checks_exclude": "L01 is a frozen reference lesson (pilot_checks covers it); L05 is the legacy checkpoint, content unapproved and not under authoring."
+  }
+ },
+ "suites": {
+  "lx_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/lx_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "scene_sequence",
+    "pattern_explorer",
+    "language_card",
+    "notice",
+    "dialogue",
+    "ai_setup",
+    "images"
+   ],
+   "about": "LX capabilities in A1-C01 (scene sequence, explorer, cue images, three-speaker dialogue, speaker reveal, 320 px, audio navigation)"
+  },
+  "checkpoint_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/checkpoint_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "checkpoint",
+    "ai_conversation",
+    "guided_exchange",
+    "role"
+   ],
+   "about": "checkpoint scoring, single attempts, skips, practice retries, role visibility (A1-C01-L04)"
+  },
+  "c02_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/c02_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "pattern_explorer",
+    "notice",
+    "guided_exchange",
+    "role",
+    "short_answer_guard",
+    "images"
+   ],
+   "about": "A1-C02 Batch A (L02, L06, L03): explorer layouts, per-turn instructions, short-answer guard, topic policy"
+  },
+  "c02b_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/c02b_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "pattern_explorer",
+    "notice",
+    "guided_exchange",
+    "role",
+    "scene_sequence",
+    "short_answer_guard",
+    "images"
+   ],
+   "about": "A1-C02 Batch B (L08, L07, L04, L09): group perspective, practice cards, guard, topic policy"
+  },
+  "c02c_checks": {
+   "cmd": [
+    "node",
+    "demo/app/scripts/c02c_checks.mjs"
+   ],
+   "shots": true,
+   "components": [
+    "information_board",
+    "guided_exchange",
+    "role",
+    "pattern_explorer",
+    "short_answer_guard",
+    "notice"
+   ],
+   "about": "A1-C02 Batch C (L10, L11): Information Board (hidden facts, reveals, assisted reveals, current card, read-only board, fresh practice), he/she/they guard, choice text cards, listening, reading"
+  }
+ },
+ "components": {
+  "PatternExplorerView.tsx": [
+   "pattern_explorer"
+  ],
+  "SceneSequenceView.tsx": [
+   "scene_sequence"
+  ],
+  "GuidedExchangePlus.tsx": [
+   "guided_exchange",
+   "information_board"
+  ],
+  "ScriptedConversationPlus.tsx": [
+   "ai_conversation",
+   "guided_exchange",
+   "information_board",
+   "checkpoint"
+  ],
+  "AiConversationPlus.tsx": [
+   "ai_conversation"
+  ],
+  "AiSetupPlus.tsx": [
+   "ai_setup"
+  ],
+  "CheckpointResultPlus.tsx": [
+   "checkpoint"
+  ],
+  "DialoguePlus.tsx": [
+   "dialogue"
+  ],
+  "ListenFirstDialogueView.tsx": [
+   "dialogue"
+  ],
+  "MatchingView.tsx": [
+   "matching"
+  ],
+  "NoticePlus.tsx": [
+   "notice"
+  ],
+  "OpenResponseView.tsx": [
+   "open_response"
+  ],
+  "RecapView.tsx": [
+   "recap"
+  ],
+  "ReorderPlus.tsx": [
+   "reorder"
+  ],
+  "ReplyChoiceView.tsx": [
+   "reply_choice"
+  ],
+  "WordFormsView.tsx": [
+   "word_forms"
+  ],
+  "RoleCard.tsx": [
+   "role"
+  ],
+  "PreviewImage.tsx": [
+   "images"
+  ],
+  "InformationBoard.tsx": [
+   "information_board"
+  ]
+ },
+ "rules": [
+  {
+   "match": "^levels/[^/]+/02-pilots/[^/]+/data/[^/]+_lesson_[^/]+\\.json$",
+   "kind": "lesson",
+   "level": 2,
+   "why": "lesson content: validator + that lesson's checks"
+  },
+  {
+   "match": "^levels/[^/]+/02-pilots/[^/]+/data/[^/]+_chapter\\.json$",
+   "kind": "chapter_meta",
+   "level": 1,
+   "why": "chapter metadata: validator (fields, lesson list)"
+  },
+  {
+   "match": "^levels/[^/]+/02-pilots/[^/]+/tests/answer_tests_[^/]+\\.json$",
+   "kind": "answer_tests",
+   "level": 2,
+   "why": "answer patterns or fixtures: matcher via the validator + the affected lessons' checks"
+  },
+  {
+   "match": "^levels/[^/]+/02-pilots/[^/]+/archive/",
+   "kind": "none",
+   "level": 0,
+   "why": "archive: not played"
+  },
+  {
+   "match": "^demo/app/src/proposed-screens/[^/]+\\.tsx$",
+   "kind": "component",
+   "level": 2,
+   "why": "a preview component: its suites + the lessons that use it (unmapped files: Level 3)"
+  },
+  {
+   "match": "^demo/app/src/proposed-screens/README\\.md$",
+   "kind": "none",
+   "level": 0,
+   "why": "documentation"
+  },
+  {
+   "match": "^demo/app/scripts/(lx_checks|checkpoint_checks|c02_checks|c02b_checks|c02c_checks)\\.mjs$",
+   "kind": "suite_script",
+   "level": 2,
+   "why": "a check script: rerun that suite"
+  },
+  {
+   "match": "^demo/app/scripts/lesson_checks\\.mjs$",
+   "kind": "lesson_checks_script",
+   "level": 3,
+   "why": "the per-lesson checker: all mapped lessons"
+  },
+  {
+   "match": "^demo/app/scripts/pilot_checks\\.mjs$",
+   "kind": "reference",
+   "level": 2,
+   "why": "reference-lesson checks"
+  },
+  {
+   "match": "^demo/app/scripts/review_pack\\.mjs$",
+   "kind": "none",
+   "level": 0,
+   "why": "review-pack tool: not learner-facing (build a pack to check it)"
+  },
+  {
+   "match": "^demo/app/src/shell/lessonScript\\.mjs$",
+   "kind": "lesson_checks_script",
+   "level": 3,
+   "why": "lesson script (reviewer drawer and the checks' answer derivation)"
+  },
+  {
+   "match": "^demo/assets/images/",
+   "kind": "images",
+   "level": 3,
+   "why": "pictures and their manifest: picture-using suites and lessons"
+  },
+  {
+   "match": "^tools/short_answer_guard\\.ts$",
+   "kind": "guard",
+   "level": 3,
+   "why": "the preview short-answer guard: guard cases (validator) + guard browser checks"
+  },
+  {
+   "match": "^tools/(proposed_lc_extensions|validate_with_app)\\.ts$",
+   "kind": "checker",
+   "level": 1,
+   "why": "the contract checker: validators for every mapped chapter + reference"
+  },
+  {
+   "match": "^tools/(check_accepted_snapshot\\.sh|check_reference_lessons\\.sh|run_checks\\.mjs|test_impact\\.json)$",
+   "kind": "checker",
+   "level": 1,
+   "why": "test tooling: run the quick level to exercise it"
+  },
+  {
+   "match": "^00-project/accepted/",
+   "kind": "snapshots",
+   "level": 1,
+   "why": "accepted snapshots: snapshot checks"
+  },
+  {
+   "match": "^00-project/reference-lessons/",
+   "kind": "reference",
+   "level": 1,
+   "why": "reference lessons: reference checks"
+  },
+  {
+   "match": "^(00-project|levels/[^/]+/0[013]-|levels/[^/]+/99-|review-packs/).*",
+   "kind": "none",
+   "level": 0,
+   "why": "records, plans, documentation and packs: no runtime effect"
+  },
+  {
+   "match": "\\.md$",
+   "kind": "none",
+   "level": 0,
+   "why": "documentation"
+  },
+  {
+   "match": "^demo/(index\\.html|snapshot_manifest\\.json)$",
+   "kind": "none",
+   "level": 0,
+   "why": "build output (the preview version is recorded with every run)"
+  },
+  {
+   "match": "^demo/(app/src/(shell|player|messages|shims|generated)/|app/src/[^/]+$|app/scripts/lib/|build_preview\\.mjs|tools/)",
+   "kind": "global",
+   "level": 4,
+   "why": "shared shell, player, labels, navigation, progress, scoring or build: full regression"
+  }
+ ]
+}

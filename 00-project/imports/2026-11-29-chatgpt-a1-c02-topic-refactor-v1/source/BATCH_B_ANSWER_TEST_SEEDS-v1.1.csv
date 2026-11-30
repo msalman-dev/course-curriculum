@@ -1,0 +1,263 @@
+﻿screen_id,turn,input,expected,feedback
+A1-C02-L08-S06,,now,accept,Well done. Your answer matches the task.
+A1-C02-L08-S06,,الآن,reject_or_incomplete,Say it in English.
+A1-C02-L08-S06,,here,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L08-S06,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S07,,group,accept,Well done. Your answer matches the task.
+A1-C02-L08-S07,,مجموعة,reject_or_incomplete,Say it in English.
+A1-C02-L08-S07,,person,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L08-S07,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S09,,We're students.,correct_choice,Yes. Maya speaks for both.
+A1-C02-L08-S09,,I'm a student.,incorrect_choice,This is about Maya alone.
+A1-C02-L08-S09,,You're students.,incorrect_choice,This speaks to the group.
+A1-C02-L08-S10,,We're students.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S10,,We are students.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S10,,I am a student.,reject_or_incomplete,Speak for both of you.
+A1-C02-L08-S10,,We're a student.,reject_or_incomplete,Use students for two people.
+A1-C02-L08-S10,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S11,,We're from Japan.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S11,,We are from Japan.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S11,,I'm from Japan.,reject_or_incomplete,Speak for the group.
+A1-C02-L08-S11,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S13,,Are you students?,correct_order,Yes. Are you students?
+A1-C02-L08-S13,,students? you Are,incorrect_order,Check the word order and try again.
+A1-C02-L08-S14,,"Yes, we are.",correct_choice,Correct.
+A1-C02-L08-S14,,"Yes, we're.",incorrect_choice,Use the full short answer.
+A1-C02-L08-S14,,"Yes, you are.",incorrect_choice,Answer for your group.
+A1-C02-L08-S15,,"Yes, we are.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S15,,"Yes, we're.",reject_or_incomplete,"Use the full form: Yes, we are."
+A1-C02-L08-S15,,"Yes, I am.",reject_or_incomplete,Answer for your group.
+A1-C02-L08-S15,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S17,,"No, we aren't. We're students.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S17,,"No, we're students.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S17,,"No, we are not. We are students.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S17,,"No, we are students.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S17,,"No, we're not. We're students.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S17,,"No, we aren't.",reject_or_incomplete,Now give the correct role.
+A1-C02-L08-S17,,"No, I'm a student.",reject_or_incomplete,Speak for both.
+A1-C02-L08-S17,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S20,,Are we in Room A?,accept,Well done. Your answer matches the task.
+A1-C02-L08-S20,,Am I in Room A?,reject_or_incomplete,Ask for the whole group.
+A1-C02-L08-S20,,Are you in Room A?,reject_or_incomplete,Ask about your own group.
+A1-C02-L08-S20,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S21,,"No, you aren't. You're in Room B.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S21,,"No, you are not. You are in Room B.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S21,,"No, you're in Room B.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S21,,"No, you are in Room B.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S21,,"No, we aren't.",reject_or_incomplete,You are outside the group. Use you.
+A1-C02-L08-S21,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S22,,Teachers,incorrect_choice,Listen for students.
+A1-C02-L08-S22,,Students,correct_choice,Correct. Students.
+A1-C02-L08-S26,,Are you students?,accept,Well done. Your answer matches the task.
+A1-C02-L08-S26,,Are you a student?,reject_or_incomplete,"Ask both visitors, not one."
+A1-C02-L08-S26,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S27,,"No, we aren't.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S27,,"No, we are not.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S27,,"No, we're not.",accept,Well done. Your answer matches the task.
+A1-C02-L08-S27,,"No, I'm not.",reject_or_incomplete,Speak for both people.
+A1-C02-L08-S27,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S24,1,"No, we're students.",accept,Your response matches the task.
+A1-C02-L08-S24,1,"No, we aren't. We're students.",accept,Your response matches the task.
+A1-C02-L08-S24,1,"No, we are students.",accept,Your response matches the task.
+A1-C02-L08-S24,1,"No, we are not. We are students.",accept,Your response matches the task.
+A1-C02-L08-S24,1,"No, we're not. We're students.",accept,Your response matches the task.
+A1-C02-L08-S24,1,"No, we aren't.",reject_or_incomplete,Add the correct role.
+A1-C02-L08-S24,1,banana banana,reject,Check the facts and try again.
+A1-C02-L08-S24,2,"Yes, we are.",accept,Your response matches the task.
+A1-C02-L08-S24,2,"Yes, we are from Italy.",accept,Your response matches the task.
+A1-C02-L08-S24,2,"Yes, we're from Italy.",accept,Your response matches the task.
+A1-C02-L08-S24,2,"Yes, we're.",reject_or_incomplete,Use the full short answer.
+A1-C02-L08-S24,2,"Yes, I am.",reject_or_incomplete,Speak for the group.
+A1-C02-L08-S24,2,banana banana,reject,Check the facts and try again.
+A1-C02-L08-S24,3,Are we in Room A?,accept,Your response matches the task.
+A1-C02-L08-S24,3,Am I in Room A?,reject_or_incomplete,Ask for both of you.
+A1-C02-L08-S24,3,banana banana,reject,Check the facts and try again.
+A1-C02-L08-S24,4,"Nice to meet you, too.",accept,Your response matches the task.
+A1-C02-L08-S24,4,You too.,accept,Your response matches the task.
+A1-C02-L08-S24,4,Nice to meet you.,accept,Your response matches the task.
+A1-C02-L08-S24,4,banana banana,reject,Check the facts and try again.
+A1-C02-L07-S04,,nationality,accept,Well done. Your answer matches the task.
+A1-C02-L07-S04,,جنسية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S04,,country,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S04,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S08,,"[[""Egypt"", ""Egyptian""], [""Brazil"", ""Brazilian""], [""Japan"", ""Japanese""]]",complete_match,All pairs match.
+A1-C02-L07-S08,,"[[""Egypt"", ""Egyptian""], [""Egypt"", ""Egyptian""], [""Egypt"", ""Egyptian""]]",reject_duplicate_or_missing_pair,Try the unmatched pairs again.
+A1-C02-L07-S09,,Japanese,accept,Well done. Your answer matches the task.
+A1-C02-L07-S09,,ياباني / يابانية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S09,,Japan,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S09,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S10,,Brazilian,accept,Well done. Your answer matches the task.
+A1-C02-L07-S10,,برازيلي / برازيلية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S10,,Brazil,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S10,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S11,,Egyptian,accept,Well done. Your answer matches the task.
+A1-C02-L07-S11,,مصري / مصرية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S11,,Egypt,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S11,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S15,,"[[""China"", ""Chinese""], [""Italy"", ""Italian""], [""Australia"", ""Australian""]]",complete_match,All pairs match.
+A1-C02-L07-S15,,"[[""China"", ""Chinese""], [""China"", ""Chinese""], [""China"", ""Chinese""]]",reject_duplicate_or_missing_pair,Try the unmatched pairs again.
+A1-C02-L07-S16,,Australian,accept,Well done. Your answer matches the task.
+A1-C02-L07-S16,,أسترالي / أسترالية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S16,,Australia,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S16,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S17,,Italian,accept,Well done. Your answer matches the task.
+A1-C02-L07-S17,,إيطالي / إيطالية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S17,,Italy,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S17,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S18,,Chinese,accept,Well done. Your answer matches the task.
+A1-C02-L07-S18,,صيني / صينية,reject_or_incomplete,Say it in English.
+A1-C02-L07-S18,,China,reject_or_incomplete,Check the meaning and try again.
+A1-C02-L07-S18,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S19,,Japan,incorrect_choice,Japan is a country.
+A1-C02-L07-S19,,Japanese,correct_choice,Yes. Japanese is a nationality adjective.
+A1-C02-L07-S20,,I'm from China.,incorrect_choice,This gives a country of origin.
+A1-C02-L07-S20,,I'm Chinese.,correct_choice,Correct.
+A1-C02-L07-S22,,1 · Jap,incorrect_choice,Listen to the last part.
+A1-C02-L07-S22,,2 · a,incorrect_choice,Listen again.
+A1-C02-L07-S22,,3 · nese,correct_choice,Yes. The last syllable is stressed.
+A1-C02-L07-S23,,2,correct_choice,Yes. Two syllables.
+A1-C02-L07-S23,,3,incorrect_choice,Listen again: two beats.
+A1-C02-L07-S25,,Japan,accept,Well done. Your answer matches the task.
+A1-C02-L07-S25,,Japanese,reject_or_incomplete,"Say the country, not the nationality."
+A1-C02-L07-S25,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S26,,China,accept,Well done. Your answer matches the task.
+A1-C02-L07-S26,,Chinese,reject_or_incomplete,"Say the country, not the nationality."
+A1-C02-L07-S26,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S27,,Brazil,accept,Well done. Your answer matches the task.
+A1-C02-L07-S27,,Brazilian,reject_or_incomplete,"Say the country, not the nationality."
+A1-C02-L07-S27,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S29,,What nationality are you?,accept,Well done. Your answer matches the task.
+A1-C02-L07-S29,,Where are you from?,reject_or_incomplete,"Ask about nationality, not origin."
+A1-C02-L07-S29,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S30,,Egyptian,incorrect_choice,Egypt is her origin here.
+A1-C02-L07-S30,,Italian,correct_choice,Correct. She says Italian.
+A1-C02-L07-S30,,Japanese,incorrect_choice,Listen to the nationality.
+A1-C02-L07-S31,,I'm Chinese.,accept,Well done. Your answer matches the task.
+A1-C02-L07-S31,,I am Chinese.,accept,Well done. Your answer matches the task.
+A1-C02-L07-S31,,I'm from Chinese.,reject_or_incomplete,Nationality does not use from.
+A1-C02-L07-S31,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L07-S32,1,What nationality are you?,accept,Your response matches the task.
+A1-C02-L07-S32,1,Where are you from?,reject_or_incomplete,Ask about nationality.
+A1-C02-L07-S32,1,banana banana,reject,Check the facts and try again.
+A1-C02-L07-S32,2,I'm Brazilian.,accept,Your response matches the task.
+A1-C02-L07-S32,2,I am Brazilian.,accept,Your response matches the task.
+A1-C02-L07-S32,2,I'm Japanese.,reject_or_incomplete,Check the nationality field.
+A1-C02-L07-S32,2,I'm from Brazil.,reject_or_incomplete,"Give your nationality, not country."
+A1-C02-L07-S32,2,banana banana,reject,Check the facts and try again.
+A1-C02-L07-S32,3,I'm from Japan.,accept,Your response matches the task.
+A1-C02-L07-S32,3,I am from Japan.,accept,Your response matches the task.
+A1-C02-L07-S32,3,I'm from Brazil.,reject_or_incomplete,Check the country field.
+A1-C02-L07-S32,3,banana banana,reject,Check the facts and try again.
+A1-C02-L04-S03,,She is from Egypt.,correct_choice,Correct.
+A1-C02-L04-S03,,He is from Egypt.,incorrect_choice,Use the pronoun on Maya’s card.
+A1-C02-L04-S03,,I'm from Egypt.,incorrect_choice,You are talking about Maya.
+A1-C02-L04-S08,,She is from Egypt.,correct_order,Yes. She is from Egypt.
+A1-C02-L04-S08,,Egypt. from is She,incorrect_order,Check the word order and try again.
+A1-C02-L04-S10,,She's from Egypt.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S10,,She is from Egypt.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S10,,He's from Egypt.,reject_or_incomplete,Use she.
+A1-C02-L04-S10,,I'm from Egypt.,reject_or_incomplete,Talk about Maya.
+A1-C02-L04-S10,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L04-S11,,He's Brazilian.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S11,,He is Brazilian.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S11,,He's from Brazil.,reject_or_incomplete,Give the nationality.
+A1-C02-L04-S11,,She's Brazilian.,reject_or_incomplete,Use he.
+A1-C02-L04-S11,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L04-S25,,He's a teacher.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S25,,He is a teacher.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S25,,He's teacher.,reject_or_incomplete,Use a before teacher.
+A1-C02-L04-S25,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L09-S16,,This,incorrect_choice,Listen to the first word.
+A1-C02-L09-S16,,These,correct_choice,Correct. These.
+A1-C02-L09-S17,,"These are my friends, Leo and Mia.",correct_order,"Yes. These are my friends, Leo and Mia."
+A1-C02-L09-S17,,"Mia. and Leo friends, my are These",incorrect_order,Check the word order and try again.
+A1-C02-L09-S18,,"These are my friends, Leo and Mia.",accept,Well done. Your answer matches the task.
+A1-C02-L09-S18,,"These are my friends, Mia and Leo.",accept,Well done. Your answer matches the task.
+A1-C02-L09-S18,,This is Leo and Mia.,reject_or_incomplete,That is a natural introduction. Here practise These are.
+A1-C02-L09-S18,,"These are my friend, Leo and Mia.",reject_or_incomplete,Use friends for two people.
+A1-C02-L09-S18,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L09-S20,,They're students.,correct_choice,Correct.
+A1-C02-L09-S20,,We're students.,incorrect_choice,Maya is not in the group.
+A1-C02-L09-S20,,You're students.,incorrect_choice,"Maya is speaking to Alex, not the group."
+A1-C02-L09-S23,,They're from the UK.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S23,,They are from the UK.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S23,,They're from the United Kingdom.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S23,,They are from the United Kingdom.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S23,,They're from UK.,reject_or_incomplete,Use the before UK.
+A1-C02-L09-S23,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L09-S25,,They're teachers.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S25,,They are teachers.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S25,,They're a teacher.,reject_or_incomplete,Use teachers for more than one person.
+A1-C02-L09-S25,,banana banana,reject,Try again. Check the cue or the facts.
+A1-C02-L08-S18,,We aren't from Japan.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S18,,We're not from Japan.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S18,,We are not from Japan.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S18,,We're from Japan.,reject_or_incomplete,Use not to reject the information.
+A1-C02-L08-S23,,We're from China.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S23,,We are from China.,accept,Well done. Your answer matches the task.
+A1-C02-L08-S23,,I'm from China.,reject_or_incomplete,Write about the group.
+A1-C02-L04-S23,,Student,reject_or_incomplete,Listen for the role.
+A1-C02-L04-S23,,Teacher,accept,Correct.
+A1-C02-L04-S24,,Japanese,reject_or_incomplete,Check the nationality.
+A1-C02-L04-S24,,Chinese,accept,Correct.
+A1-C02-L04-S24,,Italian,reject_or_incomplete,Check the nationality.
+A1-C02-L04-S26,,She's Japanese.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S26,,She is Japanese.,accept,Well done. Your answer matches the task.
+A1-C02-L04-S26,,She's Japan.,reject_or_incomplete,Use the nationality adjective.
+A1-C02-L04-S28,1,She's Nora. She's a teacher.,accept,Your response matches the task.
+A1-C02-L04-S28,1,She is Nora. She is a teacher.,accept,Your response matches the task.
+A1-C02-L04-S28,1,She's a teacher. She's Nora.,accept,Your response matches the task.
+A1-C02-L04-S28,1,She is a teacher. She is Nora.,accept,Your response matches the task.
+A1-C02-L04-S28,1,This is Nora. She's a teacher.,accept,Your response matches the task.
+A1-C02-L04-S28,1,This is Nora. She is a teacher.,accept,Your response matches the task.
+A1-C02-L04-S28,1,She's Nora.,reject_or_incomplete,Add her role.
+A1-C02-L04-S28,2,She's from Italy. She's Australian.,accept,Your response matches the task.
+A1-C02-L04-S28,2,She is from Italy. She is Australian.,accept,Your response matches the task.
+A1-C02-L04-S28,2,She's Australian. She's from Italy.,accept,Your response matches the task.
+A1-C02-L04-S28,2,She is Australian. She is from Italy.,accept,Your response matches the task.
+A1-C02-L04-S28,2,She's Italian.,reject_or_incomplete,Check the stated nationality.
+A1-C02-L04-S28,3,He's Eli. He's a student.,accept,Your response matches the task.
+A1-C02-L04-S28,3,He is Eli. He is a student.,accept,Your response matches the task.
+A1-C02-L04-S28,3,He's a student. He's Eli.,accept,Your response matches the task.
+A1-C02-L04-S28,3,He is a student. He is Eli.,accept,Your response matches the task.
+A1-C02-L04-S28,3,This is Eli. He's a student.,accept,Your response matches the task.
+A1-C02-L04-S28,3,This is Eli. He is a student.,accept,Your response matches the task.
+A1-C02-L04-S28,3,He's Eli.,reject_or_incomplete,Add his role.
+A1-C02-L04-S28,4,He's from Egypt. He's Egyptian.,accept,Your response matches the task.
+A1-C02-L04-S28,4,He is from Egypt. He is Egyptian.,accept,Your response matches the task.
+A1-C02-L04-S28,4,He's Egyptian. He's from Egypt.,accept,Your response matches the task.
+A1-C02-L04-S28,4,He is Egyptian. He is from Egypt.,accept,Your response matches the task.
+A1-C02-L04-S28,4,He's from Egypt.,reject_or_incomplete,Add his nationality.
+A1-C02-L09-S31,,They're in Room B.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S31,,They are in Room B.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S31,,They're students.,reject_or_incomplete,Their roles are different. Give the shared room.
+A1-C02-L09-S31,,We're in Room B.,reject_or_incomplete,Talk about the other people.
+A1-C02-L09-S32,,Teachers,reject_or_incomplete,Listen to their role.
+A1-C02-L09-S32,,Students,accept,Correct. They are students.
+A1-C02-L09-S27,,They're students and they're in Room A.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They are students and they are in Room A.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They're in Room A and they're students.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They are in Room A and they are students.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They're students and in Room A.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They are students and in Room A.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They're in Room A and students.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They are in Room A and students.,accept,Well done. Your answer matches the task.
+A1-C02-L09-S27,,They're students.,reject_or_incomplete,Add the room with and.
+A1-C02-L09-S29,1,"These are my friends, Nora and Emma.",accept,Your response matches the task.
+A1-C02-L09-S29,1,"These are my friends, Emma and Nora.",accept,Your response matches the task.
+A1-C02-L09-S29,1,This is Nora and Emma.,accept,Your response matches the task.
+A1-C02-L09-S29,1,This is Emma and Nora.,accept,Your response matches the task.
+A1-C02-L09-S29,1,These are Nora and Emma.,accept,Your response matches the task.
+A1-C02-L09-S29,1,These are Emma and Nora.,accept,Your response matches the task.
+A1-C02-L09-S29,1,This is Nora.,reject_or_incomplete,Introduce both friends.
+A1-C02-L09-S29,2,They're teachers.,accept,Your response matches the task.
+A1-C02-L09-S29,2,They are teachers.,accept,Your response matches the task.
+A1-C02-L09-S29,2,We're teachers.,reject_or_incomplete,Talk about the two friends.
+A1-C02-L09-S29,3,They're in Room B.,accept,Your response matches the task.
+A1-C02-L09-S29,3,They are in Room B.,accept,Your response matches the task.
+A1-C02-L09-S29,3,They're in Room A.,reject_or_incomplete,Check the shared room on the cards.
+A1-C02-L09-S29,3,We're in Room B.,reject_or_incomplete,Talk about the two friends.
+A1-C02-L09-S29,4,She's Egyptian.,accept,Your response matches the task.
+A1-C02-L09-S29,4,She is Egyptian.,accept,Your response matches the task.
+A1-C02-L09-S29,4,Nora is Egyptian.,accept,Your response matches the task.
+A1-C02-L09-S29,4,They're Egyptian.,reject_or_incomplete,Only Nora has that nationality.

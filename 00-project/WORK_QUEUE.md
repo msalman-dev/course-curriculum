@@ -9,11 +9,20 @@ Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidat
 
 2a. **A1 Chapter 1: accepted (29 Nov 2026), final L02-S10 correction verified.** Snapshot `accepted/A1-C01-v1.0/`. Remaining: final artwork, audio verification, learner testing, production integration (all outside current scope). Keep it stable: run `tools/check_accepted_snapshot.sh 00-project/accepted/A1-C01-v1.0` and the regression suites after any shared-renderer change.
 
-2b. **A1 Chapter 2, Batch A (L02, L06, L03): accepted (29 Nov 2026).** The snapshot is `accepted/A1-C02-batch-a-v1.0/`; check it with `tools/check_accepted_snapshot.sh`.
-   - **Legacy L04/L05:** the positions (7, 13) are approved, but the content isn't and still awaits revision.
-   - **Chapter 2 Batch B (L08, L07, L04, L09): implemented 29 Nov, waiting for independent educational review** (`imports/2026-11-29-chatgpt-a1-c02-batch-b-design-v1/IMPLEMENTATION_REPORT.md`, four packs). Then apply the review. Don't start Batch C (or author later C02 lessons) before that and before ChatGPT's designs arrive.
-     - Reuse the approved capabilities where they fit, with no fixed screen sequence.
-     - After changes, run the validator with `tests/answer_tests_A1-C02.json`, `c02_checks.mjs`, `lesson_checks.mjs`, both snapshot checks and the reference checks.
+2b. **A1 Chapter 2.**
+   - **Batch A (L02, L06, L03): accepted.** The revised L02/L03 were accepted by the owner (29 Nov 2026) in `accepted/A1-C02-batch-a-v1.1/`; v1.0 stays as the record. Check both with `tools/check_accepted_snapshot.sh`.
+   - **Batch B (L08, L07, L04, L09): accepted** (owner, 30 Nov 2026), snapshot `accepted/A1-C02-batch-b-v1.0/`.
+   - **Batch C (L10, L11): implemented 30 Nov, waiting for independent review** (`imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/IMPLEMENTATION_REPORT.md`; full packs L10, L11). Then apply the review; snapshot the accepted lessons.
+     - Review points:
+       - the two-card board collapses the card just completed when the next turn moves to the other group;
+       - the choice practice cards use the text card (no Arabic heading);
+       - the dialogue practice cards are not shown.
+   - **Batch D (L12, L13, the checkpoint L05): don't author** until ChatGPT's designs arrive and the owner authorises them. Later C02 lessons and the checkpoint use only the revised core vocabulary and follow the character amendment (its recorded C02 variations wait for a focused pass).
+   - **Legacy L05 (checkpoint):** position 13 approved; content to be redesigned in Batch D. Its title still says "Where Are You From?"; it changes with the redesign.
+   - **Future UX refinements (recorded, not now):** a compact perspective layout and clearer multi-person fact cards (backlog 9h); board open-order questions and listening fill-in (9i).
+   - **Deferred (main app):** the Topic Explorer, generalised Topics and the Personalised Vocabulary Explorer (backlog). Not now.
+   - Reuse the approved capabilities where they fit, with no fixed screen sequence.
+   - **Testing:** follow `authoring/TESTING_POLICY.md`: `node tools/run_checks.mjs --changed <files>` picks the level. Use delta packs for focused corrections and full packs for new lessons and chapter acceptance.
 
 ## Next, after the owner's feedback on C04
 

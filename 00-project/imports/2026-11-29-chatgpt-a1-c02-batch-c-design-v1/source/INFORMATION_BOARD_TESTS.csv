@@ -1,0 +1,62 @@
+﻿screen,step,action,expected
+A1-C02-L10-S08,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",visitor.name is ?; no value disclosed
+A1-C02-L10-S08,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",visitor.country is ?; no value disclosed
+A1-C02-L10-S08,1,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L10-S08,1,matched question,partner reply displays then visitor.name becomes Hana; first try status retained
+A1-C02-L10-S08,1,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L10-S08,1,replay reply,same field remains; no duplicate evidence
+A1-C02-L10-S08,2,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L10-S08,2,matched question,partner reply displays then visitor.country becomes Italy; first try status retained
+A1-C02-L10-S08,2,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L10-S08,2,replay reply,same field remains; no duplicate evidence
+A1-C02-L10-S08,all,Arabic support off; 320px; keyboard; images off,required labels and known facts visible; active card usable; hidden values not in accessibility tree
+A1-C02-L10-S08,reset,start fresh practice,all original unknown fields reset; no stale hidden facts or prior response state
+A1-C02-L10-S21,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",v.name is ?; no value disclosed
+A1-C02-L10-S21,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",v.country is ?; no value disclosed
+A1-C02-L10-S21,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",v.role is ?; no value disclosed
+A1-C02-L10-S21,1,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L10-S21,1,matched question,partner reply displays then v.name becomes Adam; first try status retained
+A1-C02-L10-S21,1,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L10-S21,1,replay reply,same field remains; no duplicate evidence
+A1-C02-L10-S21,2,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L10-S21,2,matched question,partner reply displays then v.country becomes Egypt; first try status retained
+A1-C02-L10-S21,2,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L10-S21,2,replay reply,same field remains; no duplicate evidence
+A1-C02-L10-S21,3,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L10-S21,3,matched question,partner reply displays then v.role becomes Student; first try status retained
+A1-C02-L10-S21,3,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L10-S21,3,replay reply,same field remains; no duplicate evidence
+A1-C02-L10-S21,all,Arabic support off; 320px; keyboard; images off,required labels and known facts visible; active card usable; hidden values not in accessibility tree
+A1-C02-L10-S21,reset,start fresh practice,all original unknown fields reset; no stale hidden facts or prior response state
+A1-C02-L11-S17,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",a.names is ?; no value disclosed
+A1-C02-L11-S17,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",a.country is ?; no value disclosed
+A1-C02-L11-S17,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",b.role is ?; no value disclosed
+A1-C02-L11-S17,initial,"inspect visual, accessibility tree, prompt, transcript, hints, images",b.room is ?; no value disclosed
+A1-C02-L11-S17,1,enter turn,Active group a; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S17,1,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L11-S17,1,matched question,partner reply displays then a.names becomes Rami and Salma; first try status retained
+A1-C02-L11-S17,1,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L11-S17,1,replay reply,same field remains; no duplicate evidence
+A1-C02-L11-S17,2,enter turn,Active group a; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S17,2,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L11-S17,2,matched question,partner reply displays then a.country becomes Japan; first try status retained
+A1-C02-L11-S17,2,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L11-S17,2,replay reply,same field remains; no duplicate evidence
+A1-C02-L11-S17,3,enter turn,Active group b; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S17,3,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L11-S17,3,matched question,partner reply displays then b.role becomes Students; first try status retained
+A1-C02-L11-S17,3,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L11-S17,3,replay reply,same field remains; no duplicate evidence
+A1-C02-L11-S17,4,enter turn,Active group b; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S17,4,wrong question,field remains hidden; no partner reply; first miss recorded
+A1-C02-L11-S17,4,matched question,partner reply displays then b.room becomes Room B; first try status retained
+A1-C02-L11-S17,4,explicit model/skip,"field only revealed with authored reply; mark assisted/skipped, not correct"
+A1-C02-L11-S17,4,replay reply,same field remains; no duplicate evidence
+A1-C02-L11-S17,all,Arabic support off; 320px; keyboard; images off,required labels and known facts visible; active card usable; hidden values not in accessibility tree
+A1-C02-L11-S17,reset,start fresh practice,all original unknown fields reset; no stale hidden facts or prior response state
+A1-C02-L11-S18,1,enter turn,Active group a; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S18,2,enter turn,Active group a; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S18,3,enter turn,Active group b; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S18,4,enter turn,Active group b; visible facts unchanged; no automatic focus on incorrect input
+A1-C02-L11-S18,all,Arabic support off; 320px; keyboard; images off,required labels and known facts visible; active card usable; hidden values not in accessibility tree
+A1-C02-L11-S18,reset,start fresh practice,all original unknown fields reset; no stale hidden facts or prior response state

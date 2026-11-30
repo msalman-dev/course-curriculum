@@ -1,0 +1,15 @@
+# Information Board checker: a deliberately broken copy of L10 (scratchpad), to prove each rule fires.
+# Breaks: hidden name in the situation; hidden country in an earlier feedback; pronoun made unknown with a reveal 'Rome' the reply doesn't state; a bad active_card; S21 set read_only; S22 given a board without the Arabic meaning beside its role card.
+✔ a1_ch2_chapter.json  (0 errors, 16 warnings)
+✔ a1_ch2_lesson_10.json  (0 errors, 1 warnings)
+0 errors, 17 warnings
+error   A1-C02-L10-S08.turns[2].reveal: the reply "She's Hana." doesn't state "Rome" (a fact is revealed only by what the partner says)
+error   A1-C02-L10-S08.turns[3].learner.active_card: one of the board's card ids
+error   A1-C02-L10-S08: the hidden fact "Hana" (visitor.name) is shown before its reply, in situation
+error   A1-C02-L10-S08: the hidden fact "Italy" (visitor.country) is shown before its reply, in turns[1].learner.near_misses[0].feedback
+error   A1-C02-L10-S21.turns[2].reveal: a read-only board reveals nothing
+error   A1-C02-L10-S21.turns[4].reveal: a read-only board reveals nothing
+error   A1-C02-L10-S21.turns[6].reveal: a read-only board reveals nothing
+error   A1-C02-L10-S21.information_board: a read-only board has no unknown fields
+error   A1-C02-L10-S22: use the board's cards instead of a role card
+error   A1-C02-L10-S22.information_board.cards[0].fields[0].meaning: the label's required Arabic meaning

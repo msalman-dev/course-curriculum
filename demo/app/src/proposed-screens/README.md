@@ -332,12 +332,12 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 - **Speech:** the guard only sees the transcript, so a recogniser that writes "I'm" for a spoken "I am" would be rejected too.
 - **The app:** its matcher is unchanged (backlog 9f).
 
-## A1-C02 Batch B (29 Nov 2026, pending review): group perspective and practice cards
+## A1-C02 Batch B (29 Nov 2026, approved by the owner): group perspective and practice cards
 
 **`pattern_explorer` multi-participant perspective** (backward compatible: the two-person form above is unchanged and still used by L06-S21 and L03-S28). It is used when a perspective screen has more than two `participants`, `groups`, a list `addressee` or a `referent`:
 - **People:** 2–4 `participants`, each with optional fixed facts (up to 4; a fact `meaning` is required content).
 - **Groups:** `groups: [{id, members, facts?}]` draw an outlined box labelled "Group · مجموعة" with the members' names; group facts are only facts every member shares (the checker rejects a contradiction).
-- **Roles per model:** one `speaker`, one or more addressees (`addressee` as a list), and an optional `referent` (who the model is about). Each person carries text badges "Speaking" / "Listening" / "About" with their Arabic meanings (يتحدث / يستمع / المتحدث عنه) shown whatever the support setting; the speaker has a solid outline and the referent a dashed one, so nothing relies on colour.
+- **Roles per model:** one `speaker`, one or more addressees (`addressee` as a list), and an optional `referent` (who the model is about). Each person carries text badges "Speaking" / "Listening" / "About" with their Arabic meanings (يتحدث / يستمع / الحديث عن) shown whatever the support setting; the speaker has a solid outline and the referent a dashed one, so nothing relies on colour.
 - **Relation row:** speaker → listeners (arrow) and "About: Maya and Mia". Screen readers hear "Maya speaks to Alex about Maya and Mia".
 - **Unchanged:** authored lines with their own audio (no generated sentences), no autoplay, audio stops on switching, every view opened before Continue, nothing scored. At 320 px the group box spans the width with its members two by two; other people sit below.
 - **Checker:** participants unique and in the cast; members unique participants in one group at most; addressees non-empty participants, never the speaker; referent participants; every line by a participant; and, with a referent, the speaker's own lines agree with it (*we* → includes the speaker and someone else; *you* → the listeners; *they* → two or more others; *he/she* → one other; *I* → the speaker).
@@ -345,4 +345,18 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 
 **Role card heading:** `role.title` replaces "Your role" (e.g. "Practice card", with optional `localizations.ar.title` بطاقة تدريبية); `role` may also sit on `text_input`. All Batch B fact cards are headed "Practice card": the facts are assigned for that task, not the characters' biographies.
 
+**Future UX refinements (owner, 29 Nov 2026; recorded, not built):** a more compact perspective layout, and clearer multi-person fact cards (each person's or group's facts visibly together) for the upcoming information-gap lessons. No broad renderer redesign now; see `00-project/plans/ENGINE_IMPROVEMENTS_FOR_APP.md` 9h.
+
 **Short-answer guard:** unchanged code; it already covered *we're*. "Yes, we're." / "Yes we’re" / "Yes, we're. And you?" get "In a short answer, use the full form: Yes, we are."; "Yes, we're students." passes. *They're / he's / she's* bare answers are also rejected (unit cases only; their lessons come later).
+
+## A1-C02 Batch C (30 Nov 2026, approved by the owner): Information Board
+
+`guided_exchange.information_board` (`InformationBoard.tsx`, wired in `GuidedExchangePlus.tsx`), from ChatGPT's component contract (`00-project/imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/source/COMPONENT_CONTRACTS.json`). A scripted information gap, not an AI conversation.
+- **Cards:** 1–2 cards of 1–4 fields; each label carries its required Arabic meaning, shown whatever the support setting. Unknown fields show "?" (screen readers: "Not known yet").
+- **Reveal:** a field becomes known only when the partner reply that carries its `reveal` displays (`ScriptedConversationPlus` `onLine`). A wrong or wrong-intent answer plays no reply, so nothing is revealed and the current card does not move. Values are never rendered (text, attribute or accessible name) before their reply.
+- **Assisted:** after "Skip this line" the authored reply still plays; its fact is tagged "shown with help". The turn report keeps "skipped", and the screen is not recorded as right on the first try. Later tasks that need the fact still have it.
+- **Current group:** `active_card` on a learner turn (`onTurnStart`): that card is open, outlined and marked "Current" (text, plus `aria-current`); the other is a one-line toggle (`aria-expanded`) that opens without exposing hidden facts.
+- **Layout:** the board sticks under the lesson header, so the facts are in view at every learner turn (320×640 included). A polite live region announces each new fact once. Replaying a reply adds nothing.
+- **Read-only:** `mode: "read_only"`, every field known: a two-group list to check (L11-S18); the current group still follows the turns.
+- **State:** the board is the screen's own state, so a fresh run (or a new attempt) starts from the original unknown fields. A hidden `data-board-evidence` attribute exposes field states and turn outcomes (never values) for the checks.
+- **Limits:** the lesson data is in the page, so this is practice, not a secure test; the guided order is fixed (no free-order questions); runtime checks: `demo/app/scripts/c02c_checks.mjs`.

@@ -15,6 +15,14 @@
 //   node demo/app/scripts/review_pack.mjs B1-C04                a whole chapter
 //   options: --dark (dark theme), --out <dir> (default: review-packs at the curriculum root)
 //
+// Two modes (testing and review policy, owner 30 Nov 2026: 00-project/authoring/TESTING_POLICY.md):
+//   Full pack (default): every screen. For new lessons, major redesigns and final chapter acceptance.
+//   Delta pack: --delta S05,S12,S14 --baseline <baseline pack> [--attach <change list, fixtures, …>]
+//     for focused corrections to a reviewed lesson. Screenshots and PDF pages only for the listed screens
+//     (add "end" for the completion screen); the lesson JSON and Markdown are still complete. The pack goes
+//     to review-packs/<id>-delta(.zip) and names its baseline. When a shared-renderer change affects other
+//     screens' presentation, list those screens too.
+//
 // Build the preview first (node demo/build_preview.mjs) so the screenshots show current content.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,7 +38,13 @@ const ROOT = path.resolve(DEMO, '..');
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(name);
 const option = (name) => (args.indexOf(name) >= 0 ? args[args.indexOf(name) + 1] : null);
-const id = args.find((a, i) => !a.startsWith('--') && !['--out', '--attach'].includes(args[i - 1]));
+const id = args.find((a, i) => !a.startsWith('--') && !['--out', '--attach', '--delta', '--baseline'].includes(args[i - 1]));
+const DELTA = option('--delta') ? new Set(option('--delta').split(',').map((x) => x.trim()).filter(Boolean)) : null;
+const BASELINE = option('--baseline');
+if (DELTA && !BASELINE) {
+  console.log('A delta pack needs --baseline <the baseline pack it updates>.');
+  process.exit(1);
+}
 // --attach <file or folder> (repeatable): extra review material copied into the pack, e.g. validation
 // results, the implementation report, the lesson brief and QA record, wrong-answer screenshots.
 const attachments = args.filter((a, i) => args[i - 1] === '--attach').map((a) => path.resolve(a));
@@ -45,7 +59,8 @@ if (!found) {
   console.log(`No lesson or chapter "${id}" in levels/*/02-pilots/*/data.`);
   process.exit(1);
 }
-const OUT = path.join(path.resolve(option('--out') ?? path.join(ROOT, 'review-packs')), id);
+const OUT = path.join(path.resolve(option('--out') ?? path.join(ROOT, 'review-packs')), DELTA ? `${id}-delta` : id);
+const inDelta = (s) => !DELTA || DELTA.has(s.id.split('-').pop());
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 
@@ -74,6 +89,7 @@ const dataUri = (file) => `data:image/png;base64,${fs.readFileSync(file).toStrin
 async function pdfFor(browser, lesson, shots, file) {
   const screens = lesson.screens
     .map((s, i) => {
+      if (!inDelta(s)) return '';
       const own = shots.filter((x) => x.index === i);
       const images = own.map((x) => `<figure><img src="${dataUri(x.file)}"><figcaption>${esc(x.caption)}</figcaption></figure>`).join('');
       const first = shownWith(lesson, i);
@@ -97,7 +113,7 @@ async function pdfFor(browser, lesson, shots, file) {
     .text{flex:1;min-width:0} .text p{margin:0 0 5px} ul{margin:0 0 5px;padding-left:16px} li.sub{margin-left:14px;list-style:circle}
     code{font-size:10px;background:#f2f2f8;padding:0 3px;border-radius:3px} .missing{color:#a15c00}
   </style></head><body>
-    <div class="cover"><h1>${esc(lesson.id)} · ${esc(lesson.title)}</h1>${head}</div>
+    <div class="cover"><h1>${esc(lesson.id)} · ${esc(lesson.title)}${DELTA ? ' · delta' : ''}</h1>${DELTA ? `<p><b>Delta pack:</b> only the changed screens (${esc([...DELTA].join(', '))}). Every other screen is as in the baseline pack ${esc(BASELINE)}.</p>` : ''}${head}</div>
     ${screens}
     ${endShot ? `<section class="screen"><h2>End of lesson</h2><div class="row"><div class="shots"><figure><img src="${dataUri(endShot.file)}"><figcaption>completion screen</figcaption></figure></div></div></section>` : ''}
   </body></html>`;
@@ -122,19 +138,22 @@ for (const [n, lesson] of found.lessons.entries()) {
   await page.goto(`${url}#/${lesson.id}`);
   await wait(page, 600);
   const shots = [];
+  const lastDelta = DELTA ? Math.max(...lesson.screens.map((s, i) => (inDelta(s) ? i : -1))) : lesson.screens.length;
   const snap = async (index, label, caption) => {
+    if (DELTA && (typeof index === 'number' ? !inDelta(lesson.screens[index]) : !DELTA.has(index))) return;
     // Named by screen id (S07A, not position 8), so files match the ids reviewers use in their notes.
     const name = typeof index === 'number' ? lesson.screens[index].id.split('-').pop() : index;
     const file = path.join(shotDir, `${name}${label ? `-${label}` : ''}.png`);
     // Full page, with the sticky header and Continue bar put back in the flow for the capture, so
     // they don't land in the middle of a tall screen.
-    await page.addStyleTag({ content: 'header,footer{position:static!important}' }).then((tag) => tag.evaluate((el) => el.setAttribute('data-capture', '')));
+    await page.addStyleTag({ content: 'header,footer,[data-info-board]{position:static!important}' }).then((tag) => tag.evaluate((el) => el.setAttribute('data-capture', '')));
     await page.screenshot({ path: file, fullPage: true });
     await page.evaluate(() => document.querySelectorAll('style[data-capture]').forEach((el) => el.remove()));
     shots.push({ index, file, caption });
   };
   let stoppedAt = null;
   for (const [i, s] of lesson.screens.entries()) {
+    if (DELTA && i > lastDelta && !DELTA.has('end')) break; // a delta pack stops after its last changed screen
     if (shownWith(lesson, i)) continue; // on the same page as the first screen of its set
     try {
       const interactive = isInteractive(s);
@@ -159,7 +178,7 @@ for (const [n, lesson] of found.lessons.entries()) {
       break;
     }
   }
-  if (!stoppedAt) await snap('end', '', 'completion');
+  if (!stoppedAt && (!DELTA || DELTA.has('end'))) await snap('end', '', 'completion');
   await page.context().close();
   await pdfFor(browser, lesson, shots, path.join(dir, `${lesson.id}-review.pdf`));
   report.push({ lesson, shots: shots.length, stoppedAt, errors });
@@ -176,13 +195,13 @@ const promptFile = fs.readFileSync(path.join(AUTHORING, 'prompts/review_lesson.m
 const prompt = promptFile.split(/^---$/m)[1]?.trim() ?? promptFile;
 fs.writeFileSync(
   path.join(OUT, 'REVIEW_REQUEST.md'),
-  `# Please review ${scope}\n\nLevel: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => `${l.id}-review.pdf`).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md.\n\n${prompt}\n`
+  `# Please review ${scope}${DELTA ? ' (delta)' : ''}\n\n${DELTA ? `**Delta pack:** this updates the baseline pack ${BASELINE}. Review the changed screens ${[...DELTA].join(', ')} (screenshots and PDF pages here) against the change list and before/after comparisons in attached/. The other screens are unchanged and as in the baseline; the full lesson JSON and script are included for reference.\n\n` : ''}Level: CEFR ${level}.${found.chapter ? ` Chapter goal: ${found.chapter.can_do}` : ''}\nAttached: ${found.lessons.map((l) => `${l.id}-review.pdf`).join(', ')}, SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md, LESSON_QA_CHECKLIST.md.\n\n${prompt}\n`
 );
 for (const ref of ['SCREEN_TYPES.md', 'LESSON_FORMAT.md', 'standards-v2/CONTENT_AUTHORING_GUIDELINES_V2.md', 'standards-v2/LESSON_QA_CHECKLIST.md']) fs.copyFileSync(path.join(AUTHORING, ref), path.join(OUT, path.basename(ref)));
 const lines = report.map((r) => `- ${r.lesson.id} · ${r.lesson.title}: ${r.shots} screenshots${r.stoppedAt ? ` (stopped at ${r.stoppedAt}; later screens have text but no screenshots)` : ''}`);
 fs.writeFileSync(
   path.join(OUT, 'README.md'),
-  `# Review pack: ${id}\n\nMade ${new Date().toISOString().slice(0, 10)} from the built preview (snapshot in demo/snapshot_manifest.json).\n\n${lines.join('\n')}\n\nTo send to ChatGPT: upload the PDF(s) (they include the screenshots and the content), SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md and LESSON_QA_CHECKLIST.md, then paste REVIEW_REQUEST.md. The .md, .json and screens/ files are there if you want them.\n`
+  `# ${DELTA ? 'Delta review pack' : 'Review pack'}: ${id}\n\n${DELTA ? `Mode: delta. Changed screens: ${[...DELTA].join(', ')}. Baseline: ${BASELINE}.\n\n` : 'Mode: full (every screen).\n\n'}Made ${new Date().toISOString().slice(0, 10)} from the built preview (snapshot in demo/snapshot_manifest.json).\n\n${lines.join('\n')}\n\nTo send to ChatGPT: upload the PDF(s) (they include the screenshots and the content), SCREEN_TYPES.md, LESSON_FORMAT.md, CONTENT_AUTHORING_GUIDELINES_V2.md and LESSON_QA_CHECKLIST.md, then paste REVIEW_REQUEST.md. The .md, .json and screens/ files are there if you want them.\n`
 );
 
 for (const a of attachments) fs.cpSync(a, path.join(OUT, 'attached', path.basename(a)), { recursive: true });

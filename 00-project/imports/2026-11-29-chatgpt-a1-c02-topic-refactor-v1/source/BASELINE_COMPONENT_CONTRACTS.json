@@ -1,0 +1,36 @@
+{
+  "status": "proposed design adapter; actual documented pattern_explorer currently requires exactly two participants and scalar cast-id speaker/addressee. Extension necessary; do not assume supported.",
+  "group_perspective": {
+    "reuse": "pattern_explorer layout perspective",
+    "participants": "2–4 cast participants with stable id, name and fixed facts; distinct from character biographies",
+    "groups": "optional named member sets, member IDs unique and in participants; group facts only if shared",
+    "model": "2–4 authored models; speaker exactly one participant; addressee nonempty ordered set of participants not including speaker; referent nonempty ordered subset; for first-person plural includes speaker, second person refers to addressee(s), third person excludes speaker and addressee(s); explicit author-specified labels. Adapt to current contract with backwards-compatible extension, no dynamic generation.",
+    "rendering": "Display participants and group outline, text Speaker/Listener/About (localized support); highlight the referent separately from speaker; directional arrows to each addressee or group; distinguish roles using text/shape not colour alone; accessible label e.g. Maya speaks to Alex about Maya and Mia. At 320px use wrapping/stacked row, no horizontal scroll.",
+    "audio": "Every line authored; audio stops when switching; audio does not autoplay; if a response is voiced by someone other than active speaker label them correctly; no generated sentence substitution.",
+    "completion": "Every model visited, not scored; preserve replay and previous model selection.",
+    "cases": [
+      "L08 three people, member vs outsider addressing group",
+      "L08 room check: group asks host; host asks group",
+      "L04 speaker and listener separate from individual being described",
+      "L09 four participants with fixed group, member→outsider→third-person report",
+      "reject unknown participant, empty addressee, speaker as addressee, duplicate members, contradictory shared facts",
+      "existing two-person explorers unchanged"
+    ]
+  },
+  "pair_bank": {
+    "reuse": "language_card group set and matching; each card contains explicit country label and nationality target and required Arabic adjective meaning",
+    "fallback": "use a compact required country label in the existing card example/header with word meaning; country must not be hidden when optional support is off; do not add duplicate screen type",
+    "evidence": "matching only recognition; individual speaking cue recalls remain separate"
+  },
+  "pair_profile": {
+    "reuse": "profile presentation; show two named member rows with explicit facts; authored sentences below; if layout requires one fact key per line, attach shared statements to a Shared role / Shared nationality row, not to one individual. In mixed pair never generate group nationality."
+  },
+  "role_cards": {
+    "reuse": "role.facts and per-turn instruction; flatten nested data to readable rows, e.g. Nora — country / nationality / role; do not put full answers on card; use current instruction only",
+    "fact_scope": "new role card on each task; no leaking future info or model answers; assigned fictional facts not universal cast canon"
+  },
+  "guard": {
+    "reuse": "short_answer_guard.ts before normalization; extend we’re now; retain I’m and you’re cases. Do not teach third-person yes/no before L10/L11. Generalized he/she/they guard may be unit-tested if safe, not necessary to ship these four lessons.",
+    "limit": "typed/transcribed text only; cannot verify actual utterance; show retry/clarification if ASR may have altered contraction."
+  }
+}

@@ -1,0 +1,40 @@
+﻿screen_id,turn,input,expected,feedback
+A1-C02-L02-S35,,Egypt,reject_or_incomplete,Listen again. It is Japan.
+A1-C02-L02-S35,,Japan,accept,"Yes, Japan."
+A1-C02-L02-S35,,Italy,reject_or_incomplete,Listen again. It is Japan.
+A1-C02-L02-S36,,Japan,reject_or_incomplete,Japan is the country.
+A1-C02-L02-S36,,Osaka,accept,Yes. Osaka is the city.
+A1-C02-L02-S36,,Alex,reject_or_incomplete,Alex is the name.
+A1-C02-L02-S37,,I'm from Osaka.,accept,Well done! Check the capital letters and full stop.
+A1-C02-L02-S37,,I am from Osaka.,accept,Well done! Check the capital letters and full stop.
+A1-C02-L02-S37,,I'm from Japan.,reject_or_incomplete,That is the country. Use the city: Osaka.
+A1-C02-L02-S37,,Osaka,reject_or_incomplete,Use a full sentence.
+A1-C02-L02-S38,,I'm from Japan.,accept,Well done! Check the capital letters and full stop.
+A1-C02-L02-S38,,I am from Japan.,accept,Well done! Check the capital letters and full stop.
+A1-C02-L02-S38,,I'm from Osaka.,reject_or_incomplete,That is the city. Use the country: Japan.
+A1-C02-L02-S38,,Japan,reject_or_incomplete,Use a full sentence.
+A1-C02-L02-S39,1,(I'm|I am) from Rome. (And you|Where are you from)?,accept,
+A1-C02-L02-S39,1,(I'm|I am) from Rome.,reject_or_incomplete,Good! Now ask Leo the same question.
+A1-C02-L02-S39,1,(I'm|I am) from Italy. [(And you|Where are you from)?],reject_or_incomplete,Good country answer. Give your city this time.
+A1-C02-L02-S39,2,"Nice to meet you[, too] [Leo].",accept,
+A1-C02-L02-S39,2,You too.,accept,
+A1-C02-L02-S39,2,Nice to meet,reject_or_incomplete,Finish the expression: Nice to meet you.
+A1-C02-L03-S40,,Are you from Japan?,accept,Well done!
+A1-C02-L03-S40,,You are from Japan.,reject_or_incomplete,Make a question: Are you from Japan?
+A1-C02-L03-S40,,Are you Japan?,reject_or_incomplete,Add from before the country.
+A1-C02-L03-S24,,"Yes, I am.",reject_or_incomplete,The countries are different.
+A1-C02-L03-S24,,"No, I'm not.",accept,"Yes. You are from Italy, not Brazil."
+A1-C02-L03-S24,,"No, you aren't.",reject_or_incomplete,Use I to answer about yourself.
+A1-C02-L03-S36,1,"Yes, I am.",accept,
+A1-C02-L03-S36,1,"[Yes,] (That's|that is) right.",accept,
+A1-C02-L03-S36,1,"Yes, (I'm|I am) Mia.",accept,
+A1-C02-L03-S36,1,"No, (I'm|I am) not.",reject_or_incomplete,Check your name. It is Mia.
+A1-C02-L03-S36,2,"No[, (I'm|I am) not.] (I'm|I am) from Egypt.",accept,
+A1-C02-L03-S36,2,"No, (I'm|I am) not.",reject_or_incomplete,Good. Give the correct country.
+A1-C02-L03-S36,2,"Yes, I am.",reject_or_incomplete,Check your country: Egypt.
+A1-C02-L03-S36,3,[OK.] Are you a teacher?,accept,
+A1-C02-L03-S36,3,(You are|You're) a teacher.,reject_or_incomplete,Make a question with Are you.
+A1-C02-L03-S36,3,Are you teacher?,reject_or_incomplete,Use a before teacher.
+A1-C02-L03-S36,4,"Nice to meet you[, too] [Alex].",accept,
+A1-C02-L03-S36,4,You too.,accept,
+A1-C02-L03-S36,4,Nice to meet,reject_or_incomplete,Finish the expression: Nice to meet you.

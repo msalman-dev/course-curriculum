@@ -1,0 +1,25 @@
+{
+  "status": "proposed preview extension; not existing runtime contract; owner approval needed before use",
+  "name": "Information Board",
+  "base": "guided_exchange",
+  "reuse": ["current-turn instructions", "deterministic authored turns", "role fact styling", "existing hint/retry state", "speaker reveal where relevant"],
+  "not_in_scope": ["LLM", "free-order branching", "production persistence", "scoring", "Topics", "arbitrary slot inference"],
+  "design_fields": {
+    "information_board": {"cards": "1–2 cards; distinct local IDs; each has title and 1–4 fields with id, label, required_label_ar, initial_value (null means unknown)", "mode": "guided_order; read-only if no reveal actions"},
+    "learner_turn": {"active_card": "optional card ID, selected when turn begins", "reveal": "optional list of {card_id, field_id, value} associated with the authored partner reply", "before": "optional authored partner line before this learner turn"}
+  },
+  "states": ["unknown", "known_initial", "revealed_after_match", "revealed_with_assistance"],
+  "behavior": [
+    "Unknown renders ? or Not known yet with accessible label; never render the value anywhere in learner view before the corresponding reply.",
+    "A successful task-specific match triggers the authored partner reply; reveal precisely the mapped fields when that reply appears, not at screen start or before the answer.",
+    "Incorrect or wrong-intent input does not progress, reveal, or change the active group; show contextual feedback.",
+    "Explicit show-model/skip route may reveal only when the authored reply displays. Mark as assisted or skipped, never correct. If the existing skip does not show a reply, leave unknown and provide explicit assisted continuation before a later task depends on the value.",
+    "Keep all known and revealed facts visible or reachable at each turn. On small screens show active card, with a compact expandable other card and clear active group label. No horizontal scrolling or answer embedded in accessibility names.",
+    "First attempt and later assistance remain distinguishable. No board progress counts as language answer evidence; replay does not duplicate results. Reset on fresh practice; browser-session limitations documented.",
+    "Use the read-only mode for multi-card checking (L11-S18). No new hidden facts or update actions needed.",
+    "A future optional listening-based fill-in or open-order questions are separate experiences, not implied by this contract."
+  ],
+  "checker": ["unique card/field IDs", "valid active_card", "known field cannot be revealed again", "only null fields can be revealed", "all reveal values explicitly supported by corresponding authored reply", "no future answer in title, instructions, cue, visible image, caption, alt, speaker metadata or early hint", "required label Arabic survives support off", "later required facts must be available even after assisted continuation", "no scores on these screens", "no runtime dependency on Topics"],
+  "screen_usage": ["A1-C02-L10-S08", "A1-C02-L10-S21", "A1-C02-L11-S17", "A1-C02-L11-S18"],
+  "prototype_limit": "HTML demo simulates a fixed literal question route for visual review, not production matcher or audio; full implementation requires adapter and validation."
+}

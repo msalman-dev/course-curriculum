@@ -1,0 +1,1465 @@
+{
+ "schema_version": "lc-lesson/0.2",
+ "id": "A1-C02-L11",
+ "chapter_id": "A1-C02",
+ "position": 10,
+ "kind": "lesson",
+ "title": "Asking About a Group",
+ "learner_promise": "Ask about groups, check shared facts and report the right information.",
+ "micro_objective": "Ask about groups, confirm or correct plural third-person facts.",
+ "estimated_minutes": 18,
+ "support_range": [
+  "S0",
+  "S1"
+ ],
+ "target_language": {
+  "core": [
+   "Who are they?",
+   "Where are they from?",
+   "Are they [fact]?",
+   "Yes, they are.",
+   "No, they aren't.",
+   "They're not [fact].",
+   "They aren't [fact]."
+  ],
+  "exposure": []
+ },
+ "recycled_language": [
+  "L09 group description; L10 singular questions; L08 perspective."
+ ],
+ "completion": {
+  "title": "Nice work!",
+  "ability": "You practised asking about groups and checking their shared facts.",
+  "recap": [
+   "Who are they? / Where are they from?",
+   "Are they …? / Yes, they are.",
+   "No, they aren’t. / They’re not …",
+   "Ask about shared facts and correct the wrong information."
+  ],
+  "next_preview": "Next: understand people's introductions.",
+  "cta": "Continue"
+ },
+ "screens": [
+  {
+   "id": "A1-C02-L11-S01",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "eyebrow": "Chapter 2 · Lesson 10",
+   "title": "Asking About a Group",
+   "subtitle": "Ask about groups, check shared facts and report the right information.",
+   "image": null,
+   "localizations": {
+    "ar": {
+     "subtitle": "اسأل عن المجموعات وتحقّق من المعلومات المشتركة واذكر الصحيح منها."
+    }
+   }
+  },
+  {
+   "id": "A1-C02-L11-S02",
+   "type": "dialogue",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Two visitors",
+   "instruction": "Maya asks Alex about two people and their shared country.",
+   "image": null,
+   "lines": [
+    {
+     "speaker": "maya",
+     "text": "Who are they?",
+     "audio": {
+      "text": "Who are they?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "They're Ben and Ada.",
+     "audio": {
+      "text": "They're Ben and Ada.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Where are they from?",
+     "audio": {
+      "text": "Where are they from?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "They're from China.",
+     "audio": {
+      "text": "They're from China.",
+      "speaker": "alex"
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "instruction": "تسأل مايا عن شخصين وبلدهما المشترك."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): supported input; No individual nationality is inferred.; design practice card {\"Group\": \"A (two visitors)\"} not represented: a dialogue screen has no role card (the lines carry the facts)"
+  },
+  {
+   "id": "A1-C02-L11-S03",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "One person or a group",
+   "explanation": "For two or more people, use are they.",
+   "examples": [
+    {
+     "text": "Who is she?",
+     "audio": {
+      "text": "Who is she?",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "is she"
+     ]
+    },
+    {
+     "text": "Who are they?",
+     "audio": {
+      "text": "Who are they?",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "are they"
+     ]
+    },
+    {
+     "text": "Where is she from?",
+     "audio": {
+      "text": "Where is she from?",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "is she"
+     ]
+    },
+    {
+     "text": "Where are they from?",
+     "audio": {
+      "text": "Where are they from?",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "are they"
+     ]
+    }
+   ],
+   "image": null,
+   "layout": "pairs",
+   "localizations": {
+    "ar": {
+     "explanation": "عند السؤال عن شخصين أو أكثر نستخدم are they."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): explicit model, not answer evidence"
+  },
+  {
+   "id": "A1-C02-L11-S04",
+   "type": "pattern_explorer",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Same group, different questions",
+   "intro": null,
+   "note": "The group stays the same. Change who is speaking and who is listening.",
+   "image": null,
+   "layout": "perspective",
+   "participants": [
+    {
+     "speaker": "maya"
+    },
+    {
+     "speaker": "mia"
+    },
+    {
+     "speaker": "alex"
+    },
+    {
+     "speaker": "leo"
+    }
+   ],
+   "models": [
+    {
+     "id": "inside",
+     "facts": [],
+     "speaker": "maya",
+     "addressee": [
+      "alex"
+     ],
+     "referent": [
+      "maya",
+      "mia"
+     ],
+     "lines": [
+      {
+       "speaker": "maya",
+       "text": "Are we in Room B?",
+       "audio": {
+        "text": "Are we in Room B?",
+        "speaker": "maya"
+       }
+      }
+     ]
+    },
+    {
+     "id": "address",
+     "facts": [],
+     "speaker": "alex",
+     "addressee": [
+      "maya",
+      "mia"
+     ],
+     "referent": [
+      "maya",
+      "mia"
+     ],
+     "lines": [
+      {
+       "speaker": "alex",
+       "text": "Are you in Room B?",
+       "audio": {
+        "text": "Are you in Room B?",
+        "speaker": "alex"
+       }
+      }
+     ]
+    },
+    {
+     "id": "outside",
+     "facts": [],
+     "speaker": "leo",
+     "addressee": [
+      "alex"
+     ],
+     "referent": [
+      "maya",
+      "mia"
+     ],
+     "lines": [
+      {
+       "speaker": "leo",
+       "text": "Are they in Room B?",
+       "audio": {
+        "text": "Are they in Room B?",
+        "speaker": "leo"
+       }
+      }
+     ]
+    }
+   ],
+   "groups": [
+    {
+     "id": "g",
+     "members": [
+      "maya",
+      "mia"
+     ],
+     "facts": [
+      {
+       "label": "Room",
+       "value": "Room B",
+       "meaning": "الغرفة"
+      }
+     ]
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "note": "المجموعة نفسها، لكن السؤال يتغير حسب المتحدّث والمخاطَب."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): Batch B multi-participant perspective; exploration only; every view must be opened, nothing scored. Room assignment check; same two people and same room, three different perspectives. No redundant generic image."
+  },
+  {
+   "id": "A1-C02-L11-S05",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You want their names. Choose the question.",
+   "stimulus": {
+    "text": "Practice card\nGroup: B (two visitors)\nNames: ?"
+   },
+   "options": [
+    {
+     "text": "Who is he?",
+     "correct": false,
+     "feedback": "That asks about one person."
+    },
+    {
+     "text": "Who are they?",
+     "correct": true,
+     "feedback": "Correct. Ask about the group."
+    },
+    {
+     "text": "Where are they from?",
+     "correct": false,
+     "feedback": "That asks about origin."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "اسأل عن اسمي الزائرين."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): design title \"Ask about the group\" (a choice screen has no title field); the practice card is the documented short text card (stimulus.text)"
+  },
+  {
+   "id": "A1-C02-L11-S06",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Make the question.",
+   "mode": "words",
+   "items": [
+    "they",
+    "from?",
+    "Where",
+    "are"
+   ],
+   "correct_orders": [
+    [
+     "Where",
+     "are",
+     "they",
+     "from?"
+    ]
+   ],
+   "feedback_correct": "Well done.",
+   "feedback_incorrect": "Check the word order.",
+   "localizations": {
+    "ar": {
+     "prompt": "رتّب السؤال."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): design title \"Ask about their origin\" (a reorder screen has no title field); the question mark joins the last tile (documented tile convention); word order unchanged"
+  },
+  {
+   "id": "A1-C02-L11-S07",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Ask about their names",
+   "situation": null,
+   "partner": null,
+   "prompt": "Ask who the two visitors are.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "Who are they?"
+   ],
+   "near_misses": [
+    {
+     "pattern": "(Who is|Who's) he?",
+     "feedback": "Ask about both visitors."
+    },
+    {
+     "pattern": "Who is they?",
+     "feedback": "Use are with they."
+    },
+    {
+     "pattern": "Where are they from?",
+     "feedback": "Ask who they are."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Group",
+      "value": "Two visitors"
+     },
+     {
+      "label": "Names",
+      "value": "?"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "اسأل عن هوية الزائرين."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled production; typed fallback is not speaking"
+  },
+  {
+   "id": "A1-C02-L11-S08",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Check a group fact",
+   "explanation": "Put are before they. Use the full form in a positive short answer.",
+   "examples": [
+    {
+     "text": "They are students.",
+     "audio": {
+      "text": "They are students.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "They are"
+     ]
+    },
+    {
+     "text": "Are they students?",
+     "audio": {
+      "text": "Are they students?",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "Are they"
+     ]
+    },
+    {
+     "text": "Yes, they are.",
+     "audio": {
+      "text": "Yes, they are.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "they are"
+     ]
+    },
+    {
+     "text": "No, they aren't.",
+     "audio": {
+      "text": "No, they aren't.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "they aren't"
+     ]
+    }
+   ],
+   "image": null,
+   "layout": "pairs",
+   "localizations": {
+    "ar": {
+     "explanation": "تأتي are قبل they في السؤال. في الإجابة القصيرة المثبتة استخدم الصيغة الكاملة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): explicit model, not answer evidence"
+  },
+  {
+   "id": "A1-C02-L11-S09",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Are they teachers?",
+   "stimulus": {
+    "text": "Practice card\nGroup: Two visitors\nBoth roles: Teachers"
+   },
+   "options": [
+    {
+     "text": "Yes, they are.",
+     "correct": true,
+     "feedback": "Correct."
+    },
+    {
+     "text": "Yes, they're.",
+     "correct": false,
+     "feedback": "Use the full form: Yes, they are."
+    },
+    {
+     "text": "Yes, we are.",
+     "correct": false,
+     "feedback": "Talk about the other group."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "اختر الإجابة القصيرة المناسبة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): design title \"Choose the short answer\" (a choice screen has no title field); the practice card is the documented short text card (stimulus.text)"
+  },
+  {
+   "id": "A1-C02-L11-S10",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Say what is not right",
+   "explanation": "The two forms in each pair mean the same thing.",
+   "examples": [
+    {
+     "text": "They aren't teachers.",
+     "audio": {
+      "text": "They aren't teachers.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "aren't"
+     ]
+    },
+    {
+     "text": "They're not teachers.",
+     "audio": {
+      "text": "They're not teachers.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "'re not"
+     ]
+    },
+    {
+     "text": "They aren't in Room A.",
+     "audio": {
+      "text": "They aren't in Room A.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "aren't"
+     ]
+    },
+    {
+     "text": "They're not in Room A.",
+     "audio": {
+      "text": "They're not in Room A.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "'re not"
+     ]
+    }
+   ],
+   "image": null,
+   "layout": "pairs",
+   "localizations": {
+    "ar": {
+     "explanation": "الصيغتان المنفيتان في كل زوج لهما المعنى نفسه."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): explicit model, not answer evidence"
+  },
+  {
+   "id": "A1-C02-L11-S11",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Ask about their role",
+   "situation": null,
+   "partner": null,
+   "prompt": "Ask if the two visitors are teachers.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "Are they teachers?"
+   ],
+   "near_misses": [
+    {
+     "pattern": "Are they a teacher?",
+     "feedback": "Use teachers for two or more people."
+    },
+    {
+     "pattern": "Is they teachers?",
+     "feedback": "Use are with they."
+    },
+    {
+     "pattern": "(They're|They are) teachers.",
+     "feedback": "Make a question."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Group",
+      "value": "Two visitors"
+     },
+     {
+      "label": "Shared role",
+      "value": "?"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "اسأل هل الزائران معلّمان."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled production; typed fallback is not speaking"
+  },
+  {
+   "id": "A1-C02-L11-S12",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Check the room",
+   "situation": null,
+   "partner": null,
+   "prompt": "Are they in Room A? Give a short answer.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "Yes, they are."
+   ],
+   "near_misses": [
+    {
+     "pattern": "Yes, we are.",
+     "feedback": "Talk about the other group."
+    },
+    {
+     "pattern": "No, (they aren't|they're not|they are not).",
+     "feedback": "Check their room."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Group",
+      "value": "Two visitors"
+     },
+     {
+      "label": "Shared room",
+      "value": "Room A"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "أجب بإجابة قصيرة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled production; typed fallback is not speaking; preview short-answer guard (bare_affirmative_contraction_they): a bare contracted \"Yes, …'s / …'re.\" is rejected before matching"
+  },
+  {
+   "id": "A1-C02-L11-S13",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Correct the role",
+   "situation": null,
+   "partner": null,
+   "prompt": "Are they students? Give the correct role.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "No, (they aren't|they're not|they are not). (They're|They are) teachers.",
+    "No, (they're|they are) teachers."
+   ],
+   "near_misses": [
+    {
+     "pattern": "No, (they aren't|they're not|they are not).",
+     "feedback": "Add their correct role."
+    },
+    {
+     "pattern": "Yes, they are.",
+     "feedback": "Check their roles."
+    },
+    {
+     "pattern": "No, (we're|we are) teachers.",
+     "feedback": "Talk about the other group."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Group",
+      "value": "Two visitors"
+     },
+     {
+      "label": "Both roles",
+      "value": "Teachers"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "صحّح دور المجموعة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled production; typed fallback is not speaking"
+  },
+  {
+   "id": "A1-C02-L11-S14",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Write the correction",
+   "prompt": "Write a negative sentence about the wrong room.",
+   "stimulus": null,
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task. Now check it yourself: capital T, Room A, apostrophe if used, and full stop.",
+   "allow_retry": true,
+   "accepted": [
+    "(They aren't|They're not|They are not) in Room A."
+   ],
+   "near_misses": [
+    {
+     "pattern": "(They're|They are) in Room A.",
+     "feedback": "Say the room is not correct."
+    },
+    {
+     "pattern": "(We aren't|We're not|We are not) in Room A.",
+     "feedback": "Use they for the other group."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Group",
+      "value": "Two visitors"
+     },
+     {
+      "label": "Shared room",
+      "value": "Room B"
+     },
+     {
+      "label": "Wrong room",
+      "value": "Room A"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "اكتب جملة منفية عن الغرفة غير الصحيحة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): controlled writing. The matcher ignores case and punctuation: the learner checks them (the design's writing review is the self-check in the success message); no orthography claim."
+  },
+  {
+   "id": "A1-C02-L11-S15",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Which room are they in?",
+   "stimulus": {
+    "audio": {
+     "text": "They aren't in Room B. They're in Room A.",
+     "speaker": "maya"
+    }
+   },
+   "options": [
+    {
+     "text": "Room B",
+     "correct": false,
+     "feedback": "Room B is the wrong room."
+    },
+    {
+     "text": "Room A",
+     "correct": true,
+     "feedback": "Correct. They are in Room A."
+    }
+   ],
+   "transcript_after": true,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "استمع وحدّد الغرفة الصحيحة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): design title \"Listen: the right room\" (a choice screen has no title field); audio-first comprehension: no transcript or label before the first answer (the transcript is shown only after answering); audio-first comprehension; no transcript before first response; human-verified natural recording before release: the preview uses the browser voice, which nobody has checked; Single authored speaker. No room cue before answer."
+  },
+  {
+   "id": "A1-C02-L11-S16",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Which sentence is true about Group B?",
+   "stimulus": {
+    "text": "Group A: Dina and Layla. They are teachers. They are in Room A.\nGroup B: Karim is a teacher. Ali is a student. Karim is from Japan. Ali is from Italy. They are in Room B."
+   },
+   "options": [
+    {
+     "text": "They're teachers.",
+     "correct": false,
+     "feedback": "Group B has different roles."
+    },
+    {
+     "text": "They're in Room B.",
+     "correct": true,
+     "feedback": "Correct. Both are in Room B."
+    },
+    {
+     "text": "They're from Japan.",
+     "correct": false,
+     "feedback": "Group B has different countries."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "اقرأ بيانات المجموعتين واختر الجملة الصحيحة عن المجموعة B."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): design title \"Read two group cards\" (a choice screen has no title field); reading: the text stays on screen while answering; not translated before the answer; fresh reading, shared fact vs individual facts; text not translated before answer"
+  },
+  {
+   "id": "A1-C02-L11-S17",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Complete two group cards",
+   "situation": "Alex knows the two groups. Some facts are missing.",
+   "goal": "Ask about two groups to complete the missing information.",
+   "phrase_bank": [],
+   "turns": [
+    {
+     "speaker": "alex",
+     "text": "Hello.",
+     "audio": {
+      "text": "Hello.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "learner": {
+      "move": "group a: ask who the visitors are",
+      "required": true,
+      "accepted": [
+       "Who are they?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "(Who is|Who's) she?",
+        "feedback": "Ask about both people."
+       },
+       {
+        "pattern": "Who is they?",
+        "feedback": "Use are with they."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Group A: ask who the visitors are.",
+      "localizations": {
+       "ar": {
+        "instruction": "المجموعة A: اسأل عن هوية الزائرين."
+       }
+      },
+      "active_card": "a"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "They're Rami and Salma.",
+     "audio": {
+      "text": "They're Rami and Salma.",
+      "speaker": "alex"
+     },
+     "reveal": [
+      {
+       "card": "a",
+       "field": "names",
+       "value": "Rami and Salma"
+      }
+     ]
+    },
+    {
+     "learner": {
+      "move": "group a: ask about their shared country",
+      "required": true,
+      "accepted": [
+       "Where are they from?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "Where is they from?",
+        "feedback": "Use are with they."
+       },
+       {
+        "pattern": "Where are you from?",
+        "feedback": "Ask about the other group."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Group A: ask about their shared country.",
+      "localizations": {
+       "ar": {
+        "instruction": "المجموعة A: اسأل عن بلدهما المشترك."
+       }
+      },
+      "active_card": "a"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "They're from Japan.",
+     "audio": {
+      "text": "They're from Japan.",
+      "speaker": "alex"
+     },
+     "reveal": [
+      {
+       "card": "a",
+       "field": "country",
+       "value": "Japan"
+      }
+     ]
+    },
+    {
+     "speaker": "alex",
+     "text": "Group B.",
+     "audio": {
+      "text": "Group B.",
+      "speaker": "alex"
+     }
+    },
+    {
+     "learner": {
+      "move": "group b: ask if the visitors are teachers",
+      "required": true,
+      "accepted": [
+       "Are they teachers?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "Are they a teacher?",
+        "feedback": "Use teachers for the two visitors."
+       },
+       {
+        "pattern": "Are you teachers?",
+        "feedback": "Ask about Group B, not Alex."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Group B: ask if the visitors are teachers.",
+      "localizations": {
+       "ar": {
+        "instruction": "المجموعة B: اسأل هل الزائران معلّمان."
+       }
+      },
+      "active_card": "b"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "No, they aren't. They're students.",
+     "audio": {
+      "text": "No, they aren't. They're students.",
+      "speaker": "alex"
+     },
+     "reveal": [
+      {
+       "card": "b",
+       "field": "role",
+       "value": "Students"
+      }
+     ]
+    },
+    {
+     "learner": {
+      "move": "group b: check if they are in room b",
+      "required": true,
+      "accepted": [
+       "Are they in Room B?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "Are they in Room A?",
+        "feedback": "That is a possible question. For this turn, check Room B."
+       },
+       {
+        "pattern": "Is they in Room B?",
+        "feedback": "Use are with they."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Group B: check if they are in Room B.",
+      "localizations": {
+       "ar": {
+        "instruction": "المجموعة B: تحقّق هل هما في الغرفة B."
+       }
+      },
+      "active_card": "b"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Yes, they are. They're in Room B.",
+     "audio": {
+      "text": "Yes, they are. They're in Room B.",
+      "speaker": "alex"
+     },
+     "reveal": [
+      {
+       "card": "b",
+       "field": "room",
+       "value": "Room B"
+      }
+     ]
+    }
+   ],
+   "feedback_success": "You reached the end of the practice.",
+   "text_fallback": true,
+   "allow_retry": true,
+   "information_board": {
+    "mode": "guided_order",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Group A",
+      "fields": [
+       {
+        "id": "names",
+        "label": "Names",
+        "meaning": "الأسماء",
+        "value": null
+       },
+       {
+        "id": "country",
+        "label": "Country (both)",
+        "meaning": "البلد المشترك",
+        "value": null
+       },
+       {
+        "id": "role",
+        "label": "Role (both)",
+        "meaning": "الدور المشترك",
+        "value": "Teachers"
+       }
+      ]
+     },
+     {
+      "id": "b",
+      "title": "Group B",
+      "fields": [
+       {
+        "id": "names",
+        "label": "Names",
+        "meaning": "الأسماء",
+        "value": "Hadi and Rima"
+       },
+       {
+        "id": "role",
+        "label": "Role (both)",
+        "meaning": "الدور المشترك",
+        "value": null
+       },
+       {
+        "id": "room",
+        "label": "Room (both)",
+        "meaning": "الغرفة المشتركة",
+        "value": null
+       }
+      ]
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "goal": "اسأل عن المجموعتين وأكمل البطاقتين."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): fixed-intent scripted role-play; record first attempt, assistance and skips separately. After explicit skip/show model, reveal as assisted only; never mark required move correct. If skip does not show model/reply, do not reveal. Focus indicator identifies current group; no automatic switching on wrong question. On small screen collapse inactive card to summary; allow view without exposing hidden facts. The end message is neutral, so it stays true after a skipped line."
+  },
+  {
+   "id": "A1-C02-L11-S18",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Fix the group list",
+   "situation": "A new fictional practice list. Maya is checking both groups.",
+   "goal": "Answer about the two groups. Correct any wrong facts.",
+   "phrase_bank": [],
+   "turns": [
+    {
+     "speaker": "maya",
+     "text": "Group A. Are they teachers?",
+     "audio": {
+      "text": "Group A. Are they teachers?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "answer about group a. give the correct role if needed",
+      "required": true,
+      "accepted": [
+       "No, (they aren't|they're not|they are not). (They're|They are) students.",
+       "No, (they're|they are) students."
+      ],
+      "near_misses": [
+       {
+        "pattern": "No, (they aren't|they're not|they are not).",
+        "feedback": "Add the correct role."
+       },
+       {
+        "pattern": "Yes, they are.",
+        "feedback": "Check Group A, not Group B."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Answer about Group A. Give the correct role if needed.",
+      "localizations": {
+       "ar": {
+        "instruction": "أجب عن المجموعة A وصحّح الدور إن لزم."
+       }
+      },
+      "active_card": "a"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Are they from China?",
+     "audio": {
+      "text": "Are they from China?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "answer about group a with a short answer",
+      "required": true,
+      "accepted": [
+       "Yes, they are."
+      ],
+      "near_misses": [
+       {
+        "pattern": "No, (they aren't|they're not|they are not).",
+        "feedback": "Check Group A’s country."
+       },
+       {
+        "pattern": "Yes, we are.",
+        "feedback": "Talk about Group A."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Answer about Group A with a short answer.",
+      "localizations": {
+       "ar": {
+        "instruction": "أجب بإجابة قصيرة عن المجموعة A."
+       }
+      },
+      "active_card": "a"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Group B. Are they in Room A?",
+     "audio": {
+      "text": "Group B. Are they in Room A?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "answer about group b. give the correct room if needed",
+      "required": true,
+      "accepted": [
+       "No, (they aren't|they're not|they are not). (They're|They are) in Room B.",
+       "No, (they're|they are) in Room B."
+      ],
+      "near_misses": [
+       {
+        "pattern": "No, (they aren't|they're not|they are not).",
+        "feedback": "Add the correct room."
+       },
+       {
+        "pattern": "Yes, they are.",
+        "feedback": "Check Group B, not Group A."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Answer about Group B. Give the correct room if needed.",
+      "localizations": {
+       "ar": {
+        "instruction": "أجب عن المجموعة B وصحّح الغرفة إن لزم."
+       }
+      },
+      "active_card": "b"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Who are they?",
+     "audio": {
+      "text": "Who are they?",
+      "speaker": "maya"
+     }
+    },
+    {
+     "learner": {
+      "move": "give the two names",
+      "required": true,
+      "accepted": [
+       "(They're|They are) (Yusuf and Sami|Sami and Yusuf)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(He's|He is) Yusuf.",
+        "feedback": "Give both names."
+       },
+       {
+        "pattern": "(They're|They are) Rana and Noor.",
+        "feedback": "Check Group B."
+       }
+      ],
+      "feedback_no_match": "Check the information and try again.",
+      "instruction": "Give the two names.",
+      "localizations": {
+       "ar": {
+        "instruction": "اذكر الاسمين."
+       }
+      },
+      "active_card": "b"
+     }
+    },
+    {
+     "speaker": "maya",
+     "text": "Thanks. See you later.",
+     "audio": {
+      "text": "Thanks. See you later.",
+      "speaker": "maya"
+     }
+    }
+   ],
+   "feedback_success": "You reached the end of the practice.",
+   "text_fallback": true,
+   "allow_retry": true,
+   "information_board": {
+    "mode": "read_only",
+    "cards": [
+     {
+      "id": "a",
+      "title": "Group A",
+      "fields": [
+       {
+        "id": "names",
+        "label": "Names",
+        "meaning": "الأسماء",
+        "value": "Rana and Noor"
+       },
+       {
+        "id": "role",
+        "label": "Role (both)",
+        "meaning": "الدور المشترك",
+        "value": "Students"
+       },
+       {
+        "id": "country",
+        "label": "Country (both)",
+        "meaning": "البلد المشترك",
+        "value": "China"
+       },
+       {
+        "id": "room",
+        "label": "Room (both)",
+        "meaning": "الغرفة المشتركة",
+        "value": "Room A"
+       }
+      ]
+     },
+     {
+      "id": "b",
+      "title": "Group B",
+      "fields": [
+       {
+        "id": "names",
+        "label": "Names",
+        "meaning": "الأسماء",
+        "value": "Yusuf and Sami"
+       },
+       {
+        "id": "role",
+        "label": "Role (both)",
+        "meaning": "الدور المشترك",
+        "value": "Teachers"
+       },
+       {
+        "id": "room",
+        "label": "Room (both)",
+        "meaning": "الغرفة المشتركة",
+        "value": "Room B"
+       }
+      ]
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "goal": "تحقّق من القائمة وصحّح البيانات."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): fixed-intent scripted role-play; record first attempt, assistance and skips separately. After explicit skip/show model, reveal as assisted only; never mark required move correct. If skip does not show model/reply, do not reveal. New task-local fictional facts; distinct from previous cards; ideally use different names between adjacent tasks (see final validation). No reveals here; same board layout in read-only fact mode. The end message is neutral, so it stays true after a skipped line."
+  },
+  {
+   "id": "A1-C02-L11-S19",
+   "type": "speaking",
+   "activity_type": "AT-28",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Report the shared fact",
+   "situation": null,
+   "partner": null,
+   "prompt": "Tell Alex which room both visitors are in.",
+   "support": null,
+   "secondary_text": null,
+   "feedback_success": "Well done. Your answer matches the task.",
+   "allow_retry": true,
+   "text_fallback": true,
+   "accepted": [
+    "(They're|They are) in Room B."
+   ],
+   "near_misses": [
+    {
+     "pattern": "(They're|They are) students.",
+     "feedback": "Only one visitor is a student."
+    },
+    {
+     "pattern": "(They're|They are) teachers.",
+     "feedback": "Only one visitor is a teacher."
+    },
+    {
+     "pattern": "(They're|They are) in Room A.",
+     "feedback": "Check the room."
+    }
+   ],
+   "feedback_no_match": "Check the information and try again.",
+   "role": {
+    "title": "Practice card",
+    "localizations": {
+     "ar": {
+      "title": "بطاقة تدريبية"
+     }
+    },
+    "facts": [
+     {
+      "label": "Visitor A",
+      "value": "Student · Room B"
+     },
+     {
+      "label": "Visitor B",
+      "value": "Teacher · Room B"
+     }
+    ]
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "اذكر الغرفة المشتركة."
+    }
+   },
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): fresh shared-fact production; no false group generalisation; typed fallback is not speaking"
+  },
+  {
+   "id": "A1-C02-L11-S20",
+   "type": "recap",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "What you can do",
+   "items": [
+    "Who are they? / Where are they from?",
+    "Are they …? / Yes, they are.",
+    "No, they aren’t. / They’re not …",
+    "Ask about shared facts and correct the wrong information."
+   ],
+   "authoring_note": "A1-C02 Batch C (design v1.0, owner authorisation 30 Nov 2026): self-review only"
+  }
+ ]
+}

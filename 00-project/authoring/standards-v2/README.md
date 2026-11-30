@@ -7,6 +7,8 @@ Adopted by the owner on 28 Nov 2026 as the educational standard for LanguaCinema
 | [CONTENT_AUTHORING_GUIDELINES_V2.md](CONTENT_AUTHORING_GUIDELINES_V2.md) | **The educational standard:** learning contract, language ownership, rhythm, vocabulary, grammar, skills, support language, feedback, assessment, quality gates. |
 | [LESSON_BRIEF_TEMPLATE.md](LESSON_BRIEF_TEMPLATE.md) | Filled in for each lesson **before** its JSON: scope, language ownership, activity sequence, answer-test matrix. |
 | [LESSON_QA_CHECKLIST.md](LESSON_QA_CHECKLIST.md) | Lesson and chapter acceptance: PASS / FAIL / NOT APPLICABLE / DEFERRED for each check. |
+| [AMENDMENT-2026-11-29-VOCABULARY-SCOPE.md](AMENDMENT-2026-11-29-VOCABULARY-SCOPE.md) | **Owner amendment (29 Nov 2026):** core vs supporting vs recognition vs optional topic vocabulary; no word lists for their own sake; optional topic words never prerequisites. Wins over the guidelines where they differ. |
+| [AMENDMENT-2026-11-29-CHARACTER-CONSISTENCY.md](AMENDMENT-2026-11-29-CHARACTER-CONSISTENCY.md) | **Owner amendment (29 Nov 2026):** recurring characters (consistent facts) vs fictional practice characters (may vary, not confusingly) vs learner-assigned roles; known A1-C02 variations recorded, not rewritten. Wins over the guidelines where they differ. |
 | [SOURCE_REGISTER.json](SOURCE_REGISTER.json) | The sources ChatGPT used and their hashes (see the import record for how they map to the files here). |
 
 ## Which document decides what
@@ -47,5 +49,7 @@ Everything else on the checklist needs a person who plays and reads the lesson. 
 | Valid alternatives accepted; near misses distinct; feedback models accepted | Answer tests (`--tests`), plus the validator's "never shown" near-miss warning and its bold-model check. The tests are only as good as the cases written |
 | Stable ids | Validator (id format); drift check for the reference lessons only |
 | Preview states: groups, role card, matching, support on/off, wrong answers and retries | `demo/app/scripts/lesson_checks.mjs <ids> --tests <file> --shots <dir>` for any lesson; `pilot_checks.mjs` for the reference lessons |
+
+**When the checks run** (owner, 30 Nov 2026): the testing policy, `../TESTING_POLICY.md`, sets four levels chosen by the change, parallel runs, one complete regression on the final candidate and full regression as the acceptance gate. It changes when a check runs, never what an item requires.
 
 Not checked by any tool: learner text free of system words; teaching before use; level suitability; originality; feedback quality; transcripts hidden where audio is required (partly: `transcript_after` is a field, not a check); recap wording.

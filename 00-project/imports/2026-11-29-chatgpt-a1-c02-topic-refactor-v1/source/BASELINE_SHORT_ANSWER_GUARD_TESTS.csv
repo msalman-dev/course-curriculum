@@ -1,0 +1,14 @@
+﻿input,expected,scope,feedback
+"Yes, we're.",guard_reject,affirmative short answer,"Use the full form: Yes, we are."
+Yes we’re,guard_reject,affirmative short answer,"Use the full form: Yes, we are."
+"Yes, we're. And you?",guard_reject,affirmative short answer,"Use the full form: Yes, we are."
+"Yes, we are.",guard_pass,guard only; normal matcher still checks facts,
+"Yes, we're students.",guard_pass,guard only; normal matcher still checks facts,
+"Yes, you're.",guard_reject,affirmative short answer,"Use the full form: Yes, you are."
+Yes you’re,guard_reject,affirmative short answer,"Use the full form: Yes, you are."
+"Yes, you're. And you?",guard_reject,affirmative short answer,"Use the full form: Yes, you are."
+"Yes, you are.",guard_pass,guard only; normal matcher still checks facts,
+"Yes, you're a teacher.",guard_pass,guard only; normal matcher still checks facts,
+"Yes, they're.",future guard_reject,defer to L10/L11 question ownership; not required for Batch B,"Use the full form: Yes, they are."
+"Yes, he's.",future guard_reject,defer to L10/L11 question ownership; not required for Batch B,"Use the full form: Yes, he is."
+"Yes, she's.",future guard_reject,defer to L10/L11 question ownership; not required for Batch B,"Use the full form: Yes, she is."

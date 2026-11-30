@@ -1,0 +1,134 @@
+{
+ "date": "2026-11-29T22:13:46.663Z",
+ "level": 2,
+ "level_needed": 2,
+ "workers": 2,
+ "changed": [
+  [
+   "levels/a1/02-pilots/ch02-where-are-you-from/data/a1_ch2_lesson_08.json",
+   2,
+   "lesson content: validator + that lesson's checks"
+  ],
+  [
+   "levels/a1/02-pilots/ch02-where-are-you-from/data/a1_ch2_chapter.json",
+   1,
+   "chapter metadata: validator (fields, lesson list)"
+  ],
+  [
+   "demo/app/scripts/c02b_checks.mjs",
+   2,
+   "a check script: rerun that suite"
+  ]
+ ],
+ "chapters": [
+  "A1-C02"
+ ],
+ "lessons": [
+  "A1-C02-L08"
+ ],
+ "components": [],
+ "version": {
+  "git_head": "db0cad9",
+  "uncommitted_files": 392,
+  "preview": {
+   "index_html_sha256": "43c168861b6410ae",
+   "built": "2026-11-29T22:00:00.278Z",
+   "snapshot_generated": "2026-11-29",
+   "stale": false
+  },
+  "content": {
+   "A1-C01": {
+    "data": "7b1f873634b8100e",
+    "tests": "634fbd677495ba78"
+   },
+   "A1-C02": {
+    "data": "16ae925b5ee0c3a3",
+    "tests": "36f04f5187dbae0f"
+   }
+  }
+ },
+ "results": {
+  "snapshot_A1-C01-v1.0": {
+   "why": "Level 1: accepted snapshot fingerprints and live-file comparison",
+   "first": {
+    "exit": 0,
+    "seconds": 0,
+    "summary": "same     a1_ch1_lesson_06.json | same     a1_ch1_lesson_07.json",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/snapshot_A1-C01-v1.0.txt"
+   },
+   "status": "pass"
+  },
+  "snapshot_A1-C02-batch-a-v1.0": {
+   "why": "Level 1: accepted snapshot fingerprints and live-file comparison",
+   "first": {
+    "exit": 0,
+    "seconds": 0,
+    "summary": "same     a1_ch2_lesson_06.json | == accepted answer cases (accepted_cases_A1-C02-batch-a.json): 52 entries, same; 12 REVISED with their lessons (superseded by A1-C02-batch-a-v1.1)",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/snapshot_A1-C02-batch-a-v1.0.txt"
+   },
+   "status": "pass"
+  },
+  "snapshot_A1-C02-batch-a-v1.1": {
+   "why": "Level 1: accepted snapshot fingerprints and live-file comparison",
+   "first": {
+    "exit": 0,
+    "seconds": 0,
+    "summary": "same     a1_ch2_lesson_06.json | == accepted answer cases (accepted_cases_A1-C02-batch-a.json): 45 entries, same",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/snapshot_A1-C02-batch-a-v1.1.txt"
+   },
+   "status": "pass"
+  },
+  "validator_A1-C02": {
+   "why": "Level 1: app validator, proposed-contract checker, app-matcher answer cases and preview guard cases",
+   "first": {
+    "exit": 0,
+    "seconds": 4,
+    "summary": "0 errors, 11 warnings | Proposed screens and answer tests: clean",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/validator_A1-C02.txt"
+   },
+   "status": "pass"
+  },
+  "lesson_checks_A1-C02": {
+   "why": "Level 2: the affected lessons",
+   "first": {
+    "exit": 0,
+    "seconds": 97,
+    "summary": "✔ A1-C02-L08 no page errors (wrong first) | All checks passed",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/lesson_checks_A1-C02.txt"
+   },
+   "status": "pass"
+  },
+  "c02b_checks": {
+   "why": "Level 2: suite of a changed component or script (script)",
+   "first": {
+    "exit": 0,
+    "seconds": 826,
+    "summary": "577/577 C02 Batch B checks passed",
+    "file": "00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/validation-L08-fix/c02b_checks.txt"
+   },
+   "status": "pass"
+  }
+ },
+ "not_run": [
+  [
+   "lx_checks",
+   "not affected by this change set (LX capabilities in A1-C01 (scene sequence, explorer, cue images, three-speaker dialogue, speaker reveal, 320 px, audio navigation))"
+  ],
+  [
+   "checkpoint_checks",
+   "not affected by this change set (checkpoint scoring, single attempts, skips, practice retries, role visibility (A1-C01-L04))"
+  ],
+  [
+   "c02_checks",
+   "not affected by this change set (A1-C02 Batch A (L02, L06, L03): explorer layouts, per-turn instructions, short-answer guard, topic policy)"
+  ],
+  [
+   "validator_A1-C01",
+   "chapter not affected"
+  ],
+  [
+   "reference_lessons",
+   "reference lessons not affected below Level 3"
+  ]
+ ]
+}

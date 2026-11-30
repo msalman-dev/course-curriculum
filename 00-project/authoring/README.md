@@ -8,6 +8,7 @@
 | `00-project/reference-lessons/` | Reference lessons v1.0 (frozen): examples of implementation quality, not a screen sequence to copy. |
 | `course-maps/<LEVEL>_COURSE_MAP.md` | What each chapter and lesson actually teaches, generated from the lesson files: `python3 tools/build_course_map.py A1 A2 B1`. Send it with the level's syllabus so ChatGPT knows what learners already know. |
 | Level syllabus | A1: `levels/a1/00-canonical/a1_canonical_syllabus_v1_locked.md` (the full plan: scope, progression, chapter goals). B1: `levels/b1/01-curriculum-development/en_b1_syllabus_and_lesson_outlines_v0.4.md`. |
+| [TESTING_POLICY.md](TESTING_POLICY.md) | **Testing and review-pack policy** (owner, 30 Nov 2026): four test levels chosen by the change (`tools/run_checks.mjs`, `tools/test_impact.json`), parallel runs with recorded retries, one complete regression on the final candidate, full vs delta review packs. |
 | [prompts/create_lesson.md](prompts/create_lesson.md) | Prompt for ChatGPT to write a new lesson. |
 | [prompts/review_lesson.md](prompts/review_lesson.md) | Prompt for ChatGPT to review a lesson or chapter (and propose new screen types if needed). |
 | [prompts/revise_lesson.md](prompts/revise_lesson.md) | Prompt for ChatGPT to apply review notes to a lesson. |
@@ -15,7 +16,7 @@
 ## Review a lesson or chapter
 
 1. Build the preview: `node demo/build_preview.mjs`.
-2. Make a review pack: `node demo/app/scripts/review_pack.mjs B1-C04-L02`, or `B1-C04` for a whole chapter.
+2. Make a review pack: `node demo/app/scripts/review_pack.mjs B1-C04-L02`, or `B1-C04` for a whole chapter. For focused corrections to a reviewed lesson, make a **delta pack** instead: `--delta S05,S12 --baseline <baseline pack>` (only the affected screens; see [TESTING_POLICY.md](TESTING_POLICY.md) §5).
    - It writes `review-packs/<id>/` and `review-packs/<id>.zip`.
    - Per lesson there's a PDF with every screen's screenshot (before and after answering) next to its full content, the lesson as Markdown and JSON, and the screenshots as PNGs.
    - It also includes `REVIEW_REQUEST.md` (the prompt, filled in), `SCREEN_TYPES.md` and `LESSON_FORMAT.md`.
@@ -33,7 +34,7 @@ Only once the owner has supplied the lesson's educational specification.
    - It checks the lesson with the app's validator in a temporary copy, and writes nothing if there are errors. Paste the errors back to ChatGPT.
    - If it passes, it saves the file in the chapter folder and adds the lesson to the chapter.
    - Use `--dry-run` to check without saving.
-3. Validate the chapter with the lesson's answer tests, rebuild the preview and play the lesson (support text on and off). Run `tools/check_reference_lessons.sh`. Then make a review pack and fill in the QA checklist (`briefs/<lesson id>-qa.md`).
+3. Validate the chapter with the lesson's answer tests, rebuild the preview and play the lesson (support text on and off). Test at the level the change needs (`node tools/run_checks.mjs --changed <files>`; [TESTING_POLICY.md](TESTING_POLICY.md)); a new lesson gets a full pack and, before acceptance, the chapter regression. Then make a review pack and fill in the QA checklist (`briefs/<lesson id>-qa.md`).
 
 **A new chapter:** ChatGPT also writes the chapter file. Import both files at once: `node tools/import_lesson.mjs chapter.json lesson1.json … --chapter-dir levels/<level>/02-pilots/chNN-<slug>/data`.
 

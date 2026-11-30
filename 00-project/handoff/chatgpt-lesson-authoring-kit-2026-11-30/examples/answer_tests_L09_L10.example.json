@@ -1,0 +1,610 @@
+{
+ "A1-C02-L09-S18": {
+  "accept": [
+   "These are my friends, Leo and Mia.",
+   "These are my friends, Mia and Leo.",
+   "these are my friends leo and mia"
+  ],
+  "near": [
+   "This is Leo and Mia.",
+   "These are my friend, Leo and Mia.",
+   "This is my friend, Leo.",
+   "This is Mia and Leo."
+  ],
+  "none": [
+   "banana banana",
+   "These are my friends.",
+   "Leo and Mia."
+  ],
+  "feedback": {
+   "This is Leo and Mia.": "That is a natural introduction. Here practise These are.",
+   "These are my friend, Leo and Mia.": "Use friends for two people.",
+   "This is my friend, Leo.": "Introduce both friends.",
+   "This is Mia and Leo.": "That is a natural introduction. Here practise These are."
+  }
+ },
+ "A1-C02-L09-S23": {
+  "accept": [
+   "They're from the UK.",
+   "They are from the UK.",
+   "They're from the United Kingdom.",
+   "They are from the United Kingdom.",
+   "They are from the United Kingdom",
+   "they're from the uk"
+  ],
+  "near": [
+   "They're from UK.",
+   "They're from the US.",
+   "They are from United Kingdom."
+  ],
+  "none": [
+   "banana banana",
+   "The UK.",
+   "They're from Japan."
+  ],
+  "feedback": {
+   "They're from UK.": "Use the before UK.",
+   "They're from the US.": "Check the card: they are from the UK.",
+   "They are from United Kingdom.": "Use the before UK."
+  }
+ },
+ "A1-C02-L09-S25": {
+  "accept": [
+   "They're teachers.",
+   "They are teachers.",
+   "they are teachers"
+  ],
+  "near": [
+   "They're a teacher.",
+   "They're teacher."
+  ],
+  "none": [
+   "banana banana",
+   "They're students.",
+   "Teachers."
+  ],
+  "feedback": {
+   "They're a teacher.": "Use teachers for more than one person.",
+   "They're teacher.": "Use teachers for more than one person."
+  }
+ },
+ "A1-C02-L09-S31": {
+  "accept": [
+   "They're in Room A.",
+   "They are in Room A.",
+   "they are in room a",
+   "They're in Room A",
+   "They’re in Room A."
+  ],
+  "near": [
+   "They're students.",
+   "They're teachers.",
+   "They are students.",
+   "We're in Room A.",
+   "They're in Room B."
+  ],
+  "none": [
+   "Room A.",
+   "She's in Room A.",
+   "They're in Room B and Room A."
+  ],
+  "feedback": {
+   "They're students.": "Their roles are different. Give the shared room.",
+   "They're teachers.": "Their roles are different. Give the shared room.",
+   "They are students.": "Their roles are different. Give the shared room.",
+   "We're in Room A.": "Talk about the other people.",
+   "They're in Room B.": "Check the cards: both are in Room A."
+  },
+  "guard_reject": [
+   "Yes, they're.",
+   "Yes, he's.",
+   "Yes, she's."
+  ],
+  "guard_pass": [
+   "Yes, they're in Room A.",
+   "Yes, she's a teacher."
+  ]
+ },
+ "A1-C02-L09-S27": {
+  "accept": [
+   "They're teachers and they're in Room B.",
+   "They are teachers and they are in Room B.",
+   "They're teachers and they are in Room B.",
+   "They are teachers and they're in Room B.",
+   "They're in Room B and they're teachers.",
+   "They are in Room B and they are teachers.",
+   "They're teachers and in Room B.",
+   "They are teachers and in Room B.",
+   "They're in Room B and teachers.",
+   "They are in Room B and teachers.",
+   "they are in room b and they are teachers",
+   "They're teachers and they're in Room B"
+  ],
+  "near": [
+   "They're teachers.",
+   "They're in Room B.",
+   "They're teachers. They're in Room B.",
+   "They're students and they're in Room A.",
+   "They are students and they are in Room A."
+  ],
+  "none": [
+   "They're students and they're in Room B.",
+   "They're teachers and they're in Room A.",
+   "Teachers and Room B."
+  ],
+  "feedback": {
+   "They're teachers.": "Add the room with and.",
+   "They're in Room B.": "Add their role with and.",
+   "They're teachers. They're in Room B.": "Join the two facts with and.",
+   "They're students and they're in Room A.": "That is the example. Use the card: teachers, Room B.",
+   "They are students and they are in Room A.": "That is the example. Use the card: teachers, Room B."
+  }
+ },
+ "A1-C02-L09-S29#1": {
+  "accept": [
+   "These are my friends, Nora and Emma.",
+   "These are my friends, Emma and Nora.",
+   "This is Nora and Emma.",
+   "This is Emma and Nora.",
+   "These are Nora and Emma.",
+   "These are Emma and Nora.",
+   "this is emma and nora"
+  ],
+  "near": [
+   "This is Nora.",
+   "This is Emma.",
+   "These are my friend, Nora and Emma."
+  ],
+  "none": [
+   "These are my friends.",
+   "This is Nora and Leo."
+  ],
+  "feedback": {
+   "This is Nora.": "Introduce both friends.",
+   "This is Emma.": "Introduce both friends.",
+   "These are my friend, Nora and Emma.": "Use friends for two people."
+  }
+ },
+ "A1-C02-L09-S29#3": {
+  "accept": [
+   "They're teachers.",
+   "They are teachers.",
+   "they are teachers"
+  ],
+  "near": [
+   "We're teachers.",
+   "They're teacher."
+  ],
+  "none": [
+   "They're students."
+  ],
+  "feedback": {
+   "We're teachers.": "Talk about the two friends.",
+   "They're teacher.": "Use teachers for two people."
+  }
+ },
+ "A1-C02-L09-S29#5": {
+  "accept": [
+   "They're in Room B.",
+   "They are in Room B.",
+   "they are in room b"
+  ],
+  "near": [
+   "They're in Room A.",
+   "We're in Room B."
+  ],
+  "none": [
+   "They're teachers.",
+   "Room B."
+  ],
+  "feedback": {
+   "They're in Room A.": "Check the shared room on the cards.",
+   "We're in Room B.": "Talk about the two friends."
+  }
+ },
+ "A1-C02-L09-S29#7": {
+  "accept": [
+   "She's Egyptian.",
+   "She is Egyptian.",
+   "Nora is Egyptian.",
+   "she is egyptian"
+  ],
+  "near": [
+   "They're Egyptian.",
+   "She's Japanese.",
+   "Nora is Japanese."
+  ],
+  "none": [
+   "She's from Egypt.",
+   "He's Egyptian."
+  ],
+  "feedback": {
+   "They're Egyptian.": "Only Nora has that nationality.",
+   "She's Japanese.": "Check Nora’s nationality on the card.",
+   "Nora is Japanese.": "Check Nora’s nationality on the card."
+  }
+ },
+ "A1-C02-L10-S07": {
+  "accept": [
+   "Who is he?",
+   "Who's he?",
+   "who’s he",
+   "WHO IS HE"
+  ],
+  "near": [
+   "Who is she?",
+   "Where is he from?",
+   "Who’s she?",
+   "Where's he from?"
+  ],
+  "none": [
+   "Good morning.",
+   "Is he a teacher?"
+  ],
+  "feedback": {
+   "Who is she?": "Use he for this visitor.",
+   "Where is he from?": "Ask who he is, not where he is from.",
+   "Who’s she?": "Use he for this visitor.",
+   "Where's he from?": "Ask who he is, not where he is from."
+  }
+ },
+ "A1-C02-L10-S08#1": {
+  "accept": [
+   "Who is she?",
+   "Who's she?",
+   "who’s she"
+  ],
+  "near": [
+   "Who is he?",
+   "Where is she from?",
+   "Where's she from?"
+  ],
+  "none": [
+   "Good morning.",
+   "Who are they?"
+  ],
+  "feedback": {
+   "Who is he?": "Use she for this visitor.",
+   "Where is she from?": "Ask who she is first.",
+   "Where's she from?": "Ask who she is first."
+  }
+ },
+ "A1-C02-L10-S08#3": {
+  "accept": [
+   "Where is she from?",
+   "Where's she from?",
+   "Where is Hana from?",
+   "Where's Hana from?",
+   "Where's Hana from",
+   "where is hana from"
+  ],
+  "near": [
+   "Where are she from?",
+   "Who is she?",
+   "Who's she?"
+  ],
+  "none": [
+   "Good morning.",
+   "Is she from Italy?"
+  ],
+  "feedback": {
+   "Where are she from?": "Use is with she.",
+   "Who is she?": "You have her name. Ask about her country.",
+   "Who's she?": "You have her name. Ask about her country."
+  }
+ },
+ "A1-C02-L10-S14": {
+  "accept": [
+   "Is she from Japan?",
+   "is she from japan"
+  ],
+  "near": [
+   "Is he from Japan?",
+   "She is from Japan.",
+   "Is she Japanese?",
+   "She's from Japan."
+  ],
+  "none": [
+   "Good morning.",
+   "Where is she from?"
+  ],
+  "feedback": {
+   "Is he from Japan?": "Use she for this visitor.",
+   "She is from Japan.": "Make a question. Put is first.",
+   "Is she Japanese?": "Ask about the country, not nationality.",
+   "She's from Japan.": "Make a question. Put is first."
+  }
+ },
+ "A1-C02-L10-S16": {
+  "accept": [
+   "Yes, he is.",
+   "yes he is"
+  ],
+  "near": [
+   "Yes, she is.",
+   "No, he is not.",
+   "No, he's not.",
+   "No, he isn't."
+  ],
+  "none": [
+   "Good morning.",
+   "Yes."
+  ],
+  "feedback": {
+   "Yes, she is.": "Use he for this visitor.",
+   "No, he is not.": "Check the role.",
+   "No, he's not.": "Check the role.",
+   "No, he isn't.": "Check the role."
+  },
+  "guard_reject": [
+   "Yes, he's.",
+   "yes he’s",
+   "Yes, he's!",
+   "Yes, he's. Thanks."
+  ],
+  "guard_pass": [
+   "Yes, he is.",
+   "Yes, he's a student.",
+   "No, he isn't.",
+   "No, he's not."
+  ]
+ },
+ "A1-C02-L10-S17": {
+  "accept": [
+   "No, she isn't. She's from Italy.",
+   "No, she's not. She's from Italy.",
+   "No, she is not. She is from Italy.",
+   "No, she's from Italy.",
+   "No, she is from Italy.",
+   "No, she is not. She's from Italy.",
+   "No, she isn't. She is from Italy.",
+   "No, she's not. She is from Italy.",
+   "no she’s not she’s from italy",
+   "No, she isn't. She's from Italy"
+  ],
+  "near": [
+   "No, she isn't.",
+   "Yes, she is.",
+   "No, she's from China.",
+   "No, she is not.",
+   "No, she's not.",
+   "No, she’s from China."
+  ],
+  "none": [
+   "Good morning.",
+   "She's from Italy."
+  ],
+  "feedback": {
+   "No, she isn't.": "Good. Add her correct country.",
+   "Yes, she is.": "Check the country.",
+   "No, she's from China.": "Check the card: Italy.",
+   "No, she is not.": "Good. Add her correct country.",
+   "No, she's not.": "Good. Add her correct country.",
+   "No, she’s from China.": "Check the card: Italy."
+  }
+ },
+ "A1-C02-L10-S18": {
+  "accept": [
+   "He isn't a student.",
+   "He's not a student.",
+   "He is not a student.",
+   "he’s not a student"
+  ],
+  "near": [
+   "He is a student.",
+   "She isn't a student.",
+   "He's a student.",
+   "She's not a student."
+  ],
+  "none": [
+   "Good morning.",
+   "He is a teacher."
+  ],
+  "feedback": {
+   "He is a student.": "Say that the role is not correct.",
+   "She isn't a student.": "Use he.",
+   "He's a student.": "Say that the role is not correct.",
+   "She's not a student.": "Use he."
+  }
+ },
+ "A1-C02-L10-S20": {
+  "accept": [
+   "Is she from Italy?",
+   "is she from italy"
+  ],
+  "near": [
+   "She is from Italy.",
+   "She's from Italy."
+  ],
+  "none": [
+   "Good morning.",
+   "Is she Italian?"
+  ],
+  "feedback": {
+   "She is from Italy.": "Listen again to the question order.",
+   "She's from Italy.": "Listen again to the question order."
+  }
+ },
+ "A1-C02-L10-S21#1": {
+  "accept": [
+   "Who is he?",
+   "Who's he?",
+   "who’s he"
+  ],
+  "near": [
+   "Who is she?",
+   "Where is he from?",
+   "Where's he from?"
+  ],
+  "none": [
+   "Good morning."
+  ],
+  "feedback": {
+   "Who is she?": "Use he.",
+   "Where is he from?": "Find his name first.",
+   "Where's he from?": "Find his name first."
+  }
+ },
+ "A1-C02-L10-S21#3": {
+  "accept": [
+   "Where is he from?",
+   "Where's he from?",
+   "Where is Adam from?",
+   "Where's Adam from?"
+  ],
+  "near": [
+   "Where are he from?",
+   "Who is he?",
+   "Who's he?"
+  ],
+  "none": [
+   "Good morning.",
+   "Is he from Egypt?"
+  ],
+  "feedback": {
+   "Where are he from?": "Use is with he.",
+   "Who is he?": "Ask about his country now.",
+   "Who's he?": "Ask about his country now."
+  }
+ },
+ "A1-C02-L10-S21#5": {
+  "accept": [
+   "Is he a teacher?",
+   "Is Adam a teacher?",
+   "is adam a teacher"
+  ],
+  "near": [
+   "Is he a student?",
+   "He is a teacher.",
+   "He's a teacher."
+  ],
+  "none": [
+   "Good morning.",
+   "Is he from Egypt?"
+  ],
+  "feedback": {
+   "Is he a student?": "That is a useful question too. For this turn, check if he is a teacher.",
+   "He is a teacher.": "Ask a question.",
+   "He's a teacher.": "Ask a question."
+  }
+ },
+ "A1-C02-L10-S21#8": {
+  "accept": [
+   "No, he isn't. He's from Egypt.",
+   "No, he's not. He's from Egypt.",
+   "No, he is not. He is from Egypt.",
+   "No, he's from Egypt.",
+   "No, he is from Egypt.",
+   "He isn't from Japan. He's from Egypt.",
+   "He's not from Japan. He's from Egypt.",
+   "He is not from Japan. He is from Egypt.",
+   "No, he is not. He's from Egypt.",
+   "No, he isn't. He is from Egypt.",
+   "No, he's not. He is from Egypt.",
+   "He’s not from Japan. He’s from Egypt.",
+   "No, he isn't. He is from Egypt"
+  ],
+  "near": [
+   "No, he isn't.",
+   "Yes, he is.",
+   "No, he's from Japan.",
+   "No, he is not.",
+   "No, he's not.",
+   "No, he’s from Japan."
+  ],
+  "none": [
+   "Good morning.",
+   "He's from Egypt."
+  ],
+  "feedback": {
+   "No, he isn't.": "Add the correct country.",
+   "Yes, he is.": "Check the completed visitor card.",
+   "No, he's from Japan.": "Check the country you found.",
+   "No, he is not.": "Add the correct country.",
+   "No, he's not.": "Add the correct country.",
+   "No, he’s from Japan.": "Check the country you found."
+  }
+ },
+ "A1-C02-L10-S22#1": {
+  "accept": [
+   "She's Sara.",
+   "She is Sara.",
+   "she’s sara"
+  ],
+  "near": [
+   "He's Sara.",
+   "I'm Sara."
+  ],
+  "none": [
+   "Good morning.",
+   "She's a student."
+  ],
+  "feedback": {
+   "He's Sara.": "Use she.",
+   "I'm Sara.": "Talk about the visitor, not yourself."
+  }
+ },
+ "A1-C02-L10-S22#3": {
+  "accept": [
+   "No, she isn't. She's a student.",
+   "No, she's not. She's a student.",
+   "No, she is not. She is a student.",
+   "No, she's a student.",
+   "No, she is a student.",
+   "No, she is not. She's a student.",
+   "No, she isn't. She is a student.",
+   "No, she's not. She is a student.",
+   "No, she’s a student."
+  ],
+  "near": [
+   "No, she isn't.",
+   "Yes, she is.",
+   "No, she is not.",
+   "No, she's not."
+  ],
+  "none": [
+   "Good morning.",
+   "She's a student."
+  ],
+  "feedback": {
+   "No, she isn't.": "Add the correct role.",
+   "Yes, she is.": "Check her role.",
+   "No, she is not.": "Add the correct role.",
+   "No, she's not.": "Add the correct role."
+  }
+ },
+ "A1-C02-L10-S22#5": {
+  "accept": [
+   "Yes, she is.",
+   "yes she is"
+  ],
+  "near": [
+   "Yes, he is.",
+   "No, she isn't.",
+   "No, she is not.",
+   "No, she's not."
+  ],
+  "none": [
+   "Good morning.",
+   "She's Egyptian."
+  ],
+  "feedback": {
+   "Yes, he is.": "Use she.",
+   "No, she isn't.": "Check the nationality.",
+   "No, she is not.": "Check the nationality.",
+   "No, she's not.": "Check the nationality."
+  },
+  "guard_reject": [
+   "Yes, she's.",
+   "yes she’s",
+   "Yes, she's!",
+   "Yes, she's. Thanks."
+  ],
+  "guard_pass": [
+   "Yes, she is.",
+   "Yes, she's from Italy.",
+   "No, she isn't.",
+   "No, she's not."
+  ]
+ }
+}

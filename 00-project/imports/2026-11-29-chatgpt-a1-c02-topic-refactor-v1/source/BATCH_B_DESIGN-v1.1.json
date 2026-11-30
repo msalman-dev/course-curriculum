@@ -1,0 +1,4135 @@
+[
+  {
+    "status": "v1.1 topic-policy educational design; not import-ready JSON",
+    "architecture": {
+      "id": "A1-C02-L08",
+      "position": 5,
+      "title": "Talking About Us",
+      "architecture_decision": "KEEP + IMPROVE",
+      "review_decision": "KEEP + IMPROVE",
+      "can_do": "State and check group identity and location using we and plural you.",
+      "core_words": [
+        "group",
+        "now"
+      ],
+      "core_word_ids": [
+        "EMP-A1-U01-LX-0069",
+        "EMP-A1-U01-LX-0137"
+      ],
+      "new_or_developed_chunks": [
+        "We're students.",
+        "We're from [place].",
+        "We aren't [role].",
+        "We're not [role].",
+        "Are you students?",
+        "Yes, we are.",
+        "No, we aren't.",
+        "Are we in Room A?"
+      ],
+      "supporting_chunks": [
+        "What are your names?",
+        "Yes, you are.",
+        "No, you aren't."
+      ],
+      "grammar_ids": [
+        "EMP-A1-U01-GR-003",
+        "EMP-A1-U01-GR-004",
+        "EMP-A1-U01-GR-009",
+        "EMP-A1-U01-GR-012"
+      ],
+      "sentence_pattern_ids": [
+        "EMP-A1-U01-SP-006",
+        "EMP-A1-U01-SP-007",
+        "EMP-A1-U01-SP-009",
+        "EMP-A1-U01-SP-012",
+        "EMP-A1-U01-SP-017",
+        "EMP-A1-U01-SP-018",
+        "EMP-A1-U01-SP-021",
+        "EMP-A1-U01-SP-024",
+        "EMP-A1-U01-SP-071"
+      ],
+      "functional_ids": [
+        "EMP-A1-U01-FE-010"
+      ],
+      "communicative_function_ids": [
+        "EMP-A1-U01-CF-010",
+        "EMP-A1-U01-CF-011",
+        "EMP-A1-U01-CF-012"
+      ],
+      "competency_ids": [
+        "LC-A1-U01-COMP-07",
+        "LC-A1-U01-COMP-08",
+        "LC-A1-U01-COMP-18"
+      ],
+      "prerequisites": [
+        "A1-C02-L03"
+      ],
+      "approved_activity_sequence": [
+        "Explicit group role cards and bounded students/teachers",
+        "State group origin and role; we and plural you",
+        "Ask/confirm/reject group information; alternate negative form recognised",
+        "Transfer Are we in Room A? with insider/outsider perspective",
+        "Listen and exchange group facts"
+      ],
+      "recycling_from_architecture": "L03 Am I, room labels and short-answer perspective; L06 roles.",
+      "approved_refinement": "Group identity only as main goal; explicit we/plural you referents and bounded students/teachers. State and check group origin/role; Are we in Room A? as transfer of same construction. Shift free location wh-questions to supported recognition in L12.",
+      "design_anchor": "Two visitors at a reception desk",
+      "proposed_learning_experience": "Show learner and partner as a group with shared origin/role explicitly supplied; switch speaker from group member to receptionist, so Are you students? → Yes, we are. Teach group/now, bounded students/teachers, group statements, negative alternatives; then room check with inside/outside perspective.",
+      "boundary_and_risk": "Keep we/plural you separate from they (later L09); group membership is explicit, not inferred from picture. Teach plural role nouns before task. Avoid making a negative claim about all members when facts differ.",
+      "exit_evidence_design": "Speak for group, ask group question, reject a false shared fact; Are we…? response changes with respondent membership.",
+      "capability_dependency": "Perspective switch using authored views, pinned shared facts, scripted exchange. No live AI.",
+      "status": "design_proposal_not_authored"
+    },
+    "learner_promise": "Speak for a group and check its details.",
+    "optional_ar": "تحدّث باسم مجموعة وتحقّق من بياناتها.",
+    "estimated_minutes_range": [
+      17,
+      23
+    ],
+    "cycles": [
+      "Group identity",
+      "Check group information",
+      "Check the room"
+    ],
+    "activities": [
+      {
+        "id": "A1-C02-L08-S01",
+        "proposed_type": "lesson_opening",
+        "title": "Talking About Us",
+        "scored": false,
+        "prompt": "Speak for a group and check its details.",
+        "optional_ar": "تحدّث باسم مجموعة وتحقّق من بياناتها."
+      },
+      {
+        "id": "A1-C02-L08-S02",
+        "proposed_type": "scene_sequence",
+        "title": "Two visitors",
+        "scored": false,
+        "scenes": [
+          {
+            "label": "At reception",
+            "facts": {
+              "Maya": "Student",
+              "Mia": "Student",
+              "Group country": "Egypt"
+            },
+            "image": "group-reception",
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "Hello. I'm Maya.",
+                "audio": {
+                  "text": "Hello. I'm Maya.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "speaker": "mia",
+                "text": "I'm Mia.",
+                "audio": {
+                  "text": "I'm Mia.",
+                  "speaker": "mia"
+                }
+              },
+              {
+                "speaker": "maya",
+                "text": "We're students.",
+                "audio": {
+                  "text": "We're students.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "نحن طالبات."
+              },
+              {
+                "speaker": "maya",
+                "text": "We're from Egypt.",
+                "audio": {
+                  "text": "We're from Egypt.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "نحن من مصر."
+              }
+            ]
+          },
+          {
+            "label": "Room B",
+            "facts": {
+              "Group location": "Room B"
+            },
+            "image": "room-b-group",
+            "lines": [
+              {
+                "speaker": "mia",
+                "text": "We're in Room B now.",
+                "audio": {
+                  "text": "We're in Room B now.",
+                  "speaker": "mia"
+                },
+                "optional_ar": "نحن في الغرفة B الآن."
+              }
+            ]
+          }
+        ],
+        "evidence": "supported encounter; no assessment",
+        "completion": "Visit all scenes; independent audio; back/replay; no scored answer."
+      },
+      {
+        "id": "A1-C02-L08-S03",
+        "proposed_type": "language_card",
+        "title": "group",
+        "scored": false,
+        "target": {
+          "text": "group",
+          "audio": {
+            "text": "group",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "مجموعة",
+        "example": {
+          "text": "A group of students.",
+          "audio": {
+            "text": "A group of students.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L08-words",
+          "title": "Two useful words",
+          "mode": "set"
+        },
+        "asset": "one-two-roles",
+        "example_optional_ar": "مجموعة من الطلاب."
+      },
+      {
+        "id": "A1-C02-L08-S04",
+        "proposed_type": "language_card",
+        "title": "now",
+        "scored": false,
+        "target": {
+          "text": "now",
+          "audio": {
+            "text": "now",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "الآن",
+        "example": {
+          "text": "I'm here now.",
+          "audio": {
+            "text": "I'm here now.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L08-words",
+          "title": "Two useful words",
+          "mode": "set"
+        }
+      },
+      {
+        "id": "A1-C02-L08-S05",
+        "proposed_type": "notice",
+        "title": "One or more",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "narrator",
+            "text": "a student",
+            "audio": {
+              "text": "a student",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "students",
+            "audio": {
+              "text": "students",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "a teacher",
+            "audio": {
+              "text": "a teacher",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "teachers",
+            "audio": {
+              "text": "teachers",
+              "speaker": "narrator"
+            }
+          }
+        ],
+        "note": "For two or more, use students or teachers, without a.",
+        "optional_ar": "لأكثر من شخص: students أو teachers دون a.",
+        "facts": {
+          "one": "شخص واحد",
+          "two": "شخصان"
+        },
+        "asset": "one-two-roles"
+      },
+      {
+        "id": "A1-C02-L08-S06",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "now"
+        ],
+        "near_misses": [
+          {
+            "pattern": "الآن",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "here",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "الآن",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S07",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "group"
+        ],
+        "near_misses": [
+          {
+            "pattern": "مجموعة",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "person",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "مجموعة",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S08",
+        "proposed_type": "pattern_explorer",
+        "title": "Who is speaking?",
+        "scored": false,
+        "layout": "perspective",
+        "participants": [
+          {
+            "id": "maya",
+            "name": "Maya",
+            "facts": {
+              "Role": "Student",
+              "Country": "Egypt"
+            }
+          },
+          {
+            "id": "mia",
+            "name": "Mia",
+            "facts": {
+              "Role": "Student",
+              "Country": "Egypt"
+            }
+          },
+          {
+            "id": "alex",
+            "name": "Alex",
+            "facts": {
+              "Role": "Teacher"
+            }
+          }
+        ],
+        "groups": [
+          {
+            "id": "visitors",
+            "members": [
+              "maya",
+              "mia"
+            ]
+          }
+        ],
+        "models": [
+          {
+            "speaker": "maya",
+            "addressee": [
+              "alex"
+            ],
+            "referent": [
+              "maya",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "We're students.",
+                "audio": {
+                  "text": "We're students.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "نحن طالبات."
+              },
+              {
+                "speaker": "maya",
+                "text": "We are students.",
+                "audio": {
+                  "text": "We are students.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "speaker": "maya",
+                "text": "We're from Egypt.",
+                "audio": {
+                  "text": "We're from Egypt.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "alex",
+            "addressee": [
+              "maya",
+              "mia"
+            ],
+            "referent": [
+              "maya",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "alex",
+                "text": "You're students.",
+                "audio": {
+                  "text": "You're students.",
+                  "speaker": "alex"
+                },
+                "optional_ar": "أنتنّ طالبات."
+              },
+              {
+                "speaker": "alex",
+                "text": "You are students.",
+                "audio": {
+                  "text": "You are students.",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "speaker": "alex",
+                "text": "You're from Egypt.",
+                "audio": {
+                  "text": "You're from Egypt.",
+                  "speaker": "alex"
+                }
+              }
+            ]
+          }
+        ],
+        "required_labels": {
+          "Speaking": "يتحدث",
+          "Listening": "يستمع",
+          "Group": "مجموعة"
+        },
+        "note": "The same two people. We includes the speaker; you means the people being spoken to.",
+        "optional_ar": "نفس الشخصين. we تشمل المتحدث، وyou تشير إلى من يخاطبهم.",
+        "evidence": "exploration only; group participants explicit",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits."
+      },
+      {
+        "id": "A1-C02-L08-S09",
+        "proposed_type": "choice",
+        "title": "Who is speaking?",
+        "scored": false,
+        "prompt": "Maya speaks for Maya and Mia. Choose the sentence.",
+        "optional_ar": "مايا تتحدث باسمها وباسم ميا. اختر الجملة.",
+        "options": [
+          {
+            "text": "We're students.",
+            "correct": true,
+            "feedback": "Yes. Maya speaks for both."
+          },
+          {
+            "text": "I'm a student.",
+            "correct": false,
+            "feedback": "This is about Maya alone."
+          },
+          {
+            "text": "You're students.",
+            "correct": false,
+            "feedback": "This speaks to the group."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S10",
+        "proposed_type": "speaking",
+        "title": "Speak for your group",
+        "scored": false,
+        "prompt": "Say your shared role.",
+        "optional_ar": "اذكر دوركما معًا.",
+        "accepted": [
+          "We're students.",
+          "We are students."
+        ],
+        "near_misses": [
+          {
+            "pattern": "I am a student.",
+            "feedback": "Speak for both of you."
+          },
+          {
+            "pattern": "We're a student.",
+            "feedback": "Use students for two people."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "You": "Maya",
+          "Partner": "Mia",
+          "Both": "Students"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S11",
+        "proposed_type": "speaking",
+        "title": "Group origin",
+        "scored": false,
+        "prompt": "Say where your group is from.",
+        "optional_ar": "اذكر بلد المجموعة.",
+        "accepted": [
+          "We're from Japan.",
+          "We are from Japan."
+        ],
+        "near_misses": [
+          {
+            "pattern": "I'm from Japan.",
+            "feedback": "Speak for the group."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "You": "Mia",
+          "Partner": "Nora",
+          "Shared country": "Japan"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S12",
+        "proposed_type": "notice",
+        "title": "Check the group",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "alex",
+            "text": "Are you students?",
+            "audio": {
+              "text": "Are you students?",
+              "speaker": "alex"
+            }
+          },
+          {
+            "speaker": "maya",
+            "text": "Yes, we are.",
+            "audio": {
+              "text": "Yes, we are.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "speaker": "alex",
+            "text": "Are you teachers?",
+            "audio": {
+              "text": "Are you teachers?",
+              "speaker": "alex"
+            }
+          },
+          {
+            "speaker": "maya",
+            "text": "No, we aren't.",
+            "audio": {
+              "text": "No, we aren't.",
+              "speaker": "maya"
+            }
+          }
+        ],
+        "note": "You asks the group; we answers for the group. Use the full form in a positive short answer.",
+        "optional_ar": "السؤال للمجموعة بـ you، والإجابة باسمها بـ we. لا تختصر we are في الإجابة القصيرة."
+      },
+      {
+        "id": "A1-C02-L08-S13",
+        "proposed_type": "reorder",
+        "title": "Ask the group",
+        "scored": false,
+        "prompt": "Put the words in order.",
+        "optional_ar": "رتّب الكلمات.",
+        "items": [
+          "students?",
+          "you",
+          "Are"
+        ],
+        "correct_order": [
+          "Are",
+          "you",
+          "students?"
+        ],
+        "feedback_correct": "Yes. Are you students?",
+        "feedback_incorrect": "Check the word order and try again.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S14",
+        "proposed_type": "choice",
+        "title": "Choose the full short answer",
+        "scored": false,
+        "prompt": "The two visitors are students. Are you students?",
+        "optional_ar": "أنت ضمن المجموعة. اختر الرد.",
+        "options": [
+          {
+            "text": "Yes, we are.",
+            "correct": true,
+            "feedback": "Correct."
+          },
+          {
+            "text": "Yes, we're.",
+            "correct": false,
+            "feedback": "Use the full short answer."
+          },
+          {
+            "text": "Yes, you are.",
+            "correct": false,
+            "feedback": "Answer for your group."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S15",
+        "proposed_type": "speaking",
+        "title": "Confirm your role",
+        "scored": false,
+        "prompt": "Answer Alex with a short yes answer.",
+        "optional_ar": "أجب بنعم باسم المجموعة.",
+        "accepted": [
+          "Yes, we are."
+        ],
+        "near_misses": [
+          {
+            "pattern": "Yes, we're.",
+            "feedback": "Use the full form: Yes, we are."
+          },
+          {
+            "pattern": "Yes, I am.",
+            "feedback": "Answer for your group."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Group role": "Students"
+        },
+        "partner": {
+          "speaker": "alex",
+          "text": "Are you students?",
+          "audio": {
+            "text": "Are you students?",
+            "speaker": "alex"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "guard": "affirmative_short_answer",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S16",
+        "proposed_type": "notice",
+        "title": "Correct a group fact",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "maya",
+            "text": "We aren't teachers.",
+            "audio": {
+              "text": "We aren't teachers.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "speaker": "maya",
+            "text": "We're not teachers.",
+            "audio": {
+              "text": "We're not teachers.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "speaker": "maya",
+            "text": "We are not teachers.",
+            "audio": {
+              "text": "We are not teachers.",
+              "speaker": "maya"
+            }
+          },
+          {
+            "speaker": "maya",
+            "text": "We're students.",
+            "audio": {
+              "text": "We're students.",
+              "speaker": "maya"
+            }
+          }
+        ],
+        "note": "These negative forms have the same meaning.",
+        "optional_ar": "هذه الصيغ المنفية لها المعنى نفسه."
+      },
+      {
+        "id": "A1-C02-L08-S17",
+        "proposed_type": "speaking",
+        "title": "Correct the role",
+        "scored": false,
+        "prompt": "Say no and give your group role.",
+        "optional_ar": "انفِ الدور الخطأ واذكر الصحيح.",
+        "accepted": [
+          "No, we aren't. We're students.",
+          "No, we're students.",
+          "No, we are not. We are students.",
+          "No, we are students.",
+          "No, we're not. We're students."
+        ],
+        "near_misses": [
+          {
+            "pattern": "No, we aren't.",
+            "feedback": "Now give the correct role."
+          },
+          {
+            "pattern": "No, I'm a student.",
+            "feedback": "Speak for both."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Shared role": "Students"
+        },
+        "partner": {
+          "speaker": "alex",
+          "text": "Are you teachers?",
+          "audio": {
+            "text": "Are you teachers?",
+            "speaker": "alex"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S18",
+        "proposed_type": "speaking",
+        "title": "Two ways to say no",
+        "scored": false,
+        "prompt": "Say that your group is not from Japan.",
+        "optional_ar": "قل إن المجموعة ليست من اليابان.",
+        "accepted": [
+          "We aren't from Japan.",
+          "We're not from Japan.",
+          "We are not from Japan."
+        ],
+        "near_misses": [
+          {
+            "pattern": "We're from Japan.",
+            "feedback": "Use not to reject the information."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Shared country": "Italy"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S19",
+        "proposed_type": "pattern_explorer",
+        "title": "Check the room",
+        "scored": false,
+        "layout": "perspective",
+        "participants": [
+          {
+            "id": "maya",
+            "name": "Maya"
+          },
+          {
+            "id": "mia",
+            "name": "Mia"
+          },
+          {
+            "id": "alex",
+            "name": "Alex"
+          }
+        ],
+        "groups": [
+          {
+            "id": "visitors",
+            "members": [
+              "maya",
+              "mia"
+            ],
+            "facts": {
+              "Location": "Room B"
+            }
+          }
+        ],
+        "models": [
+          {
+            "speaker": "maya",
+            "addressee": [
+              "alex"
+            ],
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "Are we in Room A?",
+                "audio": {
+                  "text": "Are we in Room A?",
+                  "speaker": "maya"
+                },
+                "optional_ar": "هل نحن في الغرفة A؟"
+              },
+              {
+                "speaker": "alex",
+                "text": "No, you aren't. You're in Room B.",
+                "audio": {
+                  "text": "No, you aren't. You're in Room B.",
+                  "speaker": "alex"
+                },
+                "optional_ar": "لا، لستم في الغرفة A. أنتم في الغرفة B."
+              }
+            ]
+          },
+          {
+            "speaker": "alex",
+            "addressee": [
+              "maya",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "alex",
+                "text": "Are you in Room B?",
+                "audio": {
+                  "text": "Are you in Room B?",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "speaker": "mia",
+                "text": "Yes, we are.",
+                "audio": {
+                  "text": "Yes, we are.",
+                  "speaker": "mia"
+                }
+              }
+            ]
+          }
+        ],
+        "asset": "room-b-group",
+        "note": "The visitors use we. Alex uses you.",
+        "optional_ar": "الزائران يستخدمان we، وأليكس يستخدم you.",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits."
+      },
+      {
+        "id": "A1-C02-L08-S20",
+        "proposed_type": "speaking",
+        "title": "Ask about your room",
+        "scored": false,
+        "prompt": "Ask if your group is in Room A.",
+        "optional_ar": "اسأل هل مجموعتك في الغرفة A.",
+        "accepted": [
+          "Are we in Room A?"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Am I in Room A?",
+            "feedback": "Ask for the whole group."
+          },
+          {
+            "pattern": "Are you in Room A?",
+            "feedback": "Ask about your own group."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "You and partner": "One group",
+          "Room to check": "A"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S21",
+        "proposed_type": "speaking",
+        "title": "Help the group",
+        "scored": false,
+        "prompt": "Answer the group. Give the correct room.",
+        "optional_ar": "أجب المجموعة واذكر الغرفة الصحيحة.",
+        "accepted": [
+          "No, you aren't. You're in Room B.",
+          "No, you are not. You are in Room B.",
+          "No, you're in Room B.",
+          "No, you are in Room B."
+        ],
+        "near_misses": [
+          {
+            "pattern": "No, we aren't.",
+            "feedback": "You are outside the group. Use you."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "You": "Receptionist",
+          "Visitors’ location": "Room B"
+        },
+        "partner": {
+          "speaker": "leo",
+          "text": "Are we in Room A?",
+          "audio": {
+            "text": "Are we in Room A?",
+            "speaker": "leo"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S22",
+        "proposed_type": "choice",
+        "title": "Listen to two visitors",
+        "scored": false,
+        "prompt": "What is their shared role?",
+        "optional_ar": "استمع واختر دور المجموعة.",
+        "options": [
+          {
+            "text": "Teachers",
+            "correct": false,
+            "feedback": "Listen for students."
+          },
+          {
+            "text": "Students",
+            "correct": true,
+            "feedback": "Correct. Students."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "We're from China. We're students.",
+            "speaker": "mia"
+          },
+          "transcript": "We're from China. We're students.",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "speaker_label": "hidden until answer",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "audio_gate": "human audio QA before learner release"
+      },
+      {
+        "id": "A1-C02-L08-S23",
+        "proposed_type": "text_input",
+        "title": "Write a group fact",
+        "scored": false,
+        "prompt": "Write one sentence about your group’s country.",
+        "optional_ar": "اكتب جملة عن بلد مجموعتك.",
+        "accepted": [
+          "We're from China.",
+          "We are from China."
+        ],
+        "near_misses": [
+          {
+            "pattern": "I'm from China.",
+            "feedback": "Write about the group."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Shared country": "China"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "writing_review": "Check capital W, capital C, any apostrophe and the full stop. Case/punctuation not automatically graded.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S26",
+        "proposed_type": "speaking",
+        "title": "Ask two visitors",
+        "scored": false,
+        "prompt": "Ask the two visitors if they are students.",
+        "optional_ar": "اسأل الزائرين إن كانا طالبين.",
+        "accepted": [
+          "Are you students?"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Are you a student?",
+            "feedback": "Ask both visitors, not one."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "You": "Receptionist",
+          "Visitors": "Maya and Mia"
+        },
+        "partner": {
+          "speaker": "mia",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "mia"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking"
+      },
+      {
+        "id": "A1-C02-L08-S27",
+        "proposed_type": "speaking",
+        "title": "Answer for both",
+        "scored": false,
+        "prompt": "Give a short negative answer.",
+        "optional_ar": "أجب بالنفي باسم المجموعة.",
+        "accepted": [
+          "No, we aren't.",
+          "No, we are not.",
+          "No, we're not."
+        ],
+        "near_misses": [
+          {
+            "pattern": "No, I'm not.",
+            "feedback": "Speak for both people."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Group role": "Students"
+        },
+        "partner": {
+          "speaker": "alex",
+          "text": "Are you teachers?",
+          "audio": {
+            "text": "Are you teachers?",
+            "speaker": "alex"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking"
+      },
+      {
+        "id": "A1-C02-L08-S24",
+        "proposed_type": "guided_exchange",
+        "title": "Reception: your group",
+        "scored": false,
+        "goal": "Check your group’s details.",
+        "optional_ar": null,
+        "role_facts": {
+          "You": "Mia",
+          "Partner": "Maya",
+          "Shared role": "Students",
+          "Shared country": "Italy"
+        },
+        "turns": [
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Hello. Are you teachers?",
+              "audio": {
+                "text": "Hello. Are you teachers?",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Correct the role.",
+            "optional_ar": "صحح الدور.",
+            "accepted": [
+              "No, we're students.",
+              "No, we aren't. We're students.",
+              "No, we are students.",
+              "No, we are not. We are students.",
+              "No, we're not. We're students."
+            ],
+            "required_moves": [
+              "Correct the role."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No, we aren't.",
+                "feedback": "Add the correct role."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Are you from Italy?",
+              "audio": {
+                "text": "Are you from Italy?",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Confirm the country.",
+            "optional_ar": "أكد البلد.",
+            "accepted": [
+              "Yes, we are.",
+              "Yes, we are from Italy.",
+              "Yes, we're from Italy."
+            ],
+            "required_moves": [
+              "Confirm the country."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, we're.",
+                "feedback": "Use the full short answer."
+              },
+              {
+                "pattern": "Yes, I am.",
+                "feedback": "Speak for the group."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Ask if your group is in Room A.",
+            "optional_ar": "اسأل عن الغرفة A.",
+            "accepted": [
+              "Are we in Room A?"
+            ],
+            "required_moves": [
+              "Ask if your group is in Room A."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Am I in Room A?",
+                "feedback": "Ask for both of you."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Yes, you are. Nice to meet you.",
+              "audio": {
+                "text": "Yes, you are. Nice to meet you.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Reply politely.",
+            "optional_ar": "ردّ بلطف.",
+            "accepted": [
+              "Nice to meet you, too.",
+              "You too.",
+              "Nice to meet you."
+            ],
+            "required_moves": [
+              "Reply politely."
+            ],
+            "near_misses": [],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          }
+        ],
+        "closing": {
+          "speaker": "alex",
+          "text": "See you later.",
+          "audio": {
+            "text": "See you later.",
+            "speaker": "alex"
+          }
+        },
+        "help_policy": "closed by default; role facts always visible; current instruction only; skip is practice, not success",
+        "evidence": "fixed-fact communicative rehearsal; record support and modality per turn",
+        "role_facts_display": "persistent; nested cards may be flattened into concise labelled fields; do not invent new contract without documenting",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L08-S25",
+        "proposed_type": "recap",
+        "title": "What you can do",
+        "scored": false,
+        "items": [
+          "We are / We’re students.",
+          "Are you students? — Yes, we are.",
+          "We aren’t / We’re not teachers.",
+          "Are we in Room A?"
+        ],
+        "evidence": "self-review, not mastery"
+      }
+    ],
+    "scenario_policy": "All profiles and role cards are fictional exercise facts, not global character biographies. Existing names are voice/cast roles; a new card set is explicitly labelled as a new role. Never transfer facts between cards. Within a scenario, facts remain invariant.",
+    "support_policy": "Required Arabic meanings/cues and role facts remain visible with optional Arabic support off. Model answers and future turns hidden. Any answer matching is constrained text evidence, not pronunciation or proficiency.",
+    "task_fact_policy": "Label every changed fact set Practice card / بطاقة تدريبية; distinguish fictional learner roles from the recurring cast. For each task the explicitly supplied facts are authoritative. No new global biography is established.",
+    "counts": {
+      "authored_screens": 27,
+      "presentation_containers": 26,
+      "response_screens": 17,
+      "conversation_required_turns": 4
+    }
+  },
+  {
+    "status": "v1.1 topic-policy educational design; not import-ready JSON",
+    "architecture": {
+      "id": "A1-C02-L07",
+      "position": 6,
+      "title": "Talking About Nationalities",
+      "architecture_decision": "KEEP + IMPROVE",
+      "review_decision": "KEEP + IMPROVE",
+      "can_do": "Distinguish country from nationality and state a supplied nationality.",
+      "core_words": [
+        "nationality",
+        "Egyptian",
+        "Brazilian",
+        "Chinese",
+        "Japanese",
+        "Italian",
+        "Australian"
+      ],
+      "core_word_ids": [
+        "EMP-A1-U01-LX-0021",
+        "EMP-A1-U01-LX-0022",
+        "EMP-A1-U01-LX-0025",
+        "EMP-A1-U01-LX-0029",
+        "EMP-A1-U01-LX-0030",
+        "EMP-A1-U01-LX-0037",
+        "LC-ADD-Egyptian"
+      ],
+      "new_or_developed_chunks": [
+        "I'm [nationality].",
+        "I'm from [country].",
+        "What nationality are you?"
+      ],
+      "supporting_chunks": [],
+      "grammar_ids": [
+        "EMP-A1-U01-GR-030"
+      ],
+      "sentence_pattern_ids": [],
+      "functional_ids": [],
+      "communicative_function_ids": [],
+      "competency_ids": [
+        "LC-A1-U01-COMP-09",
+        "LC-A1-U01-COMP-19"
+      ],
+      "prerequisites": [
+        "A1-C02-L08"
+      ],
+      "approved_activity_sequence": [
+        "Teach nationality and Bank A adjectives in two sets of three",
+        "Explicit origin versus nationality field",
+        "Listen, selected syllable/stress perception and pair recall",
+        "Mixed Bank A recall; speak from fictional profile"
+      ],
+      "recycling_from_architecture": "L01 countries and L08 group/individual reference.",
+      "approved_refinement": "Six Bank A nationality adjectives + nationality, two sets of three, pair recall and selected stress targets; explicit nationality on profile, not inference from origin.",
+      "design_anchor": "Country and nationality word lab",
+      "proposed_learning_experience": "Teach nationality label and six Bank A adjectives in sets of three, use explicit side-by-side lexical pairs, listen to syllables/stress on selected words, match then retrieve both directions over lesson and subsequent reviews; use a supplied nationality card.",
+      "boundary_and_risk": "Do not derive personal nationality from birthplace, flag, name or appearance. Country→nationality lexical association is legitimate as a language task only. What nationality are you? requires explicit model. No he/she production before L04.",
+      "exit_evidence_design": "All six new adjectives get cued recall; report own fictional nationality; contrast country vs nationality; audio stress perception only after QA.",
+      "capability_dependency": "Grouped cards, matching, audio contrast and recall; pair card variant if useful, no new evaluator.",
+      "status": "design_proposal_not_authored"
+    },
+    "learner_promise": "Say your nationality and distinguish it from your country.",
+    "optional_ar": "اذكر جنسيتك وميّز بينها وبين بلدك.",
+    "estimated_minutes_range": [
+      17,
+      23
+    ],
+    "cycles": [
+      "Nationality and country",
+      "Bank A1",
+      "Bank A2",
+      "Sound and personal exchange"
+    ],
+    "activities": [
+      {
+        "id": "A1-C02-L07-S01",
+        "proposed_type": "lesson_opening",
+        "title": "Talking About Nationalities",
+        "scored": false,
+        "prompt": "Say your nationality and distinguish it from your country.",
+        "optional_ar": "اذكر جنسيتك وميّز بينها وبين بلدك."
+      },
+      {
+        "id": "A1-C02-L07-S02",
+        "proposed_type": "pattern_explorer",
+        "title": "Two facts about me",
+        "scored": false,
+        "layout": "profile",
+        "profiles": [
+          {
+            "id": "maya",
+            "name": "Maya",
+            "facts": {
+              "Country": "Egypt",
+              "Nationality": "Egyptian"
+            },
+            "lines": [
+              {
+                "fact": "Country",
+                "speaker": "maya",
+                "text": "I'm from Egypt.",
+                "audio": {
+                  "text": "I'm from Egypt.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "أنا من مصر."
+              },
+              {
+                "fact": "Nationality",
+                "speaker": "maya",
+                "text": "I'm Egyptian.",
+                "audio": {
+                  "text": "I'm Egyptian.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "أنا مصرية."
+              }
+            ]
+          },
+          {
+            "id": "leo",
+            "name": "Leo",
+            "facts": {
+              "Country": "Brazil",
+              "Nationality": "Brazilian"
+            },
+            "lines": [
+              {
+                "fact": "Country",
+                "speaker": "leo",
+                "text": "I'm from Brazil.",
+                "audio": {
+                  "text": "I'm from Brazil.",
+                  "speaker": "leo"
+                }
+              },
+              {
+                "fact": "Nationality",
+                "speaker": "leo",
+                "text": "I'm Brazilian.",
+                "audio": {
+                  "text": "I'm Brazilian.",
+                  "speaker": "leo"
+                },
+                "optional_ar": "أنا برازيلي."
+              }
+            ]
+          }
+        ],
+        "required_labels": {
+          "Country": "دولة / بلد",
+          "Nationality": "جنسية"
+        },
+        "note": "These are two stated facts. A country of origin does not prove a person’s nationality.",
+        "optional_ar": "هما معلومتان منفصلتان. لا يمكن معرفة جنسية شخص من بلده وحده.",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits."
+      },
+      {
+        "id": "A1-C02-L07-S03",
+        "proposed_type": "language_card",
+        "title": "nationality",
+        "scored": false,
+        "target": {
+          "text": "nationality",
+          "audio": {
+            "text": "nationality",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "جنسية",
+        "example": {
+          "text": "Nationality: Egyptian.",
+          "audio": {
+            "text": "Nationality: Egyptian.",
+            "speaker": "narrator"
+          }
+        },
+        "group": null
+      },
+      {
+        "id": "A1-C02-L07-S04",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "nationality"
+        ],
+        "near_misses": [
+          {
+            "pattern": "جنسية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "country",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "جنسية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S05",
+        "proposed_type": "language_card",
+        "title": "Egyptian",
+        "scored": false,
+        "target": {
+          "text": "Egyptian",
+          "audio": {
+            "text": "Egyptian",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "مصري / مصرية",
+        "example": {
+          "text": "I'm Egyptian.",
+          "audio": {
+            "text": "I'm Egyptian.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1",
+          "title": "Nationality set 1",
+          "mode": "set"
+        },
+        "lexical_pair_country": "Egypt",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S06",
+        "proposed_type": "language_card",
+        "title": "Brazilian",
+        "scored": false,
+        "target": {
+          "text": "Brazilian",
+          "audio": {
+            "text": "Brazilian",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "برازيلي / برازيلية",
+        "example": {
+          "text": "I'm Brazilian.",
+          "audio": {
+            "text": "I'm Brazilian.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1",
+          "title": "Nationality set 1",
+          "mode": "set"
+        },
+        "lexical_pair_country": "Brazil",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S07",
+        "proposed_type": "language_card",
+        "title": "Japanese",
+        "scored": false,
+        "target": {
+          "text": "Japanese",
+          "audio": {
+            "text": "Japanese",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "ياباني / يابانية",
+        "example": {
+          "text": "I'm Japanese.",
+          "audio": {
+            "text": "I'm Japanese.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1",
+          "title": "Nationality set 1",
+          "mode": "set"
+        },
+        "lexical_pair_country": "Japan",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S08",
+        "proposed_type": "matching",
+        "title": "Country and nationality",
+        "scored": false,
+        "prompt": "Match the pairs.",
+        "optional_ar": "طابق كل كلمة بما يناسبها.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "Egypt",
+            "right": "Egyptian"
+          },
+          {
+            "id": "p2",
+            "left": "Brazil",
+            "right": "Brazilian"
+          },
+          {
+            "id": "p3",
+            "left": "Japan",
+            "right": "Japanese"
+          }
+        ],
+        "feedback_correct": "All pairs match.",
+        "feedback_incorrect": "Try the unmatched pairs again.",
+        "evidence": "recognition only; right pairs lock; unique complete pairs required",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S09",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Japanese"
+        ],
+        "near_misses": [
+          {
+            "pattern": "ياباني / يابانية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "Japan",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "ياباني / يابانية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S10",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Brazilian"
+        ],
+        "near_misses": [
+          {
+            "pattern": "برازيلي / برازيلية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "Brazil",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "برازيلي / برازيلية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S11",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Egyptian"
+        ],
+        "near_misses": [
+          {
+            "pattern": "مصري / مصرية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "Egypt",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "مصري / مصرية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 1-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S12",
+        "proposed_type": "language_card",
+        "title": "Chinese",
+        "scored": false,
+        "target": {
+          "text": "Chinese",
+          "audio": {
+            "text": "Chinese",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "صيني / صينية",
+        "example": {
+          "text": "I'm Chinese.",
+          "audio": {
+            "text": "I'm Chinese.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2",
+          "title": "Nationality set 2",
+          "mode": "set"
+        },
+        "lexical_pair_country": "China",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S13",
+        "proposed_type": "language_card",
+        "title": "Italian",
+        "scored": false,
+        "target": {
+          "text": "Italian",
+          "audio": {
+            "text": "Italian",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "إيطالي / إيطالية",
+        "example": {
+          "text": "I'm Italian.",
+          "audio": {
+            "text": "I'm Italian.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2",
+          "title": "Nationality set 2",
+          "mode": "set"
+        },
+        "lexical_pair_country": "Italy",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S14",
+        "proposed_type": "language_card",
+        "title": "Australian",
+        "scored": false,
+        "target": {
+          "text": "Australian",
+          "audio": {
+            "text": "Australian",
+            "speaker": "narrator"
+          }
+        },
+        "required_meaning": "أسترالي / أسترالية",
+        "example": {
+          "text": "I'm Australian.",
+          "audio": {
+            "text": "I'm Australian.",
+            "speaker": "narrator"
+          }
+        },
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2",
+          "title": "Nationality set 2",
+          "mode": "set"
+        },
+        "lexical_pair_country": "Australia",
+        "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+      },
+      {
+        "id": "A1-C02-L07-S15",
+        "proposed_type": "matching",
+        "title": "Country and nationality",
+        "scored": false,
+        "prompt": "Match the pairs.",
+        "optional_ar": "طابق كل كلمة بما يناسبها.",
+        "pairs": [
+          {
+            "id": "p1",
+            "left": "China",
+            "right": "Chinese"
+          },
+          {
+            "id": "p2",
+            "left": "Italy",
+            "right": "Italian"
+          },
+          {
+            "id": "p3",
+            "left": "Australia",
+            "right": "Australian"
+          }
+        ],
+        "feedback_correct": "All pairs match.",
+        "feedback_incorrect": "Try the unmatched pairs again.",
+        "evidence": "recognition only; right pairs lock; unique complete pairs required",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S16",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Australian"
+        ],
+        "near_misses": [
+          {
+            "pattern": "أسترالي / أسترالية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "Australia",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "أسترالي / أسترالية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S17",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Italian"
+        ],
+        "near_misses": [
+          {
+            "pattern": "إيطالي / إيطالية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "Italy",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "إيطالي / إيطالية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S18",
+        "proposed_type": "speaking",
+        "title": "Remember the word",
+        "scored": false,
+        "prompt": "Say it in English.",
+        "optional_ar": "قلها بالإنجليزية.",
+        "accepted": [
+          "Chinese"
+        ],
+        "near_misses": [
+          {
+            "pattern": "صيني / صينية",
+            "feedback": "Say it in English."
+          },
+          {
+            "pattern": "China",
+            "feedback": "Check the meaning and try again."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "صيني / صينية",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": {
+          "id": "A1-C02-L07-Nationality set 2-recall",
+          "title": "Remember the nationalities",
+          "mode": "sequence"
+        },
+        "evidence": "cued lexical recall; no visible English target",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S19",
+        "proposed_type": "choice",
+        "title": "Country or nationality?",
+        "scored": false,
+        "prompt": "Choose the nationality.",
+        "optional_ar": "اختر الجنسية.",
+        "options": [
+          {
+            "text": "Japan",
+            "correct": false,
+            "feedback": "Japan is a country."
+          },
+          {
+            "text": "Japanese",
+            "correct": true,
+            "feedback": "Yes. Japanese is a nationality adjective."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S20",
+        "proposed_type": "choice",
+        "title": "Two sentence patterns",
+        "scored": false,
+        "prompt": "Which sentence gives a nationality?",
+        "optional_ar": "أي جملة تذكر الجنسية؟",
+        "options": [
+          {
+            "text": "I'm from China.",
+            "correct": false,
+            "feedback": "This gives a country of origin."
+          },
+          {
+            "text": "I'm Chinese.",
+            "correct": true,
+            "feedback": "Correct."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S21",
+        "proposed_type": "notice",
+        "title": "Listen to the word beats",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "narrator",
+            "text": "Japanese",
+            "audio": {
+              "text": "Japanese",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "Chinese",
+            "audio": {
+              "text": "Chinese",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "Italian",
+            "audio": {
+              "text": "Italian",
+              "speaker": "narrator"
+            }
+          }
+        ],
+        "note": "Japanese: final syllable. Chinese: final syllable. Italian: stress the second syllable. Listen for the stronger part.",
+        "optional_ar": "استمع إلى المقطع الأقوى: الأخير في Japanese وChinese، والثاني في Italian.",
+        "pronunciation_focus": {
+          "accent": "British English target",
+          "models": [
+            {
+              "word": "Japanese",
+              "syllables": [
+                "Jap",
+                "a",
+                "nese"
+              ],
+              "stress_index": 2
+            },
+            {
+              "word": "Chinese",
+              "syllables": [
+                "Chi",
+                "nese"
+              ],
+              "stress_index": 1
+            },
+            {
+              "word": "Italian",
+              "focus": "primary stress on second syllable; do not assess a fixed syllable count"
+            }
+          ],
+          "audio_qa": "verify natural stress and syllabification in selected voice; no automatic stress rating"
+        }
+      },
+      {
+        "id": "A1-C02-L07-S22",
+        "proposed_type": "choice",
+        "title": "Hear the stress",
+        "scored": false,
+        "prompt": "Which part sounds stronger?",
+        "optional_ar": "أي مقطع أقوى؟",
+        "options": [
+          {
+            "text": "1 · Jap",
+            "correct": false,
+            "feedback": "Listen to the last part."
+          },
+          {
+            "text": "2 · a",
+            "correct": false,
+            "feedback": "Listen again."
+          },
+          {
+            "text": "3 · nese",
+            "correct": true,
+            "feedback": "Yes. The last syllable is stressed."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "Japanese",
+            "speaker": "narrator"
+          },
+          "transcript": "Japanese",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "audio_gate": "human audio QA before learner release",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "speaker_label": "hidden until answer"
+      },
+      {
+        "id": "A1-C02-L07-S23",
+        "proposed_type": "choice",
+        "title": "Count the beats",
+        "scored": false,
+        "prompt": "How many syllables?",
+        "optional_ar": "كم مقطعًا صوتيًا؟",
+        "options": [
+          {
+            "text": "2",
+            "correct": true,
+            "feedback": "Yes. Two syllables."
+          },
+          {
+            "text": "3",
+            "correct": false,
+            "feedback": "Listen again: two beats."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "Chinese",
+            "speaker": "narrator"
+          },
+          "transcript": "Chinese",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "audio_gate": "human audio QA before learner release",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "speaker_label": "hidden until answer"
+      },
+      {
+        "id": "A1-C02-L07-S24",
+        "proposed_type": "pronunciation",
+        "title": "Listen and repeat",
+        "scored": false,
+        "model": {
+          "speaker": "mia",
+          "text": "I'm Italian.",
+          "audio": {
+            "text": "I'm Italian.",
+            "speaker": "mia"
+          }
+        },
+        "focus": {
+          "marked": "Italian",
+          "tip": "Stress the second syllable."
+        },
+        "optional_ar": "النبر على المقطع الثاني.",
+        "evidence": "listen/repeat and word matching only; not measured stress"
+      },
+      {
+        "id": "A1-C02-L07-S25",
+        "proposed_type": "speaking",
+        "title": "Find the country word",
+        "scored": false,
+        "prompt": "Say the country name that goes with this nationality.",
+        "optional_ar": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص.",
+        "accepted": [
+          "Japan"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Japanese",
+            "feedback": "Say the country, not the nationality."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "الجنسية: ياباني / يابانية — اسم الدولة؟",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "reverse lexical association",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S26",
+        "proposed_type": "speaking",
+        "title": "Find the country word",
+        "scored": false,
+        "prompt": "Say the country name that goes with this nationality.",
+        "optional_ar": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص.",
+        "accepted": [
+          "China"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Chinese",
+            "feedback": "Say the country, not the nationality."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "الجنسية: صيني / صينية — اسم الدولة؟",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "reverse lexical association",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S27",
+        "proposed_type": "speaking",
+        "title": "Find the country word",
+        "scored": false,
+        "prompt": "Say the country name that goes with this nationality.",
+        "optional_ar": "اذكر اسم البلد المرتبط بالكلمة. هذا تدريب على الكلمات، وليس بيانات شخص.",
+        "accepted": [
+          "Brazil"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Brazilian",
+            "feedback": "Say the country, not the nationality."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": {
+          "text": "الجنسية: برازيلي / برازيلية — اسم الدولة؟",
+          "lang": "ar"
+        },
+        "role_facts": null,
+        "partner": null,
+        "group": null,
+        "evidence": "reverse lexical association",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S28",
+        "proposed_type": "dialogue",
+        "title": "Ask about nationality",
+        "scored": false,
+        "lines": [
+          {
+            "speaker": "alex",
+            "text": "What nationality are you?",
+            "audio": {
+              "text": "What nationality are you?",
+              "speaker": "alex"
+            },
+            "optional_ar": "ما جنسيتك؟"
+          },
+          {
+            "speaker": "nora",
+            "text": "I'm Australian.",
+            "audio": {
+              "text": "I'm Australian.",
+              "speaker": "nora"
+            },
+            "optional_ar": "أنا أسترالية."
+          },
+          {
+            "speaker": "nora",
+            "text": "And you?",
+            "audio": {
+              "text": "And you?",
+              "speaker": "nora"
+            }
+          },
+          {
+            "speaker": "alex",
+            "text": "I'm Italian.",
+            "audio": {
+              "text": "I'm Italian.",
+              "speaker": "alex"
+            },
+            "optional_ar": "أنا إيطالي."
+          }
+        ],
+        "note": "Nationality is stated by the person.",
+        "optional_ar": "الشخص هو من يذكر جنسيته."
+      },
+      {
+        "id": "A1-C02-L07-S29",
+        "proposed_type": "speaking",
+        "title": "Ask the question",
+        "scored": false,
+        "prompt": "Ask the visitor their nationality.",
+        "optional_ar": "اسأل الزائر عن جنسيته.",
+        "accepted": [
+          "What nationality are you?"
+        ],
+        "near_misses": [
+          {
+            "pattern": "Where are you from?",
+            "feedback": "Ask about nationality, not origin."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": null,
+        "partner": {
+          "speaker": "mia",
+          "text": "Hello.",
+          "audio": {
+            "text": "Hello.",
+            "speaker": "mia"
+          }
+        },
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S30",
+        "proposed_type": "choice",
+        "title": "Two different facts",
+        "scored": false,
+        "prompt": "What nationality does the speaker say?",
+        "optional_ar": "ما الجنسية التي ذكرها المتحدث؟",
+        "options": [
+          {
+            "text": "Egyptian",
+            "correct": false,
+            "feedback": "Egypt is her origin here."
+          },
+          {
+            "text": "Italian",
+            "correct": true,
+            "feedback": "Correct. She says Italian."
+          },
+          {
+            "text": "Japanese",
+            "correct": false,
+            "feedback": "Listen to the nationality."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "I'm from Egypt. I'm Italian.",
+            "speaker": "nora"
+          },
+          "transcript": "I'm from Egypt. I'm Italian.",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "speaker_label": "hidden until answer",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "audio_gate": "human audio QA before learner release"
+      },
+      {
+        "id": "A1-C02-L07-S31",
+        "proposed_type": "text_input",
+        "title": "Write the nationality",
+        "scored": false,
+        "prompt": "Write a sentence from the nationality field.",
+        "optional_ar": "اكتب جملة تذكر الجنسية.",
+        "accepted": [
+          "I'm Chinese.",
+          "I am Chinese."
+        ],
+        "near_misses": [
+          {
+            "pattern": "I'm from Chinese.",
+            "feedback": "Nationality does not use from."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Your nationality": "Chinese"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "writing_review": "Check capital I, capital C, any apostrophe and the full stop.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S32",
+        "proposed_type": "guided_exchange",
+        "title": "Meet a visitor",
+        "scored": false,
+        "goal": "Exchange nationalities.",
+        "optional_ar": null,
+        "role_facts": {
+          "Your nationality": "Brazilian",
+          "Your country": "Japan"
+        },
+        "turns": [
+          {
+            "partner": {
+              "speaker": "mia",
+              "text": "Hello.",
+              "audio": {
+                "text": "Hello.",
+                "speaker": "mia"
+              }
+            },
+            "instruction": "Ask about nationality.",
+            "optional_ar": "اسأل عن الجنسية.",
+            "accepted": [
+              "What nationality are you?"
+            ],
+            "required_moves": [
+              "Ask about nationality."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where are you from?",
+                "feedback": "Ask about nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "mia",
+              "text": "I'm Egyptian. And you?",
+              "audio": {
+                "text": "I'm Egyptian. And you?",
+                "speaker": "mia"
+              }
+            },
+            "instruction": "Give your nationality.",
+            "optional_ar": "اذكر جنسيتك.",
+            "accepted": [
+              "I'm Brazilian.",
+              "I am Brazilian."
+            ],
+            "required_moves": [
+              "Give your nationality."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm Japanese.",
+                "feedback": "Check the nationality field."
+              },
+              {
+                "pattern": "I'm from Brazil.",
+                "feedback": "Give your nationality, not country."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "mia",
+              "text": "Where are you from?",
+              "audio": {
+                "text": "Where are you from?",
+                "speaker": "mia"
+              }
+            },
+            "instruction": "Give your country.",
+            "optional_ar": "اذكر بلدك.",
+            "accepted": [
+              "I'm from Japan.",
+              "I am from Japan."
+            ],
+            "required_moves": [
+              "Give your country."
+            ],
+            "near_misses": [
+              {
+                "pattern": "I'm from Brazil.",
+                "feedback": "Check the country field."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          }
+        ],
+        "closing": {
+          "speaker": "mia",
+          "text": "Nice to meet you.",
+          "audio": {
+            "text": "Nice to meet you.",
+            "speaker": "mia"
+          }
+        },
+        "help_policy": "closed by default; role facts always visible; current instruction only; skip is practice, not success",
+        "evidence": "fixed-fact communicative rehearsal; record support and modality per turn",
+        "role_facts_display": "persistent; nested cards may be flattened into concise labelled fields; do not invent new contract without documenting",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L07-S33",
+        "proposed_type": "recap",
+        "title": "What you can do",
+        "scored": false,
+        "items": [
+          "Country: Japan → I’m from Japan.",
+          "Nationality: Japanese → I’m Japanese.",
+          "What nationality are you?",
+          "Use the nationality stated by the person."
+        ],
+        "evidence": "self-review, not mastery"
+      }
+    ],
+    "scenario_policy": "All profiles and role cards are fictional exercise facts, not global character biographies. Existing names are voice/cast roles; a new card set is explicitly labelled as a new role. Never transfer facts between cards. Within a scenario, facts remain invariant.",
+    "support_policy": "Required Arabic meanings/cues and role facts remain visible with optional Arabic support off. Model answers and future turns hidden. Any answer matching is constrained text evidence, not pronunciation or proficiency.",
+    "task_fact_policy": "Label every changed fact set Practice card / بطاقة تدريبية; distinguish fictional learner roles from the recurring cast. For each task the explicitly supplied facts are authoritative. No new global biography is established.",
+    "counts": {
+      "authored_screens": 33,
+      "presentation_containers": 29,
+      "response_screens": 21,
+      "conversation_required_turns": 3
+    }
+  },
+  {
+    "status": "v1.1 topic-policy educational design; not import-ready JSON",
+    "architecture": {
+      "id": "A1-C02-L04",
+      "position": 7,
+      "title": "Talking About Another Person",
+      "architecture_decision": "KEEP + IMPROVE",
+      "review_decision": "KEEP + IMPROVE",
+      "can_do": "Describe an individual’s name, role, origin and nationality.",
+      "core_words": [],
+      "core_word_ids": [],
+      "new_or_developed_chunks": [
+        "He is / He's [fact].",
+        "She is / She's [fact].",
+        "He's from [place].",
+        "She's a [role]."
+      ],
+      "supporting_chunks": [],
+      "grammar_ids": [
+        "EMP-A1-U01-GR-016",
+        "EMP-A1-U01-GR-017",
+        "EMP-A1-U01-GR-019"
+      ],
+      "sentence_pattern_ids": [
+        "EMP-A1-U01-SP-030",
+        "EMP-A1-U01-SP-031",
+        "EMP-A1-U01-SP-033",
+        "EMP-A1-U01-SP-034"
+      ],
+      "functional_ids": [],
+      "communicative_function_ids": [
+        "EMP-A1-U01-CF-013",
+        "EMP-A1-U01-CF-014",
+        "EMP-A1-U01-CF-015"
+      ],
+      "competency_ids": [
+        "LC-A1-U01-COMP-09",
+        "LC-A1-U01-COMP-10",
+        "LC-A1-U01-COMP-19",
+        "LC-A1-U01-COMP-16"
+      ],
+      "prerequisites": [
+        "A1-C02-L07"
+      ],
+      "approved_activity_sequence": [
+        "Hear two visitor introductions with known vocabulary",
+        "Explore he/she/is and contractions with explicit referents",
+        "Practise reporting facts, listen and read new descriptions",
+        "Write and report from supplied cards"
+      ],
+      "recycling_from_architecture": "Previously taught countries, six nationalities, roles, introductions and group forms as appropriate.",
+      "approved_refinement": "No new nationality words; all nationality use is recycling of L07.",
+      "design_anchor": "Visitor profiles",
+      "proposed_learning_experience": "Report known facts from visitor cards using he and she.",
+      "boundary_and_risk": "Keep he/she affirmative only; no new nationality requirement.",
+      "exit_evidence_design": "Describe two visitors from supplied facts.",
+      "capability_dependency": "Profile board and pattern explorer, fixed-fact speaking/typing. A raw text writing attempt is not pronunciation.",
+      "status": "revised design proposal; supersedes lexical ownership only"
+    },
+    "learner_promise": "Tell someone about another person.",
+    "optional_ar": "تحدّث عن شخص آخر واذكر معلوماته.",
+    "estimated_minutes_range": [
+      11,
+      16
+    ],
+    "cycles": [
+      "Report a person’s facts",
+      "Read, listen and report"
+    ],
+    "activities": [
+      {
+        "id": "A1-C02-L04-S01",
+        "proposed_type": "lesson_opening",
+        "title": "Talking About Another Person",
+        "scored": false,
+        "prompt": "Tell someone about another person.",
+        "optional_ar": "تحدّث عن شخص آخر واذكر معلوماته."
+      },
+      {
+        "id": "A1-C02-L04-S13",
+        "proposed_type": "dialogue",
+        "title": "Meet two visitors",
+        "scored": false,
+        "lines": [
+          {
+            "speaker": "maya",
+            "text": "I'm Maya. I'm a student. I'm from Egypt.",
+            "audio": {
+              "text": "I'm Maya. I'm a student. I'm from Egypt.",
+              "speaker": "maya"
+            },
+            "optional_ar": "أنا مايا. أنا طالبة. أنا من مصر."
+          },
+          {
+            "speaker": "leo",
+            "text": "I'm Leo. I'm a student. I'm from Brazil.",
+            "audio": {
+              "text": "I'm Leo. I'm a student. I'm from Brazil.",
+              "speaker": "leo"
+            },
+            "optional_ar": "أنا ليو. أنا طالب. أنا من البرازيل."
+          }
+        ],
+        "note": "Practice cards: Maya and Leo are the two people in the following report."
+      },
+      {
+        "id": "A1-C02-L04-S04",
+        "proposed_type": "pattern_explorer",
+        "title": "He or she?",
+        "scored": false,
+        "layout": "perspective",
+        "participants": [
+          {
+            "id": "maya",
+            "name": "Maya",
+            "facts": {
+              "Pronoun": "she",
+              "Country": "Egypt",
+              "Nationality": "Egyptian",
+              "Role": "Student"
+            }
+          },
+          {
+            "id": "leo",
+            "name": "Leo",
+            "facts": {
+              "Pronoun": "he",
+              "Country": "Brazil",
+              "Nationality": "Brazilian",
+              "Role": "Student"
+            }
+          },
+          {
+            "id": "alex",
+            "name": "Alex"
+          }
+        ],
+        "models": [
+          {
+            "speaker": "maya",
+            "addressee": [
+              "alex"
+            ],
+            "referent": [
+              "leo"
+            ],
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "He's from Brazil.",
+                "audio": {
+                  "text": "He's from Brazil.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "هو من البرازيل."
+              },
+              {
+                "speaker": "maya",
+                "text": "He is Brazilian.",
+                "audio": {
+                  "text": "He is Brazilian.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "speaker": "maya",
+                "text": "He's a student.",
+                "audio": {
+                  "text": "He's a student.",
+                  "speaker": "maya"
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "leo",
+            "addressee": [
+              "alex"
+            ],
+            "referent": [
+              "maya"
+            ],
+            "lines": [
+              {
+                "speaker": "leo",
+                "text": "She's from Egypt.",
+                "audio": {
+                  "text": "She's from Egypt.",
+                  "speaker": "leo"
+                },
+                "optional_ar": "هي من مصر."
+              },
+              {
+                "speaker": "leo",
+                "text": "She is Egyptian.",
+                "audio": {
+                  "text": "She is Egyptian.",
+                  "speaker": "leo"
+                }
+              },
+              {
+                "speaker": "leo",
+                "text": "She's a student.",
+                "audio": {
+                  "text": "She's a student.",
+                  "speaker": "leo"
+                }
+              }
+            ]
+          }
+        ],
+        "required_labels": {
+          "Pronoun": "الضمير",
+          "Nationality": "جنسية",
+          "Role": "الدور"
+        },
+        "note": "He and she describe someone else. Both use is.",
+        "optional_ar": "he وshe للحديث عن شخص آخر. نستخدم is مع كليهما.",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits."
+      },
+      {
+        "id": "A1-C02-L04-S22",
+        "proposed_type": "notice",
+        "title": "Full and short forms",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "narrator",
+            "text": "He is Daniel.",
+            "audio": {
+              "text": "He is Daniel.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "He's Daniel.",
+            "audio": {
+              "text": "He's Daniel.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "She is Sofia.",
+            "audio": {
+              "text": "She is Sofia.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "She's Sofia.",
+            "audio": {
+              "text": "She's Sofia.",
+              "speaker": "narrator"
+            }
+          }
+        ],
+        "note": "He is = He’s. She is = She’s. Use the name without a.",
+        "optional_ar": "الصيغتان الكاملتان والمختصرتان لهما المعنى نفسه."
+      },
+      {
+        "id": "A1-C02-L04-S03",
+        "proposed_type": "choice",
+        "title": "Talk about Maya",
+        "scored": false,
+        "prompt": "Maya’s card says she · Egypt. Choose the sentence.",
+        "optional_ar": "اختر جملة تصف مايا.",
+        "options": [
+          {
+            "text": "She is from Egypt.",
+            "correct": true,
+            "feedback": "Correct."
+          },
+          {
+            "text": "He is from Egypt.",
+            "correct": false,
+            "feedback": "Use the pronoun on Maya’s card."
+          },
+          {
+            "text": "I'm from Egypt.",
+            "correct": false,
+            "feedback": "You are talking about Maya."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S08",
+        "proposed_type": "reorder",
+        "title": "Put the description in order",
+        "scored": false,
+        "prompt": "Put the words in order.",
+        "optional_ar": "رتّب الكلمات.",
+        "items": [
+          "Egypt.",
+          "from",
+          "is",
+          "She"
+        ],
+        "correct_order": [
+          "She",
+          "is",
+          "from",
+          "Egypt."
+        ],
+        "feedback_correct": "Yes. She is from Egypt.",
+        "feedback_incorrect": "Check the word order and try again.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S09",
+        "proposed_type": "pronunciation",
+        "title": "Listen and repeat",
+        "scored": false,
+        "model": {
+          "speaker": "narrator",
+          "text": "She's Egyptian.",
+          "audio": {
+            "text": "She's Egyptian.",
+            "speaker": "narrator"
+          }
+        },
+        "focus": {
+          "marked": "She's",
+          "tip": "Say she’s as one short chunk."
+        },
+        "optional_ar": "استمع إلى الاختصار وكرره.",
+        "evidence": "rehearsal only"
+      },
+      {
+        "id": "A1-C02-L04-S10",
+        "proposed_type": "speaking",
+        "title": "Talk about Maya",
+        "scored": false,
+        "prompt": "Say where Maya is from.",
+        "optional_ar": "اذكر بلد مايا.",
+        "accepted": [
+          "She's from Egypt.",
+          "She is from Egypt."
+        ],
+        "near_misses": [
+          {
+            "pattern": "He's from Egypt.",
+            "feedback": "Use she."
+          },
+          {
+            "pattern": "I'm from Egypt.",
+            "feedback": "Talk about Maya."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Name": "Maya",
+          "Pronoun": "she",
+          "Country": "Egypt"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S11",
+        "proposed_type": "speaking",
+        "title": "Talk about Leo",
+        "scored": false,
+        "prompt": "Say Leo’s nationality.",
+        "optional_ar": "اذكر جنسية ليو.",
+        "accepted": [
+          "He's Brazilian.",
+          "He is Brazilian."
+        ],
+        "near_misses": [
+          {
+            "pattern": "He's from Brazil.",
+            "feedback": "Give the nationality."
+          },
+          {
+            "pattern": "She's Brazilian.",
+            "feedback": "Use he."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Name": "Leo",
+          "Pronoun": "he",
+          "Nationality": "Brazilian"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S23",
+        "proposed_type": "choice",
+        "title": "Listen to a new description",
+        "scored": false,
+        "prompt": "What is Daniel’s role?",
+        "optional_ar": "ما دور دانيال؟",
+        "options": [
+          {
+            "text": "Student",
+            "correct": false,
+            "feedback": "Listen for the role."
+          },
+          {
+            "text": "Teacher",
+            "correct": true,
+            "feedback": "Correct."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "He's Daniel. He's a teacher. He's from Italy.",
+            "speaker": "alex"
+          },
+          "transcript": "He's Daniel. He's a teacher. He's from Italy.",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "speaker_label": "hidden until answer",
+        "audio_gate": "human audio QA before learner release"
+      },
+      {
+        "id": "A1-C02-L04-S24",
+        "proposed_type": "choice",
+        "title": "Read a visitor note",
+        "scored": false,
+        "prompt": "What is Sofia’s nationality?",
+        "optional_ar": "اقرأ واختر الجنسية.",
+        "options": [
+          {
+            "text": "Japanese",
+            "correct": false,
+            "feedback": "Check the nationality."
+          },
+          {
+            "text": "Chinese",
+            "correct": true,
+            "feedback": "Correct."
+          },
+          {
+            "text": "Italian",
+            "correct": false,
+            "feedback": "Check the nationality."
+          }
+        ],
+        "stimulus": {
+          "kind": "text",
+          "text": "She's Sofia. She's Chinese. She's a student."
+        },
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S25",
+        "proposed_type": "text_input",
+        "title": "Write a role",
+        "scored": false,
+        "prompt": "Write a sentence about the role.",
+        "optional_ar": "اكتب جملة عن دوره.",
+        "accepted": [
+          "He's a teacher.",
+          "He is a teacher."
+        ],
+        "near_misses": [
+          {
+            "pattern": "He's teacher.",
+            "feedback": "Use a before teacher."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Name": "Daniel",
+          "Pronoun": "he",
+          "Role": "Teacher"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "writing_review": "Check capital H, any apostrophe and full stop.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S26",
+        "proposed_type": "text_input",
+        "title": "Write a nationality",
+        "scored": false,
+        "prompt": "Write a sentence about the nationality.",
+        "optional_ar": "اكتب جملة عن جنسيتها.",
+        "accepted": [
+          "She's Japanese.",
+          "She is Japanese."
+        ],
+        "near_misses": [
+          {
+            "pattern": "She's Japan.",
+            "feedback": "Use the nationality adjective."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Name": "Emma",
+          "Pronoun": "she",
+          "Nationality": "Japanese"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "writing_review": "Check capital S, any apostrophe and full stop.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S28",
+        "proposed_type": "guided_exchange",
+        "title": "Report two visitor cards",
+        "scored": false,
+        "goal": "Tell Alex about two visitors.",
+        "optional_ar": null,
+        "role_facts": {
+          "Visitor 1": {
+            "Name": "Nora",
+            "Pronoun": "she",
+            "Country": "Italy",
+            "Nationality": "Australian",
+            "Role": "Teacher"
+          },
+          "Visitor 2": {
+            "Name": "Eli",
+            "Pronoun": "he",
+            "Country": "Egypt",
+            "Nationality": "Egyptian",
+            "Role": "Student"
+          }
+        },
+        "turns": [
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Hello.",
+              "audio": {
+                "text": "Hello.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Say Nora’s name and role.",
+            "optional_ar": "اذكر اسم نورا ودورها.",
+            "accepted": [
+              "She's Nora. She's a teacher.",
+              "She is Nora. She is a teacher.",
+              "She's a teacher. She's Nora.",
+              "She is a teacher. She is Nora.",
+              "This is Nora. She's a teacher.",
+              "This is Nora. She is a teacher."
+            ],
+            "required_moves": [
+              "Say Nora’s name and role."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She's Nora.",
+                "feedback": "Add her role."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Give Nora’s country and nationality.",
+            "optional_ar": "اذكر بلد نورا وجنسيتها.",
+            "accepted": [
+              "She's from Italy. She's Australian.",
+              "She is from Italy. She is Australian.",
+              "She's Australian. She's from Italy.",
+              "She is Australian. She is from Italy."
+            ],
+            "required_moves": [
+              "Give Nora’s country and nationality."
+            ],
+            "near_misses": [
+              {
+                "pattern": "She's Italian.",
+                "feedback": "Check the stated nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Give Eli’s name and role.",
+            "optional_ar": "اذكر اسم إيلي ودوره.",
+            "accepted": [
+              "He's Eli. He's a student.",
+              "He is Eli. He is a student.",
+              "He's a student. He's Eli.",
+              "He is a student. He is Eli.",
+              "This is Eli. He's a student.",
+              "This is Eli. He is a student."
+            ],
+            "required_moves": [
+              "Give Eli’s name and role."
+            ],
+            "near_misses": [
+              {
+                "pattern": "He's Eli.",
+                "feedback": "Add his role."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Give Eli’s country and nationality.",
+            "optional_ar": "اذكر بلد إيلي وجنسيته.",
+            "accepted": [
+              "He's from Egypt. He's Egyptian.",
+              "He is from Egypt. He is Egyptian.",
+              "He's Egyptian. He's from Egypt.",
+              "He is Egyptian. He is from Egypt."
+            ],
+            "required_moves": [
+              "Give Eli’s country and nationality."
+            ],
+            "near_misses": [
+              {
+                "pattern": "He's from Egypt.",
+                "feedback": "Add his nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          }
+        ],
+        "closing": {
+          "speaker": "alex",
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "alex"
+          }
+        },
+        "help_policy": "closed by default; role facts always visible; current instruction only; skip is practice, not success",
+        "evidence": "fixed-fact communicative rehearsal; record support and modality per turn",
+        "role_facts_display": "persistent; nested cards may be flattened into concise labelled fields; do not invent new contract without documenting",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L04-S27",
+        "proposed_type": "recap",
+        "title": "What you can do",
+        "scored": false,
+        "items": [
+          "He is / He’s a student.",
+          "She is / She’s from Italy.",
+          "Use the stated nationality, not a guess."
+        ],
+        "evidence": "self-review, not mastery"
+      }
+    ],
+    "scenario_policy": "All profiles and role cards are fictional exercise facts, not global character biographies. Existing names are voice/cast roles; a new card set is explicitly labelled as a new role. Never transfer facts between cards. Within a scenario, facts remain invariant.",
+    "support_policy": "Required Arabic meanings/cues and role facts remain visible with optional Arabic support off. Model answers and future turns hidden. Any answer matching is constrained text evidence, not pronunciation or proficiency.",
+    "task_fact_policy": "Label every changed fact set Practice card / بطاقة تدريبية; distinguish fictional learner roles from the recurring cast. For each task the explicitly supplied facts are authoritative. No new global biography is established.",
+    "counts": {
+      "authored_screens": 15,
+      "presentation_containers": 15,
+      "response_screens": 10,
+      "conversation_required_turns": 4
+    }
+  },
+  {
+    "status": "v1.1 topic-policy educational design; not import-ready JSON",
+    "architecture": {
+      "id": "A1-C02-L09",
+      "position": 8,
+      "title": "Introducing a Group",
+      "architecture_decision": "KEEP + IMPROVE",
+      "review_decision": "KEEP + IMPROVE — focused group communication",
+      "can_do": "Describe and introduce several people using they and these are.",
+      "core_words": [],
+      "core_word_ids": [],
+      "new_or_developed_chunks": [
+        "They're [nationality].",
+        "They're from [place].",
+        "They're students.",
+        "These are my friends.",
+        "This is [name] and [name].",
+        "They're in Room A."
+      ],
+      "supporting_chunks": [],
+      "grammar_ids": [
+        "EMP-A1-U01-GR-018",
+        "EMP-A1-U01-GR-035"
+      ],
+      "sentence_pattern_ids": [
+        "EMP-A1-U01-SP-032",
+        "EMP-A1-U01-SP-049",
+        "EMP-A1-U01-SP-050",
+        "EMP-A1-U01-SP-066"
+      ],
+      "functional_ids": [
+        "EMP-A1-U01-FE-036",
+        "EMP-A1-U01-FE-037"
+      ],
+      "communicative_function_ids": [
+        "EMP-A1-U01-CF-021"
+      ],
+      "competency_ids": [
+        "LC-A1-U01-COMP-10",
+        "LC-A1-U01-COMP-12",
+        "LC-A1-U01-COMP-18",
+        "LC-A1-U01-COMP-19",
+        "LC-A1-U01-COMP-09",
+        "LC-A1-U01-COMP-16"
+      ],
+      "prerequisites": [
+        "A1-C02-L04"
+      ],
+      "approved_activity_sequence": [
+        "Introduce one friend versus two friends",
+        "Hear this/these and practise full introduction",
+        "Explore we/you/they with fixed group membership",
+        "Report shared roles/rooms; distinguish shared and individual facts; one recycled country practice.",
+        "Introduce two friends in cumulative mission"
+      ],
+      "recycling_from_architecture": "Previously taught countries, six nationalities, roles, introductions and group forms as appropriate.",
+      "approved_refinement": "No new nationality words; social introductions and group facts are central.",
+      "design_anchor": "Introducing friends at the centre",
+      "proposed_learning_experience": "Introduce friends; distinguish we/you/they; report shared roles/rooms; recycle one familiar country and one individual nationality.",
+      "boundary_and_risk": "No third-person questions or negatives until L10/L11; no inference from appearance or origin.",
+      "exit_evidence_design": "Introduce two friends and accurately report shared and individual facts.",
+      "capability_dependency": "Scene/perspective views, profile board, pattern explorer, scripted group introduction.",
+      "status": "revised design proposal; supersedes lexical ownership only"
+    },
+    "learner_promise": "Introduce several people and describe shared facts.",
+    "optional_ar": "قدّم مجموعة أشخاص واذكر المعلومات المشتركة بينهم.",
+    "estimated_minutes_range": [
+      12,
+      18
+    ],
+    "cycles": [
+      "Introduce friends",
+      "Report shared facts",
+      "Milestone 2"
+    ],
+    "activities": [
+      {
+        "id": "A1-C02-L09-S01",
+        "proposed_type": "lesson_opening",
+        "title": "Introducing a Group",
+        "scored": false,
+        "prompt": "Introduce several people and describe shared facts.",
+        "optional_ar": "قدّم مجموعة أشخاص واذكر المعلومات المشتركة بينهم."
+      },
+      {
+        "id": "A1-C02-L09-S13",
+        "proposed_type": "scene_sequence",
+        "title": "Welcome two friends",
+        "scored": false,
+        "scenes": [
+          {
+            "label": "One friend",
+            "image": "one-friend",
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "Hello. This is my friend, Mia.",
+                "audio": {
+                  "text": "Hello. This is my friend, Mia.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "speaker": "alex",
+                "text": "Nice to meet you.",
+                "audio": {
+                  "text": "Nice to meet you.",
+                  "speaker": "alex"
+                }
+              }
+            ]
+          },
+          {
+            "label": "Two friends",
+            "image": "two-friends",
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "These are my friends, Leo and Mia.",
+                "audio": {
+                  "text": "These are my friends, Leo and Mia.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "هذان صديقاي، ليو وميا."
+              },
+              {
+                "speaker": "alex",
+                "text": "Nice to meet you.",
+                "audio": {
+                  "text": "Nice to meet you.",
+                  "speaker": "alex"
+                }
+              },
+              {
+                "speaker": "leo",
+                "text": "Nice to meet you, too.",
+                "audio": {
+                  "text": "Nice to meet you, too.",
+                  "speaker": "leo"
+                }
+              }
+            ]
+          }
+        ],
+        "evidence": "presentation only",
+        "completion": "Visit all scenes; independent audio; back/replay; no scored answer."
+      },
+      {
+        "id": "A1-C02-L09-S14",
+        "proposed_type": "notice",
+        "title": "One or two friends",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "narrator",
+            "text": "This is my friend, Mia.",
+            "audio": {
+              "text": "This is my friend, Mia.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "These are my friends, Leo and Mia.",
+            "audio": {
+              "text": "These are my friends, Leo and Mia.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "This is Leo and Mia.",
+            "audio": {
+              "text": "This is Leo and Mia.",
+              "speaker": "narrator"
+            }
+          }
+        ],
+        "note": "Use these are to introduce more than one friend. This is Leo and Mia is also natural when introducing named people.",
+        "optional_ar": "استخدم These are لتقديم أكثر من صديق. ويصح أيضًا This is Leo and Mia عند تقديمهما بالاسم.",
+        "asset": "one-two-friends",
+        "highlight": [
+          "This is",
+          "These are",
+          "friend",
+          "friends"
+        ],
+        "bounded_plural": "friends"
+      },
+      {
+        "id": "A1-C02-L09-S15",
+        "proposed_type": "pronunciation",
+        "title": "Hear this and these",
+        "scored": false,
+        "model": {
+          "speaker": "narrator",
+          "text": "This is. These are.",
+          "audio": {
+            "text": "This is. These are.",
+            "speaker": "narrator"
+          }
+        },
+        "focus": {
+          "marked": "This / These",
+          "tip": "Listen: this has a short vowel; these has a longer vowel and ends with a voiced z sound."
+        },
+        "optional_ar": "استمع إلى الفرق بين الصوتين ونهاية الكلمة.",
+        "evidence": "rehearsal and self-comparison only; human audio QA"
+      },
+      {
+        "id": "A1-C02-L09-S16",
+        "proposed_type": "choice",
+        "title": "Which word?",
+        "scored": false,
+        "prompt": "Which word comes first?",
+        "optional_ar": "ما أول كلمة؟",
+        "options": [
+          {
+            "text": "This",
+            "correct": false,
+            "feedback": "Listen to the first word."
+          },
+          {
+            "text": "These",
+            "correct": true,
+            "feedback": "Correct. These."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "These are my friends.",
+            "speaker": "maya"
+          },
+          "transcript": "These are my friends.",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "audio_gate": "human audio QA before learner release",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "speaker_label": "hidden until answer"
+      },
+      {
+        "id": "A1-C02-L09-S17",
+        "proposed_type": "reorder",
+        "title": "Introduce two friends",
+        "scored": false,
+        "prompt": "Put the words in order.",
+        "optional_ar": "رتّب الكلمات.",
+        "items": [
+          "Mia.",
+          "and",
+          "Leo",
+          "friends,",
+          "my",
+          "are",
+          "These"
+        ],
+        "correct_order": [
+          "These",
+          "are",
+          "my",
+          "friends,",
+          "Leo",
+          "and",
+          "Mia."
+        ],
+        "feedback_correct": "Yes. These are my friends, Leo and Mia.",
+        "feedback_incorrect": "Check the word order and try again.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S18",
+        "proposed_type": "speaking",
+        "title": "Introduce your friends",
+        "scored": false,
+        "prompt": "Introduce both friends using These are.",
+        "optional_ar": "قدّم الصديقين باستخدام These are.",
+        "accepted": [
+          "These are my friends, Leo and Mia.",
+          "These are my friends, Mia and Leo."
+        ],
+        "near_misses": [
+          {
+            "pattern": "This is Leo and Mia.",
+            "feedback": "That is a natural introduction. Here practise These are."
+          },
+          {
+            "pattern": "These are my friend, Leo and Mia.",
+            "feedback": "Use friends for two people."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Friends": "Leo and Mia"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S19",
+        "proposed_type": "pattern_explorer",
+        "title": "Talk about the same group",
+        "scored": false,
+        "layout": "perspective",
+        "participants": [
+          {
+            "id": "leo",
+            "name": "Leo",
+            "facts": {
+              "Role": "Student",
+              "Room": "Room A"
+            }
+          },
+          {
+            "id": "mia",
+            "name": "Mia",
+            "facts": {
+              "Role": "Student",
+              "Room": "Room A"
+            }
+          },
+          {
+            "id": "maya",
+            "name": "Maya"
+          },
+          {
+            "id": "alex",
+            "name": "Alex"
+          }
+        ],
+        "groups": [
+          {
+            "id": "pair",
+            "members": [
+              "leo",
+              "mia"
+            ]
+          }
+        ],
+        "models": [
+          {
+            "speaker": "leo",
+            "addressee": [
+              "alex"
+            ],
+            "referent": [
+              "leo",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "leo",
+                "text": "We're students.",
+                "audio": {
+                  "text": "We're students.",
+                  "speaker": "leo"
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "alex",
+            "addressee": [
+              "leo",
+              "mia"
+            ],
+            "referent": [
+              "leo",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "alex",
+                "text": "You're students.",
+                "audio": {
+                  "text": "You're students.",
+                  "speaker": "alex"
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "maya",
+            "addressee": [
+              "alex"
+            ],
+            "referent": [
+              "leo",
+              "mia"
+            ],
+            "lines": [
+              {
+                "speaker": "maya",
+                "text": "They're students.",
+                "audio": {
+                  "text": "They're students.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "هما طالبان."
+              },
+              {
+                "speaker": "maya",
+                "text": "They are students.",
+                "audio": {
+                  "text": "They are students.",
+                  "speaker": "maya"
+                }
+              },
+              {
+                "speaker": "maya",
+                "text": "They're in Room A.",
+                "audio": {
+                  "text": "They're in Room A.",
+                  "speaker": "maya"
+                },
+                "optional_ar": "هما في الغرفة A."
+              }
+            ]
+          }
+        ],
+        "required_labels": {
+          "Speaking": "يتحدث",
+          "Listening": "يستمع",
+          "Group": "مجموعة"
+        },
+        "note": "They describes people outside the speaker and addressee. Group membership and shared facts stay the same.",
+        "optional_ar": "they للحديث عن أشخاص آخرين. المعلومات المشتركة لا تتغير.",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits."
+      },
+      {
+        "id": "A1-C02-L09-S20",
+        "proposed_type": "choice",
+        "title": "Choose the shared fact",
+        "scored": false,
+        "prompt": "Both people are students. Maya talks about them to Alex.",
+        "optional_ar": "مايا تتحدث عنهما إلى أليكس.",
+        "options": [
+          {
+            "text": "They're students.",
+            "correct": true,
+            "feedback": "Correct."
+          },
+          {
+            "text": "We're students.",
+            "correct": false,
+            "feedback": "Maya is not in the group."
+          },
+          {
+            "text": "You're students.",
+            "correct": false,
+            "feedback": "Maya is speaking to Alex, not the group."
+          }
+        ],
+        "stimulus": null,
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S21",
+        "proposed_type": "pattern_explorer",
+        "title": "Same or different?",
+        "scored": false,
+        "layout": "profile",
+        "profiles": [
+          {
+            "id": "same",
+            "name": "Two visitors",
+            "facts": {
+              "Nora": "Teacher · Room A",
+              "Emma": "Teacher · Room A"
+            },
+            "lines": [
+              {
+                "speaker": "narrator",
+                "text": "They're teachers.",
+                "audio": {
+                  "text": "They're teachers.",
+                  "speaker": "narrator"
+                }
+              },
+              {
+                "speaker": "narrator",
+                "text": "They're in Room A.",
+                "audio": {
+                  "text": "They're in Room A.",
+                  "speaker": "narrator"
+                }
+              }
+            ]
+          },
+          {
+            "id": "different",
+            "name": "Two other visitors",
+            "facts": {
+              "Eli": "Student · Room B",
+              "Daniel": "Teacher · Room B"
+            },
+            "lines": [
+              {
+                "speaker": "narrator",
+                "text": "They're in Room B.",
+                "audio": {
+                  "text": "They're in Room B.",
+                  "speaker": "narrator"
+                }
+              },
+              {
+                "speaker": "narrator",
+                "text": "Eli is a student. Daniel is a teacher.",
+                "audio": {
+                  "text": "Eli is a student. Daniel is a teacher.",
+                  "speaker": "narrator"
+                }
+              }
+            ]
+          }
+        ],
+        "note": "Both cards in each pair are fictional. Report only shared facts.",
+        "optional_ar": "اذكر المعلومات المشتركة فقط. إذا اختلف الدور، تحدّث عن كل شخص على حدة.",
+        "completion": "Open every authored view; no scored answer; stop audio on change; use approved layout when it fits.",
+        "required_labels": {
+          "Role": "الدور",
+          "Room": "الغرفة"
+        }
+      },
+      {
+        "id": "A1-C02-L09-S31",
+        "proposed_type": "speaking",
+        "title": "Report a shared room",
+        "scored": false,
+        "prompt": "Say which room both visitors are in.",
+        "optional_ar": "اذكر الغرفة التي يوجد فيها الزائران.",
+        "accepted": [
+          "They're in Room B.",
+          "They are in Room B."
+        ],
+        "near_misses": [
+          {
+            "pattern": "They're students.",
+            "feedback": "Their roles are different. Give the shared room."
+          },
+          {
+            "pattern": "We're in Room B.",
+            "feedback": "Talk about the other people."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Eli": "Student · Room B",
+          "Daniel": "Teacher · Room B"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S23",
+        "proposed_type": "speaking",
+        "title": "Report a shared country",
+        "scored": false,
+        "prompt": "Say where both visitors are from.",
+        "optional_ar": "اذكر بلدهما المشترك.",
+        "accepted": [
+          "They're from the UK.",
+          "They are from the UK.",
+          "They're from the United Kingdom.",
+          "They are from the United Kingdom."
+        ],
+        "near_misses": [
+          {
+            "pattern": "They're from UK.",
+            "feedback": "Use the before UK."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": true,
+        "cue": null,
+        "role_facts": {
+          "Visitors": "Nora and Emma",
+          "Both countries": "the UK"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S32",
+        "proposed_type": "choice",
+        "title": "Listen to a group description",
+        "scored": false,
+        "prompt": "What is their shared role?",
+        "optional_ar": "ما دورهما المشترك؟",
+        "options": [
+          {
+            "text": "Teachers",
+            "correct": false,
+            "feedback": "Listen to their role."
+          },
+          {
+            "text": "Students",
+            "correct": true,
+            "feedback": "Correct. They are students."
+          }
+        ],
+        "stimulus": {
+          "kind": "audio",
+          "audio": {
+            "text": "These are Leo and Eli. They're students. They're in Room A.",
+            "speaker": "maya"
+          },
+          "transcript": "These are Leo and Eli. They're students. They're in Room A.",
+          "reveal": "after_response"
+        },
+        "evidence": "audio-first comprehension; hide text/speaker clues before response",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only",
+        "speaker_label": "hidden until answer",
+        "audio_gate": "human audio QA before learner release"
+      },
+      {
+        "id": "A1-C02-L09-S25",
+        "proposed_type": "text_input",
+        "title": "Write a group fact",
+        "scored": false,
+        "prompt": "Write one sentence about both visitors.",
+        "optional_ar": "اكتب جملة عن دورهما المشترك.",
+        "accepted": [
+          "They're teachers.",
+          "They are teachers."
+        ],
+        "near_misses": [
+          {
+            "pattern": "They're a teacher.",
+            "feedback": "Use teachers for more than one person."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Visitors": "Nora and Emma",
+          "Both roles": "Teachers"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "controlled production; typed fallback is not speaking",
+        "writing_review": "Check capital T, any apostrophe and full stop.",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S26",
+        "proposed_type": "notice",
+        "title": "Join two facts",
+        "scored": false,
+        "models": [
+          {
+            "speaker": "narrator",
+            "text": "They are students and they are in Room A.",
+            "audio": {
+              "text": "They are students and they are in Room A.",
+              "speaker": "narrator"
+            }
+          },
+          {
+            "speaker": "narrator",
+            "text": "Leo and Mia are students.",
+            "audio": {
+              "text": "Leo and Mia are students.",
+              "speaker": "narrator"
+            }
+          }
+        ],
+        "note": "and joins two facts or names.",
+        "optional_ar": "and تعني و. تصل بين معلومتين أو اسمين.",
+        "supporting_only": true
+      },
+      {
+        "id": "A1-C02-L09-S27",
+        "proposed_type": "text_input",
+        "title": "Join the facts",
+        "scored": false,
+        "prompt": "Write the two facts using and.",
+        "optional_ar": "اربط المعلومتين بكلمة and.",
+        "accepted": [
+          "They're students and they're in Room A.",
+          "They are students and they are in Room A.",
+          "They're in Room A and they're students.",
+          "They are in Room A and they are students.",
+          "They're students and in Room A.",
+          "They are students and in Room A.",
+          "They're in Room A and students.",
+          "They are in Room A and students."
+        ],
+        "near_misses": [
+          {
+            "pattern": "They're students.",
+            "feedback": "Add the room with and."
+          }
+        ],
+        "feedback_success": "Well done. Your answer matches the task.",
+        "feedback_no_match": "Try again. Check the cue or the facts.",
+        "allow_retry": true,
+        "text_fallback": false,
+        "cue": null,
+        "role_facts": {
+          "Both roles": "Students",
+          "Shared room": "Room A"
+        },
+        "partner": null,
+        "group": null,
+        "evidence": "supported writing expansion; not extra checkpoint requirement",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S29",
+        "proposed_type": "guided_exchange",
+        "title": "Welcome two visitors",
+        "scored": false,
+        "goal": "Introduce friends and report their shared and individual facts.",
+        "optional_ar": "قدّم الصديقتين واذكر المعلومات المطلوبة.",
+        "role_facts": {
+          "Friend 1": {
+            "Name": "Nora",
+            "Pronoun": "she",
+            "Nationality": "Egyptian",
+            "Role": "Teacher",
+            "Room": "Room B"
+          },
+          "Friend 2": {
+            "Name": "Emma",
+            "Pronoun": "she",
+            "Nationality": "Japanese",
+            "Role": "Teacher",
+            "Room": "Room B"
+          }
+        },
+        "turns": [
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Hello.",
+              "audio": {
+                "text": "Hello.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Introduce both friends.",
+            "optional_ar": "قدّم الصديقتين.",
+            "accepted": [
+              "These are my friends, Nora and Emma.",
+              "These are my friends, Emma and Nora.",
+              "This is Nora and Emma.",
+              "This is Emma and Nora.",
+              "These are Nora and Emma.",
+              "These are Emma and Nora."
+            ],
+            "required_moves": [
+              "Introduce both friends."
+            ],
+            "near_misses": [
+              {
+                "pattern": "This is Nora.",
+                "feedback": "Introduce both friends."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "Nice to meet you.",
+              "audio": {
+                "text": "Nice to meet you.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Say their shared role.",
+            "optional_ar": "اذكر دورهما المشترك.",
+            "accepted": [
+              "They're teachers.",
+              "They are teachers."
+            ],
+            "required_moves": [
+              "Say their shared role."
+            ],
+            "near_misses": [
+              {
+                "pattern": "We're teachers.",
+                "feedback": "Talk about the two friends."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Say which room both friends are in.",
+            "optional_ar": "اذكر الغرفة التي توجد فيها الصديقتان.",
+            "accepted": [
+              "They're in Room B.",
+              "They are in Room B."
+            ],
+            "required_moves": [
+              "Say their shared room."
+            ],
+            "near_misses": [
+              {
+                "pattern": "They're in Room A.",
+                "feedback": "Check the shared room on the cards."
+              },
+              {
+                "pattern": "We're in Room B.",
+                "feedback": "Talk about the two friends."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          },
+          {
+            "partner": {
+              "speaker": "alex",
+              "text": "OK.",
+              "audio": {
+                "text": "OK.",
+                "speaker": "alex"
+              }
+            },
+            "instruction": "Give Nora’s nationality.",
+            "optional_ar": "اذكر جنسية نورا.",
+            "accepted": [
+              "She's Egyptian.",
+              "She is Egyptian.",
+              "Nora is Egyptian."
+            ],
+            "required_moves": [
+              "Give Nora’s nationality."
+            ],
+            "near_misses": [
+              {
+                "pattern": "They're Egyptian.",
+                "feedback": "Only Nora has that nationality."
+              }
+            ],
+            "feedback_no_match": "Check the facts and try again.",
+            "feedback_success": "Your response matches the task."
+          }
+        ],
+        "closing": {
+          "speaker": "alex",
+          "text": "Thanks. See you later.",
+          "audio": {
+            "text": "Thanks. See you later.",
+            "speaker": "alex"
+          }
+        },
+        "help_policy": "closed by default; role facts always visible; current instruction only; skip is practice, not success",
+        "evidence": "fixed-fact communicative rehearsal; record support and modality per turn",
+        "role_facts_display": "persistent; nested cards may be flattened into concise labelled fields; do not invent new contract without documenting",
+        "first_attempt": "retain first response and support/modality separately; retries for practice only"
+      },
+      {
+        "id": "A1-C02-L09-S30",
+        "proposed_type": "recap",
+        "title": "What you can do",
+        "scored": false,
+        "items": [
+          "These are my friends, Leo and Mia.",
+          "This is Leo and Mia.",
+          "They are / They’re students.",
+          "Only report facts that both people share."
+        ],
+        "evidence": "self-review, not mastery"
+      }
+    ],
+    "scenario_policy": "All profiles and role cards are fictional exercise facts, not global character biographies. Existing names are voice/cast roles; a new card set is explicitly labelled as a new role. Never transfer facts between cards. Within a scenario, facts remain invariant.",
+    "support_policy": "Required Arabic meanings/cues and role facts remain visible with optional Arabic support off. Model answers and future turns hidden. Any answer matching is constrained text evidence, not pronunciation or proficiency.",
+    "task_fact_policy": "Label every changed fact set Practice card / بطاقة تدريبية; distinguish fictional learner roles from the recurring cast. For each task the explicitly supplied facts are authoritative. No new global biography is established.",
+    "counts": {
+      "authored_screens": 18,
+      "presentation_containers": 18,
+      "response_screens": 11,
+      "conversation_required_turns": 4
+    }
+  }
+]

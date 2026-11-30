@@ -22,6 +22,12 @@ Consolidated 27 Oct 2026. Earlier stacked instructions are preserved verbatim in
   - **Educational standard:** `CONTENT_AUTHORING_GUIDELINES_V2.md`. Fill in `LESSON_BRIEF_TEMPLATE.md` before writing a lesson; accept it with `LESSON_QA_CHECKLIST.md`.
   - **Technical contract:** `00-project/authoring/SCREEN_TYPES.md` and `LESSON_FORMAT.md`.
   - **Examples of implementation quality:** the reference lessons. Don't force lessons into their screen sequence.
+  - **Vocabulary-scope amendment (owner, 29 Nov 2026):** `standards-v2/AMENDMENT-2026-11-29-VOCABULARY-SCOPE.md`. It wins over the guidelines where they differ.
+    - Choose vocabulary for the communicative goal, never to exhaust a source's word list.
+    - Classify every item as core, supporting, recognition or optional topic vocabulary.
+    - Optional topic words are never prerequisites for required lessons or checkpoints.
+    - Reuse taught vocabulary naturally, and design each lesson around its own objective.
+    - No topic fields in lesson JSON. The future Topic Explorer is in the app backlog ("Future: generalised Topics"), with design references in `00-project/plans/topics/`.
 - **Reference lessons v1.0 (28 Nov 2026):** A1-C01-L01 and A1-C02-L01 are approved and **frozen** (`00-project/reference-lessons/`, with fingerprints and 84 answer tests). Check them with `tools/check_reference_lessons.sh`; change them only with a new version.
 - **Main-app integration is deferred** to a later milestone. The standalone preview is the content environment. Don't modify the app, its databases or its import pipeline; the backlog is `00-project/plans/ENGINE_IMPROVEMENTS_FOR_APP.md`.
 - **A1 Unit 1 curriculum (owner, 28 Nov 2026): Architecture v1.1 is approved.**
@@ -45,13 +51,32 @@ Consolidated 27 Oct 2026. Earlier stacked instructions are preserved verbatim in
   - The chapter manifest follows Architecture v1.1 (13 lessons). The legacy L04/L05 now have positions 7/13: an approved metadata-only change. **Their educational content is not approved** and awaits revision.
   - Short answers: the preview rejects a bare "Yes, I'm." / "Yes, you're." before matching (`tools/short_answer_guard.ts`); the app's matcher is unchanged.
   - **Batch B and later Chapter 2 lessons:** don't author or redesign them independently; ChatGPT will provide their detailed designs. Reuse the approved capabilities where they fit the learning, without a fixed screen sequence.
-- **A1-C02 Batch B (29 Nov 2026), implemented from ChatGPT's design and pending independent educational review:** L08 "Talking About Us" (position 5), L07 "Talking About Nationalities" (6), L04 "Talking About Another Person" (7, replaces the legacy lesson; archive in the chapter's `archive/`, retired ids S02/S05/S06/S07/S12 not reused) and L09 "Introducing a Group" (8).
-  - **Sources:** `00-project/imports/2026-11-29-chatgpt-a1-c02-batch-b-design-v1/` (`BATCH_B_DESIGN.json` controls), script `author_c02_batch_b.py`, tests `build_c02b_tests.py`.
-  - **New, pending approval:** the multi-participant perspective in `pattern_explorer` (`groups`, list `addressee`, `referent`) and `role.title` / `role` on `text_input`. Nora and Eli joined the C02 cast.
-  - **Check with:** `demo/app/scripts/c02b_checks.mjs`.
-  - **Don't start Batch C** until the four lessons are reviewed.
   - The deferred matcher and assessment limitations (open place slot, transcript-based assessment, production matcher changes) are backlog item 9g.
   - Check with `demo/app/scripts/c02_checks.mjs` and `levels/a1/02-pilots/ch02-where-are-you-from/tests/answer_tests_A1-C02.json`.
+  - **Topic refactor (29 Nov 2026):** L02 (32 → 22 screens) and L03 (33 → 32) were revised and are **ACCEPTED (owner, 29 Nov 2026)** in the snapshot `00-project/accepted/A1-C02-batch-a-v1.1/` (L02, L03 and the unchanged L06; check it with `tools/check_accepted_snapshot.sh 00-project/accepted/A1-C02-batch-a-v1.1`).
+    - v1.0 stays unchanged as the record of the first acceptance; its status file (`A1-C02-batch-a-v1.0.status.json`) reports L02/L03 as REVISED (superseded by v1.1). L06 must still match both.
+- **A1-C02 topic-policy refactor (owner, 29 Nov 2026):** `00-project/imports/2026-11-29-chatgpt-a1-c02-topic-refactor-v1/`.
+  - **Scope amendment:** `source/CHAPTER_02_POLICY_OVERLAY.json` and `source/REVISED_LEXICAL_POLICY.csv`. The 13 lesson ids and positions stay; there are **26 core lexical targets and 8 optional topic words** (Mexico, Spain, Turkey, Mexican, Spanish, Turkish, British, American).
+  - **Historical specifications are kept** (Stage 6C.4, Architecture v1.1, the Batch A and B designs); the overlay supersedes only their lexical counts and owners.
+  - **Later C02 lessons and the checkpoint** sample the revised core and never require the optional words.
+  - **Retired activities:** 33, archived in the chapter's `archive/a1_ch2_topic_refactor_retired_2026-11-29.json`. Never reuse their ids.
+  - **Records:** test fixture changes in `TEST_FIXTURE_CHANGES.json`, screen changes in `CHANGES.json`.
+  - **Approved by the owner (29 Nov 2026):** the vocabulary-scope policy and the 26-core / 8-optional allocation. **The Personalised Vocabulary Explorer requirements are accepted (30 Nov 2026)** in the deferred Topics backlog; no Topics implementation is authorised.
+- **Characters (owner amendment, 29 Nov 2026):** `standards-v2/AMENDMENT-2026-11-29-CHARACTER-CONSISTENCY.md`. Recurring characters keep their story facts; fictional practice characters may vary, but never confusingly on adjacent activities; learner-assigned roles are for the task only. Known C02 variations are recorded there and not rewritten yet.
+- **A1-C02 Batch B v1.1 is ACCEPTED (owner, 30 Nov 2026):** L08 "Talking About Us" (5, 27 screens), L07 "Talking About Nationalities" (6, 33), L04 "Talking About Another Person" (7, 15) and L09 "Introducing a Group" (8, 18).
+  - `source/BATCH_B_DESIGN-v1.1.json` in the refactor folder **supersedes** the v1 design. The v1 implementation (`imports/2026-11-29-chatgpt-a1-c02-batch-b-design-v1/`) was migrated, not continued.
+  - L04 and L09 introduce no nationality words. L09 is about introductions, plural reference, and shared versus individual facts.
+  - **Script:** `author_c02_batch_b_v11.py`. The legacy L04 archive is unchanged (its retired ids S02/S05/S06/S07/S12 are not reused).
+  - **Approved (owner, 29 Nov 2026):** the multi-participant perspective in `pattern_explorer` (`groups`, list `addressee`, `referent`; About is الحديث عن in Arabic), and `role.title` / `role` on `text_input`. Nora and Eli joined the C02 cast. A compact perspective layout and clearer multi-person fact cards are future UX refinements (backlog 9h), not now.
+  - **Owner review fixes (29 Nov 2026):** `00-project/imports/2026-11-29-owner-review-c02-refactor-and-batch-b-v11/` (`REVIEW.md`, `apply_review_fixes.py`, records). L08-S05/S12/S14 and L09-S27/S31 were corrected; L04 content and its 15 screens are approved as they are; L09's focus and 18 screens are approved; **L07 is unchanged and still awaits its independent review**. The chapter is now titled "Getting to Know People".
+  - **Snapshot:** `00-project/accepted/A1-C02-batch-b-v1.0/` (L08, L07, L04, L09: 93 screens, 48 answer entries, 392 matcher + 21 guard cases). Check with `tools/check_accepted_snapshot.sh 00-project/accepted/A1-C02-batch-b-v1.0`. A change needs a new snapshot version; no redesign. L07 received its full independent review and is approved.
+  - **Acceptance fix (30 Nov 2026):** L08-S02/S08 no longer give Maya and Mia a shared Egyptian origin (Mia's origin is Italy, L01; her nationality in L07 is unchanged); L08-S11's practice roles are fictional visitors. `00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/`.
+  - **Check with:** `demo/app/scripts/c02b_checks.mjs`.
+- **Chapter 2 metadata (approved 30 Nov 2026):** title "Getting to Know People", the owner's can-do, learner goal, completion text and nine completion objectives (intended outcomes, not claims of mastery). The legacy checkpoint L05 is redesigned separately in Batch D.
+- **A1-C02 Batch C (30 Nov 2026), implemented and pending independent review:** L10 "Asking About Another Person" (9, 23 screens) and L11 "Asking About a Group" (10, 20), from ChatGPT's design (`00-project/imports/2026-11-29-chatgpt-a1-c02-batch-c-design-v1/`, `source/BATCH_C_DESIGN.json` controls).
+  - **The Information Board is approved** (preview extension of `guided_exchange`; see the contract list). Hidden facts appear only with their authored reply; skips reveal "with help", never as a match.
+  - **Script:** `author_c02_batch_c.py`; tests `build_c02c_tests.py`; checks `demo/app/scripts/c02c_checks.mjs`.
+  - **Don't author Batch D** (L12, L13, the checkpoint L05) until ChatGPT's designs arrive and the owner authorises them.
 
 ## The app contract is the real contract
 
@@ -72,7 +97,8 @@ Consolidated 27 Oct 2026. Earlier stacked instructions are preserved verbatim in
     - from A1-C02 Batch A (accepted 29 Nov): `pattern_explorer` models with `lines`, `name`, `speaker`/`addressee`, `highlight`, fact `meaning`, screen `image`; `notice.image` in the preview;
     - from the LX review and Batch B (29 Nov): `guided_exchange.speaker_reveal`, `ai_scenarios[].speaker_reveal` and `dividers`, `pattern_explorer` `models[].contrast`, `phrase_set` `phrases[].meaning`, `label` localizable;
     - from the A1-C02 review (accepted 29 Nov): `pattern_explorer.layout` (profile, visitor_card, perspective), `participants`, `lines[].fact`; `notice.layout` (pairs), `notice.facts` / `fact_style`; learner-turn `instruction` with localizations;
-    - from A1-C02 Batch B (pending review): multi-participant perspective (`participants` 2–4, `groups`, list `addressee`, `referent`), `role.title` with `localizations.ar.title`, `role` on `text_input`.
+    - from A1-C02 Batch C (approved 30 Nov): the Information Board on `guided_exchange` (`information_board` cards with unknown fields, character-turn `reveal`, learner-turn `active_card`);
+    - from A1-C02 Batch B (approved 29 Nov): multi-participant perspective (`participants` 2–4, `groups`, list `addressee`, `referent`), `role.title` with `localizations.ar.title`, `role` on `text_input`.
   - Runtime checks: `pilot_checks.mjs` (reference lessons), `lesson_checks.mjs <ids> --tests <file>` (any lesson: support off/on, wrong answers, retries, groups, matching, role cards), `checkpoint_checks.mjs` (checkpoint scoring, single attempts, skips, practice retries, role visibility) `lx_checks.mjs` (scene_sequence, pattern_explorer, pictures and fallbacks, 320 px, audio navigation, speaker reveal) `c02_checks.mjs` (A1-C02 Batch A: explorer layouts, per-turn instructions, short-answer guard) and `c02b_checks.mjs` (Batch B: group perspective, practice cards, the "Yes, we're." guard).
 - **`ai_conversation` is a scripted role-play, not AI** (owner, 28 Nov 2026): authored turns, accepted answers, deterministic matching; no LLM dependency in this release. Learner-facing names: Role-play or Conversation practice. Technical ids stay. Real AI conversation is a future enhancement.
 - **Checkpoints (owner, 28 Nov 2026):** a retry after "not yet" is practice and never replaces first-attempt evidence; a skipped required turn never counts as matched.
@@ -98,6 +124,13 @@ The full standard is `00-project/authoring/standards-v2/CONTENT_AUTHORING_GUIDEL
 - **Preserve backups and provenance.** Back up before replacing a chapter (`00-project/backups/<date>-<what>/`), keep source provenance, and never use archived material to replace active content.
 - **Keep A1 in sync.** A1 has pilot data and a canonical import bundle that currently differ in 68 ids, in both directions. Reconcile them field by field, never by blind copy.
 - **Rebuild the preview after content changes:** `node demo/build_preview.mjs --as-of YYYY-MM-DD`.
+- **Testing and review packs (owner, 30 Nov 2026): `00-project/authoring/TESTING_POLICY.md`.** Test by impact, not by habit; never weaken answer correctness, evidence, accessibility, Arabic support, checkpoint integrity or regression.
+  - **Four levels:** 1 quick validation (validator, contract checker, matcher and guard cases, snapshots); 2 targeted (+ the affected lessons and components); 3 chapter regression; 4 full regression.
+  - **Choose them with** `node tools/run_checks.mjs --changed <files>` (or `--since <ref>`, `--level <n> --chapters <ids>`; `--dry-run` for the plan). The impact map is `tools/test_impact.json`; a file it doesn't know gets Level 4.
+  - **Parallel:** `--workers 2` by default. A suite that fails in parallel is rerun alone; both results are kept, and a pass on retry only is FLAKY, never a pass.
+  - **When:** Level 1–2 while editing; the complete level for the whole change set once, on the final candidate; Level 4 (or 3 for the chapter, with references and snapshots) as the gate for accepting a chapter or batch, major shared-engine changes and releases. Every run records the exact content and preview version (`RESULTS.md`).
+  - **Packs:** a full pack for new lessons, first reviews, major redesigns and chapter acceptance. A **delta pack** (`review_pack.mjs <id> --delta <screens> --baseline <pack>`) for focused corrections: affected screens only, plus any screen whose presentation a shared-renderer change alters. Superseded packs go to `review-packs/superseded-<date>/`.
+  - **Report:** which checks ran, which didn't and why the scope was enough.
 - **Update the records after each substantive batch:** `00-project/PROJECT_STATE.md` and `WORK_QUEUE.md`. Keep them short and current; move superseded detail to `00-project/history/`.
 - Continue reversible, authorised work without repeated confirmation. Ask before outward-facing actions.
 - **Owner decisions (27 Oct 2026):** add new screen types in the demo (since 28 Nov, with approval first, per standards v2 §1); the owner ports them to the app after all lessons are finished, so don't change the app before then. Don't generate audio files; the preview uses the browser voice for all chapters.

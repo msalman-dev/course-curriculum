@@ -23,6 +23,8 @@ const lessonOf = (id) => resolve(cur, id).lessons[0];
 const screenOf = (lesson, short) => lessonOf(lesson).screens.find((s) => s.id.endsWith(`-${short}`));
 const { results, check, openPage, goTo, speech, clearSpeech, answers, shot, noHorizontalScroll, mainText } = makeChecks({ DEMO, SHOTS, lessonOf });
 const LESSONS = ['A1-C02-L08', 'A1-C02-L07', 'A1-C02-L04', 'A1-C02-L09'];
+// Owner policy (29 Nov 2026): optional Topic Explorer vocabulary, never required in the course.
+const OPTIONAL_TOPIC_WORDS = ['Mexico', 'Spain', 'Turkey', 'Mexican', 'Spanish', 'Turkish', 'British', 'American'];
 const NAMES = { maya: 'Maya', mia: 'Mia', alex: 'Alex', leo: 'Leo', nora: 'Nora', eli: 'Eli' };
 const list = (ids) => (ids.length === 1 ? NAMES[ids[0]] : `${ids.slice(0, -1).map((x) => NAMES[x]).join(', ')} and ${NAMES[ids.at(-1)]}`);
 const asList = (a) => (Array.isArray(a) ? a : a ? [a] : []);
@@ -95,6 +97,9 @@ for (const [L, short] of [['A1-C02-L08', 'S08'], ['A1-C02-L08', 'S19'], ['A1-C02
     if (L === 'A1-C02-L04') {
       await page.locator(`[data-model="${s.models[0].id}"]`).click();
       check(`${tag}: speaker and referent are different people (Maya speaks, Leo is About)`, (await page.locator('[data-participant="maya"]').getAttribute('data-speaking')) === 'true' && (await page.locator('[data-participant="leo"]').getAttribute('data-about')) === 'true' && (await page.locator('[data-participant="leo"]').getAttribute('data-speaking')) === 'false');
+      // Owner review (29 Nov 2026): the About badge's Arabic meaning is الحديث عن.
+      const leoBadge = flat(await page.locator('[data-participant="leo"]').innerText());
+      check(`${tag}: the About badge reads "About" with الحديث عن (whatever the support setting)`, /about/i.test(leoBadge) && leoBadge.includes('الحديث عن') && !leoBadge.includes('المتحدث عنه'));
     }
     // Keyboard: Tab to a view and choose it with Space.
     const last = s.models.at(-1);
@@ -152,7 +157,7 @@ for (const support of ['ar', 'off']) {
     check(`L09-S21 (${support}) ${m.name}: both member rows with their own facts`, m.facts.every((f) => shown.toLowerCase().includes(f.label.toLowerCase()) && shown.includes(f.value)));
   }
   const mixed = s21.models.find((m) => m.id === 'different');
-  check('L09-S21: the mixed pair has no group nationality sentence', !mixed.lines.some((l) => /They're (American|Turkish)/.test(l.text)));
+  check('L09-S21: the mixed pair has no shared-role sentence (their roles differ)', !mixed.lines.some((l) => /They're (students|teachers)/.test(l.text)));
   if (support === 'off') check('L09-S21: no horizontal scroll at 320 px', await noHorizontalScroll(page));
   await shot(page, `L09-S21-${support}`);
   await page.context().close();
@@ -249,30 +254,55 @@ for (const [L, short] of [['A1-C02-L08', 'S24'], ['A1-C02-L07', 'S32'], ['A1-C02
   const set1 = await mainText(page);
   check('L07 set 1: each nationality with its country label and required meaning (support off)', ['Country: Egypt', 'Egyptian', 'مصري / مصرية', 'Country: Brazil', 'Brazilian', 'Country: Japan', 'Japanese', 'ياباني / يابانية'].every((w) => has(set1, w)));
   await shot(page, 'L07-S05-set');
-  await goTo(page, url, 'A1-C02-L09', 'S02');
-  const set9 = await mainText(page);
-  check('L09 set: Turkish / British / American with Country: Turkey / the UK / the US and their meanings', ['Country: Turkey', 'Turkish', 'تركي / تركية', 'Country: the UK', 'British', 'بريطاني / بريطانية', 'Country: the US', 'American', 'أمريكي / أمريكية'].every((w) => has(set9, w)));
+  // Topic-policy refactor: L04 and L09 introduce no nationality words; L09 opens with introductions.
+  const l04 = lessonOf('A1-C02-L04');
+  const l09 = lessonOf('A1-C02-L09');
+  check('L04 and L09 (v1.1): no word cards or nationality matching', ![...l04.screens, ...l09.screens].some((x) => ['language_card', 'matching'].includes(x.type)));
+  check('L09 (v1.1): opens with the friends scene, then this/these', l09.screens[1].id.endsWith('-S13') && l09.screens[2].id.endsWith('-S14'));
   await goTo(page, url, 'A1-C02-L08', 'S05');
   const p5 = await page.locator('[data-notice-pair]').allInnerTexts();
-  check('L08-S05: pairs a student → students, a teacher → teachers, with شخص واحد / شخصان', p5.length === 2 && p5[0].includes('a student') && p5[0].includes('students') && p5[1].includes('teachers') && (await mainText(page)).includes('شخص واحد') && (await mainText(page)).includes('شخصان'));
+  // Owner review (29 Nov 2026): the Arabic labels give the student/teacher meanings; no شخصان (two people).
+  check('L08-S05: pairs a student → students, a teacher → teachers, labelled طالب واحد / طلاب: اثنان أو أكثر, معلم واحد / معلمون: اثنان أو أكثر', p5.length === 2 && p5[0].includes('a student') && p5[0].includes('students') && p5[1].includes('teachers') && p5[0].includes('طالب واحد') && p5[0].includes('طلاب: اثنان أو أكثر') && p5[1].includes('معلم واحد') && p5[1].includes('معلمون: اثنان أو أكثر') && !(await mainText(page)).includes('شخصان'));
   await goTo(page, url, 'A1-C02-L08', 'S12');
   check('L08-S12: question → group answer pairs', (await page.locator('[data-notice-pair]').count()) === 2);
+  check('L08-S12: the owner\'s explanation', flat(await mainText(page)).includes('Use you to ask the group. Use we to answer for the group. Use the full form in a positive short answer.'));
+  await goTo(page, url, 'A1-C02-L08', 'S14');
+  check('L08-S14: the English prompt puts the learner in the group', flat(await mainText(page)).includes('You are both students. Alex asks: Are you students?'));
+  // L09 transfer practice (owner review): S27 practises new facts; S31 is a fresh mixed-role pair in Room A.
+  await goTo(page, url, 'A1-C02-L09', 'S27');
+  const c27 = flat(await page.locator('[data-role-card]').innerText());
+  check('L09-S27: the practice card shows Teachers and Room B, not the S26 model facts', has(c27, 'Teachers') && has(c27, 'Room B') && !has(c27, 'Room A'));
+  await typeAnswer(page, "They're students and they're in Room A.");
+  check('L09-S27: copying the S26 model gets the example feedback, not success', (await mainText(page)).includes('That is the example. Use the card: teachers, Room B.') && (await cta(page).isDisabled()));
+  await page.getByRole('button', { name: /^try again$/i }).last().click();
+  await typeAnswer(page, "They are teachers and they're in Room B.");
+  check('L09-S27: a mixed full/contracted joined sentence is accepted', await continueUnlocked(page));
+  await goTo(page, url, 'A1-C02-L09', 'S31');
+  const c31 = flat(await page.locator('[data-role-card]').innerText());
+  check('L09-S31: a fresh mixed-role pair (Visitor A student, Visitor B teacher), both in Room A; no recurring name', has(c31, 'Visitor A') && has(c31, 'Visitor B') && has(c31, 'Student · Room A') && has(c31, 'Teacher · Room A') && !/Eli|Daniel|Nora|Emma/.test(c31));
   await goTo(page, url, 'A1-C02-L04', 'S22');
   const p22 = await page.locator('[data-notice-pair]').allInnerTexts();
   check('L04-S22: He is → He\'s, She is → She\'s', p22.length === 2 && p22[0].includes('He is Daniel.') && p22[0].includes("He's Daniel.") && p22[1].includes("She's Sofia."));
   await goTo(page, url, 'A1-C02-L07', 'S21');
   check('L07-S21: the stressed parts are marked (nese, nese, tal)', JSON.stringify(await page.locator('main strong').allInnerTexts()).includes('tal'));
   await goTo(page, url, 'A1-C02-L04', 'S24');
-  check('L04-S24: the visitor note is shown as text', (await mainText(page)).includes("She's Sofia. She's Mexican. She's a student."));
+  check('L04-S24: the visitor note is shown as text', (await mainText(page)).includes("She's Sofia. She's Chinese. She's a student."));
   // Scene sequence: Continue waits for every scene.
   await goTo(page, url, 'A1-C02-L08', 'S02');
   check('L08-S02: the footer offers "Next scene" first (Continue only after both scenes)', /next scene/i.test(await cta(page).innerText()));
   const s2 = await mainText(page);
-  check('L08-S02: scene facts shown (Maya / Mia: Student, Group country: Egypt)', ['Maya', 'Mia', 'Student', 'Group country', 'Egypt'].every((w) => has(s2, w)));
+  // Owner acceptance (30 Nov 2026): the recurring-character encounter gives Maya and Mia no shared country.
+  check('L08-S02: scene facts shown (Maya / Mia: Student), no shared country and no "We\'re from Egypt."', ['Maya', 'Mia', 'Student'].every((w) => has(s2, w)) && !has(s2, 'Group country') && !has(s2, 'Egypt'));
+  await goTo(page, url, 'A1-C02-L08', 'S08');
+  const s8 = flat(await mainText(page));
+  check('L08-S08: role facts and student models only (no Country fact, no Egypt model)', has(s8, 'Student') && has(s8, 'Teacher') && !has(s8, 'Country') && !has(s8, 'Egypt') && lessonOf('A1-C02-L08').screens.find((x) => x.id.endsWith('-S08')).models.every((m) => m.lines.length === 2 && m.lines.every((l) => /students\.$/.test(l.text))));
+  await goTo(page, url, 'A1-C02-L08', 'S11');
+  const s11 = flat(await mainText(page));
+  check('L08-S11: a role-play with practice visitors (Visitor 1, Visitor 2), not recurring names', has(s11, 'Role-play: you and your partner are two visitors.') && has(s11, 'Visitor 1') && has(s11, 'Visitor 2') && has(s11, 'Japan') && !/\b(Mia|Nora|Maya)\b/.test(s11));
   await page.context().close();
 
   const off = await openPage(browser, { width: 320, height: 700, support: 'off', query: '?images=off' });
-  for (const [L, short, must] of [['A1-C02-L08', 'S02', 'Group country'], ['A1-C02-L08', 'S19', 'Room B'], ['A1-C02-L09', 'S13', 'This is my friend, Mia.'], ['A1-C02-L09', 'S14', 'These are my friends, Leo and Mia.'], ['A1-C02-L08', 'S05', 'students']]) {
+  for (const [L, short, must] of [['A1-C02-L08', 'S02', 'We\'re students.'], ['A1-C02-L08', 'S19', 'Room B'], ['A1-C02-L09', 'S13', 'This is my friend, Mia.'], ['A1-C02-L09', 'S14', 'These are my friends, Leo and Mia.'], ['A1-C02-L08', 'S05', 'students']]) {
     await goTo(off.page, off.url, L, short);
     check(`${L.slice(-3)}-${short} pictures off: no picture frame, the text content remains`, (await off.page.locator('main img, [data-image-fallback]').count()) === 0 && !/picture/i.test(await mainText(off.page)) && has(await mainText(off.page), must));
   }
@@ -287,12 +317,14 @@ for (const L of LESSONS) {
   await wait(page, 600);
   const wide = [];
   let stopped = null;
+  const topicHits = [];
   for (const [i, s] of lesson.screens.entries()) {
     if (shownWith(lesson, i)) continue;
     const short = s.id.split('-').pop();
     try {
       if (!(await noHorizontalScroll(page))) wide.push(short);
       const text = flat(await mainText(page));
+      for (const w of OPTIONAL_TOPIC_WORDS) if (new RegExp(`\\b${w}\\b`).test(text)) topicHits.push(`${short}:${w}`);
       if (s.type === 'speaking' && s.cue) {
         const target = s.accepted[0].replace(/[[\]()]/g, '').split('|')[0].replace(/[.?!]$/, '').trim();
         check(`${L.slice(-3)}-${short} recall: cue "${s.cue.text}" shown with support off`, text.includes(s.cue.text));
@@ -321,6 +353,7 @@ for (const L of LESSONS) {
   }
   check(`${L} played to the end at 320 px with support off`, !stopped, stopped ?? '');
   check(`${L} no horizontal scroll on any screen at 320 px`, wide.length === 0, wide.join(', '));
+  check(`${L} (topic policy): no optional topic word on any screen`, topicHits.length === 0, topicHits.join(', '));
   await page.context().close();
 }
 

@@ -121,12 +121,31 @@ Small PRs, each with contract tests; old lessons and media lessons unaffected.
      - the short-answer guard before contraction expansion (9f);
      - more contractions beyond the 14 expanded today (name's, I've, …);
      - both to be ported with their tests (`guard_reject` / `guard_pass` in `answer_tests_A1-C02.json`).
-9h. **A1-C02 Batch B (preview, 29 Nov 2026; pending owner review).**
-   - **Group perspective in `pattern_explorer`:** 2–4 participants, `groups` (members, shared facts only), list `addressee`, `referent`; badges Speaking / Listening / About with required Arabic meanings; relation row; screen-reader sentence "X speaks to Y about Z"; the checker's membership and person-agreement rules. Used by L08-S08/S19, L04-S04, L09-S19.
+9h. **A1-C02 Batch B (preview, 29 Nov 2026; the contracts are approved by the owner, 29 Nov 2026).**
+   - **Group perspective in `pattern_explorer`:** 2–4 participants, `groups` (members, shared facts only), list `addressee`, `referent`; badges Speaking / Listening / About with required Arabic meanings (يتحدث / يستمع / الحديث عن); relation row; screen-reader sentence "X speaks to Y about Z"; the checker's membership and person-agreement rules. Used by L08-S08/S19, L04-S04, L09-S19.
    - **Role card:** `role.title` ("Practice card" / بطاقة تدريبية), `role` on `text_input`.
+   - **Future UX refinements (owner, 29 Nov 2026; not now, no broad renderer redesign):**
+     - a more compact perspective layout (less vertical space for 3–4 people at 320 px);
+     - clearer multi-person fact cards: the facts of each person or group visibly together, so a learner can compare people at a glance. This is a reusable improvement for the upcoming information-gap lessons (L10–L12); L04 is the current example.
    - **Short-answer guard:** "Yes, we're." joins the production guard requirement (9f); he/she/they cases already rejected by the reference guard.
    - **Cast:** A1-C02 now lists `nora` and `eli` (both have app voices in `lessonAudio.ts`).
    - **Audio QA:** the stress and this/these perception items (L07-S21–S24, L09-S15/S16) need human-checked recordings before learners; the browser voice is unverified.
+9i. **A1-C02 Batch C: Information Board (preview, approved by the owner 30 Nov 2026).** A scripted information gap on `guided_exchange`:
+   - **Data:** `information_board {mode, cards[{id, title, fields[{id, label, meaning, value|null}]}]}`; character-turn `reveal [{card, field, value}]`; learner-turn `active_card`. The checker rules are in `tools/proposed_lc_extensions.ts` (`checkInformationBoard`).
+   - **Behaviour to port:**
+     - a fact becomes known only when its authored reply displays;
+     - wrong or wrong-intent answers reveal nothing;
+     - after a skip the reply plays and the fact is "shown with help" (assisted); the turn report keeps "skipped";
+     - the current group is marked in text and `aria-current`;
+     - the sticky board is compact on phones;
+     - a polite announcement says each new fact;
+     - a fresh attempt starts from the unknown fields.
+   - **For the app:**
+     - keep hidden values out of the client until revealed (the preview has them in the page: practice, not secure assessment);
+     - record matched vs assisted vs skipped per turn and the input modality;
+     - decide whether board completion is stored apart from language evidence (it must not count as answer evidence).
+   - **Tests:** `demo/app/scripts/c02c_checks.mjs`; guard integration for he/she/they (9f).
+   - **Future (not now):** open-order questions, a listening-based fill-in, compact multi-person fact cards (9h).
 10. **Migration** (ENG-06): ids are kept; order and groups are presentation-only. New ids (C02 `S29A`, `S26A`; C01 `S14`, `S15`) are optional for learners who already finished the lesson; don't carry old completion as evidence for them.
 
 ## Future: exercise localization for other support languages (not a blocker)
@@ -137,6 +156,40 @@ The current model suits the first audience (Arabic speakers): Arabic meaning cue
 - A lesson is offered in a support language only when **all** its required content exists in that language; there is no fallback for required content (a missing cue would make the exercise unanswerable). Optional guidance falls back to English.
 - The checker's rule "support text off can't hide an answer's cue" generalises to "every required cue exists in each offered support language".
 - Answers, patterns, target text and audio never change with the support language.
+
+## Future: generalised Topics / Topic Explorer (TODO later; owner, 29 Nov 2026)
+
+**Not built now.** No lesson JSON carries topic fields, and the course must stay fully usable without it. The full note is `topics/TOPICS_DEFERRED_BACKLOG.md`; the design-only data are `topics/TOPIC_SEED.csv` and `topics/TOPIC_LINKS_DESIGN.json` (`topics/README.md`).
+
+**The principle:**
+- Essential communicative vocabulary belongs in the structured course.
+- Broader topic vocabulary belongs in an optional Topic Explorer.
+- The first topic, "Countries & Nationalities", takes the 8 words moved out of A1-C02: Mexico, Spain, Turkey, Mexican, Spanish, Turkish, British, American.
+
+**What to investigate when integration resumes:**
+- **One shared Topic capability**, generalised from the games' existing topic model, for vocabulary, lessons, games and other learning experiences. Today the app has a Mongoose `GameTopic` with a `slug`, a `kind` (words or grammar) and items with `key`, `text`, `emoji`, `meaning`, `translations` and an optional `word_id`, in `server/src/modules/games/game-topic.model.ts` and `gameTopics.seed.ts` (branch `feat/seed-data`, commit `09ee16f`, read only).
+  - Prefer one topic entity over a second taxonomy.
+  - Links between topics and words, lessons and games are many-to-many, with stable keys, localisation, ordered groups, an image and description, and optional level tags.
+  - Don't duplicate learning records for a word that sits in several topics.
+- **How learners reach it:**
+  - an **Explore Topics** page: browse and search, word groups, audio, pictures, meanings, examples, optional save and practice;
+  - **related-topic recommendations after a lesson**, never forced. The learner can continue immediately, and progress is kept.
+- **Personalised Vocabulary Explorer (owner, 29 Nov 2026; required when the feature is built):**
+  - browse and search topic vocabulary;
+  - select individual words or related word groups;
+  - save the selected vocabulary to a personal collection;
+  - practise only the selected vocabulary, through flashcards, recall, matching, listening and compatible games;
+  - track optional-vocabulary progress separately from course progress.
+- **Optional by construction:**
+  - topic practice is tracked apart from course completion and checkpoint outcomes;
+  - topic exploration never affects completion or checkpoint eligibility;
+  - an optional item is never a prerequisite for a required lesson;
+  - "required" is a relationship between a curriculum and a word, not a property of the word or topic.
+- **Content:** start from the 11 country–nationality pairs in `TOPIC_SEED.csv`, then a complete reviewed bank as a separate content task. It must handle aliases and articles (the UK / the United Kingdom), variants, a stated nationality versus an origin, and localisation.
+- **Compatibility and design work:**
+  - existing games, saved words, progress, ids and admin editing must keep working;
+  - APIs, accessibility, caching and offline use, and tests are designed only after inspecting the app.
+  - No AI service is needed.
 
 ## Still deferred
 

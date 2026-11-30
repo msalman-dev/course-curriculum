@@ -1,0 +1,1192 @@
+[
+  {
+    "id": "A1-C02-L02-S15",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+      "text": "Mexico",
+      "audio": {
+        "text": "Mexico",
+        "speaker": "alex"
+      }
+    },
+    "meaning": "المكسيك",
+    "example": {
+      "text": "I'm from Mexico.",
+      "audio": {
+        "text": "I'm from Mexico.",
+        "speaker": "alex"
+      }
+    },
+    "note": null,
+    "image": {
+      "id": "a1-c02-l02-s15-visual",
+      "aspect": "1:1",
+      "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+      "characters": []
+    },
+    "group": {
+      "id": "bank-b1",
+      "title": "Three more countries",
+      "mode": "set"
+    }
+  },
+  {
+    "id": "A1-C02-L02-S16",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+      "text": "Spain",
+      "audio": {
+        "text": "Spain",
+        "speaker": "mia"
+      }
+    },
+    "meaning": "إسبانيا",
+    "example": {
+      "text": "I'm from Spain.",
+      "audio": {
+        "text": "I'm from Spain.",
+        "speaker": "mia"
+      }
+    },
+    "note": null,
+    "image": {
+      "id": "a1-c02-l02-s16-visual",
+      "aspect": "1:1",
+      "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+      "characters": []
+    },
+    "group": {
+      "id": "bank-b1",
+      "title": "Three more countries",
+      "mode": "set"
+    }
+  },
+  {
+    "id": "A1-C02-L02-S17",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+      "text": "Turkey",
+      "audio": {
+        "text": "Turkey",
+        "speaker": "leo"
+      }
+    },
+    "meaning": "تركيا",
+    "example": {
+      "text": "I'm from Turkey.",
+      "audio": {
+        "text": "I'm from Turkey.",
+        "speaker": "leo"
+      }
+    },
+    "note": null,
+    "image": {
+      "id": "a1-c02-l02-s17-visual",
+      "aspect": "1:1",
+      "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+      "characters": []
+    },
+    "group": {
+      "id": "bank-b1",
+      "title": "Three more countries",
+      "mode": "set"
+    }
+  },
+  {
+    "id": "A1-C02-L02-S18",
+    "type": "matching",
+    "activity_type": null,
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Match the countries",
+    "prompt": "Match each word to its meaning.",
+    "left": [
+      {
+        "id": "mexico",
+        "text": "Mexico",
+        "audio": {
+          "text": "Mexico",
+          "speaker": "narrator"
+        }
+      },
+      {
+        "id": "spain",
+        "text": "Spain",
+        "audio": {
+          "text": "Spain",
+          "speaker": "narrator"
+        }
+      },
+      {
+        "id": "turkey",
+        "text": "Turkey",
+        "audio": {
+          "text": "Turkey",
+          "speaker": "narrator"
+        }
+      }
+    ],
+    "right": [
+      {
+        "id": "mexico-ar",
+        "text": "المكسيك",
+        "lang": "ar"
+      },
+      {
+        "id": "spain-ar",
+        "text": "إسبانيا",
+        "lang": "ar"
+      },
+      {
+        "id": "turkey-ar",
+        "text": "تركيا",
+        "lang": "ar"
+      }
+    ],
+    "pairs": [
+      [
+        "mexico",
+        "mexico-ar"
+      ],
+      [
+        "spain",
+        "spain-ar"
+      ],
+      [
+        "turkey",
+        "turkey-ar"
+      ]
+    ],
+    "feedback_success": "Well done!",
+    "feedback_retry": "Try the remaining pairs again.",
+    "localizations": {
+      "ar": {
+        "prompt": "صِل كل كلمة بمعناها."
+      }
+    }
+  },
+  {
+    "id": "A1-C02-L02-S19",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Spain.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Spain"
+    ],
+    "near_misses": [
+      {
+        "pattern": "إسبانيا",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Spain. Say it again.",
+    "cue": {
+      "text": "إسبانيا",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "recall-b1",
+      "title": "Remember the countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L02-S20",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Turkey.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Turkey"
+    ],
+    "near_misses": [
+      {
+        "pattern": "تركيا",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Turkey. Say it again.",
+    "cue": {
+      "text": "تركيا",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "recall-b1",
+      "title": "Remember the countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L02-S21",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Mexico.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Mexico"
+    ],
+    "near_misses": [
+      {
+        "pattern": "المكسيك",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Mexico. Say it again.",
+    "cue": {
+      "text": "المكسيك",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "recall-b1",
+      "title": "Remember the countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L02-S32",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! China.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "China"
+    ],
+    "near_misses": [
+      {
+        "pattern": "الصين",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is China. Say it again.",
+    "cue": {
+      "text": "الصين",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "review-a2",
+      "title": "Remember earlier countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L02-S33",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Australia.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Australia"
+    ],
+    "near_misses": [
+      {
+        "pattern": "أستراليا",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Australia. Say it again.",
+    "cue": {
+      "text": "أستراليا",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "review-a2",
+      "title": "Remember earlier countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L02-S34",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Brazil.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Brazil"
+    ],
+    "near_misses": [
+      {
+        "pattern": "البرازيل",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Brazil. Say it again.",
+    "cue": {
+      "text": "البرازيل",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "review-a2",
+      "title": "Remember earlier countries",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L03-S34",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Spain.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+      "Spain"
+    ],
+    "near_misses": [
+      {
+        "pattern": "إسبانيا",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_no_match": "The word is Spain. Say it again.",
+    "cue": {
+      "text": "إسبانيا",
+      "lang": "ar"
+    },
+    "group": {
+      "id": "milestone-origins",
+      "title": "Remember earlier words",
+      "mode": "sequence"
+    },
+    "localizations": {
+      "ar": {
+        "prompt": "قلها بالإنجليزية."
+      }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+  },
+  {
+    "id": "A1-C02-L04-S14",
+    "proposed_type": "language_card",
+    "title": "Mexican",
+    "scored": false,
+    "target": {
+      "text": "Mexican",
+      "audio": {
+        "text": "Mexican",
+        "speaker": "narrator"
+      }
+    },
+    "required_meaning": "مكسيكي / مكسيكية",
+    "example": {
+      "text": "I'm Mexican.",
+      "audio": {
+        "text": "I'm Mexican.",
+        "speaker": "narrator"
+      }
+    },
+    "group": {
+      "id": "A1-C02-L04-Nationality set",
+      "title": "Nationality set",
+      "mode": "set"
+    },
+    "lexical_pair_country": "Mexico",
+    "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+  },
+  {
+    "id": "A1-C02-L04-S15",
+    "proposed_type": "language_card",
+    "title": "Spanish",
+    "scored": false,
+    "target": {
+      "text": "Spanish",
+      "audio": {
+        "text": "Spanish",
+        "speaker": "narrator"
+      }
+    },
+    "required_meaning": "إسباني / إسبانية",
+    "example": {
+      "text": "I'm Spanish.",
+      "audio": {
+        "text": "I'm Spanish.",
+        "speaker": "narrator"
+      }
+    },
+    "group": {
+      "id": "A1-C02-L04-Nationality set",
+      "title": "Nationality set",
+      "mode": "set"
+    },
+    "lexical_pair_country": "Spain",
+    "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+  },
+  {
+    "id": "A1-C02-L04-S16",
+    "proposed_type": "matching",
+    "title": "Country and nationality",
+    "scored": false,
+    "prompt": "Match the pairs.",
+    "optional_ar": "طابق كل كلمة بما يناسبها.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Mexico",
+        "right": "Mexican"
+      },
+      {
+        "id": "p2",
+        "left": "Spain",
+        "right": "Spanish"
+      }
+    ],
+    "feedback_correct": "All pairs match.",
+    "feedback_incorrect": "Try the unmatched pairs again.",
+    "evidence": "recognition only; right pairs lock; unique complete pairs required",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L04-S17",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Spanish"
+    ],
+    "near_misses": [
+      {
+        "pattern": "إسباني / إسبانية",
+        "feedback": "Say it in English."
+      },
+      {
+        "pattern": "Spain",
+        "feedback": "Check the meaning and try again."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "إسباني / إسبانية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": {
+      "id": "A1-C02-L04-Nationality set-recall",
+      "title": "Remember the nationalities",
+      "mode": "sequence"
+    },
+    "evidence": "cued lexical recall; no visible English target",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L04-S18",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Mexican"
+    ],
+    "near_misses": [
+      {
+        "pattern": "مكسيكي / مكسيكية",
+        "feedback": "Say it in English."
+      },
+      {
+        "pattern": "Mexico",
+        "feedback": "Check the meaning and try again."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "مكسيكي / مكسيكية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": {
+      "id": "A1-C02-L04-Nationality set-recall",
+      "title": "Remember the nationalities",
+      "mode": "sequence"
+    },
+    "evidence": "cued lexical recall; no visible English target",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L04-S19",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Italian"
+    ],
+    "near_misses": [
+      {
+        "pattern": "إيطالي",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "إيطالي",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Italian",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L04-S20",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Egyptian"
+    ],
+    "near_misses": [
+      {
+        "pattern": "مصري / مصرية",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "مصري / مصرية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Egyptian",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L04-S21",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Brazilian"
+    ],
+    "near_misses": [
+      {
+        "pattern": "برازيلي",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "برازيلي",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Brazilian",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S02",
+    "proposed_type": "language_card",
+    "title": "Turkish",
+    "scored": false,
+    "target": {
+      "text": "Turkish",
+      "audio": {
+        "text": "Turkish",
+        "speaker": "narrator"
+      }
+    },
+    "required_meaning": "تركي / تركية",
+    "example": {
+      "text": "I'm Turkish.",
+      "audio": {
+        "text": "I'm Turkish.",
+        "speaker": "narrator"
+      }
+    },
+    "group": {
+      "id": "A1-C02-L09-Nationality set",
+      "title": "Nationality set",
+      "mode": "set"
+    },
+    "lexical_pair_country": "Turkey",
+    "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+  },
+  {
+    "id": "A1-C02-L09-S03",
+    "proposed_type": "language_card",
+    "title": "British",
+    "scored": false,
+    "target": {
+      "text": "British",
+      "audio": {
+        "text": "British",
+        "speaker": "narrator"
+      }
+    },
+    "required_meaning": "بريطاني / بريطانية",
+    "example": {
+      "text": "I'm British.",
+      "audio": {
+        "text": "I'm British.",
+        "speaker": "narrator"
+      }
+    },
+    "group": {
+      "id": "A1-C02-L09-Nationality set",
+      "title": "Nationality set",
+      "mode": "set"
+    },
+    "lexical_pair_country": "the UK",
+    "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+  },
+  {
+    "id": "A1-C02-L09-S04",
+    "proposed_type": "language_card",
+    "title": "American",
+    "scored": false,
+    "target": {
+      "text": "American",
+      "audio": {
+        "text": "American",
+        "speaker": "narrator"
+      }
+    },
+    "required_meaning": "أمريكي / أمريكية",
+    "example": {
+      "text": "I'm American.",
+      "audio": {
+        "text": "I'm American.",
+        "speaker": "narrator"
+      }
+    },
+    "group": {
+      "id": "A1-C02-L09-Nationality set",
+      "title": "Nationality set",
+      "mode": "set"
+    },
+    "lexical_pair_country": "the US",
+    "pair_label_required": "Country word supplied as lexical association only, not a personal fact."
+  },
+  {
+    "id": "A1-C02-L09-S05",
+    "proposed_type": "matching",
+    "title": "Country and nationality",
+    "scored": false,
+    "prompt": "Match the pairs.",
+    "optional_ar": "طابق كل كلمة بما يناسبها.",
+    "pairs": [
+      {
+        "id": "p1",
+        "left": "Turkey",
+        "right": "Turkish"
+      },
+      {
+        "id": "p2",
+        "left": "the UK",
+        "right": "British"
+      },
+      {
+        "id": "p3",
+        "left": "the US",
+        "right": "American"
+      }
+    ],
+    "feedback_correct": "All pairs match.",
+    "feedback_incorrect": "Try the unmatched pairs again.",
+    "evidence": "recognition only; right pairs lock; unique complete pairs required",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S06",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "American"
+    ],
+    "near_misses": [
+      {
+        "pattern": "أمريكي / أمريكية",
+        "feedback": "Say it in English."
+      },
+      {
+        "pattern": "the US",
+        "feedback": "Check the meaning and try again."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "أمريكي / أمريكية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": {
+      "id": "A1-C02-L09-Nationality set-recall",
+      "title": "Remember the nationalities",
+      "mode": "sequence"
+    },
+    "evidence": "cued lexical recall; no visible English target",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S07",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "British"
+    ],
+    "near_misses": [
+      {
+        "pattern": "بريطاني / بريطانية",
+        "feedback": "Say it in English."
+      },
+      {
+        "pattern": "the UK",
+        "feedback": "Check the meaning and try again."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "بريطاني / بريطانية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": {
+      "id": "A1-C02-L09-Nationality set-recall",
+      "title": "Remember the nationalities",
+      "mode": "sequence"
+    },
+    "evidence": "cued lexical recall; no visible English target",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S08",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Turkish"
+    ],
+    "near_misses": [
+      {
+        "pattern": "تركي / تركية",
+        "feedback": "Say it in English."
+      },
+      {
+        "pattern": "Turkey",
+        "feedback": "Check the meaning and try again."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "تركي / تركية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": {
+      "id": "A1-C02-L09-Nationality set-recall",
+      "title": "Remember the nationalities",
+      "mode": "sequence"
+    },
+    "evidence": "cued lexical recall; no visible English target",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S09",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Mexican"
+    ],
+    "near_misses": [
+      {
+        "pattern": "مكسيكي",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "مكسيكي",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Mexican",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S10",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Spanish"
+    ],
+    "near_misses": [
+      {
+        "pattern": "إسباني",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "إسباني",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Spanish",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S11",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Chinese"
+    ],
+    "near_misses": [
+      {
+        "pattern": "صيني",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "صيني",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Chinese",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S12",
+    "proposed_type": "speaking",
+    "title": "Remember the word",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Australian"
+    ],
+    "near_misses": [
+      {
+        "pattern": "أسترالي",
+        "feedback": "Say it in English."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "أسترالي",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "cued lexical recall; no visible English target",
+    "recycled_word": "Australian",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S22",
+    "proposed_type": "speaking",
+    "title": "Report a shared nationality",
+    "scored": false,
+    "prompt": "Say the nationality of both visitors.",
+    "optional_ar": "اذكر جنسيتهما المشتركة.",
+    "accepted": [
+      "They're Turkish.",
+      "They are Turkish."
+    ],
+    "near_misses": [
+      {
+        "pattern": "They're from Turkey.",
+        "feedback": "Give their nationality."
+      },
+      {
+        "pattern": "We're Turkish.",
+        "feedback": "Talk about the other people."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": null,
+    "role_facts": {
+      "Visitors": "Daniel and Eli",
+      "Both nationalities": "Turkish"
+    },
+    "partner": null,
+    "group": null,
+    "evidence": "controlled production; typed fallback is not speaking",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  },
+  {
+    "id": "A1-C02-L09-S24",
+    "proposed_type": "choice",
+    "title": "Listen to a group description",
+    "scored": false,
+    "prompt": "What is their shared country?",
+    "optional_ar": "ما بلدهما المشترك؟",
+    "options": [
+      {
+        "text": "Spain",
+        "correct": false,
+        "feedback": "Listen to the country."
+      },
+      {
+        "text": "Mexico",
+        "correct": true,
+        "feedback": "Correct."
+      },
+      {
+        "text": "Italy",
+        "correct": false,
+        "feedback": "Listen again."
+      }
+    ],
+    "stimulus": {
+      "kind": "audio",
+      "audio": {
+        "text": "These are Leo and Eli. They're students. They're from Mexico.",
+        "speaker": "maya"
+      },
+      "transcript": "These are Leo and Eli. They're students. They're from Mexico.",
+      "reveal": "after_response"
+    },
+    "evidence": "audio-first comprehension; hide text/speaker clues before response",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only",
+    "speaker_label": "hidden until answer",
+    "audio_gate": "human audio QA before learner release"
+  },
+  {
+    "id": "A1-C02-L09-S28",
+    "proposed_type": "speaking",
+    "title": "Remember a nationality",
+    "scored": false,
+    "prompt": "Say it in English.",
+    "optional_ar": "قلها بالإنجليزية.",
+    "accepted": [
+      "Japanese"
+    ],
+    "near_misses": [
+      {
+        "pattern": "Japan",
+        "feedback": "Say the nationality."
+      }
+    ],
+    "feedback_success": "Well done. Your answer matches the task.",
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "cue": {
+      "text": "ياباني / يابانية",
+      "lang": "ar"
+    },
+    "role_facts": null,
+    "partner": null,
+    "group": null,
+    "evidence": "milestone 2 delayed lexical recall",
+    "first_attempt": "retain first response and support/modality separately; retries for practice only"
+  }
+]

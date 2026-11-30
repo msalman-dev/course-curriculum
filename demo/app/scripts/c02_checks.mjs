@@ -21,6 +21,8 @@ const lessonOf = (id) => resolve(cur, id).lessons[0];
 const screenOf = (lesson, short) => lessonOf(lesson).screens.find((s) => s.id.endsWith(`-${short}`));
 const { results, check, openPage, goTo, speech, clearSpeech, answers, shot, noHorizontalScroll, mainText } = makeChecks({ DEMO, SHOTS, lessonOf });
 const LESSONS = ['A1-C02-L02', 'A1-C02-L06', 'A1-C02-L03'];
+// Owner policy (29 Nov 2026): optional Topic Explorer vocabulary, never required in the course.
+const OPTIONAL_TOPIC_WORDS = ['Mexico', 'Spain', 'Turkey', 'Mexican', 'Spanish', 'Turkish', 'British', 'American'];
 const browser = await launchBrowser();
 
 // ── 1. Profile and perspective explorers ────────────────────────────────────────────────────────
@@ -127,12 +129,14 @@ for (const L of LESSONS) {
   await wait(page, 600);
   let wide = [];
   let stopped = null;
+  const topicHits = [];
   for (const [i, s] of lesson.screens.entries()) {
     if (shownWith(lesson, i)) continue;
     const short = s.id.split('-').pop();
     try {
       if (!(await noHorizontalScroll(page))) wide.push(short);
       const text = (await mainText(page)).replace(/\s+/g, ' ');
+      for (const w of OPTIONAL_TOPIC_WORDS) if (new RegExp(`\\b${w}\\b`).test(text)) topicHits.push(`${short}:${w}`);
       if (s.type === 'speaking' && s.cue) {
         // Recall: the cue (required Arabic) is shown; the English answer is not.
         const target = s.accepted[0].replace(/[[\]()]/g, '').split('|')[0].replace(/[.?!]$/, '').trim();
@@ -169,6 +173,7 @@ for (const L of LESSONS) {
   }
   check(`${L} played to the end at 320 px with support off`, !stopped, stopped ?? '');
   check(`${L} no horizontal scroll on any screen at 320 px`, wide.length === 0, wide.join(', '));
+  check(`${L} (topic policy): no optional topic word on any screen`, topicHits.length === 0, topicHits.join(', '));
   await page.context().close();
 }
 
@@ -219,11 +224,11 @@ for (const L of LESSONS) {
   await goTo(page, url, 'A1-C02-L06', 'S26');
   check('L06-S26: the fact card cue keeps its two lines', (await page.locator('[data-cue]').innerText()).split('\n').filter(Boolean).length === 2);
   // Flags are mapped placeholders with a text label, not the only carrier of the country.
-  await goTo(page, url, 'A1-C02-L02', 'S15');
-  const flags = await page.locator('main [data-image-emoji]').count();
-  const t = await mainText(page);
-  check('L02 Bank B set: three flag thumbnails and every name + meaning as text', flags === 3 && ['Mexico', 'Spain', 'Turkey', 'المكسيك', 'إسبانيا', 'تركيا'].every((w) => t.includes(w)));
-  await shot(page, 'L02-S15-set');
+  // Topic-policy refactor (owner, 29 Nov 2026): the Bank B country cycle (S15–S21, S32–S34) is retired; Mexico,
+  // Spain and Turkey are optional topic words now. The UK / the US contrast stays.
+  const l02 = lessonOf('A1-C02-L02');
+  const gone = ['S15', 'S16', 'S17', 'S18', 'S19', 'S20', 'S21', 'S32', 'S33', 'S34'].filter((x) => l02.screens.some((y) => y.id.endsWith(`-${x}`)));
+  check('L02 (topic refactor): the retired country screens are gone; the UK/US screens stay', gone.length === 0 && ['S24', 'S26', 'S27', 'S28', 'S42'].every((x) => l02.screens.some((y) => y.id.endsWith(`-${x}`))), gone.join(','));
   // Pairs: each long name with its short form (L02-S24), statement → question (L03-S14).
   await goTo(page, url, 'A1-C02-L02', 'S24');
   const pairs = await page.locator('[data-notice-pair]').allInnerTexts();
@@ -246,8 +251,8 @@ for (const L of LESSONS) {
   await goTo(off.page, off.url, 'A1-C02-L02', 'S12');
   // Owner decision 29 Nov 2026: a missing decorative picture collapses; facts and meanings carry the content.
   check('L02-S12 pictures off: picture collapses (no frame, no "missing" text), facts and meanings remain', (await off.page.locator('[data-image-fallback], img, [data-image-emoji]').count()) === 0 && !/picture/i.test(await mainText(off.page)) && (await mainText(off.page)).includes('مدينة'));
-  await goTo(off.page, off.url, 'A1-C02-L02', 'S15');
-  check('L02 Bank B set, pictures off: no flags and no empty frames', (await off.page.locator('main img, main [data-image-emoji]').count()) === 0 && (await mainText(off.page)).includes('Mexico'));
+  await goTo(off.page, off.url, 'A1-C02-L02', 'S13');
+  check('L02-S13 pictures off: no picture frame; the city word and meaning remain', (await off.page.locator('main img, main [data-image-emoji], [data-image-fallback]').count()) === 0 && (await mainText(off.page)).includes('city'));
   await goTo(off.page, off.url, 'A1-C02-L03', 'S27');
   check('L03-S27 pictures off: no picture frame; doors Room A / Room B and their meanings as text', (await off.page.locator('main img').count()) === 0 && (await off.page.locator('[data-door]').count()) === 2 && (await mainText(off.page)).includes('الغرفة A') && (await mainText(off.page)).includes('الغرفة B'));
   await off.page.context().close();

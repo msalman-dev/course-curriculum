@@ -1,0 +1,520 @@
+{
+ "date": "2026-11-30",
+ "file": "levels/a1/02-pilots/ch02-where-are-you-from/tests/answer_tests_A1-C02.json",
+ "changed": "new entries for A1-C02-L10 and L11 only; every other entry is asserted unchanged",
+ "entries": [
+  "A1-C02-L10-S07",
+  "A1-C02-L10-S08#1",
+  "A1-C02-L10-S08#3",
+  "A1-C02-L10-S14",
+  "A1-C02-L10-S16",
+  "A1-C02-L10-S17",
+  "A1-C02-L10-S18",
+  "A1-C02-L10-S20",
+  "A1-C02-L10-S21#1",
+  "A1-C02-L10-S21#3",
+  "A1-C02-L10-S21#5",
+  "A1-C02-L10-S21#8",
+  "A1-C02-L10-S22#1",
+  "A1-C02-L10-S22#3",
+  "A1-C02-L10-S22#5",
+  "A1-C02-L11-S07",
+  "A1-C02-L11-S11",
+  "A1-C02-L11-S12",
+  "A1-C02-L11-S13",
+  "A1-C02-L11-S14",
+  "A1-C02-L11-S17#1",
+  "A1-C02-L11-S17#3",
+  "A1-C02-L11-S17#6",
+  "A1-C02-L11-S17#8",
+  "A1-C02-L11-S18#1",
+  "A1-C02-L11-S18#3",
+  "A1-C02-L11-S18#5",
+  "A1-C02-L11-S18#7",
+  "A1-C02-L11-S19"
+ ],
+ "counts": {
+  "accept": 126,
+  "near": 101,
+  "none": 56,
+  "guard_reject": 16,
+  "guard_pass": 16
+ },
+ "seeds": "source/ANSWER_TEST_SEEDS.csv (matcher layer) and source/SHORT_ANSWER_GUARD_TESTS.csv",
+ "beyond_seeds": [
+  {
+   "entry": "A1-C02-L10-S07",
+   "list": "accept",
+   "input": "who’s he",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S07",
+   "list": "accept",
+   "input": "WHO IS HE",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S07",
+   "list": "near",
+   "input": "Who’s she?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S07",
+   "list": "near",
+   "input": "Where's he from?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S07",
+   "list": "none",
+   "input": "Is he a teacher?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S08#1",
+   "list": "accept",
+   "input": "who’s she",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S08#1",
+   "list": "near",
+   "input": "Where's she from?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S08#1",
+   "list": "none",
+   "input": "Who are they?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S08#3",
+   "list": "accept",
+   "input": "Where's Hana from",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S08#3",
+   "list": "accept",
+   "input": "where is hana from",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S08#3",
+   "list": "near",
+   "input": "Who's she?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S08#3",
+   "list": "none",
+   "input": "Is she from Italy?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S14",
+   "list": "accept",
+   "input": "is she from japan",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S14",
+   "list": "near",
+   "input": "She's from Japan.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S14",
+   "list": "none",
+   "input": "Where is she from?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S16",
+   "list": "accept",
+   "input": "yes he is",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S16",
+   "list": "near",
+   "input": "No, he's not.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S16",
+   "list": "near",
+   "input": "No, he isn't.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S16",
+   "list": "none",
+   "input": "Yes.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S17",
+   "list": "accept",
+   "input": "no she’s not she’s from italy",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S17",
+   "list": "accept",
+   "input": "No, she isn't. She's from Italy",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S17",
+   "list": "near",
+   "input": "No, she’s from China.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S17",
+   "list": "none",
+   "input": "She's from Italy.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S18",
+   "list": "accept",
+   "input": "he’s not a student",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S18",
+   "list": "near",
+   "input": "He's a student.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S18",
+   "list": "near",
+   "input": "She's not a student.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S18",
+   "list": "none",
+   "input": "He is a teacher.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S20",
+   "list": "accept",
+   "input": "is she from italy",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S20",
+   "list": "near",
+   "input": "She's from Italy.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S20",
+   "list": "none",
+   "input": "Is she Italian?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S21#1",
+   "list": "accept",
+   "input": "who’s he",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S21#1",
+   "list": "near",
+   "input": "Where's he from?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S21#3",
+   "list": "near",
+   "input": "Who's he?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S21#3",
+   "list": "none",
+   "input": "Is he from Egypt?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S21#5",
+   "list": "accept",
+   "input": "is adam a teacher",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S21#5",
+   "list": "near",
+   "input": "He's a teacher.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S21#5",
+   "list": "none",
+   "input": "Is he from Egypt?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S21#8",
+   "list": "accept",
+   "input": "He’s not from Japan. He’s from Egypt.",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S21#8",
+   "list": "accept",
+   "input": "No, he isn't. He is from Egypt",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S21#8",
+   "list": "near",
+   "input": "No, he’s from Japan.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L10-S21#8",
+   "list": "none",
+   "input": "He's from Egypt.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S22#1",
+   "list": "accept",
+   "input": "she’s sara",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S22#1",
+   "list": "none",
+   "input": "She's a student.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S22#3",
+   "list": "accept",
+   "input": "No, she’s a student.",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S22#3",
+   "list": "none",
+   "input": "She's a student.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L10-S22#5",
+   "list": "accept",
+   "input": "yes she is",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L10-S22#5",
+   "list": "none",
+   "input": "She's Egyptian.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S07",
+   "list": "accept",
+   "input": "who are they",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S07",
+   "list": "near",
+   "input": "Who's he?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L11-S07",
+   "list": "none",
+   "input": "Who are you?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S11",
+   "list": "accept",
+   "input": "are they teachers",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S11",
+   "list": "near",
+   "input": "They're teachers.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L11-S11",
+   "list": "none",
+   "input": "Are they students?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S12",
+   "list": "accept",
+   "input": "yes they are",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S12",
+   "list": "none",
+   "input": "Yes.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S13",
+   "list": "accept",
+   "input": "no they’re not they’re teachers",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S13",
+   "list": "accept",
+   "input": "No, they aren't. They are teachers",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S13",
+   "list": "none",
+   "input": "They're teachers.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S14",
+   "list": "accept",
+   "input": "they’re not in room a",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S14",
+   "list": "near",
+   "input": "They're in Room A.",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L11-S14",
+   "list": "none",
+   "input": "They're in Room B.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S17#1",
+   "list": "accept",
+   "input": "who are they",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S17#1",
+   "list": "near",
+   "input": "Who's she?",
+   "from": "added: contraction variant of a design near miss"
+  },
+  {
+   "entry": "A1-C02-L11-S17#1",
+   "list": "none",
+   "input": "Where are they from?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S17#3",
+   "list": "accept",
+   "input": "where are they from",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S17#3",
+   "list": "none",
+   "input": "Who are they?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S17#6",
+   "list": "accept",
+   "input": "are they teachers",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S17#6",
+   "list": "none",
+   "input": "Are they students?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S17#8",
+   "list": "accept",
+   "input": "are they in room b",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S17#8",
+   "list": "none",
+   "input": "Are they teachers?",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S18#1",
+   "list": "accept",
+   "input": "no they’re not they’re students",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S18#1",
+   "list": "none",
+   "input": "They're students.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S18#3",
+   "list": "accept",
+   "input": "yes they are",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S18#5",
+   "list": "accept",
+   "input": "No, they’re in Room B.",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S18#5",
+   "list": "none",
+   "input": "They're in Room B.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S18#7",
+   "list": "accept",
+   "input": "they’re sami and yusuf",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S18#7",
+   "list": "none",
+   "input": "Yusuf and Sami.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  },
+  {
+   "entry": "A1-C02-L11-S19",
+   "list": "accept",
+   "input": "they’re in room b",
+   "from": "added: case, punctuation, curly apostrophe or mixed form"
+  },
+  {
+   "entry": "A1-C02-L11-S19",
+   "list": "none",
+   "input": "We're in Room B.",
+   "from": "added: a different intent or fact (no targeted feedback)"
+  }
+ ]
+}

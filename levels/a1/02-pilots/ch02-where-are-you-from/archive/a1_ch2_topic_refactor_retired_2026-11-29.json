@@ -1,0 +1,1647 @@
+{
+ "archived": "2026-11-29",
+ "reason": "A1-C02 topic-policy refactor (owner, 29 Nov 2026): activities retired because they taught or depended on optional topic vocabulary (Mexico, Spain, Turkey, Mexican, Spanish, Turkish, British, American) or were redundant. Never reuse these screen ids. ChatGPT's own copy of the retired design objects: 00-project/imports/2026-11-29-chatgpt-a1-c02-topic-refactor-v1/source/ARCHIVED_ACTIVITIES.json.",
+ "count": 33,
+ "activities": [
+  {
+   "screen_id": "A1-C02-L02-S15",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S15",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+     "text": "Mexico",
+     "audio": {
+      "text": "Mexico",
+      "speaker": "alex"
+     }
+    },
+    "meaning": "المكسيك",
+    "example": {
+     "text": "I'm from Mexico.",
+     "audio": {
+      "text": "I'm from Mexico.",
+      "speaker": "alex"
+     }
+    },
+    "note": null,
+    "image": {
+     "id": "a1-c02-l02-s15-visual",
+     "aspect": "1:1",
+     "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+     "characters": []
+    },
+    "group": {
+     "id": "bank-b1",
+     "title": "Three more countries",
+     "mode": "set"
+    }
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S16",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S16",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+     "text": "Spain",
+     "audio": {
+      "text": "Spain",
+      "speaker": "mia"
+     }
+    },
+    "meaning": "إسبانيا",
+    "example": {
+     "text": "I'm from Spain.",
+     "audio": {
+      "text": "I'm from Spain.",
+      "speaker": "mia"
+     }
+    },
+    "note": null,
+    "image": {
+     "id": "a1-c02-l02-s16-visual",
+     "aspect": "1:1",
+     "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+     "characters": []
+    },
+    "group": {
+     "id": "bank-b1",
+     "title": "Three more countries",
+     "mode": "set"
+    }
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S17",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S17",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "New word",
+    "target": {
+     "text": "Turkey",
+     "audio": {
+      "text": "Turkey",
+      "speaker": "leo"
+     }
+    },
+    "meaning": "تركيا",
+    "example": {
+     "text": "I'm from Turkey.",
+     "audio": {
+      "text": "I'm from Turkey.",
+      "speaker": "leo"
+     }
+    },
+    "note": null,
+    "image": {
+     "id": "a1-c02-l02-s17-visual",
+     "aspect": "1:1",
+     "brief": "Use verified reusable national flag asset; maintain correct country label. No text in the image.",
+     "characters": []
+    },
+    "group": {
+     "id": "bank-b1",
+     "title": "Three more countries",
+     "mode": "set"
+    }
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S18",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S18",
+    "type": "matching",
+    "activity_type": null,
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Match the countries",
+    "prompt": "Match each word to its meaning.",
+    "left": [
+     {
+      "id": "mexico",
+      "text": "Mexico",
+      "audio": {
+       "text": "Mexico",
+       "speaker": "narrator"
+      }
+     },
+     {
+      "id": "spain",
+      "text": "Spain",
+      "audio": {
+       "text": "Spain",
+       "speaker": "narrator"
+      }
+     },
+     {
+      "id": "turkey",
+      "text": "Turkey",
+      "audio": {
+       "text": "Turkey",
+       "speaker": "narrator"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "mexico-ar",
+      "text": "المكسيك",
+      "lang": "ar"
+     },
+     {
+      "id": "spain-ar",
+      "text": "إسبانيا",
+      "lang": "ar"
+     },
+     {
+      "id": "turkey-ar",
+      "text": "تركيا",
+      "lang": "ar"
+     }
+    ],
+    "pairs": [
+     [
+      "mexico",
+      "mexico-ar"
+     ],
+     [
+      "spain",
+      "spain-ar"
+     ],
+     [
+      "turkey",
+      "turkey-ar"
+     ]
+    ],
+    "feedback_success": "Well done!",
+    "feedback_retry": "Try the remaining pairs again.",
+    "localizations": {
+     "ar": {
+      "prompt": "صِل كل كلمة بمعناها."
+     }
+    }
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S19",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S19",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Spain.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Spain"
+    ],
+    "near_misses": [
+     {
+      "pattern": "إسبانيا",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Spain. Say it again.",
+    "cue": {
+     "text": "إسبانيا",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "recall-b1",
+     "title": "Remember the countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S20",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S20",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Turkey.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Turkey"
+    ],
+    "near_misses": [
+     {
+      "pattern": "تركيا",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Turkey. Say it again.",
+    "cue": {
+     "text": "تركيا",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "recall-b1",
+     "title": "Remember the countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S21",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S21",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Mexico.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Mexico"
+    ],
+    "near_misses": [
+     {
+      "pattern": "المكسيك",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Mexico. Say it again.",
+    "cue": {
+     "text": "المكسيك",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "recall-b1",
+     "title": "Remember the countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S32",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S32",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! China.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "China"
+    ],
+    "near_misses": [
+     {
+      "pattern": "الصين",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is China. Say it again.",
+    "cue": {
+     "text": "الصين",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "review-a2",
+     "title": "Remember earlier countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S33",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S33",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Australia.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Australia"
+    ],
+    "near_misses": [
+     {
+      "pattern": "أستراليا",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Australia. Say it again.",
+    "cue": {
+     "text": "أستراليا",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "review-a2",
+     "title": "Remember earlier countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L02-S34",
+   "lesson_id": "A1-C02-L02",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L02-S34",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Brazil.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Brazil"
+    ],
+    "near_misses": [
+     {
+      "pattern": "البرازيل",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Brazil. Say it again.",
+    "cue": {
+     "text": "البرازيل",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "review-a2",
+     "title": "Remember earlier countries",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L03-S34",
+   "lesson_id": "A1-C02-L03",
+   "source": "accepted A1-C02 Batch A v1.0 (00-project/accepted/A1-C02-batch-a-v1.0)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L03-S34",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Correct! Spain.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Spain"
+    ],
+    "near_misses": [
+     {
+      "pattern": "إسبانيا",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "The word is Spain. Say it again.",
+    "cue": {
+     "text": "إسبانيا",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "milestone-origins",
+     "title": "Remember earlier words",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S14",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S14",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "Country: Mexico",
+    "target": {
+     "text": "Mexican",
+     "audio": {
+      "text": "Mexican",
+      "speaker": "narrator"
+     }
+    },
+    "meaning": "مكسيكي / مكسيكية",
+    "example": {
+     "text": "I'm Mexican.",
+     "audio": {
+      "text": "I'm Mexican.",
+      "speaker": "narrator"
+     }
+    },
+    "note": null,
+    "image": null,
+    "group": {
+     "id": "nationality-set",
+     "title": "Nationality set",
+     "mode": "set"
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Mexico\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S15",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S15",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "Country: Spain",
+    "target": {
+     "text": "Spanish",
+     "audio": {
+      "text": "Spanish",
+      "speaker": "narrator"
+     }
+    },
+    "meaning": "إسباني / إسبانية",
+    "example": {
+     "text": "I'm Spanish.",
+     "audio": {
+      "text": "I'm Spanish.",
+      "speaker": "narrator"
+     }
+    },
+    "note": null,
+    "image": null,
+    "group": {
+     "id": "nationality-set",
+     "title": "Nationality set",
+     "mode": "set"
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Spain\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S16",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S16",
+    "type": "matching",
+    "activity_type": null,
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Country and nationality",
+    "prompt": "Match the pairs.",
+    "left": [
+     {
+      "id": "mexico",
+      "text": "Mexico",
+      "audio": {
+       "text": "Mexico",
+       "speaker": "narrator"
+      }
+     },
+     {
+      "id": "spain",
+      "text": "Spain",
+      "audio": {
+       "text": "Spain",
+       "speaker": "narrator"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "mexican",
+      "text": "Mexican"
+     },
+     {
+      "id": "spanish",
+      "text": "Spanish"
+     }
+    ],
+    "pairs": [
+     [
+      "mexico",
+      "mexican"
+     ],
+     [
+      "spain",
+      "spanish"
+     ]
+    ],
+    "feedback_success": "All pairs match.",
+    "feedback_retry": "Try the unmatched pairs again.",
+    "localizations": {
+     "ar": {
+      "prompt": "طابق كل كلمة بما يناسبها."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S17",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S17",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Spanish"
+    ],
+    "near_misses": [
+     {
+      "pattern": "إسباني / إسبانية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(إسباني|إسبانية)",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "Spain",
+      "feedback": "Check the meaning and try again."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "إسباني / إسبانية",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "nationality-set-recall",
+     "title": "Remember the nationalities",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S18",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S18",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Mexican"
+    ],
+    "near_misses": [
+     {
+      "pattern": "مكسيكي / مكسيكية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(مكسيكي|مكسيكية)",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "Mexico",
+      "feedback": "Check the meaning and try again."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "مكسيكي / مكسيكية",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "nationality-set-recall",
+     "title": "Remember the nationalities",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S19",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S19",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Italian"
+    ],
+    "near_misses": [
+     {
+      "pattern": "إيطالي",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "إيطالي",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S20",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S20",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Egyptian"
+    ],
+    "near_misses": [
+     {
+      "pattern": "مصري / مصرية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(مصري|مصرية)",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "مصري / مصرية",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L04-S21",
+   "lesson_id": "A1-C02-L04",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L04-S21",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Brazilian"
+    ],
+    "near_misses": [
+     {
+      "pattern": "برازيلي",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "برازيلي",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S02",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S02",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "Country: Turkey",
+    "target": {
+     "text": "Turkish",
+     "audio": {
+      "text": "Turkish",
+      "speaker": "narrator"
+     }
+    },
+    "meaning": "تركي / تركية",
+    "example": {
+     "text": "I'm Turkish.",
+     "audio": {
+      "text": "I'm Turkish.",
+      "speaker": "narrator"
+     }
+    },
+    "note": null,
+    "image": null,
+    "group": {
+     "id": "nationality-set",
+     "title": "Nationality set",
+     "mode": "set"
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"Turkey\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S03",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S03",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "Country: the UK",
+    "target": {
+     "text": "British",
+     "audio": {
+      "text": "British",
+      "speaker": "narrator"
+     }
+    },
+    "meaning": "بريطاني / بريطانية",
+    "example": {
+     "text": "I'm British.",
+     "audio": {
+      "text": "I'm British.",
+      "speaker": "narrator"
+     }
+    },
+    "note": null,
+    "image": null,
+    "group": {
+     "id": "nationality-set",
+     "title": "Nationality set",
+     "mode": "set"
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"the UK\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S04",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S04",
+    "type": "language_card",
+    "activity_type": null,
+    "support_level": null,
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "label": "Country: the US",
+    "target": {
+     "text": "American",
+     "audio": {
+      "text": "American",
+      "speaker": "narrator"
+     }
+    },
+    "meaning": "أمريكي / أمريكية",
+    "example": {
+     "text": "I'm American.",
+     "audio": {
+      "text": "I'm American.",
+      "speaker": "narrator"
+     }
+    },
+    "note": null,
+    "image": null,
+    "group": {
+     "id": "nationality-set",
+     "title": "Nationality set",
+     "mode": "set"
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): country pair \"the US\" in the card label (required, shown with support text off; a word association, not a personal fact)"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S05",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S05",
+    "type": "matching",
+    "activity_type": null,
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Country and nationality",
+    "prompt": "Match the pairs.",
+    "left": [
+     {
+      "id": "turkey",
+      "text": "Turkey",
+      "audio": {
+       "text": "Turkey",
+       "speaker": "narrator"
+      }
+     },
+     {
+      "id": "the-uk",
+      "text": "the UK",
+      "audio": {
+       "text": "the UK",
+       "speaker": "narrator"
+      }
+     },
+     {
+      "id": "the-us",
+      "text": "the US",
+      "audio": {
+       "text": "the US",
+       "speaker": "narrator"
+      }
+     }
+    ],
+    "right": [
+     {
+      "id": "turkish",
+      "text": "Turkish"
+     },
+     {
+      "id": "british",
+      "text": "British"
+     },
+     {
+      "id": "american",
+      "text": "American"
+     }
+    ],
+    "pairs": [
+     [
+      "turkey",
+      "turkish"
+     ],
+     [
+      "the-uk",
+      "british"
+     ],
+     [
+      "the-us",
+      "american"
+     ]
+    ],
+    "feedback_success": "All pairs match.",
+    "feedback_retry": "Try the unmatched pairs again.",
+    "localizations": {
+     "ar": {
+      "prompt": "طابق كل كلمة بما يناسبها."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): recognition only; right pairs lock; unique complete pairs required; the country names (left) play their audio."
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S06",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S06",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "American"
+    ],
+    "near_misses": [
+     {
+      "pattern": "أمريكي / أمريكية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(أمريكي|أمريكية)",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "the US",
+      "feedback": "Check the meaning and try again."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "أمريكي / أمريكية",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "nationality-set-recall",
+     "title": "Remember the nationalities",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S07",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S07",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "British"
+    ],
+    "near_misses": [
+     {
+      "pattern": "بريطاني / بريطانية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(بريطاني|بريطانية)",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "the UK",
+      "feedback": "Check the meaning and try again."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "بريطاني / بريطانية",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "nationality-set-recall",
+     "title": "Remember the nationalities",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S08",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S08",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Turkish"
+    ],
+    "near_misses": [
+     {
+      "pattern": "تركي / تركية",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "(تركي|تركية)",
+      "feedback": "Say it in English."
+     },
+     {
+      "pattern": "Turkey",
+      "feedback": "Check the meaning and try again."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "تركي / تركية",
+     "lang": "ar"
+    },
+    "group": {
+     "id": "nationality-set-recall",
+     "title": "Remember the nationalities",
+     "mode": "sequence"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S09",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S09",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Mexican"
+    ],
+    "near_misses": [
+     {
+      "pattern": "مكسيكي",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "مكسيكي",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S10",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S10",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Spanish"
+    ],
+    "near_misses": [
+     {
+      "pattern": "إسباني",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "إسباني",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S11",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S11",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Chinese"
+    ],
+    "near_misses": [
+     {
+      "pattern": "صيني",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "صيني",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S12",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S12",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember the word",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Australian"
+    ],
+    "near_misses": [
+     {
+      "pattern": "أسترالي",
+      "feedback": "Say it in English."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "أسترالي",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): cued lexical recall; no visible English target"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S22",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S22",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Report a shared nationality",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say the nationality of both visitors.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "(They're|They are) Turkish."
+    ],
+    "near_misses": [
+     {
+      "pattern": "(They're|They are) from Turkey.",
+      "feedback": "Give their nationality."
+     },
+     {
+      "pattern": "(We're|We are) Turkish.",
+      "feedback": "Talk about the other people."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "role": {
+     "title": "Practice card",
+     "localizations": {
+      "ar": {
+       "title": "بطاقة تدريبية"
+      }
+     },
+     "facts": [
+      {
+       "label": "Visitors",
+       "value": "Daniel and Eli"
+      },
+      {
+       "label": "Both nationalities",
+       "value": "Turkish"
+      }
+     ]
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "اذكر جنسيتهما المشتركة."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S24",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S24",
+    "type": "choice",
+    "activity_type": "AT-16",
+    "support_level": "S0",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "prompt": "What is their shared country?",
+    "stimulus": {
+     "audio": {
+      "text": "These are Leo and Eli. They're students. They're from Mexico.",
+      "speaker": "maya"
+     }
+    },
+    "options": [
+     {
+      "text": "Spain",
+      "correct": false,
+      "feedback": "Listen to the country."
+     },
+     {
+      "text": "Mexico",
+      "correct": true,
+      "feedback": "Correct."
+     },
+     {
+      "text": "Italy",
+      "correct": false,
+      "feedback": "Listen again."
+     }
+    ],
+    "transcript_after": true,
+    "max_replays": null,
+    "localizations": {
+     "ar": {
+      "prompt": "ما بلدهما المشترك؟"
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Listen to a group description\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
+   }
+  },
+  {
+   "screen_id": "A1-C02-L09-S28",
+   "lesson_id": "A1-C02-L09",
+   "source": "A1-C02 Batch B v1 implementation (29 Nov 2026, pending review; superseded by design v1.1)",
+   "reason": "Retired lexical activity or replaced target; preserve old object and never reuse ID.",
+   "screen": {
+    "id": "A1-C02-L09-S28",
+    "type": "speaking",
+    "activity_type": "AT-28",
+    "support_level": "S1",
+    "scored": false,
+    "critical": false,
+    "cta": "Continue",
+    "title": "Remember a nationality",
+    "situation": null,
+    "partner": null,
+    "prompt": "Say it in English.",
+    "support": null,
+    "secondary_text": null,
+    "feedback_success": "Well done. Your answer matches the task.",
+    "allow_retry": true,
+    "text_fallback": true,
+    "accepted": [
+     "Japanese"
+    ],
+    "near_misses": [
+     {
+      "pattern": "Japan",
+      "feedback": "Say the nationality."
+     }
+    ],
+    "feedback_no_match": "Try again. Check the cue or the facts.",
+    "cue": {
+     "text": "ياباني / يابانية",
+     "lang": "ar"
+    },
+    "localizations": {
+     "ar": {
+      "prompt": "قلها بالإنجليزية."
+     }
+    },
+    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): milestone 2 delayed lexical recall"
+   }
+  }
+ ]
+}

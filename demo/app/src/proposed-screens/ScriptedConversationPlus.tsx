@@ -14,6 +14,10 @@
 //      (with optional support text) is shown in the "Your turn" box for that turn only. It says the
 //      task, never the answer; it is not a hint and doesn't count as support. `move` stays internal.
 //   7. Short-answer guard (tools/short_answer_guard.ts).
+//   8. Information Board hooks (A1-C02 Batch C, owner approval 30 Nov 2026): `onTurnStart` when a learner
+//      turn begins; `onLine` when a character line displays, with `afterSkip` true when the learner
+//      turn just before it was skipped (its reveal is then "with help", never a matched answer).
+//      Only reports events; matching, support and reports are unchanged.
 import React, { useEffect, useRef, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { classifyAnswer, matchPattern, modelAnswers, withSpelling, type Slots } from '@/lib/course/answerPattern';
@@ -88,7 +92,11 @@ export const ScriptedConversationPlus: React.FC<{
   onRevealChange?: (named: string[]) => void;
   /** PREVIEW: labels for narrator scene dividers, by turn index. */
   dividers?: SceneDivider[];
-}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply, reveal = [], onRevealChange, dividers = [] }) => {
+  /** PREVIEW (Information Board): a learner turn begins. */
+  onTurnStart?: (turn: LcLearnerTurn) => void;
+  /** PREVIEW (Information Board): a character line displays; afterSkip = the learner turn just before was skipped. */
+  onLine?: (turn: LcCharacterTurn, afterSkip: boolean) => void;
+}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved, onLearnerReply, reveal = [], onRevealChange, dividers = [], onTurnStart, onLine }) => {
   const t = useTranslations('lesson');
   const tp = useTranslations('lessonPreview');
   // PREVIEW: per-turn phrase help (hideable) and the way each reply was given.
@@ -111,6 +119,7 @@ export const ScriptedConversationPlus: React.FC<{
   const started = useRef(false);
   const alive = useRef(true);
   const bottom = useRef<HTMLDivElement | null>(null);
+  const lastSkipped = useRef(false); // PREVIEW: was the learner turn before the next character line skipped?
   const missesBeforeSkip = assessment ? 3 : 2;
 
   // Keep the newest line and the answer box in view as the conversation grows past the screen.
@@ -131,12 +140,14 @@ export const ScriptedConversationPlus: React.FC<{
       }
       if (isLearnerTurn(turn)) {
         setCurrentTurn(turn);
+        onTurnStart?.(turn);
         return;
       }
       const text = fillLearnerDetails(turn.text, learner.current);
       // Lines with the learner's name or place have no fixed audio; the server voices them with the value filled in.
       const audio = turn.audio ?? { text, speaker: turn.speaker };
       setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio, at: turns.indexOf(turn) }]);
+      onLine?.(turn, lastSkipped.current);
       await play(audio);
       await wait(PAUSE_BETWEEN_LINES_MS);
     }
@@ -158,6 +169,7 @@ export const ScriptedConversationPlus: React.FC<{
     const i = position.current;
     if (currentTurn) reports.current.push({ move: currentTurn.learner.move ?? '', required: currentTurn.learner.required, outcome });
     if (inserts.length) queue.current = [...queue.current.slice(0, i + 1), ...inserts, ...queue.current.slice(i + 1)];
+    lastSkipped.current = outcome === 'skipped';
     setEntries((e) => [...e, { kind: 'learner', text: learnerText, skipped: outcome === 'skipped' }]);
     setCurrentTurn(null);
     setHint(null);

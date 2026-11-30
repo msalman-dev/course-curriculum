@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-29",
+  "file": "levels/a1/02-pilots/ch02-where-are-you-from/tests/answer_tests_A1-C02.json",
+  "changed_entries": [
+    {
+      "entry": "A1-C02-L09-S27",
+      "before": {
+        "accept": [
+          "They're students and they're in Room A.",
+          "They are students and they are in Room A.",
+          "They're in Room A and they're students.",
+          "They are in Room A and they are students.",
+          "They're students and in Room A.",
+          "They are students and in Room A.",
+          "They're in Room A and students.",
+          "They are in Room A and students.",
+          "they are in room a and they are students",
+          "They're students and they're in Room A"
+        ],
+        "near": [
+          "They're students.",
+          "They're in Room A.",
+          "They're students. They're in Room A."
+        ],
+        "none": [
+          "They're teachers and they're in Room A.",
+          "Students and Room A."
+        ],
+        "feedback": {
+          "They're students.": "Add the room with and.",
+          "They're in Room A.": "Add their role with and.",
+          "They're students. They're in Room A.": "Join the two facts with and."
+        }
+      },
+      "after": {
+        "accept": [
+          "They're teachers and they're in Room B.",
+          "They are teachers and they are in Room B.",
+          "They're teachers and they are in Room B.",
+          "They are teachers and they're in Room B.",
+          "They're in Room B and they're teachers.",
+          "They are in Room B and they are teachers.",
+          "They're teachers and in Room B.",
+          "They are teachers and in Room B.",
+          "They're in Room B and teachers.",
+          "They are in Room B and teachers.",
+          "they are in room b and they are teachers",
+          "They're teachers and they're in Room B"
+        ],
+        "near": [
+          "They're teachers.",
+          "They're in Room B.",
+          "They're teachers. They're in Room B.",
+          "They're students and they're in Room A.",
+          "They are students and they are in Room A."
+        ],
+        "none": [
+          "They're students and they're in Room B.",
+          "They're teachers and they're in Room A.",
+          "Teachers and Room B."
+        ],
+        "feedback": {
+          "They're teachers.": "Add the room with and.",
+          "They're in Room B.": "Add their role with and.",
+          "They're teachers. They're in Room B.": "Join the two facts with and.",
+          "They're students and they're in Room A.": "That is the example. Use the card: teachers, Room B.",
+          "They are students and they are in Room A.": "That is the example. Use the card: teachers, Room B."
+        }
+      },
+      "why": "Follows the owner-directed screen change (REVIEW.md §3, L09)."
+    },
+    {
+      "entry": "A1-C02-L09-S31",
+      "before": {
+        "accept": [
+          "They're in Room B.",
+          "They are in Room B.",
+          "they are in room b",
+          "They're in Room B"
+        ],
+        "near": [
+          "They're students.",
+          "We're in Room B.",
+          "They're in Room A."
+        ],
+        "none": [
+          "They're teachers.",
+          "Room B."
+        ],
+        "feedback": {
+          "They're students.": "Their roles are different. Give the shared room.",
+          "We're in Room B.": "Talk about the other people.",
+          "They're in Room A.": "Check the cards: both are in Room B."
+        },
+        "guard_reject": [
+          "Yes, they're.",
+          "Yes, he's.",
+          "Yes, she's."
+        ],
+        "guard_pass": [
+          "Yes, they're in Room B.",
+          "Yes, she's a teacher."
+        ]
+      },
+      "after": {
+        "accept": [
+          "They're in Room A.",
+          "They are in Room A.",
+          "they are in room a",
+          "They're in Room A",
+          "They’re in Room A."
+        ],
+        "near": [
+          "They're students.",
+          "They're teachers.",
+          "They are students.",
+          "We're in Room A.",
+          "They're in Room B."
+        ],
+        "none": [
+          "Room A.",
+          "She's in Room A.",
+          "They're in Room B and Room A."
+        ],
+        "feedback": {
+          "They're students.": "Their roles are different. Give the shared room.",
+          "They're teachers.": "Their roles are different. Give the shared room.",
+          "They are students.": "Their roles are different. Give the shared room.",
+          "We're in Room A.": "Talk about the other people.",
+          "They're in Room B.": "Check the cards: both are in Room A."
+        },
+        "guard_reject": [
+          "Yes, they're.",
+          "Yes, he's.",
+          "Yes, she's."
+        ],
+        "guard_pass": [
+          "Yes, they're in Room A.",
+          "Yes, she's a teacher."
+        ]
+      },
+      "why": "Follows the owner-directed screen change (REVIEW.md §3, L09)."
+    }
+  ],
+  "unchanged": "every other entry is asserted identical"
+}

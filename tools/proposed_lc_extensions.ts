@@ -20,9 +20,12 @@
  *                       A1-C02 review (29 Nov): pattern_explorer layout / participants / lines[].fact,
  *                       notice layout ("pairs") / facts / fact_style, learner-turn `instruction` with
  *                       localizations (guided exchanges and scenarios);
- *                       A1-C02 Batch B (29 Nov, pending review): multi-participant perspective in
+ *                       A1-C02 Batch B (29 Nov, approved by the owner): multi-participant perspective in
  *                       pattern_explorer (2–4 participants, groups, list addressees, referent); role on
  *                       text_input; role.title (+ localizations.ar.title)
+ *                       A1-C02 Batch C (30 Nov, approved by the owner): guided_exchange.information_board
+ *                       (1–2 fact cards with unknown fields), character-turn `reveal`, learner-turn
+ *                       `active_card`
  *
  * stripProposed() returns a copy the app's validator accepts (proposed screens removed, proposed
  * fields dropped), so the rest of the lesson still gets the app's full checks.
@@ -93,6 +96,10 @@ export function stripProposed(lesson: Rec): { lesson: Rec; removed: string[] } {
     if (copy.type === 'guided_exchange' && 'speaker_reveal' in copy) {
       delete copy.speaker_reveal;
       removed.push(`${s.id} speaker_reveal`);
+    }
+    if (copy.type === 'guided_exchange' && 'information_board' in copy) {
+      delete copy.information_board;
+      removed.push(`${s.id} information_board`);
     }
     if (copy.type === 'phrase_set' && Array.isArray(copy.phrases) && copy.phrases.some((p: Rec) => 'meaning' in p)) {
       copy.phrases = copy.phrases.map(({ meaning: _drop, ...p }: Rec) => p);
@@ -293,6 +300,7 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
     }
     if (s.type === 'scene_sequence') checkSceneSequence(s, problems, speakerOk);
     if (s.type === 'guided_exchange') checkTurnInstructions(s.turns ?? [], s.id, problems);
+    if ('information_board' in s || s.turns?.some?.((t: Rec) => t && ('reveal' in t || 'active_card' in (t.learner ?? {})))) checkInformationBoard(s, lesson, problems);
     if (s.type === 'guided_exchange' && 'speaker_reveal' in s) checkSpeakerReveal(s.speaker_reveal, s.turns ?? [], [s.title, s.situation, s.goal, ...Object.values(s.localizations?.ar ?? {})], s.id, problems, speakerOk);
     if (s.type === 'phrase_set' && Array.isArray(s.phrases)) {
       s.phrases.forEach((p: Rec, i: number) => {
@@ -723,9 +731,14 @@ function checkSpeakerReveal(list: unknown, turns: Rec[], seenBefore: unknown[], 
 /** Drops the proposed learner-turn fields (phrases, instruction, localizations) for the app's validator. */
 function stripTurnExtras(turns: Rec[], id: string, removed: string[]): Rec[] {
   return turns.map((t: Rec) => {
+    if (t && !t.learner && 'reveal' in t) {
+      const { reveal: _drop, ...rest } = t;
+      removed.push(`${id} turn.reveal`);
+      return rest;
+    }
     if (!t?.learner) return t;
     const learner: Rec = { ...t.learner };
-    for (const field of ['phrases', 'instruction', 'localizations']) {
+    for (const field of ['phrases', 'instruction', 'localizations', 'active_card']) {
       if (field in learner) {
         delete learner[field];
         removed.push(`${id} learner.${field}`);
@@ -756,4 +769,99 @@ function checkTurnInstructions(turns: Rec[], where: string, problems: string[]) 
     }
     if ('localizations' in l) checkNestedLocalizations(l, ['instruction'], `${where}.turns[${i}].learner`, problems);
   });
+}
+
+/**
+ * Information Board (A1-C02 Batch C, owner approval 30 Nov 2026; source COMPONENT_CONTRACTS.json):
+ * 1–2 fact cards beside a guided exchange. A field with `value: null` is unknown ("?") until the
+ * authored partner reply that carries its `reveal` displays; a wrong or wrong-intent answer reveals
+ * nothing; a skipped turn's reply reveals it as assisted. `active_card` on a learner turn marks the
+ * group being asked about. `mode: "read_only"` (no reveals, every value known) is a multi-card fact board.
+ */
+function checkInformationBoard(s: Rec, lesson: Rec, problems: string[]) {
+  const where = `${s.id}.information_board`;
+  const b = s.information_board;
+  if (s.type !== 'guided_exchange') return void problems.push(`${s.id}: information_board, reveal and active_card belong to guided_exchange`);
+  if (!b || typeof b !== 'object') return void problems.push(`${s.id}: reveal / active_card need an information_board`);
+  if (lesson.kind === 'checkpoint' || s.scored) problems.push(`${s.id}: an information board is formative practice: not scored, not in a checkpoint`);
+  if ('role' in s) problems.push(`${s.id}: use the board's cards instead of a role card`);
+  for (const key of Object.keys(b)) if (!['mode', 'cards'].includes(key)) problems.push(`${where}.${key}: unknown field`);
+  if (!['guided_order', 'read_only'].includes(b.mode)) problems.push(`${where}.mode: "guided_order" or "read_only"`);
+  const cards: Rec[] = Array.isArray(b.cards) ? b.cards : [];
+  if (cards.length < 1 || cards.length > 2) problems.push(`${where}.cards: 1–2 cards`);
+  const fields = new Map<string, Rec>(); // "card.field" → field
+  const cardIds = new Set<string>();
+  cards.forEach((c: Rec, ci: number) => {
+    const cw = `${where}.cards[${ci}]`;
+    for (const key of Object.keys(c ?? {})) if (!['id', 'title', 'fields'].includes(key)) problems.push(`${cw}.${key}: unknown field`);
+    if (!(typeof c?.id === 'string' && /^[a-z0-9_-]+$/.test(c.id))) problems.push(`${cw}.id: a short local id`);
+    else if (cardIds.has(c.id)) problems.push(`${cw}.id "${c.id}" is used twice`);
+    else cardIds.add(c.id);
+    if (!(typeof c?.title === 'string' && c.title.trim())) problems.push(`${cw}.title is required`);
+    const fs: Rec[] = Array.isArray(c?.fields) ? c.fields : [];
+    if (fs.length < 1 || fs.length > 4) problems.push(`${cw}.fields: 1–4 fields`);
+    const ids = new Set<string>();
+    fs.forEach((f: Rec, fi: number) => {
+      const fw = `${cw}.fields[${fi}]`;
+      for (const key of Object.keys(f ?? {})) if (!['id', 'label', 'meaning', 'value'].includes(key)) problems.push(`${fw}.${key}: unknown field`);
+      if (!(typeof f?.id === 'string' && /^[a-z0-9_-]+$/.test(f.id))) problems.push(`${fw}.id: a short local id`);
+      else if (ids.has(f.id)) problems.push(`${fw}.id "${f.id}" is used twice in the card`);
+      else ids.add(f.id);
+      if (!(typeof f?.label === 'string' && f.label.trim())) problems.push(`${fw}.label is required`);
+      // The label's meaning is required content (shown with the support text off), like fact meanings.
+      if (!(typeof f?.meaning === 'string' && /[؀-ۿ]/.test(f.meaning))) problems.push(`${fw}.meaning: the label's required Arabic meaning`);
+      if (!(f?.value === null || (typeof f?.value === 'string' && f.value.trim()))) problems.push(`${fw}.value: a known value or null (unknown)`);
+      else if (typeof f.value === 'string' && f.value.trim().split(/\s+/).length > 4) problems.push(`${fw}.value: a fact, not a sentence`);
+      if (c?.id && f?.id) fields.set(`${c.id}.${f.id}`, f);
+    });
+  });
+  const turns: Rec[] = Array.isArray(s.turns) ? s.turns : [];
+  const revealedAt = new Map<string, number>();
+  const lower = (x: unknown) => String(x ?? '').toLowerCase();
+  const has = (text: unknown, value: string) => new RegExp(`(^|[^\\p{L}])${value.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'u').test(lower(text));
+  turns.forEach((t: Rec, ti: number) => {
+    const tw = `${s.id}.turns[${ti}]`;
+    if (t?.learner && 'active_card' in t.learner && !cardIds.has(t.learner.active_card)) problems.push(`${tw}.learner.active_card: one of the board's card ids`);
+    if (!t || !('reveal' in t)) return;
+    if (t.learner) return void problems.push(`${tw}.reveal: only on the partner's reply (a character turn)`);
+    if (b.mode === 'read_only') problems.push(`${tw}.reveal: a read-only board reveals nothing`);
+    if (!turns[ti - 1]?.learner) problems.push(`${tw}.reveal: the reply must directly follow the learner turn that asks for it`);
+    const list: Rec[] = Array.isArray(t.reveal) ? t.reveal : [];
+    if (!list.length) problems.push(`${tw}.reveal: a non-empty list`);
+    for (const r of list) {
+      for (const key of Object.keys(r ?? {})) if (!['card', 'field', 'value'].includes(key)) problems.push(`${tw}.reveal.${key}: unknown field`);
+      const key = `${r?.card}.${r?.field}`;
+      const f = fields.get(key);
+      if (!f) { problems.push(`${tw}.reveal: no field ${key} on the board`); continue; }
+      if (f.value !== null) problems.push(`${tw}.reveal: ${key} is already known (only unknown fields are revealed)`);
+      if (revealedAt.has(key)) problems.push(`${tw}.reveal: ${key} is revealed twice`);
+      revealedAt.set(key, ti);
+      if (!(typeof r.value === 'string' && r.value.trim())) problems.push(`${tw}.reveal: ${key} needs its value`);
+      else if (!has(t.text, r.value)) problems.push(`${tw}.reveal: the reply "${t.text}" doesn't state "${r.value}" (a fact is revealed only by what the partner says)`);
+    }
+  });
+  for (const [key, f] of fields) if (f.value === null && !revealedAt.has(key)) problems.push(`${where}: ${key} is unknown and never revealed`);
+  if (b.mode === 'read_only' && [...fields.values()].some((f) => f.value === null)) problems.push(`${where}: a read-only board has no unknown fields`);
+  // No hidden fact before its reply: not in the title, situation, goal, card titles or known values, nor in
+  // any line, instruction or feedback shown before the reply. Exception: the turn that checks a
+  // hypothesis ("Are they in Room B?") names it in its own instruction; that confirms, it doesn't leak.
+  for (const [key, at] of revealedAt) {
+    const value = turns[at].reveal.find((r: Rec) => `${r.card}.${r.field}` === key)?.value;
+    if (typeof value !== 'string') continue;
+    const asker = turns[at - 1]?.learner ?? {};
+    const confirms = (asker.accepted ?? []).some((a: string) => has(a.replace(/[()[\]|]/g, ' '), value));
+    const shown: [string, unknown][] = [
+      ['title', s.title], ['situation', s.situation], ['goal', s.goal], ...Object.entries(s.localizations?.ar ?? {}).map(([k, v]) => [`localizations.ar.${k}`, v] as [string, unknown]),
+      ...cards.map((c: Rec) => [`card ${c.id} title`, c.title] as [string, unknown]),
+      ...[...fields.entries()].filter(([, f]) => f.value !== null).map(([k, f]) => [`known value ${k}`, f.value] as [string, unknown]),
+    ];
+    turns.slice(0, at).forEach((t: Rec, ti: number) => {
+      if (!t?.learner) return void shown.push([`turns[${ti}].text`, t?.text]);
+      if (confirms && ti === at - 1) return;
+      shown.push([`turns[${ti}].learner.instruction`, t.learner.instruction], [`turns[${ti}].learner.feedback_no_match`, t.learner.feedback_no_match],
+        ...(t.learner.near_misses ?? []).map((n: Rec, ni: number) => [`turns[${ti}].learner.near_misses[${ni}].feedback`, n.feedback] as [string, unknown]),
+        ...Object.values(t.learner.localizations?.ar ?? {}).map((v) => [`turns[${ti}].learner.localizations`, v] as [string, unknown]));
+    });
+    for (const [label, text] of shown) if (has(text, value)) problems.push(`${s.id}: the hidden fact "${value}" (${key}) is shown before its reply, in ${label}`);
+  }
 }

@@ -1,6 +1,6 @@
 # A1-C02 Batch B: implementation report
 
-29 Nov 2026. Standalone preview only. **Status: implemented from ChatGPT's design; returned for independent educational review. Batch C is not started.**
+29 Nov 2026. Standalone preview only. **Status: SUPERSEDED the same day by Batch B v1.1 (owner's topic-policy refactor):** `00-project/imports/2026-11-29-chatgpt-a1-c02-topic-refactor-v1/IMPLEMENTATION_REPORT.md`. This report and its packs are history; the component work in §2 carries over unchanged.
 
 | Lesson | Position | Title | Screens |
 |---|---|---|---|
@@ -143,11 +143,33 @@ These are design questions, recorded here and not changed:
 3. **L08-S05:** the required meaning for *students / teachers* is شخصان ("two people"), while the rule says "two or more".
 4. **"About" badge:** المتحدث عنه is my Arabic wording; please confirm it.
 5. **L07-S21:** it states the stressed syllables right before S22 asks for them, so S22 checks hearing with the rule just shown.
-6. **The chapter's description** (`can_do`, `learner_goal`, completion) still describes the old scope: where you live, what language you speak. It is outside this batch and unchanged.
+6. **L09's workload and focus.** About 17 of its 30 screens are mainly about nationality or country words; about 11 practise the lesson's new skill (introducing several people, *these are*, *they*):
+   - **The vocabulary block:** the lesson opens with 11 vocabulary screens (S02–S12): three new words, a matching task, three recalls and four recalls of earlier words.
+   - **The shared facts** are mostly nationality or country (S21–S24, S27, S29).
+   - **The design itself marks the lesson "high workload".**
+   - **Possible changes**, which would be a redesign and are not made:
+     - move the four earlier-word recalls (S09–S12) into Milestone 2 or a later lesson;
+     - spread the three new words through the group scenes;
+     - use roles or names for some shared-fact tasks.
+7. **The chapter's description** (`can_do`, `learner_goal`, completion) still describes the old scope: where you live, what language you speak. It is outside this batch and unchanged.
 
 ## 6. Validation
 
-See `validation-2026-11-29/VALIDATION.md`.
+Details are in `validation-2026-11-29/VALIDATION.md`. All of it is technical evidence.
+
+| Check | Result |
+|---|---|
+| App validator + proposed-contract checker, A1-C02 | **0 errors** (11 known warnings) |
+| App-matcher answer cases | **861/861** (421 existing + 440 new) |
+| Preview guard cases | **39/39** |
+| New checker rules, negative test | **12/12** faults reported |
+| `c02b_checks.mjs` | **594/594** |
+| `lesson_checks.mjs` (4 lessons) | **43/43** |
+| Batch A regression | `c02_checks` **440/440**, `lesson_checks` **32/32**, accepted snapshot identical |
+| Chapter 1 regression | `lx_checks` **233/233**, `checkpoint_checks` **34/34**, `lesson_checks` **49/49**, accepted snapshot identical |
+| Reference lessons v1.0 | Unchanged; checks pass |
+
+**Not tested:** recordings, speech recognition, a real screen reader, devices, learners.
 
 ## 7. Review packs
 
