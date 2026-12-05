@@ -306,7 +306,10 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
       for (const x of [...s.left, ...s.right]) if (x.audio) speakerOk(x.audio.speaker, `${s.id}.${x.id}.audio`);
     }
     if (s.type === 'scene_sequence') checkSceneSequence(s, problems, speakerOk);
-    if (s.type === 'guided_exchange') checkTurnInstructions(s.turns ?? [], s.id, problems);
+    if (s.type === 'guided_exchange') {
+      checkTurnInstructions(s.turns ?? [], s.id, problems);
+      checkAudioOnly(s, lesson, problems);
+    }
     if ('compact' in s && (s.type !== 'guided_exchange' || typeof s.compact !== 'boolean')) problems.push(`${s.id}.compact: true/false, on guided_exchange only`);
     if ('information_board' in s || s.turns?.some?.((t: Rec) => t && ('reveal' in t || 'active_card' in (t.learner ?? {})))) checkInformationBoard(s, lesson, problems);
     if (s.type === 'guided_exchange' && 'speaker_reveal' in s) checkSpeakerReveal(s.speaker_reveal, s.turns ?? [], [s.title, s.situation, s.goal, ...Object.values(s.localizations?.ar ?? {})], s.id, problems, speakerOk);
@@ -791,14 +794,14 @@ function checkSpeakerReveal(list: unknown, turns: Rec[], seenBefore: unknown[], 
 /** Drops the proposed learner-turn fields (phrases, instruction, localizations) for the app's validator. */
 function stripTurnExtras(turns: Rec[], id: string, removed: string[]): Rec[] {
   return turns.map((t: Rec) => {
-    if (t && !t.learner && 'reveal' in t) {
-      const { reveal: _drop, ...rest } = t;
-      removed.push(`${id} turn.reveal`);
+    if (t && !t.learner && ('reveal' in t || 'audio_only' in t)) {
+      const { reveal: _drop, audio_only: _audioOnly, ...rest } = t;
+      removed.push(`${id} turn extras`);
       return rest;
     }
     if (!t?.learner) return t;
     const learner: Rec = { ...t.learner };
-    for (const field of ['phrases', 'instruction', 'localizations', 'active_card']) {
+    for (const field of ['phrases', 'instruction', 'localizations', 'active_card', 'transcribe']) {
       if (field in learner) {
         delete learner[field];
         removed.push(`${id} learner.${field}`);
@@ -924,4 +927,23 @@ function checkInformationBoard(s: Rec, lesson: Rec, problems: string[]) {
     });
     for (const [label, text] of shown) if (has(text, value)) problems.push(`${s.id}: the hidden fact "${value}" (${key}) is shown before its reply, in ${label}`);
   }
+}
+
+/** Audio-only replies are opt-in, formative and immediately followed by a required response.
+ * A transcription is typed, exact, and cannot reveal an answer via a phrase hint or branch.
+ */
+function checkAudioOnly(s: Rec, lesson: Rec, problems: string[]) {
+  const turns: Rec[] = s.turns ?? [];
+  turns.forEach((t, i) => {
+    const w = `${s.id}.turns[${i}]`;
+    if ('audio_only' in t) {
+      if (t.audio_only !== true || t.learner || !t.audio?.text || t.speaker === 'narrator' || !turns[i + 1]?.learner?.required || lesson.kind === 'checkpoint' || s.scored || s.text_fallback === false)
+        problems.push(`${w}: audio_only requires an audio character reply followed by a required learner turn in ungraded typed-capable practice`);
+      if (turns[i + 1]?.learner?.phrases?.length || turns[i + 1]?.learner?.branches?.length || s.phrase_bank?.length)
+        problems.push(`${w}: audio-only response must not expose answer phrases or branches`);
+    }
+    if (t.learner && 'transcribe' in t.learner) {
+      if (t.learner.transcribe !== true || turns[i - 1]?.audio_only !== true) problems.push(`${w}: transcribe requires a preceding audio_only reply`);
+    }
+  });
 }

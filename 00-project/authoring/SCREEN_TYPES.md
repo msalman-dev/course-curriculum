@@ -1698,3 +1698,7 @@ Example (`A1-C01-L05-S06`):
  }
 }
 ```
+
+### Guided exchange: audio-only reply (Chapter 3 preview extension, 5 Dec 2026)
+
+Opt-in character turn `audio_only: true` conceals the written line and accessible audio label until the next required learner turn is resolved. It can be replayed normally or slowly; the answer control unlocks after completed playback. Optional `learner.transcribe: true` on that next turn makes the input typing-only. A board `reveal` on the audio-only line is deferred until the learner's response resolves. Wrong replies do not reveal it. Explicit “Show words with help” or ordinary skip reveals the line and marks the turn skipped, with board value assisted and no first-try credit. No speech or listening mastery claim; no checkpoints or scored screens. No phrase bank, answer-containing instructions/hints, or branches on the hidden reply's learner turn. This is a preview capability, not yet ported to the main app. Actual audio, browser regression and accessibility remain required before acceptance.

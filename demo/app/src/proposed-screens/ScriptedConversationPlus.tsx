@@ -47,7 +47,7 @@ import { shortAnswerGuard } from '../../../../tools/short_answer_guard';
 const PAUSE_BETWEEN_LINES_MS = 350;
 
 type Entry =
-  | { kind: 'character'; speaker: string; text: string; audio: LcAudio; at: number }
+  | { kind: 'character'; speaker: string; text: string; audio: LcAudio; at: number; masked?: boolean }
   | { kind: 'learner'; text: string; skipped: boolean };
 
 type Support = 'none' | 'retry' | 'hint' | 'model';
@@ -104,13 +104,24 @@ export const ScriptedConversationPlus: React.FC<{
   // PREVIEW: per-turn phrase help (hideable) and the way each reply was given.
   const [showPhrases, setShowPhrases] = useState(true);
   const vias = useRef<AnswerVia[]>([]);
-  const { play } = useLessonAudio();
+  const { play, autoplay } = useLessonAudio();
   const speakerName = useSpeakerName();
   const [entries, setEntries] = useState<Entry[]>([]);
   const [currentTurn, setCurrentTurn] = useState<LcLearnerTurn | null>(null);
   const [hint, setHint] = useState<{ message: string; answer: string; via: AnswerVia } | null>(null);
   const [misses, setMisses] = useState(0);
   const [done, setDone] = useState(false);
+  // An opt-in listening reply is concealed until the following learner turn resolves.
+  const pendingAudio = useRef<{ turn: LcCharacterTurn; at: number; audio: LcAudio } | null>(null);
+  const [audioReady, setAudioReady] = useState(false);
+  const [audioStatus, setAudioStatus] = useState<'idle' | 'playing' | 'failed' | 'heard'>('idle');
+  const playHidden = async (pending: NonNullable<typeof pendingAudio.current>, slow = false) => {
+    setAudioStatus('playing');
+    const ok = await play(pending.audio, slow);
+    if (!alive.current || pendingAudio.current !== pending) return;
+    setAudioStatus(ok ? 'heard' : 'failed');
+    if (ok) setAudioReady(true);
+  };
 
   const queue = useRef<LcScriptedTurn[]>(turns); // grows when a branch inserts turns
   const position = useRef(startAt);
@@ -148,7 +159,18 @@ export const ScriptedConversationPlus: React.FC<{
       const text = fillLearnerDetails(turn.text, learner.current);
       // Lines with the learner's name or place have no fixed audio; the server voices them with the value filled in.
       const audio = turn.audio ?? { text, speaker: turn.speaker };
-      setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio, at: turns.indexOf(turn) }]);
+      const at = turns.indexOf(turn);
+      const masked = !assessment && (turn as LcCharacterTurn & { audio_only?: boolean }).audio_only === true;
+      setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio, at, masked }]);
+      if (masked) {
+        const pending = { turn, at, audio };
+        pendingAudio.current = pending;
+        setAudioReady(false);
+        setAudioStatus('idle');
+        if (autoplay) void playHidden(pending);
+        // Present the response control immediately; submission requires completed playback.
+        continue;
+      }
       onLine?.(turn, lastSkipped.current);
       await play(audio);
       await wait(PAUSE_BETWEEN_LINES_MS);
@@ -172,6 +194,14 @@ export const ScriptedConversationPlus: React.FC<{
     if (currentTurn) reports.current.push({ move: currentTurn.learner.move ?? '', required: currentTurn.learner.required, outcome });
     if (inserts.length) queue.current = [...queue.current.slice(0, i + 1), ...inserts, ...queue.current.slice(i + 1)];
     lastSkipped.current = outcome === 'skipped';
+    const pending = pendingAudio.current;
+    if (pending) {
+      pendingAudio.current = null;
+      setEntries((e) => e.map((entry) => entry.kind === 'character' && entry.at === pending.at ? { ...entry, masked: false } : entry));
+      onLine?.(pending.turn, lastSkipped.current);
+      setAudioReady(false);
+      setAudioStatus('idle');
+    }
     setEntries((e) => [...e, { kind: 'learner', text: learnerText, skipped: outcome === 'skipped' }]);
     setCurrentTurn(null);
     setHint(null);
@@ -182,7 +212,7 @@ export const ScriptedConversationPlus: React.FC<{
 
   const submit = (raw: string, via: AnswerVia) => {
     const answer = raw.trim();
-    if (!answer || !currentTurn) return;
+    if (!answer || !currentTurn || (pendingAudio.current && !audioReady)) return;
     const spec = currentTurn.learner;
     const options = { contractionSensitive: spec.contraction_sensitive === true, language: runtimeLanguageOf(contentId) };
 
@@ -266,6 +296,16 @@ export const ScriptedConversationPlus: React.FC<{
                 <p data-content="" className="text-base italic text-muted-foreground">{entry.text}</p>
               </div>
             </li>
+          ) : entry.kind === 'character' && entry.masked ? (
+            <li key={i} data-audio-only="" className="rounded-2xl border border-border bg-card p-3 space-y-2">
+              <p data-speaker-label="" className="text-xs font-semibold text-muted-foreground">{shownName(entry.speaker)}</p>
+              <div className="flex flex-wrap items-center gap-2">
+                <button type="button" className="rounded-xl bg-primary px-3 py-2 text-sm font-semibold text-white" disabled={audioStatus === 'playing'} onClick={() => { if (pendingAudio.current) void playHidden(pendingAudio.current); }}>{tp('hiddenListen')}</button>
+                <button type="button" className="rounded-xl border px-3 py-2 text-sm" disabled={audioStatus === 'playing'} onClick={() => { if (pendingAudio.current) void playHidden(pendingAudio.current, true); }}>{tp('hiddenSlow')}</button>
+                <span role="status" className="text-sm text-muted-foreground">{tp(audioStatus === 'playing' ? 'hiddenPlaying' : audioStatus === 'failed' ? 'hiddenUnavailable' : audioStatus === 'heard' ? 'hiddenHeard' : 'hiddenPrompt')}</span>
+              </div>
+              {currentTurn && <button type="button" className="text-sm underline text-muted-foreground" onClick={() => { firstTryAll.current = false; moveOn('…', 'skipped', []); }}>{tp('hiddenHelp')}</button>}
+            </li>
           ) : entry.kind === 'character' ? (
             <li key={i} className="flex items-end gap-2">
               <AudioButton audio={entry.audio} size="sm" label={`${shownName(entry.speaker)}: ${entry.text}`} />
@@ -309,7 +349,7 @@ export const ScriptedConversationPlus: React.FC<{
               </button>
             </div>
           ) : null}
-          <AnswerInput key={`${entries.length}-${misses}`} inputId={inputId} contentId={contentId} allowSpeech allowTyping={allowTyping} onSubmit={submit} />
+          {(!pendingAudio.current || audioReady) && <AnswerInput key={`${entries.length}-${misses}`} inputId={inputId} contentId={contentId} allowSpeech={(currentTurn.learner as { transcribe?: boolean }).transcribe !== true} allowTyping={allowTyping} onSubmit={submit} />}
           {hint && (
             <>
               <p className="text-sm text-muted-foreground">
@@ -328,7 +368,7 @@ export const ScriptedConversationPlus: React.FC<{
         </div>
       )}
 
-      {done && <Feedback tone="correct" message={successMessage} />}
+      {done && <Feedback tone="correct" message={turns.some((t) => !isLearnerTurn(t) && (t as LcCharacterTurn & { audio_only?: boolean }).audio_only) && reports.current.some((r) => r.outcome === 'skipped') ? tp('hiddenAssistedEnd') : successMessage} />}
       {done && vias.current.length > 0 && vias.current.every((v) => v === 'typing') && <p dir="auto" className="text-sm text-muted-foreground">{tp('typedConversation')}</p>}
       {/* Scroll anchor. Its bottom margin keeps the newest line clear of the sticky CTA bar:
           bar height (5.5rem) + spacing (2.5rem) + the device's bottom safe area. */}
