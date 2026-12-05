@@ -5,49 +5,39 @@
   "position": 7,
   "kind": "lesson",
   "title": "Giving Your Phone Number",
-  "learner_promise": "Learn to ask for a phone number and give one clearly.",
-  "micro_objective": "Ask What's your phone number? and give a phone number as separate digits.",
-  "estimated_minutes": 8,
+  "learner_promise": "Ask for a number, record it and check it together.",
+  "micro_objective": "asking for, giving, recording and correcting a fictional phone number",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
   ],
   "target_language": {
     "core": [
+      "phone number",
       "What's your phone number?",
-      "What is your phone number?",
-      "It's...",
-      "Is that...?",
+      "Is that …?",
       "Yes, that's right.",
-      "No, it's..."
+      "No, it's …"
     ],
     "exposure": [
-      "oh for zero in phone numbers"
+      "oh for zero",
+      "My phone number is …"
     ]
   },
   "recycled_language": [
-    "zero",
-    "one",
-    "two",
-    "three",
-    "four",
-    "five",
-    "six",
-    "seven",
-    "eight",
-    "nine",
-    "And you?"
+    "numbers zero to nine",
+    "It's …"
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can ask for, give and check a phone number.",
+    "ability": "You practised asking for, giving, recording and correcting a fictional phone number.",
     "recap": [
-      "What's your phone number?",
-      "It's...",
-      "Say phone numbers digit by digit",
-      "Is that...? · Yes, that's right. · No, it's..."
+      "Ask for a number.",
+      "Record the digits.",
+      "Check and correct."
     ],
-    "next_preview": "Next: share an email address.",
+    "next_preview": "Next: Sharing Your Email Address.",
     "cta": "Continue"
   },
   "screens": [
@@ -59,89 +49,118 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 4",
       "title": "Giving Your Phone Number",
-      "subtitle": "Ask for a phone number and say one clearly.",
-      "image": {
-        "id": "a1-c03-l03-s01-hero",
-        "aspect": "3:2",
-        "brief": "Maya and Leo exchanging contact details in a friendly study-group setting, with a smartphone visible but no readable screen content. Use the approved Maya and Leo character references. No text in the image.",
-        "characters": [
-          "maya",
-          "leo"
-        ]
-      },
+      "subtitle": "Ask for a number. Write it down. Check it together.",
       "features": [
-        "Use phone-number digits from 0 to 9",
-        "Ask for a phone number",
-        "Give a practice phone number"
-      ]
+        "Ask and give",
+        "Listen and write",
+        "Check and correct"
+      ],
+      "image": null
     },
     {
-      "id": "A1-C03-L03-S02A",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Phone-number digits",
-      "target": {
-        "text": "0 zero · 1 one · 2 two · 3 three · 4 four",
-        "audio": {
-          "text": "zero, one, two, three, four",
-          "speaker": "narrator"
-        }
-      },
-      "meaning": "For phone numbers, say each digit separately.",
-      "example": {
-        "text": "5 five · 6 six · 7 seven · 8 eight · 9 nine",
-        "audio": {
-          "text": "five, six, seven, eight, nine",
-          "speaker": "narrator"
-        }
-      },
-      "note": "You may also hear **oh** for zero."
-    },
-    {
-      "id": "A1-C03-L03-S02",
+      "id": "A1-C03-L03-S40",
       "type": "dialogue",
-      "activity_type": null,
+      "activity_type": "AT-16",
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Exchange a number",
-      "instruction": "Listen to Maya and Leo.",
+      "title": "After class",
+      "instruction": "Maya gives Leo a fictional practice number.",
       "lines": [
         {
-          "speaker": "maya",
+          "speaker": "leo",
           "text": "What's your phone number?",
           "audio": {
             "text": "What's your phone number?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "It's 07700 900123.",
+          "audio": {
+            "text": "It's zero seven seven zero zero nine zero zero one two three.",
             "speaker": "maya"
-          },
-          "highlight": [
-            "What's your phone number?"
-          ]
+          }
         },
         {
           "speaker": "leo",
-          "text": "It's 071 405 286.",
+          "text": "Thanks!",
           "audio": {
-            "text": "It's zero seven one, four zero five, two eight six.",
+            "text": "Thanks!",
             "speaker": "leo"
-          },
-          "highlight": [
-            "It's 071 405 286."
-          ]
+          }
         }
       ]
     },
     {
-      "id": "A1-C03-L03-S03",
+      "id": "A1-C03-L03-S41",
       "type": "language_card",
-      "activity_type": null,
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A useful phrase",
+      "target": {
+        "text": "phone number",
+        "audio": {
+          "text": "phone number",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "رقم الهاتف",
+      "example": {
+        "text": "Phone number: 07700 900123",
+        "audio": {
+          "text": "Phone number: zero seven seven zero zero nine zero zero one two three",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S42",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the phrase",
+      "prompt": "What is this in English?",
+      "accepted": [
+        "phone number",
+        "a phone number"
+      ],
+      "near_misses": [
+        {
+          "pattern": "number",
+          "feedback": "Add phone."
+        },
+        {
+          "pattern": "phone",
+          "feedback": "Add number."
+        }
+      ],
+      "feedback_success": "Phone number = رقم الهاتف.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "ما اسم هذا بالإنجليزية؟"
+        }
+      },
+      "cue": {
+        "text": "رقم الهاتف",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C03-L03-S43",
+      "type": "language_card",
+      "activity_type": "AT-02",
       "support_level": null,
       "scored": false,
       "critical": false,
@@ -151,95 +170,34 @@
         "text": "What's your phone number?",
         "audio": {
           "text": "What's your phone number?",
-          "speaker": "maya"
+          "speaker": "narrator"
         }
       },
-      "meaning": "Use this to ask for someone's phone number.",
+      "meaning": "ما رقم هاتفك؟",
       "example": {
         "text": "What is your phone number?",
         "audio": {
           "text": "What is your phone number?",
-          "speaker": "maya"
-        }
-      },
-      "note": "What's and What is have the same meaning."
-    },
-    {
-      "id": "A1-C03-L03-S04",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Give a phone number",
-      "target": {
-        "text": "It's 071 405 286.",
-        "audio": {
-          "text": "It's zero seven one, four zero five, two eight six.",
-          "speaker": "leo"
-        }
-      },
-      "meaning": "Say the digits separately, with short pauses between groups.",
-      "example": {
-        "text": "508 = five zero eight",
-        "audio": {
-          "text": "five zero eight",
           "speaker": "narrator"
         }
       },
-      "note": "In phone numbers, some speakers also say **oh** for zero."
+      "note": "What's = What is."
     },
     {
-      "id": "A1-C03-L03-S05",
-      "type": "choice",
-      "activity_type": "AT-16",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "prompt": "Which phone number do you hear?",
-      "stimulus": {
-        "audio": {
-          "text": "zero seven one, four zero five, two eight six",
-          "speaker": "leo"
-        }
-      },
-      "options": [
-        {
-          "text": "071 405 286",
-          "correct": true,
-          "feedback": "Yes. You heard **071 405 286**."
-        },
-        {
-          "text": "071 450 286",
-          "correct": false,
-          "feedback": "Listen to the middle group: **405**."
-        },
-        {
-          "text": "071 405 268",
-          "correct": false,
-          "feedback": "Listen to the final group: **286**."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null
-    },
-    {
-      "id": "A1-C03-L03-S06",
+      "id": "A1-C03-L03-S44",
       "type": "reorder",
       "activity_type": "AT-08",
-      "support_level": "S1",
+      "support_level": "S2",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Put the question in order.",
+      "prompt": "Build the question to get Maya's number.",
       "mode": "words",
       "items": [
-        "phone",
-        "your",
         "number?",
-        "What's"
+        "your",
+        "What's",
+        "phone"
       ],
       "correct_orders": [
         [
@@ -249,243 +207,369 @@
           "number?"
         ]
       ],
-      "feedback_correct": "Yes. **What's your phone number?**",
-      "feedback_incorrect": "Start with **What's your...** and try again."
+      "audio": {
+        "text": "What's your phone number?",
+        "speaker": "narrator"
+      },
+      "feedback_correct": "Yes. Listen and say the complete question.",
+      "feedback_incorrect": "Start with What's.",
+      "localizations": {
+        "ar": {
+          "prompt": "كوّن سؤالًا عن رقم هاتف مايا."
+        }
+      }
     },
     {
-      "id": "A1-C03-L03-S07",
-      "type": "pronunciation",
-      "activity_type": "AT-26",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Group the digits",
-      "instruction": "Say the number with short pauses.",
-      "model": {
-        "text": "071 · 405 · 286",
-        "audio": {
-          "text": "zero seven one, four zero five, two eight six",
-          "speaker": "narrator"
-        }
-      },
-      "focus": {
-        "kind": "phone_number_grouping",
-        "marked_text": "071 · 405 · 286"
-      },
-      "tip": "Small pauses make long numbers easier to understand.",
-      "record": true,
-      "accepted": [
-        "071 405 286",
-        "zero seven one four zero five two eight six",
-        "oh seven one four oh five two eight six"
-      ],
-      "feedback_clear": "Clear. The number was easy to follow.",
-      "near_misses": [
-        {
-          "pattern": "071 450 286",
-          "feedback": "Check the middle group: **405**."
-        }
-      ],
-      "feedback_no_match": "Say the digits in groups: **071 · 405 · 286**."
-    },
-    {
-      "id": "A1-C03-L03-S08",
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Write the digits",
-      "prompt": "You hear: five zero eight. Write the number.",
-      "support": {
-        "kind": "keywords",
-        "text": "five · zero · eight"
-      },
-      "secondary_text": null,
-      "accepted": [
-        "508",
-        "5 0 8",
-        "5-0-8"
-      ],
-      "near_misses": [
-        {
-          "pattern": "58",
-          "feedback": "Don't miss zero. Write **508**."
-        }
-      ],
-      "feedback_success": "Good. **five zero eight = 508**.",
-      "allow_retry": true,
-      "feedback_no_match": "Write **508**."
-    },
-    {
-      "id": "A1-C03-L03-S09",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S2",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Ask for the number",
-      "situation": "You want Leo's phone number.",
-      "partner": {
-        "audio": {
-          "text": "Hi.",
-          "speaker": "leo"
-        }
-      },
-      "prompt": "Ask the question.",
-      "support": {
-        "kind": "keywords",
-        "text": "what's · your · phone · number"
-      },
-      "secondary_text": null,
-      "accepted": [
-        "What's your phone number?",
-        "What is your phone number?"
-      ],
-      "near_misses": [
-        {
-          "pattern": "What's phone number?",
-          "feedback": "Add **your**: **What's your phone number?**"
-        },
-        {
-          "pattern": "Your phone number?",
-          "feedback": "Use the full question: **What's your phone number?**"
-        }
-      ],
-      "feedback_success": "Good. You asked for a phone number.",
-      "feedback_no_match": "Ask: **What's your phone number?**",
-      "allow_retry": true,
-      "text_fallback": true
-    },
-    {
-      "id": "A1-C03-L03-S10",
-      "type": "speaking",
-      "activity_type": "AT-28",
-      "support_level": "S2",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Give a practice number",
-      "situation": "Maya asks for your phone number.",
-      "partner": {
-        "audio": {
-          "text": "What's your phone number?",
-          "speaker": "maya"
-        }
-      },
-      "prompt": "Give a practice phone number.",
-      "support": {
-        "kind": "frame",
-        "text": "It's ___."
-      },
-      "secondary_text": "Use a made-up number, not your real one.",
-      "accepted": [
-        "It's {phone}.",
-        "It is {phone}.",
-        "My phone number is {phone}.",
-        "{phone}."
-      ],
-      "near_misses": [
-        {
-          "pattern": "My phone number {phone}.",
-          "feedback": "Add **is**: **My phone number is 071 405 286.**"
-        }
-      ],
-      "feedback_success": "Great. You gave a phone number clearly.",
-      "feedback_no_match": "Try: **It's 071 405 286.** Use a made-up number.",
-      "allow_retry": true,
-      "text_fallback": true
-    },
-    {
-      "id": "A1-C03-L03-S10A",
-      "type": "dialogue",
-      "activity_type": null,
+      "id": "A1-C03-L03-S45",
+      "type": "language_card",
+      "activity_type": "AT-02",
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Check the number",
-      "instruction": "Leo writes down Maya's number. Listen.",
-      "lines": [
-        {
-          "speaker": "leo",
-          "text": "Is that 079 318 624?",
-          "audio": {
-            "text": "Is that zero seven nine, three one eight, six two four?",
-            "speaker": "leo"
-          },
-          "highlight": [
-            "Is that"
-          ]
-        },
-        {
-          "speaker": "maya",
-          "text": "No, it's 079 318 642.",
-          "audio": {
-            "text": "No, it's zero seven nine, three one eight, six four two.",
-            "speaker": "maya"
-          },
-          "highlight": [
-            "No, it's"
-          ]
-        },
-        {
-          "speaker": "leo",
-          "text": "Is that 079 318 642?",
-          "audio": {
-            "text": "Is that zero seven nine, three one eight, six four two?",
-            "speaker": "leo"
-          },
-          "highlight": [
-            "Is that"
-          ]
-        },
-        {
-          "speaker": "maya",
-          "text": "Yes, that's right.",
-          "audio": {
-            "text": "Yes, that's right.",
-            "speaker": "maya"
-          },
-          "highlight": [
-            "Yes, that's right."
-          ]
+      "label": "Give your number",
+      "target": {
+        "text": "It's …",
+        "audio": {
+          "text": "It's ",
+          "speaker": "narrator"
         }
-      ]
+      },
+      "meaning": "رقمي هو …",
+      "example": {
+        "text": "It's 07700 900123.",
+        "audio": {
+          "text": "It's zero seven seven zero zero nine zero zero one two three.",
+          "speaker": "narrator"
+        }
+      },
+      "note": "You can also say: My phone number is …"
     },
     {
-      "id": "A1-C03-L03-S10B",
+      "id": "A1-C03-L03-S46",
       "type": "notice",
       "activity_type": "AT-11",
       "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Check a number",
-      "explanation": "Ask **Is that...?** to check a number. If it is right, say **Yes, that's right.** If it is wrong, say **No, it's...** and the right number.",
+      "title": "One digit at a time",
+      "explanation": "Say each digit separately, with short pauses. Zero and oh both occur in phone numbers. Formats vary by country.",
       "examples": [
         {
-          "text": "Is that 079 318 624?",
+          "text": "07700 · 900 · 123",
           "audio": {
-            "text": "Is that zero seven nine, three one eight, six two four?",
-            "speaker": "leo"
-          },
-          "highlight": [
-            "Is that"
-          ]
+            "text": "zero seven seven zero zero nine zero zero one two three",
+            "speaker": "narrator"
+          }
         },
         {
-          "text": "No, it's 079 318 642.",
+          "text": "zero",
           "audio": {
-            "text": "No, it's zero seven nine, three one eight, six four two.",
+            "text": "zero",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "oh",
+          "audio": {
+            "text": "oh",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "انطق كل رقم على حدة مع وقفات قصيرة. يمكن نطق الصفر zero أو oh. تختلف صيغ الأرقام بين البلدان."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S47",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which three digits do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "five, oh, seven",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "570",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "507",
+          "correct": true,
+          "feedback": "Five, oh, seven: 507."
+        },
+        {
+          "text": "057",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "أي ثلاثة أرقام تسمع؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S48",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to the whole number. Choose the contact.",
+      "stimulus": {
+        "audio": {
+          "text": "zero seven seven zero zero nine zero zero four eight two",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "07700 900428",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "07700 900842",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "07700 900482",
+          "correct": true,
+          "feedback": "You heard 07700 900482."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى الرقم كاملًا واختر جهة الاتصال."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S49",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the number",
+      "prompt": "Listen and type the phone number.",
+      "accepted": [
+        "07700 900706",
+        "07700900706",
+        "07700-900706",
+        "0 7 7 0 0 9 0 0 7 0 6",
+        "0-7-7-0-0-9-0-0-7-0-6",
+        "07700 - 900706",
+        "٠٧٧٠٠ ٩٠٠٧٠٦",
+        "٠٧٧٠٠٩٠٠٧٠٦",
+        "٠٧٧٠٠-٩٠٠٧٠٦",
+        "٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٧ ٠ ٦",
+        "٠-٧-٧-٠-٠-٩-٠-٠-٧-٠-٦",
+        "٠٧٧٠٠ - ٩٠٠٧٠٦",
+        "۰۷۷۰۰ ۹۰۰۷۰۶",
+        "۰۷۷۰۰۹۰۰۷۰۶",
+        "۰۷۷۰۰-۹۰۰۷۰۶",
+        "۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۷ ۰ ۶",
+        "۰-۷-۷-۰-۰-۹-۰-۰-۷-۰-۶",
+        "۰۷۷۰۰ - ۹۰۰۷۰۶"
+      ],
+      "near_misses": [
+        {
+          "pattern": "7700900706",
+          "feedback": "Keep the first zero."
+        }
+      ],
+      "feedback_success": "Yes. The digits are in the correct order.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واكتب رقم الهاتف."
+        }
+      },
+      "stimulus": {
+        "audio": {
+          "text": "zero seven seven zero zero nine zero zero seven zero six",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S50",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give a practice number",
+      "prompt": "Say the fictional number with It's …, or type your answer.",
+      "situation": "Practice number: 07700 900354",
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave the digits in order.",
+        "I paused briefly between groups."
+      ],
+      "model": {
+        "text": "It's zero seven seven zero zero nine zero zero three five four.",
+        "audio": {
+          "text": "It's zero seven seven zero zero nine zero zero three five four.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare with the example. Practise again if you want.",
+      "localizations": {
+        "ar": {
+          "prompt": "قل الرقم التدريبي أو اكتب إجابتك.",
+          "checklist": [
+            "ذكرت الأرقام بالترتيب.",
+            "توقفت قليلًا بين المجموعات."
+          ],
+          "feedback_done": "قارن إجابتك بالنموذج. تدرّب مرة أخرى إذا أردت."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S51",
+      "type": "dialogue",
+      "activity_type": "AT-16",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A small misunderstanding",
+      "instruction": "Maya's number ends in 123. Listen to the correction.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Is that one three two?",
+          "audio": {
+            "text": "Is that one three two?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No, it's one two three.",
+          "audio": {
+            "text": "No, it's one two three.",
             "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "One two three?",
+          "audio": {
+            "text": "One two three?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L03-S52",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Check a number",
+      "target": {
+        "text": "Is that …?",
+        "audio": {
+          "text": "Is that ?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "هل هذا الرقم …؟",
+      "example": {
+        "text": "Is that two six four?",
+        "audio": {
+          "text": "Is that two six four?",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Use this question to check what you heard."
+    },
+    {
+      "id": "A1-C03-L03-S53",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check the last three digits",
+      "prompt": "You wrote these digits. Ask Leo if they are right.",
+      "accepted": [
+        "Is that (391|3 9 1|three nine one|٣٩١|۳۹۱)?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Three nine one",
+          "feedback": "Use Is that …?"
+        }
+      ],
+      "feedback_success": "You checked the last three digits.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل ليو عن صحة الأرقام."
+        }
+      },
+      "cue": {
+        "text": "… 391"
+      }
+    },
+    {
+      "id": "A1-C03-L03-S54",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Is the number right?",
+      "explanation": "Your last three digits are 264. Confirm a correct read-back; correct a wrong one.",
+      "examples": [
+        {
+          "text": "Is that two six four?",
+          "audio": {
+            "text": "Is that two six four?",
+            "speaker": "leo"
           },
-          "highlight": [
-            "No, it's"
-          ]
+          "label": "Correct read-back"
         },
         {
           "text": "Yes, that's right.",
@@ -493,205 +577,480 @@
             "text": "Yes, that's right.",
             "speaker": "maya"
           },
-          "highlight": [
-            "Yes, that's right."
-          ]
+          "label": "نعم، هذا صحيح."
+        },
+        {
+          "text": "Is that two four six?",
+          "audio": {
+            "text": "Is that two four six?",
+            "speaker": "leo"
+          },
+          "label": "Wrong read-back"
+        },
+        {
+          "text": "No, it's two six four.",
+          "audio": {
+            "text": "No, it's two six four.",
+            "speaker": "maya"
+          },
+          "label": "لا، الرقم هو ٢٦٤."
         }
       ],
-      "check": {
-        "prompt": "Maya's number is 079 318 642. Listen to Leo. What does Maya say?",
-        "stimulus": {
-          "audio": {
-            "text": "Is that zero seven nine, three one eight, six two four?",
-            "speaker": "leo"
-          }
-        },
-        "options": [
-          {
-            "text": "Yes, that's right.",
-            "correct": false,
-            "feedback": "Leo says 079 318 624. That is wrong, so Maya says No, it's 079 318 642."
-          },
-          {
-            "text": "No, it's 079 318 642.",
-            "correct": true,
-            "feedback": "Yes. Leo's number is wrong, so Maya corrects it."
-          },
-          {
-            "text": "It's 079 318 624.",
-            "correct": false,
-            "feedback": "That is Leo's mistake. Maya says No, it's 079 318 642."
-          }
-        ]
-      },
-      "image": null
+      "localizations": {
+        "ar": {
+          "explanation": "الأرقام الصحيحة هي ٢٦٤. أكّد الرقم الصحيح وصحّح الرقم الخاطئ."
+        }
+      }
     },
     {
-      "id": "A1-C03-L03-S10C",
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "support_level": "S3",
+      "id": "A1-C03-L03-S55",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Check your number",
-      "situation": "Your practice number is 075 264 913. Leo writes it down.",
-      "goal": "Correct Leo's mistake. Then say the number is right.",
-      "phrase_bank": [
-        "No, it's...",
-        "Yes, that's right."
+      "prompt": "Your last three digits: 819. Listen to Maya. What do you say?",
+      "stimulus": {
+        "audio": {
+          "text": "Is that eight one nine?",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "No, it's eight nine one.",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "Yes, that's right.",
+          "correct": true,
+          "feedback": "Maya has the right digits."
+        },
+        {
+          "text": "What's your phone number?",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
       ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "آخر ثلاثة أرقام هي ٨١٩. استمع إلى مايا وأجب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S56",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct a mistake",
+      "prompt": "Your last three digits are 572. Listen to Leo and correct him.",
+      "accepted": [
+        "[No] [(it's|it is)] (572|5 7 2|five seven two|٥٧٢|۵۷۲)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "No.",
+          "feedback": "Give the correct digits too."
+        },
+        {
+          "pattern": "Yes, that's right.",
+          "feedback": "Compare the digits with your card."
+        }
+      ],
+      "feedback_success": "You corrected the last digits.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "آخر ثلاثة أرقام هي ٥٧٢. استمع إلى ليو وصحّح الخطأ."
+        }
+      },
+      "cue": {
+        "text": "… 572"
+      },
+      "stimulus": {
+        "audio": {
+          "text": "Is that five two seven?",
+          "speaker": "leo"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S57",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Get Leo's number",
+      "situation": "You need Leo's fictional practice number for class.",
+      "goal": "Ask, listen, write and check.",
       "turns": [
         {
           "speaker": "leo",
-          "text": "Is that 075 264 931?",
+          "text": "Hi!",
           "audio": {
-            "text": "Is that zero seven five, two six four, nine three one?",
+            "text": "Hi!",
             "speaker": "leo"
           }
         },
         {
           "learner": {
-            "move": "correct the number",
+            "move": "ask number",
             "required": true,
+            "instruction": "Ask Leo for his phone number.",
             "accepted": [
-              "No, (it's|it is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
-              "No, my (phone number|number) is (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
-              "No. (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three)."
+              "What's your phone number?",
+              "What is your phone number?",
+              "Can I have your phone number [please]?"
             ],
             "near_misses": [
               {
-                "pattern": "[Yes,] (that's|that is) right.",
-                "feedback": "Leo's number is wrong. Correct it: **No, it's 075 264 913.**"
-              },
-              {
-                "pattern": "Yes.",
-                "feedback": "Leo's number is wrong. Correct it: **No, it's 075 264 913.**"
-              },
-              {
-                "pattern": "(It's|It is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
-                "feedback": "Good number. Start with **No**: **No, it's 075 264 913.**"
-              },
-              {
-                "pattern": "No, (it's|it is) (075 264 931|075264931|075-264-931|zero seven five two six four nine three one|oh seven five two six four nine three one).",
-                "feedback": "That's Leo's mistake. Say your number: **No, it's 075 264 913.**"
-              },
-              {
-                "pattern": "No.",
-                "feedback": "Add the right number: **No, it's 075 264 913.**"
+                "pattern": "What's your number?",
+                "feedback": "Practise the full question with phone number."
               }
             ],
-            "feedback_no_match": "Correct Leo: **No, it's 075 264 913.**",
-            "branches": []
+            "feedback_no_match": "Ask for his phone number.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "اسأل ليو عن رقم هاتفه."
+              }
+            }
           }
         },
         {
           "speaker": "leo",
-          "text": "Is that 075 264 913?",
+          "text": "It's 07700 900438.",
           "audio": {
-            "text": "Is that zero seven five, two six four, nine one three?",
+            "text": "It's zero seven seven zero zero nine zero zero four three eight.",
             "speaker": "leo"
+          },
+          "audio_only": true,
+          "reveal": [
+            {
+              "card": "contact",
+              "field": "detail",
+              "value": "07700 900438"
+            }
+          ]
+        },
+        {
+          "learner": {
+            "move": "transcribe number",
+            "required": true,
+            "instruction": "Listen and write the number you hear.",
+            "accepted": [
+              "07700 900438",
+              "07700900438",
+              "07700-900438",
+              "0 7 7 0 0 9 0 0 4 3 8",
+              "0-7-7-0-0-9-0-0-4-3-8",
+              "07700 - 900438",
+              "٠٧٧٠٠ ٩٠٠٤٣٨",
+              "٠٧٧٠٠٩٠٠٤٣٨",
+              "٠٧٧٠٠-٩٠٠٤٣٨",
+              "٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٣ ٨",
+              "٠-٧-٧-٠-٠-٩-٠-٠-٤-٣-٨",
+              "٠٧٧٠٠ - ٩٠٠٤٣٨",
+              "۰۷۷۰۰ ۹۰۰۴۳۸",
+              "۰۷۷۰۰۹۰۰۴۳۸",
+              "۰۷۷۰۰-۹۰۰۴۳۸",
+              "۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۳ ۸",
+              "۰-۷-۷-۰-۰-۹-۰-۰-۴-۳-۸",
+              "۰۷۷۰۰ - ۹۰۰۴۳۸"
+            ],
+            "near_misses": [
+              {
+                "pattern": "7700900438",
+                "feedback": "Keep the first zero."
+              }
+            ],
+            "feedback_no_match": "Listen again. Check each digit and its position.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "استمع واكتب الرقم الذي تسمعه."
+              }
+            },
+            "transcribe": true
           }
         },
         {
           "learner": {
-            "move": "confirm the number",
+            "move": "check number",
             "required": true,
+            "instruction": "Check the last three digits with Leo.",
             "accepted": [
-              "Yes, (that's|that is) right.",
-              "(That's|That is) right.",
-              "Yes, it is.",
-              "Yes, correct.",
-              "Yes."
+              "Is that (438|4 3 8|four three eight|٤٣٨|۴۳۸)?",
+              "Is that (07700 900438|07700900438|07700-900438|0 7 7 0 0 9 0 0 4 3 8|0-7-7-0-0-9-0-0-4-3-8|07700 - 900438|٠٧٧٠٠ ٩٠٠٤٣٨|٠٧٧٠٠٩٠٠٤٣٨|٠٧٧٠٠-٩٠٠٤٣٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٣ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٣-٨|٠٧٧٠٠ - ٩٠٠٤٣٨|۰۷۷۰۰ ۹۰۰۴۳۸|۰۷۷۰۰۹۰۰۴۳۸|۰۷۷۰۰-۹۰۰۴۳۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۳ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۳-۸|۰۷۷۰۰ - ۹۰۰۴۳۸|zero seven seven zero zero nine zero zero four three eight|oh seven seven oh oh nine oh oh four three eight)?"
             ],
             "near_misses": [
               {
-                "pattern": "No, (it's|it is) (075 264 913|075264913|075-264-913|zero seven five two six four nine one three|oh seven five two six four nine one three).",
-                "feedback": "Leo has the right number now. Say: **Yes, that's right.**"
-              },
-              {
-                "pattern": "[Yes,] that right.",
-                "feedback": "Add **'s**: **Yes, that's right.**"
+                "pattern": "438",
+                "feedback": "Ask a question with Is that …?"
               }
             ],
-            "feedback_no_match": "Say: **Yes, that's right.**",
-            "branches": []
+            "feedback_no_match": "Use Is that …? with the last three digits.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "تأكّد من آخر ثلاثة أرقام مع ليو."
+              }
+            }
           }
         },
         {
           "speaker": "leo",
-          "text": "Good.",
+          "text": "Yes, that's right.",
           "audio": {
-            "text": "Good.",
+            "text": "Yes, that's right.",
             "speaker": "leo"
           }
         }
       ],
-      "feedback_success": "Great. You corrected a mistake and checked the number.",
+      "compact": true,
+      "information_board": {
+        "mode": "guided_order",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Leo's contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "Phone number",
+                "meaning": "رقم الهاتف",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
       "text_fallback": true,
       "allow_retry": true
     },
     {
-      "id": "A1-C03-L03-S11",
+      "id": "A1-C03-L03-S58",
       "type": "guided_exchange",
       "activity_type": "AT-30",
-      "support_level": "S3",
+      "support_level": "S2",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
-      "title": "Short conversation",
-      "situation": "You and Leo exchange practice phone numbers.",
-      "goal": "Give a phone number and ask Leo for his.",
-      "phrase_bank": [
-        "It's...",
-        "And you?",
-        "What's your phone number?"
-      ],
+      "cta": "Continue",
+      "title": "Give Maya your number",
+      "situation": "Use the fictional practice number, not your real number.",
+      "goal": "Give, correct and confirm the number.",
       "turns": [
         {
-          "speaker": "leo",
+          "speaker": "maya",
           "text": "What's your phone number?",
           "audio": {
             "text": "What's your phone number?",
-            "speaker": "leo"
+            "speaker": "maya"
           }
         },
         {
           "learner": {
-            "move": "give phone number and ask back",
+            "move": "give number",
             "required": true,
+            "instruction": "Give the number on your card.",
             "accepted": [
-              "(It's|It is) {phone}. And you?",
-              "My phone number is {phone}. And you?",
-              "(It's|It is) {phone}. What's your phone number?",
-              "My phone number is {phone}. What's your phone number?"
+              "(It's|It is|My phone number is|My number is) (07700 900681|07700900681|07700-900681|0 7 7 0 0 9 0 0 6 8 1|0-7-7-0-0-9-0-0-6-8-1|07700 - 900681|٠٧٧٠٠ ٩٠٠٦٨١|٠٧٧٠٠٩٠٠٦٨١|٠٧٧٠٠-٩٠٠٦٨١|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٦ ٨ ١|٠-٧-٧-٠-٠-٩-٠-٠-٦-٨-١|٠٧٧٠٠ - ٩٠٠٦٨١|۰۷۷۰۰ ۹۰۰۶۸۱|۰۷۷۰۰۹۰۰۶۸۱|۰۷۷۰۰-۹۰۰۶۸۱|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۶ ۸ ۱|۰-۷-۷-۰-۰-۹-۰-۰-۶-۸-۱|۰۷۷۰۰ - ۹۰۰۶۸۱|zero seven seven zero zero nine zero zero six eight one|oh seven seven oh oh nine oh oh six eight one)."
             ],
             "near_misses": [
               {
-                "pattern": "(It's|It is) {phone}.",
-                "feedback": "Good. Now ask Leo too: **It's 071 405 286. And you?**"
-              },
-              {
-                "pattern": "{phone}. And you?",
-                "feedback": "Use a full answer: **It's 071 405 286. And you?**"
+                "pattern": "It's 07700 900618.",
+                "feedback": "Check the last three digits."
               }
             ],
-            "feedback_no_match": "Give a practice number and ask back: **It's 071 405 286. And you?**",
-            "branches": []
+            "feedback_no_match": "Use It's … and your practice number.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أعطِ الرقم الموجود في بطاقتك."
+              }
+            }
           }
         },
         {
-          "speaker": "leo",
-          "text": "It's 073 520 481.",
+          "speaker": "maya",
+          "text": "Is that six one eight?",
           "audio": {
-            "text": "It's zero seven three, five two zero, four eight one.",
-            "speaker": "leo"
+            "text": "Is that six one eight?",
+            "speaker": "maya"
+          },
+          "audio_only": true
+        },
+        {
+          "learner": {
+            "move": "correct number",
+            "required": true,
+            "instruction": "Listen and correct the read-back.",
+            "accepted": [
+              "[No] [(it's|it is)] (681|6 8 1|six eight one|٦٨١|۶۸۱)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Yes, that's right.",
+                "feedback": "Check the digits on your card."
+              },
+              {
+                "pattern": "No.",
+                "feedback": "Give the correct digits too."
+              }
+            ],
+            "feedback_no_match": "Check the order on your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "استمع وصحّح الخطأ."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Six eight one?",
+          "audio": {
+            "text": "Six eight one?",
+            "speaker": "maya"
+          },
+          "audio_only": true
+        },
+        {
+          "learner": {
+            "move": "confirm number",
+            "required": true,
+            "instruction": "Confirm the correct number.",
+            "accepted": [
+              "Yes, that's right.",
+              "That's right.",
+              "Yes.",
+              "Correct.",
+              "Yes, it is."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Listen again and check your card."
+              }
+            ],
+            "feedback_no_match": "Confirm if the read-back matches your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أكّد الرقم الصحيح."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "maya"
           }
         }
       ],
-      "feedback_success": "Great. You exchanged phone numbers.",
+      "compact": true,
+      "information_board": {
+        "mode": "read_only",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Your practice contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "Phone number",
+                "meaning": "رقم الهاتف",
+                "value": "07700 900681"
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C03-L03-S59",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the number",
+      "prompt": "Listen and type the phone number.",
+      "accepted": [
+        "07700 900963",
+        "07700900963",
+        "07700-900963",
+        "0 7 7 0 0 9 0 0 9 6 3",
+        "0-7-7-0-0-9-0-0-9-6-3",
+        "07700 - 900963",
+        "٠٧٧٠٠ ٩٠٠٩٦٣",
+        "٠٧٧٠٠٩٠٠٩٦٣",
+        "٠٧٧٠٠-٩٠٠٩٦٣",
+        "٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٩ ٦ ٣",
+        "٠-٧-٧-٠-٠-٩-٠-٠-٩-٦-٣",
+        "٠٧٧٠٠ - ٩٠٠٩٦٣",
+        "۰۷۷۰۰ ۹۰۰۹۶۳",
+        "۰۷۷۰۰۹۰۰۹۶۳",
+        "۰۷۷۰۰-۹۰۰۹۶۳",
+        "۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۹ ۶ ۳",
+        "۰-۷-۷-۰-۰-۹-۰-۰-۹-۶-۳",
+        "۰۷۷۰۰ - ۹۰۰۹۶۳"
+      ],
+      "near_misses": [
+        {
+          "pattern": "7700900963",
+          "feedback": "Keep the first zero."
+        }
+      ],
+      "feedback_success": "Yes. The digits are in the correct order.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واكتب رقم الهاتف."
+        }
+      },
+      "stimulus": {
+        "audio": {
+          "text": "zero seven seven zero zero nine zero zero nine six three",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L03-S60",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Exchange phone numbers",
+      "items": [
+        "What's your phone number?",
+        "It's …",
+        "Is that …?",
+        "Yes, that's right. / No, it's …"
+      ]
     }
   ]
 }
