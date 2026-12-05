@@ -48,6 +48,16 @@ Starting A1 workload guidelines: 3–5 unrelated words, 4–7 closely related le
 
 Teach words with meaning, target audio, useful contextual examples and deliberate retrieval. Teach chunks and collocations with their intended function and sense (e.g. “Nice to meet you” before broader independent uses of meet). Avoid redundant definitions, meaningless example repetition, lengthy notes and decorative images. For each compulsory productive lexical target, plan recognition, cued recall and appropriate contextual use, possibly across linked lessons; document any deferred step and owner. Not every word needs its own full-screen card or its own sentence exercise in the same lesson.
 
+**Context before vocabulary (owner, 1 Dec 2026).** Where the goal is communication, the learner first meets a new word in a comprehensible sentence or short exchange (a story moment, a picture with a line, a short conversation), and only then sees its word card.
+- **The card's example** should come from that context, as a complete sentence. Avoid bare fragments such as "A person."
+- **Meaning:** the context must be understandable without the picture and audio alone. Give Arabic support, and keep the word's required meaning on its card.
+- **New structures in the context** (e.g. *That's Alex. He's a teacher.* before third-person teaching) are supported exposure only, never required production or assessment.
+- **Not a screen per word:**
+  - one context may introduce several related words;
+  - a word already met in a meaningful sentence (for example in the lesson's story scene) needs no extra context screen;
+  - don't add screens only to satisfy this principle.
+- **First applied:** the C02 focused revision (`00-project/imports/2026-12-01-chatgpt-c02-focused-revision-v1/`): L06 *person*, *class*, *new*, *here*; L03 *right*; L08 *group*.
+
 Use a `language_card` for an individual word requiring attention, and `group.mode: set` for 2–4 related language cards. The documented technical limit is 2–6; use larger sets only with educational justification. A set of countries can be followed by meaning recognition, matching, spoken recall and an origin exchange. Use `phrase_set` with `lead_first: true` when one productive expression should lead and the others are alternatives. Grouping is a presentation decision, not evidence of acquisition.
 
 Use matching to establish relationships efficiently. It is recognition even when all pairs are correct; retain genuine recall with no visible target-language options. Speech-first lexical recall via `speaking` + `cue` + `text_fallback: true` is useful before systematic spelling instruction. A typed fallback provides written retrieval evidence, not spoken evidence. Do not penalize an intended spoken retrieval because of an unverified speech recognizer. For explicitly taught spelling or orthography use purposeful controlled writing or review. Revisit vocabulary in a later lesson using changed contexts, mixed banks and less support. A visible word in a role card can support sentence production but does not test its unaided lexical recall.

@@ -459,6 +459,62 @@
    }
   },
   {
+   "id": "A1-C02-L06-S30",
+   "type": "scene_sequence",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Look and listen",
+   "scenes": [
+    {
+     "id": "context",
+     "label": "Mia and Maya",
+     "image": {
+      "id": "a1-c02-l06-s30-context",
+      "aspect": "3:2",
+      "brief": "Alex, a teacher, at the board in the classroom; he is the one clearly visible person. No text in the artwork.",
+      "characters": [
+       "alex"
+      ]
+     },
+     "lines": [
+      {
+       "speaker": "mia",
+       "text": "Who is this person?",
+       "audio": {
+        "text": "Who is this person?",
+        "speaker": "mia"
+       },
+       "highlight": [
+        "person"
+       ]
+      },
+      {
+       "speaker": "maya",
+       "text": "That's Alex. He's a teacher.",
+       "audio": {
+        "text": "That's Alex. He's a teacher.",
+        "speaker": "maya"
+       }
+      }
+     ],
+     "localizations": {
+      "ar": {
+       "label": "Mia: مَن هذا الشخص؟ — Maya: هذا Alex. إنه معلّم."
+      }
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "title": "انظر واستمع"
+    }
+   },
+   "authoring_note": "C02 focused revision v1 (ChatGPT, 1 Dec 2026) with the owner's revision (1 Dec 2026): a short conversation before the person card; Alex is an established teacher (L06). That's / He's are supported exposure only, not production or assessment."
+  },
+  {
    "id": "A1-C02-L06-S10",
    "type": "language_card",
    "activity_type": null,
@@ -476,11 +532,14 @@
    },
    "meaning": "شخص",
    "example": {
-    "text": "A person.",
+    "text": "Who is this person?",
     "audio": {
-     "text": "A person.",
-     "speaker": "narrator"
-    }
+     "text": "Who is this person?",
+     "speaker": "mia"
+    },
+    "highlight": [
+     "person"
+    ]
    },
    "note": null,
    "image": {
@@ -489,6 +548,54 @@
     "brief": "One person only; no group. No text in the image.",
     "characters": []
    }
+  },
+  {
+   "id": "A1-C02-L06-S31",
+   "type": "scene_sequence",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "In class",
+   "scenes": [
+    {
+     "id": "context",
+     "label": "In class",
+     "image": {
+      "id": "a1-c02-l06-s31-context",
+      "aspect": "3:2",
+      "brief": "A teacher at the board with students at desks, viewed from the front. No text in the artwork.",
+      "characters": [
+       "alex"
+      ]
+     },
+     "lines": [
+      {
+       "text": "This is my class.",
+       "audio": {
+        "text": "This is my class.",
+        "speaker": "alex"
+       },
+       "speaker": "alex",
+       "highlight": [
+        "class"
+       ]
+      }
+     ],
+     "localizations": {
+      "ar": {
+       "label": "في الفصل"
+      }
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "title": "في الفصل"
+    }
+   },
+   "authoring_note": "Focused vocabulary revision: context precedes the existing word card; recognition of the model only. No new production target."
   },
   {
    "id": "A1-C02-L06-S11",
@@ -508,11 +615,14 @@
    },
    "meaning": "فصل دراسي",
    "example": {
-    "text": "A class.",
+    "text": "This is my class.",
     "audio": {
-     "text": "A class.",
-     "speaker": "narrator"
-    }
+     "text": "This is my class.",
+     "speaker": "alex"
+    },
+    "highlight": [
+     "class"
+    ]
    },
    "note": null,
    "image": {
@@ -675,6 +785,55 @@
    "authoring_note": "A1-C02 Batch A (Stage 7B.4.2 design, 29 Nov 2026): cued lexical retrieval; typed fallback is written recall"
   },
   {
+   "id": "A1-C02-L06-S17",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "First day",
+   "explanation": "Say “I’m new here” when this is a new place for you.",
+   "examples": [
+    {
+     "text": "Hello!",
+     "audio": {
+      "text": "Hello!",
+      "speaker": "alex"
+     }
+    },
+    {
+     "text": "Hi! I'm new here.",
+     "audio": {
+      "text": "Hi! I'm new here.",
+      "speaker": "mia"
+     },
+     "highlight": [
+      "new",
+      "here"
+     ]
+    },
+    {
+     "text": "I'm here.",
+     "audio": {
+      "text": "I'm here.",
+      "speaker": "narrator"
+     },
+     "highlight": [
+      "here"
+     ],
+     "label": "Here"
+    }
+   ],
+   "image": null,
+   "localizations": {
+    "ar": {
+     "explanation": "قل «أنا جديد هنا» عندما تكون في مكان جديد بالنسبة إليك."
+    }
+   },
+   "layout": "conversation"
+  },
+  {
    "id": "A1-C02-L06-S15",
    "type": "language_card",
    "activity_type": null,
@@ -692,11 +851,14 @@
    },
    "meaning": "جديد / جديدة",
    "example": {
-    "text": "A new student.",
+    "text": "I'm new here.",
     "audio": {
-     "text": "A new student.",
-     "speaker": "narrator"
-    }
+     "text": "I'm new here.",
+     "speaker": "mia"
+    },
+    "highlight": [
+     "new"
+    ]
    },
    "note": null,
    "image": {
@@ -733,7 +895,10 @@
     "audio": {
      "text": "I'm here.",
      "speaker": "mia"
-    }
+    },
+    "highlight": [
+     "here"
+    ]
    },
    "note": null,
    "image": {
@@ -746,48 +911,6 @@
     "id": "new-here",
     "title": "At the centre",
     "mode": "set"
-   }
-  },
-  {
-   "id": "A1-C02-L06-S17",
-   "type": "notice",
-   "activity_type": "AT-11",
-   "support_level": "S1",
-   "scored": false,
-   "critical": false,
-   "cta": "Continue",
-   "title": "First day",
-   "explanation": "New here means this is a new place or group for you.",
-   "examples": [
-    {
-     "text": "I'm new here.",
-     "audio": {
-      "text": "I'm new here.",
-      "speaker": "mia"
-     },
-     "highlight": [
-      "new",
-      "here"
-     ],
-     "label": "New here"
-    },
-    {
-     "text": "I'm here.",
-     "audio": {
-      "text": "I'm here.",
-      "speaker": "mia"
-     },
-     "highlight": [
-      "here"
-     ],
-     "label": "Here"
-    }
-   ],
-   "image": null,
-   "localizations": {
-    "ar": {
-     "explanation": "تُستخدم العبارة عندما تكون جديدًا في المكان أو المجموعة."
-    }
    }
   },
   {
@@ -1238,8 +1361,8 @@
    "prompt": "What is the speaker’s role?",
    "stimulus": {
     "audio": {
-     "text": "Hello. My name's Mia. I'm a teacher.",
-     "speaker": "mia"
+     "text": "Hello. My name's Nora. I'm a teacher.",
+     "speaker": "nora"
     }
    },
    "options": [

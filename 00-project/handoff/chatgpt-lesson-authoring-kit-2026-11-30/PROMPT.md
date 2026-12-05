@@ -62,6 +62,16 @@ For each lesson, give two files, each in its own code block:
 
 Then add a short list of anything you could not express in the contract.
 
+## Testing (owner, 1 Dec 2026)
+
+`standards/TESTING_POLICY.md` §0 governs testing:
+- **The owner** plays every lesson and does all visual testing.
+- **Claude** runs only the quick checks on your files: JSON and schema validation, the contract checker, and your answer tests through the app's matcher (when answer patterns change).
+- **Don't ask for** browser tests, screenshots, automated playthroughs, visual review packs or regression runs in your prompts to Claude. They are not run for content, and requests for them are ignored.
+- **Component tests** are run only when a new or changed preview component is built.
+- **Chapter regression** happens once, at chapter acceptance.
+- **Still required:** keep delivering complete answer tests with every lesson and every revision; they are the automatic check on your answers.
+
 ## New screen types or fields
 
 Use only the screen types and fields documented in `contract/`; never invent one (the importer rejects it). If the learning genuinely needs something new, write a short **PROPOSED PREVIEW EXTENSION**, giving:

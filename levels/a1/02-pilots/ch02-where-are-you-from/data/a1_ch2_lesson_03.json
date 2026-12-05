@@ -28,7 +28,10 @@
     ],
     "exposure": [
       "Room A",
-      "Room B"
+      "Room B",
+      "Where am I?",
+      "Where are you? (singular)",
+      "I’m in Room B. / You’re in Room B."
     ],
     "supporting": [
       "You aren't [fact].",
@@ -235,6 +238,43 @@
       "layout": "pairs"
     },
     {
+      "id": "A1-C02-L03-S16",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Confirm the information",
+      "explanation": "Use “That’s right” to say the information is correct.",
+      "examples": [
+        {
+          "text": "Are you Leo?",
+          "audio": {
+            "text": "Are you Leo?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "text": "That's right.",
+          "audio": {
+            "text": "That's right.",
+            "speaker": "leo"
+          },
+          "highlight": [
+            "right"
+          ]
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "المقصود هنا أن المعلومة صحيحة، وليس الاتجاه إلى اليمين."
+        }
+      },
+      "layout": "conversation"
+    },
+    {
       "id": "A1-C02-L03-S15",
       "type": "language_card",
       "activity_type": null,
@@ -260,44 +300,6 @@
       },
       "note": null,
       "image": null
-    },
-    {
-      "id": "A1-C02-L03-S16",
-      "type": "notice",
-      "activity_type": "AT-11",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Confirm the information",
-      "explanation": "Right means correct here.",
-      "examples": [
-        {
-          "text": "Are you Leo?",
-          "audio": {
-            "text": "Are you Leo?",
-            "speaker": "mia"
-          },
-          "label": "Question"
-        },
-        {
-          "text": "That's right.",
-          "audio": {
-            "text": "That's right.",
-            "speaker": "leo"
-          },
-          "highlight": [
-            "right"
-          ],
-          "label": "Confirmation"
-        }
-      ],
-      "image": null,
-      "localizations": {
-        "ar": {
-          "explanation": "المقصود هنا أن المعلومة صحيحة، وليس الاتجاه إلى اليمين."
-        }
-      }
     },
     {
       "id": "A1-C02-L03-S42",
@@ -1270,6 +1272,100 @@
       }
     },
     {
+      "id": "A1-C02-L03-S45",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask where someone is",
+      "explanation": "Use where to ask about a place. Use I to ask about yourself and you to ask the other person.",
+      "examples": [
+        {
+          "text": "Where am I?",
+          "audio": {
+            "text": "Where am I?",
+            "speaker": "maya"
+          },
+          "highlight": [
+            "Where am I"
+          ],
+          "label": "أين أنا؟"
+        },
+        {
+          "text": "You're in Room B.",
+          "audio": {
+            "text": "You're in Room B.",
+            "speaker": "alex"
+          },
+          "label": "أنت في الغرفة B."
+        },
+        {
+          "text": "Where are you?",
+          "audio": {
+            "text": "Where are you?",
+            "speaker": "alex"
+          },
+          "highlight": [
+            "Where are you"
+          ],
+          "label": "أين أنت؟"
+        },
+        {
+          "text": "I'm in Room B.",
+          "audio": {
+            "text": "I'm in Room B.",
+            "speaker": "maya"
+          },
+          "label": "أنا في الغرفة B."
+        }
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "explanation": "استخدم where للسؤال عن المكان. استخدم I عندما تسأل عن مكانك، وyou عندما تسأل شخصًا آخر عن مكانه."
+        }
+      },
+      "authoring_note": "Previously approved location-question relocation: recognition only; no new matcher or checkpoint requirement."
+    },
+    {
+      "id": "A1-C02-L03-S46",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S0",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You want to know your room. Which question asks for the place?",
+      "stimulus": null,
+      "options": [
+        {
+          "text": "Am I in Room A?",
+          "correct": false,
+          "feedback": "This checks one room. It can have a yes or no answer."
+        },
+        {
+          "text": "Where am I?",
+          "correct": true,
+          "feedback": "Yes. Where asks for the place."
+        },
+        {
+          "text": "Where are you?",
+          "correct": false,
+          "feedback": "This asks the other person about their place."
+        }
+      ],
+      "transcript_after": false,
+      "max_replays": null,
+      "localizations": {
+        "ar": {
+          "prompt": "تريد معرفة الغرفة التي أنت فيها. أي سؤال يطلب معرفة المكان؟"
+        }
+      },
+      "authoring_note": "Location recognition only; no typed-answer matcher or checkpoint scoring."
+    },
+    {
       "id": "A1-C02-L03-S32",
       "type": "choice",
       "activity_type": "AT-16",
@@ -1427,7 +1523,7 @@
           },
           {
             "label": "Country",
-            "value": "Egypt"
+            "value": "Italy"
           }
         ]
       },
@@ -1467,9 +1563,9 @@
         },
         {
           "speaker": "alex",
-          "text": "Are you from Italy?",
+          "text": "Are you from Egypt?",
           "audio": {
-            "text": "Are you from Italy?",
+            "text": "Are you from Egypt?",
             "speaker": "alex"
           }
         },
@@ -1478,7 +1574,7 @@
             "move": "reject and replace origin",
             "required": true,
             "accepted": [
-              "No[, (I'm|I am) not.] (I'm|I am) from Egypt."
+              "No[, (I'm|I am) not.] (I'm|I am) from Italy."
             ],
             "near_misses": [
               {
@@ -1487,10 +1583,10 @@
               },
               {
                 "pattern": "Yes, I am.",
-                "feedback": "Check your country: Egypt."
+                "feedback": "Check your country: Italy."
               }
             ],
-            "feedback_no_match": "Say: No, I'm from Egypt.",
+            "feedback_no_match": "Say: No, I'm from Italy.",
             "instruction": "Correct your country.",
             "localizations": {
               "ar": {

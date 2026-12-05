@@ -28,7 +28,10 @@
   "exposure": [
    "Room A",
    "Room B",
-   "reception"
+   "reception",
+   "Where are we?",
+   "Where are you? (plural)",
+   "We’re in Room B."
   ],
   "supporting": [
    "What are your names?",
@@ -162,6 +165,52 @@
    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): supported encounter; no assessment. Line translations in the design are not represented (no field for them).; Owner acceptance fix (30 Nov 2026, 00-project/imports/2026-11-30-owner-acceptance-c02-batch-b/): shared-country fact and \"We're from Egypt.\" removed (character consistency)."
   },
   {
+   "id": "A1-C02-L08-S28",
+   "type": "scene_sequence",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Look and listen",
+   "scenes": [
+    {
+     "id": "context",
+     "label": "Look and listen",
+     "image": {
+      "id": "a1-c02-l08-s28-context",
+      "aspect": "3:2",
+      "brief": "A small group of students together holding books; clear visual grouping. No text in the artwork.",
+      "characters": []
+     },
+     "lines": [
+      {
+       "text": "This is a group of students.",
+       "audio": {
+        "text": "This is a group of students.",
+        "speaker": "narrator"
+       },
+       "speaker": "narrator",
+       "highlight": [
+        "group"
+       ]
+      }
+     ],
+     "localizations": {
+      "ar": {
+       "label": "انظر واستمع"
+      }
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "title": "انظر واستمع"
+    }
+   },
+   "authoring_note": "Focused vocabulary revision: context precedes the existing word card; recognition of the model only. No new production target."
+  },
+  {
    "id": "A1-C02-L08-S03",
    "type": "language_card",
    "activity_type": null,
@@ -179,11 +228,14 @@
    },
    "meaning": "مجموعة",
    "example": {
-    "text": "A group of students.",
+    "text": "This is a group of students.",
     "audio": {
-     "text": "A group of students.",
+     "text": "This is a group of students.",
      "speaker": "narrator"
-    }
+    },
+    "highlight": [
+     "group"
+    ]
    },
    "note": null,
    "image": {
@@ -1245,6 +1297,100 @@
    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): controlled production; typed fallback is not speaking; near misses added: the short answer without the room, and a wrong \"Yes\""
   },
   {
+   "id": "A1-C02-L08-S29",
+   "type": "notice",
+   "activity_type": "AT-11",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Ask where a group is",
+   "explanation": "Use where with we to ask about your own group. Use where with you to ask the people you are speaking to.",
+   "examples": [
+    {
+     "text": "Where are we?",
+     "audio": {
+      "text": "Where are we?",
+      "speaker": "maya"
+     },
+     "highlight": [
+      "Where are we"
+     ],
+     "label": "أين نحن؟"
+    },
+    {
+     "text": "You're in Room B.",
+     "audio": {
+      "text": "You're in Room B.",
+      "speaker": "alex"
+     },
+     "label": "أنتم في الغرفة B."
+    },
+    {
+     "text": "Where are you?",
+     "audio": {
+      "text": "Where are you?",
+      "speaker": "alex"
+     },
+     "highlight": [
+      "Where are you"
+     ],
+     "label": "أين أنتم؟"
+    },
+    {
+     "text": "We're in Room B.",
+     "audio": {
+      "text": "We're in Room B.",
+      "speaker": "mia"
+     },
+     "label": "نحن في الغرفة B."
+    }
+   ],
+   "image": null,
+   "localizations": {
+    "ar": {
+     "explanation": "استخدم where مع we للسؤال عن مكان مجموعتك، ومع you للسؤال عن مكان الأشخاص الذين تخاطبهم."
+    }
+   },
+   "authoring_note": "Previously approved location-question relocation: recognition only; no new matcher or checkpoint requirement."
+  },
+  {
+   "id": "A1-C02-L08-S30",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S0",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Alex speaks to two visitors. He wants to know their room. What does he ask?",
+   "stimulus": null,
+   "options": [
+    {
+     "text": "Where are you?",
+     "correct": true,
+     "feedback": "Yes. You can mean both visitors."
+    },
+    {
+     "text": "Where are we?",
+     "correct": false,
+     "feedback": "We includes the speaker. Alex is asking the visitors."
+    },
+    {
+     "text": "Are you in Room A?",
+     "correct": false,
+     "feedback": "This checks one room; it does not ask which room."
+    }
+   ],
+   "transcript_after": false,
+   "max_replays": null,
+   "localizations": {
+    "ar": {
+     "prompt": "أليكس يخاطب زائرين ويريد معرفة الغرفة التي هما فيها. ماذا يسأل؟"
+    }
+   },
+   "authoring_note": "Location recognition only; no typed-answer matcher or checkpoint scoring."
+  },
+  {
    "id": "A1-C02-L08-S22",
    "type": "choice",
    "activity_type": "AT-16",
@@ -1252,11 +1398,11 @@
    "scored": false,
    "critical": false,
    "cta": "Continue",
-   "prompt": "What is their shared role?",
+   "prompt": "Listen to a visitor. What is the group's shared role?",
    "stimulus": {
     "audio": {
      "text": "We're from China. We're students.",
-     "speaker": "mia"
+     "speaker": "narrator"
     }
    },
    "options": [
@@ -1275,7 +1421,7 @@
    "max_replays": null,
    "localizations": {
     "ar": {
-     "prompt": "استمع واختر دور المجموعة."
+     "prompt": "استمع إلى زائر. ما دور المجموعة؟"
     }
    },
    "authoring_note": "A1-C02 Batch B (Stage 7B.4.2 design, 29 Nov 2026): design title \"Listen to two visitors\" (a choice screen has no title field); audio-first comprehension; hide text/speaker clues before response (the transcript is shown only after answering); human audio QA before learner release: the preview uses the browser voice, which nobody has checked"
@@ -1457,7 +1603,7 @@
    "critical": false,
    "cta": "Continue",
    "title": "Reception: your group",
-   "situation": "Role-play: you and Maya arrive at reception.",
+   "situation": "Role-play: you are Luca. You and Giulia arrive at reception.",
    "goal": "Check your group’s details.",
    "role": {
     "title": "Practice card",
@@ -1469,11 +1615,11 @@
     "facts": [
      {
       "label": "You",
-      "value": "Mia"
+      "value": "Luca"
      },
      {
       "label": "Partner",
-      "value": "Maya"
+      "value": "Giulia"
      },
      {
       "label": "Shared role",

@@ -28,12 +28,12 @@ Only once the owner (or ChatGPT on the owner's behalf) has supplied the lesson's
 1. Fill in the brief, `levels/<level>/02-pilots/chNN-<slug>/briefs/<lesson id>-brief.md`. Briefs are internal; nothing from them goes into the lesson JSON as extra fields.
 2. Author the JSON and its answer tests (`{"<screen id>[#turn]": {"accept": [...], "near": [...], "none": [...]}}`).
 3. Import it with `node tools/import_lesson.mjs <file.json>`. This validates first and writes only into this repo: the chapter folder and `00-project/backups/`. It never touches the app or a database.
-4. Validate the chapter with its tests: `tools/validate_with_app.ts <chapter>/data --tests <tests.json>`.
-5. Rebuild the preview (`node demo/build_preview.mjs`) and play it. Do this with support text on and off, and include wrong answers, hints, retries, groups, the role card and the recap.
-6. Run `tools/check_reference_lessons.sh`. This checks that nothing broke the references; it isn't evidence about the new lesson.
-7. Run `demo/app/scripts/lesson_checks.mjs <ids> --tests <tests> --shots <dir>`.
-8. Fill in the checklist, `briefs/<lesson id>-qa.md`. Mark PASS only for what was actually inspected or run.
-9. Make a review pack: `node demo/app/scripts/review_pack.mjs <id> --attach <validation results> --attach <brief> --attach <qa> --attach <wrong-answer screenshots>`.
+4. Run the quick checks: `node tools/run_checks.mjs --quick --changed <lesson file> <tests file>` (the app validator, the contract checker, the matcher and guard cases, the snapshots and the references).
+5. Rebuild the preview (`node demo/build_preview.mjs`). **The owner plays it** (since 1 Dec 2026): support text on and off, wrong answers, hints, retries, groups, the role card and the recap. No automated browser playthrough or screenshots for content.
+6. Fill in the checklist, `briefs/<lesson id>-qa.md`. Mark PASS only for what was actually inspected or run.
+7. Make a text-only review pack: `node demo/app/scripts/review_pack.mjs <id> --text-only --attach <validation results> --attach <brief> --attach <qa>`. Screenshots only when the owner asks.
+
+The browser suites (`lesson_checks.mjs`, the chapter suites) run when a preview component changes and at chapter acceptance (`../TESTING_POLICY.md` §0).
 
 ## Checklist items a tool checks
 
@@ -65,6 +65,6 @@ Everything else on the checklist needs a person who plays and reads the lesson. 
 
 The check script is `demo/app/scripts/open_response_checks.mjs`. Real devices with the on-screen keyboard are a separate acceptance step.
 
-**When the checks run** (owner, 30 Nov 2026): the testing policy, `../TESTING_POLICY.md`, sets four levels chosen by the change, parallel runs, one complete regression on the final candidate and full regression as the acceptance gate. It changes when a check runs, never what an item requires.
+**When the checks run** (owner, 30 Nov 2026; revised 1 Dec 2026): the testing policy, `../TESTING_POLICY.md`, sets four levels chosen by the change. Content changes get the quick validation only; the owner does the visual testing; component suites run when runtime code changes; chapter regression runs at chapter acceptance. It changes when a check runs, never what an item requires.
 
 Not checked by any tool: learner text free of system words; teaching before use; level suitability; originality; feedback quality; transcripts hidden where audio is required (partly: `transcript_after` is a field, not a check); recap wording.

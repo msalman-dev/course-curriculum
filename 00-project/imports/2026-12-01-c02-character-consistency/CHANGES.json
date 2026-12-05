@@ -1,0 +1,68 @@
+[
+  {
+    "screen": "A1-C02-L06-S25",
+    "field": "stimulus.audio",
+    "before": {
+      "text": "Hello. My name's Mia. I'm a teacher.",
+      "speaker": "mia"
+    },
+    "after": {
+      "text": "Hello. My name's Nora. I'm a teacher.",
+      "speaker": "nora"
+    }
+  },
+  {
+    "screen": "A1-C02-L03-S36",
+    "field": "role.facts.Country",
+    "before": "Egypt",
+    "after": "Italy"
+  },
+  {
+    "screen": "A1-C02-L03-S36",
+    "field": "turns[2]",
+    "before": "Are you from Italy?",
+    "after": "Are you from Egypt?"
+  },
+  {
+    "screen": "A1-C02-L03-S36",
+    "field": "turns[3].learner",
+    "before": "{\"move\": \"reject and replace origin\", \"required\": true, \"accepted\": [\"No[, (I'm|I am) not.] (I'm|I am) from Egypt.\"], \"near_misses\": [{\"pattern\": \"No, (I'm|I am) not.\", \"feedback\": \"Good. Give the correct country.\"}, {\"pattern\": \"Yes, I am.\", \"feedback\": \"Check your country: Egypt.\"}], \"feedback_no_match\": \"Say: No, I'm from Egypt.\", \"instruction\": \"Correct your country.\", \"localizations\": {\"ar\": {\"instruction\": \"صحّح بلدك.\"}}}",
+    "after": "{\"move\": \"reject and replace origin\", \"required\": true, \"accepted\": [\"No[, (I'm|I am) not.] (I'm|I am) from Italy.\"], \"near_misses\": [{\"pattern\": \"No, (I'm|I am) not.\", \"feedback\": \"Good. Give the correct country.\"}, {\"pattern\": \"Yes, I am.\", \"feedback\": \"Check your country: Italy.\"}], \"feedback_no_match\": \"Say: No, I'm from Italy.\", \"instruction\": \"Correct your country.\", \"localizations\": {\"ar\": {\"instruction\": \"صحّح بلدك.\"}}}"
+  },
+  {
+    "screen": "A1-C02-L08-S24",
+    "field": "situation",
+    "before": "Role-play: you and Maya arrive at reception.",
+    "after": "Role-play: you are Luca. You and Giulia arrive at reception."
+  },
+  {
+    "screen": "A1-C02-L08-S24",
+    "field": "role.facts.You",
+    "before": "Mia",
+    "after": "Luca"
+  },
+  {
+    "screen": "A1-C02-L08-S24",
+    "field": "role.facts.Partner",
+    "before": "Maya",
+    "after": "Giulia"
+  },
+  {
+    "screen": "A1-C02-L08-S22",
+    "field": "prompt",
+    "before": "What is their shared role?",
+    "after": "Listen to a visitor. What is the group's shared role?"
+  },
+  {
+    "screen": "A1-C02-L08-S22",
+    "field": "localizations.ar.prompt",
+    "before": "استمع واختر دور المجموعة.",
+    "after": "استمع إلى زائر. ما دور المجموعة؟"
+  },
+  {
+    "screen": "A1-C02-L08-S22",
+    "field": "stimulus.audio.speaker",
+    "before": "mia",
+    "after": "narrator"
+  }
+]

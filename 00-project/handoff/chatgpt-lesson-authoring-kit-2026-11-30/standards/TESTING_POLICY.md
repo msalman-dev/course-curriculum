@@ -1,6 +1,17 @@
 # Testing and review-pack policy
 
-Adopted by the owner on 30 Nov 2026. It makes the authoring workflow scale across A1–C1 without lowering quality.
+Adopted by the owner on 30 Nov 2026 and revised on 1 Dec 2026 to cut lesson production time. It makes the authoring workflow scale across A1–C1 without lowering quality.
+
+## 0. Production rules (owner, 1 Dec 2026; these win over the sections below)
+
+- **Visual testing and playthroughs are the owner's.** The owner plays every lesson and checks how it looks and behaves.
+- **Always run (seconds):** JSON, schema, contract and content validation: `node tools/run_checks.mjs --quick --changed <files>` (the app validator, the proposed-contract checker, accepted snapshots and reference drift).
+- **Answer-matcher tests:** run them, targeted, only when answer patterns, near misses or their test fixtures change. `--quick` already includes them.
+- **No automatic browser work for content-only changes:** no browser suites (`lesson_checks`, `c02*_checks`, `lx_checks`, `checkpoint_checks`, `pilot_checks`), no screenshots and no automated visual playthroughs.
+- **Component tests:** run the targeted component suites only when shared runtime behaviour or an engine component changes (a preview component, a shared helper, the player, the shell, the build).
+- **Chapter regression:** deferred until chapter acceptance. Lesson and batch acceptance don't need it.
+- **Packs:** text-only (`review_pack.mjs <id> --text-only`) by default. Screenshots and detailed visual packs only when the owner asks.
+- **Lesson acceptance:** the owner confirms it after his own review. No automated browser acceptance checks are run first.
 
 **What never changes:**
 - answer correctness;
@@ -8,7 +19,7 @@ Adopted by the owner on 30 Nov 2026. It makes the authoring workflow scale acros
 - accessibility;
 - Arabic support;
 - checkpoint integrity;
-- regression before acceptance;
+- chapter regression before chapter acceptance;
 - the main-app restrictions in `AGENTS.md`.
 
 It changes **when** each check runs, not **what** a check requires.
@@ -26,12 +37,12 @@ Don't run the full browser regression after every minor content change.
 
 ## 2. Choose the level from the change
 
-`node tools/run_checks.mjs --changed <files…>` (or `--since <git-ref>`) picks the level and suites from `tools/test_impact.json`; `--dry-run` shows the plan without running it.
+`node tools/run_checks.mjs --changed <files…>` (or `--since <git-ref>`) picks the level and suites from `tools/test_impact.json`; `--dry-run` shows the plan without running it. **For content-only changes, always add `--quick`** (Level 1). The map still names the browser suites a lesson would need, but under §0 they are not run for content.
 
 | Change | Level | Runs |
 |---|---|---|
-| Text-only correction in a lesson (wording, Arabic support, a prompt) | 2 | Validator, snapshots, that lesson's `lesson_checks` |
-| Answer patterns, near misses or test fixtures | 2 | Validator (matcher and guard cases), the lessons whose entries changed |
+| New lesson, or a text-only correction in a lesson (wording, Arabic support, a prompt) | 1 | Validator, contract checker, snapshots (`--quick`). The owner plays the screens |
+| Answer patterns, near misses or test fixtures | 1 | Validator with the matcher and guard cases (`--quick`) |
 | Chapter metadata | 1 | Validator |
 | A preview component (`proposed-screens/<View>.tsx`) | 2 | Its component suites, plus `lesson_checks` for every mapped lesson that uses its screen type |
 | A shared preview helper (role card, facts, localisation, types), pictures, the short-answer guard, the lesson-script helper | 3 | Chapter regression for every mapped chapter |
@@ -56,12 +67,16 @@ The map starts simple. Add a chapter when its lessons get runtime suites, a suit
 
 ## 4. When to run what
 
-- **During implementation:** Level 1 after each edit (`run_checks.mjs --quick --changed …`: it caps the run at Level 1 and records the level the change set still needs), and the targeted suites for what you touched.
-- **On the final candidate:** the complete level the whole change set needs, run once and not repeated after intermediate edits. If a fix is made after it, rerun at the level of that fix. If the fix touches shared code, rerun the full level again.
+- **During implementation:** Level 1 after each edit (`run_checks.mjs --quick --changed …`: it caps the run at Level 1 and records the level the change set would otherwise need). Targeted component suites only for changed runtime code.
+- **On the final candidate:**
+  - **content only:** Level 1, once;
+  - **runtime code:** the level the change set needs, run once and not repeated after intermediate edits. If a fix is made after it, rerun at the level of that fix. If the fix touches shared code, rerun the full level again.
 - **Acceptance gates:** Level 4, or at least Level 3 for the chapter concerned, plus the reference lessons and every snapshot, is required for:
-  - accepting a completed chapter or a batch into an accepted snapshot;
+  - accepting a completed chapter;
   - a major shared-engine change;
   - a release milestone.
+
+  Accepting a lesson or a batch into an accepted snapshot needs Level 1 and the owner's own review only.
 - **Exact version:** every run records the content and preview version it tested in `RESULTS.md` and `results.json`:
   - the git commit and the number of uncommitted files;
   - a hash of each chapter's data and tests;
@@ -75,19 +90,19 @@ The map starts simple. Add a chapter when its lessons get runtime suites, a suit
 
 | Mode | When | Contents | Command |
 |---|---|---|---|
-| **Full** | New lessons, major redesigns, a lesson's first review, final chapter acceptance | Every screen's screenshots, the full PDF, Markdown and JSON | `node demo/app/scripts/review_pack.mjs <id> [--attach …]` |
-| **Delta** | Focused corrections to a reviewed lesson | <ul><li>the updated lesson JSON and Markdown (complete);</li><li>screenshots and PDF pages for the affected screens only;</li><li>the change list, before/after comparisons, changed test fixtures and validation results (`--attach`);</li><li>a reference to the baseline pack</li></ul> | `node demo/app/scripts/review_pack.mjs <id> --delta S05,S12 --baseline <baseline pack> [--attach …]` → `review-packs/<id>-delta.zip` |
+| **Full** | Only when the owner asks | Every screen's screenshots, the full PDF, Markdown and JSON | `node demo/app/scripts/review_pack.mjs <id> [--attach …]` |
+| **Delta** | Only when the owner asks for screenshots of a focused correction | <ul><li>the updated lesson JSON and Markdown (complete);</li><li>screenshots and PDF pages for the affected screens only;</li><li>the change list, before/after comparisons, changed test fixtures and validation results (`--attach`);</li><li>a reference to the baseline pack</li></ul> | `node demo/app/scripts/review_pack.mjs <id> --delta S05,S12 --baseline <baseline pack> [--attach …]` → `review-packs/<id>-delta.zip` |
 
 - **Delta packs:**
   - they skip unaffected screens and stop playing after the last affected one;
   - when a shared-renderer change alters other screens' presentation, list those screens too (e.g. every perspective screen when a perspective label changes);
   - a full pack can always be made on request.
-- **Text only (owner preference, 30 Nov 2026):** `--text-only` makes a pack with no browser or screenshots (the lesson JSON, its readable script and the attachments) in seconds. It is the default way to make packs unless screenshots are asked for.
+- **Text only (the default; owner, 30 Nov and 1 Dec 2026):** `--text-only` makes a pack with no browser or screenshots (the lesson JSON, its readable script and the attachments) in seconds. Use it for every new lesson, correction and lesson acceptance unless screenshots are asked for.
 - **Superseded packs:** they move to `review-packs/superseded-<date>/`.
 
 ## 6. Not weakened
 
 - **Answer correctness:** accepted, near-miss and no-match cases still run through the app's matcher. The guard cases still run. Changed fixtures are always recorded.
 - **Evidence:** first attempts, retries, hints, models and skips keep their checkpoint and evidence rules. A skip is never a match.
-- **Accessibility, Arabic and 320 px:** these are part of `lesson_checks` and the chapter suites, so they run whenever a lesson or component they cover changes.
+- **Accessibility, Arabic and 320 px:** the validator checks required Arabic fields on every run. The automated browser checks (`lesson_checks` and the chapter suites) run when a component they cover changes and at chapter acceptance. For content, the owner's playthrough covers them in between.
 - **Accepted and frozen content:** the snapshot and reference checks run at every level.

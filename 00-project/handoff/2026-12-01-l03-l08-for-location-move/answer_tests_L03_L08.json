@@ -1,0 +1,771 @@
+{
+ "A1-C02-L03-S17": {
+  "accept": [
+   "right"
+  ],
+  "near": [
+   "صحيح",
+   "new",
+   "correct"
+  ],
+  "none": [
+   "Blue bananas"
+  ],
+  "feedback": {
+   "صحيح": "Say it in English.",
+   "new": "Try right.",
+   "correct": "Correct has the same meaning. Practise right this time."
+  }
+ },
+ "A1-C02-L03-S20": {
+  "accept": [
+   "Are you Alex?",
+   "are you alex"
+  ],
+  "near": [
+   "You are Alex.",
+   "Am I Alex?"
+  ],
+  "none": [
+   "Blue bananas",
+   "Are you Leo?",
+   "Alex?"
+  ],
+  "feedback": {
+   "You are Alex.": "Use the question form: Are you Alex?",
+   "Am I Alex?": "Ask about the other person, not yourself."
+  }
+ },
+ "A1-C02-L03-S21": {
+  "accept": [
+   "Yes, I am.",
+   "Yes, I am",
+   "Yes, I'm."
+  ],
+  "near": [
+   "Yes, you are."
+  ],
+  "none": [
+   "Blue bananas",
+   "No, I am not.",
+   "I'm from Japan."
+  ],
+  "feedback": {
+   "Yes, you are.": "Answer about yourself with I."
+  },
+  "guard_reject": [
+   "Yes, I'm.",
+   "yes i'm",
+   "Yes, I’m!",
+   "Yes I'm"
+  ],
+  "guard_pass": [
+   "Yes, I am.",
+   "Yes, I’m a student.",
+   "No, I'm not.",
+   "Yes, I'm Mia."
+  ]
+ },
+ "A1-C02-L03-S25": {
+  "accept": [
+   "No, I'm from China.",
+   "No, I am from China.",
+   "No, I'm not. I'm from China.",
+   "No, I am not. I am from China.",
+   "No, I'm not. I am from China.",
+   "No, I am not. I'm from China.",
+   "No I'm from China"
+  ],
+  "near": [
+   "No, I'm not.",
+   "No, I'm from Japan.",
+   "No, I am from Japan."
+  ],
+  "none": [
+   "Blue bananas",
+   "I'm from China. No.",
+   "No, I'm from Brazil."
+  ],
+  "feedback": {
+   "No, I'm not.": "Good. Now give the correct country.",
+   "No, I'm from Japan.": "Check your country: China.",
+   "No, I am from Japan.": "Check your country: China."
+  }
+ },
+ "A1-C02-L03-S26": {
+  "accept": [
+   "No, I'm a student.",
+   "No, I am a student.",
+   "No, I'm not. I'm a student.",
+   "No, I am not. I am a student.",
+   "No, I'm not. I am a student.",
+   "No, I am not. I'm a student."
+  ],
+  "near": [
+   "No, I'm not.",
+   "No, I'm student.",
+   "No, I am student."
+  ],
+  "none": [
+   "Blue bananas",
+   "No, I'm a teacher.",
+   "A student."
+  ],
+  "feedback": {
+   "No, I'm not.": "Good. Now give your role.",
+   "No, I'm student.": "Use a before student.",
+   "No, I am student.": "Use a before student."
+  }
+ },
+ "A1-C02-L03-S30": {
+  "accept": [
+   "Am I in Room A?",
+   "am i in room a"
+  ],
+  "near": [
+   "Are you in Room A?",
+   "I am in Room A."
+  ],
+  "none": [
+   "Blue bananas",
+   "Am I in Room B?",
+   "Room A?"
+  ],
+  "feedback": {
+   "Are you in Room A?": "Ask about yourself with I.",
+   "I am in Room A.": "Make a question: Am I in Room A?"
+  }
+ },
+ "A1-C02-L03-S31": {
+  "accept": [
+   "You aren't in Room A.",
+   "You're not in Room A.",
+   "You are not in Room A.",
+   "You are not in Room A"
+  ],
+  "near": [
+   "I'm not in Room A.",
+   "You're in Room A."
+  ],
+  "none": [
+   "Blue bananas",
+   "You aren't in Room B.",
+   "Room B."
+  ],
+  "feedback": {
+   "I'm not in Room A.": "Speak to the visitor with you.",
+   "You're in Room A.": "The visitor is in Room B. Use not."
+  }
+ },
+ "A1-C02-L03-S33": {
+  "accept": [
+   "Brazil"
+  ],
+  "near": [
+   "البرازيل"
+  ],
+  "none": [
+   "Blue bananas"
+  ],
+  "feedback": {
+   "البرازيل": "Say it in English."
+  }
+ },
+ "A1-C02-L03-S35": {
+  "accept": [
+   "teacher"
+  ],
+  "near": [
+   "معلّم / معلّمة",
+   "معلّم",
+   "معلّمة",
+   "معلمة"
+  ],
+  "none": [
+   "Blue bananas"
+  ],
+  "feedback": {
+   "معلّم / معلّمة": "Say it in English.",
+   "معلّم": "Say it in English.",
+   "معلّمة": "Say it in English.",
+   "معلمة": "Say it in English."
+  }
+ },
+ "A1-C02-L03-S36#1": {
+  "accept": [
+   "Yes, I am.",
+   "That's right.",
+   "Yes, that is right.",
+   "Yes, I'm Mia.",
+   "That is right."
+  ],
+  "near": [
+   "No, I’m not."
+  ],
+  "none": [
+   "Blue bananas",
+   "Yes, I'm Maya.",
+   "Hello."
+  ],
+  "feedback": {
+   "No, I’m not.": "Check your name. It is Mia."
+  },
+  "guard_reject": [
+   "Yes, I'm."
+  ]
+ },
+ "A1-C02-L03-S36#5": {
+  "accept": [
+   "Are you a teacher?",
+   "OK. Are you a teacher?"
+  ],
+  "near": [
+   "You are a teacher.",
+   "Are you teacher?"
+  ],
+  "none": [
+   "Blue bananas",
+   "Are you a student?",
+   "Are you from Mexico?"
+  ],
+  "feedback": {
+   "You are a teacher.": "Make a question with Are you.",
+   "Are you teacher?": "Use a before teacher."
+  }
+ },
+ "A1-C02-L03-S36#7": {
+  "accept": [
+   "Nice to meet you, too.",
+   "Nice to meet you.",
+   "You too."
+  ],
+  "near": [
+   "Nice to meet"
+  ],
+  "none": [
+   "Blue bananas"
+  ],
+  "feedback": {
+   "Nice to meet": "Finish the expression: Nice to meet you."
+  }
+ },
+ "A1-C02-L03-S37#1": {
+  "accept": [
+   "No, you aren't.",
+   "No, you are not.",
+   "No, you're not."
+  ],
+  "near": [
+   "No, I'm not.",
+   "Yes, you are."
+  ],
+  "none": [
+   "Blue bananas",
+   "No.",
+   "You are in Room B."
+  ],
+  "feedback": {
+   "No, I'm not.": "Answer about Mia with you.",
+   "Yes, you are.": "Check the location: Room B."
+  }
+ },
+ "A1-C02-L03-S37#3": {
+  "accept": [
+   "Yes, you are.",
+   "Yes you are",
+   "Yes, you're."
+  ],
+  "near": [
+   "Yes, I am.",
+   "No, you aren't."
+  ],
+  "none": [
+   "Blue bananas",
+   "No, you are not in Room B.",
+   "Yes."
+  ],
+  "feedback": {
+   "Yes, I am.": "Answer about Mia with you.",
+   "No, you aren't.": "Room B is correct."
+  },
+  "guard_reject": [
+   "Yes, you're.",
+   "yes you’re",
+   "Yes, you're!"
+  ],
+  "guard_pass": [
+   "Yes, you are.",
+   "Yes, you're in Room B."
+  ]
+ },
+ "A1-C02-L03-S37#5": {
+  "accept": [
+   "Bye.",
+   "Goodbye.",
+   "See you later.",
+   "See you."
+  ],
+  "near": [
+   "Good morning."
+  ],
+  "none": [
+   "Blue bananas"
+  ],
+  "feedback": {
+   "Good morning.": "Choose a closing expression."
+  }
+ },
+ "A1-C02-L03-S43": {
+  "accept": [
+   "That's right.",
+   "That is right.",
+   "That is right"
+  ],
+  "near": [
+   "right",
+   "صحيح",
+   "Right?"
+  ],
+  "none": [
+   "Blue bananas",
+   "That's left."
+  ],
+  "feedback": {
+   "right": "Use the full expression: That’s right.",
+   "صحيح": "Say it in English.",
+   "Right?": "Use the full expression: That’s right."
+  }
+ },
+ "A1-C02-L03-S44#1": {
+  "accept": [
+   "Yes, I am. And you?",
+   "Yes, I am. Are you a student?",
+   "Yes, I'm. And you?"
+  ],
+  "near": [
+   "Yes, I am."
+  ],
+  "none": [
+   "Blue bananas",
+   "And you? Yes, I am.",
+   "No, I am not. And you?"
+  ],
+  "feedback": {
+   "Yes, I am.": "Good. Now ask the same question back."
+  },
+  "guard_reject": [
+   "Yes, I'm. And you?",
+   "yes i'm, and you?"
+  ],
+  "guard_pass": [
+   "Yes, I am. And you?",
+   "Yes, I am. Are you a student?"
+  ]
+ },
+ "A1-C02-L03-S40": {
+  "accept": [
+   "Are you from Japan?"
+  ],
+  "near": [
+   "You are from Japan.",
+   "Are you Japan?"
+  ],
+  "none": [
+   "Blue bananas",
+   "Are you from Italy?",
+   "Are you Egyptian?"
+  ],
+  "feedback": {
+   "You are from Japan.": "Make a question: Are you from Japan?",
+   "Are you Japan?": "Add from before the country."
+  }
+ },
+ "A1-C02-L03-S36#3": {
+  "accept": [
+   "No I am from Egypt.",
+   "No I'm from Egypt.",
+   "No, I am not. I am from Egypt.",
+   "No, I am not. I'm from Egypt.",
+   "No, I'm not. I am from Egypt.",
+   "No, I'm not. I'm from Egypt.",
+   "No, I'm from Egypt.",
+   "No, I am from Egypt."
+  ],
+  "near": [
+   "No, I am not.",
+   "No, I'm not.",
+   "Yes, I am."
+  ],
+  "none": [
+   "Blue bananas",
+   "No, I'm from Italy.",
+   "No, I'm from Japan.",
+   "Egypt."
+  ],
+  "feedback": {
+   "No, I am not.": "Good. Give the correct country.",
+   "No, I'm not.": "Good. Give the correct country.",
+   "Yes, I am.": "Check your country: Egypt."
+  }
+ },
+ "A1-C02-L08-S06": {
+  "accept": [
+   "now"
+  ],
+  "near": [
+   "الآن",
+   "here"
+  ],
+  "none": [
+   "banana banana"
+  ],
+  "feedback": {
+   "الآن": "Say it in English.",
+   "here": "Check the meaning and try again."
+  }
+ },
+ "A1-C02-L08-S07": {
+  "accept": [
+   "group"
+  ],
+  "near": [
+   "مجموعة",
+   "person"
+  ],
+  "none": [
+   "banana banana"
+  ],
+  "feedback": {
+   "مجموعة": "Say it in English.",
+   "person": "Check the meaning and try again."
+  }
+ },
+ "A1-C02-L08-S10": {
+  "accept": [
+   "We're students.",
+   "We are students.",
+   "we are students",
+   "WE'RE STUDENTS!"
+  ],
+  "near": [
+   "I am a student.",
+   "We're a student.",
+   "We're student."
+  ],
+  "none": [
+   "banana banana",
+   "We're teachers.",
+   "Students."
+  ],
+  "feedback": {
+   "I am a student.": "Speak for both of you.",
+   "We're a student.": "Use students for two people.",
+   "We're student.": "Use students for two people."
+  }
+ },
+ "A1-C02-L08-S11": {
+  "accept": [
+   "We're from Japan.",
+   "We are from Japan.",
+   "we are from japan"
+  ],
+  "near": [
+   "I'm from Japan.",
+   "We're from Egypt."
+  ],
+  "none": [
+   "banana banana",
+   "We're Japanese.",
+   "Japan."
+  ],
+  "feedback": {
+   "I'm from Japan.": "Speak for the group.",
+   "We're from Egypt.": "Check the card: your group is from Japan."
+  }
+ },
+ "A1-C02-L08-S15": {
+  "accept": [
+   "Yes, we are.",
+   "Yes, we're."
+  ],
+  "near": [
+   "Yes, I am.",
+   "No, we aren't."
+  ],
+  "none": [
+   "banana banana",
+   "Yes.",
+   "Yes, we're teachers."
+  ],
+  "guard_reject": [
+   "Yes, we're.",
+   "Yes we’re",
+   "Yes, we're. And you?",
+   "yes, we're!"
+  ],
+  "feedback": {
+   "Yes, I am.": "Answer for your group.",
+   "No, we aren't.": "Check the card: you are students."
+  },
+  "guard_pass": [
+   "Yes, we are.",
+   "Yes, we're students.",
+   "No, we're not."
+  ]
+ },
+ "A1-C02-L08-S17": {
+  "accept": [
+   "No, we aren't. We're students.",
+   "No, we're students.",
+   "No, we are not. We are students.",
+   "No, we are students.",
+   "No, we're not. We're students.",
+   "No, we aren't teachers. We're students.",
+   "No, we are not teachers. We are students.",
+   "no we're not we're students"
+  ],
+  "near": [
+   "No, we aren't.",
+   "No, I'm a student.",
+   "No, we're not teachers."
+  ],
+  "none": [
+   "banana banana",
+   "No, we're teachers.",
+   "We're students. No."
+  ],
+  "feedback": {
+   "No, we aren't.": "Now give the correct role.",
+   "No, I'm a student.": "Speak for both.",
+   "No, we're not teachers.": "Now give the correct role."
+  }
+ },
+ "A1-C02-L08-S20": {
+  "accept": [
+   "Are we in Room A?",
+   "are we in room a"
+  ],
+  "near": [
+   "Am I in Room A?",
+   "Are you in Room A?"
+  ],
+  "none": [
+   "banana banana",
+   "Are we in Room B?",
+   "Room A?"
+  ],
+  "feedback": {
+   "Am I in Room A?": "Ask for the whole group.",
+   "Are you in Room A?": "Ask about your own group."
+  }
+ },
+ "A1-C02-L08-S21": {
+  "accept": [
+   "No, you aren't. You're in Room B.",
+   "No, you are not. You are in Room B.",
+   "No, you're in Room B.",
+   "No, you are in Room B.",
+   "No, you're not. You're in Room B.",
+   "no you are in room b"
+  ],
+  "near": [
+   "No, we aren't.",
+   "No, you're not.",
+   "Yes, you are.",
+   "No, we're not in Room A."
+  ],
+  "none": [
+   "banana banana",
+   "No, you're in Room A.",
+   "Room B."
+  ],
+  "feedback": {
+   "No, we aren't.": "You are outside the group. Use you.",
+   "No, you're not.": "Now give the correct room: Room B.",
+   "Yes, you are.": "Check the card: the visitors are in Room B.",
+   "No, we're not in Room A.": "You are outside the group. Use you."
+  },
+  "guard_reject": [
+   "Yes, you're.",
+   "Yes you’re",
+   "Yes, you're. And you?"
+  ],
+  "guard_pass": [
+   "Yes, you're a teacher.",
+   "No, you aren't."
+  ]
+ },
+ "A1-C02-L08-S26": {
+  "accept": [
+   "Are you students?",
+   "are you students"
+  ],
+  "near": [
+   "Are you a student?",
+   "You're students."
+  ],
+  "none": [
+   "banana banana",
+   "Are you teachers?",
+   "Students?"
+  ],
+  "feedback": {
+   "Are you a student?": "Ask both visitors, not one.",
+   "You're students.": "Make it a question: start with Are you."
+  }
+ },
+ "A1-C02-L08-S27": {
+  "accept": [
+   "No, we aren't.",
+   "No, we are not.",
+   "No, we're not.",
+   "No, we are not",
+   "no, we aren't"
+  ],
+  "near": [
+   "No, I'm not.",
+   "Yes, we are."
+  ],
+  "none": [
+   "banana banana",
+   "No.",
+   "No, they aren't."
+  ],
+  "feedback": {
+   "No, I'm not.": "Speak for both people.",
+   "Yes, we are.": "Check the card: you are students, not teachers."
+  }
+ },
+ "A1-C02-L08-S24#1": {
+  "accept": [
+   "No, we're students.",
+   "No, we aren't. We're students.",
+   "No, we are students.",
+   "No, we are not. We are students.",
+   "No, we're not. We're students.",
+   "We're students.",
+   "No, we aren't teachers. We're students."
+  ],
+  "near": [
+   "No, we aren't.",
+   "No, I am a student."
+  ],
+  "none": [
+   "banana banana",
+   "No, we're teachers.",
+   "Students."
+  ],
+  "feedback": {
+   "No, we aren't.": "Add the correct role.",
+   "No, I am a student.": "Speak for both of you."
+  }
+ },
+ "A1-C02-L08-S24#3": {
+  "accept": [
+   "Yes, we are.",
+   "Yes, we are from Italy.",
+   "Yes, we're from Italy.",
+   "Yes, we're.",
+   "Yes, we are from Italy"
+  ],
+  "near": [
+   "Yes, I am.",
+   "No, we aren't."
+  ],
+  "none": [
+   "banana banana",
+   "Yes, we're from Japan.",
+   "Italy."
+  ],
+  "guard_reject": [
+   "Yes, we're.",
+   "yes we're"
+  ],
+  "feedback": {
+   "Yes, I am.": "Speak for the group.",
+   "No, we aren't.": "Check the card: your group is from Italy."
+  },
+  "guard_pass": [
+   "Yes, we're from Italy.",
+   "Yes, we are."
+  ]
+ },
+ "A1-C02-L08-S24#5": {
+  "accept": [
+   "Are we in Room A?",
+   "are we in room a"
+  ],
+  "near": [
+   "Am I in Room A?",
+   "Are you in Room A?"
+  ],
+  "none": [
+   "banana banana",
+   "Are we in Room B?"
+  ],
+  "feedback": {
+   "Am I in Room A?": "Ask for both of you.",
+   "Are you in Room A?": "Ask about your own group."
+  }
+ },
+ "A1-C02-L08-S24#7": {
+  "accept": [
+   "Nice to meet you, too.",
+   "You too.",
+   "Nice to meet you.",
+   "Nice to meet you, too, Alex.",
+   "You too, Alex."
+  ],
+  "near": [
+   "Nice to meet."
+  ],
+  "none": [
+   "banana banana",
+   "Goodbye."
+  ],
+  "feedback": {
+   "Nice to meet.": "Finish the expression: Nice to meet you."
+  }
+ },
+ "A1-C02-L08-S18": {
+  "accept": [
+   "We aren't from Japan.",
+   "We're not from Japan.",
+   "We are not from Japan.",
+   "We are not from Japan",
+   "we're not from japan."
+  ],
+  "near": [
+   "We're from Japan.",
+   "I'm not from Japan."
+  ],
+  "none": [
+   "We aren't from Italy.",
+   "Not Japan."
+  ],
+  "feedback": {
+   "We're from Japan.": "Use not to reject the information.",
+   "I'm not from Japan.": "Speak for the group."
+  }
+ },
+ "A1-C02-L08-S23": {
+  "accept": [
+   "We're from China.",
+   "We are from China.",
+   "we are from china",
+   "We're from China"
+  ],
+  "near": [
+   "I'm from China.",
+   "We're Chinese."
+  ],
+  "none": [
+   "We're from Japan.",
+   "China."
+  ],
+  "feedback": {
+   "I'm from China.": "Write about the group.",
+   "We're Chinese.": "Write the country: China."
+  }
+ }
+}
