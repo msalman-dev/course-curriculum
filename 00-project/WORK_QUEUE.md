@@ -59,3 +59,7 @@ Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidat
 - Validate with the app, test answers, and keep the learner text free of system language.
 - Back up before replacing anything, then update this file and `PROJECT_STATE.md`.
 - No quota on lesson counts.
+
+## GitHub (5 Dec 2026)
+
+- Repo slimmed for its first push (history 209 MB → 20 MB; backup of the old `.git` in `../course-curriculum-git-backup-2026-12-05`). CI: `.github/workflows/preview.yml` (validate + build; Pages deploy behind `PREVIEW_PAGES`). Open: push, enable Pages if wanted, and decide how ChatGPT delivers lessons (pull requests).
