@@ -368,7 +368,9 @@ export const ScriptedConversationPlus: React.FC<{
         </div>
       )}
 
-      {done && <Feedback tone="correct" message={turns.some((t) => !isLearnerTurn(t) && (t as LcCharacterTurn & { audio_only?: boolean }).audio_only) && reports.current.some((r) => r.outcome === 'skipped') ? tp('hiddenAssistedEnd') : successMessage} />}
+      {done && (turns.some((t) => !isLearnerTurn(t) && (t as LcCharacterTurn & { audio_only?: boolean }).audio_only) && reports.current.some((r) => r.outcome === 'skipped')
+        ? <p role="status" className="rounded-2xl border border-border bg-card p-3 text-sm text-muted-foreground">{tp('hiddenAssistedEnd')}</p>
+        : <Feedback tone="correct" message={successMessage} />)}
       {done && vias.current.length > 0 && vias.current.every((v) => v === 'typing') && <p dir="auto" className="text-sm text-muted-foreground">{tp('typedConversation')}</p>}
       {/* Scroll anchor. Its bottom margin keeps the newest line clear of the sticky CTA bar:
           bar height (5.5rem) + spacing (2.5rem) + the device's bottom safe area. */}

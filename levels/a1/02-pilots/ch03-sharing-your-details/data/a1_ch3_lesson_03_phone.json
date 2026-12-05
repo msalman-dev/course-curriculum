@@ -231,7 +231,7 @@
       "target": {
         "text": "It's …",
         "audio": {
-          "text": "It's ",
+          "text": "It's",
           "speaker": "narrator"
         }
       },
@@ -650,9 +650,11 @@
       "critical": false,
       "cta": "Continue",
       "title": "Correct a mistake",
-      "prompt": "Your last three digits are 572. Listen to Leo and correct him.",
+      "prompt": "Your last three digits are 572. Listen to Leo and correct him using English.",
       "accepted": [
-        "[No] [(it's|it is)] (572|5 7 2|five seven two|٥٧٢|۵۷۲)."
+        "No [(it's|it is)] (572|5 7 2|five seven two|٥٧٢|۵۷۲).",
+        "(It's|It is) (572|5 7 2|five seven two|٥٧٢|۵۷۲).",
+        "five seven two."
       ],
       "near_misses": [
         {
@@ -662,6 +664,10 @@
         {
           "pattern": "Yes, that's right.",
           "feedback": "Compare the digits with your card."
+        },
+        {
+          "pattern": "(572|5 7 2|٥٧٢|۵۷۲)",
+          "feedback": "Those are the right digits. Use English words or start with No, it's … to correct Leo."
         }
       ],
       "feedback_success": "You corrected the last digits.",

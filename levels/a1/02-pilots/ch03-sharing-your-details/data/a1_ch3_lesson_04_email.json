@@ -413,7 +413,7 @@
       "target": {
         "text": "It's …",
         "audio": {
-          "text": "It's ",
+          "text": "It's",
           "speaker": "narrator"
         }
       },
@@ -595,7 +595,10 @@
       "title": "Correct the mistake",
       "prompt": "Your address ends in example.com. Your partner reads example.org. Correct them.",
       "accepted": [
-        "[No] [(it's|it is)] (example.com|example dot com|example dot c o m|dot com)."
+        "No [(it's|it is)] (example.com|example dot com|example dot c o m|dot com).",
+        "(It's|It is) (example.com|example dot com|example dot c o m|dot com).",
+        "dot com.",
+        "example dot com."
       ],
       "near_misses": [
         {
@@ -605,6 +608,10 @@
         {
           "pattern": "Yes, that's right.",
           "feedback": "Check your practice address."
+        },
+        {
+          "pattern": "example.com",
+          "feedback": "That's the correct ending. Say it with dot, or start with No, it's …"
         }
       ],
       "feedback_success": "You corrected the ending.",
