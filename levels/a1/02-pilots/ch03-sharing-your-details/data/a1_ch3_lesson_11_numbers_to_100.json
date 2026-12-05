@@ -1,0 +1,729 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C03-L11",
+  "chapter_id": "A1-C03",
+  "position": 3,
+  "kind": "lesson",
+  "title": "Numbers up to 100",
+  "learner_promise": "Understand, say and check numbers up to one hundred.",
+  "micro_objective": "Forming, hearing and checking numbers up to one hundred",
+  "estimated_minutes": 10,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "thirty",
+      "forty",
+      "fifty",
+      "sixty",
+      "seventy",
+      "eighty",
+      "ninety",
+      "one hundred"
+    ],
+    "exposure": [
+      "a hundred",
+      "ticket number"
+    ]
+  },
+  "recycled_language": [
+    "numbers 0–20",
+    "Yes, that's right.",
+    "No."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised forming, hearing and checking numbers up to one hundred.",
+    "recap": [
+      "Form numbers up to 100.",
+      "Hear -teen and -ty.",
+      "Correct a ticket number."
+    ],
+    "next_preview": "Next: Numbers in Everyday Life.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C03-L11-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "title": "Numbers up to 100",
+      "subtitle": "Understand, say and check numbers up to one hundred.",
+      "features": [
+        "Hear the difference",
+        "Build bigger numbers",
+        "Check a ticket number"
+      ],
+      "image": null
+    },
+    {
+      "id": "A1-C03-L11-S02",
+      "type": "situation",
+      "activity_type": "AT-01",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the ticket desk",
+      "context": "Ticket number = رقم التذكرة. Maya's ticket: 20.",
+      "image": null,
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "What's your ticket number?",
+          "audio": {
+            "text": "What's your ticket number?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Twenty.",
+          "audio": {
+            "text": "Twenty.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Twenty?",
+          "audio": {
+            "text": "Twenty?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S03",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Thirteen or thirty?",
+      "explanation": "In these examples, listen for the strong ending in -teen and the strong beginning in -ty numbers. Forty has no u.",
+      "examples": [
+        {
+          "text": "thirteen",
+          "audio": {
+            "text": "thirteen",
+            "speaker": "narrator"
+          },
+          "label": "13"
+        },
+        {
+          "text": "thirty",
+          "audio": {
+            "text": "thirty",
+            "speaker": "narrator"
+          },
+          "label": "30"
+        },
+        {
+          "text": "fourteen",
+          "audio": {
+            "text": "fourteen",
+            "speaker": "narrator"
+          },
+          "label": "14"
+        },
+        {
+          "text": "forty",
+          "audio": {
+            "text": "forty",
+            "speaker": "narrator"
+          },
+          "label": "40"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "لاحظ النبرة في نهاية أعداد teen وفي بداية أعداد ty في هذه الأمثلة. تُكتب forty دون حرف u."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which numbers do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "Number thirty, please. Number fourteen, please.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "30 · 14",
+          "correct": true,
+          "feedback": "Right: thirty, then fourteen."
+        },
+        {
+          "text": "13 · 14",
+          "correct": false,
+          "feedback": "The first is thirty, not thirteen."
+        },
+        {
+          "text": "30 · 40",
+          "correct": false,
+          "feedback": "The second is fourteen, not forty."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع. ما الرقمان بالترتيب؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Build a bigger number",
+      "explanation": "Say the tens first, then the last number. Use a hyphen when writing both words: twenty-one.",
+      "examples": [
+        {
+          "text": "twenty-one",
+          "audio": {
+            "text": "twenty-one",
+            "speaker": "narrator"
+          },
+          "label": "21"
+        },
+        {
+          "text": "thirty-seven",
+          "audio": {
+            "text": "thirty-seven",
+            "speaker": "narrator"
+          },
+          "label": "37"
+        },
+        {
+          "text": "forty-eight",
+          "audio": {
+            "text": "forty-eight",
+            "speaker": "narrator"
+          },
+          "label": "48"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "انطق العشرات ثم الآحاد. استخدم شرطة بين الكلمتين عند كتابة العدد."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which ticket number is forty-six?",
+      "options": [
+        {
+          "text": "46",
+          "correct": true,
+          "feedback": "Yes. Forty-six is 46."
+        },
+        {
+          "text": "44",
+          "correct": false,
+          "feedback": "Forty-four is 44."
+        },
+        {
+          "text": "36",
+          "correct": false,
+          "feedback": "Thirty-six is 36."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أي رقم تذكرة يعني forty-six؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S07",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Fifty, sixty, seventy",
+      "explanation": "Notice fifty, not fivety. Listen for -ty at the end.",
+      "examples": [
+        {
+          "text": "fifty",
+          "audio": {
+            "text": "fifty",
+            "speaker": "narrator"
+          },
+          "label": "50"
+        },
+        {
+          "text": "sixty",
+          "audio": {
+            "text": "sixty",
+            "speaker": "narrator"
+          },
+          "label": "60"
+        },
+        {
+          "text": "seventy",
+          "audio": {
+            "text": "seventy",
+            "speaker": "narrator"
+          },
+          "label": "70"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "لاحظ كتابة fifty لا fivety. استمع إلى النهاية ty."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S08",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Choose the ticket number.",
+      "stimulus": {
+        "audio": {
+          "text": "Number fifty, please.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "15",
+          "correct": false,
+          "feedback": "That is fifteen. Listen again."
+        },
+        {
+          "text": "50",
+          "correct": true,
+          "feedback": "Yes. Fifty."
+        },
+        {
+          "text": "60",
+          "correct": false,
+          "feedback": "Sixty is 60."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر رقم التذكرة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S09",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which numbers do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "Number seventy, please. Number sixty, please.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "70 · 60",
+          "correct": true,
+          "feedback": "Right: seventy, then sixty."
+        },
+        {
+          "text": "17 · 60",
+          "correct": false,
+          "feedback": "The first is seventy, not seventeen."
+        },
+        {
+          "text": "70 · 16",
+          "correct": false,
+          "feedback": "The second is sixty, not sixteen."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "ما الرقمان بالترتيب؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S10",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Up to one hundred",
+      "explanation": "One hundred and a hundred both mean 100.",
+      "examples": [
+        {
+          "text": "eighty",
+          "audio": {
+            "text": "eighty",
+            "speaker": "narrator"
+          },
+          "label": "80"
+        },
+        {
+          "text": "ninety",
+          "audio": {
+            "text": "ninety",
+            "speaker": "narrator"
+          },
+          "label": "90"
+        },
+        {
+          "text": "one hundred",
+          "audio": {
+            "text": "one hundred",
+            "speaker": "narrator"
+          },
+          "label": "100"
+        },
+        {
+          "text": "a hundred",
+          "audio": {
+            "text": "a hundred",
+            "speaker": "narrator"
+          },
+          "label": "100"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "تعبيرا one hundred وa hundred يعنيان مئة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S11",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which numbers do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "Number eighty, please. Number ninety, please.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "80 · 19",
+          "correct": false,
+          "feedback": "The second is ninety, not nineteen."
+        },
+        {
+          "text": "18 · 90",
+          "correct": false,
+          "feedback": "The first is eighty, not eighteen."
+        },
+        {
+          "text": "80 · 90",
+          "correct": true,
+          "feedback": "Yes. Eighty, then ninety."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع وحدد الرقمين."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S12",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which words match this ticket?",
+      "stimulus": {
+        "text": "Ticket number: 72"
+      },
+      "options": [
+        {
+          "text": "twenty-seven",
+          "correct": false,
+          "feedback": "Twenty-seven is 27."
+        },
+        {
+          "text": "seventy-two",
+          "correct": true,
+          "feedback": "Yes. Seventy-two is 72."
+        },
+        {
+          "text": "seventy-seven",
+          "correct": false,
+          "feedback": "Seventy-seven is 77."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أي كلمات تطابق رقم التذكرة؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S13",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a number",
+      "prompt": "Write this number in English words.",
+      "accepted": [
+        "forty-three",
+        "forty three"
+      ],
+      "near_misses": [
+        {
+          "pattern": "43",
+          "feedback": "Use English words, not digits."
+        },
+        {
+          "pattern": "fourty-three",
+          "feedback": "Write forty without u: forty-three."
+        },
+        {
+          "pattern": "thirty-four",
+          "feedback": "Read the tens first: forty, then three."
+        },
+        {
+          "pattern": "forty and three",
+          "feedback": "Join the tens and unit without and: forty-three."
+        }
+      ],
+      "feedback_success": "Forty-three. Use a hyphen in standard written English.",
+      "feedback_no_match": "Read forty, then three. Write forty-three.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "اكتب العدد بالحروف الإنجليزية."
+        }
+      },
+      "cue": {
+        "text": "43"
+      }
+    },
+    {
+      "id": "A1-C03-L11-S14",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "What comes after 99?",
+      "stimulus": {
+        "text": "98 → 99 → ?"
+      },
+      "options": [
+        {
+          "text": "ninety-nine",
+          "correct": false,
+          "feedback": "That is 99. Count one more."
+        },
+        {
+          "text": "one hundred",
+          "correct": true,
+          "feedback": "Right. One hundred."
+        },
+        {
+          "text": "ninety",
+          "correct": false,
+          "feedback": "Ninety is 90."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "ما العدد الذي يأتي بعد ٩٩؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S15",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the ticket number",
+      "prompt": "Listen and type the number in digits.",
+      "accepted": [
+        "95",
+        "٩٥",
+        "۹۵"
+      ],
+      "near_misses": [
+        {
+          "pattern": "59",
+          "feedback": "Listen to the tens first: ninety, then five."
+        },
+        {
+          "pattern": "ninety-five",
+          "feedback": "You understood the number. Type the digits 95."
+        },
+        {
+          "pattern": "ninety five",
+          "feedback": "You understood the number. Type the digits 95."
+        }
+      ],
+      "feedback_success": "Right. Ninety-five is 95.",
+      "feedback_no_match": "Listen again. The ticket number is 95.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واكتب العدد بالأرقام."
+        }
+      },
+      "stimulus": {
+        "audio": {
+          "text": "Number ninety-five, please.",
+          "speaker": "alex"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S16",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Alex has the wrong number. What can you say?",
+      "stimulus": {
+        "text": "Your ticket: 47\nAlex: Number seventy-four?"
+      },
+      "options": [
+        {
+          "text": "Yes, that's right.",
+          "correct": false,
+          "feedback": "Alex said 74. Your ticket says 47."
+        },
+        {
+          "text": "No, forty-seven.",
+          "correct": true,
+          "feedback": "Right. You corrected the number."
+        },
+        {
+          "text": "No, seventy-four.",
+          "correct": false,
+          "feedback": "Your ticket is 47, not 74."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أليكس لديه رقم خاطئ. ماذا يمكنك أن تقول؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S17",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell Alex your number",
+      "prompt": "Correct Alex. Say the number in English, or type it in English words.",
+      "situation": "Your ticket: 68\nAlex: Number eighty-six?",
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave the number on my ticket.",
+        "I said or wrote the tens first, then the last number."
+      ],
+      "model": {
+        "text": "No, sixty-eight.",
+        "audio": {
+          "text": "No, sixty-eight.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare your answer with the example. Try again if you need to.",
+      "localizations": {
+        "ar": {
+          "prompt": "صحّح الرقم لأليكس. انطقه بالإنجليزية أو اكتبه بالحروف الإنجليزية.",
+          "checklist": [
+            "ذكرت الرقم الموجود على تذكرتي.",
+            "نطقت أو كتبت العشرات أولًا ثم الآحاد."
+          ],
+          "feedback_done": "قارن إجابتك بالمثال. حاول مرة أخرى عند الحاجة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L11-S18",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "You checked a number",
+      "items": [
+        "Form numbers up to 100.",
+        "Hear the difference between -teen and -ty.",
+        "Correct a ticket number."
+      ]
+    }
+  ]
+}
