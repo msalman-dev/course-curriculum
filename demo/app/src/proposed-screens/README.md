@@ -384,4 +384,4 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 
 
 ## Form completion (L09)
-See SCREEN_TYPES.md. FormCompletionView uses the player's per-session presentation memory and onSubmitted; formMatching.ts is shared with CI. The optional name_example on language_card is rendered by TeachingPlus. No production app port yet.
+See SCREEN_TYPES.md. FormCompletionView uses the player's per-session presentation memory and onSubmitted; tools/form_matching.ts is shared with CI (formMatching.ts re-exports it). The optional name_example on language_card is rendered by TeachingPlus. No production app port yet.

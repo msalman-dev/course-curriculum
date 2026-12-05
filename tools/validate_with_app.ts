@@ -19,7 +19,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { createRequire } from 'module';
-import { formMatches } from '../demo/app/src/proposed-screens/formMatching';
+import { formMatches } from './form_matching';
 import { shortAnswerGuard } from './short_answer_guard';
 import { checkProposed, stripProposed } from './proposed_lc_extensions';
 
