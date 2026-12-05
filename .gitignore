@@ -1,2 +1,21 @@
 # Review packs made by demo/app/scripts/review_pack.mjs (regenerated on demand)
 review-packs/
+
+# Built preview (node demo/build_preview.mjs). Rebuilt locally; not kept in the main history.
+/demo/index.html
+
+# Old visual review packs, preview builds and screenshots kept in backups and review history
+# (the lesson-JSON backups beside them stay tracked)
+/00-project/backups/**/*.zip
+/00-project/backups/**/*.html
+/00-project/backups/**/*.png
+/00-project/review-history/**/*.html
+
+# Screenshots from validation runs and reviews (images delivered as source material stay tracked)
+/00-project/reviews/**/*.png
+/00-project/imports/**/*.png
+!/00-project/imports/**/source/**/*.png
+
+# Exact copies of files in references/datasets/
+/data-sets/master_language_content_reference_dataset_updated.json
+/data-sets/original_a2_full_course_content_dataset.json
