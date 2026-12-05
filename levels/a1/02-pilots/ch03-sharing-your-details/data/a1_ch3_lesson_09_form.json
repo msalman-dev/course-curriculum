@@ -1,0 +1,684 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C03-L09",
+  "chapter_id": "A1-C03",
+  "position": 10,
+  "kind": "lesson",
+  "title": "Completing a Personal Information Form",
+  "learner_promise": "Understand form labels, record details and check a fictional personal information form.",
+  "micro_objective": "Complete and review a personal information form using written and spoken fictional information.",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "first name",
+      "last name",
+      "full name"
+    ],
+    "supporting": [
+      "surname"
+    ],
+    "exposure": [
+      "form",
+      "complete a form"
+    ]
+  },
+  "recycled_language": [
+    "age",
+    "phone number",
+    "email address",
+    "address",
+    "numbers",
+    "letter names"
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised completing and checking a personal information form.",
+    "recap": [
+      "Understand first name, last name, full name and surname.",
+      "Record details you hear.",
+      "Check and complete a fictional form."
+    ],
+    "next_preview": "Next: Signing Up for a Class.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C03-L09-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "title": "Completing a Personal Information Form",
+      "subtitle": "Put the right information in the right place.",
+      "features": [
+        "Understand form labels",
+        "Record details you hear",
+        "Check and complete a form"
+      ],
+      "image": null,
+      "localizations": {
+        "ar": {
+          "subtitle": "اكتب البيانات الصحيحة في الخانات المناسبة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S02",
+      "type": "situation",
+      "activity_type": "AT-01",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "A class contact form",
+      "context": "Alex needs Eva’s details for the English class. Form = نموذج. Complete = fill in the missing details.\nFirst name: —\nLast name: —",
+      "image": null,
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "Please complete this form.",
+          "audio": {
+            "text": "Please complete this form.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "context": "يحتاج أليكس إلى بيانات إيفا للفصل. أكمل النموذج بكتابة البيانات الناقصة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S03",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Useful form language",
+      "target": {
+        "text": "first name",
+        "audio": {
+          "text": "first name",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "الاسم الأول",
+      "name_example": {
+        "parts": [
+          "Eva",
+          "Lane"
+        ],
+        "marked": [
+          0
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L09-S04",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which is the first name?",
+      "stimulus": {
+        "text": "Name: Ben Hart"
+      },
+      "options": [
+        {
+          "text": "Hart",
+          "correct": false,
+          "feedback": "Hart is the family name in this example."
+        },
+        {
+          "text": "Ben",
+          "correct": true,
+          "feedback": "Yes. Ben is the first name."
+        },
+        {
+          "text": "Ben Hart",
+          "correct": false,
+          "feedback": "That is both names together."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "اقرأ الاسم واختر الاسم الأول."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S05",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Useful form language",
+      "target": {
+        "text": "last name",
+        "audio": {
+          "text": "last name",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "اسم العائلة",
+      "name_example": {
+        "parts": [
+          "Eva",
+          "Lane"
+        ],
+        "marked": [
+          1
+        ]
+      },
+      "note": "Also called **surname**."
+    },
+    {
+      "id": "A1-C03-L09-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which entry belongs in the Surname field?",
+      "stimulus": {
+        "text": "Name: Rita Cole\nSurname: ?"
+      },
+      "options": [
+        {
+          "text": "Rita Cole",
+          "correct": false,
+          "feedback": "That is both names together."
+        },
+        {
+          "text": "Rita",
+          "correct": false,
+          "feedback": "Rita is the first name."
+        },
+        {
+          "text": "Cole",
+          "correct": true,
+          "feedback": "Yes. Cole is the surname in this example."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أي اسم يُكتب في خانة اسم العائلة؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S07",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Useful form language",
+      "target": {
+        "text": "full name",
+        "audio": {
+          "text": "full name",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "الاسم الكامل",
+      "name_example": {
+        "parts": [
+          "Eva",
+          "Lane"
+        ],
+        "marked": [
+          0,
+          1
+        ]
+      },
+      "note": "Start each name with a capital letter."
+    },
+    {
+      "id": "A1-C03-L09-S08",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Complete the full name",
+      "prompt": "Use both names on the card.",
+      "form_title": "Class contact sheet",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "full",
+          "label": "Full name",
+          "meaning": "الاسم الكامل",
+          "kind": "name",
+          "answer": "Milo West"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استخدم الاسمين الموجودين في البطاقة."
+        }
+      },
+      "reference": {
+        "title": "Reference card",
+        "rows": [
+          {
+            "label": "First name",
+            "value": "Milo"
+          },
+          {
+            "label": "Last name",
+            "value": "West"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L09-S09",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Complete two fields",
+      "prompt": "Use the name on the card.",
+      "form_title": "Class contact sheet",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "last",
+          "label": "Last name",
+          "meaning": "اسم العائلة",
+          "kind": "name",
+          "answer": "Wood"
+        },
+        {
+          "id": "first",
+          "label": "First name",
+          "meaning": "الاسم الأول",
+          "kind": "name",
+          "answer": "Nell"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استخدم الاسم الموجود في البطاقة."
+        }
+      },
+      "reference": {
+        "title": "Full name",
+        "rows": [
+          {
+            "label": "Name",
+            "value": "Nell Wood"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L09-S10",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Check the form. Which field is empty?",
+      "stimulus": {
+        "text": "Class contact sheet\nFirst name: Ben\nLast name: Hart\nAge: 24\nEmail address: —\nPhone number: 07700 900218"
+      },
+      "options": [
+        {
+          "text": "Phone number",
+          "correct": false,
+          "feedback": "The phone number is already there."
+        },
+        {
+          "text": "Email address",
+          "correct": true,
+          "feedback": "Right. The email address is missing."
+        },
+        {
+          "text": "Last name",
+          "correct": false,
+          "feedback": "The last name is already there."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "راجع النموذج. أي خانة فارغة؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S11",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Fix the name mix-up",
+      "prompt": "Two fields are in the wrong places. Correct them.",
+      "form_title": "Check the form",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First name",
+          "meaning": "الاسم الأول",
+          "kind": "name",
+          "answer": "Eva",
+          "initial": "Lane"
+        },
+        {
+          "id": "last",
+          "label": "Last name",
+          "meaning": "اسم العائلة",
+          "kind": "name",
+          "answer": "Lane",
+          "initial": "Eva"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "الاسمان في الخانتين الخطأ. صحّحهما."
+        }
+      },
+      "reference": {
+        "title": "Full name",
+        "rows": [
+          {
+            "label": "Name",
+            "value": "Eva Lane"
+          }
+        ]
+      },
+      "check_label": "Check corrections"
+    },
+    {
+      "id": "A1-C03-L09-S12",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Record the names",
+      "prompt": "Listen to a classmate. Write each name.",
+      "form_title": "Name details",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First name",
+          "meaning": "الاسم الأول",
+          "kind": "name",
+          "answer": "Tara",
+          "audio": {
+            "text": "My first name is Tara. T, ay, R, ay.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "last",
+          "label": "Last name",
+          "meaning": "اسم العائلة",
+          "kind": "name",
+          "answer": "Moss",
+          "audio": {
+            "text": "My last name is Moss. M, O, S, S.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استمع لكل جزء من الاسم واكتبه في الخانة المناسبة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S13",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Record age and phone",
+      "prompt": "Listen to each answer. Write the age and phone number in digits.",
+      "form_title": "Age and phone",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "age",
+          "label": "Age",
+          "meaning": "العمر",
+          "kind": "age",
+          "answer": "28",
+          "audio": {
+            "text": "I'm twenty-eight years old.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "phone",
+          "label": "Phone number",
+          "meaning": "رقم الهاتف",
+          "kind": "phone",
+          "answer": "07700 900462",
+          "audio": {
+            "text": "zero seven seven zero zero, nine zero zero, four six two.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استمع لكل إجابة. اكتب العمر ورقم الهاتف بالأرقام."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S14",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Record email and address",
+      "prompt": "Listen to each answer. Write the email and the full street address.",
+      "form_title": "Contact details",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "email",
+          "label": "Email address",
+          "meaning": "عنوان البريد الإلكتروني",
+          "kind": "email",
+          "answer": "tara4@example.com",
+          "audio": {
+            "text": "T, ay, R, ay, four, at, example, dot com.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "id": "address",
+          "label": "Address",
+          "meaning": "العنوان",
+          "kind": "address",
+          "answer": "64 Lake Street, Bellford",
+          "audio": {
+            "text": "sixty-four Lake Street, Bellford.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واكتب البريد الإلكتروني والعنوان الكامل."
+        }
+      },
+      "reference": {
+        "title": "Street spellings",
+        "rows": [
+          {
+            "label": "Streets",
+            "value": "Rose Street · Park Street · Lake Street"
+          },
+          {
+            "label": "City",
+            "value": "Bellford"
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L09-S15",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Your recorded contact sheet",
+      "prompt": "Review the six recorded fields in their standard written form.",
+      "form_title": "Class contact sheet",
+      "mode": "review",
+      "sources": [
+        "A1-C03-L09-S12",
+        "A1-C03-L09-S13",
+        "A1-C03-L09-S14"
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "راجع البيانات الست معًا."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L09-S16",
+      "type": "form_completion",
+      "activity_type": null,
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Complete a new form",
+      "prompt": "Use the reference card. Put each detail in the right field.",
+      "form_title": "Class contact sheet",
+      "mode": "edit",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First name",
+          "meaning": "الاسم الأول",
+          "kind": "name",
+          "answer": "Omar"
+        },
+        {
+          "id": "surname",
+          "label": "Surname",
+          "meaning": "اسم العائلة",
+          "kind": "name",
+          "answer": "Reed"
+        },
+        {
+          "id": "email",
+          "label": "Email address",
+          "meaning": "عنوان البريد الإلكتروني",
+          "kind": "email",
+          "answer": "omar2@example.org"
+        },
+        {
+          "id": "age",
+          "label": "Age",
+          "meaning": "العمر",
+          "kind": "age",
+          "answer": "32"
+        },
+        {
+          "id": "address",
+          "label": "Address",
+          "meaning": "العنوان",
+          "kind": "address",
+          "answer": "19 Park Street, Bellford"
+        },
+        {
+          "id": "phone",
+          "label": "Phone number",
+          "meaning": "رقم الهاتف",
+          "kind": "phone",
+          "answer": "07700 900815"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "استخدم البطاقة المرجعية واكتب كل بيان في الخانة الصحيحة."
+        }
+      },
+      "reference": {
+        "title": "Reference card",
+        "rows": [
+          {
+            "label": "Name",
+            "value": "Omar Reed"
+          },
+          {
+            "label": "Age",
+            "value": "32"
+          },
+          {
+            "label": "Phone",
+            "value": "07700 900815"
+          },
+          {
+            "label": "Email",
+            "value": "omar2@example.org"
+          },
+          {
+            "label": "Address",
+            "value": "19 Park Street, Bellford"
+          }
+        ],
+        "collapsible": true
+      }
+    },
+    {
+      "id": "A1-C03-L09-S17",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "You practised completing a form",
+      "items": [
+        "First name: Eva",
+        "Last name / Surname: Lane",
+        "Full name: Eva Lane",
+        "Use the right field. Write the detail. Check it.",
+        "Names and their order can differ across cultures."
+      ]
+    }
+  ]
+}

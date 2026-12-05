@@ -36,7 +36,7 @@
  */
 /* eslint-disable @typescript-eslint/no-explicit-any */
 
-export const PROPOSED_TYPES = new Set(['reply_choice', 'open_response', 'word_forms', 'matching', 'scene_sequence', 'pattern_explorer']);
+export const PROPOSED_TYPES = new Set(['reply_choice', 'open_response', 'word_forms', 'matching', 'scene_sequence', 'pattern_explorer', 'form_completion']);
 
 /** Guidance fields that may have support-language text (kept in step with demo/app/src/proposed-screens/localize.tsx). */
 // Not `meaning`: a word's meaning is required content (an exercise may ask for it), so it stays in
@@ -66,6 +66,7 @@ export function stripProposed(lesson: Rec): { lesson: Rec; removed: string[] } {
       }
     }
     if (copy.type === 'language_card') {
+      if ('name_example' in copy) { delete copy.name_example; removed.push(`${s.id} language_card.name_example`); }
       if ('facts' in copy) {
         delete copy.facts;
         removed.push(`${s.id} language_card.facts`);
@@ -161,6 +162,13 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
   const matchItem = Joi.object({ id: Joi.string().pattern(/^[a-z0-9][a-z0-9_-]*$/).required(), text: text.required(), lang: Joi.string().pattern(/^[a-z]{2}$/), audio: audio.allow(null) });
   const rule = Joi.object({ pattern: text.required(), feedback: text.required() });
   const schemas: Record<string, any> = {
+    form_completion: Joi.object({
+      ...common, title: text.required(), prompt: text.required(), form_title: text.required(),
+      mode: Joi.string().valid('edit','review').required(),
+      fields: Joi.array().items(Joi.object({ id: Joi.string().pattern(/^[a-z][a-z0-9_-]*$/).required(), label:text.required(), meaning:text.required(), kind:Joi.string().valid('name','age','phone','email','address').required(), answer:text.required(), initial:text, audio })).min(1).max(6),
+      reference: Joi.object({title:text.required(),rows:Joi.array().items(Joi.object({label:text.required(),value:text.required()})).min(1).max(6).required(),collapsible:Joi.boolean()}),
+      sources: Joi.array().items(text).min(1).max(6).unique(), check_label:text,
+    }),
     reply_choice: Joi.object({
       ...common, title: text.allow(null).required(), context: text.allow(null).required(), turn: line.required(), prompt: text.required(),
       options: Joi.array().items(Joi.object({ text: text.required(), correct: Joi.boolean().required(), feedback: text.required(), reply: line })).min(2).max(4).required(),
@@ -266,6 +274,35 @@ export function checkProposed(lesson: Rec, Joi: any, cast: Set<string>): string[
     if (PROPOSED_TYPES.has(s.type)) {
       const { error } = schemas[s.type].validate(s, { abortEarly: false, convert: false });
       for (const e of error?.details ?? []) problems.push(`${s.id} (${s.type}): ${e.message}`);
+    }
+    if (s.type === 'form_completion') {
+      if (lesson.kind === 'checkpoint' || s.scored || s.critical || s.group) problems.push(s.id+': practice forms cannot be scored, grouped or used in checkpoints');
+      if (s.mode === 'edit') {
+        if (!Array.isArray(s.fields) || s.sources) problems.push(s.id+': edit requires fields and no sources');
+        const ids=(s.fields??[]).map((f:Rec)=>f.id);
+        if (new Set(ids).size!==ids.length) problems.push(s.id+': duplicate field IDs');
+        for(const f of s.fields??[]) {
+          if(f.audio) {
+            speakerOk(f.audio.speaker,s.id+'.'+f.id);
+            if(f.initial!==undefined || s.reference?.rows?.some((r:Rec)=>r.value.toLowerCase()===f.answer.toLowerCase())) problems.push(s.id+': listening answer visible in initial/reference');
+          }
+          if(!/[\u0600-\u06FF]/.test(f.meaning)) problems.push(s.id+': required Arabic field meaning');
+        }
+      } else if(s.mode==='review') {
+        if(s.fields || s.reference || !s.sources?.length) problems.push(s.id+': review requires only earlier form source IDs');
+        const previous=(lesson.screens??[]).slice(0,(lesson.screens??[]).indexOf(s));
+        const ids:string[]=[];
+        for(const id of s.sources??[]) {
+          const src=previous.find((x:Rec)=>x.id===id&&x.type==='form_completion'&&x.mode==='edit');
+          if(!src || !src.fields?.every((f:Rec)=>f.audio)) problems.push(s.id+': invalid earlier listening source '+id);
+          else ids.push(...src.fields.map((f:Rec)=>f.id));
+        }
+        if(new Set(ids).size!==ids.length) problems.push(s.id+': repeated recorded field');
+      }
+    }
+    if ('name_example' in s) {
+      const n=s.name_example;
+      if(s.type!=='language_card'||s.example||!Array.isArray(n?.parts)||n.parts.length<2||n.parts.length>4||n.parts.some((p:unknown)=>typeof p!=='string'||!p.trim())||!Array.isArray(n.marked)||!n.marked.length||n.marked.some((i:unknown)=>typeof i!=='number'||!Number.isInteger(i)||i<0||i>=n.parts.length)||new Set(n.marked).size!==n.marked.length) problems.push(s.id+': name_example requires 2–4 parts, marked indices and no second audio example');
     }
     if (s.type === 'reply_choice') {
       speakerOk(s.turn?.speaker, `${s.id}.turn`);

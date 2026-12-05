@@ -58,6 +58,7 @@ import {
 } from '@/components/course-player/screens/TeachingScreens';
 // PREVIEW: proposed screen types and forks (see ../proposed-screens/README.md).
 import { ListenFirstDialogueView } from '../proposed-screens/ListenFirstDialogueView';
+import { FormCompletionView } from '../proposed-screens/FormCompletionView';
 import { OpenResponseView } from '../proposed-screens/OpenResponseView';
 import { RecapView } from '../proposed-screens/RecapView';
 import { ReplyChoiceView } from '../proposed-screens/ReplyChoiceView';
@@ -94,6 +95,7 @@ const needsAnswer = (screen: PreviewScreenPayload | undefined, scenarios: Map<st
     screen.type === 'reply_choice' ||
     screen.type === 'open_response' ||
     screen.type === 'matching' ||
+    screen.type === 'form_completion' ||
     (screen.type === 'ai_conversation' && scenarios.has(screen.scenario_id)) ||
     (screen.type === 'notice' && !!screen.check) ||
     (screen.type === 'comparison' && !!screen.check));
@@ -642,7 +644,7 @@ const ScreenView: React.FC<{
       );
     case 'language_card':
       // PREVIEW: fork when the card marks parts of the target or example (proposed highlight).
-      return (screen as LanguageCardPlusScreen).target.highlight || (screen as LanguageCardPlusScreen).example?.highlight || (screen as LanguageCardPlusScreen).facts ? <LanguageCardPlus screen={screen as LanguageCardPlusScreen} /> : <LanguageCardView screen={screen} />;
+      return (screen as LanguageCardPlusScreen).name_example || (screen as LanguageCardPlusScreen).target.highlight || (screen as LanguageCardPlusScreen).example?.highlight || (screen as LanguageCardPlusScreen).facts ? <LanguageCardPlus screen={screen as LanguageCardPlusScreen} /> : <LanguageCardView screen={screen} />;
     case 'phrase_set':
       // PREVIEW: fork when the first phrase is the one to learn (proposed lead_first).
       // PREVIEW: also when a phrase carries its meaning (A1-C01 Batch B).
@@ -751,6 +753,8 @@ const ScreenView: React.FC<{
     // PREVIEW: proposed screen types.
     case 'reply_choice':
       return <ReplyChoiceView screen={screen} onResolved={onResolved} />;
+    case 'form_completion':
+      return <FormCompletionView screen={screen} memory={memory} onSubmitted={onSubmitted} />;
     case 'open_response':
       return <OpenResponseView screen={screen} onResolved={onResolved} onSubmitted={onSubmitted} />;
     case 'word_forms':
