@@ -1,0 +1,248 @@
+'use client';
+
+import React, { useEffect, useRef, useState } from 'react';
+import { useTranslations } from 'next-intl';
+import { classifyAnswer, matchPattern, modelAnswers, withSpelling, type Slots } from '@/lib/course/answerPattern';
+import { runtimeLanguageOf } from '@/lib/course/contentLanguage';
+import type { TurnOutcome, TurnReport } from '@/lib/course/checkpointScoring';
+import { cn } from '@/lib/utils';
+import type { LcAudio, LcCharacterTurn, LcLearnerTurn, LcScriptedTurn, LearnerDetails } from '@/types/course';
+import { AudioButton } from '../LessonAudio';
+import { useLessonAudio } from '../lessonAudioContext';
+import { useSpeakerName } from '../castNames';
+import { displayLearnerLanguage, displayLearnerName, displayLearnerPlace } from '../format';
+import { Feedback } from '../ui';
+import { AnswerInput, type AnswerVia } from './AnswerInput';
+
+// Scripted conversation runtime (D16), shared by guided exchanges, conversation practice and the
+// checkpoint conversation. Character lines play in order; each learner turn is matched against its
+// patterns (branches first, then accepted, then near misses). Details the learner gives ({name},
+// {place}, {language}, {age}, {phone}, {email}) are said back in later {learner_…} lines.
+//
+// Support ladder (D10) after a miss:
+//   practice   — every miss shows the authored hint; "Skip this line" after 2 misses.
+//   assessment — the first miss only says "Not quite. Try again." (lesson.conversation.tryAgain); the authored hint comes on the
+//                second; "Skip this line" after 3. Each required turn's support is reported for
+//                Can-Do scoring (see lib/course/checkpointScoring.ts).
+const PAUSE_BETWEEN_LINES_MS = 350;
+
+type Entry =
+  | { kind: 'character'; speaker: string; text: string; audio: LcAudio }
+  | { kind: 'learner'; text: string; skipped: boolean };
+
+type Support = 'none' | 'retry' | 'hint' | 'model';
+const SUPPORT_OUTCOME: Record<Support, TurnOutcome> = { none: 'first_try', retry: 'after_retry', hint: 'after_hint', model: 'after_model' };
+const SUPPORT_ORDER: Support[] = ['none', 'retry', 'hint', 'model'];
+const moreSupport = (a: Support, b: Support): Support => (SUPPORT_ORDER.indexOf(a) >= SUPPORT_ORDER.indexOf(b) ? a : b);
+
+const isLearnerTurn = (turn: LcScriptedTurn): turn is LcLearnerTurn => 'learner' in turn;
+
+/** The first model answer inside a hint: "Use **I'm from...**: **I'm from Egypt.**" → "I'm from Egypt.". */
+const modelAnswer = (hint: string): string | null => modelAnswers(hint)[0] ?? null;
+
+/** Fills any {learner_…} placeholder, or drops one (with a leading comma) while its value isn't known. */
+const fillLearnerDetails = (text: string, learner: LearnerDetails): string =>
+  text.replace(/(,?\s*)\{learner_(name|place|language|age|phone|email)\}/g, (_, lead: string, key: keyof LearnerDetails) => {
+    const value = learner[key];
+    return value ? `${lead}${value}` : '';
+  });
+
+const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
+
+export const ScriptedConversation: React.FC<{
+  inputId: string;
+  /** Id of the conversation screen; its language prefix selects speech locale and matching rules. */
+  contentId: string;
+  turns: LcScriptedTurn[];
+  allowTyping: boolean;
+  successMessage: string;
+  assessment?: boolean;
+  /** Start at this turn index (a "try that part again" retry). */
+  startAt?: number;
+  /** Details from an earlier attempt, for {learner_name} / {learner_place} / {learner_language} lines in a retry. */
+  initialLearner?: LearnerDetails;
+  /** Called when the conversation ends, with one report per learner turn played. */
+  onReport?: (turns: TurnReport[], learner: LearnerDetails) => void;
+  onResolved: (firstTryCorrect: boolean) => void;
+}> = ({ inputId, contentId, turns, allowTyping, successMessage, assessment = false, startAt = 0, initialLearner, onReport, onResolved }) => {
+  const t = useTranslations('lesson');
+  const { play } = useLessonAudio();
+  const speakerName = useSpeakerName();
+  const [entries, setEntries] = useState<Entry[]>([]);
+  const [currentTurn, setCurrentTurn] = useState<LcLearnerTurn | null>(null);
+  const [hint, setHint] = useState<{ message: string; answer: string; via: AnswerVia } | null>(null);
+  const [misses, setMisses] = useState(0);
+  const [done, setDone] = useState(false);
+
+  const queue = useRef<LcScriptedTurn[]>(turns); // grows when a branch inserts turns
+  const position = useRef(startAt);
+  const learner = useRef<LearnerDetails>(initialLearner ?? {});
+  const support = useRef<Support>('none'); // support given on the current learner turn
+  const reports = useRef<TurnReport[]>([]);
+  const firstTryAll = useRef(true);
+  const started = useRef(false);
+  const alive = useRef(true);
+  const bottom = useRef<HTMLDivElement | null>(null);
+  const missesBeforeSkip = assessment ? 3 : 2;
+
+  // Keep the newest line and the answer box in view as the conversation grows past the screen.
+  useEffect(() => {
+    if (entries.length) bottom.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }, [entries.length, currentTurn, hint, done]);
+
+  /** Plays character turns from `start` until the next learner turn or the end. */
+  const runFrom = async (start: number) => {
+    for (let i = start; alive.current; i++) {
+      position.current = i;
+      const turn = queue.current[i];
+      if (!turn) {
+        setDone(true);
+        onReport?.(reports.current, learner.current);
+        onResolved(firstTryAll.current);
+        return;
+      }
+      if (isLearnerTurn(turn)) {
+        setCurrentTurn(turn);
+        return;
+      }
+      const text = fillLearnerDetails(turn.text, learner.current);
+      // Lines with the learner's name or place have no fixed audio; the server voices them with the value filled in.
+      const audio = turn.audio ?? { text, speaker: turn.speaker };
+      setEntries((e) => [...e, { kind: 'character', speaker: turn.speaker, text, audio }]);
+      await play(audio);
+      await wait(PAUSE_BETWEEN_LINES_MS);
+    }
+  };
+
+  useEffect(() => {
+    alive.current = true;
+    if (!started.current) {
+      started.current = true;
+      void runFrom(startAt);
+    }
+    return () => {
+      alive.current = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  const moveOn = (learnerText: string, outcome: TurnOutcome, inserts: LcCharacterTurn[]) => {
+    const i = position.current;
+    if (currentTurn) reports.current.push({ move: currentTurn.learner.move ?? '', required: currentTurn.learner.required, outcome });
+    if (inserts.length) queue.current = [...queue.current.slice(0, i + 1), ...inserts, ...queue.current.slice(i + 1)];
+    setEntries((e) => [...e, { kind: 'learner', text: learnerText, skipped: outcome === 'skipped' }]);
+    setCurrentTurn(null);
+    setHint(null);
+    setMisses(0);
+    support.current = 'none';
+    void runFrom(i + 1);
+  };
+
+  const submit = (raw: string, via: AnswerVia) => {
+    const answer = raw.trim();
+    if (!answer || !currentTurn) return;
+    const spec = currentTurn.learner;
+    const options = { contractionSensitive: spec.contraction_sensitive === true, language: runtimeLanguageOf(contentId) };
+
+    let slots: Slots | null = null;
+    let inserts: LcCharacterTurn[] = [];
+    for (const branch of spec.branches ?? []) {
+      slots = matchPattern(branch.if_matches, answer, options);
+      if (slots) {
+        inserts = branch.insert_turns;
+        break;
+      }
+    }
+    const outcome = slots ? null : classifyAnswer(answer, spec, options);
+    if (outcome?.result === 'accepted') slots = outcome.slots;
+
+    if (slots) {
+      // Ages, phone numbers and emails are said back exactly as captured; names, places and
+      // languages get the capitals English writes them with.
+      const spoken: LearnerDetails = { ...slots };
+      if (slots.name) spoken.name = displayLearnerName(slots.name);
+      if (slots.place) spoken.place = displayLearnerPlace(slots.place);
+      if (slots.language) spoken.language = displayLearnerLanguage(slots.language);
+      learner.current = { ...learner.current, ...spoken };
+      // Words accepted through the ae/oe/ue/ss fallback are shown in their German spelling.
+      moveOn(withSpelling(answer, outcome?.result === 'accepted' ? outcome.spelling : undefined), SUPPORT_OUTCOME[support.current], inserts);
+      return;
+    }
+
+    firstTryAll.current = false;
+    const missNumber = misses + 1;
+    if (assessment && missNumber === 1) {
+      support.current = moreSupport(support.current, 'retry');
+      setHint({ message: t('conversation.tryAgain'), answer, via });
+    } else {
+      const message = outcome?.result === 'near_miss' ? outcome.feedback : spec.feedback_no_match;
+      support.current = moreSupport(support.current, modelAnswer(message) ? 'model' : 'hint');
+      setHint({ message, answer, via });
+    }
+    setMisses(missNumber);
+  };
+
+  const skip = () => {
+    if (!currentTurn) return;
+    firstTryAll.current = false;
+    moveOn(modelAnswer(currentTurn.learner.feedback_no_match) ?? '…', 'skipped', []);
+  };
+
+  return (
+    <div className="space-y-5">
+      <ol className="space-y-3" aria-live="polite">
+        {entries.map((entry, i) =>
+          entry.kind === 'character' ? (
+            <li key={i} className="flex items-end gap-2">
+              <AudioButton audio={entry.audio} size="sm" label={`${speakerName(entry.speaker)}: ${entry.text}`} />
+              <div className="max-w-[80%] rounded-2xl rounded-es-md border border-border bg-card px-4 py-2.5 shadow-sm">
+                <p data-content="" className="text-xs font-semibold text-muted-foreground">{speakerName(entry.speaker)}</p>
+                <p data-content="" className="text-lg text-foreground">{entry.text}</p>
+              </div>
+            </li>
+          ) : (
+            <li key={i} className="flex justify-end">
+              <p
+                dir="auto"
+                className={cn(
+                  'max-w-[80%] rounded-2xl rounded-ee-md px-4 py-2.5 text-lg',
+                  entry.skipped ? 'border border-dashed border-primary/35 bg-primary/5 text-primary' : 'bg-primary text-white'
+                )}
+              >
+                <span className="sr-only">{t('conversation.you')} </span>
+                {entry.text}
+              </p>
+            </li>
+          )
+        )}
+      </ol>
+
+      {currentTurn && (
+        <div className="space-y-3 rounded-3xl border border-border/80 bg-card p-4 shadow-sm">
+          <p className="text-sm font-semibold text-muted-foreground">{t('conversation.yourTurn')}</p>
+          <AnswerInput key={`${entries.length}-${misses}`} inputId={inputId} contentId={contentId} allowSpeech allowTyping={allowTyping} onSubmit={submit} />
+          {hint && (
+            <>
+              <p className="text-sm text-muted-foreground">
+                {hint.via === 'speech' ? t('answer.youSaid') : t('answer.youWrote')}{' '}
+                <bdi dir="auto" className="font-medium text-foreground/80">“{hint.answer}”</bdi>
+              </p>
+              <Feedback tone="retry" message={hint.message}>
+                {misses >= missesBeforeSkip && (
+                  <button type="button" onClick={skip} className="mt-2 block text-sm font-semibold text-warning-ink underline underline-offset-2">
+                    {t('conversation.skipLine')}
+                  </button>
+                )}
+              </Feedback>
+            </>
+          )}
+        </div>
+      )}
+
+      {done && <Feedback tone="correct" message={successMessage} />}
+      {/* Scroll anchor. Its bottom margin keeps the newest line clear of the sticky CTA bar:
+          bar height (5.5rem) + spacing (2.5rem) + the device's bottom safe area. */}
+      <div ref={bottom} style={{ scrollMarginBottom: 'calc(8rem + env(safe-area-inset-bottom, 0px))' }} aria-hidden />
+    </div>
+  );
+};

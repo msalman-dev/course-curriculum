@@ -22,7 +22,9 @@ import { spawn, execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const APP = process.env.LANGUACINEMA_APP ?? '/home/mahmoud/Documents/In-Progress/LanguaCinema';
+// The live app when present; otherwise the pinned validator copy (demo/tools/pin_app_validator.sh).
+const LIVE_APP = '/home/mahmoud/Documents/In-Progress/LanguaCinema';
+const APP = process.env.LANGUACINEMA_APP ?? (fs.existsSync(LIVE_APP) ? LIVE_APP : path.join(ROOT, 'demo/vendor/languacinema-validator'));
 const MAP = JSON.parse(fs.readFileSync(process.env.TEST_IMPACT_MAP ?? path.join(ROOT, 'tools/test_impact.json'), 'utf8')); // env override: for testing the runner itself
 const args = process.argv.slice(2);
 const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : null);

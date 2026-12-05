@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Review decks",
+    "sharedTitle": "Shared decks",
+    "studyTitle": "Review"
+  },
+  "newDeck": "New deck",
+  "cardCount": "{count, plural, =0 {No cards} one {# card} other {# cards}}",
+  "learnedCount": "{count, plural, one {# learned} other {# learned}}",
+  "newCount": "{count, plural, one {# new} other {# new}}",
+  "pastDueCount": "{count, plural, one {# past due} other {# past due}}",
+  "dueCount": "{count, plural, one {# due} other {# due}}",
+  "reviewCount": "{count, plural, one {Review # card} other {Review # cards}}",
+  "noCards": "No cards yet",
+  "upToDate": "Up to date",
+  "badgeDefault": "Default",
+  "badgeShared": "Shared",
+  "loadFailed": "We couldn’t load your decks.",
+  "retry": "Try again",
+  "header": {
+    "title": "{language} review",
+    "titleFallback": "Review",
+    "subtitle": "Your words and sentences come back just before you’d forget them."
+  },
+  "tabs": {
+    "label": "Deck sections",
+    "review": "Decks",
+    "manage": "Manage",
+    "create": "Add a card",
+    "archive": "Archive"
+  },
+  "due": {
+    "eyebrow": "Ready for review",
+    "title": "{count, plural, one {# card is due} other {# cards are due}}",
+    "next": "{count, plural, one {Start with <n>{name}</n> · # card} other {Start with <n>{name}</n> · # cards}}",
+    "cta": "Review now",
+    "caughtUpTitle": "You’re all caught up",
+    "caughtUpBody": "Nothing is due right now. Add words from films, lessons or the word list, and they’ll show up here."
+  },
+  "empty": {
+    "title": "No decks yet",
+    "body": "A deck holds the words and sentences you want to remember. Create one, or save words while you watch and read.",
+    "cta": "Create a deck"
+  },
+  "manage": {
+    "hint": "Edit, share, export or archive your decks.",
+    "import": "Import a deck",
+    "study": "Review this deck",
+    "edit": "Edit deck",
+    "share": "Share deck",
+    "unshare": "Stop sharing deck",
+    "export": "Export deck",
+    "archive": "Archive deck"
+  },
+  "create": {
+    "title": "Your own flashcard",
+    "subtitle": "Write a question on the front and its answer on the back.",
+    "front": "Front",
+    "frontHint": "The question, e.g. a word in your language.",
+    "back": "Back",
+    "backHint": "The answer you want to remember.",
+    "deck": "Deck",
+    "submit": "Add card",
+    "created": "Card added.",
+    "failed": "We couldn’t add the card. Please try again.",
+    "needDeckTitle": "Create a deck first",
+    "needDeckBody": "Cards live in decks. Create one, then add your cards to it.",
+    "createDeck": "Create a deck"
+  },
+  "archive": {
+    "emptyTitle": "No archived decks",
+    "emptyBody": "Decks you archive from Manage rest here, out of your reviews, until you restore them.",
+    "restore": "Restore"
+  },
+  "form": {
+    "createTitle": "New deck",
+    "editTitle": "Edit deck",
+    "name": "Name",
+    "namePlaceholder": "e.g. Words from films",
+    "color": "Colour",
+    "default": "Default deck",
+    "defaultHint": "Words and sentences you save go here unless you pick another deck.",
+    "cancel": "Cancel",
+    "create": "Create deck",
+    "save": "Save"
+  },
+  "colors": {
+    "purple": "Purple",
+    "blue": "Blue",
+    "green": "Green",
+    "yellow": "Yellow",
+    "orange": "Orange",
+    "red": "Red",
+    "pink": "Pink",
+    "gray": "Grey",
+    "black": "Black"
+  },
+  "detail": {
+    "cards": "{count, plural, =0 {No cards} one {# card} other {# cards}}",
+    "bucketsLabel": "Cards by review state",
+    "bucket": {
+      "pastDue": "Past due",
+      "new": "New",
+      "caughtUp": "Caught up",
+      "learned": "Learned"
+    },
+    "dueHint": "A review takes the past-due cards first, then new ones. Pick a group to study just those cards.",
+    "bucketHint": {
+      "pastDue": "Cards whose review time has come.",
+      "new": "Cards you haven’t reviewed yet.",
+      "caughtUp": "Cards you reviewed recently that aren’t due yet. Reviewing them early is fine.",
+      "learned": "Cards you’ve known five times in a row."
+    },
+    "reviewDue": "{count, plural, one {Review # card} other {Review # cards}}",
+    "studyBucket": "{count, plural, =0 {No cards here} one {Study # card} other {Study # cards}}",
+    "nothingDue": "Nothing due",
+    "edit": "Edit",
+    "share": "Share",
+    "shared": "Shared",
+    "export": "Export"
+  },
+  "sidebar": {
+    "activity": "Your activity",
+    "activityDay": "{date}: {minutes, plural, =0 {no study} one {# minute} other {# minutes}}",
+    "streak": "{count, plural, =0 {No streak yet} one {#-day streak} other {#-day streak}}",
+    "dailyGoal": "{done} / {goal} min today",
+    "level": "Your level",
+    "levelOf": "Level {level}, {position} of {total}",
+    "leaderboard": "Leaderboard",
+    "period": {
+      "label": "Period",
+      "week": "Week",
+      "month": "Month",
+      "all": "All time"
+    },
+    "rank": "Rank {rank}",
+    "you": "You",
+    "activeDays": "{count, plural, one {# active day} other {# active days}}",
+    "xp": "{count, number} XP",
+    "noActivity": "No one has earned XP in this period yet.",
+    "joinBoard": "Finish a lesson or review to join the board."
+  },
+  "toast": {
+    "created": "Deck “{name}” created.",
+    "createFailed": "We couldn’t create the deck. Please try again.",
+    "updated": "Deck “{name}” saved.",
+    "updateFailed": "We couldn’t save the deck. Please try again.",
+    "archived": "Deck archived.",
+    "unarchived": "Deck restored.",
+    "archiveFailed": "We couldn’t archive the deck.",
+    "sharedOn": "Your deck is now shared with other learners.",
+    "sharedOff": "Your deck is no longer shared.",
+    "shareFailed": "We couldn’t change sharing.",
+    "exported": "Deck exported.",
+    "exportFailed": "We couldn’t export the deck.",
+    "imported": "{count, plural, one {Deck “{name}” imported with # card.} other {Deck “{name}” imported with # cards.}}",
+    "invalidJson": "That file isn’t a deck export.",
+    "importFailed": "We couldn’t import the deck.",
+    "cloned": "“{name}” is now in your decks.",
+    "cloneFailed": "We couldn’t copy the deck."
+  },
+  "shared": {
+    "title": "Shared decks",
+    "subtitle": "Decks other learners share. Look inside, then copy one into your own decks.",
+    "searchPlaceholder": "Search decks by name",
+    "languageFilter": "Language",
+    "allLanguages": "All languages",
+    "failed": "We couldn’t load shared decks.",
+    "retry": "Try again",
+    "emptyTitle": "No shared decks yet",
+    "emptyBody": "Share one of your decks from Manage and it will appear here for others.",
+    "emptyFilteredTitle": "No decks match",
+    "emptyFiltered": "Try another name or language.",
+    "clearFilters": "Clear filters",
+    "goToMyDecks": "Go to my decks",
+    "unknownUser": "a learner",
+    "by": "Shared by <n>{name}</n>",
+    "preview": "Look inside",
+    "yours": "Your deck",
+    "clone": "Copy",
+    "cloning": "Copying…",
+    "cloned": "Copied",
+    "close": "Close",
+    "previewFailed": "We couldn’t load this deck’s cards.",
+    "previewEmpty": "This deck has no cards yet.",
+    "previewMore": "{count, plural, one {…and # more card} other {…and # more cards}}",
+    "pagination": "Pages",
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {current} of {total}"
+  },
+  "study": {
+    "exit": "End review",
+    "progress": "Review progress",
+    "cardsLeft": "{count, plural, one {# left} other {# left}}",
+    "inARow": "{count, plural, one {# in a row} other {# in a row}}",
+    "error": {
+      "title": "We couldn’t load this review",
+      "body": "Check your connection and try again.",
+      "retry": "Try again"
+    },
+    "empty": {
+      "caughtUpTitle": "All caught up",
+      "caughtUpBody": "No card in this deck is due right now. Come back later, or practise every card anyway.",
+      "practiceAll": "Practise all cards",
+      "title": "No cards here",
+      "body": "This deck has no cards in this group. Save words and sentences to it, then come back."
+    },
+    "ask": {
+      "translate": "Say it in {language}",
+      "recognize": "Do you know this?",
+      "pronounce": "Say it out loud",
+      "reorder": "Put the words in order"
+    },
+    "inEnglish": "In English",
+    "answer": "Answer",
+    "typePlaceholder": "Type it in {language} (optional)",
+    "typeLabel": "Your answer in {language}",
+    "hint": "Show a hint",
+    "check": "Check",
+    "showAnswer": "Show answer",
+    "keys": {
+      "space": "Space"
+    },
+    "verdict": {
+      "correct": "Correct",
+      "notYet": "Not yet"
+    },
+    "youAnswered": "You answered:",
+    "plural": "Plural:",
+    "grade": {
+      "question": "How well did you know it?",
+      "hard": "Hard",
+      "good": "Good"
+    },
+    "interval": {
+      "minutes": "{count, plural, one {in # min} other {in # min}}",
+      "hours": "{count, plural, one {in # hour} other {in # hours}}",
+      "days": "{count, plural, one {in # day} other {in # days}}"
+    },
+    "audio": {
+      "listen": "Listen",
+      "stop": "Stop"
+    },
+    "speech": {
+      "start": "Answer by speaking",
+      "stop": "Stop listening",
+      "listening": "Listening…",
+      "tapToSay": "Tap the microphone and say it",
+      "failed": "We couldn’t hear you. Try again, or show the answer."
+    },
+    "reorder": {
+      "answerArea": "Your sentence",
+      "wordBank": "Words to use",
+      "reset": "Start over"
+    },
+    "summary": {
+      "title": "Review complete",
+      "reviewed": "{count, plural, one {You reviewed # card.} other {You reviewed # cards.}}",
+      "comingBack": "{count, plural, one {# card needed another try. It will keep coming back until it sticks.} other {# cards needed another try. They will keep coming back until they stick.}}",
+      "reviewNext": "{count, plural, one {Review <n>{name}</n> · # card} other {Review <n>{name}</n> · # cards}}",
+      "backToDecks": "Back to decks",
+      "backToLesson": "Back to the lesson"
+    }
+  }
+}

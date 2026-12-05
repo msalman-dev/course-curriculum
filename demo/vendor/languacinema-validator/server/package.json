@@ -1,0 +1,13 @@
+{
+  "name": "languacinema-validator-pinned",
+  "private": true,
+  "description": "Runs the pinned copy of the LanguaCinema content validator (demo/tools/pin_app_validator.sh) for the preview build and the quick checks. Versions match the app's server.",
+  "dependencies": {
+    "@languacinema/learning": "file:../packages/learning",
+    "joi": "18.0.1"
+  },
+  "devDependencies": {
+    "ts-node": "10.9.2",
+    "typescript": "5.9.2"
+  }
+}

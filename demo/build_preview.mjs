@@ -21,7 +21,10 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const APP = path.join(HERE, 'app');
-const LC = path.resolve(process.env.LANGUACINEMA_ROOT ?? '/home/mahmoud/Documents/In-Progress/LanguaCinema');
+// The live app when present; otherwise the pinned validator copy (demo/tools/pin_app_validator.sh),
+// e.g. in GitHub Actions or a fresh clone.
+const LIVE_APP = '/home/mahmoud/Documents/In-Progress/LanguaCinema';
+const LC = path.resolve(process.env.LANGUACINEMA_ROOT ?? (fs.existsSync(LIVE_APP) ? LIVE_APP : path.join(HERE, 'vendor/languacinema-validator')));
 // The web source the preview renders with: the pinned snapshot (demo/tools/pin_app_web.sh) when
 // present, otherwise the live app. The validator always runs from the live app's server.
 const PINNED = path.join(path.dirname(new URL(import.meta.url).pathname), 'vendor/languacinema-web');

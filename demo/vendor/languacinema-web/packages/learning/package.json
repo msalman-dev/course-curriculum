@@ -1,0 +1,104 @@
+{
+  "name": "@languacinema/learning",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Learning engine shared code: activity registry, content schemas, contracts, evaluation, language profiles and scheduling configuration (docs/plans/card-architecture/ARCHITECTURE.md). No React.",
+  "license": "UNLICENSED",
+  "main": "./dist/cjs/index.js",
+  "types": "./dist/cjs/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "require": "./dist/cjs/index.js",
+      "default": "./src/index.ts"
+    },
+    "./answer-pattern": {
+      "types": "./src/shared/answerPattern.ts",
+      "require": "./dist/cjs/shared/answerPattern.js",
+      "default": "./src/shared/answerPattern.ts"
+    },
+    "./content-language": {
+      "types": "./src/shared/contentLanguage.ts",
+      "require": "./dist/cjs/shared/contentLanguage.js",
+      "default": "./src/shared/contentLanguage.ts"
+    },
+    "./checkpoint-scoring": {
+      "types": "./src/shared/checkpointScoring.ts",
+      "require": "./dist/cjs/shared/checkpointScoring.js",
+      "default": "./src/shared/checkpointScoring.ts"
+    },
+    "./staged-lesson": {
+      "types": "./src/shared/stagedLesson.ts",
+      "require": "./dist/cjs/shared/stagedLesson.js",
+      "default": "./src/shared/stagedLesson.ts"
+    },
+    "./language-availability": {
+      "types": "./src/shared/languageAvailability.ts",
+      "require": "./dist/cjs/shared/languageAvailability.js",
+      "default": "./src/shared/languageAvailability.ts"
+    },
+    "./contracts": {
+      "types": "./src/contracts.ts",
+      "require": "./dist/cjs/contracts.js",
+      "default": "./src/contracts.ts"
+    },
+    "./registry": {
+      "types": "./src/registry/index.ts",
+      "require": "./dist/cjs/registry/index.js",
+      "default": "./src/registry/index.ts"
+    },
+    "./content": {
+      "types": "./src/content/index.ts",
+      "require": "./dist/cjs/content/index.js",
+      "default": "./src/content/index.ts"
+    },
+    "./evaluation": {
+      "types": "./src/evaluation/index.ts",
+      "require": "./dist/cjs/evaluation/index.js",
+      "default": "./src/evaluation/index.ts"
+    },
+    "./languages": {
+      "types": "./src/languages/index.ts",
+      "require": "./dist/cjs/languages/index.js",
+      "default": "./src/languages/index.ts"
+    },
+    "./scheduling": {
+      "types": "./src/scheduling/config.ts",
+      "require": "./dist/cjs/scheduling/config.js",
+      "default": "./src/scheduling/config.ts"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist",
+    "answer-pattern",
+    "content-language",
+    "checkpoint-scoring",
+    "staged-lesson",
+    "language-availability",
+    "contracts",
+    "registry",
+    "evaluation",
+    "languages",
+    "scheduling",
+    "content"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "rm -rf .test-dist && tsc -p tsconfig.test.json && node --test --test-concurrency=1 \".test-dist/**/*.test.js\"",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "20.19.11",
+    "eslint": "10.13.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.72.0"
+  }
+}

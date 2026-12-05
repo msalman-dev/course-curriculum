@@ -1,0 +1,331 @@
+{
+  "meta": {
+    "title": "Games",
+    "detailTitle": "{name} · Games",
+    "playTitle": "Playing {name}"
+  },
+  "catalog": {
+    "word-match": {
+      "title": "Word Match",
+      "description": "Match each word with its translation, picture, meaning or sound. Fast and accurate wins.",
+      "steps": [
+        { "title": "Pick a card", "description": "Tap a word in the first column." },
+        { "title": "Find its partner", "description": "Tap its translation, picture or meaning in the other column." },
+        { "title": "Clear the board", "description": "Match every pair. Mistakes cost points." }
+      ]
+    },
+    "speed-round": {
+      "title": "Speed Round",
+      "description": "60 seconds of true or false. Does the word match the picture or translation? Build a streak to multiply your points.",
+      "steps": [
+        { "title": "Read the pair", "description": "A word appears with a translation or picture." },
+        { "title": "True or false?", "description": "Tap ✓ if they match, ✗ if they don't, or use ← and →." },
+        { "title": "Keep the streak", "description": "Every 5 in a row raises your multiplier." }
+      ]
+    },
+    "memory-cards": {
+      "title": "Memory Cards",
+      "description": "Flip cards to find each word and its partner. Fewer flips, more points.",
+      "steps": [
+        { "title": "Flip two cards", "description": "Tap any two cards to turn them over." },
+        { "title": "Find pairs", "description": "A word and its translation or picture make a pair." },
+        { "title": "Clear the board", "description": "Match every pair with as few flips as you can." }
+      ]
+    },
+    "quick-translate": {
+      "title": "Quick Translate",
+      "description": "A word appears. Pick its meaning in your language before the clock runs down.",
+      "steps": [
+        { "title": "Read the word", "description": "A word appears on screen." },
+        { "title": "Pick the translation", "description": "Choose its meaning in your language." },
+        { "title": "Be quick", "description": "Faster answers score more." }
+      ]
+    },
+    "word-scramble": {
+      "title": "Word Scramble",
+      "description": "Unscramble the letters to spell the word. The hint shows its meaning.",
+      "steps": [
+        { "title": "See the hint", "description": "A translation or picture tells you the word." },
+        { "title": "Unscramble", "description": "Tap the letters in the right order, or type them." },
+        { "title": "Score", "description": "Solve without showing the answer for full points." }
+      ]
+    },
+    "spell-it": {
+      "title": "Spell It",
+      "description": "Hear a word and type it. Trains your ear and your spelling together.",
+      "steps": [
+        { "title": "Listen", "description": "Play the word, and slow it down if you need to." },
+        { "title": "Type it", "description": "Spell the word you heard." },
+        { "title": "Use hints wisely", "description": "Revealing a letter costs points." }
+      ]
+    },
+    "listen-and-choose": {
+      "title": "Listen & Choose",
+      "description": "Listen to a word and pick the one you heard.",
+      "steps": [
+        { "title": "Listen", "description": "The word plays automatically." },
+        { "title": "Choose", "description": "Pick the word you heard." },
+        { "title": "Score", "description": "Right first time scores full points." }
+      ]
+    },
+    "fill-the-scene": {
+      "title": "Fill the Scene",
+      "description": "A real line from a film or video plays with one word missing. Catch it.",
+      "steps": [
+        { "title": "Watch the line", "description": "The clip plays with one word blanked out." },
+        { "title": "Pick the word", "description": "Choose the missing word. Replay as often as you like." },
+        { "title": "See it whole", "description": "The full line and its meaning appear after you answer." }
+      ]
+    },
+    "sentence-master": {
+      "title": "Sentence Master",
+      "description": "Build, fix and transform sentences to master one grammar point at a time.",
+      "steps": [
+        { "title": "Pick a grammar point", "description": "Each topic practises one structure." },
+        { "title": "Build and fix", "description": "Order words, fill gaps, spot the mistake." },
+        { "title": "Learn the rule", "description": "Each answer shows why." }
+      ]
+    }
+  },
+  "skills": {
+    "recognise": { "title": "Recognise", "description": "Spot the right word fast" },
+    "recall": { "title": "Recall", "description": "Remember what words mean" },
+    "spell": { "title": "Spell", "description": "Write words correctly" },
+    "listen": { "title": "Listen", "description": "Catch words by ear" },
+    "grammar": { "title": "Grammar", "description": "Build correct sentences" },
+    "more": { "title": "More games", "description": "Other ways to practise" }
+  },
+  "modes": {
+    "word-translation": { "title": "Word → Translation", "short": "Translation", "description": "Match each word with its translation." },
+    "image-word": { "title": "Picture → Word", "short": "Picture", "description": "Match each picture with its word." },
+    "word-meaning": { "title": "Word → Meaning", "short": "Meaning", "description": "Match each word with what it means." },
+    "audio-word": { "title": "Audio → Word", "short": "Audio", "description": "Listen, then match the sound with its word." }
+  },
+  "units": {
+    "words": "{count, plural, one {# word} other {# words}}",
+    "grammar": "{count, plural, one {# question} other {# questions}}",
+    "scenes": "{count, plural, one {# line} other {# lines}}"
+  },
+  "sources": {
+    "mix": "Today's mix",
+    "mixDescription": "Your review words, your chapter and words you got wrong, topped up with words at your level.",
+    "review": "My review words",
+    "reviewDescription": "Words from your review decks.",
+    "course": "My chapter",
+    "courseNamed": "Chapter: {title}",
+    "courseDescription": "New words from the course chapter you're on.",
+    "films": "Words from films",
+    "filmsDescription": "Words from lines you practised in films and videos.",
+    "mixedScenes": "Mixed scenes",
+    "mixedScenesDescription": "Lines from films and videos you watched.",
+    "practice": "Practice",
+    "film": "Film",
+    "video": "Video"
+  },
+  "errors": {
+    "checkConnection": "Check your connection and try again.",
+    "gameNotFound": "Game not found",
+    "gameLoadFailed": "Couldn't load this game",
+    "pickFromList": "Pick a game from the list.",
+    "movedPickFromList": "It may have moved. Pick a game from the list."
+  },
+  "list": {
+    "title": "Games",
+    "subtitle": "Practise your own words in a few minutes",
+    "loadFailed": "Couldn't load games",
+    "loading": "Loading games",
+    "heroBadge": "Today's mix",
+    "heroTitle": "Your words, ready to play",
+    "heroBody": "Words from your review decks, your course chapter and films, plus the ones you missed last time, topped up with words at your level.",
+    "heroPlay": "Play Today's mix",
+    "heroIn": "in {game}",
+    "best": "Best {score}",
+    "accuracy": "{value}% accuracy",
+    "notPlayed": "Not played yet"
+  },
+  "detail": {
+    "allGames": "All games",
+    "backToGames": "Back to games",
+    "loading": "Loading game",
+    "play": "Play",
+    "matchMode": "Match mode",
+    "pickerWords": "Words to practise",
+    "pickerGrammar": "Grammar topics",
+    "pickerScenes": "Films & videos",
+    "sourcesFailed": "Couldn't load your word lists.",
+    "starterThemes": "Starter themes",
+    "watched": "Watched",
+    "bestAccuracyTitle": "Your best accuracy",
+    "emptyWordsTitle": "No words to practise yet",
+    "emptyWordsBody": "Save words to a review deck or start a course chapter, and they'll show up here.",
+    "emptyGrammarTitle": "No grammar topics yet",
+    "emptyGrammarBody": "Grammar topics for your language are on their way.",
+    "emptyScenesTitle": "No scenes to play yet",
+    "emptyScenesBody": "Watch a film or video in your language and its lines will show up here.",
+    "browseFilms": "Browse films",
+    "openReview": "Go to review",
+    "stats": "Your stats",
+    "noStats": "No plays yet. Your best score, time and accuracy will show up here.",
+    "gamesPlayed": "Games played",
+    "highScore": "High score",
+    "bestTime": "Best time",
+    "bestAccuracy": "Best accuracy",
+    "recent": "Recent plays",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "howToPlay": "How to play"
+  },
+  "play": {
+    "comingSoon": "{game} is coming soon",
+    "notPlayable": "This game isn't playable yet. Check back soon!",
+    "backToGame": "Back to game",
+    "backToGames": "Back to games"
+  },
+  "chrome": {
+    "closeGame": "Close game",
+    "progress": "Progress",
+    "progressCount": "{value} of {max}",
+    "score": "Score",
+    "perfect": "Perfect round! 🎉",
+    "perfectSub": "Every answer right first time.",
+    "great": "Great job! 🎉",
+    "greatSub": "Nicely done. Keep it up!",
+    "complete": "Round complete",
+    "completeSub": "Practice makes perfect. Try another round!",
+    "missedTitle": "Words to look at again",
+    "missedHint": "They come back first in Today's mix.",
+    "playAgain": "Play again",
+    "backToGame": "Back to game",
+    "gettingReady": "Getting your words ready…",
+    "roundFailed": "Couldn't load this round",
+    "notEnoughTitle": "Not enough words here yet",
+    "notEnoughBody": "This word list doesn't have enough words for this game. Pick another list on the game page.",
+    "inARow": "{count, plural, one {# in a row} other {# in a row}}",
+    "progressAria": "{label}: {value} of {max}",
+    "timeLeft": "Time left {time}",
+    "timePlayed": "Time {time}",
+    "scoreAria": "Score {score}",
+    "newBest": "New best!",
+    "bestSoFar": "Your best: {score}"
+  },
+  "shared": {
+    "correct": "Correct!",
+    "correctPoints": "Correct! +{points}",
+    "notQuite": "Not quite",
+    "continue": "Continue",
+    "next": "Next",
+    "finish": "Finish",
+    "check": "Check",
+    "clear": "Clear",
+    "replay": "Replay",
+    "slow": "Slow",
+    "playWord": "Play the word",
+    "listen": "Listen",
+    "timesUp": "Time's up!",
+    "words": "Words"
+  },
+  "wordMatch": {
+    "empty": "There aren't enough words with this kind of card in this list. Try another mode or word list.",
+    "matched": "Matched",
+    "tipAudio": "<b>Tip:</b> Tap a 🔊 card to hear it, then tap its word. On a keyboard, the arrow keys move between cards and Enter picks one.",
+    "tipImage": "<b>Tip:</b> Tap a picture, then tap the matching word. On a keyboard, the arrow keys move between cards and Enter picks one.",
+    "tipWords": "<b>Tip:</b> Tap a word, then its partner. A coloured line links each correct match. On a keyboard, the arrow keys move between cards and Enter picks one.",
+    "playSound": "Play sound",
+    "picture": "Picture {emoji}",
+    "play": "Play"
+  },
+  "speed": {
+    "time": "Time",
+    "tip": "<b>Tip:</b> Use <k>←</k> or <k>F</k> for false and <k>→</k> or <k>J</k> for true. Five in a row doubles your points.",
+    "won": "Lightning fast! ⚡",
+    "lost": "Time's up!",
+    "summary": "{correct} of {answered} right · best streak {best}",
+    "multiplier": "Multiplier ×{value}",
+    "readyTitle": "60 seconds. True or false?",
+    "readyBody": "Does the word match its translation or picture? Answer as many as you can.",
+    "start": "Start",
+    "matches": "matches",
+    "picture": "Picture",
+    "itWasTrue": "It was true",
+    "itWasFalse": "It was false",
+    "false": "False",
+    "true": "True",
+    "falseKeys": "← or F",
+    "trueKeys": "→ or J",
+    "secondsLeftAria": "{count, plural, one {# second left} other {# seconds left}}",
+    "secondsLeft": "seconds left"
+  },
+  "memory": {
+    "pairs": "Pairs",
+    "tip": "<b>Tip:</b> Remember where you saw each card. Fewer flips, more points. Arrow keys move between cards; Enter flips one.",
+    "instructions": "Find each word and its partner.",
+    "flips": "Flips: {count}",
+    "hiddenCard": "Hidden card"
+  },
+  "quick": {
+    "tip": "<b>Tip:</b> Faster answers score more. Keys 1–4 pick an answer.",
+    "instructions": "Choose the translation."
+  },
+  "scramble": {
+    "tip": "<b>Tip:</b> Tap the letters or just type them <icon></icon> Backspace takes one back.",
+    "spellFor": "Spell the word for",
+    "placeholder": "Tap or type the letters…",
+    "undo": "Undo",
+    "removeLast": "Remove last letter",
+    "revealed": "The word is <w>{word}</w>",
+    "fixIt": "Not quite. Fix it",
+    "showAnswer": "Show answer",
+    "takeBack": "Tap a placed letter to take it back."
+  },
+  "listen": {
+    "tip": "<b>Tip:</b> Use the snail to hear it slowly. Keys 1–4 pick, Enter continues.",
+    "instructions": "Listen and choose the word you hear.",
+    "listenAgain": "Listen again"
+  },
+  "spell": {
+    "tip": "<b>Tip:</b> Press <b>Enter</b> to check and to go on. Each revealed letter costs {cost} points.",
+    "won": "Spelled like a pro! 🎉",
+    "lost": "Round complete",
+    "summary": "{correct} of {total} spelled on the first try",
+    "instructions": "Listen and type the word you hear.",
+    "letters": "{count, plural, one {# letter} other {# letters}}",
+    "typeWord": "Type the word",
+    "placeholder": "Type what you hear…",
+    "oneMoreTry": "Not quite. One more try.",
+    "hint": "Hint:",
+    "revealTitle": "Reveal a letter (−{cost} points)",
+    "reveal": "Reveal a letter",
+    "revealShort": "Letter",
+    "theWordWas": "The word was"
+  },
+  "scene": {
+    "empty": "There are no lines to play from this film or video yet. Pick another source on the game page.",
+    "scenes": "Scenes",
+    "tip": "<b>Tip:</b> Press <b>1–4</b> to answer, <b>R</b> to replay, <b>S</b> to hear it slowly.",
+    "won": "Sharp ears! 🎬",
+    "lost": "Scene complete",
+    "summary": "{correct} of {total} lines filled in",
+    "unavailable": "Video unavailable. Answer from the text.",
+    "missingWord": "Missing word",
+    "nextScene": "Next scene",
+    "playClip": "Play clip"
+  },
+  "sentence": {
+    "empty": "This grammar topic has no questions yet. Pick another topic on the game page.",
+    "questions": "Questions",
+    "tip": "<b>Tip:</b> Read the rule after each answer. It's the fastest way to learn the pattern.",
+    "types": {
+      "order": "Build the sentence",
+      "transform": "Transform",
+      "blank": "Fill the blank",
+      "choice": "Choose",
+      "error": "Find the mistake"
+    },
+    "question": "Question",
+    "buildPlaceholder": "Tap words below to build the sentence…",
+    "allPlaced": "All words placed. Press Check.",
+    "tapIncorrect": "Tap the incorrect word.",
+    "correctSentence": "Correct sentence:",
+    "answer": "Answer:"
+  }
+}

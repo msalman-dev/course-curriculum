@@ -1,0 +1,11 @@
+{
+  "name": "@languacinema/learning",
+  "version": "0.1.0-pinned",
+  "private": true,
+  "description": "Pinned subset of the app's shared learning package: the two modules the content validator imports (demo/tools/pin_app_validator.sh).",
+  "exports": {
+    "./answer-pattern": "./src/shared/answerPattern.ts",
+    "./content-language": "./src/shared/contentLanguage.ts",
+    "./package.json": "./package.json"
+  }
+}

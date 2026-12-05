@@ -1,4 +1,5 @@
 app/node_modules/
 app/dist/
 app/src/generated/
-vendor/
+# Pinned app code is tracked (demo/tools/pin_app_web.sh, pin_app_validator.sh); its installed packages are not.
+vendor/**/node_modules/
