@@ -4,7 +4,7 @@
 # - Every pull request and push: the app's content validator, the proposed-contract checker and the
 #   answer tests through the app's matcher (tools/ci_validate.sh). This step decides pass or fail.
 # - Then the preview is built; download it from the run's "preview" artifact (demo/index.html).
-# - Pushes to master also publish it to GitHub Pages once the repository variable PREVIEW_PAGES is
+# - Pushes to master (and manual runs on master) also publish it to GitHub Pages once the repository variable PREVIEW_PAGES is
 #   "on" (Settings → Pages → Source: GitHub Actions; then Settings → Variables → PREVIEW_PAGES = on).
 #   The Pages site can be opened by anyone with its link.
 # No browser tests or screenshots run here (testing policy §0): the owner does the visual review.
@@ -67,16 +67,16 @@ jobs:
           if-no-files-found: warn
 
       - name: Prepare the Pages site
-        if: github.event_name == 'push' && vars.PREVIEW_PAGES == 'on'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && vars.PREVIEW_PAGES == 'on'
         run: mkdir -p site && cp demo/index.html site/index.html
 
       - uses: actions/upload-pages-artifact@v3
-        if: github.event_name == 'push' && vars.PREVIEW_PAGES == 'on'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && vars.PREVIEW_PAGES == 'on'
         with:
           path: site
 
   deploy:
-    if: github.event_name == 'push' && vars.PREVIEW_PAGES == 'on'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master' && vars.PREVIEW_PAGES == 'on'
     needs: check-and-build
     runs-on: ubuntu-latest
     permissions:
