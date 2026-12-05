@@ -1,0 +1,9 @@
+# A1-C03-L04 — Sharing Your Email Address
+
+Review transcription of the previously prepared experience design. **Not lc-lesson/0.2; not approved for runtime import.** Original downloadable packages remain the detailed source for authored prompts, translations, audio and feedback. This document records the intended sequence and decisions, not a replacement for the original package.
+
+Source: LanguaCinema-A1-C03-L04-Experience-v1.0.zip; owner-approved HTML. 22 activities. Fictional example.com/org addresses only, no sending or collection of real addresses.
+
+1. Opening. 2. Leo: I can send you the class notes. What's your email address? Mia: It's mia@example.com. Leo: Thanks! 3. Teach email address (عنوان البريد الإلكتروني). 4. Recall from Arabic. 5. Teach question. 6. Build question. 7. Teach @ = at. 8. Hear leo@ (vs leoa/lea@). 9. Teach . = dot. 10. Hear ana.li (vs anali/ana.il). 11. Read leo7@example.org: letter names, seven, at, example, dot, org; compare com/org. 12. Teach It's… / My email address is… 13. Audio choose correct contact from leo7@example.org, leo2@example.com, leo2@example.org (check original clip). 14. Fresh audio-only dictation. 15. Mia's practice address mia4@example.org; correct com to org in model. 16. Ask to check example.org. 17. Correct partner from example.org to example.com. 18. Get Eli's unknown address: ask, hear, transcribe, confirm (eli5@example.org). 19. Give and correct fictional address. 20. Dina transfer choice: dina8@example.com/dina3@example.org/dina8@example.org (check original clip). 21. Say address independently, model It's M-A-Y-A-two-at-example-dot-org. 22. Recap.
+
+Exact source answer/voice fixtures remain authoritative. LTR address isolation; reject missing punctuation/digits/wrong domain. Same hidden reply gap as L03. Do not add underscore/hyphen as core now. No writing email messages.
