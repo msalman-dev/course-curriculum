@@ -2,40 +2,43 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L04",
   "chapter_id": "A1-C03",
-  "position": 5,
+  "position": 8,
   "kind": "lesson",
   "title": "Sharing Your Email Address",
-  "learner_promise": "Learn to ask for an email address and give one.",
-  "micro_objective": "Ask What's your email address? and understand at and dot in a simple email address.",
-  "estimated_minutes": 8,
+  "learner_promise": "Ask for an email address and record and check it.",
+  "micro_objective": "asking for, giving, recording and checking fictional email addresses",
+  "estimated_minutes": 12,
   "support_range": [
     "S0",
     "S3"
   ],
   "target_language": {
     "core": [
+      "email address",
       "What's your email address?",
-      "What is your email address?",
-      "It's...",
       "at",
       "dot"
     ],
-    "exposure": []
+    "exposure": [
+      "My email address is …"
+    ]
   },
   "recycled_language": [
-    "What's your...?",
-    "It's...",
-    "And you?"
+    "alphabet",
+    "numbers",
+    "Is that …?",
+    "No, it's …",
+    "Yes, that's right."
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can ask for and give a simple email address.",
+    "ability": "You practised asking for, giving, recording and checking fictional email addresses.",
     "recap": [
-      "What's your email address?",
-      "at = @",
-      "dot = ."
+      "Ask for an email address.",
+      "Say at and dot.",
+      "Write and check an address."
     ],
-    "next_preview": "Next: put your personal details together.",
+    "next_preview": "Next: Giving Your Address.",
     "cta": "Continue"
   },
   "screens": [
@@ -47,63 +50,124 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 5",
       "title": "Sharing Your Email Address",
-      "subtitle": "Ask for an email address and give one.",
-      "image": {
-        "id": "a1-c03-l04-s01-hero",
-        "aspect": "3:2",
-        "brief": "Maya and Leo sharing contact details beside a laptop and smartphone in a friendly study setting, with no readable interface text. Use the approved Maya and Leo character references. No text in the image.",
-        "characters": [
-          "maya",
-          "leo"
-        ]
-      },
+      "subtitle": "Ask for an email address, write its symbols and check it before you share.",
       "features": [
-        "Ask for an email address",
-        "Understand at and dot",
-        "Give a practice email address"
-      ]
+        "Ask and give",
+        "Read at and dot",
+        "Listen and check"
+      ],
+      "image": null
     },
     {
-      "id": "A1-C03-L04-S02",
+      "id": "A1-C03-L04-S40",
       "type": "dialogue",
-      "activity_type": null,
+      "activity_type": "AT-16",
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Exchange an email",
-      "instruction": "Listen to Maya and Leo.",
+      "title": "After class",
+      "instruction": "Leo wants to share the class notes.",
       "lines": [
         {
-          "speaker": "maya",
-          "text": "What's your email address?",
+          "speaker": "leo",
+          "text": "I can send you the class notes.",
           "audio": {
-            "text": "What's your email address?",
-            "speaker": "maya"
-          },
-          "highlight": [
-            "What's your email address?"
-          ]
+            "text": "I can send you the class notes.",
+            "speaker": "leo"
+          }
         },
         {
           "speaker": "leo",
-          "text": "It's leo@study.com.",
+          "text": "What's your email address?",
           "audio": {
-            "text": "It's leo at study dot com.",
+            "text": "What's your email address?",
             "speaker": "leo"
-          },
-          "highlight": [
-            "leo@study.com"
-          ]
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "It's mia@example.com.",
+          "audio": {
+            "text": "It's M, I, A, at, example, dot com.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "leo"
+          }
         }
       ]
     },
     {
-      "id": "A1-C03-L04-S03",
+      "id": "A1-C03-L04-S41",
       "type": "language_card",
-      "activity_type": null,
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A useful phrase",
+      "target": {
+        "text": "email address",
+        "audio": {
+          "text": "email address",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "عنوان البريد الإلكتروني",
+      "example": {
+        "text": "mia@example.com",
+        "audio": {
+          "text": "M, I, A, at, example, dot com",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S42",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the phrase",
+      "prompt": "What is this in English?",
+      "accepted": [
+        "email address",
+        "e-mail address",
+        "an email address",
+        "an e-mail address"
+      ],
+      "near_misses": [
+        {
+          "pattern": "email",
+          "feedback": "Add address."
+        }
+      ],
+      "feedback_success": "Email address = عنوان البريد الإلكتروني.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "ما اسم هذا بالإنجليزية؟"
+        }
+      },
+      "cue": {
+        "text": "عنوان البريد الإلكتروني",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C03-L04-S43",
+      "type": "language_card",
+      "activity_type": "AT-02",
       "support_level": null,
       "scored": false,
       "critical": false,
@@ -113,123 +177,33 @@
         "text": "What's your email address?",
         "audio": {
           "text": "What's your email address?",
-          "speaker": "maya"
+          "speaker": "narrator"
         }
       },
-      "meaning": "Use this to ask for someone's email address.",
+      "meaning": "ما عنوان بريدك الإلكتروني؟",
       "example": {
         "text": "What is your email address?",
         "audio": {
           "text": "What is your email address?",
-          "speaker": "maya"
-        }
-      },
-      "note": "What's and What is have the same meaning."
-    },
-    {
-      "id": "A1-C03-L04-S04",
-      "type": "comparison",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Two useful email words",
-      "items": [
-        {
-          "label": "@",
-          "text": "at",
-          "audio": {
-            "text": "at",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": ".",
-          "text": "dot",
-          "audio": {
-            "text": "dot",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "leo@study.com = leo **at** study **dot** com"
-    },
-    {
-      "id": "A1-C03-L04-S05",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "label": "Give an email address",
-      "target": {
-        "text": "It's maya@study.com.",
-        "audio": {
-          "text": "It's maya at study dot com.",
-          "speaker": "maya"
-        }
-      },
-      "meaning": "Say at for @ and dot for the full stop.",
-      "example": {
-        "text": "maya@study.com",
-        "audio": {
-          "text": "maya at study dot com",
           "speaker": "narrator"
         }
       },
-      "note": "You can show the written address while you say it."
+      "note": "What's = What is."
     },
     {
-      "id": "A1-C03-L04-S06",
-      "type": "choice",
-      "activity_type": "AT-16",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "prompt": "Which email address do you hear?",
-      "stimulus": {
-        "audio": {
-          "text": "maya at study dot com",
-          "speaker": "maya"
-        }
-      },
-      "options": [
-        {
-          "text": "maya@study.com",
-          "correct": true,
-          "feedback": "Yes. **maya at study dot com** is **maya@study.com**."
-        },
-        {
-          "text": "maya.study@com",
-          "correct": false,
-          "feedback": "Listen for **at** before study: **maya@study.com**."
-        },
-        {
-          "text": "maya@studycom",
-          "correct": false,
-          "feedback": "Don't miss **dot**: **maya@study.com**."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null
-    },
-    {
-      "id": "A1-C03-L04-S07",
+      "id": "A1-C03-L04-S44",
       "type": "reorder",
       "activity_type": "AT-08",
-      "support_level": "S1",
+      "support_level": "S2",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "prompt": "Put the question in order.",
+      "prompt": "Ask your classmate for their email address.",
       "mode": "words",
       "items": [
-        "email",
-        "your",
         "address?",
+        "your",
+        "email",
         "What's"
       ],
       "correct_orders": [
@@ -240,180 +214,805 @@
           "address?"
         ]
       ],
-      "feedback_correct": "Yes. **What's your email address?**",
-      "feedback_incorrect": "Start with **What's your...** and try again."
-    },
-    {
-      "id": "A1-C03-L04-S08",
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "support_level": "S1",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Write the email",
-      "prompt": "Write: maya at study dot com.",
-      "support": {
-        "kind": "keywords",
-        "text": "maya · at · study · dot · com"
+      "audio": {
+        "text": "What's your email address?",
+        "speaker": "narrator"
       },
-      "secondary_text": null,
-      "accepted": [
-        "maya@study.com"
-      ],
-      "near_misses": [
-        {
-          "pattern": "maya@studycom",
-          "feedback": "Add the dot: **maya@study.com**."
-        },
-        {
-          "pattern": "mayastudy.com",
-          "feedback": "Add @: **maya@study.com**."
+      "feedback_correct": "Yes. Listen and say the complete question.",
+      "feedback_incorrect": "Start with What's.",
+      "localizations": {
+        "ar": {
+          "prompt": "كوّن سؤالًا عن عنوان البريد الإلكتروني."
         }
-      ],
-      "feedback_success": "Good. **maya at study dot com = maya@study.com**.",
-      "allow_retry": true,
-      "feedback_no_match": "Write **maya@study.com**."
+      }
     },
     {
-      "id": "A1-C03-L04-S09",
-      "type": "pronunciation",
-      "activity_type": "AT-26",
-      "support_level": "S1",
+      "id": "A1-C03-L04-S45",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Say at and dot",
-      "instruction": "Repeat the key email words.",
-      "model": {
-        "text": "at · dot",
+      "label": "The @ sign",
+      "target": {
+        "text": "at",
         "audio": {
-          "text": "at, dot",
+          "text": "at",
           "speaker": "narrator"
         }
       },
-      "focus": {
-        "kind": "email_symbols",
-        "marked_text": "**at** · **dot**"
-      },
-      "tip": "Keep both words short and clear.",
-      "record": true,
-      "accepted": [
-        "at dot"
-      ],
-      "feedback_clear": "Clear. Both words were easy to understand.",
-      "near_misses": [
-        {
-          "pattern": "at",
-          "feedback": "Add the second word: **at, dot**."
+      "meaning": "نطق الرمز @ في البريد الإلكتروني",
+      "example": {
+        "text": "mia@example.com",
+        "audio": {
+          "text": "M, I, A, at, example, dot com",
+          "speaker": "narrator"
         },
-        {
-          "pattern": "dot",
-          "feedback": "Start with **at**: **at, dot**."
-        }
-      ],
-      "feedback_no_match": "Say: **at, dot**."
+        "highlight": [
+          "@"
+        ]
+      },
+      "note": "Say at between the two parts."
     },
     {
-      "id": "A1-C03-L04-S10",
-      "type": "speaking",
-      "activity_type": "AT-28",
+      "id": "A1-C03-L04-S46",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which beginning do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "L, E, O, at",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "leo@",
+          "correct": true,
+          "feedback": "L-E-O-at: leo@."
+        },
+        {
+          "text": "leoa",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "lea@",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر البداية الصحيحة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S47",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "The dot",
+      "target": {
+        "text": "dot",
+        "audio": {
+          "text": "dot",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "نطق النقطة في البريد الإلكتروني",
+      "example": {
+        "text": "mia.lee",
+        "audio": {
+          "text": "M, I, A, dot, L, E, E",
+          "speaker": "narrator"
+        },
+        "highlight": [
+          "."
+        ]
+      },
+      "note": "Say dot whenever you see a dot in the address."
+    },
+    {
+      "id": "A1-C03-L04-S48",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to the beginning of an email. Which is correct?",
+      "stimulus": {
+        "audio": {
+          "text": "A, N, A, dot, L, I",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "anali",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "ana.li",
+          "correct": true,
+          "feedback": "A-N-A-dot-L-I: ana.li."
+        },
+        {
+          "text": "ana.il",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر بداية العنوان الصحيحة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S49",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Read the whole address",
+      "explanation": "Say the name or spell its letters. Read each digit separately. Say at and dot.",
+      "examples": [
+        {
+          "text": "leo7@example.org",
+          "audio": {
+            "text": "L, E, O seven, at, example, dot org",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "example.com",
+          "audio": {
+            "text": "example dot com",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "example.org",
+          "audio": {
+            "text": "example dot org",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "انطق الاسم أو تهجّ حروفه. انطق كل رقم على حدة، وقل at وdot."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S50",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Give your email address",
+      "target": {
+        "text": "It's …",
+        "audio": {
+          "text": "It's",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "عنوان بريدي الإلكتروني هو …",
+      "example": {
+        "text": "My email address is …",
+        "audio": {
+          "text": "My email address is",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Both are natural ways to give an address."
+    },
+    {
+      "id": "A1-C03-L04-S51",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to the email address. Which contact is correct?",
+      "stimulus": {
+        "audio": {
+          "text": "L, E, O two, at, example, dot org",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "leo7@example.org",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "leo2@example.com",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "leo2@example.org",
+          "correct": true,
+          "feedback": "The address is leo2@example.org."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر عنوان البريد الإلكتروني الصحيح."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S52",
+      "type": "text_input",
+      "activity_type": "AT-07",
       "support_level": "S2",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Ask for the email",
-      "situation": "You want Maya's email address.",
-      "partner": {
-        "audio": {
-          "text": "Hi.",
-          "speaker": "maya"
-        }
-      },
-      "prompt": "Ask the question.",
-      "support": {
-        "kind": "keywords",
-        "text": "what's · your · email · address"
-      },
-      "secondary_text": null,
+      "title": "Write a new address",
+      "prompt": "Listen to the spelling and type the email address.",
       "accepted": [
-        "What's your email address?",
-        "What is your email address?",
-        "What’s your email?",
-        "What is your email?"
+        "nora@example.com"
       ],
       "near_misses": [
         {
-          "pattern": "Your email address?",
-          "feedback": "Use the full question: **What's your email address?**"
+          "pattern": "nora@example.org",
+          "feedback": "Check the ending."
+        },
+        {
+          "pattern": "noraexample.com",
+          "feedback": "Remember @."
+        },
+        {
+          "pattern": "nora@examplecom",
+          "feedback": "Remember the dot."
         }
       ],
-      "feedback_success": "Good. You asked for an email address.",
-      "feedback_no_match": "Ask: **What's your email address?**",
+      "feedback_success": "You recorded the address.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
       "allow_retry": true,
-      "text_fallback": true
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى التهجئة واكتب عنوان البريد الإلكتروني."
+        }
+      },
+      "stimulus": {
+        "audio": {
+          "text": "N, O, R, A, at, example, dot com",
+          "speaker": "narrator"
+        }
+      }
     },
     {
-      "id": "A1-C03-L04-S11",
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "support_level": "S3",
+      "id": "A1-C03-L04-S53",
+      "type": "dialogue",
+      "activity_type": "AT-16",
+      "support_level": null,
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson",
-      "title": "Short conversation",
-      "situation": "You and Maya exchange practice email addresses.",
-      "goal": "Give an email address and ask Maya for hers.",
-      "phrase_bank": [
-        "It's...",
-        "And you?",
-        "What's your email address?"
+      "cta": "Continue",
+      "title": "Check the ending",
+      "instruction": "Mia's practice address is mia4@example.org. Leo reads the wrong ending.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Is that example dot com?",
+          "audio": {
+            "text": "Is that example dot com?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "No, it's example dot org.",
+          "audio": {
+            "text": "No, it's example dot org.",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Example dot org?",
+          "audio": {
+            "text": "Example dot org?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L04-S54",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask to check",
+      "prompt": "Your notes say example.org. Ask if the ending is correct.",
+      "accepted": [
+        "Is that (example.org|example dot org|example dot o r g|dot org)?"
       ],
+      "near_misses": [
+        {
+          "pattern": "example.org",
+          "feedback": "Ask with Is that …?"
+        }
+      ],
+      "feedback_success": "You checked the ending.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل للتأكد من نهاية العنوان."
+        }
+      },
+      "cue": {
+        "text": "example.org"
+      }
+    },
+    {
+      "id": "A1-C03-L04-S55",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct the mistake",
+      "prompt": "Your address ends in example.com. Your partner reads example.org. Correct them.",
+      "accepted": [
+        "No [(it's|it is)] (example.com|example dot com|example dot c o m|dot com).",
+        "(It's|It is) (example.com|example dot com|example dot c o m|dot com).",
+        "dot com.",
+        "example dot com."
+      ],
+      "near_misses": [
+        {
+          "pattern": "No.",
+          "feedback": "Give the correct ending."
+        },
+        {
+          "pattern": "Yes, that's right.",
+          "feedback": "Check your practice address."
+        },
+        {
+          "pattern": "example.com",
+          "feedback": "That's the correct ending. Say it with dot, or start with No, it's …"
+        }
+      ],
+      "feedback_success": "You corrected the ending.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "صحّح نهاية العنوان."
+        }
+      },
+      "cue": {
+        "text": "example.com"
+      },
+      "stimulus": {
+        "audio": {
+          "text": "Is that example dot org?",
+          "speaker": "mia"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S56",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Get Eli's email address",
+      "situation": "You want to share the class notes with Eli.",
+      "goal": "Ask, listen, record and check.",
       "turns": [
         {
-          "speaker": "maya",
-          "text": "What's your email address?",
+          "speaker": "eli",
+          "text": "Hi!",
           "audio": {
-            "text": "What's your email address?",
-            "speaker": "maya"
+            "text": "Hi!",
+            "speaker": "eli"
           }
         },
         {
           "learner": {
-            "move": "give email and ask back",
+            "move": "ask email",
             "required": true,
+            "instruction": "Ask Eli for his email address.",
             "accepted": [
-              "(It's|It is) {email}. And you?",
-              "My email address is {email}. And you?",
-              "(It's|It is) {email}. What's your email address?",
-              "My email address is {email}. What's your email address?"
+              "What's your email address?",
+              "What is your email address?",
+              "Can I have your email address [please]?"
             ],
             "near_misses": [
               {
-                "pattern": "(It's|It is) {email}.",
-                "feedback": "Good. Now ask Maya too: **It's maya@study.com. And you?**"
-              },
-              {
-                "pattern": "{email}. And you?",
-                "feedback": "Use a full answer: **It's maya@study.com. And you?**"
+                "pattern": "What's your address?",
+                "feedback": "Ask for an email address."
               }
             ],
-            "feedback_no_match": "Give a practice email and ask back: **It's maya@study.com. And you?**",
-            "branches": []
+            "feedback_no_match": "Ask for his email address.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "اسأل إيلي عن عنوان بريده الإلكتروني."
+              }
+            }
           }
         },
         {
-          "speaker": "maya",
-          "text": "It's maya@study.com.",
+          "speaker": "eli",
+          "text": "It's eli5@example.org.",
           "audio": {
-            "text": "It's maya at study dot com.",
-            "speaker": "maya"
+            "text": "It's E, L, I five, at, example, dot org.",
+            "speaker": "eli"
+          },
+          "audio_only": true,
+          "reveal": [
+            {
+              "card": "contact",
+              "field": "detail",
+              "value": "eli5@example.org"
+            }
+          ]
+        },
+        {
+          "learner": {
+            "move": "transcribe email",
+            "required": true,
+            "instruction": "Listen and write the email address.",
+            "accepted": [
+              "eli5@example.org"
+            ],
+            "near_misses": [
+              {
+                "pattern": "eli5@example.com",
+                "feedback": "Check the ending."
+              },
+              {
+                "pattern": "eli5example.org",
+                "feedback": "Remember the at sign."
+              },
+              {
+                "pattern": "eli5@exampleorg",
+                "feedback": "Remember the dot."
+              }
+            ],
+            "feedback_no_match": "Listen again. Check each letter, digit and symbol.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "استمع واكتب عنوان البريد الإلكتروني."
+              }
+            },
+            "transcribe": true
+          }
+        },
+        {
+          "learner": {
+            "move": "check ending",
+            "required": true,
+            "instruction": "Check the ending with Eli.",
+            "accepted": [
+              "Is that (example.org|example dot org|example dot o r g|dot org)?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "example.org",
+                "feedback": "Ask a question with Is that …?"
+              }
+            ],
+            "feedback_no_match": "Ask with Is that …? and the ending you wrote.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "تأكّد من نهاية العنوان مع إيلي."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "eli",
+          "text": "Yes, that's right. Thanks!",
+          "audio": {
+            "text": "Yes, that's right. Thanks!",
+            "speaker": "eli"
           }
         }
       ],
-      "feedback_success": "Great. You exchanged email addresses.",
+      "compact": true,
+      "information_board": {
+        "mode": "guided_order",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Eli's contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "Email address",
+                "meaning": "عنوان البريد الإلكتروني",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
       "text_fallback": true,
       "allow_retry": true
+    },
+    {
+      "id": "A1-C03-L04-S57",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give your practice address",
+      "situation": "Use the fictional email address on your card.",
+      "goal": "Give, correct and confirm the address.",
+      "turns": [
+        {
+          "speaker": "mia",
+          "text": "What's your email address?",
+          "audio": {
+            "text": "What's your email address?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "give email",
+            "required": true,
+            "instruction": "Give the practice address on your card.",
+            "accepted": [
+              "(It's|It is|My email address is) (nola3@example.com|nola three at example dot com|n o l a three at example dot com|nola3 at example dot com)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "It's nola3@example.org.",
+                "feedback": "Check the ending."
+              }
+            ],
+            "feedback_no_match": "Use It's … or My email address is … with the address on your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أعطِ العنوان التدريبي الموجود على بطاقتك."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Is that example dot org?",
+          "audio": {
+            "text": "Is that example dot org?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct ending",
+            "required": true,
+            "instruction": "Correct the ending.",
+            "accepted": [
+              "[No] [(it's|it is)] (example.com|example dot com|example dot c o m|dot com)."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Give the correct ending."
+              }
+            ],
+            "feedback_no_match": "Check the ending on your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "صحّح نهاية العنوان."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Example dot com?",
+          "audio": {
+            "text": "Example dot com?",
+            "speaker": "mia"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm email",
+            "required": true,
+            "instruction": "Confirm the correct ending.",
+            "accepted": [
+              "Yes, that's right.",
+              "That's right.",
+              "Yes.",
+              "Correct.",
+              "Yes, it is."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Check the ending again."
+              }
+            ],
+            "feedback_no_match": "Confirm the correct ending.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أكّد صحة النهاية."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "mia"
+          }
+        }
+      ],
+      "compact": true,
+      "information_board": {
+        "mode": "read_only",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Your practice contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "Email address",
+                "meaning": "عنوان البريد الإلكتروني",
+                "value": "nola3@example.com"
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C03-L04-S58",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to Dina's practice address. Choose where the notes go.",
+      "stimulus": {
+        "audio": {
+          "text": "D, I, N, A eight, at, example, dot org",
+          "speaker": "dina"
+        }
+      },
+      "options": [
+        {
+          "text": "dina8@example.com",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "dina3@example.org",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "dina8@example.org",
+          "correct": true,
+          "feedback": "Correct. No email has been sent."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر العنوان الصحيح لملاحظات الدرس."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S59",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say an address clearly",
+      "prompt": "Say the fictional address aloud or write the words you would say.",
+      "situation": "Practice address: maya2@example.org",
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I included all letters and digits.",
+        "I said at and dot.",
+        "I gave the correct ending."
+      ],
+      "model": {
+        "text": "It's M – A – Y – A – two – at – example – dot org.",
+        "audio": {
+          "text": "It's M, A, Y, A two, at, example, dot org.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare with the example. Practise again if you want.",
+      "localizations": {
+        "ar": {
+          "prompt": "انطق عنوان البريد الإلكتروني أو اكتب الكلمات.",
+          "checklist": [
+            "ذكرت كل الحروف والأرقام.",
+            "نطقت at وdot.",
+            "ذكرت النهاية الصحيحة."
+          ],
+          "feedback_done": "قارن إجابتك بالنموذج. تدرّب مرة أخرى إذا أردت."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L04-S60",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Share an email address",
+      "items": [
+        "What's your email address?",
+        "It's …",
+        "@ = at; . = dot",
+        "Is that …?",
+        "Yes, that's right. / No, it's …"
+      ]
     }
   ]
 }

@@ -1,0 +1,9 @@
+# A1-C03-L11 — Numbers up to 100
+
+Review transcription of the previously prepared experience design. **Not lc-lesson/0.2; not approved for runtime import.** Original downloadable packages remain the detailed source for authored prompts, translations, audio and feedback. This document records the intended sequence and decisions, not a replacement for the original package.
+
+Source: LanguaCinema-A1-C03-L11-Experience-v1.zip. The original source title Numbers in Everyday Life was explicitly renamed by the owner to Numbers up to 100; L12 owns application. Retain the existing pedagogical design, not the obsolete title. Numbers 0–20 recycled; new base forms thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred (a hundred recognition). Ticket desk provides light context, not a promise to cover all everyday applications.
+
+1. Opening. 2. Ticket desk dialogue. 3. Hear thirteen/thirty, fourteen/forty. 4. Audio thirty, fourteen: 30·14 vs 13·14 or 30·40. 5. Combine tens + units: twenty-one, thirty-seven, forty-eight. 6. Identify forty-six: 46/44/36. 7. Teach fifty/sixty/seventy. 8. Hear fifty: 15/50/60. 9. Hear seventy, sixty: 70·60 vs 17·60 or 70·16. 10. Teach eighty/ninety/one hundred/a hundred. 11. Hear eighty, ninety: 80·19/18·90/80·90. 12. Ticket 72: twenty-seven/seventy-two/seventy-seven. 13. Write 43 in English words. 14. Count 98,99,? → one hundred. 15. Hear and write a ticket number in digits. 16. Ticket 47; Alex says seventy-four; correct No, forty-seven. 17. Ticket 68; Alex says eighty-six; ungraded correction model No, sixty-eight. 18. Recap.
+
+Teach numbers generatively, not 80 isolated words. Keep pronunciation guidance qualified (stress in isolated contrasts, actual sentence stress varies). No age, price or phone-number objectives. Update opening and recap to new title, preserving stable IDs.

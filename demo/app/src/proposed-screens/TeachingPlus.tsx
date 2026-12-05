@@ -20,6 +20,7 @@ export type LanguageCardPlusScreen = LanguageCardScreen & {
   target: LanguageCardScreen['target'] & { highlight?: string[] };
   example: (NonNullable<LanguageCardScreen['example']> & { highlight?: string[] }) | null;
   facts?: Fact[];
+  name_example?: { parts: string[]; marked: number[] };
 };
 export type PhraseSetPlusScreen = Omit<PhraseSetScreen, 'phrases'> & {
   lead_first?: boolean;
@@ -43,12 +44,13 @@ export const LanguageCardPlus: React.FC<{ screen: LanguageCardPlusScreen }> = ({
   <div className="space-y-5">
     {screen.label && <Eyebrow>{screen.label}</Eyebrow>}
     {screen.facts?.length ? <FactTiles facts={screen.facts} /> : null}
+    {screen.name_example && <Card className="flex flex-wrap justify-center gap-2 py-4" ><span className="sr-only">Example name</span>{screen.name_example.parts.map((part,i)=><span key={i} className={'text-2xl font-bold px-2 py-1 rounded-lg '+(screen.name_example!.marked.includes(i)?'bg-primary/15 text-primary underline decoration-2 underline-offset-4':'text-muted-foreground')}>{part}</span>)}</Card>}
     <Card className="flex flex-col items-center gap-4 py-8 text-center">
       <LessonImage image={screen.image} className="mb-2" />
       <p data-content="" className={screen.facts?.length ? 'text-4xl font-extrabold leading-snug tracking-tight text-foreground' : 'text-5xl font-extrabold tracking-tight text-foreground'}>
         {screen.facts?.length ? <MarkedSentence text={screen.target.text} facts={screen.facts} /> : <Marked text={screen.target.text} highlight={screen.target.highlight} />}
       </p>
-      <AudioButton audio={screen.target.audio} size="lg" showSlow label={screen.target.text} />
+      <AudioButton audio={screen.target.audio} size="lg" showSlow={!screen.name_example} label={screen.target.text} />
       <p dir="auto" className="max-w-sm text-lg text-muted-foreground">
         <RichText text={screen.meaning} />
       </p>

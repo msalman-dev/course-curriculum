@@ -19,6 +19,7 @@ import fs from 'fs';
 import os from 'os';
 import path from 'path';
 import { createRequire } from 'module';
+import { formMatches } from './form_matching';
 import { shortAnswerGuard } from './short_answer_guard';
 import { checkProposed, stripProposed } from './proposed_lc_extensions';
 
@@ -56,6 +57,7 @@ const appText = formatReport(report, tmp);
 // Answer tests through the real matcher.
 let testsRun = 0;
 let guardRun = 0;
+let formRun = 0;
 if (testsPath) {
   const tests = JSON.parse(fs.readFileSync(testsPath, 'utf8')) as Record<string, { accept?: string[]; near?: string[]; none?: string[]; feedback?: Record<string, string>; guard_reject?: string[]; guard_pass?: string[] }>;
   const screens = new Map<string, Rec>();
@@ -66,6 +68,14 @@ if (testsPath) {
     const s = screens.get(id);
     if (!s) {
       problems.push(`tests: no screen ${id}`);
+      continue;
+    }
+    if (s.type === 'form_completion') {
+      const field=s.fields?.find((f:Rec)=>f.id===turnIdx);
+      if(!field){problems.push('tests: missing form field '+key);continue;}
+      for(const a of spec.accept??[]){formRun++;if(!formMatches(field.kind,a,field.answer))problems.push('form tests: '+key+' should accept '+JSON.stringify(a));}
+      for(const a of spec.none??[]){formRun++;if(formMatches(field.kind,a,field.answer))problems.push('form tests: '+key+' should reject '+JSON.stringify(a));}
+      if(spec.near?.length)problems.push('form tests: near not supported; use none');
       continue;
     }
     const answerSpec = turnIdx !== undefined ? s.turns[Number(turnIdx)]?.learner : s;
@@ -103,7 +113,7 @@ if (testsPath) {
 
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(appText.replace(new RegExp(tmp.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '/?', 'g'), ''));
-console.log(`\nProposed screens/fields checked here: ${proposedCount}; answer tests run (app matcher): ${testsRun}; preview guard tests: ${guardRun}`);
+console.log(`\nProposed screens/fields checked here: ${proposedCount}; answer tests run (app matcher): ${testsRun}; preview guard tests: ${guardRun}; form field tests: ${formRun}`);
 for (const p of problems) console.log('error  ', p);
 console.log(problems.length ? `\n${problems.length} problems in proposed screens/tests` : '\nProposed screens and answer tests: clean');
 process.exit(problems.length || report.issues.some((i: Rec) => i.level === 'error') ? 1 : 0);

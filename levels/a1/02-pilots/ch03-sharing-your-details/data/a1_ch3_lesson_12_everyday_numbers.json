@@ -1,0 +1,506 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C03-L12",
+  "chapter_id": "A1-C03",
+  "position": 4,
+  "kind": "lesson",
+  "title": "Numbers in Everyday Life",
+  "learner_promise": "Use numbers to find the right bus, check a price and find your class.",
+  "micro_objective": "Using familiar numbers in three simple everyday situations",
+  "estimated_minutes": 8,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "Is this bus number …?",
+      "How much is it?",
+      "Which room?"
+    ],
+    "exposure": [
+      "bus",
+      "bag",
+      "pounds",
+      "room",
+      "You're welcome."
+    ]
+  },
+  "recycled_language": [
+    "numbers 0–100",
+    "Yes, it is.",
+    "Thanks."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised using familiar numbers in three simple everyday situations.",
+    "recap": [
+      "Check a bus number.",
+      "Ask about a price.",
+      "Find the right room."
+    ],
+    "next_preview": "Next: Talking About Your Age.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C03-L12-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "title": "Numbers in Everyday Life",
+      "subtitle": "Use numbers to find the right bus, check a price and find your class.",
+      "features": [
+        "Find the right bus",
+        "Check a price",
+        "Find your class"
+      ],
+      "image": null
+    },
+    {
+      "id": "A1-C03-L12-S02",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the bus stop",
+      "explanation": "Bus = حافلة. Ask to check the bus number.",
+      "examples": [
+        {
+          "text": "Is this bus number thirty-two?",
+          "audio": {
+            "text": "Is this bus number thirty-two?",
+            "speaker": "maya"
+          },
+          "label": "هل هذه الحافلة رقم ٣٢؟"
+        },
+        {
+          "text": "Yes, it is.",
+          "audio": {
+            "text": "Yes, it is.",
+            "speaker": "leo"
+          },
+          "label": "نعم."
+        },
+        {
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "maya"
+          },
+          "label": "شكرًا!"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "اسأل للتأكد من رقم الحافلة."
+        }
+      },
+      "layout": "conversation"
+    },
+    {
+      "id": "A1-C03-L12-S03",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Your bus: 46. Listen. Is this your bus?",
+      "stimulus": {
+        "audio": {
+          "text": "This is bus sixty-four.",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "Yes.",
+          "correct": false,
+          "feedback": "You need bus 46. You heard 64."
+        },
+        {
+          "text": "No.",
+          "correct": true,
+          "feedback": "Right. This is bus 64, not 46."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "حافلتك رقم ٤٦. استمع. هل هذه حافلتك؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S04",
+      "type": "reply_choice",
+      "activity_type": "AT-13",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check before you get on",
+      "context": "Your bus: 46. Bus = حافلة.",
+      "turn": {
+        "speaker": "leo",
+        "text": "Hi!",
+        "audio": {
+          "text": "Hi!",
+          "speaker": "leo"
+        }
+      },
+      "prompt": "Ask Leo to check the number.",
+      "options": [
+        {
+          "text": "Is this bus number forty-six?",
+          "correct": true,
+          "feedback": "You checked the number of your bus.",
+          "reply": {
+            "speaker": "leo",
+            "text": "Yes, it is.",
+            "audio": {
+              "text": "Yes, it is.",
+              "speaker": "leo"
+            }
+          }
+        },
+        {
+          "text": "Is this bus number sixty-four?",
+          "correct": false,
+          "feedback": "Your bus is 46, not 64.",
+          "reply": {
+            "speaker": "leo",
+            "text": "No, it isn't.",
+            "audio": {
+              "text": "No, it isn't.",
+              "speaker": "leo"
+            }
+          }
+        },
+        {
+          "text": "What's your name?",
+          "correct": false,
+          "feedback": "Ask about the bus number."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل ليو للتأكد من رقم الحافلة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "In a shop",
+      "explanation": "Bag = حقيبة. Pounds = جنيهات إسترلينية. £ is the symbol for pounds.",
+      "examples": [
+        {
+          "text": "How much is it?",
+          "audio": {
+            "text": "How much is it?",
+            "speaker": "maya"
+          },
+          "label": "كم سعرها؟"
+        },
+        {
+          "text": "It's twenty-four pounds.",
+          "audio": {
+            "text": "It's twenty-four pounds.",
+            "speaker": "alex"
+          },
+          "label": "سعرها أربعة وعشرون جنيهًا."
+        },
+        {
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "maya"
+          },
+          "label": "شكرًا!"
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "اسأل عن سعر الحقيبة."
+        }
+      },
+      "layout": "conversation"
+    },
+    {
+      "id": "A1-C03-L12-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "You have £30. Listen. Can you buy the bag (حقيبة)?",
+      "stimulus": {
+        "audio": {
+          "text": "It's forty-two pounds.",
+          "speaker": "alex"
+        }
+      },
+      "options": [
+        {
+          "text": "Yes.",
+          "correct": false,
+          "feedback": "The bag costs £42. You have £30."
+        },
+        {
+          "text": "No.",
+          "correct": true,
+          "feedback": "Right. £42 is more than £30. Look at another bag."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "معك ٣٠ جنيهًا إسترلينيًا. هل تكفي لشراء الحقيبة؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S07",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about the other bag",
+      "situation": "Another bag (حقيبة) has no price label. You have £30.",
+      "goal": "Ask Alex the price, then thank him.",
+      "phrase_bank": [
+        "How much is it?",
+        "Thank you."
+      ],
+      "turns": [
+        {
+          "speaker": "alex",
+          "text": "Hello!",
+          "audio": {
+            "text": "Hello!",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask the price",
+            "required": true,
+            "instruction": "Ask the price.",
+            "accepted": [
+              "How much is it?",
+              "How much is this bag?",
+              "How much?",
+              "How much is that?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How many?",
+                "feedback": "Use How much for a price."
+              },
+              {
+                "pattern": "How much are it?",
+                "feedback": "Use is: How much is it?"
+              }
+            ],
+            "feedback_no_match": "Ask about the price: How much is it?",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "It's twenty-eight pounds.",
+          "audio": {
+            "text": "It's twenty-eight pounds.",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "thank Alex",
+            "required": true,
+            "instruction": "Thank Alex.",
+            "accepted": [
+              "Thanks.",
+              "Thank you.",
+              "Thanks a lot."
+            ],
+            "near_misses": [
+              {
+                "pattern": "Thank.",
+                "feedback": "Say Thanks or Thank you."
+              }
+            ],
+            "feedback_no_match": "Say Thank you.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "You're welcome.",
+          "audio": {
+            "text": "You're welcome.",
+            "speaker": "alex"
+          }
+        }
+      ],
+      "feedback_success": "You've practised asking a price.",
+      "text_fallback": true,
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "situation": "حقيبة أخرى بلا بطاقة سعر. معك ٣٠ جنيهًا إسترلينيًا.",
+          "goal": "اسأل أليكس عن السعر ثم اشكره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S08",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Find the class",
+      "explanation": "Room = غرفة / قاعة. Ask which room.",
+      "examples": [
+        {
+          "text": "Which room?",
+          "audio": {
+            "text": "Which room?",
+            "speaker": "mia"
+          },
+          "label": "أي قاعة؟"
+        },
+        {
+          "text": "Room forty-five.",
+          "audio": {
+            "text": "Room forty-five.",
+            "speaker": "leo"
+          },
+          "label": "القاعة رقم ٤٥."
+        },
+        {
+          "text": "Thanks.",
+          "audio": {
+            "text": "Thanks.",
+            "speaker": "mia"
+          },
+          "label": "شكرًا."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "اسأل عن رقم القاعة."
+        }
+      },
+      "layout": "conversation"
+    },
+    {
+      "id": "A1-C03-L12-S09",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which room do you need?",
+      "stimulus": {
+        "text": "Mia: Hi! Room fifty-eight. See you!"
+      },
+      "options": [
+        {
+          "text": "Room 85",
+          "correct": false,
+          "feedback": "That's eighty-five, not fifty-eight."
+        },
+        {
+          "text": "Room 58",
+          "correct": true,
+          "feedback": "Right. Your class is in Room 58."
+        },
+        {
+          "text": "Room 18",
+          "correct": false,
+          "feedback": "Eighteen is 18. Read fifty-eight again."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "اقرأ الرسالة. إلى أي قاعة تحتاج أن تذهب؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S10",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Tell Leo the details",
+      "prompt": "Say the three numbers in English, or type the English words in a short message.",
+      "situation": "Bus (حافلة): 46\nBag (حقيبة): £28\nRoom (قاعة): 58",
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave the bus number.",
+        "I gave the price of the bag.",
+        "I gave the room number.",
+        "If I typed, I used English number words."
+      ],
+      "model": {
+        "text": "Bus forty-six. The bag is twenty-eight pounds. Room fifty-eight.",
+        "audio": {
+          "text": "Bus forty-six. The bag is twenty-eight pounds. Room fifty-eight.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare your answer with the example. Try again if you need to.",
+      "localizations": {
+        "ar": {
+          "prompt": "انطق الأعداد الثلاثة بالإنجليزية أو اكتبها بالحروف الإنجليزية في رسالة قصيرة.",
+          "checklist": [
+            "ذكرت رقم الحافلة.",
+            "ذكرت سعر الحقيبة.",
+            "ذكرت رقم القاعة.",
+            "إذا كتبت إجابتي، استخدمت كلمات الأعداد الإنجليزية."
+          ],
+          "feedback_done": "قارن إجابتك بالمثال. حاول مرة أخرى عند الحاجة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L12-S11",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Everyday numbers",
+      "items": [
+        "Check a bus number.",
+        "Ask about a price.",
+        "Find the right room."
+      ]
+    }
+  ]
+}

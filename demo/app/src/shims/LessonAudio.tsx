@@ -21,7 +21,7 @@ export const setAudioClips = (map: Record<string, string>): void => {
 };
 
 // Rough voice families for the course cast, so browser voices keep characters apart.
-const FEMALE = new Set(['maya', 'mia', 'nora', 'jordan', 'priya', 'amina', 'narrator', 'nina', 'lena', 'sara', 'clara', 'dalia']);
+const FEMALE = new Set(['maya', 'mia', 'nora', 'jordan', 'priya', 'amina', 'narrator', 'nina', 'lena', 'sara', 'clara', 'dalia', 'dina']);
 const FEMALE_VOICE = /female|libby|sonia|hazel|susan|zira|samantha|karen|moira|tessa|fiona|serena|victoria|kate|emily|natasha|ava|clara/i;
 const MALE_VOICE = /\bmale|ryan|george|daniel|david|mark|fred|oliver|thomas|arthur|rishi|aaron|connor|liam|andrew|mitchell/i;
 

@@ -2,7 +2,7 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L06",
   "chapter_id": "A1-C03",
-  "position": 7,
+  "position": 12,
   "kind": "checkpoint",
   "title": "Checkpoint: Sharing Your Details",
   "learner_promise": "Show that you can use numbers and exchange basic personal details.",
@@ -226,8 +226,7 @@
       "cta": "Start conversation",
       "title": "Conversation checkpoint",
       "scenario_id": "A1-C03-AI-02",
-      "useful_language": [],
-      "body": "Use this invented practice profile: Adam; age 30; email adam@example.com; phone 082 316 750. "
+      "useful_language": []
     },
     {
       "id": "A1-C03-L06-S07",
@@ -293,7 +292,12 @@
               "[(Hi|Hello)] (I’m|I am|My name is|My name’s) Adam.",
               "Adam."
             ],
-            "near_misses": [],
+            "near_misses": [
+              {
+                "pattern": "I'm Adam name.",
+                "feedback": "Use the practice profile: I'm Adam."
+              }
+            ],
             "feedback_no_match": "Use the displayed practice profile: I’m Adam."
           }
         },
@@ -314,7 +318,12 @@
               "[(It’s|It is|My email address is|My email is)] adam@example.com.",
               "[(It’s|It is|My email address is|My email is)] adam at example dot com."
             ],
-            "near_misses": [],
+            "near_misses": [
+              {
+                "pattern": "adam at example dot org",
+                "feedback": "Check the ending in your practice profile."
+              }
+            ],
             "feedback_no_match": "Use the displayed practice profile: It’s adam at example dot com."
           }
         },
@@ -335,7 +344,12 @@
               "(I’m|I am) (30|thirty) [years old].",
               "(30|thirty)."
             ],
-            "near_misses": [],
+            "near_misses": [
+              {
+                "pattern": "I have thirty.",
+                "feedback": "Use I'm for age."
+              }
+            ],
             "feedback_no_match": "Use the displayed practice profile: I’m thirty."
           }
         },
@@ -355,7 +369,12 @@
             "accepted": [
               "[(It’s|It is|My phone number is|My number is)] (082316750|082 316 750|0 8 2 3 1 6 7 5 0|zero eight two three one six seven five zero|oh eight two three one six seven five oh)."
             ],
-            "near_misses": [],
+            "near_misses": [
+              {
+                "pattern": "82316750",
+                "feedback": "Keep the first zero in the practice number."
+              }
+            ],
             "feedback_no_match": "Use the displayed practice profile: It’s 082 316 750."
           }
         },
@@ -375,7 +394,12 @@
             "accepted": [
               "No [(it’s|it is|my phone number is)] (082316750|082 316 750|0 8 2 3 1 6 7 5 0|zero eight two three one six seven five zero|oh eight two three one six seven five oh)."
             ],
-            "near_misses": [],
+            "near_misses": [
+              {
+                "pattern": "Yes, that's right.",
+                "feedback": "Check the final digits and correct Leo."
+              }
+            ],
             "feedback_no_match": "Use the displayed practice profile: No, it’s 082 316 750."
           }
         },
@@ -383,7 +407,10 @@
           "speaker": "leo",
           "move": "request learner question",
           "text": "Good, Adam.",
-          "audio": null
+          "audio": {
+            "text": "Good, Adam.",
+            "speaker": "leo"
+          }
         },
         {
           "learner": {
@@ -437,10 +464,10 @@
         "asking Leo for his email address"
       ],
       "can_do_rubric": {
-        "3": "all required turns matched with no support beyond replay",
-        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "0": "one or more required turns never matched",
         "1": "all required turns matched only after a frame or model (step 4–5)",
-        "0": "one or more required turns never matched"
+        "2": "all required turns matched; highest support step used ≤ 3 (keyword)",
+        "3": "all required turns matched with no support beyond replay"
       },
       "feedback_examples": {
         "strength": [
@@ -550,7 +577,7 @@
           "trigger": {
             "learner_move": "give email"
           },
-          "focus_card": "It's adam@mail.com.",
+          "focus_card": "It's adam@example.com.",
           "retry": "part",
           "cta": "Try that part again"
         },
