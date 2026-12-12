@@ -83,3 +83,6 @@ Then redesign L06 checkpoint to assess integrated chapter can-do (not isolated n
 
 ## 7. Earlier pending work — not today's scope
 Chapter 1 accepted snapshot is frozen. Chapter 2 still has pending focused revision/acceptance and checkpoint work: location questions (singular into L03, plural into L08) were moved in a focused revision per AGENTS, awaiting owner acceptance/new Batch A v1.2 and Batch B v1.1 snapshots; L10/L11 manual acceptance, real-device keyboard check for L13, L05 checkpoint and chapter regression remain pending as documented in live WORK_QUEUE. Do not silently change them while finishing Chapter 3. Final artwork, production voices, learner tests and main app integration remain separate. Optional vocabulary explorer is a future feature, not a core lesson vocabulary dump.
+
+## 12 December follow-up — L09
+Final educational/native source review: `00-project/imports/2026-12-05-a1-c03-experience-designs/L09-final-review.md`. Retained all 17 screens; restored the approved optional Arabic note on S07 only (v1.1.1 review candidate). Latest verified pre-edit CI run 47816919833 passed L09 validation and C03 matcher/form tests; three C02 report-only snapshot failures remain. Owner playthrough and fresh CI for the tiny content edit are the remaining acceptance gates. No merge/deployment. L05 is next after L09 review.
