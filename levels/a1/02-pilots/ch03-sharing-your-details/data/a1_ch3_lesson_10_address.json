@@ -1,0 +1,1033 @@
+{
+  "schema_version": "lc-lesson/0.2",
+  "id": "A1-C03-L10",
+  "chapter_id": "A1-C03",
+  "position": 9,
+  "kind": "lesson",
+  "title": "Giving Your Address",
+  "learner_promise": "Ask for, understand and check a simple address.",
+  "micro_objective": "asking for, giving, recording and checking a fictional street address",
+  "estimated_minutes": 12,
+  "support_range": [
+    "S0",
+    "S3"
+  ],
+  "target_language": {
+    "core": [
+      "address",
+      "house number",
+      "street name",
+      "What's your address?"
+    ],
+    "exposure": [
+      "My address is …",
+      "Where do you live?"
+    ]
+  },
+  "recycled_language": [
+    "city",
+    "numbers 0–100",
+    "It's …",
+    "Is that …?",
+    "No, it's …",
+    "Yes, that's right."
+  ],
+  "completion": {
+    "title": "Nice work!",
+    "ability": "You practised asking for, giving, recording and checking a fictional street address.",
+    "recap": [
+      "Ask for an address.",
+      "Understand a house number and street.",
+      "Check and correct an address."
+    ],
+    "next_preview": "Next: Completing a Personal Information Form.",
+    "cta": "Continue"
+  },
+  "screens": [
+    {
+      "id": "A1-C03-L10-S01",
+      "type": "lesson_opening",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Start",
+      "title": "Giving Your Address",
+      "subtitle": "Ask for, understand and check a simple practice address.",
+      "features": [
+        "Ask for an address",
+        "Understand house and street",
+        "Check and correct"
+      ],
+      "image": null
+    },
+    {
+      "id": "A1-C03-L10-S02",
+      "type": "dialogue",
+      "activity_type": "AT-16",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Class notes for Maya",
+      "instruction": "In our fictional practice town, Leo needs Maya's address for the class notes.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "What's your address?",
+          "audio": {
+            "text": "What's your address?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "It's 24 Rose Street, Bellford.",
+          "audio": {
+            "text": "It's twenty-four Rose Street, Bellford.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "leo"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L10-S03",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "A useful word",
+      "target": {
+        "text": "address",
+        "audio": {
+          "text": "address",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "عنوان",
+      "example": {
+        "text": "My address: 24 Rose Street, Bellford",
+        "audio": {
+          "text": "My address: twenty-four Rose Street, Bellford.",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S04",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Remember the word",
+      "prompt": "What is this in English?",
+      "accepted": [
+        "address",
+        "an address"
+      ],
+      "near_misses": [
+        {
+          "pattern": "street",
+          "feedback": "The whole address, not just the street."
+        },
+        {
+          "pattern": "adres",
+          "feedback": "Check the spelling: address."
+        }
+      ],
+      "feedback_success": "Address = عنوان.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "ما اسم هذا بالإنجليزية؟"
+        }
+      },
+      "cue": {
+        "text": "عنوان",
+        "lang": "ar"
+      }
+    },
+    {
+      "id": "A1-C03-L10-S05",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Read an address",
+      "explanation": "In this example: 24 is the house number (رقم المنزل); Rose Street is the street name (اسم الشارع); Bellford is the city (المدينة).",
+      "examples": [
+        {
+          "text": "24 Rose Street, Bellford",
+          "audio": {
+            "text": "twenty-four Rose Street, Bellford",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Park Street",
+          "audio": {
+            "text": "Park Street",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Lake Street",
+          "audio": {
+            "text": "Lake Street",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "في هذا المثال، ٢٤ رقم المنزل، وRose Street اسم الشارع، وBellford المدينة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S06",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which part is the street name (اسم الشارع)?",
+      "stimulus": {
+        "text": "36 Park Street, Bellford"
+      },
+      "options": [
+        {
+          "text": "Bellford",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "Park Street",
+          "correct": true,
+          "feedback": "Park Street is the street name. 36 is the house number."
+        },
+        {
+          "text": "36",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أي جزء هو اسم الشارع؟"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S07",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "City or address?",
+      "explanation": "Where do you live? can have a city or a more detailed answer. Here we need a house number and street as well.",
+      "examples": [
+        {
+          "text": "Where do you live?",
+          "audio": {
+            "text": "Where do you live?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "I live in Bellford.",
+          "audio": {
+            "text": "I live in Bellford.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "What's your address?",
+          "audio": {
+            "text": "What's your address?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "It's 24 Rose Street, Bellford.",
+          "audio": {
+            "text": "It's twenty-four Rose Street, Bellford.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "يمكن الإجابة عن Where do you live? باسم المدينة أو بعنوان أكثر تفصيلًا. هنا نحتاج رقم المنزل واسم الشارع أيضًا."
+        }
+      },
+      "layout": "pairs"
+    },
+    {
+      "id": "A1-C03-L10-S08",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "label": "Ask for an address",
+      "target": {
+        "text": "What's your address?",
+        "audio": {
+          "text": "What's your address?",
+          "speaker": "narrator"
+        }
+      },
+      "meaning": "ما عنوانك؟",
+      "example": {
+        "text": "What is your address?",
+        "audio": {
+          "text": "What is your address?",
+          "speaker": "narrator"
+        }
+      },
+      "note": "Both forms are correct."
+    },
+    {
+      "id": "A1-C03-L10-S09",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Build the question to get Maya's address.",
+      "mode": "words",
+      "items": [
+        "address?",
+        "your",
+        "What's"
+      ],
+      "correct_orders": [
+        [
+          "What's",
+          "your",
+          "address?"
+        ]
+      ],
+      "audio": {
+        "text": "What's your address?",
+        "speaker": "narrator"
+      },
+      "feedback_correct": "Yes. Listen and say the complete question.",
+      "feedback_incorrect": "Start with What's.",
+      "localizations": {
+        "ar": {
+          "prompt": "رتّب الكلمات لتسأل مايا عن عنوانها."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S10",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give an address",
+      "explanation": "Say 42 as forty-two in this example. Address formats vary by country.",
+      "examples": [
+        {
+          "text": "It's 42 Park Street, Bellford.",
+          "audio": {
+            "text": "It's forty-two Park Street, Bellford.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "My address is 42 Park Street, Bellford.",
+          "audio": {
+            "text": "My address is forty-two Park Street, Bellford.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "انطق ٤٢ في هذا المثال forty-two. تختلف صيغ العناوين بين البلدان."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S11",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which house on Lake Street?",
+      "stimulus": {
+        "audio": {
+          "text": "Seventy Lake Street.",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "17",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "70",
+          "correct": true,
+          "feedback": "Seventy is 70."
+        },
+        {
+          "text": "27",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر رقم المنزل في شارع ليك."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S12",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "House number: 56. Listen. Which street?",
+      "stimulus": {
+        "audio": {
+          "text": "Fifty-six Lake Street.",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "Park Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "Rose Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "Lake Street",
+          "correct": true,
+          "feedback": "The street is Lake Street."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "رقم المنزل ٥٦. استمع وحدّد الشارع."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S13",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen and choose the complete address in Bellford.",
+      "stimulus": {
+        "audio": {
+          "text": "Sixty-eight Lake Street, Bellford.",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "86 Lake Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "68 Park Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "68 Lake Street",
+          "correct": true,
+          "feedback": "68 Lake Street, Bellford."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر العنوان الصحيح."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S14",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write a new address",
+      "prompt": "Listen and type the house number and street name. Street spellings: Rose Street, Park Street, Lake Street.",
+      "accepted": [
+        "(47|forty-seven|forty seven|٤٧|۴۷) Park Street [Bellford]"
+      ],
+      "near_misses": [
+        {
+          "pattern": "74 Park Street",
+          "feedback": "Listen to the house number again."
+        },
+        {
+          "pattern": "47 Rose Street",
+          "feedback": "Check the street name."
+        }
+      ],
+      "feedback_success": "You wrote the house number and street.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واكتب رقم المنزل واسم الشارع."
+        }
+      },
+      "stimulus": {
+        "audio": {
+          "text": "Forty-seven Park Street, Bellford.",
+          "speaker": "narrator"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S15",
+      "type": "dialogue",
+      "activity_type": "AT-16",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check the address",
+      "instruction": "Maya's practice address is 24 Rose Street, Bellford. Listen to the correction.",
+      "lines": [
+        {
+          "speaker": "leo",
+          "text": "Is that 42 Rose Street?",
+          "audio": {
+            "text": "Is that forty-two Rose Street?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "No, it's 24 Rose Street.",
+          "audio": {
+            "text": "No, it's twenty-four Rose Street.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "24 Rose Street?",
+          "audio": {
+            "text": "Twenty-four Rose Street?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, that's right.",
+          "audio": {
+            "text": "Yes, that's right.",
+            "speaker": "maya"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L10-S16",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check the address",
+      "prompt": "You wrote this address. Ask Leo if it is right.",
+      "accepted": [
+        "Is that (38|thirty-eight|thirty eight|٣٨|۳۸) Park Street [Bellford]?",
+        "Is that (38|thirty-eight|thirty eight|٣٨|۳۸) Park Street in Bellford?"
+      ],
+      "near_misses": [
+        {
+          "pattern": "38 Park Street",
+          "feedback": "Ask with Is that …?"
+        }
+      ],
+      "feedback_success": "You checked the address.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل ليو إن كان العنوان صحيحًا."
+        }
+      },
+      "cue": {
+        "text": "38 Park Street, Bellford"
+      }
+    },
+    {
+      "id": "A1-C03-L10-S17",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Correct a mistake",
+      "prompt": "Your practice address: 61 Lake Street. Listen to Maya and correct her.",
+      "accepted": [
+        "[No] [(it's|it is)] (61|sixty-one|sixty one|٦١|۶۱) Lake Street.",
+        "[No] [(it's|it is)] (61|sixty-one|sixty one|٦١)."
+      ],
+      "near_misses": [
+        {
+          "pattern": "No.",
+          "feedback": "Give the correct house number."
+        },
+        {
+          "pattern": "Yes, that's right.",
+          "feedback": "Check your card."
+        }
+      ],
+      "feedback_success": "You corrected the house number.",
+      "feedback_no_match": "Try again. Check the information and listen if there is audio.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "عنوان التدريب ٦١ شارع ليك. استمع وصحّح الخطأ."
+        }
+      },
+      "cue": {
+        "text": "61 Lake Street, Bellford"
+      },
+      "stimulus": {
+        "audio": {
+          "text": "Is that sixteen Lake Street?",
+          "speaker": "maya"
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S18",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Get Leo's address",
+      "situation": "You need Leo's fictional address. Street spellings: Rose Street, Park Street, Lake Street.",
+      "goal": "Ask, listen, record and check.",
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Hi!",
+          "audio": {
+            "text": "Hi!",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask address",
+            "required": true,
+            "instruction": "Ask Leo for his address.",
+            "accepted": [
+              "What's your address?",
+              "What is your address?",
+              "Can I have your address [please]?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "Where do you live?",
+                "feedback": "Practise the question that asks for his address."
+              }
+            ],
+            "feedback_no_match": "Ask for his address.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "اسأل ليو عن عنوانه."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "It's 73 Rose Street, Bellford.",
+          "audio": {
+            "text": "It's seventy-three Rose Street, Bellford.",
+            "speaker": "leo"
+          },
+          "audio_only": true,
+          "reveal": [
+            {
+              "card": "contact",
+              "field": "detail",
+              "value": "73 Rose Street"
+            }
+          ]
+        },
+        {
+          "learner": {
+            "move": "transcribe address",
+            "required": true,
+            "instruction": "Listen and write the house number and street. Street spellings: Rose Street, Park Street, Lake Street.",
+            "accepted": [
+              "(73|seventy-three|seventy three|٧٣|۷۳) Rose Street [Bellford]"
+            ],
+            "near_misses": [
+              {
+                "pattern": "37 Rose Street",
+                "feedback": "Listen to the house number again."
+              },
+              {
+                "pattern": "73 Park Street",
+                "feedback": "Check the street name."
+              }
+            ],
+            "feedback_no_match": "Listen again. Check both the number and street.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "استمع واكتب رقم المنزل واسم الشارع."
+              }
+            },
+            "transcribe": true
+          }
+        },
+        {
+          "learner": {
+            "move": "check address",
+            "required": true,
+            "instruction": "Check the address with Leo.",
+            "accepted": [
+              "Is that (73|seventy-three|seventy three|٧٣|۷۳) Rose Street [Bellford]?",
+              "Is that (73|seventy-three|seventy three|٧٣|۷۳) Rose Street in Bellford?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "73 Rose Street",
+                "feedback": "Ask with Is that …?"
+              }
+            ],
+            "feedback_no_match": "Use Is that …? with the address you recorded.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "تأكّد من العنوان مع ليو."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Yes, that's right. Thank you!",
+          "audio": {
+            "text": "Yes, that's right. Thank you!",
+            "speaker": "leo"
+          }
+        }
+      ],
+      "compact": true,
+      "information_board": {
+        "mode": "guided_order",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Leo's contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "House and street",
+                "meaning": "رقم المنزل واسم الشارع",
+                "value": null
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C03-L10-S19",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Give Maya an address",
+      "situation": "Use the fictional practice address, not your real address.",
+      "goal": "Give, correct and confirm the address.",
+      "turns": [
+        {
+          "speaker": "maya",
+          "text": "What's your address?",
+          "audio": {
+            "text": "What's your address?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "give address",
+            "required": true,
+            "instruction": "Give the practice address in a sentence.",
+            "accepted": [
+              "(It's|It is|My address is) (29|twenty-nine|twenty nine|٢٩|۲۹) Park Street [Bellford]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "29 Lake Street",
+                "feedback": "Check the street on your card."
+              },
+              {
+                "pattern": "29 Park Street",
+                "feedback": "That's the right address. Practise giving it in a sentence."
+              }
+            ],
+            "feedback_no_match": "Use It's … or My address is … with your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أعطِ العنوان التدريبي في جملة."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Is that 29 Lake Street?",
+          "audio": {
+            "text": "Is that twenty-nine Lake Street?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct street",
+            "required": true,
+            "instruction": "Correct the street name.",
+            "accepted": [
+              "[No] [(it's|it is)] (29|twenty-nine|twenty nine|٢٩|۲۹) Park Street.",
+              "[No] Park Street.",
+              "Park Street, not Lake Street."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Give the correct street."
+              }
+            ],
+            "feedback_no_match": "Check the street name on your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "صحّح اسم الشارع."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "29 Park Street?",
+          "audio": {
+            "text": "Twenty-nine Park Street?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "confirm address",
+            "required": true,
+            "instruction": "Confirm the correct address.",
+            "accepted": [
+              "Yes, that's right.",
+              "That's right.",
+              "Yes.",
+              "Correct.",
+              "Yes, it is."
+            ],
+            "near_misses": [
+              {
+                "pattern": "No.",
+                "feedback": "Check the address again."
+              }
+            ],
+            "feedback_no_match": "Confirm if the address matches your card.",
+            "branches": [],
+            "localizations": {
+              "ar": {
+                "instruction": "أكّد صحة العنوان."
+              }
+            }
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "compact": true,
+      "information_board": {
+        "mode": "read_only",
+        "cards": [
+          {
+            "id": "contact",
+            "title": "Your practice contact",
+            "fields": [
+              {
+                "id": "detail",
+                "label": "Address",
+                "meaning": "العنوان",
+                "value": "29 Park Street"
+              }
+            ]
+          }
+        ]
+      },
+      "feedback_success": "Practice complete. You exchanged fictional contact details.",
+      "text_fallback": true,
+      "allow_retry": true
+    },
+    {
+      "id": "A1-C03-L10-S20",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen to the new address. Which envelope is right? All are in Bellford.",
+      "stimulus": {
+        "audio": {
+          "text": "Thirty-five Rose Street, Bellford.",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "53 Rose Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "35 Lake Street",
+          "correct": false,
+          "feedback": "Check the details and try again."
+        },
+        {
+          "text": "35 Rose Street",
+          "correct": true,
+          "feedback": "35 Rose Street. Nothing is sent in this practice."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى العنوان الجديد واختر الظرف الصحيح."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S21",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Say an address yourself",
+      "prompt": "Say the practice address aloud or type a reply. Then compare.",
+      "situation": "Practice address: 82 Lake Street, Bellford",
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave the correct house number.",
+        "I gave the street name and city."
+      ],
+      "model": {
+        "text": "My address is eighty-two Lake Street, Bellford.",
+        "audio": {
+          "text": "My address is eighty-two Lake Street, Bellford.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare with the example. Practise again if you want.",
+      "localizations": {
+        "ar": {
+          "prompt": "قل العنوان بصوت مرتفع أو اكتب إجابة، ثم قارنها بالمثال.",
+          "checklist": [
+            "ذكرت رقم المنزل الصحيح.",
+            "ذكرت اسم الشارع والمدينة."
+          ],
+          "feedback_done": "قارن إجابتك بالنموذج. تدرّب مرة أخرى إذا أردت."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L10-S22",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Share an address",
+      "items": [
+        "What's your address?",
+        "It's 24 Rose Street, Bellford.",
+        "Is that …?",
+        "No, it's … / Yes, that's right."
+      ]
+    }
+  ]
+}

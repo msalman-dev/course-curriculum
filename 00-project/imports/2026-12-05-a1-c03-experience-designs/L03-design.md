@@ -1,0 +1,9 @@
+# A1-C03-L03 — Giving Your Phone Number
+
+Review transcription of the previously prepared experience design. **Not lc-lesson/0.2; not approved for runtime import.** Original downloadable packages remain the detailed source for authored prompts, translations, audio and feedback. This document records the intended sequence and decisions, not a replacement for the original package.
+
+Source: LanguaCinema-A1-C03-L03-Experience-v2.0.zip; owner-approved HTML. 22 activities. Use reserved fictional UK drama-range numbers; preserve zeros and exact digit order. No real contact details.
+
+1. Opening. 2. Leo/Maya exchange: What's your phone number? It's 07700 900123. Thanks! 3. Teach phone number (رقم الهاتف). 4. Recall from Arabic. 5. Teach question. 6. Build question. 7. Teach It's… / My phone number is… 8. One digit at a time, short pauses. 9. Hear 507, choose 570/507/057. 10. Hear 07700 900482, choose correct contact vs 428/842. 11. Audio-only dictation 07700 900706. 12. Practice number 07700 900354, ungraded spoken/typed answer. 13. Read-back 132 vs 123; correction and confirmation dialogue. 14. Teach Is that …? 15. Cue …391, ask confirmation question. 16. Contrast correct/wrong read-back. 17. Cue …819, choose Yes, that's right. 18. Cue …572, Leo says 527, correct independently. 19. Get Leo's unknown number: ask → hear → record → confirm. 20. Give Maya fictional number 07700 900681; correct and confirm. 21. New number ending 963, audio-only dictation. 22. Recap.
+
+Approved prototype is authoritative for exact role turns and feedback. Current guided_exchange cannot hide the spoken reply until transcription; Information Board reveal occurs on the reply. Review split fallback or minimal reusable extension before authoring. Never collapse into copying. Test Arabic-Indic/Western digits, hyphens/spaces, wrong order, leading zero, speech transcript limitations.

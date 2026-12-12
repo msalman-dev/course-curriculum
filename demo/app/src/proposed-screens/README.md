@@ -382,3 +382,6 @@ The review approved `scene_sequence` and `pattern_explorer`. Runtime checks for 
 - **Keyboard:** on focus, the box and its button scroll clear of the sticky Continue bar.
 - **Checks:** `demo/app/scripts/open_response_checks.mjs`. Example: `#/fixture/writing-response`.
 
+
+## Form completion (L09)
+See SCREEN_TYPES.md. FormCompletionView uses the player's per-session presentation memory and onSubmitted; tools/form_matching.ts is shared with CI (formMatching.ts re-exports it). The optional name_example on language_card is rendered by TeachingPlus. No production app port yet.

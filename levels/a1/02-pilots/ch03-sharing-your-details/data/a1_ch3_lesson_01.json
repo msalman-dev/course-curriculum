@@ -2,42 +2,45 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L01",
   "chapter_id": "A1-C03",
-  "position": 2,
+  "position": 5,
   "kind": "lesson",
-  "title": "Saying Your Age",
-  "learner_promise": "Learn to ask someone's age and say your age.",
-  "micro_objective": "Ask How old are you? and answer with I'm + age, using common age numbers clearly.",
-  "estimated_minutes": 8,
+  "title": "Talking About Your Age",
+  "learner_promise": "Ask about age, give an age and talk about another person.",
+  "micro_objective": "asking and giving ages and reporting another person's age",
+  "estimated_minutes": 10,
   "support_range": [
     "S0",
     "S3"
   ],
   "target_language": {
     "core": [
+      "age",
       "How old are you?",
-      "I'm...",
-      "I am...",
-      "I'm ... years old."
+      "I'm …",
+      "How old is …?",
+      "He's …",
+      "She's …"
     ],
     "exposure": [
-      "common teen and tens age numbers"
+      "What's your age?",
+      "years old"
     ]
   },
   "recycled_language": [
-    "Hi.",
-    "Hello.",
-    "I'm...",
-    "And you?"
+    "numbers 0–100",
+    "he",
+    "she",
+    "be"
   ],
   "completion": {
     "title": "Nice work!",
-    "ability": "You can ask someone's age and say your age.",
+    "ability": "You practised asking and giving ages and reporting another person's age.",
     "recap": [
-      "How old are you?",
-      "I'm...",
-      "teen and tens age numbers"
+      "Ask about age.",
+      "Give a practice age.",
+      "Report another person's age."
     ],
-    "next_preview": "Next: ask for and give the spelling of a name.",
+    "next_preview": "Next: Spelling Your Name.",
     "cta": "Continue"
   },
   "screens": [
@@ -49,68 +52,61 @@
       "scored": false,
       "critical": false,
       "cta": "Start",
-      "eyebrow": "Chapter 3 · Lesson 2",
-      "title": "Saying Your Age",
-      "subtitle": "Ask someone's age and say your age clearly.",
-      "image": {
-        "id": "a1-c03-l01-s01-hero",
-        "aspect": "3:2",
-        "brief": "Maya and Leo chatting in a friendly registration area with simple number-themed visual elements in the background. Use the approved Maya and Leo character references. No text in the image.",
-        "characters": [
-          "maya",
-          "leo"
-        ]
-      },
+      "title": "Talking About Your Age",
+      "subtitle": "Ask about age, give an age and talk about another person.",
       "features": [
-        "Ask someone's age",
-        "Say your age",
-        "Hear teen and tens numbers clearly"
-      ]
+        "Ask about age",
+        "Give a practice age",
+        "Tell someone another person's age"
+      ],
+      "image": null
     },
     {
       "id": "A1-C03-L01-S02",
       "type": "dialogue",
-      "activity_type": null,
+      "activity_type": "AT-16",
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "A simple question",
-      "instruction": "Listen to Maya and Leo.",
+      "title": "Meet your partner",
+      "instruction": "Maya and Leo use invented ages for a class practice task.",
       "lines": [
+        {
+          "speaker": "maya",
+          "text": "Hi, I'm Maya.",
+          "audio": {
+            "text": "Hi, I'm Maya.",
+            "speaker": "maya"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Hi, I'm Leo.",
+          "audio": {
+            "text": "Hi, I'm Leo.",
+            "speaker": "leo"
+          }
+        },
         {
           "speaker": "maya",
           "text": "How old are you?",
           "audio": {
             "text": "How old are you?",
             "speaker": "maya"
-          },
-          "highlight": [
-            "How old are you?"
-          ]
+          }
         },
         {
           "speaker": "leo",
-          "text": "I'm 24.",
+          "text": "I'm thirty-four. And you?",
           "audio": {
-            "text": "I'm twenty-four.",
-            "speaker": "leo"
-          },
-          "highlight": [
-            "I'm 24."
-          ]
-        },
-        {
-          "speaker": "leo",
-          "text": "And you?",
-          "audio": {
-            "text": "And you?",
+            "text": "I'm thirty-four. And you?",
             "speaker": "leo"
           }
         },
         {
           "speaker": "maya",
-          "text": "I'm 26.",
+          "text": "I'm twenty-six.",
           "audio": {
             "text": "I'm twenty-six.",
             "speaker": "maya"
@@ -119,240 +115,174 @@
       ]
     },
     {
-      "id": "A1-C03-L01-S03",
+      "id": "A1-C03-L01-S20",
       "type": "language_card",
-      "activity_type": null,
+      "activity_type": "AT-02",
       "support_level": null,
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "label": "Ask someone's age",
+      "label": "Ask about age",
       "target": {
         "text": "How old are you?",
         "audio": {
           "text": "How old are you?",
-          "speaker": "maya"
+          "speaker": "narrator"
         }
       },
-      "meaning": "Use this to ask someone's age.",
+      "meaning": "كم عمرك؟",
       "example": {
-        "text": "How old are you, Leo?",
+        "text": "I'm twenty-eight.",
         "audio": {
-          "text": "How old are you, Leo?",
-          "speaker": "maya"
+          "text": "I'm twenty-eight.",
+          "speaker": "narrator"
         }
-      },
-      "note": null,
-      "image": {
-        "id": "a1-c03-l01-s03-age-question",
-        "aspect": "1:1",
-        "brief": "Maya asking a friendly question in a simple sign-up setting with subtle number symbols in the background. Use the approved Maya character reference. No text in the image.",
-        "characters": [
-          "maya"
-        ]
       }
     },
     {
-      "id": "A1-C03-L01-S04",
-      "type": "language_card",
-      "activity_type": null,
-      "support_level": null,
+      "id": "A1-C03-L01-S14",
+      "type": "reorder",
+      "activity_type": "AT-08",
+      "support_level": "S2",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "label": "Say your age",
-      "target": {
-        "text": "I'm 24.",
-        "audio": {
-          "text": "I'm twenty-four.",
-          "speaker": "leo"
-        }
-      },
-      "meaning": "Use I'm + your age.",
-      "example": {
-        "text": "I'm 24 years old.",
-        "audio": {
-          "text": "I'm twenty-four years old.",
-          "speaker": "leo"
-        }
-      },
-      "note": "Both forms are correct.",
-      "image": {
-        "id": "a1-c03-l01-s04-age-answer",
-        "aspect": "1:1",
-        "brief": "Leo smiling and pointing lightly toward himself in a simple registration setting. Use the approved Leo character reference. No text in the image.",
-        "characters": [
-          "leo"
+      "prompt": "Ask your partner's age.",
+      "mode": "words",
+      "items": [
+        "you?",
+        "old",
+        "How",
+        "are"
+      ],
+      "correct_orders": [
+        [
+          "How",
+          "old",
+          "are",
+          "you?"
         ]
+      ],
+      "audio": {
+        "text": "How old are you?",
+        "speaker": "narrator"
+      },
+      "feedback_correct": "That's the question. Listen and say it.",
+      "feedback_incorrect": "Start with How old.",
+      "localizations": {
+        "ar": {
+          "prompt": "اسأل زميلك عن عمره."
+        }
       }
     },
     {
-      "id": "A1-C03-L01-S05",
-      "type": "comparison",
-      "activity_type": null,
-      "support_level": "S0",
+      "id": "A1-C03-L01-S13",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Teen or tens?",
-      "items": [
+      "title": "Say your age",
+      "explanation": "Age = العمر. Use I'm or I am for age, not I have. You can add years old (عامًا).",
+      "examples": [
         {
-          "label": "13",
-          "text": "thirteen",
+          "text": "I'm twenty-seven.",
           "audio": {
-            "text": "thirteen",
+            "text": "I'm twenty-seven.",
+            "speaker": "narrator"
+          },
+          "label": "عمري سبعة وعشرون عامًا."
+        },
+        {
+          "text": "I am twenty-seven.",
+          "audio": {
+            "text": "I am twenty-seven.",
             "speaker": "narrator"
           }
         },
         {
-          "label": "30",
-          "text": "thirty",
+          "text": "I'm twenty-seven years old.",
           "audio": {
-            "text": "thirty",
+            "text": "I'm twenty-seven years old.",
             "speaker": "narrator"
           }
         }
       ],
-      "note": "For ages, listen carefully to **-teen** and **-ty**."
-    },
-    {
-      "id": "A1-C03-L01-S06",
-      "type": "comparison",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "title": "Build an age number",
-      "items": [
-        {
-          "label": "20 + 4",
-          "text": "24 — twenty-four",
-          "audio": {
-            "text": "twenty-four",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "30 + 5",
-          "text": "35 — thirty-five",
-          "audio": {
-            "text": "thirty-five",
-            "speaker": "narrator"
-          }
+      "localizations": {
+        "ar": {
+          "explanation": "استخدم I'm أو I am للتعبير عن العمر، لا I have. ويمكنك إضافة years old."
         }
-      ],
-      "note": "Say the tens first, then the last number."
-    },
-    {
-      "id": "A1-C03-L01-S07",
-      "type": "choice",
-      "activity_type": "AT-16",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "prompt": "How old is Leo?",
-      "stimulus": {
-        "audio": {
-          "text": "I'm twenty-four.",
-          "speaker": "leo"
-        }
-      },
-      "options": [
-        {
-          "text": "24",
-          "correct": true,
-          "feedback": "Yes. Leo says **I'm 24.**"
-        },
-        {
-          "text": "42",
-          "correct": false,
-          "feedback": "Leo says **twenty-four: 24**."
-        },
-        {
-          "text": "14",
-          "correct": false,
-          "feedback": "Leo says **twenty-four: 24**."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null
+      }
     },
     {
       "id": "A1-C03-L01-S08",
       "type": "choice",
       "activity_type": "AT-16",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue",
-      "prompt": "Which age do you hear?",
-      "stimulus": {
-        "audio": {
-          "text": "I'm thirty.",
-          "speaker": "maya"
-        }
-      },
-      "options": [
-        {
-          "text": "30",
-          "correct": true,
-          "feedback": "Yes. You heard **thirty: 30**."
-        },
-        {
-          "text": "13",
-          "correct": false,
-          "feedback": "You heard **thirty**, not thirteen."
-        },
-        {
-          "text": "3",
-          "correct": false,
-          "feedback": "You heard **thirty: 30**."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null
-    },
-    {
-      "id": "A1-C03-L01-S09",
-      "type": "pronunciation",
-      "activity_type": "AT-26",
       "support_level": "S1",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Thirteen or thirty?",
-      "instruction": "Say the two numbers clearly.",
-      "model": {
-        "text": "thirteen, thirty",
+      "prompt": "Age (العمر): Which age do you hear?",
+      "stimulus": {
         "audio": {
-          "text": "thirteen, thirty",
+          "text": "I'm forty-six years old.",
           "speaker": "narrator"
         }
       },
-      "focus": {
-        "kind": "number_contrast",
-        "marked_text": "thir**TEEN** · **THIR**ty"
-      },
-      "tip": "Make **-teen** strong in thirteen. Stress the first part of thirty.",
-      "record": true,
-      "accepted": [
-        "thirteen thirty",
-        "13 30"
-      ],
-      "feedback_clear": "Clear. The two numbers sounded different.",
-      "near_misses": [
+      "options": [
         {
-          "pattern": "thirteen thirteen",
-          "feedback": "The second number is **thirty**."
+          "text": "64",
+          "correct": false,
+          "feedback": "Sixty-four is 64. Listen again."
         },
         {
-          "pattern": "thirty thirty",
-          "feedback": "The first number is **thirteen**."
+          "text": "46",
+          "correct": true,
+          "feedback": "Yes. The age is 46."
+        },
+        {
+          "text": "16",
+          "correct": false,
+          "feedback": "Sixteen is 16."
         }
       ],
-      "feedback_no_match": "Say both numbers: **thirteen, thirty**."
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر العمر."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L01-S15",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which full sentence gives your practice age?",
+      "stimulus": {
+        "text": "Practice age: 27"
+      },
+      "options": [
+        {
+          "text": "I have twenty-seven.",
+          "correct": false,
+          "feedback": "Use I'm or I am for age."
+        },
+        {
+          "text": "I'm twenty-seven.",
+          "correct": true,
+          "feedback": "Yes. We use I'm to say an age."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أي جملة كاملة تعبّر عن عمرك في التدريب؟"
+        }
+      }
     },
     {
       "id": "A1-C03-L01-S10",
@@ -362,137 +292,418 @@
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Say your age",
-      "situation": "Maya asks your age.",
+      "title": "Answer your partner",
+      "situation": "Your invented practice age is 29.",
       "partner": {
         "audio": {
           "text": "How old are you?",
-          "speaker": "maya"
+          "speaker": "alex"
         }
       },
-      "prompt": "Answer with your age.",
-      "support": {
-        "kind": "frame",
-        "text": "I'm ___."
-      },
-      "secondary_text": "Use your real age or choose one.",
+      "prompt": "Give your practice age in a full sentence.",
       "accepted": [
-        "(I'm|I am) {age}.",
-        "(I'm|I am) {age} years old.",
-        "{age}."
+        "(I'm|I am) (29|twenty-nine|twenty nine|٢٩) [years old]."
       ],
       "near_misses": [
         {
-          "pattern": "I {age}.",
-          "feedback": "Add **am**: **I'm 25.**"
+          "pattern": "(29|twenty-nine|twenty nine|٢٩).",
+          "feedback": "That's the right number. Practise a full sentence: I'm twenty-nine."
+        },
+        {
+          "pattern": "I have (29|twenty-nine|twenty nine) [years].",
+          "feedback": "Use I'm for age, not I have."
         }
       ],
-      "feedback_success": "Great. You said your age.",
-      "feedback_no_match": "Say your age: **I'm 25.**",
+      "feedback_success": "You gave the practice age in a sentence.",
+      "feedback_no_match": "Give the practice age: I'm twenty-nine.",
       "allow_retry": true,
-      "text_fallback": true
+      "text_fallback": true,
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر عمرك في التدريب في جملة كاملة."
+        }
+      }
     },
     {
-      "id": "A1-C03-L01-S11",
-      "type": "speaking",
-      "activity_type": "AT-28",
+      "id": "A1-C03-L01-S16",
+      "type": "notice",
+      "activity_type": "AT-11",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Ask about someone else",
+      "explanation": "In the practice profiles: Leo (he), 34; Maya (she), 26. Ask How old is + name? Use He's or She's to give an age.",
+      "examples": [
+        {
+          "text": "How old is Leo?",
+          "audio": {
+            "text": "How old is Leo?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "He's thirty-four.",
+          "audio": {
+            "text": "He's thirty-four.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "How old is Maya?",
+          "audio": {
+            "text": "How old is Maya?",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "She's twenty-six.",
+          "audio": {
+            "text": "She's twenty-six.",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "explanation": "اسأل عن عمر شخص باستخدام How old is ثم الاسم. استخدم He's أو She's في الإجابة."
+        }
+      },
+      "layout": "pairs"
+    },
+    {
+      "id": "A1-C03-L01-S17",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Tell Alex about Dina. Which sentence is correct?",
+      "stimulus": {
+        "text": "Dina (she)\nAge (العمر): 42"
+      },
+      "options": [
+        {
+          "text": "She's forty-two.",
+          "correct": true,
+          "feedback": "Yes. Dina is 42."
+        },
+        {
+          "text": "He's forty-two.",
+          "correct": false,
+          "feedback": "Use she for Dina in this profile."
+        },
+        {
+          "text": "She's twenty-four.",
+          "correct": false,
+          "feedback": "Check the age: 42, not 24."
+        }
+      ],
+      "localizations": {
+        "ar": {
+          "prompt": "أخبر أليكس عن دينا. اختر الجملة الصحيحة."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L01-S18",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
       "support_level": "S2",
       "scored": false,
       "critical": false,
       "cta": "Continue",
-      "title": "Ask the question",
-      "situation": "You want to know Leo's age.",
-      "partner": {
-        "audio": {
-          "text": "Hi.",
-          "speaker": "leo"
-        }
-      },
-      "prompt": "Ask Leo's age.",
-      "support": {
-        "kind": "keywords",
-        "text": "how · old · are · you"
-      },
-      "secondary_text": null,
-      "accepted": [
-        "How old are you?"
-      ],
-      "near_misses": [
-        {
-          "pattern": "How old you?",
-          "feedback": "Add **are**: **How old are you?**"
-        },
-        {
-          "pattern": "How are you old?",
-          "feedback": "Use this order: **How old are you?**"
-        }
-      ],
-      "feedback_success": "Good. You asked Leo's age.",
-      "feedback_no_match": "Ask: **How old are you?**",
-      "allow_retry": true,
-      "text_fallback": true
-    },
-    {
-      "id": "A1-C03-L01-S12",
-      "type": "guided_exchange",
-      "activity_type": "AT-30",
-      "support_level": "S3",
-      "scored": false,
-      "critical": false,
-      "cta": "Finish lesson",
-      "title": "Short conversation",
-      "situation": "You and Leo ask each other's age.",
-      "goal": "Say your age and ask Leo's age.",
-      "phrase_bank": [
-        "I'm...",
-        "How old are you?",
-        "And you?"
-      ],
+      "title": "Ask and talk about Nico",
+      "situation": "Leo has information about Nico in a fictional practice task.",
+      "goal": "Ask about Nico's age, then tell Alex.",
       "turns": [
         {
           "speaker": "leo",
-          "text": "How old are you?",
+          "text": "Nico is my friend.",
           "audio": {
-            "text": "How old are you?",
+            "text": "Nico is my friend.",
             "speaker": "leo"
           }
         },
         {
           "learner": {
-            "move": "say age and ask back",
+            "move": "ask about Nico",
             "required": true,
+            "instruction": "Ask Leo about Nico's age.",
             "accepted": [
-              "(I'm|I am) {age}. And you?",
-              "(I'm|I am) {age} years old. And you?",
-              "(I'm|I am) {age}. How old are you?",
-              "(I'm|I am) {age} years old. How old are you?"
+              "How old is Nico?",
+              "How old is he?",
+              "What's Nico's age?",
+              "What is Nico's age?"
             ],
             "near_misses": [
               {
-                "pattern": "(I'm|I am) {age}.",
-                "feedback": "Good answer. Now ask back too: **I'm 25. And you?**"
-              },
-              {
-                "pattern": "{age}. And you?",
-                "feedback": "Use the full answer: **I'm 25. And you?**"
+                "pattern": "How old are you?",
+                "feedback": "Ask about Nico, not Leo."
               }
             ],
-            "feedback_no_match": "Answer and ask back: **I'm 25. And you?**",
+            "feedback_no_match": "Ask: How old is Nico?",
             "branches": []
           }
         },
         {
           "speaker": "leo",
-          "text": "I'm 24.",
+          "text": "He's 31.",
           "audio": {
-            "text": "I'm twenty-four.",
+            "text": "He's thirty-one.",
             "speaker": "leo"
+          },
+          "reveal": [
+            {
+              "card": "nico",
+              "field": "age",
+              "value": "31"
+            }
+          ]
+        },
+        {
+          "speaker": "narrator",
+          "text": "Later.",
+          "audio": {
+            "text": "Later.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "How old is Nico?",
+          "audio": {
+            "text": "How old is Nico?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "report Nico's age",
+            "required": true,
+            "instruction": "Tell Alex Nico's age in a full sentence.",
+            "accepted": [
+              "(He's|He is|Nico is) (31|thirty-one|thirty one|٣١) [years old]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(31|thirty-one|thirty one).",
+                "feedback": "Use a full sentence: He's thirty-one."
+              },
+              {
+                "pattern": "She's thirty-one.",
+                "feedback": "Use he for Nico."
+              }
+            ],
+            "feedback_no_match": "Tell Alex: He's thirty-one.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "alex"
           }
         }
       ],
-      "feedback_success": "Great. You said your age and asked Leo's age.",
+      "feedback_success": "You've practised the exchange.",
       "text_fallback": true,
-      "allow_retry": true
+      "allow_retry": true,
+      "information_board": {
+        "mode": "guided_order",
+        "cards": [
+          {
+            "id": "nico",
+            "title": "Nico (he)",
+            "fields": [
+              {
+                "id": "age",
+                "label": "Age",
+                "meaning": "العمر",
+                "value": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L01-S12",
+      "type": "guided_exchange",
+      "activity_type": "AT-30",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Complete the profiles",
+      "situation": "You and Leo's classmate Alex practise using fictional profiles. Your practice partner is Leo playing a new visitor, and Maya checks the information later.",
+      "goal": "Ask the visitor's age, give your own practice age, then report the visitor's age.",
+      "turns": [
+        {
+          "speaker": "leo",
+          "text": "Hi!",
+          "audio": {
+            "text": "Hi!",
+            "speaker": "leo"
+          }
+        },
+        {
+          "learner": {
+            "move": "ask visitor age",
+            "required": true,
+            "instruction": "Ask the visitor's age.",
+            "accepted": [
+              "How old are you?",
+              "What's your age?",
+              "What is your age?"
+            ],
+            "near_misses": [
+              {
+                "pattern": "How old is he?",
+                "feedback": "Ask the visitor directly: How old are you?"
+              }
+            ],
+            "feedback_no_match": "Ask: How old are you?",
+            "branches": [],
+            "active_card": "visitor"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "I'm 38. And you?",
+          "audio": {
+            "text": "I'm thirty-eight. And you?",
+            "speaker": "leo"
+          },
+          "reveal": [
+            {
+              "card": "visitor",
+              "field": "age",
+              "value": "38"
+            }
+          ]
+        },
+        {
+          "learner": {
+            "move": "give practice age",
+            "required": true,
+            "instruction": "Give your practice age in a full sentence.",
+            "accepted": [
+              "(I'm|I am) (32|thirty-two|thirty two|٣٢) [years old]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(32|thirty-two|thirty two).",
+                "feedback": "Try a full sentence with I'm."
+              }
+            ],
+            "feedback_no_match": "Say: I'm thirty-two.",
+            "branches": [],
+            "active_card": "you"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "Later.",
+          "audio": {
+            "text": "Later.",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "How old is the visitor?",
+          "audio": {
+            "text": "How old is the visitor?",
+            "speaker": "maya"
+          }
+        },
+        {
+          "learner": {
+            "move": "report visitor age",
+            "required": true,
+            "instruction": "Tell Maya the visitor's age in a full sentence.",
+            "accepted": [
+              "(He's|He is|The visitor is) (38|thirty-eight|thirty eight|٣٨) [years old]."
+            ],
+            "near_misses": [
+              {
+                "pattern": "(38|thirty-eight|thirty eight).",
+                "feedback": "Give a full sentence with He's."
+              }
+            ],
+            "feedback_no_match": "Say: He's thirty-eight.",
+            "branches": [],
+            "active_card": "visitor"
+          }
+        },
+        {
+          "speaker": "maya",
+          "text": "OK, thanks.",
+          "audio": {
+            "text": "OK, thanks.",
+            "speaker": "maya"
+          }
+        }
+      ],
+      "feedback_success": "You've practised the exchange.",
+      "text_fallback": true,
+      "allow_retry": true,
+      "information_board": {
+        "mode": "guided_order",
+        "cards": [
+          {
+            "id": "you",
+            "title": "Your practice profile",
+            "fields": [
+              {
+                "id": "age",
+                "label": "Age",
+                "meaning": "العمر",
+                "value": "32"
+              }
+            ]
+          },
+          {
+            "id": "visitor",
+            "title": "Visitor (he)",
+            "fields": [
+              {
+                "id": "age",
+                "label": "Age",
+                "meaning": "العمر",
+                "value": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "A1-C03-L01-S19",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Talking about age",
+      "items": [
+        "Ask someone's age.",
+        "Give your practice age in a short sentence.",
+        "Ask about and report another person's age."
+      ]
     }
   ]
 }

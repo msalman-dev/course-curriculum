@@ -2,11 +2,11 @@
   "schema_version": "lc-lesson/0.2",
   "id": "A1-C03-L07",
   "chapter_id": "A1-C03",
-  "position": 3,
+  "position": 6,
   "kind": "lesson",
-  "title": "Making a Name Clear",
-  "learner_promise": "Ask for the spelling of a name and say its letters clearly.",
-  "micro_objective": "Ask How do you spell your name?, recognise the spoken letters in short names, and correct a confused letter.",
+  "title": "Spelling Your Name",
+  "learner_promise": "Ask for spelling, write names you hear and correct a letter.",
+  "micro_objective": "asking for spelling, writing names you hear and correcting letters",
   "estimated_minutes": 14,
   "support_range": [
     "S0",
@@ -15,56 +15,96 @@
   "target_language": {
     "core": [
       "How do you spell your name?",
-      "M-I-A; L-E-O",
-      "letter names M/N and E/I",
-      "No, M, not N."
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W",
+      "X",
+      "Y",
+      "Z",
+      "N, not M."
     ],
     "exposure": [
-      "A–Z alphabet reference; Z may be zed or zee"
+      "M or N?"
     ]
   },
   "recycled_language": [
-    "My name is… (A1-C01-L01)",
-    "No, it is… (simple correction)"
+    "What's your name?",
+    "I'm …",
+    "Thanks."
   ],
   "completion": {
-    "title": "You can make a name clear",
-    "ability": "You can ask for spelling and make the letters in a short name clear.",
+    "title": "Nice work!",
+    "ability": "You practised asking for spelling, writing names you hear and correcting letters.",
     "recap": [
-      "How do you spell your name?",
-      "M-I-A.",
-      "No, M, not N."
+      "Ask for spelling.",
+      "Listen and write names.",
+      "Correct a letter."
     ],
-    "next_preview": "Next: ask for and give a phone number.",
+    "next_preview": "Next: Giving Your Phone Number.",
     "cta": "Continue"
   },
   "screens": [
     {
-      "type": "lesson_opening",
-      "title": "Making a Name Clear",
-      "subtitle": "Ask for the spelling of a name and say its letters clearly.",
-      "features": [
-        "Hear the letters in a name",
-        "Ask for spelling",
-        "Check a confused letter"
-      ],
       "id": "A1-C03-L07-S01",
+      "type": "lesson_opening",
       "activity_type": null,
-      "support_level": "S0",
+      "support_level": null,
       "scored": false,
       "critical": false,
-      "cta": "Continue"
+      "cta": "Start",
+      "title": "Spelling Your Name",
+      "subtitle": "Ask for spelling, write names you hear and correct a letter.",
+      "features": [
+        "Ask for spelling",
+        "Listen and write names",
+        "Check a letter"
+      ],
+      "image": null
     },
     {
+      "id": "A1-C03-L07-S02",
       "type": "dialogue",
-      "title": "Mia, letter by letter",
-      "instruction": "Listen. A name and its letter names sound different.",
+      "activity_type": "AT-16",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "At the class desk",
+      "instruction": "Listen to Mia and Leo.",
       "lines": [
         {
-          "speaker": "mia",
-          "text": "My name is Mia.",
+          "speaker": "leo",
+          "text": "What's your name?",
           "audio": {
-            "text": "My name is Mia.",
+            "text": "What's your name?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "I'm Mia.",
+          "audio": {
+            "text": "I'm Mia.",
             "speaker": "mia"
           }
         },
@@ -80,263 +120,62 @@
           "speaker": "mia",
           "text": "M-I-A.",
           "audio": {
-            "text": "M-I-A.",
+            "text": "M, eye, ay",
             "speaker": "mia"
           }
         },
         {
           "speaker": "leo",
-          "text": "Mia. Nice to meet you.",
+          "text": "Thank you.",
           "audio": {
-            "text": "Mia. Nice to meet you.",
+            "text": "Thank you.",
             "speaker": "leo"
           }
         }
-      ],
-      "id": "A1-C03-L07-S02",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      ]
     },
     {
-      "type": "phrase_set",
-      "title": "Ask and answer",
-      "phrases": [
-        {
-          "text": "How do you spell your name?",
-          "audio": {
-            "text": "How do you spell your name?",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "M-I-A.",
-          "audio": {
-            "text": "M-I-A.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "L-E-O.",
-          "audio": {
-            "text": "L-E-O.",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Say one letter at a time. You can answer with just the letters. Listen to M-I-A as em, eye, ay; L-E-O as el, ee, oh.",
       "id": "A1-C03-L07-S03",
-      "activity_type": null,
-      "support_level": "S0",
+      "type": "language_card",
+      "activity_type": "AT-02",
+      "support_level": null,
       "scored": false,
       "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "phrase_set",
-      "title": "An alphabet reference",
-      "phrases": [
-        {
-          "text": "A, B, C, D",
-          "audio": {
-            "text": "A, B, C, D",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "E, F, G",
-          "audio": {
-            "text": "E, F, G",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "H, I, J, K",
-          "audio": {
-            "text": "H, I, J, K",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "L, M, N, O",
-          "audio": {
-            "text": "L, M, N, O",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "P, Q, R, S",
-          "audio": {
-            "text": "P, Q, R, S",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "T, U, V",
-          "audio": {
-            "text": "T, U, V",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "text": "W, X, Y, Z",
-          "audio": {
-            "text": "W, X, Y, Z",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Use this reference when you need a letter; you do not need to memorise all 26 before continuing. A = ay; E = ee; I = eye. M = em; N = en. Both zed and zee for Z are fine.",
-      "id": "A1-C03-L07-S04",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-16",
-      "prompt": "Which name is spelled M-I-A?",
-      "options": [
-        {
-          "text": "Mia",
-          "correct": true,
-          "feedback": "M, then I, then A: Mia."
-        },
-        {
-          "text": "Nia",
-          "correct": false,
-          "feedback": "Nia begins with N, not M."
-        },
-        {
-          "text": "Mai",
-          "correct": false,
-          "feedback": "The letters I and A are in a different order."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null,
-      "stimulus": {
+      "cta": "Continue",
+      "label": "Ask for spelling",
+      "target": {
+        "text": "How do you spell your name?",
         "audio": {
-          "text": "M, I, A",
-          "speaker": "mia"
+          "text": "How do you spell your name?",
+          "speaker": "narrator"
         }
       },
-      "id": "A1-C03-L07-S05",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "comparison",
-      "title": "Two small contrasts",
-      "items": [
-        {
-          "label": "M or N",
-          "text": "M = em. N = en.",
-          "audio": {
-            "text": "M. N.",
-            "speaker": "narrator"
-          }
-        },
-        {
-          "label": "E or I",
-          "text": "E = ee. I = eye.",
-          "audio": {
-            "text": "E. I.",
-            "speaker": "narrator"
-          }
-        }
-      ],
-      "note": "Letters can change a name. If you are not sure, check a specific letter: M or N?",
-      "id": "A1-C03-L07-S06",
-      "activity_type": null,
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "choice",
-      "activity_type": "AT-16",
-      "prompt": "Which first letter do you hear?",
-      "options": [
-        {
-          "text": "N",
-          "correct": true,
-          "feedback": "N, as in Nia. M is a different letter."
-        },
-        {
-          "text": "M",
-          "correct": false,
-          "feedback": "Listen for N: en."
-        },
-        {
-          "text": "E",
-          "correct": false,
-          "feedback": "E sounds like ee, not en."
-        }
-      ],
-      "transcript_after": true,
-      "max_replays": null,
-      "stimulus": {
-        "audio": {
-          "text": "N",
-          "speaker": "mia"
-        }
-      },
-      "id": "A1-C03-L07-S07",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
-    },
-    {
-      "type": "text_input",
-      "activity_type": "AT-07",
-      "title": "Write the name you hear",
-      "prompt": "Listen to the letters. Type the name, not the letter names.",
-      "stimulus": {
+      "meaning": "كيف تتهجّى اسمك؟",
+      "example": {
+        "text": "L-E-O.",
         "audio": {
           "text": "L, E, O",
-          "speaker": "leo"
+          "speaker": "narrator"
         }
-      },
-      "accepted": [
-        "Leo"
-      ],
-      "near_misses": [
-        {
-          "pattern": "Lio",
-          "feedback": "The middle letter is E, not I: **Leo**."
-        }
-      ],
-      "feedback_success": "L-E-O spells Leo.",
-      "feedback_no_match": "L-E-O spells **Leo**.",
-      "allow_retry": true,
-      "id": "A1-C03-L07-S08",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      }
     },
     {
+      "id": "A1-C03-L07-S09",
       "type": "reorder",
       "activity_type": "AT-08",
-      "title": "Ask for spelling",
-      "prompt": "Put the question in order.",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Ask for your partner's spelling.",
       "mode": "words",
       "items": [
         "your",
-        "spell",
         "How",
-        "name",
-        "you",
-        "do"
+        "spell",
+        "name?",
+        "do",
+        "you"
       ],
       "correct_orders": [
         [
@@ -345,148 +184,1011 @@
           "you",
           "spell",
           "your",
-          "name"
+          "name?"
         ]
       ],
-      "feedback_correct": "How do you spell your name?",
-      "feedback_incorrect": "Use **How do you spell your name?**",
-      "id": "A1-C03-L07-S09",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "audio": {
+        "text": "How do you spell your name?",
+        "speaker": "narrator"
+      },
+      "feedback_correct": "That's the question. Listen and say it.",
+      "feedback_incorrect": "Start with How do.",
+      "localizations": {
+        "ar": {
+          "prompt": "رتّب الكلمات لتسأل عن تهجئة الاسم."
+        }
+      }
     },
     {
-      "type": "pronunciation",
-      "activity_type": "AT-26",
-      "title": "Give each letter space",
-      "instruction": "Listen and say the letters with a small pause between them.",
-      "model": {
-        "text": "M — I — A",
+      "id": "A1-C03-L07-S33",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "A",
+          "audio": {
+            "text": "ay",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "B",
+          "audio": {
+            "text": "B",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "C",
+          "audio": {
+            "text": "C",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "D",
+          "audio": {
+            "text": "D",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S34",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
         "audio": {
-          "text": "M, I, A",
-          "speaker": "mia"
+          "text": "B, C, ay, D",
+          "speaker": "narrator"
         }
       },
-      "focus": {
-        "kind": "letter_clarity",
-        "marked_text": "**M** | **I** | **A**"
-      },
-      "tip": "Make M different from N, and I different from E. Check your own recording or ask a partner; typed spelling does not assess the sounds.",
-      "record": true,
-      "accepted": [
-        "M I A",
-        "M-I-A"
+      "options": [
+        {
+          "text": "C – B – A – D",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "B – C – A – D",
+          "correct": true,
+          "feedback": "Yes. B, C, A, D."
+        },
+        {
+          "text": "B – D – A – C",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
       ],
-      "near_misses": [],
-      "feedback_clear": "Letters practised. Check their sounds yourself or with a partner.",
-      "feedback_no_match": "Practise **M — I — A**.",
-      "id": "A1-C03-L07-S10",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
     },
     {
+      "id": "A1-C03-L07-S35",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "E",
+          "audio": {
+            "text": "E",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "F",
+          "audio": {
+            "text": "F",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "G",
+          "audio": {
+            "text": "G",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "H",
+          "audio": {
+            "text": "H",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S36",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "F, E, G, H",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "E – F – G – H",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "F – E – G – H",
+          "correct": true,
+          "feedback": "Yes. F, E, G, H."
+        },
+        {
+          "text": "F – E – H – G",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S37",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the name",
+      "prompt": "Listen to the letters. Type the name.",
+      "stimulus": {
+        "audio": {
+          "text": "C, ay, D, E",
+          "speaker": "narrator"
+        }
+      },
+      "accepted": [
+        "Cade"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Cabe",
+          "feedback": "Listen again. The spelling is C – a – d – e."
+        },
+        {
+          "pattern": "Cage",
+          "feedback": "Listen again. The spelling is C – a – d – e."
+        },
+        {
+          "pattern": "Cad",
+          "feedback": "Listen again. The spelling is C – a – d – e."
+        }
+      ],
+      "feedback_success": "That's the spelling you heard.",
+      "feedback_no_match": "Listen to the individual letters again. The name is Cade.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى الحروف واكتب الاسم."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S38",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "I",
+          "audio": {
+            "text": "eye",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "J",
+          "audio": {
+            "text": "J",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "K",
+          "audio": {
+            "text": "K",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "L",
+          "audio": {
+            "text": "L",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S39",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "eye, J, K, L",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "I – G – K – L",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "I – J – K – L",
+          "correct": true,
+          "feedback": "Yes. I, J, K, L."
+        },
+        {
+          "text": "E – J – K – L",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S40",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "M",
+          "audio": {
+            "text": "M",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "N",
+          "audio": {
+            "text": "N",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "O",
+          "audio": {
+            "text": "O",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "P",
+          "audio": {
+            "text": "P",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S41",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "M, N, O, P",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "N – M – O – P",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "M – N – O – P",
+          "correct": true,
+          "feedback": "Yes. M, N, O, P."
+        },
+        {
+          "text": "M – N – O – B",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S42",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the name",
+      "prompt": "Listen to the letters. Type the name.",
+      "stimulus": {
+        "audio": {
+          "text": "N, E, L, L",
+          "speaker": "narrator"
+        }
+      },
+      "accepted": [
+        "Nell"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Mell",
+          "feedback": "Listen again. The spelling is N – e – l – l."
+        },
+        {
+          "pattern": "Nel",
+          "feedback": "Listen again. The spelling is N – e – l – l."
+        },
+        {
+          "pattern": "Nill",
+          "feedback": "Listen again. The spelling is N – e – l – l."
+        }
+      ],
+      "feedback_success": "That's the spelling you heard.",
+      "feedback_no_match": "Listen to the individual letters again. The name is Nell.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى الحروف واكتب الاسم."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S43",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "Q",
+          "audio": {
+            "text": "Q",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "R",
+          "audio": {
+            "text": "R",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "S",
+          "audio": {
+            "text": "S",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "T",
+          "audio": {
+            "text": "T",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S44",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "Q, R, S, T",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "Q – R – T – S",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "Q – R – S – T",
+          "correct": true,
+          "feedback": "Yes. Q, R, S, T."
+        },
+        {
+          "text": "K – R – S – T",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S45",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "U",
+          "audio": {
+            "text": "U",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "V",
+          "audio": {
+            "text": "V",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "W",
+          "audio": {
+            "text": "W",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S46",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "U, V, W",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "U – W – B",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "U – V – W",
+          "correct": true,
+          "feedback": "Yes. U, V, W."
+        },
+        {
+          "text": "V – U – W",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S47",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Write the name",
+      "prompt": "Listen to the letters. Type the name.",
+      "stimulus": {
+        "audio": {
+          "text": "Q, U, eye, N, N",
+          "speaker": "narrator"
+        }
+      },
+      "accepted": [
+        "Quinn"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Quin",
+          "feedback": "Listen again. The spelling is Q – u – i – n – n."
+        },
+        {
+          "pattern": "Qinn",
+          "feedback": "Listen again. The spelling is Q – u – i – n – n."
+        },
+        {
+          "pattern": "Quimm",
+          "feedback": "Listen again. The spelling is Q – u – i – n – n."
+        }
+      ],
+      "feedback_success": "That's the spelling you heard.",
+      "feedback_no_match": "Listen to the individual letters again. The name is Quinn.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى الحروف واكتب الاسم."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S48",
+      "type": "phrase_set",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Listen and repeat",
+      "phrases": [
+        {
+          "text": "X",
+          "audio": {
+            "text": "X",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Y",
+          "audio": {
+            "text": "why",
+            "speaker": "narrator"
+          }
+        },
+        {
+          "text": "Z",
+          "audio": {
+            "text": "zed",
+            "speaker": "narrator"
+          }
+        }
+      ],
+      "note": "Listen to each letter name and say it.",
+      "localizations": {
+        "ar": {
+          "note": "استمع إلى اسم كل حرف وكرّره."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S49",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Listen. Which letters do you hear, in order?",
+      "stimulus": {
+        "audio": {
+          "text": "X, why, zed",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "X – I – Z",
+          "correct": false,
+          "feedback": "Listen again to the order of the letters."
+        },
+        {
+          "text": "X – Y – Z",
+          "correct": true,
+          "feedback": "Yes. X, Y, Z."
+        },
+        {
+          "text": "X – Z – Y",
+          "correct": false,
+          "feedback": "Listen again to each letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الحروف بالترتيب."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S50",
+      "type": "choice",
+      "activity_type": "AT-16",
+      "support_level": "S1",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "prompt": "Which name do you hear?",
+      "stimulus": {
+        "audio": {
+          "text": "K, ay, why",
+          "speaker": "narrator"
+        }
+      },
+      "options": [
+        {
+          "text": "Kai",
+          "correct": false,
+          "feedback": "Listen to the final letter."
+        },
+        {
+          "text": "Kay",
+          "correct": true,
+          "feedback": "Yes. K-A-Y."
+        },
+        {
+          "text": "Jay",
+          "correct": false,
+          "feedback": "Listen to the first letter."
+        }
+      ],
+      "transcript_after": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع واختر الاسم الصحيح."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S20",
+      "type": "dialogue",
+      "activity_type": "AT-16",
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Check a letter",
+      "instruction": "Listen to the correction.",
+      "lines": [
+        {
+          "speaker": "mia",
+          "text": "Nell. N-E-L-L.",
+          "audio": {
+            "text": "Nell. N, E, L, L",
+            "speaker": "mia"
+          }
+        },
+        {
+          "speaker": "leo",
+          "text": "M or N?",
+          "audio": {
+            "text": "M, or N?",
+            "speaker": "leo"
+          }
+        },
+        {
+          "speaker": "mia",
+          "text": "N, not M.",
+          "audio": {
+            "text": "N, not M.",
+            "speaker": "mia"
+          }
+        }
+      ]
+    },
+    {
+      "id": "A1-C03-L07-S11",
       "type": "guided_exchange",
       "activity_type": "AT-30",
-      "title": "Check Mia’s name",
-      "situation": "You are Mia for this short practice. Leo writes Nia by mistake.",
-      "goal": "Give the spelling and correct the first letter.",
-      "phrase_bank": [
-        "M-I-A.",
-        "No, M, not N."
-      ],
+      "support_level": "S2",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Welcome a new visitor",
+      "situation": "Alex plays a visitor called Neil. Your invented practice name is Nola.",
+      "goal": "Ask the visitor to spell his name, spell your practice name, and correct the first letter.",
       "turns": [
         {
-          "speaker": "leo",
-          "text": "How do you spell your name?",
+          "speaker": "alex",
+          "text": "Hi!",
           "audio": {
-            "text": "How do you spell your name?",
-            "speaker": "leo"
+            "text": "Hi!",
+            "speaker": "alex"
           }
         },
         {
           "learner": {
-            "move": "spell Mia",
+            "move": "ask spelling",
             "required": true,
+            "instruction": "Ask the visitor to spell his name.",
             "accepted": [
-              "M I A",
-              "M-I-A"
+              "How do you spell your name?",
+              "How do you spell it?",
+              "Can you spell your name [please]?"
             ],
             "near_misses": [
               {
-                "pattern": "Mia",
-                "feedback": "Say the separate letters this time: **M-I-A**."
+                "pattern": "What's your name?",
+                "feedback": "Ask how to spell the name."
               }
             ],
-            "feedback_no_match": "Say **M-I-A**.",
+            "feedback_no_match": "Ask: How do you spell your name?",
             "branches": []
           }
         },
         {
-          "speaker": "leo",
-          "text": "N-I-A?",
+          "speaker": "alex",
+          "text": "My name is Neil. N-E-I-L. How do you spell your name?",
           "audio": {
-            "text": "N-I-A?",
-            "speaker": "leo"
+            "text": "My name is Neil. N, E, eye, L. How do you spell your name?",
+            "speaker": "alex"
           }
         },
         {
           "learner": {
-            "move": "correct N to M",
+            "move": "spell name",
             "required": true,
+            "instruction": "Spell your practice name, letter by letter.",
             "accepted": [
-              "No, M, not N.",
-              "No, M I A.",
-              "M, not N."
+              "N O L A",
+              "N-O-L-A"
             ],
             "near_misses": [
               {
-                "pattern": "Yes",
-                "feedback": "Leo said N. Correct it: **No, M, not N**."
+                "pattern": "Nola",
+                "feedback": "Give each letter separately, not the whole name."
+              },
+              {
+                "pattern": "M O L A",
+                "feedback": "Check the first letter."
               }
             ],
-            "feedback_no_match": "Say **No, M, not N**.",
+            "feedback_no_match": "Spell it: N-O-L-A.",
             "branches": []
           }
         },
         {
-          "speaker": "leo",
-          "text": "M-I-A. Thank you.",
+          "speaker": "alex",
+          "text": "M or N?",
           "audio": {
-            "text": "M-I-A. Thank you.",
-            "speaker": "leo"
+            "text": "M, or N?",
+            "speaker": "alex"
+          }
+        },
+        {
+          "learner": {
+            "move": "correct letter",
+            "required": true,
+            "instruction": "Correct the first letter.",
+            "accepted": [
+              "N.",
+              "N, not M.",
+              "No, N.",
+              "No, N, not M.",
+              "It's N."
+            ],
+            "near_misses": [
+              {
+                "pattern": "M",
+                "feedback": "Check the first letter of your practice name."
+              }
+            ],
+            "feedback_no_match": "Say: N, not M.",
+            "branches": []
+          }
+        },
+        {
+          "speaker": "alex",
+          "text": "Thanks!",
+          "audio": {
+            "text": "Thanks!",
+            "speaker": "alex"
           }
         }
       ],
-      "feedback_success": "You made the name clear.",
+      "feedback_success": "You've practised the exchange.",
       "text_fallback": true,
-      "allow_retry": true,
-      "id": "A1-C03-L07-S11",
-      "support_level": "S0",
-      "scored": false,
-      "critical": false,
-      "cta": "Continue"
+      "allow_retry": true
     },
     {
-      "type": "speaking",
-      "activity_type": "AT-35",
-      "title": "A name of your choice",
-      "prompt": "Choose your own name or an invented one. Say My name is…, then spell it aloud. Ask a partner to write it and check their spelling.",
-      "secondary_text": "Self/partner review: same name and letters; clear letter order; correct any confused letter. There is no automatic sound or name-spelling grade.",
-      "accepted": [],
-      "near_misses": [],
-      "feedback_no_match": "Use the alphabet reference and compare with your partner’s spelling.",
-      "feedback_success": "Review the spelling with your partner.",
-      "allow_retry": true,
-      "text_fallback": true,
-      "assessment_mode": "self_or_partner_review_pending",
-      "id": "A1-C03-L07-S12",
-      "support_level": "S0",
+      "id": "A1-C03-L07-S21",
+      "type": "text_input",
+      "activity_type": "AT-07",
+      "support_level": "S2",
       "scored": false,
       "critical": false,
-      "cta": "Finish lesson"
+      "cta": "Continue",
+      "title": "Write the name",
+      "prompt": "Listen to the letters. Type the name.",
+      "stimulus": {
+        "audio": {
+          "text": "R, O, W, ay, N",
+          "speaker": "narrator"
+        }
+      },
+      "accepted": [
+        "Rowan"
+      ],
+      "near_misses": [
+        {
+          "pattern": "Rohan",
+          "feedback": "Listen again. The spelling is R – o – w – a – n."
+        },
+        {
+          "pattern": "Roan",
+          "feedback": "Listen again. The spelling is R – o – w – a – n."
+        },
+        {
+          "pattern": "Rown",
+          "feedback": "Listen again. The spelling is R – o – w – a – n."
+        }
+      ],
+      "feedback_success": "That's the spelling you heard.",
+      "feedback_no_match": "Listen to the individual letters again. The name is Rowan.",
+      "allow_retry": true,
+      "localizations": {
+        "ar": {
+          "prompt": "استمع إلى الحروف واكتب الاسم."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S12",
+      "type": "open_response",
+      "activity_type": "AT-35",
+      "support_level": "S3",
+      "scored": false,
+      "critical": false,
+      "cta": "Continue",
+      "title": "Spell a name of your choice",
+      "prompt": "Say your name or an invented name, then spell it letter by letter. You can type the letters instead.",
+      "situation": null,
+      "support": null,
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave a name.",
+        "I spelled each letter in order."
+      ],
+      "model": {
+        "text": "My name is Max. M-A-X.",
+        "audio": {
+          "text": "My name is Max. M, ay, X",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare with the example. Practise again if you want.",
+      "localizations": {
+        "ar": {
+          "prompt": "اذكر اسمك أو اسمًا خياليًا، ثم تهجّه حرفًا حرفًا. يمكنك كتابة الحروف بدلًا من النطق.",
+          "checklist": [
+            "ذكرت اسمًا.",
+            "هجّأت الحروف بالترتيب."
+          ],
+          "feedback_done": "قارن إجابتك بالمثال. تدرّب مرة أخرى إذا أردت."
+        }
+      }
+    },
+    {
+      "id": "A1-C03-L07-S23",
+      "type": "recap",
+      "activity_type": null,
+      "support_level": null,
+      "scored": false,
+      "critical": false,
+      "cta": "Finish lesson",
+      "title": "Make a name clear",
+      "items": [
+        "Ask how to spell a name.",
+        "Listen and write the letters.",
+        "Correct a letter."
+      ]
     }
   ]
 }

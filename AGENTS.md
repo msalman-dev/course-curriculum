@@ -165,3 +165,6 @@ The full standard is `00-project/authoring/standards-v2/CONTENT_AUTHORING_GUIDEL
 ## Resume here
 
 Read `00-project/START_HERE.md`, then `PROJECT_STATE.md` and `WORK_QUEUE.md`.
+
+## Current ChatGPT continuation point (7 December 2026)
+For new chats continuing the A1 curriculum experience-design work, read `00-project/handoff/CONTINUE-COURSE-AUTHORING.md` first, then the live contracts and current PR branch. It records the verified Chapter 3 state and review workflow; it does not override accepted snapshots or permit merging. The dated Chapter 3 intake README is historical. Next educational design: A1-C03-L05 (position 11), after the integrated L09 v1.1 form lesson. Update the handoff as work advances.

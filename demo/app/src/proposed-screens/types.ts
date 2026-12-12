@@ -208,6 +208,26 @@ export interface PatternExplorerScreen extends ScreenBase {
   note?: LocalizedField | null;
 }
 
+export interface PracticeFormField {
+  id: string;
+  label: string;
+  meaning: string;
+  kind: 'name' | 'age' | 'phone' | 'email' | 'address';
+  answer: string;
+  initial?: string;
+  audio?: LcAudio;
+}
+export interface FormCompletionScreen extends ScreenBase {
+  type: 'form_completion';
+  title: LocalizedField;
+  prompt: LocalizedField;
+  form_title: string;
+  mode: 'edit' | 'review';
+  fields?: PracticeFormField[];
+  reference?: { title: string; rows: { label: string; value: string }[]; collapsible?: boolean };
+  sources?: string[];
+  check_label?: string;
+}
 export type PreviewScreenPayload =
   | Exclude<LessonScreenPayload, { type: 'recap' }>
   | SceneSequenceScreen
@@ -216,7 +236,8 @@ export type PreviewScreenPayload =
   | OpenResponseScreen
   | WordFormsScreen
   | RecapScreen
-  | MatchingScreen;
+  | MatchingScreen
+  | FormCompletionScreen;
 
 /** Fields any screen may carry (proposed). */
 export interface ProposedScreenFields {
