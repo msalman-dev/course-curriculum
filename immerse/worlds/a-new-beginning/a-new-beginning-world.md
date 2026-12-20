@@ -20,7 +20,7 @@ Keep each encounter understandable from its opening image and a short spoken cue
 | Leo | Italian student | Takes a moment before speaking. Notices small details. |
 | You | New student | Choose what to say about yourself. Become the person who welcomes someone else. |
 
-Only Emma appears in the pilot. No new named receptionist is required. The teacher can be an off-screen voice. Names, roles and places are provisional. Keep existing Kai and Mia series unchanged.
+Only Emma appears on screen in the two reception stories. Sam is a visitor heard off screen in Story 2. Keep the speaker label neutral until the learner hears the name. No new named receptionist is required. The teacher can be an off-screen voice. Names, roles and places are provisional. Keep existing Kai and Mia series unchanged.
 
 ## Later series, parked for review
 
