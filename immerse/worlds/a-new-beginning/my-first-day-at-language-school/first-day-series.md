@@ -13,7 +13,7 @@ Each episode has a single location, a reason to speak and an observable result. 
 | Story | Scene and reason to speak | Learner language | Result |
 |---|---|---|---|
 | 1. Welcome! | Reception. Emma gives out blank name badges. | Hello. / I’m … / What’s your name? | Exchange names and greet Emma by name. |
-| 2. Is That Sam or Pam? | Reception. Help Emma return a badge to Sam. Two similar names are visible. | Sorry? / Sam? / S–A–M. / That’s right. | Confirm one name after hearing it spelled. Offer letter audio through existing recorded lines. Spelling your full name is optional. |
+| 2. Is That Sam or Pam? | Reception. A visitor asks for a badge. Find out who it belongs to. Two similar names are visible. | Sorry? / Sam? / S–A–M. / That’s right. | Ask for a repeat or confirm directly. Hear the three letters only on the repeat route. |
 | 3. Which Classroom? | Hallway. You hear “Room two” but pass two doors. | Room two? / This one? / Thank you. | Confirm the door using speech and visible room numbers. No directions vocabulary test. |
 | 4. Is This Seat Free? | Classroom. Adam’s bag is on the only spare chair. | Excuse me. / Is this seat free? / Thanks. / I’m … | Ask before sitting. Adam moves his bag and introduces himself. |
 | 5. Where Are You From? | Classroom. Sofia and the learner are waiting for class to start. | I’m from … / And you? | Exchange one detail. Accept a city or country. No nationality list. |
@@ -58,4 +58,6 @@ Reuse “I’m …” in 1, 4 and 8, repetition requests in 2 and 6, and “This
 
 **Pilot check** — Can a learner with no English reading greet Emma, say a chosen name and recognise her name by ear? Can someone starting directly at Story 7 work out who to introduce? Observe hesitation and replay use before changing the player.
 
-**Status** — English and Arabic drafts for Story 1 only. Stories 2–8 are outlines with one dialogue example. No images, recordings, build, playtest or release. Next step after review is to pilot the reception exchange and check the difficulty of Story 2.
+**Narration** — Establish the place and the immediate situation in plain English. Give the learner a moment to look. Contextual lines carry no vocabulary test. Let the characters speak for themselves and keep the answer open.
+
+**Status** — Stories 1 and 2 have English and Arabic drafts. Story 1 uses the approved opening. Stories 3–8 are outlines with one dialogue example. The Arabic needs review. No images, recordings, build, playtest or release. Next writing task is Story 3. Check both reception stories with beginning listeners before production.
