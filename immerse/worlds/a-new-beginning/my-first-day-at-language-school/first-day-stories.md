@@ -77,46 +77,46 @@ Imagine another student arrives at the desk. Give 18–20 one at a time. Wait be
 
 ## Story 2 — Is That Sam or Pam?
 
-**Pre-A1 with audio support · Reception · Emma, you and Sam (off screen).** Ask for a repeat, confirm a name and hand over the correct badge. No alphabet prerequisite.
+**Pre-A1 · Reception · Emma, you and another student.** Ask a name, check what you heard and pass the right badge. No spelling required.
 
 ### Two badges
 
-Same desk. Show two identical badges with SAM and PAM added as game text. Keep both within the mobile safe area. Play each badge name with its position before the visitor speaks. Keep this orientation available on replay. No personal information from Story 1 needed.
+You are beside the collection tray. Emma places two finished badges on it for students to collect. A classmate just behind you cannot reach the tray. Emma reads each name as its badge is highlighted, SAM then PAM. Use the same desk and existing marks. The visitor is off screen. Keep speaker labels neutral until the handover.
 
 | ID | Voice | English |
 |---|---|---|
-| 2.01 | Narrator | You’re at the school reception. Emma needs a hand. |
-| 2.02 | Emma | Can you help me, please? |
-| 2.03 | You | Sure! |
-| 2.04 | Emma | Sam on the left. Pam on the right. |
-| 2.05 | Visitor | Hi! Can I have my badge, please? |
+| 2.01 | Narrator | You’re at reception. Two more badges are ready. |
+| 2.02 | Emma | Sam… |
+| 2.03 | Emma | and Pam. |
+| 2.04 | Student | Excuse me. Can you pass me my badge, please? |
+| 2.05 | You | Sure! |
 
-### Ask before you hand it over
+### Which badge?
 
-Pause for the question. Offer 2.06 as a model. The visitor speaks normally. No artificial noise or deliberately unclear speech.
+Pause for a name question. Offer 2.06 after the attempt. Play 2.07 naturally, with no artificial noise. Replay the names and highlights together on request.
 
 | ID | Voice | English |
 |---|---|---|
 | 2.06 | You · model | What’s your name? |
-| 2.07 | Visitor | Sam. |
+| 2.07 | Student | Sam. |
 | 2.08 | You · repeat | Sorry? |
 | 2.09 | You · repeat | Again, please. |
 | 2.10 | You · check | Sam? |
-| 2.11 | Visitor · repeat | Sam. S–A–M. |
-| 2.12 | Visitor · confirm | Yes, that’s right. |
+| 2.11 | Student · repeat | Sam. My name’s Sam. |
+| 2.12 | Student · confirmation | Yes, that’s right. |
 
-Play 2.08–2.10. Each response works. After 2.08 or 2.09, play 2.11 and let the learner say “Sam?” before hearing 2.10 as a model. After a direct check, go straight to 2.12. Never require a learner who heard the name to pretend otherwise. Letter names are optional listening support.
+Play 2.08–2.10 as spoken choices. Both repeat requests get 2.11. The direct check gets 2.12. Both paths lead to the same two badges. Keep the answer accessible through captions as usual. Do not mark the correct badge before the tap.
 
-### Hand over the badge
+### Pass the badge
 
-Tap SAM. If PAM is selected, keep both badges in place, play 2.13 and retry. On SAM, play 2.14–2.16. No new picture of the visitor needed.
+On PAM, play 2.13 and let the learner try again. On SAM, play 2.14–2.15. Leave a beat for the learner’s own reply before 2.16.
 
 | ID | Voice | English |
 |---|---|---|
-| 2.13 | Visitor · retry | That’s Pam. I’m Sam. |
+| 2.13 | Student · retry | Oh, that’s Pam’s. I’m Sam. |
 | 2.14 | You | Here you are. |
 | 2.15 | Sam | Thank you! |
-| 2.16 | You | You’re welcome! |
+| 2.16 | You · model | You’re welcome! |
 
 ### Learning Studio
 
@@ -155,4 +155,93 @@ Emma plays a new visitor. Listen to the exchange one turn at a time. Give the le
 | 2.27 | Emma · model | That’s right! |
 
 **Use** — What’s your name? · Sorry? · Again, please · Sam? · Here you are.  
-**Understand first** — badge · on the left / right · Can I have …? · That’s right. The central skill is checking a name. Do not grade spelling.
+**Understand first** — badge · Can you pass me …? · That’s right. The central skill is checking a name. Do not grade spelling.
+
+## Story 3 — Which Classroom?
+
+**Pre-A1 / early A1 · School hallway · Emma and you.** Ask which room to go to, check a number and find the door. No previous episode required.
+
+### Two doors
+
+A single hallway view. Two equally clear doors marked 2 and 3, with the numerals above the caption area. No arrows, colours or lighting that identify the answer. Emma is nearby. Use existing marks and recorded lines for a short audio tour before the question.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.01 | Narrator | It’s time for class. You can see two doors. |
+| 3.02 | Narrator | Room two… |
+| 3.03 | Narrator | and Room three. |
+| 3.04 | Emma | Hi! Can I help? |
+
+### Ask Emma
+
+Play both replies. For 3.06, Emma answers the question kindly in 3.07 and the learner can ask about the room. For 3.05, continue with 3.08.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.05 | You · ask | Yes, please. Which room am I in? |
+| 3.06 | You · different question | What’s your name? |
+| 3.07 | Emma · redirect | I’m Emma. Can I help? |
+| 3.08 | Emma | You’re in Room two. |
+
+### Check what you heard
+
+Play 3.09–3.11. For 3.09 use 3.12, for 3.10 use 3.13 and for 3.11 use 3.14. Checking an incorrect number is a useful question. No error penalty. All paths lead to the doors.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.09 | You · check | Room two? |
+| 3.10 | You · repeat | Again, please? |
+| 3.11 | You · check | Room three? |
+| 3.12 | Emma | Yes, that’s right. |
+| 3.13 | Emma | Of course. Room two. |
+| 3.14 | Emma | Oh, no. Room two. |
+
+### Find your classroom
+
+Tap a door. Play 3.15 for either tap. Door 3 gets 3.16 and a retry. Door 2 gets 3.17. Pause for thanks, then 3.18–3.19. End in the hallway. No classroom artwork is needed.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.15 | You | This one? |
+| 3.16 | Emma · retry | That’s Room three. Try the other door. |
+| 3.17 | Emma | Yes, that’s it! |
+| 3.18 | You · model | Thank you! |
+| 3.19 | Emma | You’re welcome. Enjoy your class! |
+
+### Learning Studio
+
+Reuse the hallway. For each spoken instruction, tap the matching door. On a mismatch replay the number with its mark, then retry. These are short listening exercises outside the story. Your assigned classroom stays the same.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.20 | Guide | Show me Room three. |
+| 3.21 | Guide | Show me Room two. |
+
+### Listen & repeat
+
+Reuse the question from 3.05, then 3.09, 3.10 and 3.15. Contrast the falling answer in 3.08 with the rising check in 3.09. Accept “Which room?” as an early response.
+
+### Remember
+
+The guide voices a different person. Play 3.22 with no highlighted door. Let the learner repeat the number as a question before offering 3.23.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.22 | Guide · role-play | I’m in Room three. |
+| 3.23 | You · model | Room three? |
+
+### Your turn
+
+You have a different class tomorrow. The guide sets the time in the learner’s language. Reuse the same image. Start with 3.24. Let the learner ask, then offer 3.25. Give 3.26, wait for a check, then offer 3.27. Let the learner finish in their own words before the optional 3.28. Responses are practice, not automatically judged.
+
+| ID | Voice | English |
+|---|---|---|
+| 3.24 | Emma | Can I help? |
+| 3.25 | You · example | Which room am I in? |
+| 3.26 | Emma | Room three. |
+| 3.27 | You · example | Room three? |
+| 3.28 | You · example | Thanks, Emma! |
+
+**Use** — Which room? / Which room am I in? · Room two? · This one? · Thank you.  
+**Understand first** — Can I help? · the other door · Enjoy your class!.  
+**Success** — Ask or signal the need for a room, check the number and identify the matching door. Observe speech separately from tapping.
