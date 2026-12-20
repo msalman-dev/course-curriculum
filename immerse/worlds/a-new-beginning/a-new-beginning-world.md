@@ -20,7 +20,7 @@ Keep each encounter understandable from its opening image and a short spoken cue
 | Leo | Italian student | Takes a moment before speaking. Notices small details. |
 | You | New student | Choose what to say about yourself. Become the person who welcomes someone else. |
 
-Only Emma appears on screen in the two reception stories. Sam is a visitor heard off screen in Story 2. Keep the speaker label neutral until the learner hears the name. No new named receptionist is required. The teacher can be an off-screen voice. Names, roles and places are provisional. Keep existing Kai and Mia series unchanged.
+Only Emma appears on screen in the two reception stories. Sam is a fellow student heard off screen in Story 2. Keep the speaker label neutral until the learner hears the name. No new named receptionist is required. The teacher can be an off-screen voice. Names, roles and places are provisional. Keep existing Kai and Mia series unchanged.
 
 ## Series roadmap | Start here in a new chat
 
@@ -28,7 +28,7 @@ The owner selected a world organised around everyday experiences. The list below
 
 | Ref | Series | Entry range | What the learner can do | Example encounter |
 |---|---|---|---|---|
-| 01 | [My First Day at Language School](my-first-day-at-language-school/first-day-series.md) | Pre-A1–A1 | Exchange names, ask for clarification and introduce two people. | Help a visitor collect the right name badge. |
+| 01 | [My First Day at Language School](my-first-day-at-language-school/first-day-series.md) | Pre-A1–A1 | Exchange names, ask for clarification and introduce two people. | Pass a classmate the right badge. |
 | 02 | Meeting My New Flatmates | A1 | Introduce yourself at home, ask about shared space and agree where things belong. | Two shelves are full. Ask which one you can use. |
 | 03 | My First Trip to the Café | A1 | Join a table, order for yourself and check a friend’s order. | Two cups arrive. Find out which drink is yours. |
 | 04 | Getting to Know the Neighbourhood | A1–A2 | Find a local service, ask for directions and check a landmark. | Two streets look alike. Confirm which turn leads to the pharmacy. |
@@ -46,7 +46,7 @@ The earlier labels “Our First Café Break”, “Finding My Way Around” and 
 ### Resume the work
 
 1. Read this page, the [school plan](my-first-day-at-language-school/first-day-series.md), the [English scripts](my-first-day-at-language-school/first-day-stories.md) and [Arabic companion](my-first-day-at-language-school/first-day-arabic.md) on the same branch.
-2. Current checkpoint: the owner approved the warmer narrator opening for Welcome! Stories 1 and 2 have bilingual drafts. The badge scene in Story 2 is ready for editorial review. Stories 3–8 have outlines only, plus a dialogue example for 7. Continue with **Which Classroom?** after reviewing Story 2. All remaining series are ideas for later.
+2. Current checkpoint: the owner approved the warmer narrator opening for Welcome! Stories 1–3 have bilingual drafts. In Story 2 a fellow student asks you to pass a badge. No alphabet knowledge is needed. Story 3 practises confirming room numbers. These drafts have had a text review only. Stories 4–8 are outlines with a dialogue example for 7. Continue with Story 4, **Is This Seat Free?** All remaining series are ideas for later.
 3. Preserve one clear reason to speak in each scene. Keep locations simple, let characters respond naturally, and allow optional callbacks. The learner can start any story independently. Use course content to check difficulty and link practice. The order follows everyday situations.
 4. For first-time learners, keep the narrator warm and brief. Separate language needed to understand the scene from what the learner must say. Model short chunks through audio and pictures. Accept equivalent replies. Let learners speak before hearing a possible answer. No automatic scoring of open speech.
 5. Reuse current player interactions. No new exercise types. Maintain aligned English and Arabic line IDs, hide Arabic choice hints until selection, and check mobile caption clearance before making art. Keep content, artwork, implementation, playtest and publication statuses separate.
