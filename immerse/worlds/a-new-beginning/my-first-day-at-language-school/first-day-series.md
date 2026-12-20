@@ -12,9 +12,9 @@ Each episode has a single location, a reason to speak and an observable result. 
 
 | Story | Scene and reason to speak | Learner language | Result |
 |---|---|---|---|
-| 1. Welcome! | Reception. Emma gives out blank name badges. | Hello. / I’m … / What’s your name? | Exchange names and greet Emma by name. |
-| 2. Is That Sam or Pam? | Reception. A visitor asks for a badge. Find out who it belongs to. Two similar names are visible. | Sorry? / Sam? / S–A–M. / That’s right. | Ask for a repeat or confirm directly. Hear the three letters only on the repeat route. |
-| 3. Which Classroom? | Hallway. You hear “Room two” but pass two doors. | Room two? / This one? / Thank you. | Confirm the door using speech and visible room numbers. No directions vocabulary test. |
+| 1. Welcome! | Reception. Emma gives out blank name badges. | Hello. / I’m … / What’s your name? | Greet Emma and give a chosen name. Practise asking a new student’s name. |
+| 2. Is That Sam or Pam? | Reception. A student behind you asks you to pass a badge from a tray. Two similar names are visible. | What’s your name? / Sorry? / Again, please. / Sam? | Ask for a repeat or confirm directly. Pass the matching badge without spelling. |
+| 3. Which Classroom? | Hallway. Two classroom doors are visible. Ask Emma which one is yours. | Which room? / Room two? / This one? / Thank you. | Confirm the door using speech and visible room numbers. No directions vocabulary test. |
 | 4. Is This Seat Free? | Classroom. Adam’s bag is on the only spare chair. | Excuse me. / Is this seat free? / Thanks. / I’m … | Ask before sitting. Adam moves his bag and introduces himself. |
 | 5. Where Are You From? | Classroom. Sofia and the learner are waiting for class to start. | I’m from … / And you? | Exchange one detail. Accept a city or country. No nationality list. |
 | 6. One More Time, Please | Classroom. The teacher gives a short instruction. Two books are visible. | Sorry? / Again, please. / The blue one? | Request a repeat and confirm which book to open. Offer replay from the first line. |
@@ -24,7 +24,8 @@ Each episode has a single location, a reason to speak and an observable result. 
 ## Why these boundaries matter
 
 - Story 1 combines hello and name exchange in one conversation. A first-time learner can succeed with “Hi” and a name. The full question is modelled first.
-- Story 2 narrows the alphabet task to one meaningful distinction. If beginners stall here, offer it as optional practice or move it later. There is no requirement to spell an unfamiliar name to continue.
+- Story 2 transfers the question to a real request. Use audio and highlights to distinguish the badges. Leave spelling to a later encounter.
+- Story 3 transfers a name check to a room number. Accept either a repetition request or an attempt to check the number.
 - Story 7 is the main introduction scene. Teach “This is my friend” as a whole expression. Avoid testing possessive grammar.
 - Story 8 supplies the relationships again. Model “See you tomorrow” in the opening as Adam says goodbye to a classmate. A short “Bye” also works.
 
@@ -54,10 +55,10 @@ The unfinished question gives the learner a reason to introduce Adam. If the lea
 
 Use familiar picture changes, taps, spoken options, Listen & repeat and speak-then-model prompts. Do not assume open speech is recorded or assessed. Always give an audio route through essential prompts. Use captions as support. Keep Arabic for answer choices hidden until selection. Keep important objects clear of the caption overlay on mobile landscape.
 
-Reuse “I’m …” in 1, 4 and 8, repetition requests in 2 and 6, and “This is …” in 7 and 8. These are planned recurrences. Verify them when writing the remaining scripts.
+Reuse “I’m …” in 1, 4 and 8, repetition requests in 2, 3 and 6, and “This is …” in 7 and 8. These are planned recurrences. Verify them when writing the remaining scripts.
 
 **Pilot check** — Can a learner with no English reading greet Emma, say a chosen name and recognise her name by ear? Can someone starting directly at Story 7 work out who to introduce? Observe hesitation and replay use before changing the player.
 
 **Narration** — Establish the place and the immediate situation in plain English. Give the learner a moment to look. Contextual lines carry no vocabulary test. Let the characters speak for themselves and keep the answer open.
 
-**Status** — Stories 1 and 2 have English and Arabic drafts. Story 1 uses the approved opening. Stories 3–8 are outlines with one dialogue example. The Arabic needs review. No images, recordings, build, playtest or release. Next writing task is Story 3. Check both reception stories with beginning listeners before production.
+**Status** — Stories 1–3 have English and Arabic drafts. Story 1 uses the approved opening. Stories 4–8 are outlines with one dialogue example. The Arabic needs review. No images, recordings, build, playtest or release. Next writing task is Story 4. Check both reception stories and the hallway scene with beginning listeners before production.
