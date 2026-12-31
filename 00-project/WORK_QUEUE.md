@@ -1,5 +1,7 @@
 # Work queue
 
+**A1 Chapter 3 · December 31 review.** [Reconcile the L05 candidate](handoff/CONTINUE-COURSE-AUTHORING.md#6-reconcile-l05-before-authoring) before starting the checkpoint. Owner acceptance and audio recovery checks remain open. The earlier queue below covers other work.
+
 Updated 29 Nov 2026. Earlier queues are in `history/2026-10-27-before-consolidation/WORK_QUEUE.md` (historical; B2 C05–C08 bulk production is cancelled).
 
 ## Now

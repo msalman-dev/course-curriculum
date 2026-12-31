@@ -1,14 +1,11 @@
 # Continue LanguaCinema course authoring — new-chat handoff
-Updated 7 December 2026. This is the continuation point for the owner and any AI collaborator, not a chapter acceptance or release record.
+## 1. Resume a review in a fresh account
 
-## 1. Start here (do not restart the course)
-Repository: https://github.com/msalman-dev/course-curriculum
-Active review branch: `review/a1-c03-experience-designs`
-Open PR #1: https://github.com/msalman-dev/course-curriculum/pull/1
-Verified content baseline: `91ba43d6cbc6b8d529fa6e8ac03282eaa8fb673e` (subsequent handoff-only commit does not change lessons).
-Always inspect the current PR/head and chapter manifest first; the repository may have advanced since this file was written. Do not treat master or dated intake reports as the latest working content. Do not merge, deploy, modify the main app or mark a lesson accepted merely because CI passes.
+Read [the independent review guide](INDEPENDENT-COURSE-REVIEW.md) for the opening prompt and worked probes. Start with [the L05 reconciliation below](#6-reconcile-l05-before-authoring). The December 7 baseline and December 12 follow-up below are historical.
 
-Read these live files on the review branch, not archived or stale copies:
+PR #1 merged into master at d8e2c483. Check the current branch, commit, chapter manifest and any newer local changes before authoring. A review pack may be ahead of GitHub. CI cannot grant owner acceptance or permission to merge, deploy or change the app.
+
+Read these live files on the branch under review, not archived or stale copies:
 - `AGENTS.md`
 - `00-project/WORK_QUEUE.md` (earlier chapters and pending issues; may lag C03)
 - `00-project/authoring/README.md`, `LESSON_FORMAT.md`, `SCREEN_TYPES.md`, `TESTING_POLICY.md`
@@ -43,7 +40,7 @@ For each lesson:
 6. Commit to active review branch/PR; run policy-appropriate validation and CI; inspect logs rather than trusting green badge. Report actual results, warnings, report-only failures, changes, decisions and limits. Owner manual review is separate from implementation and technical validation. Real browser, Arabic, narrow-width, keyboard, voice and accessibility checks where relevant, per live testing policy. Avoid rerunning costly full browser suites on every content-only change: chapter/regression gates are defined in TESTING_POLICY.md. No acceptance snapshot until explicitly approved. Changes to accepted content require a new version; never overwrite old snapshots.
 7. Update this handoff (or successor) with current branch/head, exact files, statuses, owner decisions, tests, limitations and next step after meaningful milestones. Keep the repository self-contained so future chats can recover context.
 
-## 5. Chapter 3: Sharing Your Details — verified working state
+## 5. Chapter 3 historical baseline at 91ba43d6
 Directory: `levels/a1/02-pilots/ch03-sharing-your-details/`
 Manifest: `data/a1_ch3_chapter.json`
 All 12 positions now exist in the live review branch. Ten redesigned lessons are implemented (193 activities); positions 11 and 12 are legacy placeholders in the sense of existing legacy content, not new approved designs. The first ten are not all formally accepted or deployed.
@@ -60,7 +57,7 @@ All 12 positions now exist in the live review branch. Ten redesigned lessons are
 | 8 | A1-C03-L04 | Sharing Your Email Address | 22 | Native review candidate |
 | 9 | A1-C03-L10 | Giving Your Address | 22 | Native review candidate |
 | 10 | A1-C03-L09 | Completing a Personal Information Form | 17 | v1.1 owner-approved design, native review candidate |
-| 11 | A1-C03-L05 | Signing Up for a Class (planned; current native title Signing Up with Your Details) | 8 legacy | NEXT — educational redesign not done |
+| 11 | A1-C03-L05 | Signing Up for a Class (planned; current native title Signing Up with Your Details) | 8 legacy | Legacy baseline only. See section 6 |
 | 12 | A1-C03-L06 | Chapter Checkpoint (current Checkpoint: Sharing Your Details) | 8 legacy | Redesign after L05 |
 
 All 12 native files + manifest were inspected at the baseline commit. The current chapter can-do: ask for and give simple personal details including spelling, age, phone, email, simple address, and check misunderstandings.
@@ -77,12 +74,23 @@ Latest checked content CI: https://github.com/msalman-dev/course-curriculum/acti
 - Chapter 3 warnings: four missing character reference images, six spelling-audio mismatches, six email-audio mismatches and one legacy checkpoint retry target without trigger. Check actual pronunciation. Native browser playthrough, real phones/keyboard, real audio and screen reader/learner testing not yet verified for L09 and new engine components. Prototype v1.1 was previously reported tested with simulated playback; that is not native runtime acceptance.
 - Existing audio-only guided_exchange capability is opt-in, with typed transcription and deferred board reveal. Real audio/playback failure/Arabic and mobile behavior need native review. Exact contact matching has limitations (enumerated formats, edge punctuation); inspect tests and do not overclaim.
 
-## 6. Immediate next step
-Continue with A1-C03-L05 — Signing Up for a Class (position 11). First inspect the legacy JSON, current L09, earlier contact lessons, chapter vocabulary and relevant Empower A1 material. Do NOT regenerate L09, return to Chapter 1 or immediately write native JSON. Design a distinct spoken/interactive registration experience: the learner arrives to register, understands questions about personal information, gives fictional details, checks/corrects a misunderstanding and completes the interaction. Teach first/last/full name questions where needed and practise them; avoid repeating an entire vocabulary/form lesson. No new major topic vocabulary unless justified; keep scenario within A1. A reasonable next deliverable is a researched educational brief and interactive prototype, with SVG visual references if useful. Let the owner review before integrating. The owner may instead request a focused L09 native review: handle that request without rebuilding.
-Then redesign L06 checkpoint to assess integrated chapter can-do (not isolated number recall, no untaught language), review and validate the chapter, run required regression, obtain owner acceptance and handle release separately. Do not merge PR #1 without the owner's explicit decision.
+## 6. Reconcile L05 before authoring
+
+December 31 review record for **A1-C03-L05, position 11**. The stable ID differs from the display position.
+
+| Evidence | What it establishes |
+| --- | --- |
+| GitHub master at d8e2c483 | `levels/a1/02-pilots/ch03-sharing-your-details/data/a1_ch3_lesson_05_signing_up.json` contains S01–S08. PR #1 did not deliver the newer candidate. |
+| Supplied review JSON, inspected separately | “Signing Up for a Class” has S09–S35, including the fixed-order desk S33 (15 turns) and registration S34 (20 turns). Keep generated packs outside Git. |
+| Latest author report | The corrected candidate was uncommitted and awaiting owner review. Reported 294 L05 and 686 chapter answer cases passing. No independent rerun here. Simulated audio exposed the two issues below. |
+
+1. Ask the implementer to identify the local branch, HEAD, working changes and matching tests. Compare the candidate with the current remote. If only the legacy file is available, request a fresh text pack or candidate branch. Preserve local work and avoid regenerating L05.
+2. Check S33 when visible-line playback never returns. The reported freeze needs a recovery path that keeps notes and allows the next question. Check S34 with playback errors. Revealing text reportedly skipped all ten replies. Preserve the chance to reply with support and make the final summary reflect actual attempts. Verify demo and app separately. Seek owner approval before a shared player change.
+3. Owner playthrough remains pending. Check the interrupted question, Reid, letter names, email, keyboard and Arabic help on a phone. Record what was heard. Simulated playback only tests control flow.
+4. Record the owner decision and any unresolved risks here. Once L05 is settled, review the L06 checkpoint at position 12 against the whole chapter. Use unfamiliar details and test an exchange with a misunderstanding. Check prerequisites before scoring. Keep free-order collection as a separate proposal.
 
 ## 7. Earlier pending work — not today's scope
 Chapter 1 accepted snapshot is frozen. Chapter 2 still has pending focused revision/acceptance and checkpoint work: location questions (singular into L03, plural into L08) were moved in a focused revision per AGENTS, awaiting owner acceptance/new Batch A v1.2 and Batch B v1.1 snapshots; L10/L11 manual acceptance, real-device keyboard check for L13, L05 checkpoint and chapter regression remain pending as documented in live WORK_QUEUE. Do not silently change them while finishing Chapter 3. Final artwork, production voices, learner tests and main app integration remain separate. Optional vocabulary explorer is a future feature, not a core lesson vocabulary dump.
 
 ## 12 December follow-up — L09
-Final educational/native source review: `00-project/imports/2026-12-05-a1-c03-experience-designs/L09-final-review.md`. Retained all 17 screens; restored the approved optional Arabic note on S07 only (v1.1.1 review candidate). Latest verified pre-edit CI run 47816919833 passed L09 validation and C03 matcher/form tests; three C02 report-only snapshot failures remain. Owner playthrough and fresh CI for the tiny content edit are the remaining acceptance gates. No merge/deployment. L05 is next after L09 review.
+Final educational/native source review: `00-project/imports/2026-12-05-a1-c03-experience-designs/L09-final-review.md`. Retained all 17 screens; restored the approved optional Arabic note on S07 only (v1.1.1 review candidate). Latest verified pre-edit CI run 47816919833 passed L09 validation and C03 matcher/form tests; three C02 report-only snapshot failures remain. Owner playthrough and fresh CI for the tiny content edit are the remaining acceptance gates. No merge/deployment. See section 6 for subsequent L05 work.

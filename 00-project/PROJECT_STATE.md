@@ -1,5 +1,7 @@
 # Project state
 
+**A1 Chapter 3 · December 31 review.** [Reconcile the L05 candidate](handoff/CONTINUE-COURSE-AUTHORING.md#6-reconcile-l05-before-authoring) before starting the checkpoint. Owner acceptance and audio recovery checks remain open. The earlier status below covers other work.
+
 Updated 1 Dec 2026 (Claude Code; testing policy revised: content gets quick validation only, the owner does visual testing, chapter regression at chapter acceptance; Chapter 1 and Chapter 2 Batches A (v1.1) and B (v1.0) accepted; Batch C (L10, L11) with the Information Board implemented, pending review; testing policy approved). The history before consolidation is in `history/2026-10-27-before-consolidation/PROJECT_STATE.md`.
 
 ## Where things stand
