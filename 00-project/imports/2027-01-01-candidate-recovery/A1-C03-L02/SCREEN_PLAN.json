@@ -1,0 +1,408 @@
+{
+  "status": "design-only — DO NOT IMPORT",
+  "lesson_id": "A1-C03-L02",
+  "title": "Your First Numbers",
+  "scope": "0–10",
+  "screens": [
+    {
+      "position": 1,
+      "id": "A1-C03-L02-S01",
+      "type": "lesson_opening",
+      "title": "Your First Numbers",
+      "promise": "Count, understand and say numbers from zero to ten.",
+      "ar": "عُدَّ الأعداد من صفر إلى عشرة وافهمها وانطقها.",
+      "features": [
+        "Learn numbers",
+        "Listen and count",
+        "Say numbers yourself"
+      ]
+    },
+    {
+      "position": 2,
+      "id": "A1-C03-L02-S16",
+      "type": "language_card",
+      "title": "one",
+      "number": 1,
+      "word": "one",
+      "meaning": "1",
+      "audio": "one",
+      "picture": "key",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 3,
+      "id": "A1-C03-L02-S17",
+      "type": "language_card",
+      "title": "two",
+      "number": 2,
+      "word": "two",
+      "meaning": "2",
+      "audio": "two",
+      "picture": "pears",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 4,
+      "id": "A1-C03-L02-S18",
+      "type": "language_card",
+      "title": "three",
+      "number": 3,
+      "word": "three",
+      "meaning": "3",
+      "audio": "three",
+      "picture": "oranges",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 5,
+      "id": "A1-C03-L02-S19",
+      "type": "matching",
+      "title": "Match the numbers",
+      "prompt": "Match each word to its number.",
+      "ar": "صِل كل كلمة بالرقم المناسب.",
+      "pairs": [
+        [
+          "one",
+          "1"
+        ],
+        [
+          "two",
+          "2"
+        ],
+        [
+          "three",
+          "3"
+        ]
+      ],
+      "right_order": [
+        "3",
+        "1",
+        "2"
+      ],
+      "feedback_success": "Well done! One is 1, two is 2 and three is 3.",
+      "feedback_retry": "Listen to the words again and try the remaining pairs."
+    },
+    {
+      "position": 6,
+      "id": "A1-C03-L02-S05",
+      "type": "choice",
+      "title": "Listen to the numbers",
+      "prompt": "Which order do you hear?",
+      "ar": "بأي ترتيب تسمع الأرقام؟",
+      "audio": "three, one, two",
+      "options": [
+        "1 – 3 – 2",
+        "3 – 1 – 2",
+        "2 – 1 – 3"
+      ],
+      "correct": "3 – 1 – 2",
+      "feedback": {
+        "1 – 3 – 2": "Listen to the first number again.",
+        "3 – 1 – 2": "Yes! Three, one, two.",
+        "2 – 1 – 3": "Listen again. Which number comes first?"
+      }
+    },
+    {
+      "position": 7,
+      "id": "A1-C03-L02-S20",
+      "type": "language_card",
+      "title": "four",
+      "number": 4,
+      "word": "four",
+      "meaning": "4",
+      "audio": "four",
+      "picture": "pencils",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 8,
+      "id": "A1-C03-L02-S21",
+      "type": "language_card",
+      "title": "five",
+      "number": 5,
+      "word": "five",
+      "meaning": "5",
+      "audio": "five",
+      "picture": "buttons",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 9,
+      "id": "A1-C03-L02-S22",
+      "type": "choice",
+      "title": "How many?",
+      "prompt": "Count the dots. How many?",
+      "ar": "عُدّ النقاط. كم عددها؟",
+      "stimulus": "● ● ● ●",
+      "options": [
+        "three",
+        "five",
+        "four"
+      ],
+      "correct": "four",
+      "feedback": {
+        "three": "Count all the dots again.",
+        "five": "Count each dot once.",
+        "four": "Yes! Four."
+      },
+      "visual_rule": "Four separate dots in required text; no image dependency. Optional picture only if equivalent fallback remains available."
+    },
+    {
+      "position": 10,
+      "id": "A1-C03-L02-S23",
+      "type": "text_input",
+      "title": "Write the word",
+      "prompt": "Listen. Type the number in English letters.",
+      "ar": "استمع. اكتب العدد بالحروف الإنجليزية.",
+      "cue": "5",
+      "audio": "five",
+      "accepted": [
+        "five"
+      ],
+      "near_misses": {
+        "5": "That is the number. Write the word: five.",
+        "fiv": "Almost! Add e: five.",
+        "faiv": "Listen again. The spelling is five."
+      },
+      "feedback_success": "Yes! Five.",
+      "feedback_no_match": "Listen again and write five.",
+      "note": "Supported spelling, not independent recall; do not grade case or punctuation."
+    },
+    {
+      "position": 11,
+      "id": "A1-C03-L02-S24",
+      "type": "language_card",
+      "title": "six",
+      "number": 6,
+      "word": "six",
+      "meaning": "6",
+      "audio": "six",
+      "picture": "envelopes",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 12,
+      "id": "A1-C03-L02-S25",
+      "type": "language_card",
+      "title": "seven",
+      "number": 7,
+      "word": "seven",
+      "meaning": "7",
+      "audio": "seven",
+      "picture": "leaves",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 13,
+      "id": "A1-C03-L02-S26",
+      "type": "language_card",
+      "title": "eight",
+      "number": 8,
+      "word": "eight",
+      "meaning": "8",
+      "audio": "eight",
+      "picture": "crayons",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 14,
+      "id": "A1-C03-L02-S03",
+      "type": "choice",
+      "title": "Listen and choose",
+      "prompt": "Which number do you hear?",
+      "ar": "أي عدد تسمع؟",
+      "audio": "seven",
+      "options": [
+        "8",
+        "7",
+        "6"
+      ],
+      "correct": "7",
+      "feedback": {
+        "8": "Listen again to the whole word.",
+        "7": "Yes! Seven.",
+        "6": "Listen again. Notice the sound at the end."
+      }
+    },
+    {
+      "position": 15,
+      "id": "A1-C03-L02-S27",
+      "type": "language_card",
+      "title": "nine",
+      "number": 9,
+      "word": "nine",
+      "meaning": "9",
+      "audio": "nine",
+      "picture": "tiles",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 16,
+      "id": "A1-C03-L02-S28",
+      "type": "language_card",
+      "title": "ten",
+      "number": 10,
+      "word": "ten",
+      "meaning": "10",
+      "audio": "ten",
+      "picture": "beads",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 17,
+      "id": "A1-C03-L02-S29",
+      "type": "matching",
+      "title": "Match the numbers",
+      "prompt": "Match each word to its number.",
+      "ar": "صِل كل كلمة بالرقم المناسب.",
+      "pairs": [
+        [
+          "six",
+          "6"
+        ],
+        [
+          "eight",
+          "8"
+        ],
+        [
+          "nine",
+          "9"
+        ],
+        [
+          "ten",
+          "10"
+        ]
+      ],
+      "right_order": [
+        "9",
+        "10",
+        "6",
+        "8"
+      ],
+      "feedback_success": "Yes! All four numbers match.",
+      "feedback_retry": "Listen and try the remaining pairs."
+    },
+    {
+      "position": 18,
+      "id": "A1-C03-L02-S30",
+      "type": "language_card",
+      "title": "zero",
+      "number": 0,
+      "word": "zero",
+      "meaning": "0",
+      "audio": "zero",
+      "picture": "empty tray",
+      "instruction": "Listen and say the number.",
+      "ar_instruction": "استمع وانطق العدد."
+    },
+    {
+      "position": 19,
+      "id": "A1-C03-L02-S07",
+      "type": "text_input",
+      "title": "Write the code",
+      "prompt": "Listen and type the three digits.",
+      "ar": "استمع واكتب الأرقام الثلاثة بالترتيب.",
+      "audio": "zero, eight, two",
+      "accepted_intent": [
+        "082",
+        "0 8 2",
+        "0-8-2",
+        "٠٨٢",
+        "٠ ٨ ٢",
+        "٠-٨-٢"
+      ],
+      "near_misses": {
+        "82": "Keep the first zero. Write 082.",
+        "028": "Listen to the order again: 082.",
+        "zero eight two": "You heard the words. Use digits: 082."
+      },
+      "feedback_success": "Yes! Zero, eight, two: 082.",
+      "feedback_no_match": "Listen to all three digits again. Keep the zero at the start: 082.",
+      "note": "Do not parse as integer; validate Arabic-Indic and space/hyphen normalization before final JSON. No answer in the prompt."
+    },
+    {
+      "position": 20,
+      "id": "A1-C03-L02-S31",
+      "type": "choice",
+      "title": "What comes next?",
+      "prompt": "Listen. Which number comes next?",
+      "ar": "استمع. ما العدد التالي؟",
+      "audio": "seven, eight",
+      "options": [
+        "9",
+        "6",
+        "10"
+      ],
+      "correct": "9",
+      "feedback": {
+        "9": "Yes! Seven, eight, nine.",
+        "6": "Count forward from eight.",
+        "10": "Count one more after eight."
+      },
+      "note": "Count-on after all numbers 1–10 are taught. No audio transcript before response."
+    },
+    {
+      "position": 21,
+      "id": "A1-C03-L02-S32",
+      "type": "speaking",
+      "title": "Say the number",
+      "prompt": "Say the number in English.",
+      "ar": "انطق العدد بالإنجليزية.",
+      "cue": "9",
+      "expected_word": "nine",
+      "accepted_intent": [
+        "nine"
+      ],
+      "note": "Speech recognizer may emit 9 for nine. Do not accept the visible cue as an exact typed recall answer. If the runtime cannot distinguish typed/spoken evidence, use an ungraded listen-and-compare response instead or confirm separate validation. No pronunciation scoring.",
+      "feedback_success": "You practised saying nine.",
+      "feedback_no_match": "Try saying nine."
+    },
+    {
+      "position": 22,
+      "id": "A1-C03-L02-S33",
+      "type": "open_response",
+      "title": "Read the numbers aloud",
+      "prompt": "Say these three numbers in English, in order. Or type the words.",
+      "ar": "انطق هذه الأعداد الثلاثة بالإنجليزية بالترتيب، أو اكتب الكلمات.",
+      "support": [
+        "2",
+        "6",
+        "10"
+      ],
+      "model": "two, six, ten",
+      "checklist": [
+        "I said or wrote all three numbers in order.",
+        "I compared my answer with the example."
+      ],
+      "ar_checklist": [
+        "نطقت الأعداد الثلاثة أو كتبتها بالترتيب.",
+        "قارنت إجابتي بالنموذج."
+      ],
+      "feedback_done": "Compare your answer with the example. Listen and try again if you want.",
+      "ar_feedback_done": "قارن إجابتك بالنموذج. استمع وحاول مرة أخرى إذا أردت.",
+      "note": "Ungraded, speaking or typing; no watch_for; hidden model; no claim of pronunciation or persistent save."
+    },
+    {
+      "position": 23,
+      "id": "A1-C03-L02-S34",
+      "type": "recap",
+      "title": "Numbers you practised",
+      "items": [
+        "Recognise numbers 0–10.",
+        "Count and say numbers.",
+        "Listen to a short code."
+      ],
+      "next": "Next: More Numbers (11–20)."
+    }
+  ]
+}

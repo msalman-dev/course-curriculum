@@ -1,0 +1,453 @@
+{
+  "status": "DESIGN ONLY — not importable lesson JSON",
+  "lesson_id": "A1-C03-L03",
+  "title": "Giving Your Phone Number",
+  "proposed_position": 7,
+  "source_sha256": "5836fbc931113617a2afce55ab4ad23b9a802c37a38c6bcb45393efc35ddfa25",
+  "screens": [
+    {
+      "prototype_ref": "P01",
+      "kind": "opening",
+      "title": "Giving Your Phone Number",
+      "ar": "إعطاء رقم هاتفك",
+      "section": "Start",
+      "desc": "Ask for a number. Write it down. Check it together."
+    },
+    {
+      "prototype_ref": "P02",
+      "kind": "dialogue",
+      "title": "After class",
+      "ar": "بعد الدرس",
+      "section": "Ask & give",
+      "desc": "Maya gives Leo her number.",
+      "lines": [
+        [
+          "Leo",
+          "What's your phone number?",
+          "q"
+        ],
+        [
+          "Maya",
+          "It's 07700 900123",
+          "m123"
+        ],
+        [
+          "Leo",
+          "Thanks!",
+          "thanks"
+        ]
+      ]
+    },
+    {
+      "prototype_ref": "P03",
+      "kind": "learn",
+      "title": "A useful phrase",
+      "ar": "عبارة مفيدة",
+      "section": "Ask & give",
+      "target": "phone number",
+      "meaning": "رقم الهاتف",
+      "audio": "phone",
+      "visual": "contact",
+      "example": "Phone number: 07700 900123"
+    },
+    {
+      "prototype_ref": "P04",
+      "kind": "text",
+      "title": "Remember the phrase",
+      "ar": "تذكّر العبارة",
+      "section": "Ask & give",
+      "prompt": "What is this in English?",
+      "cue": "رقم الهاتف",
+      "accept": [
+        "phone number",
+        "a phone number"
+      ],
+      "hint": "Two words. The first word is phone.",
+      "solution": "phone number",
+      "reveal": "phone"
+    },
+    {
+      "prototype_ref": "P05",
+      "kind": "learn",
+      "title": "Ask for a phone number",
+      "ar": "اسأل عن رقم الهاتف",
+      "section": "Ask & give",
+      "target": "What's your phone number?",
+      "meaning": "ما رقم هاتفك؟",
+      "audio": "q",
+      "note": "What's = What is",
+      "example": "What is your phone number?",
+      "exampleAudio": "qfull"
+    },
+    {
+      "prototype_ref": "P06",
+      "kind": "reorder",
+      "title": "Ask Maya",
+      "ar": "اسأل مايا عن رقم هاتفها",
+      "section": "Ask & give",
+      "prompt": "Build the question to get Maya’s number.",
+      "tiles": [
+        "number?",
+        "your",
+        "What's",
+        "phone"
+      ],
+      "answer": [
+        "What's",
+        "your",
+        "phone",
+        "number?"
+      ],
+      "solution": "What's your phone number?",
+      "hint": "Start with the question word. What comes next?",
+      "reveal": "q"
+    },
+    {
+      "prototype_ref": "P07",
+      "kind": "learn",
+      "title": "Give your number",
+      "ar": "أعطِ رقم هاتفك",
+      "section": "Ask & give",
+      "target": "It's …",
+      "meaning": "رقمي هو …",
+      "audio": "its",
+      "example": "It's 07700 900123",
+      "exampleAudio": "m123",
+      "note": "You can also say: My phone number is …",
+      "noteAr": "يمكنك أيضًا قول: My phone number is …",
+      "extraAudio": "myframe"
+    },
+    {
+      "prototype_ref": "P08",
+      "kind": "notice",
+      "title": "One digit at a time",
+      "ar": "انطق كل رقم على حدة",
+      "section": "Hear & record",
+      "prompt": "Say the digits separately. Pause briefly between groups.",
+      "groups": [
+        "07700",
+        "900",
+        "123"
+      ],
+      "audio": "n123",
+      "note": "0 can sound like zero or oh. Both are common in phone numbers.",
+      "noteAr": "يمكن نطق الصفر zero أو oh في أرقام الهاتف.",
+      "pairs": [
+        [
+          "zero",
+          "zero"
+        ],
+        [
+          "oh",
+          "oh"
+        ]
+      ],
+      "extra": "Number lengths and groups can vary by country.",
+      "extraAr": "يختلف طول رقم الهاتف وتقسيمه من بلد إلى آخر."
+    },
+    {
+      "prototype_ref": "P09",
+      "kind": "choice",
+      "title": "Listen to three digits",
+      "ar": "استمع إلى ثلاثة أرقام",
+      "section": "Hear & record",
+      "prompt": "Which three digits do you hear?",
+      "audio": "short507",
+      "options": [
+        "570",
+        "507",
+        "057"
+      ],
+      "solution": "507",
+      "hint": "Listen to the middle digit. Oh means zero.",
+      "reveal": "short507"
+    },
+    {
+      "prototype_ref": "P10",
+      "kind": "choice",
+      "title": "Find the contact",
+      "ar": "اختر الرقم الذي تسمعه",
+      "section": "Hear & record",
+      "prompt": "Listen to the whole number. Choose the correct contact card.",
+      "audio": "n482",
+      "options": [
+        "07700 900428",
+        "07700 900842",
+        "07700 900482"
+      ],
+      "solution": "07700 900482",
+      "hint": "Listen to the last group again. Check the order.",
+      "reveal": "n482",
+      "numeric": true
+    },
+    {
+      "prototype_ref": "P11",
+      "kind": "text",
+      "title": "Write a new number",
+      "ar": "اكتب رقم الهاتف الذي تسمعه",
+      "section": "Hear & record",
+      "prompt": "Listen and type the phone number.",
+      "audio": "n706",
+      "input": "digits",
+      "accept": [
+        "07700 900706"
+      ],
+      "solution": "07700 900706",
+      "hint": "Keep the first zero and check the last group.",
+      "reveal": "n706"
+    },
+    {
+      "prototype_ref": "P12",
+      "kind": "self",
+      "title": "Give a practice number",
+      "ar": "أعطِ رقم التدريب",
+      "section": "Hear & record",
+      "prompt": "Say the number aloud with “It’s …”, or type your answer. Use the fictional number below.",
+      "card": "07700 900354",
+      "model": "It's zero seven seven zero zero, nine zero zero three five four.",
+      "modelAudio": "m354",
+      "checks": [
+        "I gave the number in the correct order.",
+        "I used a short pause between groups."
+      ],
+      "archecks": [
+        "ذكرت الأرقام بالترتيب الصحيح.",
+        "توقفت قليلًا بين المجموعات."
+      ]
+    },
+    {
+      "prototype_ref": "P13",
+      "kind": "dialogue",
+      "title": "A small misunderstanding",
+      "ar": "خطأ بسيط في الرقم",
+      "section": "Check & correct",
+      "desc": "Maya’s number ends in 123. Listen to the correction.",
+      "card": "… 123",
+      "lines": [
+        [
+          "Leo",
+          "Is that one three two?",
+          "is132"
+        ],
+        [
+          "Maya",
+          "No, it's one two three.",
+          "no123"
+        ],
+        [
+          "Leo",
+          "One two three?",
+          "123q"
+        ],
+        [
+          "Maya",
+          "Yes, that's right.",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "prototype_ref": "P14",
+      "kind": "learn",
+      "title": "Check a number",
+      "ar": "تأكد من الرقم",
+      "section": "Check & correct",
+      "target": "Is that …?",
+      "meaning": "هل هذا الرقم …؟",
+      "audio": "isframe",
+      "example": "Is that two six four?",
+      "exampleAudio": "is264",
+      "note": "Use this question to check what you heard."
+    },
+    {
+      "prototype_ref": "P15",
+      "kind": "text",
+      "title": "Check the last three digits",
+      "ar": "تأكد من آخر ثلاثة أرقام",
+      "section": "Check & correct",
+      "prompt": "You wrote these digits. Ask Leo if they are right.",
+      "cue": "… 391",
+      "accept": [
+        "is that three nine one",
+        "is that 391",
+        "is that 3 9 1"
+      ],
+      "solution": "Is that three nine one?",
+      "hint": "Start with Is that …?",
+      "reveal": "is391"
+    },
+    {
+      "prototype_ref": "P16",
+      "kind": "compare",
+      "title": "Is the number right?",
+      "ar": "هل الرقم صحيح؟",
+      "section": "Check & correct",
+      "cases": [
+        {
+          "label": "Correct",
+          "card": "… 264",
+          "speaker": "Leo",
+          "question": "Is that two six four?",
+          "audio": "is264",
+          "answer": "Yes, that's right.",
+          "answerAudio": "yes",
+          "meaning": "نعم، هذا صحيح."
+        },
+        {
+          "label": "Wrong",
+          "card": "… 264",
+          "speaker": "Leo",
+          "question": "Is that two four six?",
+          "audio": "is246",
+          "answer": "No, it's two six four.",
+          "answerAudio": "no264",
+          "meaning": "لا، الرقم هو ٢٦٤."
+        }
+      ]
+    },
+    {
+      "prototype_ref": "P17",
+      "kind": "choice",
+      "title": "Confirm the number",
+      "ar": "أكّد الرقم الصحيح",
+      "section": "Check & correct",
+      "prompt": "Maya reads your last three digits. What do you say?",
+      "cue": "… 819",
+      "audio": "is819",
+      "options": [
+        "No, it's eight nine one.",
+        "Yes, that's right.",
+        "What's your phone number?"
+      ],
+      "solution": "Yes, that's right.",
+      "hint": "Compare the three digits with your card.",
+      "reveal": "is819"
+    },
+    {
+      "prototype_ref": "P18",
+      "kind": "text",
+      "title": "Correct a mistake",
+      "ar": "صحّح الخطأ",
+      "section": "Check & correct",
+      "prompt": "Leo reads the wrong digits. Correct him.",
+      "cue": "… 572",
+      "audio": "is527",
+      "accept": [
+        "no it's five seven two",
+        "no it is five seven two",
+        "no it's 572",
+        "no it is 572",
+        "no five seven two",
+        "no 572",
+        "five seven two",
+        "572",
+        "it's five seven two",
+        "it is five seven two",
+        "it's 572",
+        "it is 572"
+      ],
+      "solution": "No, it's five seven two.",
+      "hint": "Give the correct digits, not the ones you heard.",
+      "reveal": "no572",
+      "heard": "Is that five two seven?"
+    },
+    {
+      "prototype_ref": "P19",
+      "kind": "roleA",
+      "title": "Get Leo’s number",
+      "ar": "احصل على رقم ليو",
+      "section": "Use it",
+      "desc": "Ask, listen, write and check. The number is unknown at first.",
+      "role_detail": {
+        "practice_number": "07700 900438",
+        "turns": [
+          {
+            "partner": "Leo: Hi!",
+            "audio": "hi",
+            "task": "Ask Leo for his phone number.",
+            "accepted_examples": [
+              "What's your phone number?",
+              "What is your phone number?",
+              "Can I have your phone number?"
+            ],
+            "hint": "Ask for the phone number. Start with What’s …?"
+          },
+          {
+            "partner": "Leo (audio only)",
+            "audio": "m438",
+            "task": "Write the number you hear.",
+            "expected": "07700900438",
+            "hint": "Listen again. Keep every digit, including the first zero.",
+            "reveal_after_correct": "07700 900438"
+          },
+          {
+            "task": "Check the last three digits with Leo.",
+            "expected": "Is that four three eight?",
+            "hint": "Start with Is that …? and use the final three digits."
+          }
+        ],
+        "closing": "Yes, that's right.",
+        "closing_audio": "leoYes"
+      }
+    },
+    {
+      "prototype_ref": "P20",
+      "kind": "roleB",
+      "title": "Give Maya your number",
+      "ar": "أعطِ مايا رقمك",
+      "section": "Use it",
+      "desc": "Use the fictional number on your card. Correct the read-back.",
+      "role_detail": {
+        "practice_number": "07700 900681",
+        "turns": [
+          {
+            "partner": "Maya: What's your phone number?",
+            "audio": "qMaya",
+            "task": "Give the number on your card.",
+            "expected": "It's 07700 900681",
+            "hint": "Use the number on your card. Check every digit."
+          },
+          {
+            "partner": "Maya (audio only)",
+            "audio": "is618",
+            "task": "Maya checks the last digits. Correct her.",
+            "expected": "No, it's six eight one.",
+            "hint": "Give the correct last three digits, not the order Maya said."
+          },
+          {
+            "partner": "Maya (audio only)",
+            "audio": "681q",
+            "task": "Confirm the correct number.",
+            "expected": "Yes, that's right.",
+            "hint": "Confirm that the number is right."
+          }
+        ],
+        "closing": "Thanks!",
+        "closing_audio": "bye"
+      }
+    },
+    {
+      "prototype_ref": "P21",
+      "kind": "text",
+      "title": "One last contact",
+      "ar": "رقم جديد أخير",
+      "section": "Transfer",
+      "prompt": "A new visitor gives a number. Listen and write it.",
+      "audio": "n963",
+      "input": "digits",
+      "accept": [
+        "07700 900963"
+      ],
+      "solution": "07700 900963",
+      "hint": "Listen again. Check each digit in order.",
+      "reveal": "n963"
+    },
+    {
+      "prototype_ref": "P22",
+      "kind": "recap",
+      "title": "You can exchange phone numbers",
+      "ar": "يمكنك الآن تبادل أرقام الهاتف",
+      "section": "Finish"
+    }
+  ]
+}

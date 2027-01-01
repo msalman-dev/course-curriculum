@@ -1,0 +1,112 @@
+{
+  "_about": "Acceptance seeds only; not executed in the app.",
+  "choices": [
+    {
+      "screen_id": "A1-C09-L05-S19",
+      "options": [
+        {
+          "text": "Arabic and Japanese",
+          "correct": false,
+          "feedback": "Listen to the last sentence: the visitor does not speak Japanese."
+        },
+        {
+          "text": "Arabic and Italian",
+          "correct": true,
+          "feedback": "Right! Arabic and Italian."
+        },
+        {
+          "text": "Italian and Japanese",
+          "correct": false,
+          "feedback": "Listen again. Japanese is the language the visitor does not speak."
+        }
+      ]
+    },
+    {
+      "screen_id": "A1-C09-L05-S20",
+      "options": [
+        {
+          "text": "No, I don't.",
+          "correct": false,
+          "feedback": "You speak a little English, so start with Yes."
+        },
+        {
+          "text": "Yes, I am.",
+          "correct": false,
+          "feedback": "Use Yes, I do to answer Do you ...?"
+        },
+        {
+          "text": "Yes, I do. I speak a little English.",
+          "correct": true,
+          "feedback": "Right! You speak some English."
+        }
+      ]
+    }
+  ],
+  "matching": [
+    {
+      "screen_id": "A1-C09-L05-S09",
+      "pairs": [
+        [
+          "english",
+          "english-ar"
+        ],
+        [
+          "italian",
+          "italian-ar"
+        ],
+        [
+          "arabic",
+          "arabic-ar"
+        ]
+      ],
+      "check": "Correct pairs lock, wrong pairs retry; required Arabic remains visible with support off."
+    },
+    {
+      "screen_id": "A1-C09-L05-S16",
+      "pairs": [
+        [
+          "japanese",
+          "japanese-ar"
+        ],
+        [
+          "portuguese",
+          "portuguese-ar"
+        ],
+        [
+          "chinese",
+          "chinese-ar"
+        ]
+      ],
+      "check": "Correct pairs lock, wrong pairs retry; required Arabic remains visible with support off."
+    }
+  ],
+  "reorder": {
+    "screen_id": "A1-C09-L05-S18",
+    "correct": [
+      "What",
+      "languages",
+      "do",
+      "you",
+      "speak?"
+    ],
+    "wrong": [
+      "speak?",
+      "languages",
+      "you",
+      "What",
+      "do"
+    ]
+  },
+  "conversation": {
+    "screen_id": "A1-C09-L05-S21",
+    "check": "All four turns, accept/near/no-match, retry, skip not a match, role card remains visible."
+  },
+  "open_response": {
+    "screen_id": "A1-C09-L05-S22",
+    "check": "Blank rejected; model hidden until requested; editable; never graded; speech/text fallback; self-review not a score."
+  },
+  "general": [
+    "Support off/on; 320px accessibility; audio normal/slow; images off; truthful completion after skips.",
+    "Run app validator, matcher fixtures, snapshots and affected lesson checks before acceptance."
+  ]
+}

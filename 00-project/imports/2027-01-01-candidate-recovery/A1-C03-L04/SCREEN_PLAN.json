@@ -1,0 +1,519 @@
+{
+  "status": "DESIGN ONLY — not importable lesson JSON",
+  "lesson_id": "A1-C03-L04",
+  "position": 8,
+  "prototype_sha256": "8fce8fb6dc03ac1d0a63bb8ca70e3d2bb80c528d58c9dc827de058dba3c2ba12",
+  "normalization": {
+    "phrases": "trim, lowercase, curly apostrophes normalized, remove ? ! comma, trailing period, collapse whitespace",
+    "email": "trim surrounding whitespace and lowercase; exact remaining characters"
+  },
+  "screens": [
+    {
+      "prototype_id": "P01",
+      "proposed_component": "lesson_opening",
+      "kind": "opening",
+      "title": "Sharing Your Email Address",
+      "ar": "مشاركة عنوان بريدك الإلكتروني",
+      "section": "Start"
+    },
+    {
+      "prototype_id": "P02",
+      "proposed_component": "dialogue",
+      "kind": "dialogue",
+      "title": "After class",
+      "ar": "بعد الدرس",
+      "section": "Ask & give",
+      "desc": "Leo wants to share the class notes.",
+      "desc_ar": "يريد ليو مشاركة ملاحظات الدرس.",
+      "lines": [
+        [
+          "Leo",
+          "I can send you the class notes.",
+          "sendnotes",
+          "يمكنني إرسال ملاحظات الدرس إليك."
+        ],
+        [
+          "Leo",
+          "What's your email address?",
+          "question",
+          "ما عنوان بريدك الإلكتروني؟"
+        ],
+        [
+          "Mia",
+          "It's mia@example.com.",
+          "model_mia",
+          "عنوان بريدي الإلكتروني هو هذا."
+        ],
+        [
+          "Leo",
+          "Thanks!",
+          "thanks",
+          "شكرًا!"
+        ]
+      ]
+    },
+    {
+      "prototype_id": "P03",
+      "proposed_component": "language_card or phrase_set",
+      "kind": "learn",
+      "title": "A useful phrase",
+      "ar": "عبارة مفيدة",
+      "section": "Ask & give",
+      "target": "email address",
+      "meaning": "عنوان البريد الإلكتروني",
+      "audio": "vocab",
+      "visual": "contact",
+      "example": "mia@example.com"
+    },
+    {
+      "prototype_id": "P04",
+      "proposed_component": "text_input",
+      "kind": "text",
+      "title": "Remember the phrase",
+      "ar": "تذكّر العبارة",
+      "section": "Ask & give",
+      "prompt": "What is this in English?",
+      "prompt_ar": "ما اسم هذا بالإنجليزية؟",
+      "cue": "عنوان البريد الإلكتروني",
+      "cue_type": "meaning",
+      "accept": [
+        "email address",
+        "e-mail address",
+        "an email address",
+        "an e-mail address"
+      ],
+      "solution": "email address",
+      "hint": "Two words. Start with email.",
+      "reveal": "vocab"
+    },
+    {
+      "prototype_id": "P05",
+      "proposed_component": "language_card or phrase_set",
+      "kind": "learn",
+      "title": "Ask for an email address",
+      "ar": "اسأل عن عنوان البريد الإلكتروني",
+      "section": "Ask & give",
+      "target": "What's your email address?",
+      "meaning": "ما عنوان بريدك الإلكتروني؟",
+      "audio": "question",
+      "example": "What is your email address?",
+      "exampleAudio": "qfull",
+      "note": "What's = What is"
+    },
+    {
+      "prototype_id": "P06",
+      "proposed_component": "reorder",
+      "kind": "reorder",
+      "title": "Ask your classmate",
+      "ar": "اسأل زميلك",
+      "section": "Ask & give",
+      "prompt": "Ask for their email address.",
+      "prompt_ar": "كوّن سؤالًا عن عنوان البريد الإلكتروني.",
+      "tiles": [
+        "address?",
+        "your",
+        "email",
+        "What's"
+      ],
+      "answer": [
+        "What's",
+        "your",
+        "email",
+        "address?"
+      ],
+      "solution": "What's your email address?",
+      "hint": "Start with What’s.",
+      "reveal": "question"
+    },
+    {
+      "prototype_id": "P07",
+      "proposed_component": "language_card / notice",
+      "kind": "symbol",
+      "title": "The @ sign",
+      "ar": "الرمز @",
+      "section": "Read an address",
+      "symbol": "@",
+      "target": "at",
+      "meaning": "نطق الرمز @ في البريد الإلكتروني",
+      "audio": "at",
+      "example": "mia@example.com",
+      "highlight": "@",
+      "exampleAudio": "atmodel",
+      "note": "Say at between the two parts of an email address.",
+      "noteAr": "انطق at عند الرمز @ بين جزأي عنوان البريد الإلكتروني."
+    },
+    {
+      "prototype_id": "P08",
+      "proposed_component": "choice",
+      "kind": "choice",
+      "title": "Complete the first part",
+      "ar": "أكمل الجزء الأول",
+      "section": "Read an address",
+      "prompt": "Listen. Which beginning do you hear?",
+      "prompt_ar": "استمع واختر البداية الصحيحة.",
+      "audio": "atcheck",
+      "options": [
+        "leo@",
+        "leoa",
+        "lea@"
+      ],
+      "solution": "leo@",
+      "hint": "Listen to the letters and the final sound: at.",
+      "heard": "L – E – O – at"
+    },
+    {
+      "prototype_id": "P09",
+      "proposed_component": "language_card / notice",
+      "kind": "symbol",
+      "title": "The dot",
+      "ar": "النقطة",
+      "section": "Read an address",
+      "symbol": ".",
+      "target": "dot",
+      "meaning": "نطق النقطة في البريد الإلكتروني",
+      "audio": "dot",
+      "example": "mia.lee",
+      "highlight": ".",
+      "exampleAudio": "dotmodel",
+      "note": "Say dot wherever you see a dot in the address.",
+      "noteAr": "انطق dot عند كل نقطة في عنوان البريد الإلكتروني."
+    },
+    {
+      "prototype_id": "P10",
+      "proposed_component": "choice",
+      "kind": "choice",
+      "title": "A tiny detail matters",
+      "ar": "تفصيل صغير مهم",
+      "section": "Read an address",
+      "prompt": "Listen to the beginning of an email. Which is correct?",
+      "prompt_ar": "استمع إلى بداية عنوان البريد الإلكتروني واختر الصحيح.",
+      "audio": "dotcheck",
+      "options": [
+        "anali",
+        "ana.li",
+        "ana.il"
+      ],
+      "solution": "ana.li",
+      "hint": "Listen for dot and the order of the last two letters.",
+      "heard": "A – N – A – dot – L – I"
+    },
+    {
+      "prototype_id": "P11",
+      "proposed_component": "notice or pattern_explorer",
+      "kind": "pattern",
+      "title": "Read the whole address",
+      "ar": "انطق العنوان كاملًا",
+      "section": "Read an address",
+      "example": "leo7@example.org",
+      "parts": [
+        [
+          "leo7",
+          "L – E – O – seven"
+        ],
+        [
+          "@",
+          "at"
+        ],
+        [
+          "example",
+          "example"
+        ],
+        [
+          ".",
+          "dot"
+        ],
+        [
+          "org",
+          "org"
+        ]
+      ],
+      "audio": "model_leo7",
+      "note": "Say the name or spell its letters. Read each number separately. Say at and dot.",
+      "noteAr": "انطق الاسم أو تهجَّ حروفه، وانطق كل رقم على حدة. انطق at وdot.",
+      "examples": [
+        [
+          "example.com",
+          "com"
+        ],
+        [
+          "example.org",
+          "org"
+        ]
+      ],
+      "examplesAr": "هذان مثالان لنهايات عناوين البريد. استمع إلى الفرق."
+    },
+    {
+      "prototype_id": "P12",
+      "proposed_component": "language_card or phrase_set",
+      "kind": "learn",
+      "title": "Give your email address",
+      "ar": "أعطِ عنوان بريدك الإلكتروني",
+      "section": "Read an address",
+      "target": "It's …",
+      "meaning": "عنوان بريدي الإلكتروني هو …",
+      "audio": "its",
+      "example": "My email address is …",
+      "exampleAudio": "myemail",
+      "note": "Both are natural ways to answer. Then say the address.",
+      "noteAr": "يمكنك الإجابة بأي من العبارتين ثم نطق عنوان البريد الإلكتروني."
+    },
+    {
+      "prototype_id": "P13",
+      "proposed_component": "choice",
+      "kind": "choice",
+      "title": "Find the correct contact",
+      "ar": "اختر جهة الاتصال الصحيحة",
+      "section": "Listen & write",
+      "prompt": "Listen to the email address. Which contact is correct?",
+      "prompt_ar": "استمع واختر عنوان البريد الإلكتروني الصحيح.",
+      "audio": "listen1",
+      "options": [
+        "leo7@example.org",
+        "leo2@example.com",
+        "leo2@example.org"
+      ],
+      "solution": "leo2@example.org",
+      "hint": "Check the digit and the ending.",
+      "heard": "L – E – O – two – at – example – dot org"
+    },
+    {
+      "prototype_id": "P14",
+      "proposed_component": "text_input",
+      "kind": "text",
+      "title": "Write a new address",
+      "ar": "اكتب عنوانًا جديدًا",
+      "section": "Listen & write",
+      "prompt": "Listen to the spelling and type the email address.",
+      "prompt_ar": "استمع إلى التهجئة واكتب عنوان البريد الإلكتروني.",
+      "audio": "dict1",
+      "input": "email",
+      "accept": [
+        "nora@example.com"
+      ],
+      "solution": "nora@example.com",
+      "hint": "Listen again. Keep the @ sign, the dot and every letter.",
+      "heard": "N – O – R – A – at – example – dot com"
+    },
+    {
+      "prototype_id": "P15",
+      "proposed_component": "dialogue",
+      "kind": "dialogue",
+      "title": "Check the ending",
+      "ar": "تأكد من نهاية العنوان",
+      "section": "Check & correct",
+      "cue": "mia4@example.org",
+      "cue_label": "Mia’s practice address",
+      "desc": "Leo reads back the wrong ending.",
+      "desc_ar": "يقرأ ليو نهاية العنوان خطأ.",
+      "lines": [
+        [
+          "Leo",
+          "Is that example dot com?",
+          "wrongorg",
+          "هل النهاية example.com؟"
+        ],
+        [
+          "Mia",
+          "No, it's example dot org.",
+          "correctorg",
+          "لا، النهاية example.org."
+        ],
+        [
+          "Leo",
+          "Example dot org?",
+          "rightorg",
+          "هل النهاية example.org؟"
+        ],
+        [
+          "Mia",
+          "Yes, that's right.",
+          "yes",
+          "نعم، هذا صحيح."
+        ]
+      ]
+    },
+    {
+      "prototype_id": "P16",
+      "proposed_component": "text_input",
+      "kind": "text",
+      "title": "Ask to check",
+      "ar": "اطلب التأكد",
+      "section": "Check & correct",
+      "prompt": "Your notes say example.org. Ask if the ending is correct.",
+      "prompt_ar": "ملاحظاتك تحتوي على example.org. اسأل للتأكد من النهاية.",
+      "cue": "example.org",
+      "cue_type": "email",
+      "accept": [
+        "is that example dot org",
+        "is that example.org",
+        "is that example dot o r g"
+      ],
+      "solution": "Is that example dot org?",
+      "hint": "Use the question from the dialogue: Is that …?",
+      "reveal": "checkorg"
+    },
+    {
+      "prototype_id": "P17",
+      "proposed_component": "text_input",
+      "kind": "text",
+      "title": "Correct the mistake",
+      "ar": "صحّح الخطأ",
+      "section": "Check & correct",
+      "prompt": "Your address ends in example.com. Your partner reads example.org. Correct them.",
+      "prompt_ar": "ينتهي عنوانك بـ example.com، لكن زميلك يقرأ example.org. صحّح الخطأ.",
+      "cue": "example.com",
+      "cue_type": "email",
+      "audio": "givewrong",
+      "accept": [
+        "no it's example dot com",
+        "no it is example dot com",
+        "no it's example.com",
+        "no it is example.com",
+        "no example dot com",
+        "no example.com",
+        "no dot com",
+        "dot com",
+        "example dot com",
+        "example.com"
+      ],
+      "solution": "No, it's example dot com.",
+      "hint": "Use the correct ending. You can start with No, it’s …",
+      "reveal": "correctcom"
+    },
+    {
+      "prototype_id": "P18",
+      "proposed_component": "guided_exchange + audio-only transcription (verify)",
+      "kind": "roleA",
+      "title": "Get Eli’s email address",
+      "ar": "احصل على عنوان بريد إيلي",
+      "section": "Exchange",
+      "desc": "You want to share the class notes with Eli.",
+      "desc_ar": "تريد مشاركة ملاحظات الدرس مع إيلي.",
+      "email": "eli5@example.org",
+      "interaction": {
+        "steps": [
+          {
+            "prompt": "Ask Eli for his email address.",
+            "accepted": [
+              "what's your email address",
+              "what is your email address",
+              "what's your email",
+              "what is your email",
+              "can i have your email address",
+              "what's your email address please"
+            ],
+            "reply_audio": "roleget"
+          },
+          {
+            "prompt": "Listen and write his email address.",
+            "accepted": [
+              "eli5@example.org"
+            ],
+            "audio_only": true,
+            "reveal_after_correct": true
+          },
+          {
+            "prompt": "Check the ending with Eli.",
+            "accepted": [
+              "is that example dot org",
+              "is that example.org",
+              "is that example dot o r g",
+              "is that dot org"
+            ],
+            "reply_audio": "rolegetyes"
+          }
+        ]
+      }
+    },
+    {
+      "prototype_id": "P19",
+      "proposed_component": "guided_exchange",
+      "kind": "roleB",
+      "title": "Give your practice address",
+      "ar": "أعطِ عنوانك التدريبي",
+      "section": "Exchange",
+      "email": "nola3@example.com",
+      "interaction": {
+        "steps": [
+          {
+            "prompt": "Give the address on your card.",
+            "accepted": [
+              "it's nola3@example.com",
+              "it is nola3@example.com",
+              "my email address is nola3@example.com"
+            ],
+            "audio": "giveq"
+          },
+          {
+            "prompt": "Mia has the wrong ending. Correct her.",
+            "accepted": [
+              "no it's example dot com",
+              "no it is example dot com",
+              "no it's example.com",
+              "no it is example.com",
+              "no example dot com",
+              "no example.com",
+              "no dot com",
+              "dot com",
+              "example dot com",
+              "example.com"
+            ],
+            "audio": "givewrong"
+          },
+          {
+            "prompt": "Confirm the correct ending.",
+            "accepted": [
+              "yes that's right",
+              "yes that is right",
+              "that's right",
+              "that is right",
+              "yes",
+              "correct",
+              "yes correct"
+            ],
+            "audio": "giveright",
+            "reply_audio": "givethanks"
+          }
+        ]
+      }
+    },
+    {
+      "prototype_id": "P20",
+      "proposed_component": "choice",
+      "kind": "transfer",
+      "title": "Choose where the notes go",
+      "ar": "حدّد عنوان إرسال الملاحظات",
+      "section": "Transfer",
+      "prompt": "Listen to Dina. Choose the correct address for the class notes.",
+      "prompt_ar": "استمع إلى دينا واختر العنوان الصحيح لملاحظات الدرس.",
+      "audio": "transfer",
+      "options": [
+        "dina8@example.com",
+        "dina3@example.org",
+        "dina8@example.org"
+      ],
+      "solution": "dina8@example.org",
+      "hint": "Check the digit and the ending. Nothing will be sent.",
+      "heard": "D – I – N – A – eight – at – example – dot org"
+    },
+    {
+      "prototype_id": "P21",
+      "proposed_component": "open_response",
+      "kind": "self",
+      "title": "Say an address clearly",
+      "ar": "انطق عنوانًا بوضوح",
+      "section": "Transfer",
+      "email": "maya2@example.org",
+      "model": "It's M – A – Y – A – two – at – example – dot org.",
+      "audio": "finalmodel"
+    },
+    {
+      "prototype_id": "P22",
+      "proposed_component": "recap",
+      "kind": "recap",
+      "title": "You can share an email address",
+      "ar": "يمكنك تبادل عناوين البريد الإلكتروني",
+      "section": "Review"
+    }
+  ]
+}

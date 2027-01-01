@@ -1,0 +1,657 @@
+{
+  "status": "DESIGN ONLY — not importable lesson JSON",
+  "lesson": "A1-C03-L08",
+  "title": "More Numbers",
+  "position": 2,
+  "screens": [
+    {
+      "position": 1,
+      "provisional_id": "A1-C03-L08-S01",
+      "suggested_type": "lesson_opening",
+      "title": "More Numbers",
+      "promise": "Understand and say quantities from eleven to twenty.",
+      "optional_ar": "افهم الكميات من أحد عشر إلى عشرين وعبّر عنها.",
+      "context": "Help get the English class ready.",
+      "features": [
+        "Discover new numbers",
+        "Understand requests",
+        "Prepare a supplies list"
+      ]
+    },
+    {
+      "position": 2,
+      "provisional_id": "A1-C03-L08-S02",
+      "suggested_type": "scene_sequence",
+      "title": "Start with ten",
+      "optional_ar": "ابدأ بعشرة دفاتر، ثم لاحظ ما يحدث عند إضافة دفتر.",
+      "scenes": [
+        {
+          "id": "q10",
+          "label": "Notebooks",
+          "required_cue": "10 · دفاتر",
+          "numeral": 10,
+          "item": "notebooks",
+          "line": "Ten notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-10"
+        },
+        {
+          "id": "q11",
+          "label": "Notebooks",
+          "required_cue": "11 · دفاتر",
+          "numeral": 11,
+          "item": "notebooks",
+          "line": "Eleven notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-11"
+        },
+        {
+          "id": "q12",
+          "label": "Notebooks",
+          "required_cue": "12 · دفاتر",
+          "numeral": 12,
+          "item": "notebooks",
+          "line": "Twelve notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-12"
+        }
+      ],
+      "positive_targets": []
+    },
+    {
+      "position": 3,
+      "provisional_id": "A1-C03-L08-S03",
+      "suggested_type": "choice",
+      "title": "Count on from ten",
+      "prompt": "Which two numbers come next?",
+      "optional_ar": "ما العددان التاليان؟",
+      "required_context": null,
+      "stimulus": {
+        "text": "10 → ? → ?"
+      },
+      "options": [
+        {
+          "text": "twelve, eleven",
+          "correct": false,
+          "feedback": "Eleven comes before twelve. Count on from ten."
+        },
+        {
+          "text": "eleven, twelve",
+          "correct": true,
+          "feedback": "Yes. Ten, eleven, twelve."
+        },
+        {
+          "text": "ten, eleven",
+          "correct": false,
+          "feedback": "Ten is the starting number. Count two more."
+        }
+      ],
+      "transcript_after": false,
+      "positive_targets": [
+        11,
+        12
+      ]
+    },
+    {
+      "position": 4,
+      "provisional_id": "A1-C03-L08-S04",
+      "suggested_type": "scene_sequence",
+      "title": "Check the pens",
+      "optional_ar": "تعرّف على كميات الأقلام.",
+      "scenes": [
+        {
+          "id": "q13",
+          "label": "Pens",
+          "required_cue": "13 · أقلام",
+          "numeral": 13,
+          "item": "pens",
+          "line": "Thirteen pens, please.",
+          "speaker": "maya",
+          "art_key": "pens-13"
+        },
+        {
+          "id": "q14",
+          "label": "Pens",
+          "required_cue": "14 · أقلام",
+          "numeral": 14,
+          "item": "pens",
+          "line": "Fourteen pens, please.",
+          "speaker": "maya",
+          "art_key": "pens-14"
+        },
+        {
+          "id": "q15",
+          "label": "Pens",
+          "required_cue": "15 · أقلام",
+          "numeral": 15,
+          "item": "pens",
+          "line": "Fifteen pens, please.",
+          "speaker": "maya",
+          "art_key": "pens-15"
+        }
+      ],
+      "positive_targets": [],
+      "model_context": "Three possible practice requests from Maya; examples, not three orders placed."
+    },
+    {
+      "position": 5,
+      "provisional_id": "A1-C03-L08-S05",
+      "suggested_type": "choice",
+      "title": "Choose the pens",
+      "prompt": "Listen to Maya. How many pens?",
+      "optional_ar": "استمع إلى مايا. كم قلمًا تريد؟",
+      "required_context": "Pens = أقلام (required item gloss)",
+      "stimulus": {
+        "audio": {
+          "text": "Fifteen pens, please.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "13",
+          "correct": false,
+          "feedback": "Listen again. Focus on the number."
+        },
+        {
+          "text": "15",
+          "correct": true,
+          "feedback": "Yes. Fifteen pens."
+        },
+        {
+          "text": "14",
+          "correct": false,
+          "feedback": "Listen again. Focus on the number."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        15
+      ]
+    },
+    {
+      "position": 6,
+      "provisional_id": "A1-C03-L08-S06",
+      "suggested_type": "choice",
+      "title": "A change of plan",
+      "prompt": "Listen. Which number does Maya want now?",
+      "optional_ar": "استمع. ما العدد الذي تريده مايا الآن؟",
+      "required_context": "Pens = أقلام (required item gloss)",
+      "stimulus": {
+        "audio": {
+          "text": "Thirteen pens, please. No, fourteen, please.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "15",
+          "correct": false,
+          "feedback": "Listen to the number after No."
+        },
+        {
+          "text": "13",
+          "correct": false,
+          "feedback": "That is the first number, not the corrected one."
+        },
+        {
+          "text": "14",
+          "correct": true,
+          "feedback": "Right. Fourteen, not thirteen."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        14
+      ]
+    },
+    {
+      "position": 7,
+      "provisional_id": "A1-C03-L08-S07",
+      "suggested_type": "scene_sequence",
+      "title": "More notebooks",
+      "optional_ar": "تعرّف على الكميات الجديدة من الدفاتر.",
+      "scenes": [
+        {
+          "id": "q16",
+          "label": "Notebooks",
+          "required_cue": "16 · دفاتر",
+          "numeral": 16,
+          "item": "notebooks",
+          "line": "Sixteen notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-16"
+        },
+        {
+          "id": "q17",
+          "label": "Notebooks",
+          "required_cue": "17 · دفاتر",
+          "numeral": 17,
+          "item": "notebooks",
+          "line": "Seventeen notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-17"
+        },
+        {
+          "id": "q18",
+          "label": "Notebooks",
+          "required_cue": "18 · دفاتر",
+          "numeral": 18,
+          "item": "notebooks",
+          "line": "Eighteen notebooks.",
+          "speaker": "narrator",
+          "art_key": "notebooks-18"
+        }
+      ],
+      "positive_targets": []
+    },
+    {
+      "position": 8,
+      "provisional_id": "A1-C03-L08-S08",
+      "suggested_type": "choice",
+      "title": "Listen to Leo",
+      "prompt": "Which quantity of notebooks?",
+      "optional_ar": "ما كمية الدفاتر التي يطلبها ليو؟",
+      "required_context": "Notebooks = دفاتر (required item gloss)",
+      "stimulus": {
+        "audio": {
+          "text": "Seventeen notebooks, please.",
+          "speaker": "leo"
+        }
+      },
+      "options": [
+        {
+          "text": "18",
+          "correct": false,
+          "feedback": "Listen again to the whole number."
+        },
+        {
+          "text": "16",
+          "correct": false,
+          "feedback": "Listen again to the whole number."
+        },
+        {
+          "text": "17",
+          "correct": true,
+          "feedback": "Yes. Seventeen notebooks."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        17
+      ]
+    },
+    {
+      "position": 9,
+      "provisional_id": "A1-C03-L08-S09",
+      "suggested_type": "choice",
+      "title": "Read the label",
+      "prompt": "Which words match the label?",
+      "optional_ar": "أي كلمات تطابق الملصق؟",
+      "required_context": null,
+      "stimulus": {
+        "text": "Notebooks (دفاتر)\n18"
+      },
+      "options": [
+        {
+          "text": "sixteen notebooks",
+          "correct": false,
+          "feedback": "Sixteen is 16. Check the label."
+        },
+        {
+          "text": "eighteen notebooks",
+          "correct": true,
+          "feedback": "Yes. Eighteen notebooks."
+        },
+        {
+          "text": "seventeen notebooks",
+          "correct": false,
+          "feedback": "Seventeen is 17. Check the label."
+        }
+      ],
+      "transcript_after": false,
+      "positive_targets": [
+        18
+      ]
+    },
+    {
+      "position": 10,
+      "provisional_id": "A1-C03-L08-S10",
+      "suggested_type": "scene_sequence",
+      "title": "The name badges",
+      "optional_ar": "تعرّف على الكميتين من بطاقات الأسماء.",
+      "scenes": [
+        {
+          "id": "q19",
+          "label": "Name badges",
+          "required_cue": "19 · بطاقات أسماء",
+          "numeral": 19,
+          "item": "name badges",
+          "line": "Nineteen name badges.",
+          "speaker": "narrator",
+          "art_key": "name-badges-19"
+        },
+        {
+          "id": "q20",
+          "label": "Name badges",
+          "required_cue": "20 · بطاقات أسماء",
+          "numeral": 20,
+          "item": "name badges",
+          "line": "Twenty name badges.",
+          "speaker": "narrator",
+          "art_key": "name-badges-20"
+        }
+      ],
+      "positive_targets": []
+    },
+    {
+      "position": 11,
+      "provisional_id": "A1-C03-L08-S11",
+      "suggested_type": "notice",
+      "title": "Notice -teen",
+      "explanation": "Numbers 13–19 end in -teen. Notice the changes in thirteen, fifteen and eighteen. Eleven, twelve and twenty are different.",
+      "optional_ar": "تنتهي الأعداد من ١٣ إلى ١٩ بـ teen. لاحظ تغيّر كتابة thirteen وfifteen وeighteen. أما eleven وtwelve وtwenty فلها صيغ مختلفة.",
+      "examples": [
+        {
+          "text": "thirteen",
+          "numeral": 13,
+          "base": "three",
+          "highlight": "teen"
+        },
+        {
+          "text": "fifteen",
+          "numeral": 15,
+          "base": "five",
+          "highlight": "teen"
+        },
+        {
+          "text": "sixteen",
+          "numeral": 16,
+          "base": "six",
+          "highlight": "teen"
+        },
+        {
+          "text": "eighteen",
+          "numeral": 18,
+          "base": "eight",
+          "highlight": "teen"
+        }
+      ],
+      "speaker": "narrator"
+    },
+    {
+      "position": 12,
+      "provisional_id": "A1-C03-L08-S12",
+      "suggested_type": "text_input",
+      "title": "Write the number word",
+      "prompt": "Write 13 in English letters.",
+      "optional_ar": "اكتب العدد ١٣ بالحروف الإنجليزية.",
+      "cue": "13",
+      "audio": {
+        "text": "thirteen",
+        "speaker": "narrator"
+      },
+      "accepted_intent": [
+        "thirteen"
+      ],
+      "near_miss_intent": [
+        {
+          "answer": "threeteen",
+          "feedback": "The word changes: three → thirteen. Write thirteen."
+        },
+        {
+          "answer": "13",
+          "feedback": "Use English letters: thirteen."
+        },
+        {
+          "answer": "thirten",
+          "feedback": "Check the ending: thirteen."
+        }
+      ],
+      "feedback_success": "Yes. Thirteen.",
+      "feedback_no_match": "Write thirteen. Listen again and look at the spelling.",
+      "positive_targets": [
+        13
+      ]
+    },
+    {
+      "position": 13,
+      "provisional_id": "A1-C03-L08-S13",
+      "suggested_type": "choice",
+      "title": "One more request",
+      "prompt": "Listen. How many name badges?",
+      "optional_ar": "استمع. كم بطاقة اسم؟",
+      "required_context": "Name badges = بطاقات أسماء (required item gloss)",
+      "stimulus": {
+        "audio": {
+          "text": "Twenty name badges, please.",
+          "speaker": "maya"
+        }
+      },
+      "options": [
+        {
+          "text": "19",
+          "correct": false,
+          "feedback": "Listen again. Is it nineteen or twenty?"
+        },
+        {
+          "text": "12",
+          "correct": false,
+          "feedback": "Listen again to the whole number."
+        },
+        {
+          "text": "20",
+          "correct": true,
+          "feedback": "Yes. Twenty name badges."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        20
+      ]
+    },
+    {
+      "position": 14,
+      "provisional_id": "A1-C03-L08-S14",
+      "suggested_type": "choice",
+      "title": "Prepare the supplies",
+      "prompt": "How many pens?",
+      "optional_ar": "كم عدد أقلام؟",
+      "required_context": "Pens = أقلام (required item gloss)",
+      "stimulus": {
+        "text": "Maya: Hi! Sixteen pens, twelve notebooks and nineteen name badges, please. Thanks!"
+      },
+      "options": [
+        {
+          "text": "16",
+          "correct": true,
+          "feedback": "Yes. Sixteen pens."
+        },
+        {
+          "text": "17",
+          "correct": false,
+          "feedback": "Read the message again. Look for pens."
+        },
+        {
+          "text": "15",
+          "correct": false,
+          "feedback": "Read the message again. Look for pens."
+        }
+      ],
+      "transcript_after": false,
+      "positive_targets": [
+        16
+      ],
+      "group_intent": {
+        "id": "supplies-list",
+        "mode": "sequence",
+        "title": "Prepare the supplies"
+      },
+      "list_field": "Pens",
+      "list_value": "16"
+    },
+    {
+      "position": 15,
+      "provisional_id": "A1-C03-L08-S15",
+      "suggested_type": "choice",
+      "title": "Prepare the supplies",
+      "prompt": "How many notebooks?",
+      "optional_ar": "كم عدد دفاتر؟",
+      "required_context": "Notebooks = دفاتر (required item gloss)",
+      "stimulus": {
+        "text": "Maya: Hi! Sixteen pens, twelve notebooks and nineteen name badges, please. Thanks!"
+      },
+      "options": [
+        {
+          "text": "11",
+          "correct": false,
+          "feedback": "Read the message again. Look for notebooks."
+        },
+        {
+          "text": "12",
+          "correct": true,
+          "feedback": "Yes. Twelve notebooks."
+        },
+        {
+          "text": "20",
+          "correct": false,
+          "feedback": "Read the message again. Look for notebooks."
+        }
+      ],
+      "transcript_after": false,
+      "positive_targets": [
+        12
+      ],
+      "group_intent": {
+        "id": "supplies-list",
+        "mode": "sequence",
+        "title": "Prepare the supplies"
+      },
+      "list_field": "Notebooks",
+      "list_value": "12"
+    },
+    {
+      "position": 16,
+      "provisional_id": "A1-C03-L08-S16",
+      "suggested_type": "choice",
+      "title": "Prepare the supplies",
+      "prompt": "How many name badges?",
+      "optional_ar": "كم عدد بطاقات أسماء؟",
+      "required_context": "Name badges = بطاقات أسماء (required item gloss)",
+      "stimulus": {
+        "text": "Maya: Hi! Sixteen pens, twelve notebooks and nineteen name badges, please. Thanks!"
+      },
+      "options": [
+        {
+          "text": "18",
+          "correct": false,
+          "feedback": "Read the message again. Look for name badges."
+        },
+        {
+          "text": "20",
+          "correct": false,
+          "feedback": "Read the message again. Look for name badges."
+        },
+        {
+          "text": "19",
+          "correct": true,
+          "feedback": "Yes. Nineteen name badges."
+        }
+      ],
+      "transcript_after": false,
+      "positive_targets": [
+        19
+      ],
+      "group_intent": {
+        "id": "supplies-list",
+        "mode": "sequence",
+        "title": "Prepare the supplies"
+      },
+      "list_field": "Name badges",
+      "list_value": "19"
+    },
+    {
+      "position": 17,
+      "provisional_id": "A1-C03-L08-S17",
+      "suggested_type": "open_response",
+      "title": "Tell Leo what is ready",
+      "situation": "The supplies list is in front of you. Leo needs the quantities.",
+      "optional_ar": "قائمة المستلزمات أمامك. أخبر ليو بالكميات.",
+      "prompt": "Say the quantities in English. Or type the English words.",
+      "optional_ar_prompt": "قل الكميات بالإنجليزية، أو اكتبها بالحروف الإنجليزية.",
+      "required_cues": [
+        "Pens · 16",
+        "Notebooks · 12",
+        "Name badges · 19"
+      ],
+      "required_item_glosses": {
+        "notebooks": "دفاتر",
+        "pens": "أقلام",
+        "name badges": "بطاقات أسماء"
+      },
+      "allow_speech": true,
+      "watch_for": [],
+      "checklist": [
+        "I gave all three quantities.",
+        "I used the English number words."
+      ],
+      "arabic_checklist": [
+        "ذكرت الكميات الثلاث.",
+        "استخدمت كلمات الأعداد بالإنجليزية."
+      ],
+      "hidden_model": {
+        "text": "Sixteen pens, twelve notebooks and nineteen name badges.",
+        "audio": {
+          "text": "Sixteen pens, twelve notebooks and nineteen name badges.",
+          "speaker": "narrator"
+        }
+      },
+      "feedback_done": "Compare your answer with the example if you need to.",
+      "arabic_feedback_done": "قارن إجابتك بالنموذج إذا احتجت إلى ذلك.",
+      "positive_targets": [
+        16,
+        12,
+        19
+      ],
+      "ungraded": true
+    },
+    {
+      "position": 18,
+      "provisional_id": "A1-C03-L08-S18",
+      "suggested_type": "recap",
+      "title": "Class supplies",
+      "items": [
+        "Understand numbers from 11 to 20.",
+        "Read and listen for quantities.",
+        "Give quantities in English."
+      ],
+      "completion": "You’ve practised using numbers to prepare class supplies.",
+      "next_preview": "Next: bigger numbers."
+    }
+  ],
+  "optional_one_page_task": {
+    "status": "proposal only, no field or component approved",
+    "replaces_positions": [
+      14,
+      15,
+      16
+    ],
+    "source_message": "Hi! Sixteen pens, twelve notebooks and nineteen name badges, please. Thanks!",
+    "rows": [
+      {
+        "label": "Pens",
+        "answer": "16"
+      },
+      {
+        "label": "Notebooks",
+        "answer": "12"
+      },
+      {
+        "label": "Name badges",
+        "answer": "19"
+      }
+    ],
+    "instruction": "Read Maya’s message. Fill in the quantities.",
+    "notes": "Existing sequence of choices is baseline. Prefer editable quantity fields only if existing capability supports this; otherwise report a reusable small proposal and wait for approval. Never implement fake fields or claim text entry in choice fallback."
+  }
+}
