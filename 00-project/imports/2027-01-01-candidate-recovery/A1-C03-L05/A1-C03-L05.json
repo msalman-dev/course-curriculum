@@ -1,0 +1,2357 @@
+{
+ "schema_version": "lc-lesson/0.2",
+ "id": "A1-C03-L05",
+ "chapter_id": "A1-C03",
+ "position": 11,
+ "kind": "lesson",
+ "title": "Signing Up for a Class",
+ "learner_promise": "Join a class: say why you are here, give your details and check them.",
+ "micro_objective": "Register for a class in a short conversation: ask to join, give and spell a name, ask for repetition, and confirm or correct details that are read back.",
+ "estimated_minutes": 15,
+ "support_range": [
+  "S0",
+  "S3"
+ ],
+ "target_language": {
+  "core": [
+   "I'd like to join …",
+   "What's your first name?",
+   "What's your last name?",
+   "How do you spell that?",
+   "Can you repeat that, please?"
+  ],
+  "supporting": [
+   "class",
+   "And your …?",
+   "Can I have your …, please?"
+  ],
+  "exposure": [
+   "How can I help?",
+   "Sorry?",
+   "You're on the list.",
+   "Welcome to the class!"
+  ]
+ },
+ "recycled_language": [
+  "first name",
+  "last name",
+  "surname",
+  "letter names",
+  "What's your phone number?",
+  "What's your email address?",
+  "It's …",
+  "Is that …?",
+  "Yes, that's right.",
+  "No, it's …",
+  "Nice to meet you.",
+  "Thank you."
+ ],
+ "completion": {
+  "title": "Nice work!",
+  "ability": "You practised signing up for a class and checking your details.",
+  "recap": [
+   "Ask to join a class.",
+   "Ask about spelling and ask to repeat.",
+   "Check and correct details."
+  ],
+  "next_preview": "Next: the Chapter 3 checkpoint.",
+  "cta": "Continue"
+ },
+ "screens": [
+  {
+   "id": "A1-C03-L05-S09",
+   "type": "lesson_opening",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Start",
+   "title": "Signing Up for a Class",
+   "subtitle": "Ask to join, give your details and check them.",
+   "image": null,
+   "features": [
+    "Ask to join a class",
+    "Ask about spelling and ask to repeat",
+    "Check and correct details"
+   ],
+   "localizations": {
+    "ar": {
+     "subtitle": "اطلب الانضمام إلى الفصل، وقدّم بياناتك وتأكّد منها."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S10",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Why is the woman here?",
+   "options": [
+    {
+     "text": "She is a new teacher.",
+     "correct": false,
+     "feedback": "Listen again. What does she ask for?"
+    },
+    {
+     "text": "She wants to join a class.",
+     "correct": true,
+     "feedback": "Yes. She wants to be in the English class."
+    },
+    {
+     "text": "She is looking for a friend.",
+     "correct": false,
+     "feedback": "Listen again. What does she ask for?"
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "لماذا جاءت المرأة؟"
+    }
+   },
+   "group": {
+    "id": "desk-listening",
+    "title": "At the welcome desk",
+    "mode": "listening",
+    "source": [
+     {
+      "speaker": "alex",
+      "text": "Hello! How can I help?",
+      "audio": {
+       "text": "Hello! How can I help?",
+       "speaker": "alex"
+      }
+     },
+     {
+      "speaker": "dina",
+      "text": "Hi. I'd like to join the English class.",
+      "audio": {
+       "text": "Hi. I'd like to join the English class.",
+       "speaker": "dina"
+      }
+     },
+     {
+      "speaker": "alex",
+      "text": "Of course! What's your first name?",
+      "audio": {
+       "text": "Of course! What's your first name?",
+       "speaker": "alex"
+      }
+     },
+     {
+      "speaker": "dina",
+      "text": "It's Dina.",
+      "audio": {
+       "text": "It's Dina.",
+       "speaker": "dina"
+      }
+     },
+     {
+      "speaker": "alex",
+      "text": "Thanks, Dina. And your phone number?",
+      "audio": {
+       "text": "Thanks, Dina. And your phone number?",
+       "speaker": "alex"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "A1-C03-L05-S11",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "What does Alex need after her name?",
+   "options": [
+    {
+     "text": "Her email address",
+     "correct": false,
+     "feedback": "Listen to the last question."
+    },
+    {
+     "text": "Her address",
+     "correct": false,
+     "feedback": "Listen to the last question."
+    },
+    {
+     "text": "Her phone number",
+     "correct": true,
+     "feedback": "Yes. He asks for her phone number."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "ماذا يحتاج أليكس بعد اسمها؟"
+    }
+   },
+   "group": {
+    "id": "desk-listening",
+    "title": "At the welcome desk",
+    "mode": "listening"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S12",
+   "type": "dialogue",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Read the conversation",
+   "instruction": "Look at how Dina asks to join.",
+   "lines": [
+    {
+     "speaker": "alex",
+     "text": "Hello! How can I help?",
+     "audio": {
+      "text": "Hello! How can I help?",
+      "speaker": "alex"
+     }
+    },
+    {
+     "speaker": "dina",
+     "text": "Hi. I'd like to join the English class.",
+     "audio": {
+      "text": "Hi. I'd like to join the English class.",
+      "speaker": "dina"
+     },
+     "highlight": [
+      "I'd like to join"
+     ]
+    },
+    {
+     "speaker": "alex",
+     "text": "Of course! What's your first name?",
+     "audio": {
+      "text": "Of course! What's your first name?",
+      "speaker": "alex"
+     }
+    },
+    {
+     "speaker": "dina",
+     "text": "It's Dina.",
+     "audio": {
+      "text": "It's Dina.",
+      "speaker": "dina"
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Thanks, Dina. And your phone number?",
+     "audio": {
+      "text": "Thanks, Dina. And your phone number?",
+      "speaker": "alex"
+     }
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "instruction": "لاحظ كيف تطلب دينا الانضمام."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S13",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Ask to join",
+   "target": {
+    "text": "I'd like to join the English class.",
+    "audio": {
+     "text": "I'd like to join the English class.",
+     "speaker": "narrator"
+    },
+    "highlight": [
+     "like",
+     "join"
+    ]
+   },
+   "meaning": "أودّ الانضمام إلى فصل اللغة الإنجليزية.",
+   "note": "I'd like is a polite way to say I want.",
+   "localizations": {
+    "ar": {
+     "note": "I'd like طريقة مهذّبة لقول «أريد»."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S14",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Alex says: Hello! How can I help? Say why you are here.",
+   "mode": "words",
+   "items": [
+    "the English class.",
+    "to",
+    "I'd like",
+    "join"
+   ],
+   "correct_orders": [
+    [
+     "I'd like",
+     "to",
+     "join",
+     "the English class."
+    ]
+   ],
+   "audio": {
+    "text": "I'd like to join the English class.",
+    "speaker": "narrator"
+   },
+   "feedback_correct": "Yes. Alex knows why you are here.",
+   "feedback_incorrect": "Start with I'd like.",
+   "localizations": {
+    "ar": {
+     "prompt": "يسألك أليكس كيف يمكنه المساعدة. قل لماذا أتيت."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S15",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Ask for a first name",
+   "target": {
+    "text": "What's your first name?",
+    "audio": {
+     "text": "What's your first name?",
+     "speaker": "narrator"
+    },
+    "highlight": [
+     "first"
+    ]
+   },
+   "meaning": "ما اسمك الأول؟",
+   "note": "The voice goes down at the end of this question.",
+   "localizations": {
+    "ar": {
+     "note": "ينخفض الصوت في نهاية هذا السؤال."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S16",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You asked: What's your first name? The student says: It's Beth. Now ask for the next name.",
+   "mode": "words",
+   "items": [
+    "last",
+    "your",
+    "name?",
+    "What's"
+   ],
+   "correct_orders": [
+    [
+     "What's",
+     "your",
+     "last",
+     "name?"
+    ]
+   ],
+   "audio": {
+    "text": "What's your last name?",
+    "speaker": "narrator"
+   },
+   "feedback_correct": "Yes. Surname means the same as last name.",
+   "feedback_incorrect": "Start with What's.",
+   "localizations": {
+    "ar": {
+     "prompt": "لديك الاسم الأول. اسأل الآن عن اسم العائلة."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S17",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Ask about spelling",
+   "target": {
+    "text": "How do you spell that?",
+    "audio": {
+     "text": "How do you spell that?",
+     "speaker": "narrator"
+    },
+    "highlight": [
+     "spell"
+    ]
+   },
+   "meaning": "كيف تتهجّى ذلك؟",
+   "note": "Reed and Reid sound the same. To write a name, ask for the letters. That = the name you just heard.",
+   "localizations": {
+    "ar": {
+     "note": "يُنطق Reed وReid بالطريقة نفسها. لتكتب الاسم، اسأل عن الحروف."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S18",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You hear a last name. Is it Reed or Reid? Ask the student to spell it.",
+   "mode": "words",
+   "items": [
+    "spell",
+    "do",
+    "that?",
+    "How",
+    "you"
+   ],
+   "correct_orders": [
+    [
+     "How",
+     "do",
+     "you",
+     "spell",
+     "that?"
+    ]
+   ],
+   "audio": {
+    "text": "How do you spell that?",
+    "speaker": "narrator"
+   },
+   "feedback_correct": "Yes. Now the student can give you the letters.",
+   "feedback_incorrect": "Start with How.",
+   "localizations": {
+    "ar": {
+     "prompt": "سمعتَ اسم عائلة. هل هو Reed أم Reid؟ اطلب من الطالب أن يتهجّاه."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S19",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Write the name",
+   "prompt": "Listen to the letters. Write the last name.",
+   "stimulus": {
+    "audio": {
+     "text": "R, E, eye, D.",
+     "speaker": "narrator"
+    }
+   },
+   "accepted": [
+    "Reid",
+    "R E I D",
+    "R-E-I-D"
+   ],
+   "near_misses": [
+    {
+     "pattern": "Reed",
+     "feedback": "That sounds the same. Listen to the third letter."
+    },
+    {
+     "pattern": "(Ried|Red|Read)",
+     "feedback": "Check the order of the letters."
+    }
+   ],
+   "feedback_success": "Yes: R-E-I-D. You asked, and now you can write it.",
+   "feedback_no_match": "Listen to the letters again, one by one.",
+   "allow_retry": true,
+   "localizations": {
+    "ar": {
+     "prompt": "استمع إلى الحروف واكتب اسم العائلة."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S20",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "Listen to a new student's phone number. Can you write all of it?",
+   "stimulus": {
+    "audio": {
+     "text": "It's zero seven seven zero …",
+     "speaker": "narrator"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Yes, I have all the numbers.",
+     "correct": false,
+     "feedback": "Listen again. What comes after 0770?"
+    },
+    {
+     "text": "No, I didn't hear the end.",
+     "correct": true,
+     "feedback": "Right. The end is missing. Playing it again does not help, so you need to ask."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "استمع إلى رقم هاتف طالب جديد. هل يمكنك كتابته كاملًا؟"
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S21",
+   "type": "language_card",
+   "activity_type": "AT-02",
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "label": "Ask politely",
+   "target": {
+    "text": "Can you repeat that, please?",
+    "audio": {
+     "text": "Can you repeat that, please?",
+     "speaker": "narrator"
+    },
+    "highlight": [
+     "repeat"
+    ]
+   },
+   "meaning": "هل يمكنك تكرار ذلك من فضلك؟",
+   "note": "The voice goes up at the end. You can also just say: Sorry?",
+   "localizations": {
+    "ar": {
+     "note": "يرتفع الصوت في النهاية. يمكنك أيضًا أن تقول Sorry? فقط."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S22",
+   "type": "reorder",
+   "activity_type": "AT-08",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You didn't hear the end of the number. Ask the student.",
+   "mode": "words",
+   "items": [
+    "that,",
+    "you",
+    "please?",
+    "repeat",
+    "Can"
+   ],
+   "correct_orders": [
+    [
+     "Can",
+     "you",
+     "repeat",
+     "that,",
+     "please?"
+    ]
+   ],
+   "audio": {
+    "text": "Can you repeat that, please?",
+    "speaker": "narrator"
+   },
+   "feedback_correct": "Yes. Now the student can say it again.",
+   "feedback_incorrect": "Start with Can you.",
+   "localizations": {
+    "ar": {
+     "prompt": "لم تسمع نهاية الرقم. اسأل الطالب."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S23",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Now you can hear it",
+   "prompt": "You asked, so the student says it again. The number starts 07700 900. Write the last three numbers.",
+   "stimulus": {
+    "audio": {
+     "text": "Sure. It's zero seven seven zero zero, nine zero zero, five one six.",
+     "speaker": "narrator"
+    }
+   },
+   "support": {
+    "kind": "frame",
+    "text": "07700 900 ___"
+   },
+   "accepted": [
+    "(516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six)",
+    "(07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six)"
+   ],
+   "near_misses": [
+    {
+     "pattern": "(561|5 6 1|5-6-1|٥٦١|٥ ٦ ١|٥-٦-١|۵۶۱|۵ ۶ ۱|۵-۶-۱|five six one)",
+     "feedback": "Check the order of the last two numbers."
+    },
+    {
+     "pattern": "(560|5 6 0|5-6-0|٥٦٠|٥ ٦ ٠|٥-٦-٠|۵۶۰|۵ ۶ ۰|۵-۶-۰|five six zero)",
+     "feedback": "Listen to the last number again."
+    }
+   ],
+   "feedback_success": "Yes: 516. You asked, and now you have the number.",
+   "feedback_no_match": "Listen again. Write only the last three numbers.",
+   "allow_retry": true,
+   "localizations": {
+    "ar": {
+     "prompt": "سألتَ، فأعاد الطالب الرقم. اكتب آخر ثلاثة أرقام."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S24",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You heard the name clearly, but you don't know how to write it. What do you ask?",
+   "stimulus": {
+    "audio": {
+     "text": "My last name is Hart.",
+     "speaker": "narrator"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Can you repeat that, please?",
+     "correct": false,
+     "feedback": "You can ask that, but you will hear the same sound again. What do you need to write the name?"
+    },
+    {
+     "text": "How do you spell that?",
+     "correct": true,
+     "feedback": "Yes. Is it Hart or Heart? The letters tell you."
+    },
+    {
+     "text": "Thank you!",
+     "correct": false,
+     "feedback": "That is polite, but you still can't write the name."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "سمعتَ الاسم بوضوح، لكنك لا تعرف كيف تكتبه. ماذا تسأل؟"
+    }
+   },
+   "group": {
+    "id": "what-to-say",
+    "title": "What do you say?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S25",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You didn't hear the whole email address. What do you ask?",
+   "stimulus": {
+    "audio": {
+     "text": "My email address is … dot com.",
+     "speaker": "narrator"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Can you repeat that, please?",
+     "correct": true,
+     "feedback": "Yes. You missed the start, so ask to hear it all again."
+    },
+    {
+     "text": "How do you spell that?",
+     "correct": false,
+     "feedback": "The spelling can help later. First, you need to hear the whole address."
+    },
+    {
+     "text": "Thank you!",
+     "correct": false,
+     "feedback": "That is polite, but you still don't have the whole address."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "لم تسمع عنوان البريد الإلكتروني كاملًا. ماذا تسأل؟"
+    }
+   },
+   "group": {
+    "id": "what-to-say",
+    "title": "What do you say?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S26",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "You write the student’s details. Listen. What do you say?",
+   "stimulus": {
+    "audio": {
+     "text": "My first name is Sam. S, ay, M.",
+     "speaker": "narrator"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Can you repeat that, please?",
+     "correct": false,
+     "feedback": "The name was clear. You have it."
+    },
+    {
+     "text": "How do you spell that?",
+     "correct": false,
+     "feedback": "The student gave you the letters."
+    },
+    {
+     "text": "Thank you!",
+     "correct": true,
+     "feedback": "Yes. You have the name and the letters."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "أنت تكتب بيانات الطالب. استمع. ماذا تقول؟"
+    }
+   },
+   "group": {
+    "id": "what-to-say",
+    "title": "What do you say?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S27",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "People ask in different ways. Listen. What does Alex need?",
+   "stimulus": {
+    "audio": {
+     "text": "And your last name?",
+     "speaker": "alex"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Last name",
+     "correct": true,
+     "feedback": "Yes. It means: What's your last name?"
+    },
+    {
+     "text": "Phone number",
+     "correct": false,
+     "feedback": "Listen for the word before name."
+    },
+    {
+     "text": "Address",
+     "correct": false,
+     "feedback": "Listen for the word before name."
+    },
+    {
+     "text": "Email address",
+     "correct": false,
+     "feedback": "Listen for the word before name."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "يسأل الناس بطرق مختلفة. استمع. ماذا يحتاج أليكس؟"
+    }
+   },
+   "group": {
+    "id": "what-alex-needs",
+    "title": "What does Alex need?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S28",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "People ask in different ways. Listen. What does Alex need?",
+   "stimulus": {
+    "audio": {
+     "text": "Can I have your address, please?",
+     "speaker": "alex"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Last name",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    },
+    {
+     "text": "Phone number",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    },
+    {
+     "text": "Address",
+     "correct": true,
+     "feedback": "Yes. It means: What's your address?"
+    },
+    {
+     "text": "Email address",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "يسأل الناس بطرق مختلفة. استمع. ماذا يحتاج أليكس؟"
+    }
+   },
+   "group": {
+    "id": "what-alex-needs",
+    "title": "What does Alex need?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S29",
+   "type": "choice",
+   "activity_type": "AT-16",
+   "support_level": "S1",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "prompt": "People ask in different ways. Listen. What does Alex need?",
+   "stimulus": {
+    "audio": {
+     "text": "Can I have your email address, please?",
+     "speaker": "alex"
+    }
+   },
+   "transcript_after": true,
+   "options": [
+    {
+     "text": "Last name",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    },
+    {
+     "text": "Phone number",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    },
+    {
+     "text": "Address",
+     "correct": false,
+     "feedback": "Listen to the words after your."
+    },
+    {
+     "text": "Email address",
+     "correct": true,
+     "feedback": "Yes. It means: What's your email address?"
+    }
+   ],
+   "localizations": {
+    "ar": {
+     "prompt": "يسأل الناس بطرق مختلفة. استمع. ماذا يحتاج أليكس؟"
+    }
+   },
+   "group": {
+    "id": "what-alex-needs",
+    "title": "What does Alex need?",
+    "mode": "sequence"
+   }
+  },
+  {
+   "id": "A1-C03-L05-S30",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Reply to Alex",
+   "prompt": "This is your detail. Alex reads it back. Is he right? Reply to him.",
+   "cue": {
+    "text": "Phone: 07700 900516"
+   },
+   "stimulus": {
+    "audio": {
+     "text": "Is that five six one?",
+     "speaker": "alex"
+    }
+   },
+   "accepted": [
+    "(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite) [Alex] [(it's|it is|my number is|my email is|my email address is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] (that's wrong|that is wrong|that's not right|that is not right|that isn't right|it's not right) [(it's|it is|my number is|my email is|my email address is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] it isn't (it's|it is) (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six) not (561|5 6 1|5-6-1|٥٦١|٥ ٦ ١|٥-٦-١|۵۶۱|۵ ۶ ۱|۵-۶-۱|five six one).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] not (561|5 6 1|5-6-1|٥٦١|٥ ٦ ١|٥-٦-١|۵۶۱|۵ ۶ ۱|۵-۶-۱|five six one) [(it's|it is|my number is|my email is|my email address is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six).",
+    "(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite) [Alex] [(it's|it is|my number is|my email is|my email address is)] (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] (that's wrong|that is wrong|that's not right|that is not right|that isn't right|it's not right) [(it's|it is|my number is|my email is|my email address is)] (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] it isn't (it's|it is) (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six) not (07700 900561|07700900561|07700-900561|07700 900 561|07700-900-561|0 7 7 0 0 9 0 0 5 6 1|0-7-7-0-0-9-0-0-5-6-1|٠٧٧٠٠ ٩٠٠٥٦١|٠٧٧٠٠٩٠٠٥٦١|٠٧٧٠٠-٩٠٠٥٦١|٠٧٧٠٠ ٩٠٠ ٥٦١|٠٧٧٠٠-٩٠٠-٥٦١|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ٦ ١|٠-٧-٧-٠-٠-٩-٠-٠-٥-٦-١|۰۷۷۰۰ ۹۰۰۵۶۱|۰۷۷۰۰۹۰۰۵۶۱|۰۷۷۰۰-۹۰۰۵۶۱|۰۷۷۰۰ ۹۰۰ ۵۶۱|۰۷۷۰۰-۹۰۰-۵۶۱|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۶ ۱|۰-۷-۷-۰-۰-۹-۰-۰-۵-۶-۱|zero seven seven zero zero nine zero zero five six one|oh seven seven oh oh nine oh oh five six one).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] not (07700 900561|07700900561|07700-900561|07700 900 561|07700-900-561|0 7 7 0 0 9 0 0 5 6 1|0-7-7-0-0-9-0-0-5-6-1|٠٧٧٠٠ ٩٠٠٥٦١|٠٧٧٠٠٩٠٠٥٦١|٠٧٧٠٠-٩٠٠٥٦١|٠٧٧٠٠ ٩٠٠ ٥٦١|٠٧٧٠٠-٩٠٠-٥٦١|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ٦ ١|٠-٧-٧-٠-٠-٩-٠-٠-٥-٦-١|۰۷۷۰۰ ۹۰۰۵۶۱|۰۷۷۰۰۹۰۰۵۶۱|۰۷۷۰۰-۹۰۰۵۶۱|۰۷۷۰۰ ۹۰۰ ۵۶۱|۰۷۷۰۰-۹۰۰-۵۶۱|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۶ ۱|۰-۷-۷-۰-۰-۹-۰-۰-۵-۶-۱|zero seven seven zero zero nine zero zero five six one|oh seven seven oh oh nine oh oh five six one) [(it's|it is|my number is|my email is|my email address is)] (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six)."
+   ],
+   "near_misses": [
+    {
+     "pattern": "[(it's|it is|my number is|my email is|my email address is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six)",
+     "feedback": "That is the right detail. Now make it clear that Alex made a mistake. Start with No."
+    },
+    {
+     "pattern": "[(it's|it is|my number is|my email is|my email address is)] (07700 900516|07700900516|07700-900516|07700 900 516|07700-900-516|0 7 7 0 0 9 0 0 5 1 6|0-7-7-0-0-9-0-0-5-1-6|٠٧٧٠٠ ٩٠٠٥١٦|٠٧٧٠٠٩٠٠٥١٦|٠٧٧٠٠-٩٠٠٥١٦|٠٧٧٠٠ ٩٠٠ ٥١٦|٠٧٧٠٠-٩٠٠-٥١٦|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٥ ١ ٦|٠-٧-٧-٠-٠-٩-٠-٠-٥-١-٦|۰۷۷۰۰ ۹۰۰۵۱۶|۰۷۷۰۰۹۰۰۵۱۶|۰۷۷۰۰-۹۰۰۵۱۶|۰۷۷۰۰ ۹۰۰ ۵۱۶|۰۷۷۰۰-۹۰۰-۵۱۶|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۵ ۱ ۶|۰-۷-۷-۰-۰-۹-۰-۰-۵-۱-۶|zero seven seven zero zero nine zero zero five one six|oh seven seven oh oh nine oh oh five one six)",
+     "feedback": "That is the right detail. Now make it clear that Alex made a mistake. Start with No."
+    },
+    {
+     "pattern": "No [(sorry|that's wrong|that is wrong|that's not right|it isn't|it's not)].",
+     "feedback": "Good, you heard the mistake. Now give the correct detail."
+    },
+    {
+     "pattern": "[Yes] (that's|that is) (right|correct) [thank you].",
+     "feedback": "Listen again and look at your card. Is that the same?"
+    },
+    {
+     "pattern": "Yes.",
+     "feedback": "Listen again and look at your card. Is that the same?"
+    },
+    {
+     "pattern": "Yes [(it's|it is)] (516|5 1 6|5-1-6|٥١٦|٥ ١ ٦|٥-١-٦|۵۱۶|۵ ۱ ۶|۵-۱-۶|five one six).",
+     "feedback": "The number is right, but Alex made a mistake. Start with No."
+    }
+   ],
+   "feedback_success": "Yes. Alex had the numbers in the wrong order.",
+   "feedback_no_match": "Same as your card? Say yes. Different? Say no, then the right numbers.",
+   "allow_retry": true,
+   "group": {
+    "id": "right-or-wrong",
+    "title": "Right or wrong?",
+    "mode": "sequence"
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "هذه معلومتك. يقرؤها أليكس عليك. هل هو محق؟ أجب."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S31",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Reply to Alex",
+   "prompt": "This is your detail. Alex reads it back. Is he right? Reply to him.",
+   "cue": {
+    "text": "Last name: Dunn"
+   },
+   "stimulus": {
+    "audio": {
+     "text": "Is that D, U, N, N?",
+     "speaker": "alex"
+    }
+   },
+   "accepted": [
+    "[Yes] (that's|that is) (right|correct) [thank you].",
+    "Yes [thank you].",
+    "Yes it is.",
+    "[Yes] (Correct|Right|Exactly|Perfect).",
+    "Yes [(it's|it is)] [Dunn] (D U N N|D-U-N-N|D U double N)."
+   ],
+   "near_misses": [
+    {
+     "pattern": "No [(sorry|that's wrong|that is wrong)].",
+     "feedback": "Listen again and look at your card. Is it really different?"
+    },
+    {
+     "pattern": "[(It's|It is)] (Dunn|(D U N N|D-U-N-N|D U double N)).",
+     "feedback": "That is your name. Is Alex right? Say yes or no."
+    }
+   ],
+   "feedback_success": "Yes. All the letters are correct.",
+   "feedback_no_match": "Same as your card? Say yes. Different? Say no, then the right letters.",
+   "allow_retry": true,
+   "group": {
+    "id": "right-or-wrong",
+    "title": "Right or wrong?",
+    "mode": "sequence"
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "هذه معلومتك. يقرؤها أليكس عليك. هل هو محق؟ أجب."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S32",
+   "type": "text_input",
+   "activity_type": "AT-07",
+   "support_level": "S2",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Reply to Alex",
+   "prompt": "This is your detail. Alex reads it back. Is he right? Reply to him.",
+   "cue": {
+    "text": "Email: beth@example.com"
+   },
+   "stimulus": {
+    "audio": {
+     "text": "Is that beth at example dot org?",
+     "speaker": "alex"
+    }
+   },
+   "accepted": [
+    "(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite) [Alex] [(it's|it is|my number is|my email is|my email address is)] (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] (that's wrong|that is wrong|that's not right|that is not right|that isn't right|it's not right) [(it's|it is|my number is|my email is|my email address is)] (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com) [please].",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] it isn't (it's|it is) (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com) not (beth@example.org|example.org|example dot org|dot org|org).",
+    "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] not (beth@example.org|example.org|example dot org|dot org|org) [(it's|it is|my number is|my email is|my email address is)] (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com)."
+   ],
+   "near_misses": [
+    {
+     "pattern": "[(it's|it is|my number is|my email is|my email address is)] (beth@example.com|beth at example dot com|example.com|example dot com|dot com|com)",
+     "feedback": "That is the right detail. Now make it clear that Alex made a mistake. Start with No."
+    },
+    {
+     "pattern": "No [(sorry|that's wrong|that is wrong|that's not right|it isn't|it's not)].",
+     "feedback": "Good, you heard the mistake. Now give the correct detail."
+    },
+    {
+     "pattern": "[Yes] (that's|that is) (right|correct) [thank you].",
+     "feedback": "Listen again and look at your card. Is that the same?"
+    },
+    {
+     "pattern": "Yes.",
+     "feedback": "Listen again and look at your card. Is that the same?"
+    }
+   ],
+   "feedback_success": "Yes. You corrected the end of the address.",
+   "feedback_no_match": "Same as your card? Say yes. Different? Say no, then the right ending.",
+   "allow_retry": true,
+   "group": {
+    "id": "right-or-wrong",
+    "title": "Right or wrong?",
+    "mode": "sequence"
+   },
+   "localizations": {
+    "ar": {
+     "prompt": "هذه معلومتك. يقرؤها أليكس عليك. هل هو محق؟ أجب."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S33",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Help at the desk",
+   "situation": "Alex is busy, and a new student is here. First you help the student. Then you join the class yourself.",
+   "goal": "Ask questions, write the notes and check the number.",
+   "turns": [
+    {
+     "speaker": "nina",
+     "text": "Hello. I'd like to join the English class.",
+     "audio": {
+      "text": "Hello. I'd like to join the English class.",
+      "speaker": "nina"
+     }
+    },
+    {
+     "learner": {
+      "move": "ask first name",
+      "required": true,
+      "instruction": "Look at your notes. Start with the first name.",
+      "accepted": [
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry)] [and] (what's|what is) your (first name|given name) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry)] [and] (can|could|may) I [please] (have|take|get) your (first name|given name) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry)] [and] your (first name|given name) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry)] [and] (first name|given name) please.",
+       "[Please] (tell|give) me your (first name|given name) [please].",
+       "(Can|Could) you [please] (tell|give) me your (first name|given name) [please]?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "[And] (What's|What is) your (last name|surname|family name)?",
+        "feedback": "You need that later. Start with the first name."
+       },
+       {
+        "pattern": "[And] (What's|What is) your [phone] number?",
+        "feedback": "You need that later. Start with the first name."
+       },
+       {
+        "pattern": "[And] (What's|What is) your email [address]?",
+        "feedback": "You need that later. Start with the first name."
+       },
+       {
+        "pattern": "[And] (What's|What is) your address?",
+        "feedback": "You need that later. Start with the first name."
+       },
+       {
+        "pattern": "(What's|What is) your [full] name?",
+        "feedback": "Good question. Your notes need one part of the name first. Add one word."
+       },
+       {
+        "pattern": "first name",
+        "feedback": "I understand, but make it a question: What's your …?"
+       },
+       {
+        "pattern": "What your first name",
+        "feedback": "Almost. Add 's: What's your …?"
+       },
+       {
+        "pattern": "What's you first name",
+        "feedback": "Use your: What's your …?"
+       },
+       {
+        "pattern": "How is your first name",
+        "feedback": "Use What's: What's your …?"
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] (Can|Could|Would) you [please] repeat (that|it) [again] [please]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] (Can|Could|Would) you [please] say (that|it) again [please]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] Please (can|could) you repeat (that|it) [again]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] Please (can|could) you say (that|it) again?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me)?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Ask a question to get the student's first name.",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "انظر إلى ملاحظاتك. ابدأ بالاسم الأول."
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "It's Nina.",
+     "audio": {
+      "text": "It's Nina.",
+      "speaker": "nina"
+     },
+     "reveal": [
+      {
+       "card": "new",
+       "field": "first",
+       "value": "Nina"
+      }
+     ]
+    },
+    {
+     "learner": {
+      "move": "ask last name",
+      "required": true,
+      "instruction": "Which part of the name is missing?",
+      "accepted": [
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (what's|what is) your (last name|surname|family name) [please] [Nina]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (can|could|may) I [please] (have|take|get) your (last name|surname|family name) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] your (last name|surname|family name) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (last name|surname|family name) please.",
+       "[Please] (tell|give) me your (last name|surname|family name) [please].",
+       "(Can|Could) you [please] (tell|give) me your (last name|surname|family name) [please]?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "[And] (What's|What is) your first name?",
+        "feedback": "You have the first name. Look at your notes."
+       },
+       {
+        "pattern": "[And] (What's|What is) your [phone] number?",
+        "feedback": "You need that later. First, complete the name."
+       },
+       {
+        "pattern": "[And] (What's|What is) your email [address]?",
+        "feedback": "You need that later. First, complete the name."
+       },
+       {
+        "pattern": "[And] (What's|What is) your address?",
+        "feedback": "You need that later. First, complete the name."
+       },
+       {
+        "pattern": "last name",
+        "feedback": "I understand, but make it a question: What's your …?"
+       },
+       {
+        "pattern": "What your last name",
+        "feedback": "Almost. Add 's: What's your …?"
+       },
+       {
+        "pattern": "What's you last name",
+        "feedback": "Use your: What's your …?"
+       },
+       {
+        "pattern": "How is your last name",
+        "feedback": "Use What's: What's your …?"
+       },
+       {
+        "pattern": "surname",
+        "feedback": "I understand, but make it a question: What's your …?"
+       },
+       {
+        "pattern": "How do you spell (that|Nina|your first name)?",
+        "feedback": "You have the first name. Now you need the last name."
+       }
+      ],
+      "feedback_no_match": "Ask a question to get the last name.",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "أي جزء من الاسم ينقصك؟"
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "It's …",
+     "audio": {
+      "text": "It's Hale.",
+      "speaker": "nina"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "ask spelling",
+      "required": true,
+      "instruction": "You heard the last name. Can you write it? Ask for what you need.",
+      "accepted": [
+       "[(Sorry|OK|Thanks|Thank you)] [Nina] [and] how do you spell (that|it|your last name|your surname|your family name|your name|the last name|Hale) [please] [Nina]?",
+       "[(Sorry|OK|Thanks|Thank you)] [Nina] (can|could) you [please] spell (that|it|your last name|your surname|your family name|your name|the last name|Hale) [for me] [please] [Nina]?",
+       "(What's|What is) the spelling?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "(How do you spell|Can you spell|Could you spell) (Nina|your first name) [please]?",
+        "feedback": "That is the first name, and you have it. Ask about the last name."
+       },
+       {
+        "pattern": "How (you spell|to spell|do spell|spell) [(that|it)]",
+        "feedback": "Almost. Use the whole question: How do you …?"
+       },
+       {
+        "pattern": "(Spell|Spelling) [(it|that)] [please]",
+        "feedback": "I understand, but make it a question: How do you …?"
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could|Would) you [please] repeat (that|it|your last name|your surname|your name|the name) [again] [please] [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could|Would) you [please] say (that|it|your last name|your surname|your name|the name) again [please] [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] Please (can|could) you repeat (that|it|your last name|your surname|your name|the name) [again] [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] Please (can|could) you say (that|it|your last name|your surname|your name|the name) again [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could) you [please] repeat [please] [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[Sorry] Repeat that please.",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[Sorry] Say that again please.",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[Sorry] (Again|One more time|Once more) please.",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] I (didn't|did not|can't|couldn't) hear (that|it|your last name|your surname|your name|the name) [Nina].",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Nina] What did you say [Nina]?",
+        "feedback": "Playing it again is fine, but the sound is not enough. You need the letters."
+       },
+       {
+        "pattern": "[And] (What's|What is) your [phone] number?",
+        "feedback": "You need that later. First, get the letters of the last name."
+       }
+      ],
+      "feedback_no_match": "You heard the name, but you need the letters. Ask about them.",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "سمعت اسم العائلة. هل يمكنك كتابته؟ اسأل عمّا تحتاج إليه."
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "H-A-L-E. Hale.",
+     "audio": {
+      "text": "H, ay, L, E. Hale.",
+      "speaker": "nina"
+     },
+     "audio_only": true,
+     "reveal": [
+      {
+       "card": "new",
+       "field": "last",
+       "value": "Hale"
+      }
+     ]
+    },
+    {
+     "learner": {
+      "move": "write last name",
+      "required": true,
+      "instruction": "Write the last name in your notes.",
+      "accepted": [
+       "Hale",
+       "(H A L E|H-A-L-E)"
+      ],
+      "near_misses": [
+       {
+        "pattern": "(Hail|Hayle|Hal|Heil|Haile|Hele)",
+        "feedback": "Listen to each letter again."
+       }
+      ],
+      "feedback_no_match": "Listen to the letters again. Write the last name.",
+      "localizations": {
+       "ar": {
+        "instruction": "اكتب اسم العائلة في ملاحظاتك."
+       }
+      },
+      "transcribe": true,
+      "branches": []
+     }
+    },
+    {
+     "learner": {
+      "move": "ask phone",
+      "required": true,
+      "instruction": "What is still missing in your notes?",
+      "accepted": [
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (what's|what is) your (phone number|number|mobile number|telephone number) [please] [Nina]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (can|could|may) I [please] (have|take|get) your (phone number|number|mobile number|telephone number) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] your (phone number|number|mobile number|telephone number) [please]?",
+       "[(Hi|Hello|Of course|Great|Thanks|Thank you|OK|Sorry|Nice to meet you)] [Nina] [and] (phone number|number|mobile number|telephone number) please.",
+       "[Please] (tell|give) me your (phone number|number|mobile number|telephone number) [please].",
+       "(Can|Could) you [please] (tell|give) me your (phone number|number|mobile number|telephone number) [please]?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "[And] (What's|What is) your first name?",
+        "feedback": "You have the first name. Look at your notes."
+       },
+       {
+        "pattern": "[And] (What's|What is) your (last name|surname|family name)?",
+        "feedback": "You have the last name. Look at your notes."
+       },
+       {
+        "pattern": "[And] (What's|What is) your email [address]?",
+        "feedback": "Alex doesn't need that today. Look at your notes."
+       },
+       {
+        "pattern": "[And] (What's|What is) your address?",
+        "feedback": "Alex doesn't need that today. Look at your notes."
+       },
+       {
+        "pattern": "[Your] phone [please]",
+        "feedback": "I understand, but make it a question: What's your …?"
+       },
+       {
+        "pattern": "phone number",
+        "feedback": "I understand, but make it a question: What's your …?"
+       },
+       {
+        "pattern": "What your phone number",
+        "feedback": "Almost. Add 's: What's your …?"
+       },
+       {
+        "pattern": "What's you phone number",
+        "feedback": "Use your: What's your …?"
+       },
+       {
+        "pattern": "How is your phone number",
+        "feedback": "Use What's: What's your …?"
+       },
+       {
+        "pattern": "number",
+        "feedback": "I understand, but make it a question: What's your …?"
+       }
+      ],
+      "feedback_no_match": "Ask a question to get the missing detail.",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "ما الذي ما زال ينقص ملاحظاتك؟"
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "It's 0770 …",
+     "audio": {
+      "text": "It's zero seven seven zero …",
+      "speaker": "nina"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "ask to repeat",
+      "required": true,
+      "instruction": "The end of the number is missing. What can you ask?",
+      "accepted": [
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could|Would) you [please] repeat (that|it|the number|your number|your phone number|the phone number) [again] [please] [Nina]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could|Would) you [please] say (that|it|the number|your number|your phone number|the phone number) again [please] [Nina]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] Please (can|could) you repeat (that|it|the number|your number|your phone number|the phone number) [again] [Nina]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] Please (can|could) you say (that|it|the number|your number|your phone number|the phone number) again [Nina]?",
+       "(Sorry|Pardon|Pardon me|Excuse me) [Nina]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] (Can|Could) you [please] repeat [please] [Nina]?",
+       "[Sorry] Repeat that please.",
+       "[Sorry] Say that again please.",
+       "[Sorry] (Again|One more time|Once more) please.",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] I (didn't|did not|can't|couldn't) hear (that|it|the number|your number|your phone number|the phone number) [Nina].",
+       "[(Sorry|Excuse me|Pardon|OK)] [Nina] What did you say [Nina]?",
+       "[(Sorry|OK)] [Nina] (what's|what is) your phone number [again] [please] [Nina]?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "(What|Huh|Repeat|Again|You repeat|Repeat it)",
+        "feedback": "Make it polite: Can you …, please?"
+       },
+       {
+        "pattern": "(Can|Could) repeat [that] [please]",
+        "feedback": "Add you: Can you …?"
+       },
+       {
+        "pattern": "(Can|Could) you say (that|it) [please]",
+        "feedback": "Almost. Add one more word: say that …"
+       },
+       {
+        "pattern": "Thank you.",
+        "feedback": "You heard only the start. Ask to hear the number again."
+       },
+       {
+        "pattern": "OK.",
+        "feedback": "You heard only the start. Ask to hear the number again."
+       },
+       {
+        "pattern": "Is that 0770?",
+        "feedback": "You heard only the start. Ask to hear the number again."
+       }
+      ],
+      "feedback_no_match": "You didn't hear the end. Ask the student politely.",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "نهاية الرقم غير واضحة. ماذا يمكنك أن تسأل؟"
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "Sure. It's 07700 900274.",
+     "audio": {
+      "text": "Sure. It's zero seven seven zero zero, nine zero zero, two seven four.",
+      "speaker": "nina"
+     },
+     "audio_only": true,
+     "reveal": [
+      {
+       "card": "new",
+       "field": "phone",
+       "value": "07700 900274"
+      }
+     ]
+    },
+    {
+     "learner": {
+      "move": "write phone",
+      "required": true,
+      "instruction": "The number starts 07700 900. Write the last three numbers.",
+      "accepted": [
+       "(274|2 7 4|2-7-4|٢٧٤|٢ ٧ ٤|٢-٧-٤|۲۷۴|۲ ۷ ۴|۲-۷-۴|two seven four)",
+       "(07700 900274|07700900274|07700-900274|07700 900 274|07700-900-274|0 7 7 0 0 9 0 0 2 7 4|0-7-7-0-0-9-0-0-2-7-4|٠٧٧٠٠ ٩٠٠٢٧٤|٠٧٧٠٠٩٠٠٢٧٤|٠٧٧٠٠-٩٠٠٢٧٤|٠٧٧٠٠ ٩٠٠ ٢٧٤|٠٧٧٠٠-٩٠٠-٢٧٤|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٢ ٧ ٤|٠-٧-٧-٠-٠-٩-٠-٠-٢-٧-٤|۰۷۷۰۰ ۹۰۰۲۷۴|۰۷۷۰۰۹۰۰۲۷۴|۰۷۷۰۰-۹۰۰۲۷۴|۰۷۷۰۰ ۹۰۰ ۲۷۴|۰۷۷۰۰-۹۰۰-۲۷۴|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۲ ۷ ۴|۰-۷-۷-۰-۰-۹-۰-۰-۲-۷-۴|zero seven seven zero zero nine zero zero two seven four|oh seven seven oh oh nine oh oh two seven four)"
+      ],
+      "near_misses": [
+       {
+        "pattern": "(247|2 4 7|2-4-7|٢٤٧|٢ ٤ ٧|٢-٤-٧|۲۴۷|۲ ۴ ۷|۲-۴-۷|two four seven)",
+        "feedback": "Check the order of the last two numbers."
+       },
+       {
+        "pattern": "(724|7 2 4|7-2-4|٧٢٤|٧ ٢ ٤|٧-٢-٤|۷۲۴|۷ ۲ ۴|۷-۲-۴|seven two four)",
+        "feedback": "Check the order of the numbers."
+       },
+       {
+        "pattern": "7700900274",
+        "feedback": "Keep the first zero."
+       }
+      ],
+      "feedback_no_match": "Listen again. Write the last three numbers.",
+      "localizations": {
+       "ar": {
+        "instruction": "يبدأ الرقم بـ 07700 900. اكتب آخر ثلاثة أرقام."
+       }
+      },
+      "transcribe": true,
+      "branches": []
+     }
+    },
+    {
+     "learner": {
+      "move": "check phone",
+      "required": true,
+      "instruction": "Read the last three numbers back to the student. Is the number right?",
+      "accepted": [
+       "[(So|OK|Thanks|Thank you)] [Nina] (is|was) (that|it) (274|2 7 4|2-7-4|٢٧٤|٢ ٧ ٤|٢-٧-٤|۲۷۴|۲ ۷ ۴|۲-۷-۴|two seven four) [(right|correct)] [Nina]?",
+       "[(So|OK|Thanks|Thank you)] [Nina] [(is|was)] (that|it) (07700 900274|07700900274|07700-900274|07700 900 274|07700-900-274|0 7 7 0 0 9 0 0 2 7 4|0-7-7-0-0-9-0-0-2-7-4|٠٧٧٠٠ ٩٠٠٢٧٤|٠٧٧٠٠٩٠٠٢٧٤|٠٧٧٠٠-٩٠٠٢٧٤|٠٧٧٠٠ ٩٠٠ ٢٧٤|٠٧٧٠٠-٩٠٠-٢٧٤|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٢ ٧ ٤|٠-٧-٧-٠-٠-٩-٠-٠-٢-٧-٤|۰۷۷۰۰ ۹۰۰۲۷۴|۰۷۷۰۰۹۰۰۲۷۴|۰۷۷۰۰-۹۰۰۲۷۴|۰۷۷۰۰ ۹۰۰ ۲۷۴|۰۷۷۰۰-۹۰۰-۲۷۴|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۲ ۷ ۴|۰-۷-۷-۰-۰-۹-۰-۰-۲-۷-۴|zero seven seven zero zero nine zero zero two seven four|oh seven seven oh oh nine oh oh two seven four) [Nina]?",
+       "[So] [(that's|that is|it's|it is)] (274|2 7 4|2-7-4|٢٧٤|٢ ٧ ٤|٢-٧-٤|۲۷۴|۲ ۷ ۴|۲-۷-۴|two seven four) (is that|is it) (right|correct)?",
+       "[So] [(that's|that is|it's|it is)] (07700 900274|07700900274|07700-900274|07700 900 274|07700-900-274|0 7 7 0 0 9 0 0 2 7 4|0-7-7-0-0-9-0-0-2-7-4|٠٧٧٠٠ ٩٠٠٢٧٤|٠٧٧٠٠٩٠٠٢٧٤|٠٧٧٠٠-٩٠٠٢٧٤|٠٧٧٠٠ ٩٠٠ ٢٧٤|٠٧٧٠٠-٩٠٠-٢٧٤|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٢ ٧ ٤|٠-٧-٧-٠-٠-٩-٠-٠-٢-٧-٤|۰۷۷۰۰ ۹۰۰۲۷۴|۰۷۷۰۰۹۰۰۲۷۴|۰۷۷۰۰-۹۰۰۲۷۴|۰۷۷۰۰ ۹۰۰ ۲۷۴|۰۷۷۰۰-۹۰۰-۲۷۴|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۲ ۷ ۴|۰-۷-۷-۰-۰-۹-۰-۰-۲-۷-۴|zero seven seven zero zero nine zero zero two seven four|oh seven seven oh oh nine oh oh two seven four) (is that|is it) (right|correct)?",
+       "[So] (is your number|your number is) (07700 900274|07700900274|07700-900274|07700 900 274|07700-900-274|0 7 7 0 0 9 0 0 2 7 4|0-7-7-0-0-9-0-0-2-7-4|٠٧٧٠٠ ٩٠٠٢٧٤|٠٧٧٠٠٩٠٠٢٧٤|٠٧٧٠٠-٩٠٠٢٧٤|٠٧٧٠٠ ٩٠٠ ٢٧٤|٠٧٧٠٠-٩٠٠-٢٧٤|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٢ ٧ ٤|٠-٧-٧-٠-٠-٩-٠-٠-٢-٧-٤|۰۷۷۰۰ ۹۰۰۲۷۴|۰۷۷۰۰۹۰۰۲۷۴|۰۷۷۰۰-۹۰۰۲۷۴|۰۷۷۰۰ ۹۰۰ ۲۷۴|۰۷۷۰۰-۹۰۰-۲۷۴|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۲ ۷ ۴|۰-۷-۷-۰-۰-۹-۰-۰-۲-۷-۴|zero seven seven zero zero nine zero zero two seven four|oh seven seven oh oh nine oh oh two seven four)?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(It's|It is)] (274|2 7 4|2-7-4|٢٧٤|٢ ٧ ٤|٢-٧-٤|۲۷۴|۲ ۷ ۴|۲-۷-۴|two seven four)",
+        "feedback": "Make it a question: Is that …?"
+       },
+       {
+        "pattern": "(07700 900274|07700900274|07700-900274|07700 900 274|07700-900-274|0 7 7 0 0 9 0 0 2 7 4|0-7-7-0-0-9-0-0-2-7-4|٠٧٧٠٠ ٩٠٠٢٧٤|٠٧٧٠٠٩٠٠٢٧٤|٠٧٧٠٠-٩٠٠٢٧٤|٠٧٧٠٠ ٩٠٠ ٢٧٤|٠٧٧٠٠-٩٠٠-٢٧٤|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٢ ٧ ٤|٠-٧-٧-٠-٠-٩-٠-٠-٢-٧-٤|۰۷۷۰۰ ۹۰۰۲۷۴|۰۷۷۰۰۹۰۰۲۷۴|۰۷۷۰۰-۹۰۰۲۷۴|۰۷۷۰۰ ۹۰۰ ۲۷۴|۰۷۷۰۰-۹۰۰-۲۷۴|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۲ ۷ ۴|۰-۷-۷-۰-۰-۹-۰-۰-۲-۷-۴|zero seven seven zero zero nine zero zero two seven four|oh seven seven oh oh nine oh oh two seven four)",
+        "feedback": "Make it a question: Is that …?"
+       },
+       {
+        "pattern": "(Yes|OK|Thank you)",
+        "feedback": "Check it with the student: Is that …?"
+       },
+       {
+        "pattern": "Is that (right|correct|OK)?",
+        "feedback": "Say the numbers too, so the student can check them."
+       }
+      ],
+      "feedback_no_match": "Look at the number in your notes and check it: Is that …?",
+      "branches": [],
+      "localizations": {
+       "ar": {
+        "instruction": "اقرأ آخر ثلاثة أرقام على الطالب. هل الرقم صحيح؟"
+       }
+      }
+     }
+    },
+    {
+     "speaker": "nina",
+     "text": "Yes, that's right. Thank you!",
+     "audio": {
+      "text": "Yes, that's right. Thank you!",
+      "speaker": "nina"
+     }
+    }
+   ],
+   "speaker_reveal": [
+    {
+     "speaker": "nina",
+     "before": "New student",
+     "at": 2
+    }
+   ],
+   "information_board": {
+    "mode": "guided_order",
+    "cards": [
+     {
+      "id": "new",
+      "title": "Your notes",
+      "fields": [
+       {
+        "id": "first",
+        "label": "First name",
+        "meaning": "الاسم الأول",
+        "value": null
+       },
+       {
+        "id": "last",
+        "label": "Last name",
+        "meaning": "اسم العائلة",
+        "value": null
+       },
+       {
+        "id": "phone",
+        "label": "Phone",
+        "meaning": "رقم الهاتف",
+        "value": null
+       }
+      ]
+     }
+    ]
+   },
+   "feedback_success": "The notes are complete. Alex can add the new student now.",
+   "text_fallback": true,
+   "allow_retry": true,
+   "localizations": {
+    "ar": {
+     "situation": "أليكس مشغول، وقد جاء طالب جديد. ساعد الطالب أولًا، ثم انضم أنت إلى الفصل.",
+     "goal": "اطرح الأسئلة واكتب الملاحظات وتأكّد من الرقم."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S34",
+   "type": "guided_exchange",
+   "activity_type": "AT-30",
+   "support_level": "S3",
+   "scored": false,
+   "critical": false,
+   "cta": "Continue",
+   "title": "Join the class",
+   "situation": "Today you are Tess Wynn. Listen to Alex and reply. Alex can make mistakes. If you can’t hear him, ask him to repeat.",
+   "goal": "Join the class with the details on your card.",
+   "turns": [
+    {
+     "speaker": "alex",
+     "text": "Hello! How can I help?",
+     "audio": {
+      "text": "Hello! How can I help?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "ask to join",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to (join|start|take|do) (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please] [thank you].",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to (sign up|register|enrol|enroll) for (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please] [thank you].",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to sign up to (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please] [thank you].",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to (register|enrol) on (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please] [thank you].",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to (enrol|enroll) in (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please] [thank you].",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (Can|Could|May) I [please] (join|start|take|do) (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please]?",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (Can|Could|May) I [please] (sign up|register|enrol|enroll) for (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please]?",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (Can|Could|May) I [please] sign up to (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please]?",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (Can|Could|May) I [please] (register|enrol) on (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please]?",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (Can|Could|May) I [please] (enrol|enroll) in (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes) [please]?",
+       "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] I'm here (for|about) (the English class|the English course|an English class|an English course|your English class|your English course|this English class|this English course|the class|the course|a class|a course|your class|your course|this class|this course|English classes|the English classes)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (join|start|take|do) (to|in|into|for|with|on) (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Join needs no extra word after it: join the class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (sign up|sign up in|sign up on|sign up at) (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Use for: sign up for the class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (register|register to|register in|register at) (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Use for: register for the class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (enrol|enroll|enrol to|enroll to|enroll on|enrol at|enroll at) (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Use in: enrol in the class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (join|start|take|do) (a English|an) (class|course) [please].",
+        "feedback": "Almost. Say an English class, or the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (sign up|register|enrol|enroll) for (a English|an) (class|course) [please].",
+        "feedback": "Almost. Say an English class, or the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) sign up to (a English|an) (class|course) [please].",
+        "feedback": "Almost. Say an English class, or the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (register|enrol) on (a English|an) (class|course) [please].",
+        "feedback": "Almost. Say an English class, or the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like to|I would like to|Id like to|I'd love to|I would love to|I want to|I'm here to|Can I|Could I|May I) (enrol|enroll) in (a English|an) (class|course) [please].",
+        "feedback": "Almost. Say an English class, or the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) (join|start|take|do) (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Add to: I'd like to …"
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) (sign up|register|enrol|enroll) for (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Almost. Add to: I'd like to …"
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] I like [to] join (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Use I'd like, not I like."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] (I'd like|I would like|Id like|I'd love|I would love|I want|I'm here) to (join|sign up for|sign up|register for|register|enrol|enroll) [English] [(class|course)] [please].",
+        "feedback": "What would you like to join? Add the: the English class."
+       },
+       {
+        "pattern": "[(Hi|Hello|Hey|Good morning|Good afternoon|Good evening)] [Alex] [Yes] [please] [to] join (the|an|a|your|this) [English] (class|course) [please].",
+        "feedback": "Start with I'd like to …"
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Tell Alex why you are here: I'd like to …",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Great! What's your first name?",
+     "audio": {
+      "text": "Great! What's your first name?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "give first name",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [(it's|it is|I'm|I am|my name is|my first name is)] Tess [thank you]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "My (last name|surname|family name) is Tess",
+        "feedback": "You said last name. Listen again: which detail does Alex need?"
+       },
+       {
+        "pattern": "[(It's|My name is|I'm)] Tess Wynn.",
+        "feedback": "Alex only needs one part of your name now. Listen again."
+       },
+       {
+        "pattern": "[(It's|My name is|My last name is|I'm)] Wynn.",
+        "feedback": "Which name does Alex ask for? Listen again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Listen again and look at your card.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Nice to meet you, Tess. And your last name?",
+     "audio": {
+      "text": "Nice to meet you, Tess. And your last name?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "give last name",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [nice to meet you too] [(it's|it is|my last name is|my surname is|my family name is)] Wynn [thank you].",
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [(it's|it is|my last name is|my surname is)] Wynn (W Y N N|W-Y-N-N|W Y double N)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "My (first name|name) is Wynn",
+        "feedback": "You said first name. Listen again: which detail does Alex need?"
+       },
+       {
+        "pattern": "[(It's|My name is|My first name is|I'm)] Tess.",
+        "feedback": "Alex has that name. Which name does he need now?"
+       },
+       {
+        "pattern": "[(It's|My name is|I'm)] Tess Wynn.",
+        "feedback": "Alex has your first name. Give only the other part."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Listen again and look at your card.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "How do you spell that?",
+     "audio": {
+      "text": "How do you spell that?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "spell last name",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [(it's|it is|Wynn|it's Wynn|that's)] (W Y N N|W-Y-N-N|W Y double N)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(It's|It is)] Wynn.",
+        "feedback": "Give each letter, one by one."
+       },
+       {
+        "pattern": "(W I N N|W-I-N-N|W Y N|W-Y-N|W Y N M|W-Y-N-M)",
+        "feedback": "Check the letters on your card."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Look at your last name. Say the letters, one by one.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Is that W-Y-N-N?",
+     "audio": {
+      "text": "Is that W, Y, N, N?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "confirm spelling",
+      "required": true,
+      "accepted": [
+       "[Yes] (that's|that is) (right|correct) [thank you].",
+       "Yes [thank you].",
+       "Yes it is.",
+       "[Yes] (Correct|Right|Exactly|Perfect).",
+       "Yes [(it's|it is)] [Wynn] (W Y N N|W-Y-N-N|W Y double N)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "No [(sorry|that's wrong|that is wrong)].",
+        "feedback": "Listen again and look at your card. Is Alex really wrong?"
+       },
+       {
+        "pattern": "No [sorry] [(it's|it is)] (Wynn|(W Y N N|W-Y-N-N|W Y double N)).",
+        "feedback": "Listen again and look at your card. Is Alex really wrong?"
+       },
+       {
+        "pattern": "[(It's|It is)] (Wynn|(W Y N N|W-Y-N-N|W Y double N)).",
+        "feedback": "That is your name. Is Alex right? Say yes or no."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the spelling|the letters|the name) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the spelling|the letters|the name) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the spelling|the letters|the name) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the spelling|the letters|the name) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Look at your card. Is Alex right? Say yes or no.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Thanks. What's …",
+     "audio": {
+      "text": "Thanks. What's …",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "ask to repeat",
+      "required": true,
+      "accepted": [
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+       "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could) you [please] repeat [please] [Alex]?",
+       "[Sorry] Repeat that please.",
+       "[Sorry] Say that again please.",
+       "[Sorry] (Again|One more time|Once more) please.",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] I (didn't|did not|can't|couldn't) hear (that|it|the question|your question) [Alex].",
+       "[(Sorry|Excuse me|Pardon|OK)] [Alex] What did you say [Alex]?",
+       "[Sorry] What (was|is) (the|your) question [Alex]?"
+      ],
+      "near_misses": [
+       {
+        "pattern": "[Sorry] (can|could) you [please] (repeat|say) (your|the|my) (phone number|number|name|last name|email|email address|address) [again] [please]",
+        "feedback": "Alex asked you something. Ask him to repeat the question."
+       },
+       {
+        "pattern": "(What|Huh|Repeat|Again|You repeat|Repeat it)",
+        "feedback": "Make it polite: Can you …, please?"
+       },
+       {
+        "pattern": "(Can|Could) repeat [that] [please]",
+        "feedback": "Add you: Can you …?"
+       },
+       {
+        "pattern": "(Can|Could) you say (that|it) [please]",
+        "feedback": "Almost. Add one more word: say that …"
+       }
+      ],
+      "feedback_no_match": "You didn't hear the whole question. What can you ask Alex?",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Sorry! What's your phone number?",
+     "audio": {
+      "text": "Sorry! What's your phone number?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "give phone",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [(it's|it is|my phone number is|my number is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight) [thank you]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(It's|It is|My number is)] 7700900428.",
+        "feedback": "The number starts with zero."
+       },
+       {
+        "pattern": "[(It's|It is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight).",
+        "feedback": "Alex needs the full number."
+       },
+       {
+        "pattern": "My (email|email address|address|last name|first name) is (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight)",
+        "feedback": "Listen again: which detail does Alex need?"
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Check every number on your card.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Is that 07700 900482?",
+     "audio": {
+      "text": "Is that zero seven seven zero zero, nine zero zero, four eight two?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "correct phone",
+      "required": true,
+      "accepted": [
+       "(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite) [Alex] [(it's|it is|my number is|my email is|my email address is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight) [please].",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] (that's wrong|that is wrong|that's not right|that is not right|that isn't right|it's not right) [(it's|it is|my number is|my email is|my email address is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight) [please].",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] it isn't (it's|it is) (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight).",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight) not (482|4 8 2|4-8-2|٤٨٢|٤ ٨ ٢|٤-٨-٢|۴۸۲|۴ ۸ ۲|۴-۸-۲|four eight two).",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] not (482|4 8 2|4-8-2|٤٨٢|٤ ٨ ٢|٤-٨-٢|۴۸۲|۴ ۸ ۲|۴-۸-۲|four eight two) [(it's|it is|my number is|my email is|my email address is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight).",
+       "(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite) [Alex] [(it's|it is|my number is|my email is|my email address is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight) [please].",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] (that's wrong|that is wrong|that's not right|that is not right|that isn't right|it's not right) [(it's|it is|my number is|my email is|my email address is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight) [please].",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] it isn't (it's|it is) (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight).",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight) not (07700 900482|07700900482|07700-900482|07700 900 482|07700-900-482|0 7 7 0 0 9 0 0 4 8 2|0-7-7-0-0-9-0-0-4-8-2|٠٧٧٠٠ ٩٠٠٤٨٢|٠٧٧٠٠٩٠٠٤٨٢|٠٧٧٠٠-٩٠٠٤٨٢|٠٧٧٠٠ ٩٠٠ ٤٨٢|٠٧٧٠٠-٩٠٠-٤٨٢|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٨ ٢|٠-٧-٧-٠-٠-٩-٠-٠-٤-٨-٢|۰۷۷۰۰ ۹۰۰۴۸۲|۰۷۷۰۰۹۰۰۴۸۲|۰۷۷۰۰-۹۰۰۴۸۲|۰۷۷۰۰ ۹۰۰ ۴۸۲|۰۷۷۰۰-۹۰۰-۴۸۲|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۸ ۲|۰-۷-۷-۰-۰-۹-۰-۰-۴-۸-۲|zero seven seven zero zero nine zero zero four eight two|oh seven seven oh oh nine oh oh four eight two).",
+       "[(No|Sorry|No sorry|Sorry no|Actually|No actually|Not quite)] [(it's|it is|my number is|my email is|my email address is)] not (07700 900482|07700900482|07700-900482|07700 900 482|07700-900-482|0 7 7 0 0 9 0 0 4 8 2|0-7-7-0-0-9-0-0-4-8-2|٠٧٧٠٠ ٩٠٠٤٨٢|٠٧٧٠٠٩٠٠٤٨٢|٠٧٧٠٠-٩٠٠٤٨٢|٠٧٧٠٠ ٩٠٠ ٤٨٢|٠٧٧٠٠-٩٠٠-٤٨٢|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٨ ٢|٠-٧-٧-٠-٠-٩-٠-٠-٤-٨-٢|۰۷۷۰۰ ۹۰۰۴۸۲|۰۷۷۰۰۹۰۰۴۸۲|۰۷۷۰۰-۹۰۰۴۸۲|۰۷۷۰۰ ۹۰۰ ۴۸۲|۰۷۷۰۰-۹۰۰-۴۸۲|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۸ ۲|۰-۷-۷-۰-۰-۹-۰-۰-۴-۸-۲|zero seven seven zero zero nine zero zero four eight two|oh seven seven oh oh nine oh oh four eight two) [(it's|it is|my number is|my email is|my email address is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight)."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(it's|it is|my number is|my email is|my email address is)] (428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight)",
+        "feedback": "That is the right detail. Now make it clear that Alex made a mistake. Start with No."
+       },
+       {
+        "pattern": "[(it's|it is|my number is|my email is|my email address is)] (07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight)",
+        "feedback": "That is the right detail. Now make it clear that Alex made a mistake. Start with No."
+       },
+       {
+        "pattern": "No [(sorry|that's wrong|that is wrong|that's not right|it isn't|it's not)].",
+        "feedback": "Good, you heard the mistake. Now give the correct detail."
+       },
+       {
+        "pattern": "[Yes] (that's|that is) (right|correct) [thank you].",
+        "feedback": "Listen again and look at your card. Is that the same?"
+       },
+       {
+        "pattern": "Yes [thank you].",
+        "feedback": "Listen again and look at your card. Is that the same?"
+       },
+       {
+        "pattern": "Yes it is.",
+        "feedback": "Listen again and look at your card. Is that the same?"
+       },
+       {
+        "pattern": "Yes [(it's|it is)] ((428|4 2 8|4-2-8|٤٢٨|٤ ٢ ٨|٤-٢-٨|۴۲۸|۴ ۲ ۸|۴-۲-۸|four two eight)|(07700 900428|07700900428|07700-900428|07700 900 428|07700-900-428|0 7 7 0 0 9 0 0 4 2 8|0-7-7-0-0-9-0-0-4-2-8|٠٧٧٠٠ ٩٠٠٤٢٨|٠٧٧٠٠٩٠٠٤٢٨|٠٧٧٠٠-٩٠٠٤٢٨|٠٧٧٠٠ ٩٠٠ ٤٢٨|٠٧٧٠٠-٩٠٠-٤٢٨|٠ ٧ ٧ ٠ ٠ ٩ ٠ ٠ ٤ ٢ ٨|٠-٧-٧-٠-٠-٩-٠-٠-٤-٢-٨|۰۷۷۰۰ ۹۰۰۴۲۸|۰۷۷۰۰۹۰۰۴۲۸|۰۷۷۰۰-۹۰۰۴۲۸|۰۷۷۰۰ ۹۰۰ ۴۲۸|۰۷۷۰۰-۹۰۰-۴۲۸|۰ ۷ ۷ ۰ ۰ ۹ ۰ ۰ ۴ ۲ ۸|۰-۷-۷-۰-۰-۹-۰-۰-۴-۲-۸|zero seven seven zero zero nine zero zero four two eight|oh seven seven oh oh nine oh oh four two eight)).",
+        "feedback": "The number is right, but Alex made a mistake. Start with No."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the number|the phone number|my number) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the number|the phone number|my number) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the number|the phone number|my number) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the number|the phone number|my number) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Listen again and look at your card. Check the last three numbers.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Four two eight. Thank you! And what's your email address?",
+     "audio": {
+      "text": "Four two eight. Thank you! And what's your email address?",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "give email",
+      "required": true,
+      "accepted": [
+       "[(Hi|Hello|Sure|Thanks|Thank you|Yes|Of course|OK)] [Alex] [(it's|it is|my email is|my email address is)] (tess7@example.org|tess7 at example dot org|tess seven at example dot org|t e s s seven at example dot org) [thank you]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "[(It's|It is|My email address is)] (tess7@example.com|tess7 at example dot com|tess seven at example dot com)",
+        "feedback": "Check the ending of the address."
+       },
+       {
+        "pattern": "[(It's|It is)] (tess7|tess seven)",
+        "feedback": "Give the whole address, with at and dot."
+       },
+       {
+        "pattern": "[(It's|It is)] (tess7example.org|tess7@exampleorg|tess@example.org)",
+        "feedback": "Check the address on your card: number, at and dot."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Look at your card and give the whole address.",
+      "branches": []
+     }
+    },
+    {
+     "speaker": "alex",
+     "text": "Great. You're on the list. Welcome to the class, Tess!",
+     "audio": {
+      "text": "Great. You're on the list. Welcome to the class, Tess!",
+      "speaker": "alex"
+     },
+     "audio_only": true
+    },
+    {
+     "learner": {
+      "move": "thank Alex",
+      "required": true,
+      "accepted": [
+       "[(Great|Perfect|Lovely|OK)] (Thank you|Thanks|Thank you very much|Thanks a lot|Thank you so much|Cheers) [for your help] [Alex] [(bye|goodbye|see you|see you soon|see you in class)].",
+       "[Thank you] [Alex] nice to meet you [too] [Alex].",
+       "(Great|Perfect|Lovely) [see you (soon|in class)]."
+      ],
+      "near_misses": [
+       {
+        "pattern": "(OK|Yes)",
+        "feedback": "Alex is welcoming you. What can you say?"
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] repeat (that|it|the question|your question) [again] [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] (Can|Could|Would) you [please] say (that|it|the question|your question) again [please] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you repeat (that|it|the question|your question) [again] [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "[(Sorry|Excuse me|Pardon|OK)] [Alex] Please (can|could) you say (that|it|the question|your question) again [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       },
+       {
+        "pattern": "(Sorry|Pardon|Pardon me|Excuse me) [Alex]?",
+        "feedback": "Good question. Press Listen to hear it again."
+       }
+      ],
+      "feedback_no_match": "Alex is welcoming you. Thank him.",
+      "branches": []
+     }
+    }
+   ],
+   "information_board": {
+    "mode": "read_only",
+    "cards": [
+     {
+      "id": "tess",
+      "title": "Your practice card",
+      "fields": [
+       {
+        "id": "first",
+        "label": "First name",
+        "meaning": "الاسم الأول",
+        "value": "Tess"
+       },
+       {
+        "id": "last",
+        "label": "Last name",
+        "meaning": "اسم العائلة",
+        "value": "Wynn"
+       },
+       {
+        "id": "phone",
+        "label": "Phone",
+        "meaning": "رقم الهاتف",
+        "value": "07700 900428"
+       },
+       {
+        "id": "email",
+        "label": "Email",
+        "meaning": "البريد الإلكتروني",
+        "value": "tess7@example.org"
+       }
+      ]
+     }
+    ]
+   },
+   "feedback_success": "You're on the class list.",
+   "text_fallback": true,
+   "allow_retry": true,
+   "localizations": {
+    "ar": {
+     "situation": "أنت اليوم Tess Wynn. استمع إلى أليكس وأجب. قد يخطئ أليكس، وإذا لم تسمعه فاطلب منه أن يكرّر.",
+     "goal": "انضم إلى الفصل بالبيانات المكتوبة في بطاقتك."
+    }
+   }
+  },
+  {
+   "id": "A1-C03-L05-S35",
+   "type": "recap",
+   "activity_type": null,
+   "support_level": null,
+   "scored": false,
+   "critical": false,
+   "cta": "Finish lesson",
+   "title": "You practised signing up for a class",
+   "items": [
+    "Ask to join: I'd like to join the English class.",
+    "Ask about a name: How do you spell that?",
+    "Ask again: Can you repeat that, please?",
+    "Check and correct: Is that …? · No, it's …",
+    "Say these aloud for speaking practice."
+   ]
+  }
+ ]
+}

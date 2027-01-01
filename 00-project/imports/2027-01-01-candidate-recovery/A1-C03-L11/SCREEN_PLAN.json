@@ -1,0 +1,553 @@
+{
+  "status": "DESIGN ONLY — not importable lesson JSON",
+  "lesson_id": "A1-C03-L11",
+  "position": 3,
+  "title": "Numbers in Everyday Life",
+  "screens": [
+    {
+      "id": "A1-C03-L11-S01",
+      "proposed_type": "lesson_opening",
+      "title": "Numbers in Everyday Life",
+      "prompt": "Understand, say and check numbers up to one hundred.",
+      "arabic_support": "افهم الأعداد حتى مئة وانطقها وتأكد منها.",
+      "features": [
+        "Hear the difference",
+        "Build bigger numbers",
+        "Check a ticket number"
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S02",
+      "proposed_type": "dialogue",
+      "title": "At the ticket desk",
+      "prompt": "Listen and read.",
+      "arabic_support": "استمع واقرأ.",
+      "required_meanings": {
+        "ticket number": "رقم التذكرة"
+      },
+      "ticket": "20",
+      "lines": [
+        {
+          "speaker": "alex",
+          "text": "What's your ticket number?"
+        },
+        {
+          "speaker": "maya",
+          "text": "Twenty."
+        },
+        {
+          "speaker": "alex",
+          "text": "Twenty?"
+        },
+        {
+          "speaker": "maya",
+          "text": "Yes, that's right."
+        }
+      ],
+      "note": "A numbered ticket at a community event. Ticket number is contextual support; not assessed independently. Use known number 20. If the preview cannot show a required gloss in dialogue, present it as a compact base context line or preceding notice; verify before JSON."
+    },
+    {
+      "id": "A1-C03-L11-S03",
+      "proposed_type": "notice",
+      "title": "Thirteen or thirty?",
+      "prompt": "Listen to the endings. Say each pair.",
+      "arabic_support": "استمع إلى نهايات الأعداد وانطق كل زوج.",
+      "examples": [
+        {
+          "numeral": "13",
+          "text": "thirteen",
+          "audio": "thirteen",
+          "stress": "teen"
+        },
+        {
+          "numeral": "30",
+          "text": "thirty",
+          "audio": "thirty",
+          "stress": "thir"
+        },
+        {
+          "numeral": "14",
+          "text": "fourteen",
+          "audio": "fourteen",
+          "stress": "teen"
+        },
+        {
+          "numeral": "40",
+          "text": "forty",
+          "audio": "forty",
+          "stress": "for"
+        }
+      ],
+      "explanation": "In these examples, listen for the strong ending -teen and the strong beginning of -ty numbers. Forty has no u.",
+      "explanation_ar": "في هذه الأمثلة استمع إلى النبرة الأقوى في نهاية أعداد -teen، وفي بداية أعداد -ty. تُكتب forty دون حرف u.",
+      "layout_hint": "Two compact pairs. The stress rule is a listening aid for isolated or phrase-final numbers, not an absolute rule in connected speech."
+    },
+    {
+      "id": "A1-C03-L11-S04",
+      "proposed_type": "choice",
+      "title": "Two ticket calls",
+      "prompt": "Listen. Which numbers do you hear, in order?",
+      "arabic_support": "استمع. ما الرقمان اللذان تسمعهما بالترتيب؟",
+      "audio": {
+        "speaker": "alex",
+        "text": "Number thirty, please. Number fourteen, please."
+      },
+      "options": [
+        {
+          "text": "30 · 14",
+          "correct": true,
+          "feedback": "Right: thirty, then fourteen."
+        },
+        {
+          "text": "13 · 14",
+          "correct": false,
+          "feedback": "Listen to the first number: thirty, not thirteen."
+        },
+        {
+          "text": "30 · 40",
+          "correct": false,
+          "feedback": "The second number is fourteen, not forty."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        30,
+        14
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S05",
+      "proposed_type": "notice",
+      "title": "Build a bigger number",
+      "prompt": "Read the tens, then the last number.",
+      "arabic_support": "اقرأ العشرات ثم الآحاد.",
+      "examples": [
+        {
+          "numeral": "21",
+          "text": "twenty-one",
+          "audio": "twenty-one",
+          "parts": [
+            20,
+            1
+          ]
+        },
+        {
+          "numeral": "37",
+          "text": "thirty-seven",
+          "audio": "thirty-seven",
+          "parts": [
+            30,
+            7
+          ]
+        },
+        {
+          "numeral": "48",
+          "text": "forty-eight",
+          "audio": "forty-eight",
+          "parts": [
+            40,
+            8
+          ]
+        }
+      ],
+      "explanation": "Say the tens first. Use a hyphen when you write both words: twenty-one.",
+      "explanation_ar": "انطق العشرات أولًا. عند كتابة العدد بالكلمات، ضع شرطة بين العشرات والآحاد.",
+      "layout_hint": "Use three compact rows, with the two digits connected to word parts. No arithmetic calculation or new screen type."
+    },
+    {
+      "id": "A1-C03-L11-S06",
+      "proposed_type": "choice",
+      "title": "Read a ticket number",
+      "prompt": "Which ticket number is forty-six?",
+      "arabic_support": "أي رقم تذكرة يعني forty-six؟",
+      "options": [
+        {
+          "text": "46",
+          "correct": true,
+          "feedback": "Yes. Forty-six is 46."
+        },
+        {
+          "text": "44",
+          "correct": false,
+          "feedback": "Forty-four is 44. Listen to or read the last word."
+        },
+        {
+          "text": "36",
+          "correct": false,
+          "feedback": "Thirty-six is 36. Forty is 40."
+        }
+      ],
+      "positive_targets": [
+        46
+      ],
+      "note": "This is reading, not listening. The English number word must remain visible; do not translate the target."
+    },
+    {
+      "id": "A1-C03-L11-S07",
+      "proposed_type": "notice",
+      "title": "Fifty, sixty, seventy",
+      "prompt": "Listen and say the numbers.",
+      "arabic_support": "استمع وانطق الأعداد.",
+      "examples": [
+        {
+          "numeral": "50",
+          "text": "fifty",
+          "audio": "fifty",
+          "stress": "fif"
+        },
+        {
+          "numeral": "60",
+          "text": "sixty",
+          "audio": "sixty",
+          "stress": "six"
+        },
+        {
+          "numeral": "70",
+          "text": "seventy",
+          "audio": "seventy",
+          "stress": "sev"
+        }
+      ],
+      "explanation": "Notice fifty, not fivety. Listen for -ty at the end.",
+      "explanation_ar": "لاحظ كتابة fifty لا fivety. استمع إلى النهاية -ty."
+    },
+    {
+      "id": "A1-C03-L11-S08",
+      "proposed_type": "choice",
+      "title": "Find the ticket",
+      "prompt": "Listen. Choose the ticket number.",
+      "arabic_support": "استمع واختر رقم التذكرة.",
+      "audio": {
+        "speaker": "alex",
+        "text": "Number fifty, please."
+      },
+      "options": [
+        {
+          "text": "15",
+          "correct": false,
+          "feedback": "That is fifteen. Listen again to the ending."
+        },
+        {
+          "text": "50",
+          "correct": true,
+          "feedback": "Yes. The number is fifty."
+        },
+        {
+          "text": "60",
+          "correct": false,
+          "feedback": "Sixty is 60. Listen again to the first part."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        50
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S09",
+      "proposed_type": "choice",
+      "title": "Listen to two calls",
+      "prompt": "Which numbers do you hear, in order?",
+      "arabic_support": "ما الرقمان اللذان تسمعهما بالترتيب؟",
+      "audio": {
+        "speaker": "alex",
+        "text": "Number seventy, please. Number sixty, please."
+      },
+      "options": [
+        {
+          "text": "70 · 60",
+          "correct": true,
+          "feedback": "Right: seventy, then sixty."
+        },
+        {
+          "text": "17 · 60",
+          "correct": false,
+          "feedback": "The first number is seventy, not seventeen."
+        },
+        {
+          "text": "70 · 16",
+          "correct": false,
+          "feedback": "The second number is sixty, not sixteen."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        70,
+        60
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S10",
+      "proposed_type": "notice",
+      "title": "Up to one hundred",
+      "prompt": "Listen and say the numbers.",
+      "arabic_support": "استمع وانطق الأعداد.",
+      "examples": [
+        {
+          "numeral": "80",
+          "text": "eighty",
+          "audio": "eighty",
+          "stress": "eigh"
+        },
+        {
+          "numeral": "90",
+          "text": "ninety",
+          "audio": "ninety",
+          "stress": "nine"
+        },
+        {
+          "numeral": "100",
+          "text": "one hundred",
+          "audio": "one hundred"
+        },
+        {
+          "numeral": "100",
+          "text": "a hundred",
+          "audio": "a hundred"
+        }
+      ],
+      "explanation": "One hundred and a hundred both mean 100.",
+      "explanation_ar": "تعبيرا one hundred وa hundred يعنيان مئة.",
+      "layout_hint": "Three numeral rows; 100 has two individually playable word forms. Avoid showing 11 or more numbers."
+    },
+    {
+      "id": "A1-C03-L11-S11",
+      "proposed_type": "choice",
+      "title": "Check the calls",
+      "prompt": "Listen. Which numbers do you hear?",
+      "arabic_support": "استمع. ما الرقمان اللذان تسمعهما؟",
+      "audio": {
+        "speaker": "alex",
+        "text": "Number eighty, please. Number ninety, please."
+      },
+      "options": [
+        {
+          "text": "80 · 19",
+          "correct": false,
+          "feedback": "The second number is ninety, not nineteen."
+        },
+        {
+          "text": "18 · 90",
+          "correct": false,
+          "feedback": "The first number is eighty, not eighteen."
+        },
+        {
+          "text": "80 · 90",
+          "correct": true,
+          "feedback": "Yes. Eighty, then ninety."
+        }
+      ],
+      "transcript_after": true,
+      "positive_targets": [
+        80,
+        90
+      ]
+    },
+    {
+      "id": "A1-C03-L11-S12",
+      "proposed_type": "choice",
+      "title": "Read the next ticket",
+      "prompt": "Which words match this ticket?",
+      "arabic_support": "أي كلمات تطابق رقم التذكرة؟",
+      "ticket": "72",
+      "options": [
+        {
+          "text": "twenty-seven",
+          "correct": false,
+          "feedback": "Twenty-seven is 27. Start with seventy."
+        },
+        {
+          "text": "seventy-two",
+          "correct": true,
+          "feedback": "Yes. Seventy-two is 72."
+        },
+        {
+          "text": "seventy-seven",
+          "correct": false,
+          "feedback": "Seventy-seven is 77. Check the last digit."
+        }
+      ],
+      "positive_targets": [
+        72
+      ],
+      "note": "Show 72 as required base text in the choice stimulus. The ticket outline is optional."
+    },
+    {
+      "id": "A1-C03-L11-S13",
+      "proposed_type": "text_input",
+      "title": "Write a number",
+      "prompt": "Write this number in English words.",
+      "arabic_support": "اكتب هذا العدد بالحروف الإنجليزية.",
+      "cue": "43",
+      "accepted_examples": [
+        "forty-three",
+        "forty three",
+        "Forty-three."
+      ],
+      "rejected_examples": [
+        "43",
+        "fourty-three",
+        "thirty-four",
+        "forty and three"
+      ],
+      "near_misses": [
+        {
+          "input": "43",
+          "feedback": "Use English words, not digits."
+        },
+        {
+          "input": "fourty-three",
+          "feedback": "Write forty without u: forty-three."
+        },
+        {
+          "input": "thirty-four",
+          "feedback": "Read the tens first: forty, then three."
+        },
+        {
+          "input": "forty and three",
+          "feedback": "Join the tens and the unit without and: forty-three."
+        }
+      ],
+      "feedback_success": "Forty-three. Use a hyphen in standard written English.",
+      "feedback_no_match": "Read forty, then three. Write forty-three.",
+      "positive_targets": [
+        43
+      ],
+      "note": "Accept space/hyphen variants for lexical composition; do not claim strict punctuation checking. If normalization accepts bare digits, report the limitation and use a recognition fallback instead of claiming written-word production."
+    },
+    {
+      "id": "A1-C03-L11-S14",
+      "proposed_type": "choice",
+      "title": "Count on",
+      "prompt": "What comes after 99?",
+      "arabic_support": "ما العدد الذي يأتي بعد ٩٩؟",
+      "stimulus": "98 → 99 → ?",
+      "options": [
+        {
+          "text": "ninety-nine",
+          "correct": false,
+          "feedback": "That is 99. Count one more."
+        },
+        {
+          "text": "one hundred",
+          "correct": true,
+          "feedback": "Right. The next number is one hundred."
+        },
+        {
+          "text": "ninety",
+          "correct": false,
+          "feedback": "Ninety is 90. Count on from 99."
+        }
+      ],
+      "positive_targets": [
+        100
+      ],
+      "note": "98 and 99 are transfer examples from the tens-plus-units pattern, not new memorized words."
+    },
+    {
+      "id": "A1-C03-L11-S15",
+      "proposed_type": "text_input",
+      "title": "Write the ticket number",
+      "prompt": "Listen and type the number in digits.",
+      "arabic_support": "استمع واكتب العدد بالأرقام.",
+      "audio": {
+        "speaker": "alex",
+        "text": "Number ninety-five, please."
+      },
+      "accepted_examples": [
+        "95",
+        "٩٥",
+        "۹۵"
+      ],
+      "rejected_examples": [
+        "59",
+        "90",
+        "5",
+        "ninety-five",
+        "ninety five"
+      ],
+      "near_misses": [
+        {
+          "input": "59",
+          "feedback": "Listen to the tens first: ninety, then five."
+        },
+        {
+          "input": "ninety-five",
+          "feedback": "You understood the number. For this task, type the digits 95."
+        }
+      ],
+      "feedback_success": "Right. Ninety-five is 95.",
+      "feedback_no_match": "Listen again. The ticket number is 95.",
+      "positive_targets": [
+        95
+      ],
+      "note": "Digit strings, not numeric value coercion. Explicitly test both Arabic-Indic numeral sets and digits-only matching. No leading zero in this cardinal task. If the live matcher converts number words to digits, do not claim digit transcription; fallback to existing choice (95, 59, 90). Keep the recording hidden until response."
+    },
+    {
+      "id": "A1-C03-L11-S16",
+      "proposed_type": "choice",
+      "title": "Check your ticket",
+      "prompt": "Alex has the wrong number. What can you say?",
+      "arabic_support": "أليكس لديه رقم خاطئ. ماذا يمكنك أن تقول؟",
+      "ticket": "47",
+      "stimulus": "Your ticket: 47\nAlex: Number seventy-four?",
+      "options": [
+        {
+          "text": "Yes, that's right.",
+          "correct": false,
+          "feedback": "Alex said 74. Your ticket says 47."
+        },
+        {
+          "text": "No, forty-seven.",
+          "correct": true,
+          "feedback": "Right. You corrected the ticket number."
+        },
+        {
+          "text": "No, seventy-four.",
+          "correct": false,
+          "feedback": "Your ticket is 47, not 74."
+        }
+      ],
+      "positive_targets": [
+        47
+      ],
+      "note": "The printed ticket stays visible. The question is reading-based; no concealed information. Use a compact visible label and speaker line, not a new role card contract."
+    },
+    {
+      "id": "A1-C03-L11-S17",
+      "proposed_type": "open_response",
+      "title": "Tell Alex your number",
+      "prompt": "Correct Alex. Say the ticket number in English, or type it in English words.",
+      "arabic_support": "صحّح الرقم لأليكس. انطق رقم التذكرة بالإنجليزية أو اكتبه بالحروف الإنجليزية.",
+      "situation": "Your ticket: 68\nAlex: Number eighty-six?",
+      "ticket": "68",
+      "checklist": [
+        "I gave the number on my ticket.",
+        "I said or wrote the tens first, then the last number."
+      ],
+      "checklist_ar": [
+        "ذكرت الرقم الموجود على تذكرتي.",
+        "نطقت أو كتبت العشرات أولًا ثم الآحاد."
+      ],
+      "model": "No, sixty-eight.",
+      "feedback_done": "Compare your answer with the example. Try again if you need to.",
+      "feedback_done_ar": "قارن إجابتك بالمثال. حاول مرة أخرى عند الحاجة.",
+      "allow_speech": true,
+      "watch_for": [],
+      "note": "Model and model audio hidden until requested. Ungraded; the 68 cue stays visible while answering, support on/off. Natural number alone or No, sixty-eight are both fine. ASR digit transcription is not proof of pronunciation; typing digits alone is not English word production. Do not score. Verify existing open_response keeps situation and cue visible; fallback to text-only base situation. No AI."
+    },
+    {
+      "id": "A1-C03-L11-S18",
+      "proposed_type": "recap",
+      "title": "You checked a number",
+      "prompt": "You practised forming, hearing and checking larger numbers.",
+      "arabic_support": "تدرّبت على تكوين الأعداد الأكبر وسماعها والتأكد منها.",
+      "items": [
+        "Form numbers up to 100.",
+        "Hear the difference between -teen and -ty.",
+        "Correct a ticket number."
+      ],
+      "next": "Next: Talking About Your Age."
+    }
+  ]
+}
